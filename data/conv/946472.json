@@ -1,0 +1,81 @@
+{
+ "id": "946472",
+ "slug": "convocatoria-derivada-de-las-bases-reguladoras-de-las-ayudas-beatriu-de-pinos-946472",
+ "titulo": "Convocatoria derivada de las bases reguladoras de las ayudas BEATRIU DE PINÓS - CATALUNYA TALENT BRIDGE (BP-TB 2026) para incorporar personal investigador posdoctoral proveniente de Estados Unidos de América",
+ "organo": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-20",
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1948487.2,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1059134",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946472",
+ "documentos": [
+  {
+   "id": "1568869",
+   "nombre": "5155C26_Convocatoria_BP Talent Bridge_2026__CAT_def_signat_CA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568869"
+  },
+  {
+   "id": "1568868",
+   "nombre": "5155C26_Convocatoria_BP Talent Bridge_2026__ES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568868"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:18.541Z",
+ "ia": {
+  "resumen": "Aquesta convocatòria financia la contractació de personal investigador postdoctoral provinent dels Estats Units per incorporar-lo al sistema català de ciència i tecnologia. S'adreça a universitats, centres de recerca i entitats del sector, atorgant un màxim d'onze ajuts amb un import de 177.135,20 euros per cada ajut.",
+  "paraQuien": "Universitats, centres de recerca, fundacions hospitalàries i infraestructures de recerca de Catalunya que contractin investigadors postdoctorals dels Estats Units.",
+  "cuantia": "177.135,20 € per cada ajut.",
+  "plazo": "Fins al 20/01/2027 a les 14:00 hores per a les sol·licituds provisionals de la primera fase.",
+  "finSolicitud": "2027-01-20",
+  "requisitos": [
+   "L'entitat sol·licitant ha d'estar en possessió dels requisits de la base 6 de les bases reguladores.",
+   "Les persones sol·licitants han d'estar en possessió dels requisits de la base 7 de les bases reguladores.",
+   "Presentar el formulari normalitzat juntament amb el document annex obligatori.",
+   "Presentar la sol·licitud de manera telemàtica a la Seu electrònica."
+  ],
+  "tags": [
+   "recerca",
+   "postdoctoral",
+   "catalunya",
+   "investigació",
+   "ajuts",
+   "estats units"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:38:03.218Z"
+ },
+ "iaIntentos": 0
+}

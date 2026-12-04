@@ -1,0 +1,72 @@
+{
+ "id": "945057",
+ "slug": "gc-convocatoria-de-subvenciones-para-la-reposicion-de-los-danos-sufridos-en-945057",
+ "titulo": "GC CONVOCATORIA DE SUBVENCIONES PARA LA REPOSICIÓN DE LOS DAÑOS SUFRIDOS EN EXPLOTACIONES AGRÍCOLAS Y GANADERAS AFECTADAS POR LA BORRASCA “THERESE” 2026, QUE HAN SIDO DECLARADOS AL CABILDO DE GRAN CANARIA.",
+ "organo": "CABILDO INSULAR DE GRAN CANARIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2026-12-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES705 - Gran Canaria"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 4000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://cabildogc.grancanaria.com/documents/10180/11297340/Ordenanza+General+de+Subvenciones+del+Cabildo+de+Gran+Canaria/33077d88-3822-4049-bca7-af8199d49ef4",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945057",
+ "documentos": [
+  {
+   "id": "1563879",
+   "nombre": "CONVOCATORIA THERESE DEFINITIVA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563879"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:15.550Z",
+ "ia": {
+  "resumen": "Esta subvención financia la reposición, rehabilitación y recuperación de bienes y explotaciones agrícolas y ganaderas afectadas por la borrasca Therese en Gran Canaria. Está dirigida a personas físicas o jurídicas titulares de dichas explotaciones que hayan presentado previamente la declaración de daños. Cuenta con un presupuesto total máximo de 4.000.000,00 euros.",
+  "paraQuien": "Personas físicas o jurídicas titulares de explotaciones agrícolas y ganaderas en Gran Canaria afectadas por la borrasca Therese y que hayan presentado la declaración de daños en plazo.",
+  "cuantia": "Importe máximo total de 4.000.000,00 € distribuido según los módulos y daños valorados individualmente para cada beneficiario.",
+  "plazo": "Del 1 de diciembre de 2026 al 15 de diciembre de 2026",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Ser titular de una explotación agrícola o ganadera en Gran Canaria afectada por la borrasca Therese.",
+   "Haber presentado la declaración de daños entre el 13 de abril y el 31 de mayo de 2026.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "No tener subvenciones pendientes de justificar ni de reintegro con el Cabildo de Gran Canaria."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "gran canaria",
+   "subvención",
+   "ayudas",
+   "borrasca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:24:31.236Z"
+ },
+ "iaIntentos": 0
+}

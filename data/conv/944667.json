@@ -1,0 +1,71 @@
+{
+ "id": "944667",
+ "slug": "ayudas-para-la-mejora-de-la-posicion-competitiva-en-convocatorias-de-excelencia-944667",
+ "titulo": "Ayudas para la mejora de la posición competitiva en convocatorias de excelencia suprarregionales",
+ "organo": "DEPARTAMENTO DE UNIVERSIDAD, INNOVACION Y TRANSFORMACION DIGITAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-29",
+ "textoInicio": "El plazo para la presentación de las solicitudes comenzará el 7 de enero de 2027",
+ "textoFin": "El plazo para la presentación de las solicitudes finalizará el 29 de enero de 2027.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72.1",
+   "nombre": "Investigación y desarrollo experimental en ciencias naturales y técnicas"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944667",
+ "documentos": [
+  {
+   "id": "1562936",
+   "nombre": "Resolución de aprobación de las BBRR_01_311E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562936"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:48:55.552Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades para fortalecer las capacidades científicas e institucionales de los centros y unidades navarras que hayan participado en convocatorias de excelencia suprarregionales. Está dirigida a entidades acreditadas en el Registro del SINAI para apoyar la mejora de deficiencias y la preparación de futuras propuestas. El presupuesto total es de 600.000 euros.",
+  "paraQuien": "Agentes de ejecución acreditados en el Registro del SINAI para sus centros o unidades adscritos.",
+  "cuantia": "Importe máximo inicial de 150.000 euros por Centro o Unidad, pudiendo alcanzar el 100% del presupuesto aceptado.",
+  "plazo": "Del 7 de enero de 2027 al 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar acreditado en el Registro del SINAI.",
+   "Haber participado en anteriores convocatorias de acreditaciones Severo Ochoa o María de Maeztu.",
+   "Disponer del informe de evaluación emitido por la Agencia Estatal de Investigación.",
+   "Cumplir con las obligaciones en materia de igualdad entre mujeres y hombres."
+  ],
+  "tags": [
+   "navarra",
+   "excelencia",
+   "investigacion",
+   "sinai",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:35:46.462Z"
+ },
+ "iaIntentos": 0
+}

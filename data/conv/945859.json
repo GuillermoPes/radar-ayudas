@@ -1,0 +1,85 @@
+{
+ "id": "945859",
+ "slug": "bases-reguladoras-y-convocatoria-de-los-premios-que-se-otorguen-con-motivo-del-945859",
+ "titulo": "BASES REGULADORAS Y CONVOCATORIA DE LOS PREMIOS QUE SE OTORGUEN CON MOTIVO DEL CONCURSO DE CARROZAS BATALLA DE FLORES 2027.",
+ "organo": "AYUNTAMIENTO DE LAREDO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": "2026-11-15",
+ "finSolicitud": "2026-12-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES13 - CANTABRIA"
+ ],
+ "ccaa": [
+  "cantabria"
+ ],
+ "presupuesto": 196272,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.laredo.es/09/archivos/bases-reguladoras-desfile-carrozas-batalla-de-flor.pdf",
+ "urlSede": "https://sede.laredo.es/ ",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945859",
+ "documentos": [
+  {
+   "id": "1566219",
+   "nombre": "ANEXO I INSCRIPCION DESFILE BATALLA DE FLORES 2027.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1566219"
+  },
+  {
+   "id": "1566201",
+   "nombre": "BASES REGULADORAS CONCURSO DESFILE CARROZAS BF 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1566201"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:02.555Z",
+ "ia": {
+  "resumen": "Convocatoria de premios para el concurso de carrozas de la Batalla de Flores 2027 en Laredo. Financia con premios económicos y en metálico la participación en el desfile de carrozas originales. Dirigido a asociaciones o instituciones sin ánimo de lucro.",
+  "paraQuien": "Asociaciones o instituciones sin ánimo de lucro inscritas en el Registro de Asociaciones del Gobierno de Cantabria con sede social en Laredo.",
+  "cuantia": "Premios en metálico para carrozas que van desde 13.173,00 hasta 18.123,00 euros en Categoría A y desde 8.773,00 hasta 10.423,00 euros en Categoría B.",
+  "plazo": "Del 15 de noviembre al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar inscrito en el Registro de Asociaciones del Gobierno de Cantabria con sede social en Laredo.",
+   "Presentar la ficha de inscripción y la copia de la póliza de seguro de responsabilidad civil.",
+   "Las carrozas deben ser totalmente inéditas y cumplir los porcentajes de materiales exigidos.",
+   "Completar el recorrido del desfile establecido por la organización."
+  ],
+  "tags": [
+   "laredo",
+   "carrozas",
+   "batalla de flores",
+   "premios",
+   "asociaciones",
+   "cantabria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:59:12.959Z"
+ },
+ "iaIntentos": 0
+}

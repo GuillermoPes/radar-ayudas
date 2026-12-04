@@ -1,0 +1,126 @@
+{
+ "id": "944665",
+ "slug": "resolucion-de-19-de-noviembre-de-2026-del-director-del-instituto-de-fomento-de-944665",
+ "titulo": "Resolución de 19 de noviembre de 2026, del Director del Instituto de Fomento de la Región de Murcia, por delegación, de convocatoria de ayudas a la participación en ferias, eventos y misiones comerciales. Feria Salón Gourmets 2027.",
+ "organo": "INSTITUTO DE FOMENTO DE LA REGIÓN DE MURCIA (INFO)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-22",
+ "textoInicio": "Desde el día siguiente a la publicación en el BORM.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.1",
+   "nombre": "Actividades de organizaciones empresariales, profesionales y patronales"
+  },
+  {
+   "codigo": "46.3",
+   "nombre": "Comercio al por mayor de productos alimenticios, bebidas y tabaco"
+  },
+  {
+   "codigo": "46.9",
+   "nombre": "Comercio al por mayor no especializado"
+  },
+  {
+   "codigo": "47.2",
+   "nombre": "Comercio al por menor de productos alimenticios, bebidas y tabaco"
+  },
+  {
+   "codigo": "47.1",
+   "nombre": "Comercio al por menor no especializado"
+  },
+  {
+   "codigo": "25.6",
+   "nombre": "Fabricación de artículos de cuchillería y cubertería, herramientas y ferretería"
+  },
+  {
+   "codigo": "11",
+   "nombre": "Fabricación de bebidas"
+  },
+  {
+   "codigo": "10",
+   "nombre": "Industria alimentaria"
+  },
+  {
+   "codigo": "46.1",
+   "nombre": "Intermediarios del comercio al por mayor"
+  },
+  {
+   "codigo": "56.1",
+   "nombre": "Restaurantes y puestos de comidas"
+  },
+  {
+   "codigo": "56.3",
+   "nombre": "Servicios de bebidas"
+  },
+  {
+   "codigo": "56.2",
+   "nombre": "Servicios de catering y otros servicios de comidas"
+  }
+ ],
+ "regiones": [
+  "ES620 - Murcia"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 186200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.borm.es/services/anuncio/ano/2024/numero/2148/pdf?id=826601",
+ "urlSede": "https://sede.institutofomentomurcia.es/infodirecto",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944665",
+ "documentos": [
+  {
+   "id": "1562921",
+   "nombre": "26 BBRR Ferias y Misiones.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562921"
+  },
+  {
+   "id": "1562922",
+   "nombre": "Correccion de errores BBRR.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562922"
+  },
+  {
+   "id": "1562920",
+   "nombre": "BORM GOURMETS 27-Copia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562920"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:48:56.572Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la participación de empresas de la Región de Murcia en ferias, eventos expositivos y misiones comerciales para impulsar su internacionalización. Está dirigida a pymes y autónomos con actividad en la región. Ofrece una subvención de hasta 30.000 euros por beneficiario.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Murcia.",
+  "cuantia": "Hasta 30.000 euros de subvención bruta por beneficiario.",
+  "plazo": "Desde el día siguiente a la publicación en el BORM hasta el 22 de diciembre de 2026.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "La actividad objeto del proyecto debe localizarse en la Región de Murcia.",
+   "La solicitud debe ser previa a la realización de la acción subvencionada.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir con la condición de PYME y no superar los límites de ayudas de minimis."
+  ],
+  "tags": [
+   "murcia",
+   "internacionalizacion",
+   "ferias",
+   "autonomos",
+   "pymes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:36:16.000Z"
+ },
+ "iaIntentos": 0
+}

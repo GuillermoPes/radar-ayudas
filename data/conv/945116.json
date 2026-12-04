@@ -1,0 +1,72 @@
+{
+ "id": "945116",
+ "slug": "convocatoria-subvenciones-emergencia-social-2027-945116",
+ "titulo": "Convocatoria subvenciones emergencia social 2027",
+ "organo": "AYUNTAMIENTO DE ZIZUR MAYOR/ZIZUR NAGUSIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.9",
+   "nombre": "Otras actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES220 - Navarra"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 40000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sedeelectronica.zizurmayor.es/tablondeanuncios/anuncio.aspx?id=28911",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945116",
+ "documentos": [
+  {
+   "id": "1564000",
+   "nombre": "Bases de ayudas de Emergencia 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564000"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:03.552Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Zizur Mayor para financiar gastos de emergencia social y procesos de inclusión social. Está destinada a unidades familiares o personas en situación de vulnerabilidad o exclusión social. Cuenta con un presupuesto total de 40.000 euros.",
+  "paraQuien": "Personas físicas y unidades familiares en situación o riesgo de exclusión social empadronadas en Zizur Mayor o Cendea de Cizur.",
+  "cuantia": "Máximo de 3.000 euros anuales por unidad familiar en su conjunto, con topes específicos según el concepto de gasto.",
+  "plazo": "Desde el día siguiente a la publicación en el BON hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Ser mayor de 18 años o menor emancipado con menores a su cargo.",
+   "Estar empadronado en el Ayuntamiento de Zizur Mayor-Zizur Nagusia o en la Cendea de Cizur.",
+   "No superar los ingresos económicos mensuales máximos establecidos según el número de miembros de la unidad familiar.",
+   "No tener deudas pendientes con el Ayuntamiento ni devoluciones pendientes de adelantos del Servicio Social."
+  ],
+  "tags": [
+   "emergencia social",
+   "inclusión social",
+   "ayuntamiento",
+   "zizur mayor",
+   "ayudas",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:23:18.987Z"
+ },
+ "iaIntentos": 0
+}

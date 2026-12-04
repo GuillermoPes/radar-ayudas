@@ -1,0 +1,77 @@
+{
+ "id": "946312",
+ "slug": "ayudas-para-inversiones-materiales-e-inmateriales-en-instalaciones-de-946312",
+ "titulo": "Ayudas para inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas, y en estructuras e instrumentos de comercialización correspondientes a la Intervención Sectorial del Vino (2024-2027).Quinta convocat",
+ "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-02-12",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17475",
+ "urlSede": "http://www.caib.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946312",
+ "documentos": [
+  {
+   "id": "1568294",
+   "nombre": "imp_aj_70.22_resoluci___inversions_sector_vitivin__cola__vers._6____cat__rev.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568294"
+  },
+  {
+   "id": "1568293",
+   "nombre": "imp_aj_70.22_resoluci___inversions_sector_vitivin__cola__vers._6____cast__rev.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568293"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:45.542Z",
+ "ia": {
+  "resumen": "Esta ayuda financia inversiones materiales e immateriales en instalaciones de transformación e infraestructuras vitivinícolas, así como en estructuras e instrumentos de comercialización. Está dirigida a empresas y autónomos del sector en las Illes Balears. La cuantía varía entre el 10% y el 40% de los gastos subvencionables según el tamaño de la empresa.",
+  "paraQuien": "Empresas vitivinícolas y autónomos con domicilio fiscal en las Illes Balears.",
+  "cuantia": "Del 40% para microempresas y pymes, 20% para medianas empresas específicas, y 10% para grandes empresas.",
+  "plazo": "Del 31 de enero de 2026 al 29 de enero de 2027",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Tener el domicilio fiscal ubicado en las Illes Balears.",
+   "Estar constituida con anterioridad a la fecha de presentación de la solicitud.",
+   "Presentar un presupuesto de inversión igual o superior a 100.000 euros.",
+   "No hallarse en situación de crisis o insolvencia."
+  ],
+  "tags": [
+   "vino",
+   "agricultura",
+   "balears",
+   "subvencion",
+   "inversion",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:43:32.366Z"
+ },
+ "iaIntentos": 0
+}

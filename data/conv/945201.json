@@ -1,0 +1,76 @@
+{
+ "id": "945201",
+ "slug": "subvenciones-en-regimen-de-concurrencia-competitiva-a-favor-de-entidades-sin-945201",
+ "titulo": "Subvenciones en régimen de concurrencia competitiva a favor de entidades sin finalidad de lucro que gestionan viviendas de inserción social, año 2027.",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2026-12-04",
+ "finSolicitud": "2027-01-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "87.9",
+   "nombre": "Otras actividades de asistencia en establecimientos residenciales"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diba.cat/documents/446885/0/Ordenan%C3%A7a+General+Subvencions+17.pdf/01e71b5c-561b-4c94-a7a9-584247c623e5",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945201",
+ "documentos": [
+  {
+   "id": "1564334",
+   "nombre": "Bases específiques habitatges xhis 2027 català.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564334"
+  },
+  {
+   "id": "1564336",
+   "nombre": "bases específiques habitatges xhis 2027-castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564336"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:48.559Z",
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva destinadas a financiar los equipos de apoyo psicosocial y educativo de entidades que gestionan viviendas de inserción social en la provincia de Barcelona. La ayuda cubre hasta el 80% del coste total de esta actividad profesional, con un presupuesto total de 1.000.000 euros.",
+  "paraQuien": "Entidades privadas sin finalidad de lucro que gestionan viviendas de inserción social en la provincia de Barcelona.",
+  "cuantia": "Asignación inicial de 600 euros por entidad más un importe variable por puntos según ubicación, número de viviendas y derivaciones, sin superar el 80% del coste de la actividad.",
+  "plazo": "Del 4 de diciembre de 2026 al 18 de enero de 2027.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Ser persona jurídica legalmente constituida sin finalidad de lucro y gestionar viviendas de inserción social en la provincia de Barcelona.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Tener los inmuebles adheridos a la Xarxa d'Habitatges d'Inserció Social (XHIS).",
+   "El coste total de las actividades psicosociales no puede ser inferior a 2.000 euros."
+  ],
+  "tags": [
+   "barcelona",
+   "vivienda social",
+   "insercion social",
+   "subvencion",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:21:46.678Z"
+ },
+ "iaIntentos": 0
+}

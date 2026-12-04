@@ -1,0 +1,76 @@
+{
+ "id": "946358",
+ "slug": "convocatoria-para-la-concesion-de-ayudas-para-la-rehabilitacion-de-viviendas-con-946358",
+ "titulo": "Convocatoria para la concesión de ayudas para la rehabilitación de viviendas, con destino a personas en situación de vulnerabilidad social.",
+ "organo": "AYUNTAMIENTO DE GRANADILLA DE ABONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2026-11-27",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.1",
+   "nombre": "Actividades de servicios sociales sin alojamiento para personas mayores o con discapacidad"
+  }
+ ],
+ "regiones": [
+  "ES709 - Tenerife"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 155000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bopsantacruzdetenerife.es/boletines/2024/14-6-24/14-6-24.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946358",
+ "documentos": [
+  {
+   "id": "1568413",
+   "nombre": "Anuncio Convocatoria Rehabilitación de vivienda..PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568413"
+  },
+  {
+   "id": "1568412",
+   "nombre": "Certificado acuerdo.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568412"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:34.554Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actuaciones de rehabilitación de viviendas para personas en situación de vulnerabilidad social en Granadilla de Abona. El presupuesto total es de 155.000 euros con una cuantía máxima individual de 10.000 euros. Está dirigida a personas jurídicas que no desarrollan actividad económica y particulares que cumplan los requisitos.",
+  "paraQuien": "Personas en situación de vulnerabilidad social residentes en Granadilla de Abona.",
+  "cuantia": "Máximo 10.000,00 euros por beneficiario.",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Residir en el municipio de Granadilla de Abona.",
+   "Estar en situación de vulnerabilidad social.",
+   "Cumplir con los límites de ingresos de la unidad familiar en función de los integrantes.",
+   "Cumplir las Bases Generales reguladoras."
+  ],
+  "tags": [
+   "rehabilitacion",
+   "vivienda",
+   "vulnerabilidad",
+   "granadilla",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:41:22.272Z"
+ },
+ "iaIntentos": 0
+}

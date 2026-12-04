@@ -1,0 +1,71 @@
+{
+ "id": "945371",
+ "slug": "convocatoria-de-ayudas-de-comida-en-los-comedores-y-cafeterias-universitarias-de-945371",
+ "titulo": "Convocatoria de ayudas de comida en los comedores y cafeterías universitarias de la Universidad de Murcia, durante el curso académico 2026/2027.",
+ "organo": "UNIVERSIDAD DE MURCIA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-18",
+ "textoInicio": "Día siguiente al de la publicación",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 49104,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.um.es/sede/documento/tablon/2026/11/23/resolucion-del-rector-de-la-universidad-de-murcia-por-la-que-que-se-ordena-la-publicacion-de-la-convocatoria-de-ayudas/149374.pdf",
+ "urlSede": "https://sede.um.es/registro2/PR-SG-002/acceso.seam?from=default&cid=552",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945371",
+ "documentos": [
+  {
+   "id": "1564907",
+   "nombre": "CONVOCATORIA (COPIA).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564907"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:11.560Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Murcia financia ayudas de comida en comedores y cafeterías universitarias para el curso académico 2026/2027. Está destinada a estudiantes universitarios de grado que cumplan requisitos económicos y de asistencia. La cuantía consiste en el disfrute gratuito de menús, desayunos o platos combinados en distintos establecimientos de la universidad.",
+  "paraQuien": "Estudiantes matriculados en la Universidad de Murcia en el curso 2026/2027 para la obtención de títulos oficiales de Grado.",
+  "cuantia": "Consumición gratuita de menús completos, menús del día, desayunos o platos combinados en cafeterías y comedores de la Universidad de Murcia.",
+  "plazo": "Entre el día siguiente al de la publicación en el Tablón Oficial de la Universidad de Murcia y el 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar matriculado en enseñanzas universitarias de Grado en la Universidad de Murcia durante el curso académico 2026/2027.",
+   "Cursar asignaturas con una asistencia mínima de 3 días semanales a clase.",
+   "No superar el número máximo de años de disfrute de la ayuda permitidos según el plan de estudios.",
+   "Acreditar la situación económica de la unidad familiar y la composición de la misma."
+  ],
+  "tags": [
+   "universidad",
+   "beca comedor",
+   "murcia",
+   "estudiantes",
+   "ayudas comida"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:18:00.545Z"
+ },
+ "iaIntentos": 0
+}

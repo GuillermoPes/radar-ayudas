@@ -1,0 +1,77 @@
+{
+ "id": "945115",
+ "slug": "ayudas-para-la-promocion-de-los-productos-agricolas-y-alimentarios-en-regimenes-945115",
+ "titulo": "Ayudas para la promoción de los productos agrícolas y alimentarios en regímenes de calidad, para el periodo 2027-2028 - Convocatoria 2028",
+ "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2027-12-15",
+ "finSolicitud": "2028-01-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 560000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.caib.es/eboibfront/eli/es-ib/o/2023/04/05/10/dof/spa/html",
+ "urlSede": "http://www.caib.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945115",
+ "documentos": [
+  {
+   "id": "1563991",
+   "nombre": "AJ_54.26_-_Resolució_Informació_i_promoció_PIPQU_27-28_v8_REV_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563991"
+  },
+  {
+   "id": "1563989",
+   "nombre": "AJ_54.26_-_Resolució_Informació_i_promoció_PIPQU_27-28_v8_ES_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563989"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:04.546Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar campaynas de informacion y promocion de productos agricolas y alimentarios en regimenes de calidad en las Illes Balears. Financia hasta el 70% de los costes elegibles de actividades de difusion, ferias y material divulgativo. Estan destinadas a agrupaciones y asociaciones de productores o consejos reguladores sin animo de lucro.",
+  "paraQuien": "Agrupaciones y asociaciones de productores o consejos reguladores sin animo de lucro que gestionen marcas de calidad en las Illes Balears.",
+  "cuantia": "El 70% de los costes elegibles, con un importe maximo de 90.000,00 euros por persona beneficiaria en cada convocatoria.",
+  "plazo": "Del 15 de desembre de 2026 a l'1 de febrer de 2027 para la primera convocatoria, y del 15 de desembre de 2027 al 31 de gener de 2028 para la segunda.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Gestionar sin animo de lucro alguna de las marcas de calidad de productos agricolas destinadas al consumo humano especificadas en la convocatoria.",
+   "Obtener al menos 6 puntos segun los criterios de seleccion establecidos.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber sido sancionado o condenado en los ultimos tres anos por practicas laborales discriminatorias por razon de sexo o genero."
+  ],
+  "tags": [
+   "agricultura",
+   "illes balears",
+   "calidad",
+   "promocion",
+   "ayudas",
+   "alimentacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:23:44.765Z"
+ },
+ "iaIntentos": 0
+}

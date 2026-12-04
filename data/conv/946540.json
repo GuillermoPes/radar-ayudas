@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:37:01.159Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Cabildo de Gran Canaria financia proyectos de empresas y profesionales del sector de la moda de autor. Cubre gastos corrientes y de inversión para la creación, consolidación o reindustrialización de talleres y marcas. Las cuantías varían según la línea y la puntuación obtenida, alcanzando hasta 5.000 € para gastos corrientes y hasta 10.000 € para inversiones.",
+  "paraQuien": "Pequeñas y medianas empresas y autónomos del sector de la moda de autor con domicilio fiscal y centro de trabajo en Gran Canaria.",
+  "cuantia": "Hasta 5.000 € para la Línea 1 (gastos corrientes) y hasta 10.000 € para la Línea 2 (gastos de inversión), cubriendo hasta el 100% del coste subvencionable.",
+  "plazo": "15 días hábiles a contar a partir del día siguiente a la fecha de publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Contar con marca de producto acabado de textil o confección registrada o solicitada a nombre del beneficiario en el sector de moda de autor.",
+   "Tener domicilio fiscal, actividad económica y centro de trabajo en Gran Canaria.",
+   "Estar dado de alta en el IAE en actividades relacionadas con la moda de autor o en las divisiones y clases CNAE especificadas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "moda",
+   "gran canaria",
+   "subvencion",
+   "autonomos",
+   "pymes",
+   "textil"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:35:13.113Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,72 @@
+{
+ "id": "945194",
+ "slug": "convocatoria-de-subvencion-campana-navidad-2026-para-ayuntamientos-y-eatims-de-945194",
+ "titulo": "Convocatoria de Subvención \"Campaña Navidad 2026\", para  Ayuntamientos y Eatims de la provincia de Ciudad Real menores de 10.000 habitantes.",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CIUDAD REAL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "1 DE DICIEMBRE DE 2026",
+ "textoFin": "31 DE ENERO DE 2027",
+ "abierto": true,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES422 - Ciudad Real"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 33255,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dipucr.transparencialocal.gob.es/es_ES/buscar/contenido/articulo/articulo-30519-aprobacion-definitiva-de-modificacion-del-reglamento-regulador-del-plan-de-asistencia-economica-y-cooperacion-municipal",
+ "urlSede": "https://sede.dipucr.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945194",
+ "documentos": [
+  {
+   "id": "1564328",
+   "nombre": "Certificado de acuerdos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564328"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:49.557Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones para la Campaña Navidad 2026 destinada a financiar la adquisición de vestuario y elementos lúdicos educativos para familias con menores en situación de desventaja social. Va dirigida a Ayuntamientos y EATIMs de la provincia de Ciudad Real con menos de 10.000 habitantes. El presupuesto total de la convocatoria asciende a 33.255 euros con cuantías individualizadas según tramos de población.",
+  "paraQuien": "Ayuntamientos y EATIMs de la provincia de Ciudad Real menores de 10.000 habitantes.",
+  "cuantia": "Entre 180,00 euros y 900,00 euros según tramos de población del municipio.",
+  "plazo": "Del 1 de diciembre de 2026 al 31 de enero de 2027.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Ser municipio o EATIM de la provincia de Ciudad Real con menos de 10.000 habitantes.",
+   "Presentar la solicitud telemáticamente junto con la relación numérica de familias y menores beneficiarios.",
+   "Aportar memoria valorada, presupuesto o factura de los productos adquiridos entre el 1 de diciembre de 2026 y el 31 de enero de 2027.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "navidad",
+   "subvencion",
+   "ciudad real",
+   "social",
+   "diputacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:21:54.591Z"
+ },
+ "iaIntentos": 0
+}

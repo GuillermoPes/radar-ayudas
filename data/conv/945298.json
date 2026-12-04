@@ -1,0 +1,75 @@
+{
+ "id": "945298",
+ "slug": "convocatoria-campana-bono-consumo-del-ayuntamiento-de-calp-2026-financiado-945298",
+ "titulo": "CONVOCATORIA CAMPAÑA BONO CONSUMO DEL AYUNTAMIENTO DE CALP 2026 FINANCIADO ÍNTEGRAMENTE POR LA EXCMA. DIPUTACIÓN PROVINCIAL DE ALICANTE",
+ "organo": "AYUNTAMIENTO DE CALP",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-14",
+ "textoInicio": " A partir del día siguiente a la publicación del extracto de la convocatoria en el BOPA",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "60",
+   "nombre": "Actividades de programación, radiodifusión, agencias de noticias y otras actividades de distribución de contenidos"
+  },
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 369130,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dip-alicante.es/bop2/pdftotal/2026/10/05_189/2026_007464.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945298",
+ "documentos": [
+  {
+   "id": "1564585",
+   "nombre": "Decreto convocatoria Campana Bono Consumo 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564585"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:29.553Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Calp convoca la campaña de bonos consumo 2026 para fomentar las compras en el comercio local. La ayuda financia mediante bonos de 20, 50 y 100 euros los descuentos aplicados a las compras de los consumidores. Cuenta con un presupuesto total de 369.130 euros.",
+  "paraQuien": "Pymes, autónomos y profesionales con menos de 50 trabajadores con establecimiento permanente en Calp.",
+  "cuantia": "Hasta 100 euros por solicitante consumidor; el crédito total de la convocatoria es de 369.130 euros.",
+  "plazo": "Hasta el 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Tener la consideración de pyme, pequeño empresario autónomo o profesional con menos de 50 trabajadores.",
+   "El establecimiento debe estar localizado en el término municipal de Calp.",
+   "Disponer de establecimiento comercial permanente con licencia de actividad o ambiental y estar incluido en los epígrafes del IAE indicados.",
+   "Estar al corriente de las obligaciones tributarias con la Hacienda Estatal, Municipal y con la Seguridad Social."
+  ],
+  "tags": [
+   "bono consumo",
+   "comercio local",
+   "calp",
+   "ayudas autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:19:36.906Z"
+ },
+ "iaIntentos": 0
+}

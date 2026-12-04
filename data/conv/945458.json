@@ -1,0 +1,70 @@
+{
+ "id": "945458",
+ "slug": "convocatoria-de-ayudas-directas-en-favor-de-personas-pensionistas-jubiladas-y-945458",
+ "titulo": "CONVOCATORIA DE AYUDAS DIRECTAS EN FAVOR DE PERSONAS PENSIONISTAS, JUBILADAS Y DESEMPLEADAS. ANUALIDAD 2026",
+ "organo": "AYUNTAMIENTO DE ALFÀS DEL PI, L'",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2026-12-30",
+ "textoInicio": "ENTRE EL 1 DE DICIEMBRE",
+ "textoFin": "Y EL 30 DE DICIEMBRE DE 2026",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "96",
+   "nombre": "Servicios personales"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009251.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945458",
+ "documentos": [
+  {
+   "id": "1565208",
+   "nombre": "Aprobacion convocatoria Ayudas RSU 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565208"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:55.559Z",
+ "ia": {
+  "resumen": "Ayudas directas impulsadas por el Ayuntamiento de L'Alfàs del Pi destinadas a personas pensionistas, jubiladas y desempleadas. Cuenta con un presupuesto total de 15.000 euros para la anualidad de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, específicamente pensionistas, jubiladas o desempleadas.",
+  "cuantia": "15.000 euros de presupuesto máximo total.",
+  "plazo": "Del 1 de diciembre al 30 de diciembre de 2026.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Pertenecer a los colectivos de personas pensionistas, jubiladas o desempleadas.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "ayudas directas",
+   "desempleados",
+   "pensionistas",
+   "jubilados",
+   "l'alfàs del pi"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:10:59.238Z"
+ },
+ "iaIntentos": 0
+}

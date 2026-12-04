@@ -1,0 +1,84 @@
+{
+ "id": "945260",
+ "slug": "convocatoria-del-premio-concurso-de-la-lanzadera-petreremprende-2026-2027-945260",
+ "titulo": "CONVOCATORIA DEL PREMIO-CONCURSO DE LA LANZADERA “PETREREMPRENDE” 2026-2027",
+ "organo": "AYUNTAMIENTO DE PETRER",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2026-12-14",
+ "finSolicitud": "2027-01-10",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://petreremprende.es/petreremprende-2026/",
+ "urlSede": "https://petrer.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945260",
+ "documentos": [
+  {
+   "id": "1564455",
+   "nombre": "20261119 Bases y convocatoria subvenciones premio-concurso lanzadera Petreremprende 2026-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564455"
+  },
+  {
+   "id": "1564459",
+   "nombre": "Resto de anexos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564459"
+  },
+  {
+   "id": "1564458",
+   "nombre": "Anexo I.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564458"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:36.553Z",
+ "ia": {
+  "resumen": "La convocatoria premia ideas de proyectos empresariales que creen empleo y fomenten la cultura emprendedora en Petrer. Ofrece una dotación en metálico y un programa de asesoramiento y orientación empresarial. Las cuantías van desde los 500 euros de participación hasta los 5.000 euros del primer premio.",
+  "paraQuien": "Personas físicas o jurídicas con una idea de negocio o empresas constituidas tras el 1 de diciembre de 2026.",
+  "cuantia": "Cuantía total máxima de 20.000 euros. Primer premio de 5.000 euros, segundo de 3.500 euros, tercer premio de 2.000 euros, premio especial de igualdad de 1.000 euros y 500 euros por participación.",
+  "plazo": "Del 14 de diciembre de 2026 al 10 de enero de 2027.",
+  "finSolicitud": "2027-01-10",
+  "requisitos": [
+   "Poseer una idea de negocio que cumpla con los requisitos y no haberse presentado a otro premio similar en los 3 años anteriores.",
+   "Presentar la solicitud de forma telemática en la sede electrónica del Ayuntamiento de Petrer junto con la declaración responsable y DNI o NIE.",
+   "Asistir de manera presencial a las sesiones obligatorias de asesoramiento, orientación y presentación ante el jurado.",
+   "Presentar el plan de empresa antes del 17 de marzo de 2027."
+  ],
+  "tags": [
+   "emprendimiento",
+   "premios",
+   "petrer",
+   "subvencion",
+   "empleo",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:20:37.975Z"
+ },
+ "iaIntentos": 0
+}

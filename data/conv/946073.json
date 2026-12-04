@@ -1,0 +1,77 @@
+{
+ "id": "946073",
+ "slug": "convocatoria-publica-y-bases-por-las-que-se-han-de-regir-las-subvenciones-que-946073",
+ "titulo": "Convocatoria pública y bases por las que se han de regir las subvenciones que otorgue esta Entidad Local para el ejercicio 2025 dirigidas a asociaciones de madres y padres de alumnos/as de los centros de enseñanza del municipio.",
+ "organo": "AYUNTAMIENTO DE VALLE DE MENA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-25",
+ "textoInicio": "A partir del día siguiente de la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 4000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://valledemena.sedelectronica.es/info.0",
+ "urlSede": "https://valledemena.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946073",
+ "documentos": [
+  {
+   "id": "1567828",
+   "nombre": "AP DEF ordenanza subvenciones_15feb17.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567828"
+  },
+  {
+   "id": "1567827",
+   "nombre": "20261201_Otros_Convocatoria subvenciones AMPAS_27nov26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567827"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:20.544Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Valle de Mena financia actividades programadas sin ánimo de lucro en el municipio. Está dirigida a asociaciones sin ánimo de lucro y entidades que cumplan los requisitos. La cuantía máxima cubre hasta el 50% del coste de la actividad.",
+  "paraQuien": "Asociaciones sin ánimo de lucro y entidades del municipio.",
+  "cuantia": "Máximo el 50% del coste de la actividad o servicio.",
+  "plazo": "A partir del día siguiente de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": "2026-12-25",
+  "requisitos": [
+   "Estar formal y legalmente constituidas e inscritas con al menos un año de antelación.",
+   "Estar domiciliadas en el municipio del Valle de Mena.",
+   "Estar al corriente de sus obligaciones tributarias y frente a la Seguridad Social.",
+   "Haber justificado debidamente ayudas recibidas en el año anterior."
+  ],
+  "tags": [
+   "educación",
+   "valle de mena",
+   "burgos",
+   "subvención",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:50:56.814Z"
+ },
+ "iaIntentos": 0
+}

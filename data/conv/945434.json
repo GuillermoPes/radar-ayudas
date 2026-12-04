@@ -1,0 +1,77 @@
+{
+ "id": "945434",
+ "slug": "df-de-la-dfb-por-el-que-se-aprueban-las-bases-reguladoras-de-ayudas-al-945434",
+ "titulo": "DF de la DFB, por el que se aprueban las bases reguladoras de ayudas al establecimiento de personas jóvenes agricultoras en explotaciones agrarias del Territorio Histórico de Bizkaia. Convocatoria 2027.",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": "2027-01-25",
+ "finSolicitud": "2027-02-26",
+ "textoInicio": "Solicitud/Eskaera 25/01/2027",
+ "textoFin": "Solicitud/Eskaera 26/02/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 858000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://WWW.BIZKAIA.EUS/ES/BOB",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945434",
+ "documentos": [
+  {
+   "id": "1565150",
+   "nombre": "00 DF jóvenes agricult 2027 EKIN3_1795078263342_20261119_095112553.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565150"
+  },
+  {
+   "id": "1565149",
+   "nombre": "00 DF jóvenes agricult 2027 EKIN3_1795078263342_20261119_095112553.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565149"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:01.542Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a facilitar la primera instalación de jóvenes agricultores en explotaciones agrarias en Bizkaia, promoviendo el relevo generacional y la creación de empleo. Se concede en forma de prima única para financiar los gastos e inversiones contemplados en un plan empresarial. El importe de la ayuda oscila entre un mínimo de 10.000 euros y un máximo de 70.000 euros.",
+  "paraQuien": "Personas físicas que se incorporen por primera vez como titulares de explotaciones agrarias en Bizkaia.",
+  "cuantia": "Entre 10.000 y 70.000 euros en forma de prima única.",
+  "plazo": "Del 25 de enero de 2027 al 26 de febrero de 2027",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Haber cumplido 18 años y no haber cumplido 41 en el año de presentación de la solicitud.",
+   "Aceptar el proceso de instalación bajo las condiciones del procedimiento Gaztenek 2023-2027.",
+   "Presentar un plan empresarial viable aprobado por la Comisión de Valoración Gaztenek.",
+   "Acreditar una capacitación y competencia profesional de 200 horas (al menos 100 en el momento de la solicitud)."
+  ],
+  "tags": [
+   "agricultura",
+   "jóvenes",
+   "bizkaia",
+   "subvención",
+   "autónomos",
+   "ganadería"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:14:28.206Z"
+ },
+ "iaIntentos": 0
+}

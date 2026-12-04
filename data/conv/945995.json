@@ -1,0 +1,72 @@
+{
+ "id": "945995",
+ "slug": "convocatoria-2027-2028-de-plazas-y-ayudas-del-programa-amicus-945995",
+ "titulo": "Convocatoria 2027/2028 de plazas y ayudas del Programa AMICUS",
+ "organo": "UNIVERSIDAD DE LEÓN",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-13",
+ "textoInicio": "A partir del día siguiente a la publicación de la convocatoria en el BOCYL",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES413 - León"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 105000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bocyl.jcyl.es/boletines/2025/04/07/pdf/BOCYL-D07042025-19.pdf",
+ "urlSede": "https://unileon.moveon4.de/form/57e3c6b73f5d660d502b4cbc/spa",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945995",
+ "documentos": [
+  {
+   "id": "1567514",
+   "nombre": "Convocatoria_AMICUS_2027-2028.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567514"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:30.583Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Programa AMICUS de la Universidad de León ofrece plazas y ayudas económicas para estancias académicas en universidades extranjeras extracomunitarias. Está dirigida a estudiantes de títulos oficiales de Grado y contempla 30 plazas financiadas con un presupuesto máximo de 105.000 euros, además de 10 plazas sin financiación.",
+  "paraQuien": "Estudiantado de títulos oficiales de Grado de la Universidad de León.",
+  "cuantia": "Importe máximo global de 105.000 euros para 30 plazas financiadas, con ayudas específicas de movilidad según país y una ayuda adicional de 700 euros para un semestre o 1.400 euros para curso completo.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria hasta las 23:59 horas del 13 de enero de 2027.",
+  "finSolicitud": "2027-01-13",
+  "requisitos": [
+   "Estar matriculado en un título oficial de Grado en la Universidad de León durante el curso 2027/2028.",
+   "Haber superado 48 ECTS (96 ECTS para el Grado en Veterinaria) al final del curso 2025/2026.",
+   "Acreditar el nivel requerido de conocimiento de la lengua de docencia en el país de destino.",
+   "No haber sido con anterioridad beneficiario/a de una plaza y/o ayuda AMICUS."
+  ],
+  "tags": [
+   "universidad de león",
+   "movilidad internacional",
+   "becas",
+   "estudiantes",
+   "grado",
+   "extranjero"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:51:49.928Z"
+ },
+ "iaIntentos": 0
+}

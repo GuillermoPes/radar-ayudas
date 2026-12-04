@@ -1,0 +1,71 @@
+{
+ "id": "945110",
+ "slug": "subvencion-por-concurrencia-competitiva-participacion-de-carrozas-en-la-945110",
+ "titulo": "SUBVENCIÓN POR CONCURRENCIA COMPETITIVA - PARTICIPACIÓN DE CARROZAS EN LA CABALGATA DE REYES NAVIDAD 2026/2027",
+ "organo": "AYUNTAMIENTO DE TARANCÓN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2026-11-28",
+ "finSolicitud": "2026-12-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES423 - Cuenca"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 3086.4,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipucuenca.es/documents/12423/396901/2008- 08-22.pdf/061d8b50-bb6d-4073-bb8a-e1ae6e0f1228",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945110",
+ "documentos": [
+  {
+   "id": "1563974",
+   "nombre": "RESOLUCION CONVOCATORIA CABALGATA DE REYES 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563974"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:05.556Z",
+ "ia": {
+  "resumen": "Esta subvención financia la participación de carrozas en la cabalgata de Reyes del 5 de enero de 2027 en Tarancón. Está dirigida a particulares y entidades que colaboren en el desfile con una carroza de nueva construcción. La cuantía neta es de 500 euros por carroza seleccionada.",
+  "paraQuien": "Particulares y entidades legalmente constituidas que participen con carroza en la cabalgata.",
+  "cuantia": "500,00 euros netos (617,28 euros brutos con retención de IRPF del 19%)",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 15 de diciembre de 2026",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Presentar solicitud en el modelo oficial y aportar la documentación requerida.",
+   "Utilizar una carroza de nueva construcción que cumpla las medidas y normas de seguridad.",
+   "Estar al corriente de obligaciones fiscales, con la Seguridad Social y tributarias con el Ayuntamiento.",
+   "Participar efectivamente en la cabalgata de Reyes el 5 de enero de 2027."
+  ],
+  "tags": [
+   "carrozas",
+   "reyes magos",
+   "navidad",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:23:50.910Z"
+ },
+ "iaIntentos": 0
+}

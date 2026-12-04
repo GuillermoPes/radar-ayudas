@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:27.137Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención directa concedida a Adiara Sociedad Cooperativa Andaluza para financiar la celebración de la V edición del evento “Mujeres y Liderazgo en Andalucía”. La ayuda asciende a 3.000 euros y tiene como finalidad apoyar la organización de esta jornada de tres horas orientada a impulsar el liderazgo y el emprendimiento femenino en la provincia de Almería.",
+  "paraQuien": "Adiara Sociedad Cooperativa Andaluza",
+  "cuantia": "3.000 euros",
+  "plazo": "Hasta el 4 de marzo de 2027 para la justificación de la actividad",
+  "finSolicitud": null,
+  "requisitos": [
+   "Llevar a cabo la V edición del evento Mujeres y Liderazgo en Andalucía",
+   "Justificar la subvención mediante memoria de actuación, memoria económica y cuenta justificativa antes del 4 de marzo de 2027",
+   "Hacer constar en toda la información o publicidad del evento la financiación de la Diputación Provincial de Almería",
+   "No superar el coste real de la actividad sumando otras ayudas compatibles"
+  ],
+  "tags": [
+   "subvencion directa",
+   "almeria",
+   "liderazgo femenino",
+   "igualdad",
+   "emprendimiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:29:49.193Z"
+ },
  "iaIntentos": 0
 }

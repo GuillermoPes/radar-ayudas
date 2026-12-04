@@ -1,0 +1,76 @@
+{
+ "id": "946362",
+ "slug": "convocatoria-de-subvenciones-para-el-impulso-de-la-accesibilidad-a-las-946362",
+ "titulo": "Convocatoria de subvenciones para el impulso de la accesibilidad a las bibliotecas integradas en el Sistema de Lectura Pública de Cataluña",
+ "organo": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2026-12-11",
+ "finSolicitud": "2027-01-20",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9795/2180053.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946362",
+ "documentos": [
+  {
+   "id": "1568442",
+   "nombre": "CrrgtConvoAnticipCLT510_signed_CA (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568442"
+  },
+  {
+   "id": "1568441",
+   "nombre": "CrrgtConvoAnticipCLT510ES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568441"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:33.544Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actuaciones para mejorar la accesibilidad en las bibliotecas integradas en el Sistema de Lectura Pública de Catalunya. Está dirigida a entidades públicas y personas jurídicas sin actividad económica que gestionan estos centros. La cuantía varía según el tipo de actuación y los habitantes del municipio, alcanzando hasta 30.000 euros para obras.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entes públicos.",
+  "cuantia": "Entre 1.500 y 30.000 euros según la modalidad y los habitantes del municipio.",
+  "plazo": "Del 11 de diciembre de 2026 al 20 de enero de 2027.",
+  "finSolicitud": "2027-01-20",
+  "requisitos": [
+   "Formar parte del Sistema de Lectura Pública de Catalunya.",
+   "Realizar la solicitud exclusivamente por vía electrónica a través de la extranet EACAT.",
+   "Disponer de firma electrónica mediante tarjeta T-CAT del personal de administraciones públicas.",
+   "Ejecutar las actuaciones subvencionadas dentro del año 2027."
+  ],
+  "tags": [
+   "bibliotecas",
+   "accessibilitat",
+   "cultura",
+   "catalunya",
+   "subvencio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:40:41.401Z"
+ },
+ "iaIntentos": 0
+}

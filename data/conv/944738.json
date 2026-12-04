@@ -1,0 +1,75 @@
+{
+ "id": "944738",
+ "slug": "convocatoria-para-la-concesion-del-v-premi-verdaguer-de-recerca-944738",
+ "titulo": "CONVOCATORIA PARA LA CONCESIÓN DEL V PREMI VERDAGUER DE RECERCA",
+ "organo": "AYUNTAMIENTO DE FOLGUEROLES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2026-11-23",
+ "finSolicitud": "2026-12-07",
+ "textoInicio": "Dia siguiente a la publicación de la convocatória",
+ "textoFin": "07/12/2026",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 12000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.verdaguer.cat/noticies/publicades-les-bases-del-v-premi-verdaguer-de-recerca/576?source=home",
+ "urlSede": "info@verdaguer.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944738",
+ "documentos": [
+  {
+   "id": "1563048",
+   "nombre": "ANUNCI_ CONVOCATORIA_Cinquè_Premi_Verdaguer_SIGNAT.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563048"
+  },
+  {
+   "id": "1563047",
+   "nombre": "ANUNCIO CONVOCATORIA 2026_cast_FIRMADO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563047"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:48:35.551Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia el V Premi Verdaguer de Recerca para apoyar trabajos de investigación. Va dirigida a personas físicas que realicen actividades de investigación, dotada con un total de 12.000 euros abonados en tres pagos.",
+  "paraQuien": "Personas físicas que realicen actividades de investigación, incluyendo tesis doctorales o investigación postdoctoral.",
+  "cuantia": "12.000 euros, abonados en tres pagos de 4.000 euros.",
+  "plazo": "Del 23 de noviembre de 2026 al 7 de diciembre de 2026.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Ser persona física que realice la actividad de investigación que fundamenta el otorgamiento.",
+   "No estar afectado por las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Presentar la solicitud junto con la documentación exigida en la Casa Museu Fundació Jacint Verdaguer."
+  ],
+  "tags": [
+   "premio",
+   "investigacion",
+   "recerca",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:33:56.756Z"
+ },
+ "iaIntentos": 0
+}

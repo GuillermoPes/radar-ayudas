@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:19.139Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Riba-roja de Túria financia prestaciones económicas de urgencia para paliar situaciones de necesidad social. Va dirigida a personas físicas empadronadas que cumplan requisitos socioeconómicos y de renta. El presupuesto total asignado es de 210.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "210.000 euros en total",
+  "plazo": "Del 1 de enero de 2027 al 31 de octubre de 2027",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar empadronadas y residir en el municipio con al menos 6 meses de antelación a la solicitud.",
+   "Ser mayor de edad o menor emancipado.",
+   "Acreditar la situación de necesidad y no superar la renta per cápita establecida.",
+   "Aceptar y cumplir el Plan Personalizado de Intervención Social."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "urgencia",
+   "social",
+   "ribaroja",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:28:39.010Z"
+ },
  "iaIntentos": 0
 }

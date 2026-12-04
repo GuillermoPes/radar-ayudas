@@ -1,0 +1,79 @@
+{
+ "id": "945056",
+ "slug": "resolucion-del-director-de-la-agencia-valenciana-de-fomento-y-garantia-agraria-945056",
+ "titulo": "RESOLUCIÓN  del director de la Agencia Valenciana de Fomento y Garantía Agraria, por la que se convocan ayudas a la destilación de subproductos de vinificación campaña 2026/2027",
+ "organo": "AGENCIA VALENCIANA DE FOMENTO Y GARANTÍA AGRARIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2026-12-10",
+ "finSolicitud": "2027-07-20",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 1200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17475",
+ "urlSede": "http://www.gva.es/va/inicio/procedimientos?id_proc=18372&version=amp",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945056",
+ "documentos": [
+  {
+   "id": "1563883",
+   "nombre": "004_RESOLUCIN del director de la AVFGA_20261119_130436_26-010939_trad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563883"
+  },
+  {
+   "id": "1563882",
+   "nombre": "004_RESOLUCIÓN del director de la AVFGA_20261119_130436_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563882"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:16.545Z",
+ "ia": {
+  "resumen": "Esta ayuda financia la destilación de subproductos de vinificación en la Comunidad Valenciana para la campaña 2026/2027. Está dirigida a destiladoras autorizadas y ofrece una cuantía basada en el volumen y tipo de alcohol bruto obtenido. El presupuesto global máximo estimado es de 1.200.000 euros.",
+  "paraQuien": "Destiladoras autorizadas por la Dirección General de Política Agraria Comúna en la Comunidad Valenciana.",
+  "cuantia": "1,100 euros por hectolitro y grado alcohólico para alcohol bruto de orujos, y 0,500 euros para el de vi y solatges.",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria hasta el 20 de julio de 2027.",
+  "finSolicitud": "2027-07-20",
+  "requisitos": [
+   "Estar autorizado por la Dirección General de Política Agraria Común y cumplir los requisitos del artículo 49 del RD 905/2022.",
+   "Obtener alcohol con un grado alcohólico mínimo del 92% destinado a fines industriales o energéticos.",
+   "Estar inscrito en el registro territorial del Reglamento de impuestos especiales y disponer del código CAU.",
+   "Finalizar las operaciones de destilación como máximo el 15 de julio de la campaña vitícola."
+  ],
+  "tags": [
+   "destilación",
+   "vino",
+   "agricultura",
+   "subproductos",
+   "valencia",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:24:40.308Z"
+ },
+ "iaIntentos": 0
+}

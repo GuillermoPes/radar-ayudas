@@ -1,0 +1,70 @@
+{
+ "id": "945805",
+ "slug": "concesion-de-ayudas-economicas-para-campana-comercial-navidad-2026-aprobado-por-945805",
+ "titulo": "Concesión de ayudas económicas para Campaña Comercial Navidad 2026, aprobado por Resolución de Alcaldía nº 2026-4381, de 30/11/2026",
+ "organo": "AYUNTAMIENTO DE NULES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  }
+ ],
+ "regiones": [
+  "ES522 - Castellón / Castelló"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 8500,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.nules.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945805",
+ "documentos": [
+  {
+   "id": "1566064",
+   "nombre": "BASES_REGULADORAS_CAMPAÑA_COMERCIAL_NAVIDAD_2026_FINAL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1566064"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:06.544Z",
+ "ia": {
+  "resumen": "Esta campaña comercial del Ayuntamiento de Nules financia con un presupuesto total de 8.500 euros un sorteo de 85 vales de 100 euros para fomentar las compras en los comercios locales del municipio. Está dirigida a la ciudadanía que realice compras en los establecimientos participantes y beneficia indirectamente al comercio local.",
+  "paraQuien": "Consumidores y clientes que realicen compras en comercios locales de Nules.",
+  "cuantia": "85 vales de 100 euros cada uno (presupuesto total de 8.500 euros).",
+  "plazo": "Del 4 de diciembre de 2026 al 6 de enero de 2027.",
+  "finSolicitud": "2027-01-06",
+  "requisitos": [
+   "Realizar compras por un valor mínimo de 50 euros en comercios locales de Nules.",
+   "Ser mayor de edad.",
+   "No tener deudas en período ejecutivo de pago con el Ayuntamiento de Nules."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "nules",
+   "sorteo",
+   "ayudas locales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:59:35.878Z"
+ },
+ "iaIntentos": 0
+}

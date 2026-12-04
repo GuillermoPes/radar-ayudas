@@ -111,6 +111,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:14.156Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de ahorro y eficiencia energética en edificios existentes del sector terciario en Galicia, incluyendo mejoras en envolvente térmica, instalaciones térmicas, iluminación y sistemas de automatización. Está dirigida a autónomos, pymes y otras entidades propietarias o explotadoras de edificios con uso terciario. Las ayudas cubren desde un 20% hasta el 90% del coste subvencionable según el régimen de aplicación.",
+  "paraQuien": "Autónomos, pymes y entidades propietarias o explotadoras de edificios del sector terciario en Galicia.",
+  "cuantia": "Hasta el 90% del coste subvencionable en régimen de minimis (máximo 300.000 euros por expediente) o porcentajes específicos bajo el Reglamento de Exención por Categorías (hasta 1.000.000 euros).",
+  "plazo": "Desde el 22 de diciembre de 2026 hasta el 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Los edificios o partes de edificios deben ubicarse en Galicia, estar finalizados antes del año 2026 y tener una superficie útil total superior a 500 m2.",
+   "El investimento mínimo elixible debe ser de 50.000 euros por actuación, sin incluir el IVA.",
+   "Los trabajos no podrán iniciarse con anterioridad a la fecha de presentación de la solicitud.",
+   "Las actuaciones deben acreditar una reducción del consumo de energía final mínimo de un 20% respecto a la situación de partida."
+  ],
+  "tags": [
+   "eficiencia",
+   "energetica",
+   "galicia",
+   "terciario",
+   "subvencion",
+   "inega"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:28:12.906Z"
+ },
  "iaIntentos": 0
 }

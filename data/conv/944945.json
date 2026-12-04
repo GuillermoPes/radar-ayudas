@@ -1,0 +1,75 @@
+{
+ "id": "944945",
+ "slug": "iii-edicion-de-la-convocatoria-de-ayudas-de-la-catedra-de-materiales-avanzados-944945",
+ "titulo": "III edición de la convocatoria de ayudas de la Cátedra de Materiales Avanzados para la Industria de Semiconductores y Circuitos Integrados (PERTE Chip) para cursar el Máster de Formación Permanente Multinacional en Microelectrónica",
+ "organo": "UNIVERSITAT DE VALÈNCIA (ESTUDI GENERAL)",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2026-12-03",
+ "finSolicitud": "2026-12-16",
+ "textoInicio": "a partir del día siguiente a la publicación del extracto de la Resolución en el DOGV",
+ "textoFin": "hasta 10 días después de la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.6",
+   "nombre": "Actividades auxiliares a la educación"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 90000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://ir.uv.es/QW4tMR0",
+ "urlSede": "https://www.uv.es/seu-electronica/ca/electronica-uv.html",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944945",
+ "documentos": [
+  {
+   "id": "1568315",
+   "nombre": "resolucio_i_bases-val.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568315"
+  },
+  {
+   "id": "1568314",
+   "nombre": "resolucion_y_bases-cas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568314"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:47.549Z",
+ "ia": {
+  "resumen": "Ayuda económica destinada a financiar las despeses de matrícula para cursar el Máster de Formación Permanente Multinacional en Microelectrónica. Va dirigida a personas físicas que cumplan los requisitos académicos establecidos. La dotación única es de 7.500 euros por beneficiario.",
+  "paraQuien": "Personas físicas que cursen el máster.",
+  "cuantia": "7.500 euros por persona beneficiaria, financiando el 100% de la matrícula.",
+  "plazo": "Hasta 10 días después de la publicación en el DOGV.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Haberse matriculado en el máster en el curso académico 2026-2027.",
+   "Haber realizado el primer pago de la matrícula como persona física.",
+   "No ser beneficiario de otra ayuda pública o privada para la misma finalidad."
+  ],
+  "tags": [
+   "beca",
+   "master",
+   "microelectronica",
+   "universitat de valencia",
+   "perte chip"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:27:18.364Z"
+ },
+ "iaIntentos": 0
+}

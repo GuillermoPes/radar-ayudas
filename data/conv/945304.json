@@ -1,0 +1,72 @@
+{
+ "id": "945304",
+ "slug": "convocatoria-incremento-ayudas-de-emergencia-social-del-municipio-de-brena-baja-945304",
+ "titulo": "CONVOCATORIA INCREMENTO AYUDAS DE EMERGENCIA SOCIAL DEL MUNICIPIO DE BREÑA BAJA",
+ "organo": "AYUNTAMIENTO DE BREÑA BAJA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-10",
+ "textoInicio": "Al día siguiente de la publicación del extracto ocnvocatoria",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES707 - La Palma"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bopsantacruzdetenerife.es/bopsc2/index.php",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945304",
+ "documentos": [
+  {
+   "id": "1564591",
+   "nombre": "20261126_Resolución_Decreto_DECRETO 2026-1619 [RESOLUCIÓN INCREMENTO Y AMPLIACIÓN PLAZO APROBACIÓN CONVOCATORIA].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564591"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:26.572Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Breña Baja financia ayudas de emergencia social destinadas a personas y unidades familiares en situación de vulnerabilidad o exclusión social. La cuantía total de la partida es de 3.000 euros para cubrir necesidades básicas, de vivienda, suministros u otros gastos extraordinarios. Se dirige a personas físicas que cumplan los requisitos de empadronamiento e ingresos establecidos.",
+  "paraQuien": "Personas físicas y unidades familiares que carezcan de medios y concurran factores de riesgo.",
+  "cuantia": "3.000 euros de presupuesto total para la convocatoria, con límites específicos según el tipo de ayuda y miembros de la unidad de convivencia.",
+  "plazo": "Hasta finalización de crédito y/o como fecha máxima el 10 de diciembre de 2026.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Tener 18 años, estar emancipado o haber iniciado el trámite legal de emancipación.",
+   "Estar empadronados y con residencia efectiva en el municipio de Breña Baja con al menos seis meses de antigüedad.",
+   "No contar con recursos económicos suficientes según los baremos referenciados al IPREM.",
+   "Aceptar los acuerdos que figuren en el plan de intervención social."
+  ],
+  "tags": [
+   "emergencia social",
+   "ayuntamiento",
+   "vulnerabilidad",
+   "breña baja",
+   "subvención",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:19:21.039Z"
+ },
+ "iaIntentos": 0
+}

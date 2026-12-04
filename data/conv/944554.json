@@ -1,0 +1,83 @@
+{
+ "id": "944554",
+ "slug": "visita-a-la-feria-del-mueble-de-milan-944554",
+ "titulo": "Visita a la feria del mueble de Milán",
+ "organo": "INSTITUTO DE PROMOCIÓN EXTERIOR DE CASTILLA-LA MANCHA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2027-02-02",
+ "textoInicio": "Desde el día siguiente de su publicación en el DOCM",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "46",
+   "nombre": "Comercio al por mayor"
+  },
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 7280,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2022/08/05/pdf/2022_7238.pdf&tipo=rutaDocm",
+ "urlSede": "https://www.jccm.es/tramites",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944554",
+ "documentos": [
+  {
+   "id": "1565246",
+   "nombre": "ANEXO 1 Y 2_113454.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565246"
+  },
+  {
+   "id": "1565245",
+   "nombre": "CONVOCATORIA VISITA A LA FERIA INTERNACIONAL DEL MUEBLE DE MILÁN 2027_113410.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565245"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:20.547Z",
+ "ia": {
+  "resumen": "Esta ayuda financia la participación agrupada en la visita a la Feria Internacional del Mueble de Milán. Está dirigida a pymes, grandes empresas y autónomos de Castilla-La Mancha. El presupuesto total de la convocatoria es de 7280 euros.",
+  "paraQuien": "Pymes, autónomos y grandes empresas de Castilla-La Mancha.",
+  "cuantia": "7280 euros",
+  "plazo": "Desde el 2026-12-01 hasta el 2027-02-02",
+  "finSolicitud": "2027-02-02",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en ninguna de las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Cumplir con la normativa de prevención de riesgos laborales."
+  ],
+  "tags": [
+   "internacionalizacion",
+   "mueble",
+   "milan",
+   "castilla la mancha",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:39:54.941Z"
+ },
+ "iaIntentos": 0
+}

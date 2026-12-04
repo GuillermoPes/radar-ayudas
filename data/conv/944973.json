@@ -1,0 +1,82 @@
+{
+ "id": "944973",
+ "slug": "bases-prestacion-vinculada-alojamiento-personas-mayores-2027-944973",
+ "titulo": "BASES PRESTACIÓN VINCULADA ALOJAMIENTO PERSONAS MAYORES 2027",
+ "organo": "AYUNTAMIENTO DE LEIOA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": "estará abierto durante todo  el año 2027, una vez publicado el extracto en el BOB",
+ "textoFin": "estará abierto durante todo  el año 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.9",
+   "nombre": "Otras actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 90000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udaletxean.leioa.eus",
+ "urlSede": "https://udaletxean.leioa.eus/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944973",
+ "documentos": [
+  {
+   "id": "1563676",
+   "nombre": "Resolución.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563676"
+  },
+  {
+   "id": "1563678",
+   "nombre": "Resolución.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563678"
+  },
+  {
+   "id": "1563677",
+   "nombre": "Resolución.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563677"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:39.550Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Leioa convoca prestaciones económicas destinadas a facilitar el acceso excepcional a un servicio privado de alojamiento para personas mayores (apartamentos tutelados o viviendas comunitarias) ante la falta de cobertura pública temporal. La cuantía se calcula según la capacidad económica de la persona beneficiaria e incluye 100 euros mensuales de libre disposición.",
+  "paraQuien": "Personas mayores de 65 años en situación de dependencia (Grado I) en el municipio de Leioa.",
+  "cuantia": "Calculada mediante fórmula basada en el precio de la plaza, ingresos anuales y bienes, incluyendo 100 euros al mes de libre disposición.",
+  "plazo": "Abierto durante todo el año 2027 tras la publicación en el BOB.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado y con residencia legal en Leioa con una antelación de 12 meses.",
+   "Tener reconocida la condición de persona en situación de dependencia con puntuación entre 25 y 49 puntos.",
+   "Estar en lista de espera para la adjudicación de plaza en el Servicio de Alojamiento municipal.",
+   "No disponer de un patrimonio mobiliario líquido o liquidable superior a 3.000 euros."
+  ],
+  "tags": [
+   "mayores",
+   "alojamiento",
+   "leioa",
+   "dependencia",
+   "ayudas sociales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:27:04.343Z"
+ },
+ "iaIntentos": 0
+}

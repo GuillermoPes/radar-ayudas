@@ -1,0 +1,69 @@
+{
+ "id": "944426",
+ "slug": "campana-comercial-de-navidad-encuentra-el-elfo-944426",
+ "titulo": "CAMPAÑA COMERCIAL DE NAVIDAD “ENCUENTRA EL ELFO”",
+ "organo": "AYUNTAMIENTO DE SAUZAL, EL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-24",
+ "inicioSolicitud": "2026-12-02",
+ "finSolicitud": "2026-12-20",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES709 - Tenerife"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 940,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.elsauzal.es/wpcontent/uploads/2024/04/Anuncio-B.O.P.-47-2024-17-04- 2024-de-Aprobacion-Definitiva-de-la-Ordenanza-General-deSubvenciones.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944426",
+ "documentos": [
+  {
+   "id": "1562262",
+   "nombre": "20261124_Resolución_DECRETO 2026-2064 [20261123_[5 RESOLUCIÓN DECRETO APROBAR LA CONVOCATORIA CAMPAÑA COMERCIAL  DE NAVIDAD ENCUENTRA UN ELFO].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562262"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:48.557Z",
+ "ia": {
+  "resumen": "Campaña comercial de Navidad organizada por el Ayuntamiento de El Sauzal para dinamizar el comercio local mediante la búsqueda de elfos escondidos en establecimientos. Está dirigida a la ciudadanía que realice compras mínimas y reparte premios por valor total de 940 euros.",
+  "paraQuien": "Ciudadanía que realice compras o consumiciones en los establecimientos participantes.",
+  "cuantia": "940 euros en premios totales (tablets, patas de jamón, cestas de productos locales y dulces de Navidad).",
+  "plazo": "Del 2 de diciembre al 20 de diciembre de 2026.",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "Realizar una compra o consumición por un importe igual o superior a 10 euros en un establecimiento participante.",
+   "Localizar uno de los elfos instalados en los establecimientos o zonas comerciales durante el periodo de la campaña."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "el sauzal",
+   "premios",
+   "consumo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:44:05.904Z"
+ },
+ "iaIntentos": 0
+}

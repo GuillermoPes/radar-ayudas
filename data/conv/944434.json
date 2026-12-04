@@ -1,0 +1,86 @@
+{
+ "id": "944434",
+ "slug": "resolucion-del-rector-de-la-universidad-de-burgos-por-la-que-se-publica-anexo-a-944434",
+ "titulo": "Resolución del Rector de la Universidad de Burgos, por la que se publica anexo a la convocatoria general abierta de la convocatoria de BIP 4 Leveraging AI Tools for Business circular economy Solutions",
+ "organo": "UNIVERSIDAD DE BURGOS",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-24",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-21",
+ "textoInicio": "Desde el día siguiente a la publicación de este extracto en el Boletín Oficial de Castilla y León",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 6500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "BOCYL-D-15012020-3.html y otros formatos",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944434",
+ "documentos": [
+  {
+   "id": "1562308",
+   "nombre": "Firmado CONVOCATORIA AYUDAS BIP Nº 4.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562308"
+  },
+  {
+   "id": "1562314",
+   "nombre": "Anexo III. Declaración jurada país de residencia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562314"
+  },
+  {
+   "id": "1562311",
+   "nombre": "Anexo II-Declaración Responsable.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562311"
+  },
+  {
+   "id": "1562309",
+   "nombre": "Anexo I Formulario de solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562309"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:46.550Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas Erasmus+ para la participación en el Programa Intensivo Combinado (BIP) sobre herramientas de IA para la economía circular. Está dirigida a estudiantes de la Universidad de Burgos que cumplan los requisitos académicos específicos. El importe máximo de las ayudas de este anexo es de 6.500 euros.",
+  "paraQuien": "Estudiantes regulares matriculados en titulaciones específicas de la Universidad de Burgos.",
+  "cuantia": "Importe máximo de las ayudas de este anexo de 6.500 €.",
+  "plazo": "Hasta el 21 de diciembre de 2026.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Burgos en el curso 2026/2027 en titulaciones de grado, máster o doctorado especificadas en la convocatoria.",
+   "Haber sido aceptado para el BIP por la institución organizadora a través de la plataforma RUN-EU.",
+   "Acreditar nivel de inglés B2 o superior.",
+   "Presentar la solicitud y la documentación obligatoria dentro de plazo."
+  ],
+  "tags": [
+   "becas",
+   "erasmus",
+   "universidad",
+   "burgos",
+   "formacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:43:37.572Z"
+ },
+ "iaIntentos": 0
+}

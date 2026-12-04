@@ -1,0 +1,72 @@
+{
+ "id": "945604",
+ "slug": "i-edicion-del-concurso-de-escaparates-navidenos-de-comercios-de-huelva-2026-945604",
+ "titulo": "I Edición del \"Concurso de Escaparates Navideños de Comercios de Huelva\" 2026",
+ "organo": "AYUNTAMIENTO DE HUELVA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2026-12-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47.1",
+   "nombre": "Comercio al por menor no especializado"
+  }
+ ],
+ "regiones": [
+  "ES615 - Huelva"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 4323,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.huelva.es/portal/paginas/presupuestos-municipales-2026",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945604",
+ "documentos": [
+  {
+   "id": "1565510",
+   "nombre": "20260921_Acuerdo_Certif.pdf.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565510"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:33.557Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para el I Concurso de Escaparates Navideños de Comercios de Huelva. Está dirigida a pequeñas y medianas empresas con actividad comercial en la ciudad. Las cuantías van desde los 618 euros hasta los 1.852 euros para los escaparates ganadores.",
+  "paraQuien": "Establecimientos comerciales, personas físicas o jurídicas con domicilio y actividad en Huelva que cumplan los requisitos de pyme y epígrafes del IAE.",
+  "cuantia": "Primer premio de 1.852 euros, segundo premio de 1.235 euros y dos terceros premios de 618 euros cada uno.",
+  "plazo": "Del 1 de diciembre de 2026 al 15 de diciembre de 2026",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Tener establecimiento comercial con domicilio en el municipio de Huelva.",
+   "Tener la consideración de microempresa, pequeña o mediana empresa.",
+   "Realizar alguna de las actividades económicas de la lista de epígrafes del IAE incluidos en las bases.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y la Hacienda Municipal."
+  ],
+  "tags": [
+   "huelva",
+   "comercio",
+   "navidad",
+   "escaparates",
+   "premios",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:06:05.023Z"
+ },
+ "iaIntentos": 0
+}

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:46.146Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso financia premios en metálico para obras que combinen fotografía original y creación literaria inspiradas en La Nucía. Está dirigido a personas mayores de 18 años inscritas en el taller formativo vinculado. La dotación total asciende a 450 euros condicionados a aprobación presupuestaria.",
+  "paraQuien": "Personas mayores de 18 años inscritas en el taller formativo vinculado que no desarrollan actividad económica.",
+  "cuantia": "Dotación total de 450 euros (Primer premio: 200 euros, Segundo premio: 150 euros, Tercer premio: 100 euros).",
+  "plazo": "Hasta el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Estar inscrito y haber realizado los dos bloques del taller vinculado",
+   "Presentar una fotografía original en formato JPG o PNG y orientación horizontal",
+   "Aportar un texto creativo inédito de máximo 300 palabras o 25 versos",
+   "Incluir una nota de proceso sobre el uso de inteligencia artificial"
+  ],
+  "tags": [
+   "fotografia",
+   "escritura",
+   "cultura",
+   "concurso",
+   "la nucia",
+   "inteligencia artificial"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:33:02.971Z"
+ },
  "iaIntentos": 0
 }

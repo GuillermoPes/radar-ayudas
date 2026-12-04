@@ -1,0 +1,77 @@
+{
+ "id": "944642",
+ "slug": "convocatoria-del-concurso-de-decoracion-de-balcones-y-o-exteriores-2026-944642",
+ "titulo": "Convocatoria del concurso de decoración de balcones y/o exteriores 2026",
+ "organo": "AYUNTAMIENTO DE VILOBÍ D'ONYAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-14",
+ "textoInicio": "Día siguiente de publicación del extracto de la convocatoria en el Boletín Oficial de la provincia",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 350,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://seu-e.cat/documents/2782002/14997951/BASES_CONCESION_PREMIOS.pdf/bc2947ee-7c64-4a27-8b3f-6dc6bdf0e840",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944642",
+ "documentos": [
+  {
+   "id": "1562853",
+   "nombre": "CONCURS_BALCONS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562853"
+  },
+  {
+   "id": "1562852",
+   "nombre": "CONCURSO_BALCONES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562852"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:03.559Z",
+ "ia": {
+  "resumen": "Este concurso premia el trabajo creativo en la decoración navideña de balones y exteriores en el municipio de Vilobí d'Onyar. Está dirigido a residentes del municipio y reparte tres premios económicos de 200, 100 y 50 euros.",
+  "paraQuien": "Personas físicas del municipio de Vilobí d'Onyar.",
+  "cuantia": "200 euros para el primer premio, 100 euros para el segundo y 50 euros para el tercero.",
+  "plazo": "Hasta el 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Ser persona física del municipio de Vilobí d'Onyar",
+   "Presentar un máximo de 3 fotografías en color formato JPEG, JPG o PNG con resolución mínima de 300ppp",
+   "Incluir los datos de identificación en un hoja aparte sin marcas de agua en la fotografía",
+   "Cumplir los requisitos de la Ley 38/2003 general de subvenciones"
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "decoracion",
+   "premios",
+   "vilobi d'onyar",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:37:16.572Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,80 @@
+{
+ "id": "945253",
+ "slug": "programa-ayudas-autonomos-apoyo-incapacidad-temporal-945253",
+ "titulo": "PROGRAMA AYUDAS AUTONOMOS APOYO INCAPACIDAD TEMPORAL",
+ "organo": "CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-02-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [],
+ "presupuesto": 2000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/09/28/BOCM-20260928-26.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945253",
+ "documentos": [
+  {
+   "id": "1564445",
+   "nombre": "Texto Convocatoria BDNS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564445"
+  },
+  {
+   "id": "1564447",
+   "nombre": "Otros documentos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564447"
+  },
+  {
+   "id": "1564446",
+   "nombre": "Otros documentos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564446"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:38.542Z",
+ "ia": {
+  "resumen": "Esta ayuda de la Comunidad de Madrid financia la contratación de personas desempleadas para sustituir a autónomos en situaciones de baja por maternidad, paternidad, riesgo o incapacidad temporal superior a 120 días, o bien cubre las cuotas en situaciones de incapacidad temporal del autónomo. Cuenta con un presupuesto total de 4.000.000 euros divididos en dos líneas de 2 millones cada una. Va dirigida a autónomos y personas físicas que desarrollan actividad económica en Madrid.",
+  "paraQuien": "Autónomos y personas físicas que desarrollan actividad económica en la Comunidad de Madrid.",
+  "cuantia": "4.000.000 euros en total, distribuidos en 2.000.000 euros para la primera línea y 2.000.000 euros para la segunda línea.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Estar dado de alta como trabajador autónomo o en mutualidad alternativa y desarrollar la actividad en la Comunidad de Madrid.",
+   "Encontrarse en situaciones de nacimiento, adopción, riesgo durante el embarazo o lactancia, o incapacidad temporal según la línea solicitada.",
+   "Haber contratado a una persona desempleada inscrita en oficinas de empleo de la Comunidad de Madrid (para la línea de sustitución).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "autónomos",
+   "madrid",
+   "incapacidad temporal",
+   "conciliación",
+   "empleo",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:20:48.014Z"
+ },
+ "iaIntentos": 0
+}

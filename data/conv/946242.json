@@ -1,0 +1,70 @@
+{
+ "id": "946242",
+ "slug": "bases-reguladoras-y-convocatoria-para-concesion-de-subvenciones-a-asociaciones-946242",
+ "titulo": "BASES REGULADORAS Y CONVOCATORIA PARA CONCESIÓN DE SUBVENCIONES A ASOCIACIONES DE MADRES Y PADRES DE ALUMNOS Y ALUMNAS DE LOS CENTROS DE EDUCACIÓN INFANTIL, PRIMARIA, SECUNDARIA, BACHILLERATO Y CILOS FORMATIVOS DEL TÉRMINO MUNICIPAL DE MAZARRÓN 2026.",
+ "organo": "AYUNTAMIENTO DE MAZARRÓN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2026-12-07",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 7500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.mazarron.es/sta/docs/GetDocumentServlet?CUD=16340722121647227661&HASH_CUD=8c6bfdb90fcf0bd21ca4b6d12bd6ee0a98bf3b78&APP_CODE=STA",
+ "urlSede": "https://sede.mazarron.es/sta/CarpetaPublic/?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946242",
+ "documentos": [
+  {
+   "id": "1568111",
+   "nombre": "Resolucion_concejal_delegado (13) (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568111"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:57.556Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades educativas escolares y extraescolares organizadas por asociaciones de madres y padres del municipio de Mazarrón durante el año 2026. El presupuesto total es de 7.500 euros y se reparte de forma igualitaria entre las AMPAS admitidas.",
+  "paraQuien": "Asociaciones de madres y padres de alumnos (AMPAS) de centros educativos de Mazarrón.",
+  "cuantia": "7.500 euros en total, con un reparto igualitario entre las AMPAS admitidas.",
+  "plazo": "5 días hábiles desde el día siguiente a la publicación del extracto en el BORM.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro General de Asociaciones de la Región de Murcia.",
+   "Desarrollar su labor dentro del ámbito de los centros educativos del término municipal de Mazarrón.",
+   "Presentar el proyecto de actividades y la memoria económica.",
+   "Aportar declaración responsable de compromiso de recabar certificado negativo de delincuentes sexuales para personas en contacto con menores."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "mazarron",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:45:14.549Z"
+ },
+ "iaIntentos": 0
+}

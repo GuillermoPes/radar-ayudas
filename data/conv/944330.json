@@ -1,0 +1,80 @@
+{
+ "id": "944330",
+ "slug": "i-concurso-de-escultura-artesanal-y-contemporanea-fusion-rural-944330",
+ "titulo": "I CONCURSO DE ESCULTURA ARTESANAL Y CONTEMPORÁNEA \"FUSIÓN RURAL\"",
+ "organo": "AYUNTAMIENTO DE VISO, EL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-24",
+ "inicioSolicitud": "2026-11-25",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 2500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "OTROS INSTRUMENTOS DE AYUDA"
+ ],
+ "urlBases": "https://elviso.sedelectronica.es/preview-document/1d0d14b2-586a-4dfa-b278-96e3bfe6ea91/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944330",
+ "documentos": [
+  {
+   "id": "1562045",
+   "nombre": "ANEXO I. SOLICITUD DE PARTICIPACIÓN.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562045"
+  },
+  {
+   "id": "1562046",
+   "nombre": "ANEXO II. DECLARACIÓN RESPONSABLE DE ORIGINALIDAD Y DERECHOS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562046"
+  },
+  {
+   "id": "1562043",
+   "nombre": "20261118_Otros_DECRETO 2026-0625 [bases correctas].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562043"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:50:02.544Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de El Viso convoca el I Concurso de Escultura Artesanal y Contemporánea \"Fusión Rural\". Está dirigido a pymes y personas físicas que desarrollan actividad económica en el sector artístico. Cuenta con un presupuesto total de 2.500 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica.",
+  "cuantia": "2.500 euros de presupuesto total",
+  "plazo": "Del 2026-11-25 al 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Desarrollar actividad económica",
+   "Pertenecer al sector de actividades artísticas, deportivas y de entretenimiento",
+   "Presentar la solicitud de participación y la documentación requerida"
+  ],
+  "tags": [
+   "escultura",
+   "arte",
+   "ayuntamiento",
+   "concurso",
+   "artesanía"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:44:57.859Z"
+ },
+ "iaIntentos": 0
+}

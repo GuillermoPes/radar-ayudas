@@ -1,0 +1,70 @@
+{
+ "id": "945555",
+ "slug": "convocatoria-de-subvencion-para-la-realizacion-de-acciones-educativas-en-los-945555",
+ "titulo": "Convocatoria de subvención para la realización de acciones educativas en los espacios verdes de los centros educativos de Vitoria-Gasteiz. Curso escolar 2026-2027",
+ "organo": "AYUNTAMIENTO DE VITORIA-GASTEIZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-06-18",
+ "textoInicio": "A partir del día siguiente de la publicación en BOTHA",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES211 - Araba/Álava"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.araba.eus/botha/Boletines/2023/088/2023_088_02293_C.pdf",
+ "urlSede": "https://sedeelectronica.vitoria-gasteiz.org",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945555",
+ "documentos": [
+  {
+   "id": "1565406",
+   "nombre": "52-26 Acuerdo aprobacion bases y convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565406"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:39.544Z",
+ "ia": {
+  "resumen": "Esta subvención financia la realización de acciones educativas en los espacios verdes de los centros educativos de Vitoria-Gasteiz para el curso escolar 2026-2027. Está dirigida a entidades que no desarrollan actividad económica. Cuenta con un presupuesto total de 20.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "20.000,00 euros",
+  "plazo": "A partir del día siguiente de la publicación en BOTHA hasta el 18 de junio de 2027.",
+  "finSolicitud": "2027-06-18",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Realizar acciones educativas en espacios verdes de centros educativos de Vitoria-Gasteiz.",
+   "Cumplir con la normativa general de subvenciones."
+  ],
+  "tags": [
+   "educación",
+   "vitoria-gasteiz",
+   "medio ambiente",
+   "subvención",
+   "sostenibilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:07:58.756Z"
+ },
+ "iaIntentos": 0
+}

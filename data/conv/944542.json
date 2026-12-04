@@ -1,0 +1,72 @@
+{
+ "id": "944542",
+ "slug": "concurso-hackathon-del-aula-jeanologia-mission-zero-944542",
+ "titulo": "Concurso Hackathon del Aula Jeanología Mission Zero",
+ "organo": "UNIVERSITAT POLITÈCNICA DE VALÈNCIA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-24",
+ "inicioSolicitud": "2026-12-15",
+ "finSolicitud": "2027-03-23",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 6000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.upv.es/contenidos/CAJEANOL",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944542",
+ "documentos": [
+  {
+   "id": "1562581",
+   "nombre": "c_1290_cas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562581"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:23.543Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia tres premios en metálico para premiar soluciones innovadoras y sostenibles ideadas por estudiantes de la Universitat Politècnica de València. Se dirige a equipos formados por estudiantes de la propia universidad. La cuantía total asciende a 6.000 euros dividida en tres premios de 3.000, 2.000 y 1.000 euros.",
+  "paraQuien": "Estudiantado de la Universitat Politècnica de València.",
+  "cuantia": "3 premios de 3.000€, 2.000€ y 1.000€ respectivamente.",
+  "plazo": "Del 15 de diciembre de 2026 al 23 de marzo de 2027.",
+  "finSolicitud": "2027-03-23",
+  "requisitos": [
+   "Estar matriculado en estudios de Grado o Máster Universitario de la Universitat Politècnica de València.",
+   "Formar un equipo de entre 3 y 5 miembros.",
+   "Presentar la ficha de inscripción y solicitud cumplimentada.",
+   "Participar en las fases obligatorias del concurso, incluyendo la Jornada UPV-Ideación."
+  ],
+  "tags": [
+   "upv",
+   "hackathon",
+   "innovacion",
+   "sostenibilidad",
+   "premios",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:40:29.778Z"
+ },
+ "iaIntentos": 0
+}

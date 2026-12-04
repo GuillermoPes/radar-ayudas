@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:41.153Z",
- "ia": null,
+ "ia": {
+  "resumen": "Aquest conveni regula el concurs d'aparadors de Nadal 2026 organitzat per la Cambra de Comerç de Sabadell i l'Ajuntament de Palau-solità i Plegamans. Finança amb 400 euros l'establiment del municipi que resulti guanyador com a millor aparador. L'objectiu és dinamitzar i promoure el comerç de proximitat.",
+  "paraQuien": "Establiments comercials de Palau-solità i Plegamans participants en el concurs d'aparadors.",
+  "cuantia": "400 euros",
+  "plazo": "Del 1 de gener de 2026 al 8 de gener de 2027",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Participar en el concurs L'APARador Nadal 2026",
+   "Ser un establiment comercial situat al municipi de Palau-solità i Plegamans",
+   "Resultar designat com a millor aparador del municipi per la valoració del jurat"
+  ],
+  "tags": [
+   "comerc",
+   "ajuntament",
+   "concurs",
+   "aparadors",
+   "nadal",
+   "palau-solita"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:32:25.231Z"
+ },
  "iaIntentos": 0
 }

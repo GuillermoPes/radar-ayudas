@@ -1,0 +1,77 @@
+{
+ "id": "944895",
+ "slug": "convocatoria-para-la-concesion-de-ayudas-complementarias-para-la-formacion-en-un-944895",
+ "titulo": "CONVOCATORIA PARA LA CONCESIÓN DE AYUDAS COMPLEMENTARIAS PARA LA FORMACIÓN EN UN IDIOMA EXTRANJERO DEL AYUNTAMIENTO DE TORDERA, AÑO 2026",
+ "organo": "AYUNTAMIENTO DE TORDERA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-10",
+ "textoInicio": "Día después de la publicación de esta convocatoria en el BOPB",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 5000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://seu-e.cat/documents/1437609/10843174/Bases+modificadas+ayudas+idioma+extranjero+2024-8679_cast.pdf/cc94e053-8890-4816-9355-67c5435b8ed8",
+ "urlSede": "https://www.seu-e.cat/ca/web/tordera/ ",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944895",
+ "documentos": [
+  {
+   "id": "1563471",
+   "nombre": "Convocatòria _cat.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563471"
+  },
+  {
+   "id": "1563469",
+   "nombre": "Convocatoria _cas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563469"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:48:02.546Z",
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Tordera para financiar la obtención de certificaciones de idiomas en niveles B2 y C1 o estancias formativas en el extranjero durante 2026. Está dirigido a personas físicas que no desarrollan actividad económica, con un presupuesto total de 5.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Máximo de 150 euros para exámen B2, 170 euros para exámen C1, y hasta un máximo de 200 euros o 75% del gasto para estancias en el extranjero.",
+  "plazo": "Desde el día siguiente a la publicación en el BOPB hasta el 10 de diciembre de 2026.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar empadronado en el municipio de Tordera.",
+   "No desarrollar actividad económica.",
+   "Cumplir con las condiciones y requisitos establecidos en las bases específicas reguladoras.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educación",
+   "idiomas",
+   "becas",
+   "tordera",
+   "jovenes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:28:20.498Z"
+ },
+ "iaIntentos": 0
+}

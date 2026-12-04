@@ -1,0 +1,76 @@
+{
+ "id": "945041",
+ "slug": "concesion-de-ayudas-municipales-destinadas-al-apoyo-a-la-natalidad-en-el-945041",
+ "titulo": "CONCESION DE AYUDAS MUNICIPALES DESTINADAS AL APOYO A LA NATALIDAD EN EL AYUNTAMIENTO DE CUNTIS PARA EL AÑO 2026",
+ "organo": "AYUNTAMIENTO DE CUNTIS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-14",
+ "textoInicio": "DIA SIGUIENTE PUBLICACION EN BOLETIN OFICIAL DE LA PROVINCIA DE PONTEVEDRA",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES114 - Pontevedra"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 4800,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://concellodecuntis.sedelectronica.gal",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945041",
+ "documentos": [
+  {
+   "id": "1563817",
+   "nombre": "BASES REGULADORAS E CONVOCATORIA PARA A CONCESIÓNS DE AXUDAS MUNICIPAIS DESTINADAS AO APOIO Á NATALIDADE NO CONCELLO DE CUNTIS PARA O ANO 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563817"
+  },
+  {
+   "id": "1563774",
+   "nombre": "BASES REGULADORAS Y CONVOCATORIA PARA LA CONCESIÓN DE AYUDAS MUNICIPALES DESTINADAS AL APOYO A LA NATALIDAD EN.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563774"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:20.543Z",
+ "ia": {
+  "resumen": "Esta ayuda municipal del Ayuntamiento de Cuntis financia parcialmente los costes derivados del nacimiento o adopción de hijos para familias empadronadas. La cuantía general es de hasta 300 euros por menor, pudiendo alcanzar los 500 euros en casos específicos como discapacidad, dependencia, familias numerosas o monoparentales.",
+  "paraQuien": "Madres y padres empadronados en Cuntis que tengan o adopten un hijo entre el 1 de diciembre de 2025 y el 30 de noviembre de 2026.",
+  "cuantia": "Hasta 300 euros por hijo, o hasta 500 euros en supuestos de discapacidad, dependencia, familias numerosas o monoparentales.",
+  "plazo": "Hasta el 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar empadronado en el municipio de Cuntis con al menos uno de los progenitores con una antelación mínima de 9 meses al parto o adopción.",
+   "Comprometerse a mantener el empadronamiento y residencia efectiva durante un periodo mínimo de dos años.",
+   "Que la renta de la unidad familiar del año 2025 no supere los 45.000 euros o los 13.500 euros de renta per cápita.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas",
+   "natalidad",
+   "cuntis",
+   "familias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:25:04.909Z"
+ },
+ "iaIntentos": 0
+}

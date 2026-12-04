@@ -1,0 +1,75 @@
+{
+ "id": "946402",
+ "slug": "ayudas-al-estudio-de-la-universitat-de-valencia-para-el-alumnado-ganador-de-la-946402",
+ "titulo": "Ayudas al estudio de la Universitat de València para el alumnado ganador de la Fase Local de la Olimpiada de Filosofía. Curso 2026-27",
+ "organo": "UNIVERSITAT DE VALÈNCIA (ESTUDI GENERAL)",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-20",
+ "textoInicio": "Inicia el día siguiente de la publicación del extracto en el DOGV",
+ "textoFin": "Finaliza el 20 de enero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.3",
+   "nombre": "Educación secundaria y educación postsecundaria no terciaria"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.uv.es/diuvdocs/Olimpiades/Olimp_Filosofia/Resolucion_FaseLocal_OlimpFilosofia_26-27_sp_def_firmado.pdf",
+ "urlSede": "https://www.uv.es/sede-electronica/es/sede-electronica-uv.html",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946402",
+ "documentos": [
+  {
+   "id": "1568521",
+   "nombre": "resolucio_i_bases-val.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568521"
+  },
+  {
+   "id": "1568520",
+   "nombre": "resolucion_y_bases-cas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568520"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:24.541Z",
+ "ia": {
+  "resumen": "Ayudas a la estudio dirigidas al alumnado ganador de la Fase Local de la Olimpiada de Filosofía de la Universitat de València para el curso 2026-2027. Financia 3 premios de 1.000 euros cada uno para los estudiantes seleccionados que se matriculen en un grado de la propia universidad. No está destinado a autónomos o empresas.",
+  "paraQuien": "Alumnado de 1r y 2n de bachillerato ganador de la Fase Local de la Olimpiada de Filosofía de la Universitat de València.",
+  "cuantia": "3.000 euros en total (3 ayudas de 1.000 euros cada una).",
+  "plazo": "Finaliza el 20 de enero de 2027.",
+  "finSolicitud": "2027-01-20",
+  "requisitos": [
+   "Estar cursando 1r o 2n de bachillerato en centros de enseñanza de la provincia de València y avalado por un docencia.",
+   "Obtener uno de los 3 mejores resultados en la prueba de selección de la Olimpiada de Filosofía.",
+   "Matricularse en el primer curso de una titulación de grado de la Universitat de València en los dos cursos lectivos siguientes."
+  ],
+  "tags": [
+   "universitat de valència",
+   "olimpiada de filosofía",
+   "ayudas al estudio",
+   "valencia",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:39:20.429Z"
+ },
+ "iaIntentos": 0
+}

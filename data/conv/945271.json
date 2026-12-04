@@ -1,0 +1,81 @@
+{
+ "id": "945271",
+ "slug": "programa-propio-anexo-i-ayuda-adicional-para-la-matricula-de-master-oficial-945271",
+ "titulo": "PROGRAMA PROPIO - ANEXO I: AYUDA ADICIONAL PARA LA MATRÍCULA DE MÁSTER OFICIAL",
+ "organo": "UNIVERSIDAD DE ALICANTE",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2027-05-03",
+ "finSolicitud": "2027-05-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 40000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boua.ua.es/Acuerdos/DescargarAnexoxId?idanexo=1446886&idacuerdo=70963&idioma=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945271",
+ "documentos": [
+  {
+   "id": "1564491",
+   "nombre": "2027SBV022_023_024_025_conv PROGRAMA PROPIO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564491"
+  },
+  {
+   "id": "1564493",
+   "nombre": "2027SBV022_conv PROGRAMA PROPIO ANEXO I.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564493"
+  },
+  {
+   "id": "1564492",
+   "nombre": "2027SBV022_023_024_025_conv PROGRAMA PROPIO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564492"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:34.561Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Alicante financia ayudas adicionales para la matrícula de máster oficial e iniciación a la investigación. Está dirigida a personas físicas que no desarrollan actividad económica. El presupuesto total de la convocatoria es de 40.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "40000 euros",
+  "plazo": "Del 03/05/2027 al 15/05/2027",
+  "finSolicitud": "2027-05-15",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Disponer del número identificativo ORCID",
+   "Estar al día de las obligaciones como beneficiario de convocatorias anteriores",
+   "Presentar la solicitud por vía telemática en la sede electrónica de la Universidad de Alicante"
+  ],
+  "tags": [
+   "universidad",
+   "alicante",
+   "master",
+   "investigacion",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:20:24.534Z"
+ },
+ "iaIntentos": 0
+}

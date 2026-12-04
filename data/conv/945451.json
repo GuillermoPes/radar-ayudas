@@ -1,0 +1,73 @@
+{
+ "id": "945451",
+ "slug": "concurso-oficial-de-romanceros-del-carnaval-de-cadiz-2027-945451",
+ "titulo": "CONCURSO OFICIAL DE ROMANCEROS DEL CARNAVAL DE CÁDIZ 2027",
+ "organo": "AYUNTAMIENTO DE CÁDIZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-30",
+ "textoInicio": "A partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP Cádiz",
+ "textoFin": "10 días hábiles, contados a partir del día siguiente al de la publicación del extracto en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES612 - Cádiz"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 3540,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://institucional.cadiz.es/sites/default/files/areamunicipal/documentos/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945451",
+ "documentos": [
+  {
+   "id": "1565186",
+   "nombre": "ACUERDO_Y_BASES_ROMANCEROS_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565186"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:57.558Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del Concurso Oficial de Romanceros del Carnaval de Cádiz 2027. Está dirigida a personas físicas y jurídicas que no desarrollan actividad económica y cuenta con un presupuesto total de 3.540 euros.",
+  "paraQuien": "Personas físicas mayores de edad y jurídicas que no desarrollan actividad económica.",
+  "cuantia": "3.540,00 euros en total, con premios que van desde los 1.170 euros para el primer premio hasta los 120 euros para el quinto, más 470 euros para el mejor cartelón.",
+  "plazo": "10 días hábiles, contados a partir del día siguiente al de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la mayoría de edad cumplida al inicio del concurso para las personas físicas.",
+   "El texto del romance debe ser inédito, de estreno y con una extensión de entre cuarenta y setenta cuartetas.",
+   "El romance puede estar integrado por un máximo de dos personas.",
+   "Los participantes deben concurrir con el tipo y traer el cartelón y la vara correspondiente."
+  ],
+  "tags": [
+   "carnaval",
+   "cadiz",
+   "romanceros",
+   "premios",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:11:32.754Z"
+ },
+ "iaIntentos": 0
+}

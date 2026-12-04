@@ -1,0 +1,77 @@
+{
+ "id": "946368",
+ "slug": "ayuda-del-ano-2026-para-mantener-el-sector-lacteo-bovino-de-las-illes-balears-y-946368",
+ "titulo": "Ayuda del año 2026 para mantener el sector lácteo bovino de las Illes Balears y apoyar los procesos de digitalización en sus explotaciones - MENORCA",
+ "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-26",
+ "textoInicio": "Desde el día siguiente a la publicación de la Resolución en el BOIB",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  }
+ ],
+ "regiones": [
+  "ES533 - Menorca"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 1640000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://boib.caib.es/pdf/2005043/mp15.pdf",
+ "urlSede": "http://www.caib.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946368",
+ "documentos": [
+  {
+   "id": "1568445",
+   "nombre": "AJ_56.26_-_MANTENIMENT_DEL_SECTOR_LÀCTIC_2026_v.5_def_REV_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568445"
+  },
+  {
+   "id": "1568444",
+   "nombre": "AJ_56.26_-_MANTENIMENT_DEL_SECTOR_LÀCTIC_2026_v.5_def_ES_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568444"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:31.553Z",
+ "ia": {
+  "resumen": "Ayuda destinada a compensar parcialmente los sobrecostos de producción de las explotaciones de bovino de leche de las Illes Balears durante 2025 y a apoyar los procesos de digitalización en su gestión. La convocatoria cuenta con un importe máximo total de 2.035.000,00 euros distribuido por líneas territoriales y de actividad. Va dirigida a titulares de explotaciones ramaderes de boví de llet.",
+  "paraQuien": "Titulares de explotaciones ramaderes de boví de llet o mixta en las Illes Balears.",
+  "cuantia": "Importe máximo de 2.035.000,00 euros, calculado por módulos según el sobrecoste y la raza de las vacas reproductoras, con un límite máximo de 50.000,00 euros por beneficiario.",
+  "plazo": "Desde el día siguiente a la publicación de la Resolución en el BOIB hasta el 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Estar inscrito y actualizado en el Registro de Explotaciones Ramaderas (REGA) como explotación de bovino de leche o mixta dentro del año 2025.",
+   "Estar ubicada la explotación en las Illes Balears.",
+   "Haber producido leche durante el año 2025 y tener los datos actualizados en el sistema INFOLAC.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "bovino",
+   "lacteo",
+   "baleares",
+   "digitalizacion",
+   "ganaderia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:40:26.216Z"
+ },
+ "iaIntentos": 0
+}

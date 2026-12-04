@@ -1,0 +1,72 @@
+{
+ "id": "945913",
+ "slug": "convocatoria-de-subvencion-por-nacimiento-acogimiento-o-adopcion-cheque-bebe-945913",
+ "titulo": "CONVOCATORIA DE SUBVENCIÓN POR NACIMIENTO, ACOGIMIENTO O ADOPCIÓN -CHEQUE BEBÉ 2027-",
+ "organo": "AYUNTAMIENTO DE PATERNA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-11-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.paterna.es/opensiac/informacionpublica/catalogos_retrieve.action?idCatalogo=24",
+ "urlSede": " https://sede.paterna.es/opensiac/informacionpublica/tramitesinfo.action?tramitesInfoForm.id=312",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945913",
+ "documentos": [
+  {
+   "id": "1567292",
+   "nombre": "DECRETO CONVOCATORIA ANTICIPADA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567292"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:47.556Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Paterna financia una ayuda económica de pago único por nacimiento, adopción o acogimiento familiar. Está dirigida a progenitores, adoptantes o acogedores con residencia legal y empadronamiento en el municipio. La cuantía máxima es de 300 euros por cada hijo o menor acogido.",
+  "paraQuien": "Progenitores, adoptantes o acogedores de niños nacidos o adoptados/acogidos entre el 1 de noviembre de 2026 y el 31 de octubre de 2027.",
+  "cuantia": "300 euros de pago único por cada hijo/a nacido/a, adoptado/a o acogido/a.",
+  "plazo": "Desde el 4 de enero de 2027 hasta el 30 de noviembre de 2027.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Nacimiento, adopción o acogimiento del menor entre el 1 de noviembre de 2026 y el 31 de octubre de 2027.",
+   "Estar empadronado en Paterna con una antigüedad mínima de 6 meses en el momento del nacimiento o inicio de la convivencia.",
+   "Que el menor esté empadronado y conviva con el solicitante, salvo excepciones de protección de datos en adopción o acogimiento.",
+   "Ser español o extranjero con residencia legal en España."
+  ],
+  "tags": [
+   "cheque bebé",
+   "ayuntamiento de paterna",
+   "nacimiento",
+   "adopción",
+   "ayudas",
+   "comercio local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:54:20.938Z"
+ },
+ "iaIntentos": 0
+}

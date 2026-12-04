@@ -1,0 +1,72 @@
+{
+ "id": "945231",
+ "slug": "convocatoria-de-una-beca-de-colaboracion-para-gestion-de-practicas-externas-945231",
+ "titulo": "Convocatoria de una beca de colaboración para Gestión de Prácticas Externas. Facultad de Relaciones Laborales y Recursos Humanos. Universidad de Castilla-La Mancha. Año 2027",
+ "organo": "UNIVERSIDAD DE CASTILLA-LA MANCHA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2026-12-11",
+ "finSolicitud": "2026-12-16",
+ "textoInicio": null,
+ "textoFin": "14:00 horas",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 3639.24,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.rlaborales-ab.uclm.es/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945231",
+ "documentos": [
+  {
+   "id": "1565563",
+   "nombre": "Convocatoria-beca-colaboracion-practexternas-FacRRHHRRLL-27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565563"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:43.558Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia una beca de colaboración de carácter formativo en la gestión de prácticas externas para estudiantes universitarios en la Universidad de Castilla-La Mancha. Ofrece un importe bruto mensual de 320 euros durante el año 2027.",
+  "paraQuien": "Estudiantes matriculados en el Grado en Relaciones Laborales y Desarrollo de Recursos Humanos en la UCLM.",
+  "cuantia": "320 euros brutos mensuales",
+  "plazo": "Del 11 de diciembre de 2026 hasta el 16 de diciembre de 2026 a las 14:00 horas",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Estar matriculado en el Grado en Relaciones Laborales y Desarrollo de Recursos Humanos en la UCLM en el curso 2026/2027.",
+   "No poseer un título universitario oficial previo, salvo excepciones académicas.",
+   "Estar al corriente de las obligaciones tributarias.",
+   "No haber superado los 22 meses acumulados de becas de colaboración en la UCLM."
+  ],
+  "tags": [
+   "beca",
+   "universidad",
+   "castilla-la mancha",
+   "prácticas",
+   "estudiantes",
+   "formación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:21:37.343Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "945476",
+ "slug": "resolucion-de-27-11-2026-del-rectorado-de-la-universidad-de-salamanca-por-la-que-945476",
+ "titulo": "Resolución de 27/11/2026 del Rectorado de la Universidad de Salamanca por la que se publica la convocatoria de subvenciones para el fomento de la innovación mediante un programa de mentoría en la Universidad de Salamanca en el ámbito del PTGAS funcionario",
+ "organo": "UNIVERSIDAD DE SALAMANCA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": "2026-12-03",
+ "finSolicitud": "2027-01-05",
+ "textoInicio": "Desde el día siguiente a la publicación de este extracto en el BOCYL",
+ "textoFin": "Veinte días hábiles desde el día siguiente a la publicación de este extracto en el BOCYL",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 310000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bocyl.jcyl.es/boletines/2026/11/26/pdf/BOCYL-D-26112026-229-11.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945476",
+ "documentos": [
+  {
+   "id": "1565230",
+   "nombre": "Convocatoria subvenciones programa mentoría USAL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565230"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:51.558Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos individuales de un programa de mentoría para fomentar la innovación y mejora de procedimientos en la Universidad de Salamanca. Está dirigida a personal funcionario jubilado en 2025 del sector de administración y servicios de la misma universidad. La cuantía individual máxima es de 9.000 euros.",
+  "paraQuien": "Personal funcionario del PTGAS jubilado en 2025 en la Universidad de Salamanca.",
+  "cuantia": "Máximo de 9.000 euros por beneficiario.",
+  "plazo": "Veinte días hábiles desde el día siguiente a la publicación del extracto en el BOCYL.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a la plantilla de Personal Técnico, de Gestión y de Administración y Servicios funcionarios de la Universidad de Salamanca.",
+   "Haber pasado a situación de jubilados en el ejercicio 2025.",
+   "No desempeñar ninguna actividad laboral ni contractual con terceros.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "universidad",
+   "mentoría",
+   "innovación",
+   "jubilados",
+   "salamanca",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:09:53.740Z"
+ },
+ "iaIntentos": 0
+}

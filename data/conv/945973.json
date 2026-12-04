@@ -1,0 +1,73 @@
+{
+ "id": "945973",
+ "slug": "bbrr-subvencion-concurrencia-no-competitiva-sismo-granada-945973",
+ "titulo": "BBRR_SUBVENCIÓN CONCURRENCIA NO COMPETITIVA_SISMO_GRANADA",
+ "organo": "CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": "2026-12-04",
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente a la publicación del extracto",
+ "textoFin": "4 meses desde la apertura",
+ "abierto": true,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  }
+ ],
+ "regiones": [
+  "ES614 - Granada"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 8000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/eboja/2026/234/c01/BOJA26-223401-00045-16111-01_00347336.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945973",
+ "documentos": [
+  {
+   "id": "1569712",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1569712"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:36.543Z",
+ "ia": {
+  "resumen": "Esta subvención de concurrencia no competitiva financia a autónomos y PYMES del sector de la construcción afectados por sismos en Granada. Cuenta con un presupuesto total de 8.000.000 euros para entrega dineraria sin contraprestación.",
+  "paraQuien": "PYMES y personas físicas que desarrollan actividad económica en el sector de la construcción en Granada.",
+  "cuantia": "Presupuesto total de la convocatoria de 8.000.000 euros.",
+  "plazo": "4 meses desde la apertura del plazo, que inicia al día siguiente de la publicación del extracto.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer al sector de la construcción",
+   "Desarrollar actividad económica en la región de Granada",
+   "Ser PYME o persona física con actividad económica"
+  ],
+  "tags": [
+   "sismo",
+   "granada",
+   "construccion",
+   "autonomos",
+   "pymes",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:52:56.960Z"
+ },
+ "iaIntentos": 0
+}

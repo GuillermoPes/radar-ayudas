@@ -1,0 +1,86 @@
+{
+ "id": "946333",
+ "slug": "bases-reguladoras-y-convocatoria-de-subvenciones-en-regimen-de-concurrencia-946333",
+ "titulo": "BASES REGULADORAS Y CONVOCATORIA DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA PARA LA CONTRATACIÓN DE OPERADORES TIC DESTINADAS A LAS MANCOMUNIDADES INTEGRALES DE LA PROVINCIA. EJERCICIO 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CÁCERES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2026-12-04",
+ "finSolicitud": "2026-12-21",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 830000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlSede": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946333",
+ "documentos": [
+  {
+   "id": "1568339",
+   "nombre": "Resolucion_Aprobacion_.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568339"
+  },
+  {
+   "id": "1568347",
+   "nombre": "04 ANEXO III.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568347"
+  },
+  {
+   "id": "1568345",
+   "nombre": "03 ANEXO II.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568345"
+  },
+  {
+   "id": "1568342",
+   "nombre": "02 ANEXO_I .pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568342"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:41.542Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la contratación de operadores TIC para las mancomunidades integrales de la provincia de Cáceres con un presupuesto total de 830.000 euros. Su objetivo es apoyar los servicios de administración electrónica y transformación digital en el territorio.",
+  "paraQuien": "Mancomunidades integrales de la provincia de Cáceres.",
+  "cuantia": "Hasta 39.861,34 euros para el primer operador TIC y hasta 31.889,08 euros para un segundo operador.",
+  "plazo": "10 días hábiles a contar desde el día siguiente de la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Ser mancomunidad integral de la provincia de Cáceres.",
+   "No encontrarse en las causas de prohibición del artículo 13.2 de la Ley General de Subvenciones.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Contratar a operadores TIC con la titulación mínima requerida."
+  ],
+  "tags": [
+   "operadores tic",
+   "mancomunidades",
+   "cáceres",
+   "transformación digital",
+   "empleo público"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:42:42.869Z"
+ },
+ "iaIntentos": 0
+}

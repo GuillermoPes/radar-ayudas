@@ -1,0 +1,77 @@
+{
+ "id": "944743",
+ "slug": "resolucion-de-la-secretaria-de-estado-de-cultura-por-la-que-se-convocan-las-944743",
+ "titulo": "Resolución de la Secretaría de Estado de Cultura por la que se convocan las ayudas, en régimen de concurrencia competitiva, para la promoción del arte contemporáneo español, correspondientes al año 2027",
+ "organo": "DIRECCIÓN GENERAL DE PATRIMONIO CULTURAL Y BELLAS ARTES",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2026-11-30",
+ "finSolicitud": "2026-12-22",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/o/2010/11/10/cul2912",
+ "urlSede": "https://cultura.sede.gob.es/categoria?idCat=100448",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944743",
+ "documentos": [
+  {
+   "id": "1563205",
+   "nombre": "ANEXOS - 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563205"
+  },
+  {
+   "id": "1563061",
+   "nombre": "Convocatoria promoción arte contemporáneo español (galerías) 2027.pdf.xsig.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563061"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:48:34.545Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos para la promoción del arte contemporáneo español, dirigidos a pymes y personas físicas que desarrollan actividad económica en el sector cultural. El presupuesto total asignado es de 300.000 euros en forma de subvención directa sin contraprestación.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector de actividades artísticas y de entretenimiento.",
+  "cuantia": "300000 euros en total",
+  "plazo": "Del 30/11/2026 al 22/12/2026",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Desarrollar una actividad económica vinculada al sector cultural y artístico.",
+   "Presentar la memoria justificativa y de actuación del proyecto según los anexos oficiales.",
+   "Aportar la memoria económica con presupuesto desglosado de gastos e ingresos.",
+   "Incluir la participación de artistas de nacionalidad española en los proyectos presentados."
+  ],
+  "tags": [
+   "arte contemporáneo",
+   "cultura",
+   "subvención",
+   "pymes",
+   "autónomos",
+   "artes visuales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:33:53.715Z"
+ },
+ "iaIntentos": 0
+}

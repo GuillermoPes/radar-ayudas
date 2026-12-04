@@ -1,0 +1,73 @@
+{
+ "id": "944537",
+ "slug": "convocatoria-para-la-financiacion-de-conferencias-en-masteres-universitarios-944537",
+ "titulo": "Convocatoria para la financiación de conferencias en Másteres Universitarios Oficiales de la Universidad de Castilla-La Mancha durante el año 2027",
+ "organo": "UNIVERSIDAD DE CASTILLA-LA MANCHA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-24",
+ "inicioSolicitud": "2026-11-13",
+ "finSolicitud": "2027-05-20",
+ "textoInicio": "1er plazo: 13-11-2026  2º plazo: 27-04-2027",
+ "textoFin": "1er plazo: 03-12-2026  2º plazo: 20-05-2026",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 25000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.uclm.es/global/promotores/organos-de-gobierno/vicerrectorado-de-docencia/carpeta-de-convocatorias/conferenciantes2027",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944537",
+ "documentos": [
+  {
+   "id": "1562572",
+   "nombre": "Convocatoria-ayudas-conferenciantes-MUO-UCLM-27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562572"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:24.545Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la impartición de conferencias en Másteres Universitarios Oficiales de la Universidad de Castilla-La Mancha durante el año 2027. Está dirigida a profesores doctores y profesionales de reconocido prestigio. Las cuantías varían entre 50 y 125 euros por hora según la modalidad presencial o virtual.",
+  "paraQuien": "Profesores doctores y profesionales de reconocido prestigio nacional e internacional.",
+  "cuantia": "125 euros por la primera hora y 75 euros por el resto en presencial; 100 euros por la primera hora y 50 euros por el resto en virtual.",
+  "plazo": "Del 13 de noviembre al 3 de diciembre de 2026 (para conferencias entre enero y mayo de 2027) y del 27 de abril al 20 de mayo de 2027 (para conferencias entre septiembre y diciembre de 2027).",
+  "finSolicitud": "2027-05-20",
+  "requisitos": [
+   "Ser profesor doctor o profesional de reconocido prestigio con titulación equivalente a nivel MECES 3.",
+   "Impartir conferencias con una duración mínima de 1 hora y máxima de 5 horas.",
+   "Presentar la solicitud a través de la aplicación Innovación Docente/Mis solicitudes PICO.",
+   "Adjuntar el currículum vitae del conferenciante con el visto bueno del coordinador."
+  ],
+  "tags": [
+   "uclm",
+   "conferencias",
+   "universidad",
+   "castilla la mancha",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:41:20.877Z"
+ },
+ "iaIntentos": 0
+}

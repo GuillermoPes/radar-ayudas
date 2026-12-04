@@ -1,0 +1,77 @@
+{
+ "id": "945436",
+ "slug": "df-de-la-dfb-por-el-que-se-establecen-las-bases-reguladoras-de-la-concesion-de-945436",
+ "titulo": "DF de la DFB, por el que se establecen las bases reguladoras de la concesión de subvenciones para sustituciones de personas en explotaciones y la suscripción de seguros agrarios.Convocatoria 2027.",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": "2027-02-22",
+ "finSolicitud": "2027-10-29",
+ "textoInicio": "22/02/2027",
+ "textoFin": "21/02/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 261000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://WWW.BIZKAIA.EUS/ES/BOB",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945436",
+ "documentos": [
+  {
+   "id": "1565155",
+   "nombre": "00 DF SUSTIS-SEGUROS 2027_EKIN 3_1794900032993_20261117_082042530.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565155"
+  },
+  {
+   "id": "1565153",
+   "nombre": "00 DF SUSTIS-SEGUROS 2027_EKIN 3_1794900032993_20261117_082042530.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565153"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:00.542Z",
+ "ia": {
+  "resumen": "Ayuda destinada a financiar servicios de sustitución en explotaciones agrarias en Bizkaia durante vacaciones, enfermedad, accidente, nacimiento o dependencia, así como la contratación de seguros agrarios. Va dirigida a explotaciones agrarias y autónomos del sector, cubriendo hasta el 80% o 100% de los costes según el concepto o importes máximos establecidos.",
+  "paraQuien": "Explotaciones agrarias y personas físicas o jurídicas que desarrollan actividad económica en el sector agrario en Bizkaia.",
+  "cuantia": "Presupuesto total de la convocatoria de 261.000 euros. Para sustituciones cubre hasta el 80% (o 100% en maternidad/paternidad con límites máximos según el caso) y para seguros agrarios hasta el 60% de la prima (máximo 5.000 euros por solicitud).",
+  "plazo": "Del 22 de febrero de 2027 al 29 de octubre de 2027.",
+  "finSolicitud": "2027-10-29",
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Ser agricultor a título principal (ATP) o cumplir los requisitos específicos para la modalidad correspondiente.",
+   "Iniciar el proyecto con posterioridad a la fecha de presentación de la solicitud.",
+   "Cumplir con la normativa de igualdad y no hallarse en situación de empresa en crisis."
+  ],
+  "tags": [
+   "agricultura",
+   "bizkaia",
+   "subvencion",
+   "seguros agrarios",
+   "sustitucion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:14:09.234Z"
+ },
+ "iaIntentos": 0
+}

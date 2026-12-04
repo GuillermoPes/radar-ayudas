@@ -1,0 +1,76 @@
+{
+ "id": "944474",
+ "slug": "campana-de-fomento-del-consumo-bons-consum-2026-944474",
+ "titulo": "CAMPAÑA DE FOMENTO DEL CONSUMO \"BONS-CONSUM 2026\"",
+ "organo": "AYUNTAMIENTO DE NOVELDA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-24",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2026-12-17",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "96",
+   "nombre": "Servicios personales"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 360866,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "CAMPAÑA DE FOMENTO DEL CONSUMO \"BONS-CONSUM 2026\"",
+ "urlSede": "www.sede.novelda.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944474",
+ "documentos": [
+  {
+   "id": "1562422",
+   "nombre": "Bases \"Bons Consum 2026\".PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562422"
+  },
+  {
+   "id": "1562421",
+   "nombre": "Bases \"Bons Consum 2026\".PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562421"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:38.552Z",
+ "ia": {
+  "resumen": "Campaña de bonos consumo impulsada por el Ayuntamiento de Novelda para dinamizar las compras en el municipio. Financia bonos de 20 y 50 euros para la ciudadanía con una ayuda máxima de hasta 100 euros por beneficiario.",
+  "paraQuien": "Autónomos, micropymes y pequeñas empresas con establecimiento en Novelda.",
+  "cuantia": "Hasta 100 euros de subvención por solicitud.",
+  "plazo": "Del 1 de diciembre al 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Tener el local afecto a la actividad económica en Novelda.",
+   "Estar en situación de alta en la Agencia Tributaria y en la Seguridad Social.",
+   "No ser deudor por resolución de procedencia de reintegro.",
+   "Estar incluido en los epígrafes IAE subvencionables."
+  ],
+  "tags": [
+   "bonos consumo",
+   "novelda",
+   "comercio",
+   "hostelería",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:42:57.714Z"
+ },
+ "iaIntentos": 0
+}

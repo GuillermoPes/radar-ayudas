@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:59.150Z",
- "ia": null,
+ "ia": {
+  "resumen": "Campaña municipal de bonos-descuento para fomentar las compras en el comercio local de Olías del Rey durante el periodo navideño. El Ayuntamiento financia el 20% del valor de cada bono, aportando 2 euros por cada 10 euros de compra. Va dirigida a establecimientos comerciales minoristas de la localidad.",
+  "paraQuien": "Titulares de establecimientos mercantiles de carácter comercial minorista en Olías del Rey.",
+  "cuantia": "Importe máximo global de 28.000 euros para la campaña; cada bono tiene un valor de 10 euros con una aportación municipal de 2 euros.",
+  "plazo": "Del 14 de diciembre de 2026 al 11 de enero de 2027.",
+  "finSolicitud": "2027-01-11",
+  "requisitos": [
+   "Ser titular de un establecimiento mercantil de carácter comercial minorista.",
+   "Estar legalmente establecido y enclavado en el término municipal de Olías del Rey.",
+   "Presentar solicitud previa al Ayuntamiento.",
+   "No estar incurso en las causas de prohibición del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "olias del rey",
+   "bonos descuento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:34:35.437Z"
+ },
  "iaIntentos": 0
 }

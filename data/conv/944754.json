@@ -1,0 +1,72 @@
+{
+ "id": "944754",
+ "slug": "proyectos-fomento-cultura-rompepuertas-944754",
+ "titulo": "PROYECTOS FOMENTO CULTURA: ROMPEPUERTAS",
+ "organo": "AYUNTAMIENTO DE ZARAGOZA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": "A PARTIR DIA SIGUIENTE PUBLICACION ",
+ "textoFin": "20 DIAS HÁBILES DESDE PUBLICACIÓN",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 12500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.dpz.es/BOPZ/UploadServlet?ruta=Boletines\\2016\\236\\bop.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944754",
+ "documentos": [
+  {
+   "id": "1563106",
+   "nombre": "1792_textoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563106"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:48:31.555Z",
+ "ia": {
+  "resumen": "El proyecto Rompepuertas del Ayuntamiento de Zaragoza selecciona a 25 jóvenes para generar actividades y propuestas de atracción cultural en los museos municipales durante el curso escolar 2026-2027. Financia con 500 euros y formación especializada a cada participante seleccionado tras superar un proceso de concurrencia competitiva.",
+  "paraQuien": "Jóvenes de entre 16 y 21 años (ampliable hasta 35 en casos de diversidad funcional) residentes, empadronados o estudiantes en Zaragoza.",
+  "cuantia": "500 € por participante seleccionado.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOPZ.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Tener entre 16 y 21 años de edad (o hasta 35 años con diversidad funcional intelectual o cognitiva).",
+   "Estar empadronado, ser residente habitual o estudiante en la ciudad de Zaragoza.",
+   "Tener disponibilidad suficiente para asistir a las sesiones formativas presenciales (aproximadamente 90 horas) durante el curso 2026-2027.",
+   "Participar en la dinámica de grupos del proceso de selección."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "zaragoza",
+   "juventud",
+   "subvencion",
+   "museos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:33:45.209Z"
+ },
+ "iaIntentos": 0
+}

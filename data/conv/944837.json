@@ -1,0 +1,71 @@
+{
+ "id": "944837",
+ "slug": "convocatoria-anticipada-de-subvenciones-para-la-participacion-de-corporaciones-944837",
+ "titulo": "CONVOCATORIA ANTICIPADA DE SUBVENCIONES PARA LA PARTICIPACIÓN DE CORPORACIONES LOCALES EN EL DESARROLLO DE PROGRAMAS Y ACTIVIDADES EDUCATIVAS RELATIVAS A LA EDUCACIÓN DE PERSONAS ADULTAS EN LA PROVINCIA DE TERUEL PARA EL CURSO 2026/2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE TERUEL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES242 - Teruel"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 225000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://236ws.dpteruel.es/estatico/boletines/2024/29mayo.pdf",
+ "urlSede": "https://dpteruel.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944837",
+ "documentos": [
+  {
+   "id": "1563294",
+   "nombre": "DECRETO 2026-4125 aprobación Convocatoria anticipada subvenciones Educación de Adultos curso 2026-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563294"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:48:17.547Z",
+ "ia": {
+  "resumen": "Esta subvención financia actividades de educación permanente de personas adultas en la provincia de Teruel para el curso 2026/2027. Está dirigida a corporaciones locales de la zona. El presupuesto máximo de la convocatoria es de 225.000 euros.",
+  "paraQuien": "Corporaciones locales de la provincia de Teruel.",
+  "cuantia": "Hasta 28.000 euros por entidad local, con un máximo de 6.500 euros según el tipo de jornada.",
+  "plazo": "20 días hábiles desde la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Pertenecer a una comarca de la provincia de Teruel que no solicite subvención, o ser mancomunidad, entidad local menor o municipio.",
+   "No encontrarse en ninguna de las causas de prohibición previstas en el artículo 13 de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias, de la Seguridad Social y con la Hacienda Provincial y la Cámara de Cuentas de Aragón.",
+   "Realizar la contratación del profesorado mediante un proceso de selección pública bajo los principios de publicidad, igualdad, mérito y capacidad."
+  ],
+  "tags": [
+   "educacion",
+   "adultos",
+   "teruel",
+   "subvencion",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:31:51.906Z"
+ },
+ "iaIntentos": 0
+}

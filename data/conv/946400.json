@@ -1,0 +1,80 @@
+{
+ "id": "946400",
+ "slug": "convocatoria-de-ayudas-al-estudiantado-universitario-de-centros-adscritos-aca-946400",
+ "titulo": "Convocatoria de ayudas al estudiantado universitario de centros adscritos (ACA 2026-2027)",
+ "organo": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-25",
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.3",
+   "nombre": "Educación secundaria y educación postsecundaria no terciaria"
+  },
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 98000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1059524",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946400",
+ "documentos": [
+  {
+   "id": "1568519",
+   "nombre": "5162C26_Convocatoria_ACA_2026_CAT_signada (1)_CA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568519"
+  },
+  {
+   "id": "1568518",
+   "nombre": "5162C26_Convocatoria_ACA_2026_ES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568518"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:25.553Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas para compensar parcialmente los costes de matrícula universitaria en centros adscritos de Cataluña. Va dirigida a estudiantes que cursan estudios oficiales de grado en dichos centros y cumplen los requisitos económicos establecidos. La cuantía total máxima de la convocatoria es de 98.000 euros, y el importe individual varía según los precios oficiales y el centro.",
+  "paraQuien": "Estudiantes universitarios de grado en centros adscritos específicos de Cataluña.",
+  "cuantia": "Variable según el centro y los estudios, con un presupuesto total de 98.000,00 euros.",
+  "plazo": "Hasta las 14:00 h del día 25 de enero de 2027.",
+  "finSolicitud": "2027-01-25",
+  "requisitos": [
+   "Estar matriculado en estudios universitarios oficiales de grado en un centro adscrito incluido en la convocatoria durante el curso 2026-2027.",
+   "No superar los llindars de renda i patrimoni familiar de l'exercici fiscal 2025 establerts a l'annex II.",
+   "Presentar la sol·licitud telemàtica amb el formulari normalitzat i els annexos de documentació requerits.",
+   "No superar els llindars d'activitats econòmiques ni els elements patrimonials màxims permesos."
+  ],
+  "tags": [
+   "universitat",
+   "ajuts",
+   "catalunya",
+   "grau",
+   "matricula"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:39:25.486Z"
+ },
+ "iaIntentos": 0
+}

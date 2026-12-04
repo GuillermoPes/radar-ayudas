@@ -1,0 +1,75 @@
+{
+ "id": "946080",
+ "slug": "convocatoria-publica-y-bases-por-las-que-se-han-de-regir-las-subvenciones-que-946080",
+ "titulo": "Convocatoria pública y bases por las que se han de regir las subvenciones que otorgue esta Entidad Local para el ejercicio 2025 dirigidas a asociaciones de carácter cultural del municipio.",
+ "organo": "AYUNTAMIENTO DE VALLE DE MENA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-25",
+ "textoInicio": "A partir del día siguiente de la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 4000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://valledemena.sedelectronica.es/info.0",
+ "urlSede": "https://valledemena.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946080",
+ "documentos": [
+  {
+   "id": "1567846",
+   "nombre": "20261201_Otros_Convocatoria subvenciones culturales_27nov26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567846"
+  },
+  {
+   "id": "1567847",
+   "nombre": "AP DEF ordenanza subvenciones_15feb17.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567847"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:19.555Z",
+ "ia": {
+  "resumen": "Esta ayuda financia la realización de actividades culturales llevadas a cabo durante el año 2025 en el municipio de Valle de Mena. Está dirigida a asociaciones sin finalidad de lucro inscritas en el Registro Municipal. La cuantía total de la subvención no puede superar el 50% del coste de la actividad.",
+  "paraQuien": "Asociaciones de carácter cultural sin finalidad de lucro domiciliadas en el municipio de Valle de Mena.",
+  "cuantia": "Importe total de la convocatoria de 4.000,00 euros, sin superar el 50% del coste de la actividad.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP hasta el 25 de diciembre de 2026.",
+  "finSolicitud": "2026-12-25",
+  "requisitos": [
+   "Estar domiciliado en el municipio del Valle de Mena",
+   "Estar inscrito en el Registro Municipal de Asociaciones",
+   "Ser una entidad sin finalidad de lucro de carácter cultural",
+   "Realizar actividades en materia cultural durante el año 2025"
+  ],
+  "tags": [
+   "cultura",
+   "valle de mena",
+   "asociaciones",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:50:41.419Z"
+ },
+ "iaIntentos": 0
+}

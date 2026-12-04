@@ -1,0 +1,72 @@
+{
+ "id": "946085",
+ "slug": "convocatoria-de-subvencion-en-regimen-de-concurrencia-competitiva-para-la-946085",
+ "titulo": "CONVOCATORIA DE SUBVENCIÓN EN REGIMEN DE CONCURRENCIA COMPETITIVA PARA LA REHABILITACIÓN DE EDIFICIOS DESTINADOS A VIVIENDA HABITUAL EN EL TERMINO MUNICIPAL DE EL PINAR DE EL HIERRO AÑO 2024.",
+ "organo": "AYUNTAMIENTO DE PINAR DE EL HIERRO, EL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2026-12-02",
+ "finSolicitud": "2026-12-21",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  }
+ ],
+ "regiones": [
+  "ES703 - El Hierro"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 51157.84,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://elpinardeelhierro.sedelectronica.es/board",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946085",
+ "documentos": [
+  {
+   "id": "1567857",
+   "nombre": "DECRETO_F_P.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567857"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:17.555Z",
+ "ia": {
+  "resumen": "Esta subvención financia obras de rehabilitación de edificios y viviendas destinadas a residencia habitual en El Pinar de El Hierro. Está dirigida a personas físicas que no desarrollan actividad económica y cubre hasta el 100 por ciento del presupuesto protegible de la actuación.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y son propietarias o copropietarias de una vivienda en El Pinar de El Hierro.",
+  "cuantia": "Hasta el 100% del presupuesto protegible, con un importe máximo general de 7.000 euros, ampliable según supuestos de vulnerabilidad o características de la vivienda.",
+  "plazo": "15 días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Ser propietario o copropietario de la vivienda que constituya la residencia habitual y permanente.",
+   "Estar empadronado en el Municipio de El Pinar de El Hierro con una antigüedad mínima ininterrumpida de seis meses.",
+   "No contar con ingresos en la unidad de convivencia superiores a cuatro veces el IPREM.",
+   "No tener deudas en periodo ejecutivo de cualquier ingreso de derecho público de la Hacienda Municipal."
+  ],
+  "tags": [
+   "rehabilitación",
+   "vivienda",
+   "el pinar",
+   "subvención",
+   "canarias",
+   "obras"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:49:59.506Z"
+ },
+ "iaIntentos": 0
+}

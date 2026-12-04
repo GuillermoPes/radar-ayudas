@@ -1,0 +1,77 @@
+{
+ "id": "944429",
+ "slug": "ayudas-a-eventos-sociales-que-dinamicen-el-medio-rural-ano-2026-944429",
+ "titulo": "Ayudas a eventos sociales que dinamicen el medio rural, año 2026.",
+ "organo": "DEPARTAMENTO DE ALIMENTACIÓN, DESARROLLO RURAL, AGRICULTURA Y PESCA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-24",
+ "inicioSolicitud": "2026-11-14",
+ "finSolicitud": "2026-12-16",
+ "textoInicio": null,
+ "textoFin": "o en el momento de producirse el agotamiento del presupuesto destinado a este efecto.",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES21 - PAIS VASCO"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/VerParalelo.do?cd2026004847",
+ "urlSede": "https://www.euskadi.eus/ayuda_subvencion/2026/eventos-sociales/web01-tramite/es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944429",
+ "documentos": [
+  {
+   "id": "1562307",
+   "nombre": "Documento convocatoria (euskera).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562307"
+  },
+  {
+   "id": "1562306",
+   "nombre": "Documento convocatoria (castellano).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562306"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:47.550Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar gizarte-ekitaldiak (eventos sociales) que dinamicen el medio rural y costero de la Comunidad Autónoma del País Vasco durante el año 2026. Están dirigidas a pymes, personas físicas y entidades que desarrollen este tipo de actividades en municipios de hasta 5.000 habitantes. La cuantía máxima puede alcanzar hasta el 60% del coste total del proyecto con un límite de 15.000 euros.",
+  "paraQuien": "PYME, personas físicas y entidades públicas o privadas que organicen eventos sociales en zonas rurales y costeras del País Vasco.",
+  "cuantia": "Hasta el 60% del coste total del proyecto, con un límite máximo de 15.000 euros.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial del País Vasco (EHAAn), finalizando en todo caso cuando se agote el presupuesto.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Desarrollar la actividad subvencionada en municipios o entidades locales del País Vasco con una población de hasta 5.000 habitantes y el nivel de vulnerabilidad o costeroidad requerido.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social, así como no tener deudas por reintegro de subvenciones.",
+   "Cumplir con el régimen de ayudas de minimis y no superar los límites establecidos.",
+   "Realizar la actividad íntegramente dentro del año 2026."
+  ],
+  "tags": [
+   "subvencion",
+   "medio rural",
+   "pais vasco",
+   "autonomos",
+   "eventos",
+   "dinamizacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:43:50.258Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "946330",
+ "slug": "10-convocatoria-para-la-seleccion-de-participantes-en-los-itinerarios-formativos-946330",
+ "titulo": "10ª CONVOCATORIA PARA LA SELECCIÓN DE PARTICIPANTES EN LOS ITINERARIOS FORMATIVOS DEL PROGRAMA \"CLAVE DH\" EN EL MARCO DEL PROGRAMA DE EMPLEO, EDUCACIÓN, FORMACIÓN Y ECONOMÍA SOCIAL, DEL FONDO SOCIAL EUROPEO PLUS (FSE+), PERIODO 2021-2027.",
+ "organo": "AYUNTAMIENTO DE DOS HERMANAS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2026-12-10",
+ "finSolicitud": "2027-01-12",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 92199.75,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.doshermanas.es/sta/docs/GetDocumentServlet?CUD=16341736011746267003&HASH_CUD=e61a4c95d5c4c60315834873226f18d3b64bdbfe&APP_CODE=STA",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946330",
+ "documentos": [
+  {
+   "id": "1568341",
+   "nombre": "DECIMA_CONVOCATORIA_DE_SELECCION_DE_PERSONAS_PARTICIPANTES_EN_ITINERARIOS_DEL_PROGRAMA_CLAVE_DH.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568341"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:42.552Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Dos Hermanas financia itinerarios formativos para mejorar la empleabilidad de personas desempleadas mediante becas de formación. Ofrece formación en diversas especialidades con becas de 13,45 euros brutos por día asistido.",
+  "paraQuien": "Personas físicas desempleadas e inscritas en el Servicio Andaluz de Empleo.",
+  "cuantia": "13,45 euros brutos por cada día realmente asistido al itinerario formativo.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Sevilla.",
+  "finSolicitud": "2027-01-12",
+  "requisitos": [
+   "Estar desempleada e inscrita como demandante de empleo en el Servicio Andaluz de Empleo.",
+   "Cumplir con los requisitos de ingresos económicos individuales establecidos en las bases.",
+   "Poseer conocimientos de lectoescritura, comprensión y cálculo superando una prueba de nivel para itinerarios de nivel 1.",
+   "Cumplir con los requisitos específicos del itinerario formativo solicitado."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "dos hermanas",
+   "desempleados",
+   "becas",
+   "fse+"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:43:04.963Z"
+ },
+ "iaIntentos": 0
+}

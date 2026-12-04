@@ -1,0 +1,72 @@
+{
+ "id": "945420",
+ "slug": "convocatoria-de-ayudas-de-matricula-en-estudios-de-doctorado-de-la-universidad-945420",
+ "titulo": "Convocatoria de ayudas de matrícula en estudios de doctorado de la Universidad de Murcia para el curso académico 2026/2027.",
+ "organo": "UNIVERSIDAD DE MURCIA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-29",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-11",
+ "textoInicio": "Día siguiente al de la publicación",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 12200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.um.es/sede/documento/tablon/2026/11/25/resolucion-del-rector-de-la-universidad-de-murcia-por-la-que-se-publica-convocatoria-de-ayudas-de-matricula-en-estudios/149402.pdf",
+ "urlSede": "https://sede.um.es/registro2/catalogo.seam",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945420",
+ "documentos": [
+  {
+   "id": "1565083",
+   "nombre": "R-1517_2026_ErasmusEstudios.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565083"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:03.559Z",
+ "ia": {
+  "resumen": "Convocatoria de plazas de movilidad y ayudas económicas Erasmus+ para estudiantes de Grado, Máster o Doctorado de la Universidad de Murcia para el curso 2027/2028. Financia estancias de estudios en universidades europeas asociadas con una ayuda mensual variable según el país de destino, complementos de inclusión y ayudas de viaje. El presupuesto total estimado asciende a 2.600.000 euros.",
+  "paraQuien": "Estudiantes de Grado, Máster o Doctorado de la Universidad de Murcia.",
+  "cuantia": "Ayuda individual de 250 a 350 euros/mes según país, más 250 euros/mes adicionales para estudiantes con menos oportunidades, ayuda de viaje según distancia, 25 euros/mes de la CARM y posibles Becas Santander de 1.000 euros.",
+  "plazo": "Desde el día siguiente al de la publicación hasta el 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar matriculado/a en la Universidad de Murcia en un programa de estudios oficial de enseñanza superior.",
+   "Haber superado 50 créditos de estudios universitarios a finales del curso 2025/26 (con excepciones según titulación).",
+   "No superar el máximo de meses permitidos por nivel educativo en caso de haber disfrutado de movilidad Erasmus previa.",
+   "Acreditar en tiempo y forma el nivel de idioma exigido por la institución de destino."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "becas",
+   "movilidad",
+   "estudiantes",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:15:00.281Z"
+ },
+ "iaIntentos": 0
+}

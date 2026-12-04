@@ -1,0 +1,84 @@
+{
+ "id": "945247",
+ "slug": "plan-de-ayudas-para-inversiones-municipales-de-la-provincia-paimp-2027-945247",
+ "titulo": "PLAN DE AYUDAS PARA INVERSIONES MUNICIPALES DE LA PROVINCIA (PAIMP) 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-21",
+ "textoInicio": "Día siguiente a la publicación en el Boletín Oficial de la Provincia de Segovia",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 7000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipsegovia.es/la-institucion/servicios/subvenciones-planes-provinciales",
+ "urlSede": "https://sede.dipsegovia.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945247",
+ "documentos": [
+  {
+   "id": "1564429",
+   "nombre": "Bases de convocatoria PAIMP 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564429"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:40.552Z",
+ "ia": {
+  "resumen": "El Plan de Ayudas para Inversiones Municipales de la Provincia (PAIMP) 2027 financia obras e infraestructuras de competencia municipal en municipios y entidades locales menores de Segovia con hasta 20.000 habitantes. El presupuesto total asciende a 7.000.000 de euros, distribuyéndose mediante cofinanciación y cuantías individualizadas por tramos de población.",
+  "paraQuien": "Municipios de la provincia de Segovia con población igual o inferior a 20.000 habitantes y entidades locales menores.",
+  "cuantia": "Entre 20.500,00 € y 59.000,00 € según el tramo de población de la entidad local.",
+  "plazo": "Hasta el 21 de enero de 2027.",
+  "finSolicitud": "2027-01-21",
+  "requisitos": [
+   "Pertenecer a un municipio de la provincia de Segovia con población igual o inferior a 20.000 habitantes o ser entidad local menor dependiente.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No mantener deudas o sanciones con la Administración Provincial en periodo ejecutivo.",
+   "Solicitar un máximo de dos inversiones por entidad."
+  ],
+  "tags": [
+   "ayudas",
+   "inversiones",
+   "municipios",
+   "segovia",
+   "infraestructuras",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:21:24.858Z"
+ },
+ "iaIntentos": 0
+}

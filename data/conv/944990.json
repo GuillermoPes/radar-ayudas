@@ -1,0 +1,72 @@
+{
+ "id": "944990",
+ "slug": "subvenciones-para-sufragar-los-gastos-de-compra-de-libros-y-material-escolar-944990",
+ "titulo": "Subvenciones para sufragar los gastos de compra de libros y material escolar para enseñanza oficial reglada, para el curso escolar 2026/27",
+ "organo": "AYUNTAMIENTO DE HORNILLOS DE CERRATO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2026-12-14",
+ "finSolicitud": "2027-01-09",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES41 - CASTILLA Y LEON"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 1700,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://hornillosdecerrato.sedelectronica.es/transparency/b390241a-8717-46f2-a3bf-609b95e46061/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944990",
+ "documentos": [
+  {
+   "id": "1563711",
+   "nombre": "20261126_Resolución_DECRETO 2026-0215 [4. RESOLUCIÓN DE ALCALDÍA. CONVOCATORIA].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563711"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:34.553Z",
+ "ia": {
+  "resumen": "Esta subvención financia los gastos de compra de libros de texto y material escolar para enseñanza oficial reglada. Está dirigida a madres, padres o tutores legales empadronados en Hornillos de Cerrato. El importe de la ayuda es de 100 euros por beneficiario.",
+  "paraQuien": "Madres, padres o tutores legales de alumnos matriculados en enseñanza oficial reglada.",
+  "cuantia": "100 euros",
+  "plazo": "Desde el 14 de diciembre de 2026 hasta el 15 de enero de 2027",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar empadronado en el municipio de Hornillos de Cerrato con una antelación mínima de 12 meses al inicio del curso escolar.",
+   "Estar al corriente de las obligaciones tributarias, frente a la Seguridad Social y con el Ayuntamiento.",
+   "Convivir con el alumno beneficiario en el supuesto de divorcio o separación legal.",
+   "Presentar la solicitud y la documentación requerida dentro del plazo establecido."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "ayuntamiento",
+   "subvencion",
+   "hornillos de cerrato",
+   "libros"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:26:18.278Z"
+ },
+ "iaIntentos": 0
+}

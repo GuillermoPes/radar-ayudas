@@ -1,0 +1,92 @@
+{
+ "id": "946508",
+ "slug": "convocatoria-subvenciones-cooperacion-transfronteriza-aragon-nueva-aquitania-946508",
+ "titulo": "Convocatoria subvenciones cooperación transfronteriza Aragón-Nueva Aquitania 2027",
+ "organo": "DIRECCIÓN GENERAL DE RELACIONES INSTITUCIONALES, ACCIÓN EXTERIOR Y TRANSPARENCIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-12",
+ "textoInicio": "desde el día siguiente a publicación en Boletín Oficial de Aragón",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "V",
+   "nombre": "ORGANISMOS EXTRATERRITORIALES"
+  }
+ ],
+ "regiones": [
+  "ES24 - ARAGON"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1189128044343",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946508",
+ "documentos": [
+  {
+   "id": "1568993",
+   "nombre": "ORDEN convocatoria subvenciones cooperación transfronteriza 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568993"
+  },
+  {
+   "id": "1568994",
+   "nombre": "Anexo I - Memoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568994"
+  },
+  {
+   "id": "1568997",
+   "nombre": "Anexo IV - Compromiso de ejecución.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568997"
+  },
+  {
+   "id": "1568996",
+   "nombre": "Anexo III - Resumen de actividades con cronograma.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568996"
+  },
+  {
+   "id": "1568995",
+   "nombre": "Anexo II - Plan de financiación con presupuesto detallado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568995"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:11.542Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de cooperación transfronteriza entre Aragón y Nueva Aquitania durante el año 2027. Va dirigida a empresas privadas, entidades sin ánimo de lucro, entes públicos y entidades locales de Aragón. La cuantía máxima es de 30.000 euros para empresas privadas y entidades locales, 40.000 euros para entes públicos y 50.000 euros para entidades sin ánimo de lucro.",
+  "paraQuien": "Empresas privadas, entidades sin ánimo de lucro, entes públicos y entidades locales de Aragón.",
+  "cuantia": "Hasta 30.000 euros para empresas privadas y entidades locales, 40.000 euros para entes públicos y 50.000 euros para entidades sin ánimo de lucro, sin superar el 50% de la inversión.",
+  "plazo": "Desde el día siguiente a la publicación en el Boletín Oficial de Aragón hasta el 12 de febrero de 2027.",
+  "finSolicitud": "2027-02-12",
+  "requisitos": [
+   "Tener el domicilio social o sede en la Comunidad Autónoma de Aragón.",
+   "Contar al menos con un socio en el proyecto con domicilio o sede en la región francesa de Nueva Aquitania que haya presentado solicitud ante el Consejo Regional de Nueva Aquitania.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Desarrollar el proyecto dentro de las áreas prioritarias establecidas y ejecutar las actividades entre el 1 de enero de 2027 y el 12 de noviembre de 2027."
+  ],
+  "tags": [
+   "aragon",
+   "nueva aquitania",
+   "cooperacion",
+   "transfronteriza",
+   "subvencion",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:37:13.961Z"
+ },
+ "iaIntentos": 0
+}

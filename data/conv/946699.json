@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:17.144Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso de decoración navideña de fachadas, balcones y exteriores en Alovera. Financia premios económicos a la mejor decoración exterior de viviendas para dinamizar las fiestas navideñas. Las cuantías van desde los 100 hasta los 300 euros.",
+  "paraQuien": "Vecinos con residencia en el municipio de Alovera y mayores de edad.",
+  "cuantia": "Desde 100,00 € hasta 300,00 € en premios.",
+  "plazo": "Del 9 de diciembre al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Tener residencia en el municipio de Alovera.",
+   "Ser mayor de edad.",
+   "Formalizar la correspondiente inscripción en la fecha y forma establecida."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "alovera",
+   "premios",
+   "decoracion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:28:29.352Z"
+ },
  "iaIntentos": 0
 }

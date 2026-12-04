@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:52.168Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Badajoz convoca los X Premios de la Provincia de Badajoz 2027 para reconocer la trayectoria, méritos o proyectos destacados en diversos ámbitos sociales y económicos. La convocatoria cuenta con un presupuesto total de 24.000 euros, otorgando un importe de 3.000 euros por modalidad.",
+  "paraQuien": "Asociaciones, federaciones, personas físicas o jurídicas, públicas o privadas, y entidades con o sin personalidad jurídica vinculadas a la Provincia de Badajoz.",
+  "cuantia": "3.000 euros por cada una de las modalidades.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia hasta el día 1 de marzo de 2027.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Estar vinculado a la Provincia de Badajoz o a cualquiera de sus municipios.",
+   "Las solicitudes en modalidades ordinarias deben ser propuestas por Mancomunidades Integrales, Ayuntamientos o Entidades Locales Menores.",
+   "No haber sido premiados por la Diputación de Badajoz durante los veinticuatro meses anteriores ni en ediciones anteriores de estos premios.",
+   "Presentar la solicitud acompañada de la memoria justificativa y el certificado de la secretaría u órgano equivalente."
+  ],
+  "tags": [
+   "premios",
+   "badajoz",
+   "diputación",
+   "emprendimiento",
+   "cultura",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:26:43.751Z"
+ },
  "iaIntentos": 1
 }

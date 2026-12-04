@@ -1,0 +1,80 @@
+{
+ "id": "945280",
+ "slug": "programa-propio-anexo-i-ayudas-para-estudios-de-master-oficial-e-iniciacion-a-la-945280",
+ "titulo": "PROGRAMA PROPIO - ANEXO I: AYUDAS PARA ESTUDIOS DE MÁSTER OFICIAL E INICIACIÓN A LA INVESTIGACIÓN",
+ "organo": "UNIVERSIDAD DE ALICANTE",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2026-12-04",
+ "finSolicitud": "2026-12-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 75000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boua.ua.es/Acuerdos/DescargarAnexoxId?idanexo=1446886&idacuerdo=70963&idioma=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945280",
+ "documentos": [
+  {
+   "id": "1564502",
+   "nombre": "2027SBV022_023_024_025_conv PROGRAMA PROPIO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564502"
+  },
+  {
+   "id": "1564504",
+   "nombre": "2027SBV023_conv PROGRAMA PROPIO ANEXO I.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564504"
+  },
+  {
+   "id": "1564503",
+   "nombre": "2027SBV022_023_024_025_conv PROGRAMA PROPIO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564503"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:33.559Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Alicante financia ayudas para estudios de máster oficial e iniciación a la investigación. Está dirigida a personas físicas que no desarrollan actividad económica. El presupuesto total asignado para el programa es de 75.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "75.000 euros (presupuesto total)",
+  "plazo": "Del 04/12/2026 al 18/12/2026",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar al día de las obligaciones como beneficiario de convocatorias anteriores",
+   "Disponer del número identificativo ORCID Open Researcher and Contributor ID",
+   "Presentar la solicitud por vía telemática en la sede electrónica de la Universidad de Alicante"
+  ],
+  "tags": [
+   "universidad",
+   "investigación",
+   "máster",
+   "alicante",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:20:06.405Z"
+ },
+ "iaIntentos": 0
+}

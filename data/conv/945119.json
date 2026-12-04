@@ -1,0 +1,76 @@
+{
+ "id": "945119",
+ "slug": "decreto-foral-97-2026-de-26-de-noviembre-de-la-diputacion-foral-de-bizkaia-945119",
+ "titulo": "DECRETO FORAL 97/2026 de 26 de noviembre de la Diputación Foral de Bizkaia, regulador de becas destinadas al personal técnico de deporte que haya superado la formación deportiva entre el 12.09.2026 y el 31.12.2026.",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 175000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://WWW.BIZKAIA.EUS/ES/BOB",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945119",
+ "documentos": [
+  {
+   "id": "1564004",
+   "nombre": "DEKRETO TEKNIKARIAK SEPTIEMBRE DICIEMBRE 2026_KTS V2_1795006435863_20261118_135407162.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564004"
+  },
+  {
+   "id": "1564005",
+   "nombre": "DEKRETO TEKNIKARIAK SEPTIEMBRE DICIEMBRE 2026_KTS V2_1795006435863_20261118_135407162.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564005"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:02.544Z",
+ "ia": {
+  "resumen": "Estas becas de la Diputación Foral de Bizkaia financian parcialmente los gastos de matrícula de la prueba de acceso y de las enseñanzas deportivas para personal técnico. Van dirigidas a personas físicas empadronadas en Bizkaia que hayan superado su formación entre el 12 de septiembre y el 31 de diciembre de 2026. La cuantía varía según el nivel formativo y los criterios acumulativos aplicables, con límites máximos de entre 100 y 1.300 euros por beca.",
+  "paraQuien": "Personas físicas empadronadas en Bizkaia que hayan superado formaciones deportivas entre el 12 de septiembre y el 31 de diciembre de 2026.",
+  "cuantia": "Financiación parcial calculada mediante porcentajes acumulativos sobre los gastos de matrícula, con límites máximos según el nivel (100 € para monitor auxiliar, 700 € en Nivel I, 1.000 € en Nivel II y 1.300 € en Nivel III).",
+  "plazo": "Del 18 de enero de 2027 hasta el 18 de febrero de 2027.",
+  "finSolicitud": "2027-02-18",
+  "requisitos": [
+   "Estar empadronado/a en el Territorio Histórico de Bizkaia de forma ininterrumpida desde el 1 de enero de 2026.",
+   "Haber superado la formación en enseñanzas deportivas o de monitorado auxiliar entre el 12 de septiembre de 2026 y el 31 de diciembre de 2026.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso/a en las prohibiciones previstas en el artículo 12 de la Norma Foral 5/2005."
+  ],
+  "tags": [
+   "bizkaia",
+   "deporte",
+   "becas",
+   "formación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:23:07.188Z"
+ },
+ "iaIntentos": 0
+}

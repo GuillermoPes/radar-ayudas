@@ -1,0 +1,72 @@
+{
+ "id": "945403",
+ "slug": "convocatoria-de-plazas-de-movilidad-y-ayudas-economicas-para-estudiantes-de-la-945403",
+ "titulo": "Convocatoria de plazas de movilidad y ayudas económicas para estudiantes de la Universidad de Murcia en el marco del Programa Erasmus+ Estudios para el curso 2027/2028.",
+ "organo": "UNIVERSIDAD DE MURCIA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-09",
+ "textoInicio": "Día siguiente al de la publicación",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 2600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.um.es/sede/documento/tablon/2026/11/18/resolucion-del-rector-de-la-universidad-de-murcia-por-la-que-se-convocan-plazas-de-movilidad-y-ayudas-economicas-para/149182.pdf",
+ "urlSede": "https://www.um.es/web/registro/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945403",
+ "documentos": [
+  {
+   "id": "1565061",
+   "nombre": "R-1517_2026_ErasmusEstudios.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565061"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:06.543Z",
+ "ia": {
+  "resumen": "Esta convocatoria ofrece plazas de movilidad y ayudas económicas para estudiantes de la Universidad de Murcia en el marco del programa Erasmus+ Estudios para el curso 2027/2028. Financia estancias académicas en universidades europeas mediante una ayuda mensual según el país de destino, complementos para estudiantes con menos oportunidades y ayudas de viaje.",
+  "paraQuien": "Estudiantes de Grado, Máster o Doctorado de la Universidad de Murcia.",
+  "cuantia": "Variable según el país de destino (de 250 a 350 euros/mes), más complementos opcionales como 250 euros/mes para colectivos específicos y ayuda de viaje.",
+  "plazo": "Desde el día siguiente al de la publicación hasta el 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar matriculado/a en la Universidad de Murcia en un programa de estudios oficial de enseñanza superior.",
+   "Haber superado 50 créditos universitarios a finales del curso 2025/26 (con excepciones según titulación).",
+   "Acreditar el nivel de idioma exigido por la institución de destino para inglés, francés, alemán, italiano o portugués.",
+   "No superar el límite máximo de meses de movilidad permitido por nivel educativo en el programa Erasmus+."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "universidad",
+   "movilidad",
+   "estudios",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:16:15.499Z"
+ },
+ "iaIntentos": 0
+}

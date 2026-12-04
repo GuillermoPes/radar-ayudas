@@ -1,0 +1,72 @@
+{
+ "id": "946346",
+ "slug": "convocatoria-de-ayudas-para-realizar-estancias-predoctorales-en-universidades-y-946346",
+ "titulo": "Convocatoria de ayudas para realizar estancias predoctorales en Universidades y Centros de Investigación extranjeros para estudiantes de doctorado de la UCLM, año 2027.",
+ "organo": "UNIVERSIDAD DE CASTILLA-LA MANCHA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2026-12-03",
+ "finSolicitud": "2026-12-17",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.uclm.es/es/global/promotores/organos-de-gobierno/vicerrectorado-de-investigacion-y-politica-cientifica/convocatorias-ppropio/pp2026/movilidad-2027",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946346",
+ "documentos": [
+  {
+   "id": "1568383",
+   "nombre": "Convocatoria_ayudas_estancias-extrnjro_predoc_UCLM_27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568383"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:37.544Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia estancias predoctorales de 1 a 3 meses en universidades y centros de investigación extranjeros para estudiantes de doctorado de la UCLM. Su objetivo es fomentar la obtención de la mención de Doctorado Internacional. La cuantía máxima es de 1.500 euros mensuales para alojamiento y manutención, más una bolsa de viaje de hasta 600 euros según el país de destino.",
+  "paraQuien": "Estudiantes de doctorado de la Universidad de Castilla-La Mancha (UCLM).",
+  "cuantia": "Máximo de 1.500 euros al mes para alojamiento y manutención, más bolsa de viaje de hasta 600 euros.",
+  "plazo": "Del 3 de diciembre de 2026 al 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Estar matriculado en un programa oficial de doctorado de la UCLM en segundo año o posteriores en el curso 2026-27.",
+   "No haber realizado una estancia predoctoral en el extranjero de duración igual o superior a 3 meses con anterioridad.",
+   "No estar en posesión del título de doctor en la fecha de finalización de la estancia.",
+   "Contar con carta de invitación del departamento o centro receptor y memoria del proyecto."
+  ],
+  "tags": [
+   "doctorado",
+   "uclm",
+   "estancias",
+   "investigación",
+   "becas",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:41:56.399Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,76 @@
+{
+ "id": "944907",
+ "slug": "convocatoria-de-la-subvencion-destinada-a-atender-determinados-gastos-de-la-944907",
+ "titulo": "CONVOCATORIA DE LA SUBVENCIÓN DESTINADA A ATENDER DETERMINADOS GASTOS DE LA VIVIENDA HABITUAL DE PERSONAS CON TÍTULO DE FAMILIA MONOPARENTAL 2026",
+ "organo": "AYUNTAMIENTO DE ARGENTONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2026-11-26",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 5000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://cido.diba.cat/subvencions/22289889/subvencions-destinades-a-palliar-despeses-de-lloguer-o-hipoteca-de-lhabitatge-habitual-a-persones-fisiques-amb-el-titol-de-familia-monoparental-ajuntament-dargentona",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944907",
+ "documentos": [
+  {
+   "id": "1563509",
+   "nombre": "Convocatòria_subvenció_monoparentals_2026_-_CATALÀ.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563509"
+  },
+  {
+   "id": "1563508",
+   "nombre": "CONVOCATORIA_SUBVENCIÓN_PARA_FAMILIAS_MONOPARENTALES-_CASTELLANO.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563508"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:58.558Z",
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Argentona destinada a paliar gastos de alquiler o hipoteca de la vivienda habitual para personas con título de familia monoparental. El importe máximo individual es de 500 euros y el presupuesto total de la convocatoria es de 5.000 euros.",
+  "paraQuien": "Personas físicas empadronadas en Argentona con el título de familia monoparental que no desarrollen actividad económica.",
+  "cuantia": "Importe máximo individual de 500 euros por persona beneficiaria.",
+  "plazo": "15 días naturales desde la publicación del extracto de la convocatoria en el BOPB.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser titular del carnet de familia monoparental según normativa vigente.",
+   "Estar empadronado en la vivienda para la cual se solicita la subvención en Argentona.",
+   "La suma de los ingresos nets de la unidad familiar no puede exceder 1,6 veces el Indicador de Renda de Suficiència de Catalunya (IRSC) anual del miembro principal.",
+   "No estar comprendido en los supuestos previstos en el artículo 13.2 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "familia monoparental",
+   "alquiler",
+   "hipoteca",
+   "vivienda habitual",
+   "argentona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:28:08.255Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,89 @@
+{
+ "id": "944769",
+ "slug": "orden-de-18-de-noviembre-de-2026-por-la-que-se-convocan-ayudas-destinadas-a-la-944769",
+ "titulo": "ORDEN de 18 de noviembre de 2026 por la que se convocan ayudas destinadas a la preparación y aplicación de los planes de producción y comercialización de organizaciones de productores pesqueros y asociaciones de org...   procedimiento PE155C",
+ "organo": "CONSELLERÍA DEL MAR",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2026-11-28",
+ "finSolicitud": "2026-12-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "03",
+   "nombre": "Pesca y acuicultura"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 3550000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/dog/Publicados/2024/20241007/AnuncioG0427-260924-0004_es.html",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944769",
+ "documentos": [
+  {
+   "id": "1563151",
+   "nombre": "Orde PE155C Castellano_20261125_130219.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563151"
+  },
+  {
+   "id": "1563154",
+   "nombre": "PE155C-Galego_20261125_130446.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563154"
+  },
+  {
+   "id": "1563153",
+   "nombre": "PE155C-Castelán_20261125_130343.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563153"
+  },
+  {
+   "id": "1563152",
+   "nombre": "Orde PE155C Galego_20261125_130241.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563152"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:48:29.550Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la preparación y aplicación de planes de producción y comercialización para organizaciones de productores pesqueros y sus asociaciones en Galicia. Se dirige a entidades del sector pesquero y acuícola, ofreciendo un presupuesto total de 3.550.000 euros con una intensidad general del 75% y la opción de solicitar un anticipo del 25%.",
+  "paraQuien": "Organizaciones de productores pesqueros y asociaciones en Galicia dadas de alta en el registro correspondiente.",
+  "cuantia": "3.550.000,00 euros en total, con una intensidad general de ayuda del 75%",
+  "plazo": "Un mes para el anticipo y un mes para la ayuda tras su apertura oficial",
+  "finSolicitud": "2026-12-28",
+  "requisitos": [
+   "Estar dadas de alta en el Registro de organizaciones profesionales del sector pesquero y acuícola.",
+   "Haber obtenido la aprobación del plan de producción y comercialización para el anticipo o del informe anual de actividades para la ayuda.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No ser deudoras por reintegro de subvenciones y cumplir con la normativa del FEMPA."
+  ],
+  "tags": [
+   "pesca",
+   "acuicultura",
+   "galicia",
+   "subvencion",
+   "fempa",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:33:26.901Z"
+ },
+ "iaIntentos": 0
+}

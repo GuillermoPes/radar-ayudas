@@ -59,6 +59,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:40.147Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Cornellà de Llobregat financia la campaña de promoción del comercio local a través de la tarjeta monedero compraaprop. Va dirigida a personas físicas residentes en el municipio. El presupuesto total de la convocatoria es de 1.000.000 de euros.",
+  "paraQuien": "Personas físicas empadronadas en Cornellà de Llobregat.",
+  "cuantia": "No especificado en el extracto disponible.",
+  "plazo": "Del 01/12/2026 al 02/02/2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Estar empadronado en Cornellà de Llobregat.",
+   "No desarrollar actividad económica según la convocatoria."
+  ],
+  "tags": [
+   "cornellà",
+   "comercio local",
+   "tarjeta monedero",
+   "subvención",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:32:18.562Z"
+ },
  "iaIntentos": 0
 }

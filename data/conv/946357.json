@@ -1,0 +1,76 @@
+{
+ "id": "946357",
+ "slug": "ayudas-para-la-reestructuracion-y-la-reconversion-de-vina-correspondientes-a-la-946357",
+ "titulo": "Ayudas para la reestructuración y la reconversión de viña, correspondientes a la Intervención Sectorial del Vino (ISV 2024-2027). Quinta convocatoria.",
+ "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-02-26",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17475",
+ "urlSede": "http://www.caib.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946357",
+ "documentos": [
+  {
+   "id": "1568401",
+   "nombre": "imp_aj_54.22_reestructuraci___vinya__cat_.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568401"
+  },
+  {
+   "id": "1568399",
+   "nombre": "imp_aj_54.22_res._reestructuraci___vinya__cast_.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568399"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:35.563Z",
+ "ia": {
+  "resumen": "Ayudas para financiar la reestructuración y reconversión de viñedos en las Illes Balears. Van dirigidas a viticultores y pymes del sector para cubrir costes de ejecución y compensar pérdidas de ingresos. El presupuesto total de la convocatoria es de 100.000 euros.",
+  "paraQuien": "Viticultores y pymes del sector vitivinícola en las Illes Balears.",
+  "cuantia": "100.000 euros de presupuesto total, con porcentajes de ayuda según el tipo de operación y baremos estándar de costos unitarios.",
+  "plazo": "Del 1 de enero de 2027 al 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Las vinyes s'han de destinar a la producció de raïm per a vinificació.",
+   "Complir la normativa vigent de plantacions de vinya i declaracions obligatòries.",
+   "Tenir una superfície total reestructurada o reconvertida d'almenys 0,5 hectàrees.",
+   "Estar al corrent de les obligacions tributàries i amb la Seguretat Social."
+  ],
+  "tags": [
+   "viña",
+   "agricultura",
+   "subvención",
+   "baleares",
+   "reconversión"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:41:51.950Z"
+ },
+ "iaIntentos": 0
+}

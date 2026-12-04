@@ -1,0 +1,96 @@
+{
+ "id": "944857",
+ "slug": "convocatoria-subvenciones-comunidades-asturianas-de-espana-con-reconocimiento-de-944857",
+ "titulo": "CONVOCATORIA SUBVENCIONES COMUNIDADES ASTURIANAS DE ESPAÑA CON RECONOCIMIENTO DE ASTURIANÍA DEL AÑO 2027",
+ "organo": "CONSEJERÍA DE PRESIDENCIA, RETO DEMOGRÁFICO, IGUALDAD Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2026-12-25",
+ "finSolicitud": "2027-01-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 380000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://miprincipado.asturias.es/bopa/2025/05/14/2025-03761.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944857",
+ "documentos": [
+  {
+   "id": "1564056",
+   "nombre": "RESOLUCION CENTROS ESPAÑA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564056"
+  },
+  {
+   "id": "1564057",
+   "nombre": "01._Solicitud_normalizada_20250513_142030_15702550467707364545.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564057"
+  },
+  {
+   "id": "1564061",
+   "nombre": "05. Protección de datos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564061"
+  },
+  {
+   "id": "1564059",
+   "nombre": "03._Anexo_III._Certificado_de_los_gastos_ordinarios__20250513_142125_15702550245466357271.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564059"
+  },
+  {
+   "id": "1564060",
+   "nombre": "04._Anexo_IV._Cuenta_justificativa_de_la_subvención_20250513_142207_15702551224452771277.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564060"
+  },
+  {
+   "id": "1564058",
+   "nombre": "02._Anexo_II_Relación_de_miembros_de_los_grupos_de_cultura_y-o_deporte_tradicional_asturiano_20250513_141937_15702551272420127671.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564058"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:48:09.547Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades culturales, gastos de funcionamiento, intereses hipotecarios de sedes e inversiones para Comunidades Asturianas. La cuantía global asciende a 380.000 euros, con límites específicos por entidad según cada línea de actuación. Las ayudas se dirigen a Comunidades Asturianas en España con reconocimiento de asturianía.",
+  "paraQuien": "Comunidades Asturianas de España con reconocimiento de asturianía.",
+  "cuantia": "380.000 euros en total, con máximos por entidad de 20.000 euros (línea 1), 7.500 euros (línea 2), 3.000 euros (línea 3) y 35.000 euros (línea 4).",
+  "plazo": "20 días hábiles desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial del Principado de Asturias.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Contar con el reconocimiento de asturianía.",
+   "Presentar la solicitud en el modelo normalizado a través de la sede electrónica del Principado de Asturias.",
+   "Disponer de certificado electrónico en calidad de representante de entidad jurídica.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "asturias",
+   "cultura",
+   "subvencion",
+   "emigracion",
+   "comunidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:29:38.177Z"
+ },
+ "iaIntentos": 0
+}

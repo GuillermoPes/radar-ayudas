@@ -1,0 +1,76 @@
+{
+ "id": "945882",
+ "slug": "xv-concurso-pintura-rapida-ribes-villalba-guadassuar-2027-945882",
+ "titulo": "XV Concurso Pintura Rápida \"RIBES VILLALBA\" Guadassuar 2027",
+ "organo": "AYUNTAMIENTO DE GUADASSUAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": "2027-01-16",
+ "finSolicitud": "2027-01-17",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 1000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.guadassuar.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945882",
+ "documentos": [
+  {
+   "id": "1567154",
+   "nombre": "1. Bases XV PINTURA RÀPIDA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567154"
+  },
+  {
+   "id": "1567153",
+   "nombre": "1. Bases XV PINTURA RÀPIDA Cas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567153"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:55.544Z",
+ "ia": {
+  "resumen": "Este concurso financia la creación artística a través del XV Concurso de Pintura Rápida de Guadassuar. Está dirigido a personas físicas que no desarrollan actividad económica y otorga un premio patrocinado de 1.000 euros para el ganador. La inscripción se realiza el 16 de enero de 2027.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1.000 euros para uno de los premios patrocinados.",
+  "plazo": "El 16 de enero de 2027.",
+  "finSolicitud": "2027-01-17",
+  "requisitos": [
+   "Presentar un soporte rígido con emprimación lisa y monocolor de entre 70 cm y 120 cm.",
+   "El tema de la obra debe ser Guadassuar, carrers, places, gents.",
+   "Realizar la inscripción el mismo día del concurso en el Centre Cultural de Guadassuar.",
+   "Entregar la obra firmada en el horario establecido."
+  ],
+  "tags": [
+   "pintura",
+   "arte",
+   "concurso",
+   "guadassuar",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:56:56.697Z"
+ },
+ "iaIntentos": 0
+}

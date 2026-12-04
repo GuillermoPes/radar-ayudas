@@ -1,0 +1,77 @@
+{
+ "id": "945099",
+ "slug": "bases-reguladoras-de-la-convocatoria-anual-de-subvenciones-destinadas-a-los-945099",
+ "titulo": "bases reguladoras de la convocatoria anual de subvenciones destinadas a los clubes, entidades deportivas, deportistas de élite y centros escolares, para el ejercicio 2027",
+ "organo": "AYUNTAMIENTO DE XÀTIVA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2026-12-07",
+ "finSolicitud": "2026-12-22",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 291000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://xativa.sedelectronica.es/",
+ "urlSede": "https://xativa.sedelectronica.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945099",
+ "documentos": [
+  {
+   "id": "1563963",
+   "nombre": "EDICTE BASES SUBV CONCURR ESPORTS valencià.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563963"
+  },
+  {
+   "id": "1563961",
+   "nombre": "EDICTO BASES SUBV CONCURR DEPORTES castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563961"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:09.539Z",
+ "ia": {
+  "resumen": "Subvenciones destinadas a fomentar la actividad deportiva, el deporte escolar y el apoyo a deportistas de élite en Xàtiva para el ejercicio 2027. Financia actividades de clubes, entidades deportivas, centros escolares y deportistas individuales con una dotación total de 291.000 euros.",
+  "paraQuien": "Clubs y entidades deportivas, centros escolares de Xàtiva y deportistas de élite.",
+  "cuantia": "291.000,00 euros en total, dividida en diferentes líneas de actividad.",
+  "plazo": "10 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el Butlletí Oficial de la Província de València.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal d'Associacions Veïnals de l'Ajuntament de Xàtiva y tener sede social allí (excepto línea E).",
+   "Estar al corriente en las obligaciones tributarias con Hacienda y la Seguridad Social, así como con el Ayuntamiento de Xàtiva.",
+   "Integrar deportistas con licencia federativa en vigor para el año 2027 o temporada 2026-2027, o licencia JOCSE.",
+   "Para la línea E, ser reconocido como deportista de alta competición, promoción, alt nivell o alt rendiment y estar empadronado en Xàtiva los últimos tres años."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "xativa",
+   "ayudas",
+   "clubes",
+   "esportistes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:24:17.189Z"
+ },
+ "iaIntentos": 0
+}

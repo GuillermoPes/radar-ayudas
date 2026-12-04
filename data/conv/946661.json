@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:23.145Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Aljaraque convoca el II Concurso Escolar de Relatos Cortos de Navidad 2026 para promover la expresión literaria infantil. La ayuda consiste en premios en especie como lotes de libros, kits de escritura y libros electrónicos para los alumnos ganadores. No está dirigido a autónomos ni empresas.",
+  "paraQuien": "Alumnos de Educación Primaria matriculados en los CEIP del municipio de Aljaraque.",
+  "cuantia": "Premios valorados entre 50 y 100 euros aproximadamente según categoría.",
+  "plazo": "Del 3 de diciembre de 2026 al 11 de diciembre de 2026 a las 14 horas.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Estar matriculado en Educación Primaria en un CEIP del municipio de Aljaraque.",
+   "Presentar un relato original, inédito y de temática navideña.",
+   "Cumplir con los formatos de extensión establecidos según el medio de escritura.",
+   "Entregar la obra presencialmente en la Secretaría del centro educativo."
+  ],
+  "tags": [
+   "concurso",
+   "educacion",
+   "navidad",
+   "premios",
+   "huelva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:29:15.578Z"
+ },
  "iaIntentos": 0
 }

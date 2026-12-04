@@ -1,0 +1,77 @@
+{
+ "id": "946385",
+ "slug": "ayudas-al-estudio-para-alumnado-ganador-de-la-fase-local-de-la-olimpiada-de-946385",
+ "titulo": "Ayudas al estudio para alumnado ganador de la fase local de la Olimpiada de Lingüística, curso académico 2026-2027",
+ "organo": "UNIVERSITAT DE VALÈNCIA (ESTUDI GENERAL)",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-15",
+ "textoInicio": "Al dia siguiente a la publicación del extracto de la convocatoria en el DOGV",
+ "textoFin": "Finaliza el 15 de enero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.3",
+   "nombre": "Educación secundaria y educación postsecundaria no terciaria"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.uv.es/diuvdocs/Olimpiades/Olimpiada_Linguistica/Resolucion_OlimpLinguistica_def_26-27_sp_def_firmado.pdf",
+ "urlSede": "https://www.uv.es/sede-electronica/es/sede-electronica-uv.html",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946385",
+ "documentos": [
+  {
+   "id": "1568486",
+   "nombre": "resolucion_i_bases-val.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568486"
+  },
+  {
+   "id": "1568485",
+   "nombre": "resolucion_y_bases-cas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568485"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:27.542Z",
+ "ia": {
+  "resumen": "Ayudas al estudio dirigidas al alumnado ganador de la fase local de la Olimpiada Lingüística en la Universitat de València. Financia con 1.000 euros a cada uno de los tres estudiantes ganadores matriculados en un grado de la UV. Su finalidad es premiar la excelencia académica y estimular la reflexión sobre el lenguaje.",
+  "paraQuien": "Alumnado matriculado en 1º o 2º de batxillerat en centros de la provincia de València.",
+  "cuantia": "1.000 euros por beneficiario (importe total de 3.000 euros).",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria hasta el 15 de enero de 2027.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar matriculado en primero o segundo de batxillerat en un centro de la provincia de València.",
+   "Obtener uno de los tres mejores resultados en la prueba de selección de la fase local.",
+   "Matricularse en el primer curs de una titulación de grado de la Universitat de València durante los dos cursos lectivos siguientes.",
+   "Disponer de las autorizaciones legales correspondientes para la participación y tratamiento de datos."
+  ],
+  "tags": [
+   "educación",
+   "universidad",
+   "valencia",
+   "ayudas",
+   "estudiantes",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:39:31.032Z"
+ },
+ "iaIntentos": 0
+}

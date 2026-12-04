@@ -1,0 +1,70 @@
+{
+ "id": "944655",
+ "slug": "convocatoria-de-subvenciones-para-para-la-realizacion-de-trabajos-de-944655",
+ "titulo": "Convocatoria de subvenciones para para la realización de trabajos de investigaión sobre la provincia de Huesca en el año 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE HUESCA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2026-11-27",
+ "finSolicitud": "2026-12-29",
+ "textoInicio": "Día siguiente a la publicación de extracto en BOP",
+ "textoFin": "20 días hábiles desde día siguiente a publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "80",
+   "nombre": "Servicios de investigación y seguridad"
+  }
+ ],
+ "regiones": [
+  "ES241 - Huesca"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 60000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://diputaciondehuesca.transparencialocal.gob.es/es_ES/categoria/normativa",
+ "urlSede": "https://www.dphuesca.es/convocatoriasubvenciones",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944655",
+ "documentos": [
+  {
+   "id": "1562888",
+   "nombre": "Decreto Nº 4523 de 23_11_2026 _Aprobación convocatoria de subvenciones _Ayudas a la investigación IEA 2027__ - SEGRA 1096569.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562888"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:00.558Z",
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Huesca financia la realización de trabajos de investigación en Ciencias, Humanidades y Artes referidos a la provincia. Está dirigida a investigadores personas físicas que no desarrollan actividad económica. El importe máximo por ayuda es de 6.000 euros, cubriendo hasta el 80% del gasto subvencionable.",
+  "paraQuien": "Investigadores como personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Máximo 6.000 euros por ayuda, hasta el 80% del gasto subvencionable.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Huesca.",
+  "finSolicitud": "2026-12-29",
+  "requisitos": [
+   "No incurrir en las causas del artículo 13 de la Ley General de Subvenciones.",
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Hallarse al corriente de obligaciones tributarias y de reintegro con la Diputación Provincial de Huesca."
+  ],
+  "tags": [
+   "huesca",
+   "investigación",
+   "subvención",
+   "cultura",
+   "diputación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:36:56.360Z"
+ },
+ "iaIntentos": 0
+}

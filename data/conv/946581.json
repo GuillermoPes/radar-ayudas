@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:52.147Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia las indemnizaciones para agricultores y proveedores de material vegetal por la adopción de medidas fitosanitarias obligatorias y erradicación de material afectado por Potexvirus citriflavivenae en la Comunitat Valenciana. El presupuesto global máximo es de 700.000 euros.",
+  "paraQuien": "Titulares de explotaciones agrícolas y proveedores de material vegetal con parcelas infectadas en la Comunitat Valenciana.",
+  "cuantia": "Importe global máximo de 700.000 euros, cuantificado según baremo por hectárea o por número de árboles.",
+  "plazo": "Un mes a partir del día siguiente a la publicación para destrucciones ya efectuadas, o un mes desde el día siguiente a la fecha del acta de finalización para destrucciones posteriores.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de explotaciones agrícolas de la Comunitat Valenciana o en el ROPVEG.",
+   "Tener parcelas declaradas infectadas por Potexvirus citriflavivenae.",
+   "Tener ordenada la adopción de medidas fitosanitarias mediante resolución de la dirección general competente.",
+   "Presentar la solicitud de forma electrónica en la sede de la Generalitat."
+  ],
+  "tags": [
+   "agricultura",
+   "sanidad vegetal",
+   "subvencion",
+   "comunitat valenciana",
+   "fitosanitarios",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:33:54.814Z"
+ },
  "iaIntentos": 0
 }

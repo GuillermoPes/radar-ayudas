@@ -1,0 +1,75 @@
+{
+ "id": "944622",
+ "slug": "concesion-de-bonos-comercio-para-fomentar-la-compra-en-comercio-local-944622",
+ "titulo": "CONCESIÓN DE BONOS COMERCIO PARA FOMENTAR LA COMPRA EN COMERCIO LOCAL",
+ "organo": "MANCOMUNIDAD INTERMUNICIPAL BARRIO DEL CRISTO ALDAIA-QUART DE POBLET",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2026-11-25",
+ "finSolicitud": "2026-12-11",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 1500,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://barriodelcristo.sedelectronica.es/catalog/t/a96835f4-5214-4258-8d8b-47439196226b",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944622",
+ "documentos": [
+  {
+   "id": "1562796",
+   "nombre": "DECRETO 2026-0416 [Decreto premios BONO COMERCIO 2026].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562796"
+  },
+  {
+   "id": "1562791",
+   "nombre": "_BASES Y CONVOCATORIA  BONO COMERCIO   2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562791"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:09.545Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Mancomunidad Intermunicipal del Barrio del Cristo Aldaia-Quart de Poblet financia bonos comercio para fomentar la compra en el comercio local. Está dirigida a pymes y personas físicas que desarrollan actividad económica en el sector del comercio. El presupuesto total de la ayuda asciende a 1.500 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector del comercio al por mayor y al por menor en Valencia.",
+  "cuantia": "1500 euros de presupuesto total para la convocatoria.",
+  "plazo": "Del 25 de noviembre de 2026 al 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Desarrollar actividad económica en el sector de comercio al por mayor y al por menor.",
+   "Tener la condición de PYME o persona física.",
+   "Cumplir con los requisitos establecidos en la normativa general de subvenciones."
+  ],
+  "tags": [
+   "bono comercio",
+   "comercio local",
+   "valencia",
+   "ayudas autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:39:01.062Z"
+ },
+ "iaIntentos": 0
+}

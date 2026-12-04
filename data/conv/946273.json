@@ -1,0 +1,80 @@
+{
+ "id": "946273",
+ "slug": "iii-concurso-de-fachadas-y-x-de-escaparates-y-decoracion-navidena-946273",
+ "titulo": "III CONCURSO DE FACHADAS Y X DE ESCAPARATES Y DECORACIÓN NAVIDEÑA",
+ "organo": "AYUNTAMIENTO DE LLANES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2026-12-08",
+ "finSolicitud": "2026-12-23",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 2250,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ayuntamientodellanes.com/",
+ "urlSede": "https://www.ayuntamientodellanes.com/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946273",
+ "documentos": [
+  {
+   "id": "1568177",
+   "nombre": "RESOLUCION CONCURSO FACHADAS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568177"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:51.556Z",
+ "ia": {
+  "resumen": "Este concurso premia la decoración navideña de fachadas y escaparates de establecimientos en el Concejo de Llanes. Está dirigido a negocios locales para fomentar la ambientación navideña y apoyar el sector comercial. Los premios varían entre 100 y 500 euros según la categoría.",
+  "paraQuien": "Establecimientos y negocios situados en el Concejo de Llanes.",
+  "cuantia": "Premios para fachadas de 500 €, 300 € y 200 €; premios para escaparates de 500 €, 300 €, 200 €, 150 € y 100 €.",
+  "plazo": "Hasta el 23 de diciembre de 2026 a las 18:00 horas.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Estar ubicado en el Concejo de Llanes.",
+   "Inscribirse en la Oficina de Turismo antes del plazo establecido.",
+   "Mantener la decoración navideña hasta el 6 de enero de 2027.",
+   "Colocar el dorsal identificativo en un lugar visible de la fachada."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "premios",
+   "llanes",
+   "escaparates",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:44:33.302Z"
+ },
+ "iaIntentos": 0
+}

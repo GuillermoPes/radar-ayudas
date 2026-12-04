@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:26.149Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Alicante financia contratos destinados a la formación predoctoral. Va dirigida a personas físicas que no desarrollan actividad económica. Cuenta con un presupuesto total de 30.000 euros para la presente línea.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "30.000 euros (presupuesto total de la convocatoria)",
+  "plazo": "Del 03/05/2027 al 14/05/2027",
+  "finSolicitud": "2027-05-14",
+  "requisitos": [
+   "Disponer del número identificativo ORCID.",
+   "Estar al día de las obligaciones como beneficiario de convocatorias anteriores.",
+   "Cumplir los requisitos específicos de la ayuda en la fecha de fin de plazo de presentación de solicitudes."
+  ],
+  "tags": [
+   "universidad",
+   "doctorado",
+   "investigación",
+   "alicante",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:29:31.325Z"
+ },
  "iaIntentos": 0
 }

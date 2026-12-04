@@ -1,0 +1,76 @@
+{
+ "id": "945238",
+ "slug": "subvenciones-cocrea-bibliolab-para-financiar-proyectos-de-creacion-comunitaria-945238",
+ "titulo": "Subvenciones Cocrea Bibliolab para financiar proyectos de creación comunitaria que se desarrollen en una o más bibliotecas o bibliobuses del Sistema de Lectura Pública de Cataluña en la província de Barcelona, 2027-2028",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-29",
+ "textoInicio": "Al día siguiente de la fecha de publicación del extracto de la presente convocatoria en BOPB",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diba.cat/documents/446885/0/Ordenan%C3%A7a+General+Subvencions+17.pdf/01e71b5c-561b-4c94-a7a9-584247c623e5",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945238",
+ "documentos": [
+  {
+   "id": "1564409",
+   "nombre": "Bases específiques Cocrea 2027- català.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564409"
+  },
+  {
+   "id": "1564407",
+   "nombre": "bases específiques Cocrea 2027 castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564407"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:41.560Z",
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de creación comunitaria que se desarrollen en bibliotecas o bibliobusos del Sistema de Lectura Pública de Cataluña en la provincia de Barcelona durante el periodo 2027-2028. Va dirigida a entidades privadas sin ánimo de lucro y cooperativas que cumplan los requisitos específicos. La cuantía máxima es de 10.000 euros por proyecto.",
+  "paraQuien": "Personas jurídicas privadas no lucrativas y cooperativas con domicilio social o delegación en la provincia de Barcelona.",
+  "cuantia": "Máximo de 10.000 euros por proyecto, cubriendo entre el 50% y el 75% del presupuesto total.",
+  "plazo": "Desde el día siguiente de la publicación del extracto en el BOPB hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente sin ánimo de lucro.",
+   "Tener el domicilio social o delegación permanente en un municipio de la provincia de Barcelona.",
+   "Presentar el compromiso de adhesión del ayuntamiento o biblioteca colaboradora.",
+   "No estar afectada por las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "bibliotecas",
+   "cultura",
+   "barcelona",
+   "subvencion",
+   "comunitario"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:21:32.034Z"
+ },
+ "iaIntentos": 0
+}

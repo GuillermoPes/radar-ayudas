@@ -1,0 +1,74 @@
+{
+ "id": "946201",
+ "slug": "ayudas-a-la-inversion-en-industrias-agroalimentarias-convocatoria-2027-946201",
+ "titulo": "Ayudas a la inversión en industrias agroalimentarias. Convocatoria 2027.",
+ "organo": "DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-02-26",
+ "textoInicio": "11 de enero de 2027",
+ "textoFin": "26 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "10",
+   "nombre": "Industria alimentaria"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 1000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/ayudas-a-la-inversion-en-industrias-agroalimentarias-2027",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946201",
+ "documentos": [
+  {
+   "id": "1568030",
+   "nombre": "Resolución de aprobación de las BBRR_2027_496E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568030"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:06.545Z",
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona inversiones en activos materiales o inmateriales destinadas a la transformación, comercialización o desarrollo de productos agroalimentarios en Navarra. Está dirigida a empresas y autónomos del sector que cumplan con los requisitos de la convocatoria. La cuantía máxima varía según el tipo de empresa y proyecto, alcanzando hasta 2.000.000 de euros por planta productiva para productos del Anexo I del TFUE.",
+  "paraQuien": "Empresas y personas físicas que desarrollen actividad económica en el sector agroalimentario en Navarra.",
+  "cuantia": "Presupuesto total de la convocatoria de 1.000.000 euros para la línea A y 12.500.000 euros para la línea B, con un límite máximo de ayuda de 2.000.000 euros por planta productiva.",
+  "plazo": "Del 11 de enero de 2027 al 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Realizar la inversión a subvencionar en Navarra.",
+   "Desarrollar actividades de transformación, comercialización o desarrollo de productos agroalimentarios.",
+   "Estar inscritas o haber solicitado la inscripción en el Registro Industrial de Navarra cuando proceda.",
+   "Cumplir con el presupuesto mínimo de proyecto según el personal de la planta productiva."
+  ],
+  "tags": [
+   "navarra",
+   "agroalimentaria",
+   "subvencion",
+   "inversion",
+   "pyme",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:46:58.223Z"
+ },
+ "iaIntentos": 0
+}

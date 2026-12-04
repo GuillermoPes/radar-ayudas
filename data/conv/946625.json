@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:39.144Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la realización de la Campaña de Esquí Escolar 2027 a través de las Comarcas de la provincia de Huesca. Cuenta con un presupuesto total de 340.000 euros aportados por la Diputación Provincial de Huesca. Va dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "340.000 euros en total",
+  "plazo": "Del 09/12/2026 al 22/12/2026",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Actuar en el ámbito de las Comarcas de la provincia de Huesca",
+   "Participar en la Campaña de Esquí Escolar 2027"
+  ],
+  "tags": [
+   "huesca",
+   "esqui",
+   "deportes",
+   "subvencion",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:32:10.735Z"
+ },
  "iaIntentos": 0
 }

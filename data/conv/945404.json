@@ -1,0 +1,77 @@
+{
+ "id": "945404",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-de-ayuda-a-la-maternidad-2026-en-945404",
+ "titulo": "CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES DE AYUDA A LA MATERNIDAD 2026 EN EL MUNICIPIO DE MOROS (Zaragoza",
+ "organo": "AYUNTAMIENTO DE MOROS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-31",
+ "textoInicio": "A PARTIR DE PUBLICACION EXTRACTO EN BOPZ ",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES243 - Zaragoza"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 1500,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://aytomoros.com/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945404",
+ "documentos": [
+  {
+   "id": "1565063",
+   "nombre": "BASES SUBVENCION  AYUDA A LA MATERNIDAD.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565063"
+  },
+  {
+   "id": "1565062",
+   "nombre": ".- ANUNCIO CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565062"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:05.556Z",
+ "ia": {
+  "resumen": "Subvención directa del Ayuntamiento de Moros para financiar los gastos inmediatos derivados de la maternidad y fomentar la natalidad local. Está dirigida a familias con nacimientos, adopciones o acogidas en 2026. La cuantía es de 1.500 euros por cada hijo.",
+  "paraQuien": "Familias con nacimientos, adopciones o acogidas en el municipio de Moros durante 2026.",
+  "cuantia": "1.500 euros por niño, abonados en pago único.",
+  "plazo": "Del 1 de enero al 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar empadronado y tener residencia efectiva en Moros al menos un año ininterrumpido antes de la solicitud.",
+   "Que el menor haya nacido, sido adoptado o acogido en el año natural 2026.",
+   "El menor también debe estar empadronado en Moros.",
+   "Permanecer residiendo en el municipio de Moros durante al menos un año después de la solicitud."
+  ],
+  "tags": [
+   "maternidad",
+   "ayudas",
+   "moros",
+   "natalidad",
+   "zaragoza",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:15:44.312Z"
+ },
+ "iaIntentos": 0
+}

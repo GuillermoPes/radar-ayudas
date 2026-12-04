@@ -111,6 +111,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:22.142Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Instituto Energético de Galicia (Inega) para financiar proyectos de ahorro y eficiencia energética en edificios existentes del sector terciario en Galicia. Está dirigido a autónomos, pymes y otros beneficiarios que realicen actuaciones como mejoras en la envolvente térmica, instalaciones térmicas, iluminación o sistemas de automatización.",
+  "paraQuien": "Autónomos, pymes y entidades propietarias o explotadoras de edificios del sector terciario en Galicia.",
+  "cuantia": "Depende del régimen de aplicación: hasta el 90% en minimis, 45% (con incrementos para pymes/medianas) en renovables, y 20% en eficiencia energética. Presupuesto total de 3.814.893,12 euros.",
+  "plazo": "Del 22 de diciembre de 2026 al 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Inversión mínima elixible de 50.000 euros por actuación (sin IVE).",
+   "Los edificios deben ubicarse en Galicia y haber finalizado antes del año 2026.",
+   "Acreditar una reducción del consumo de energía final mínima del 20%.",
+   "Los trabajos no podrán iniciarse con anterioridad a la fecha de presentación de la solicitud."
+  ],
+  "tags": [
+   "eficiencia energética",
+   "galicia",
+   "autónomos",
+   "pymes",
+   "subvenciones",
+   "inega"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:29:09.368Z"
+ },
  "iaIntentos": 0
 }

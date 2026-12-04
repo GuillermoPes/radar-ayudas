@@ -1,0 +1,76 @@
+{
+ "id": "945034",
+ "slug": "el-objetivo-de-la-ayuda-carnet-jove-de-comic-es-fomentar-y-promover-el-acceso-945034",
+ "titulo": "El objetivo de la ayuda Carnet Jove de Còmic es fomentar y promover el acceso profesional de los jóvenes dibujantes y guionistas de viñetas.",
+ "organo": "AGÈNCIA CATALANA DE LA JOVENTUT",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2026-12-02",
+ "finSolicitud": "2026-12-29",
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": "25 d'octubre de 2021",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 12000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1036031",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945034",
+ "documentos": [
+  {
+   "id": "1565796",
+   "nombre": "Resolució_Convocatòria_Versió en castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565796"
+  },
+  {
+   "id": "1565797",
+   "nombre": "DOR-023-26._Resolucio_Convocatoria_Ajut_Comic_2027._Text_Disposicio_Definitiu_signed.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565797"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:23.555Z",
+ "ia": {
+  "resumen": "Ayuda destinada a financiar la creación, edición y publicación de un proyecto de cómic para promover la profesionalización de jóvenes dibujantes y guionistas. Está dirigida a personas jóvenes titulares del Carné Joven de Cataluña con una cuantía total de 12.000 euros.",
+  "paraQuien": "Personas jóvenes titulares del Carné Joven de Cataluña.",
+  "cuantia": "12.000,00 euros.",
+  "plazo": "Desde las 9:00 horas del día siguiente de la publicación hasta las 15:00 horas del 29 de diciembre de 2026.",
+  "finSolicitud": "2026-12-29",
+  "requisitos": [
+   "Ser titular del Carné Joven de Cataluña.",
+   "Presentar un proyecto original, inédito y redactado en catalán.",
+   "Aportar sinopsis, descripción de personajes, cuatro páginas acabadas del cómic y un cuestionario.",
+   "Firmar las declaraciones responsables requeridas en la solicitud."
+  ],
+  "tags": [
+   "comic",
+   "jovenes",
+   "cultura",
+   "cataluna",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:25:15.776Z"
+ },
+ "iaIntentos": 0
+}

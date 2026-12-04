@@ -1,0 +1,87 @@
+{
+ "id": "945358",
+ "slug": "subvenciones-para-actividades-culturales-previstas-en-oiartzun-en-2027-945358",
+ "titulo": "Subvenciones para actividades culturales previstas en Oiartzun en 2027",
+ "organo": "AYUNTAMIENTO DE OIARTZUN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-01-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES21 - PAIS VASCO"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 85000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.oiartzun.eus/es/Subvenciones/Convocatorias_en_curso",
+ "urlSede": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=EU063",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945358",
+ "documentos": [
+  {
+   "id": "1564866",
+   "nombre": "2027 Bases y anexos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564866"
+  },
+  {
+   "id": "1564876",
+   "nombre": "LABURPENA.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564876"
+  },
+  {
+   "id": "1564875",
+   "nombre": "resumen.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564875"
+  },
+  {
+   "id": "1564872",
+   "nombre": "2027 oinarriak.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564872"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:12.541Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Oiartzun financia la organización de eventos culturales previstos en el municipio durante el año 2027. Está destinada a asociaciones que organicen actividades de interés cultural y la cuantía total del presupuesto asciende a 85.000 euros, distribuyéndose proporcionalmente entre las solicitudes aprobadas según baremos.",
+  "paraQuien": "Asociaciones y entidades que organicen eventos de interés cultural en Oiartzun.",
+  "cuantia": "85.000 euros de presupuesto total a repartir proporcionalmente según criterios de valoración.",
+  "plazo": "Del 1 al 31 de enero de 2027.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Organizar eventos culturales que se lleven a cabo en el municipio de Oiartzun.",
+   "Presentar una única solicitud por asociación recogiendo todas las actividades objeto de la ayuda.",
+   "No haber sido sancionada administrativa o penalmente por incurrir en discriminación por razón de sexo.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cultura",
+   "ayudas",
+   "oiartzun",
+   "eventos",
+   "asociaciones",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:18:45.107Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "945681",
+ "slug": "subvencion-anual-a-la-congregacion-de-la-mare-de-deu-dels-dolors-de-vic-945681",
+ "titulo": "SUBVENCIÓN ANUAL A LA CONGREGACIÓN DE LA MARE DE DÉU DELS DOLORS DE VIC",
+ "organo": "AYUNTAMIENTO DE VIC",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anunci/3002539/aprovacio-definitiva-de-l-ordenanca-general-de-subvencions-ajuntament-de-vic",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945681",
+ "documentos": [
+  {
+   "id": "1565724",
+   "nombre": "Text_acord_castellà.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565724"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:21.544Z",
+ "ia": {
+  "resumen": "Esta subvención de concesión directa del Ayuntamiento de Vic financia a la Congregació de la Mare de Déu dels Dolors. Cuenta con un presupuesto total de 3.000 euros para el ejercicio anual.",
+  "paraQuien": "PYMEs, personas físicas con actividad económica y entidades en Barcelona con actividades sanitarias y de servicios sociales.",
+  "cuantia": "3000 euros",
+  "plazo": "Desde el 2026-01-01 hasta el 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Pertenecer a los sectores de actividades sanitarias y de servicios sociales",
+   "Estar ubicado en Barcelona",
+   "Desarrollar actividad económica o ser persona jurídica"
+  ],
+  "tags": [
+   "ayuntamiento de vic",
+   "subvencion",
+   "barcelona",
+   "servicios sociales",
+   "sanitarias"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:02:02.493Z"
+ },
+ "iaIntentos": 0
+}

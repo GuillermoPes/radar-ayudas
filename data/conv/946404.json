@@ -1,0 +1,77 @@
+{
+ "id": "946404",
+ "slug": "ayudas-destinadas-a-la-implementacion-de-estrategias-de-desarrollo-rural-a-946404",
+ "titulo": "Ayudas destinadas a la implementación de estrategias de desarrollo rural a través del Ticket Rural en el marco del Plan estratégico de la PAC 2023-2027",
+ "organo": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-01",
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 3000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1037316",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946404",
+ "documentos": [
+  {
+   "id": "1568536",
+   "nombre": "RESOLUCIÓ TIQUET RURAL_2.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568536"
+  },
+  {
+   "id": "1568535",
+   "nombre": "RESOLUCIÓN TIQUET RURAL_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568535"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:23.560Z",
+ "ia": {
+  "resumen": "Aquesta ajuda financera a fons perdut està destinada a incentivar la creació d'activitats econòmiques no agràries i la creació o adquisició de microempreses en zones rurals de Catalunya. S'adreça a pimes i persones físiques que desenvolupen activitat econòmica en l'àmbit territorial LEADER. L'import màxim és de 35.000 euros per beneficiari en un pagament únic.",
+  "paraQuien": "Pimes i persones físiques que desenvolupen activitat econòmica en l'àmbit territorial LEADER de Catalunya.",
+  "cuantia": "Fins a 35.000 euros com a màxim per persona beneficiària (import a tant alçat).",
+  "plazo": "S'inicia l'endemà de la publicació de la Resolució en el Diari Oficial de la Generalitat de Catalunya i finalitza l'1 de març de 2027.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Crear una empresa o adquirir una empresa en traspàs o en relleu dedicada a una activitat econòmica no agrària.",
+   "Presentar la sol·licitud de manera telemàtica mitjançant l'aplicació SIDER.",
+   "Complir els requisits establerts en les bases reguladores per obtenir la condició de persona beneficiària.",
+   "Mantenir els compromisos i requisits durant el període de cinc anys."
+  ],
+  "tags": [
+   "tiquet rural",
+   "desenvolupament rural",
+   "leader",
+   "catalunya",
+   "emprenedoria",
+   "subvenció"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:39:13.021Z"
+ },
+ "iaIntentos": 0
+}

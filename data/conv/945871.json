@@ -1,0 +1,75 @@
+{
+ "id": "945871",
+ "slug": "bases-reguladoras-convocatoria-iv-concurso-escolar-de-villancicos-945871",
+ "titulo": "BASES REGULADORAS CONVOCATORIA IV CONCURSO ESCOLAR DE VILLANCICOS",
+ "organo": "AYUNTAMIENTO DE ALJARAQUE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2026-12-11",
+ "textoInicio": "uno de diciembre de dos mil veintiseis",
+ "textoFin": "once de diciembre de dos mil veintiseis a las 14,00 horas",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES615 - Huelva"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 600,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://aljaraque.sedelectronica.es/preview-document/5335c06e-2a25-498f-b285-f33e08419ff1/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945871",
+ "documentos": [
+  {
+   "id": "1568459",
+   "nombre": "DECRETO 2026-5703 (Resolución PR_2026_5959 - Resolución administrativa).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568459"
+  },
+  {
+   "id": "1566422",
+   "nombre": "DECRETO 2026-5293 BASES REGULADORAS CONVOCATORIA IV CONCURSO ESCOLAR DE VILLANCICOS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1566422"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:58.545Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para centros educativos en el IV Concurso Escolar de Villancicos organizado por el Ayuntamiento de Aljaraque. La cuantía total asciende a 600 euros distribuidos en dos premios de 300 euros cada uno para el IES y el CEIP ganadores. El plazo de presentación de solicitudes finaliza el 11 de diciembre de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, específicamente centros educativos IES y CEIP.",
+  "cuantia": "600 euros en total, divididos en dos premios de 300 euros para el IES ganador y el CEIP ganador.",
+  "plazo": "Del 1 de diciembre de 2026 al 11 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Participar en el IV Concurso Escolar de Villancicos",
+   "Ser un centro educativo tipo IES o CEIP",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "educación",
+   "concurso",
+   "villancicos",
+   "ayuntamiento",
+   "aljaraque"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:57:40.110Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,73 @@
+{
+ "id": "946417",
+ "slug": "expediente-3072336j-concurs-decoracio-nadalenca-de-balcons-i-facanes-2026-946417",
+ "titulo": "Expediente 3072336J: CONCURS DECORACIO NADALENCA DE BALCONS I FAÇANES 2026..",
+ "organo": "AYUNTAMIENTO DE PICASSENT",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2026-12-08",
+ "finSolicitud": "2026-12-13",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 1800,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dival.es/bop/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946417",
+ "documentos": [
+  {
+   "id": "1568556",
+   "nombre": "Convocatoria VII edició concus balcons nadalencs - SEFYCU 8769385.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568556"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:20.554Z",
+ "ia": {
+  "resumen": "Concurso de decoración navideña de balones y fachadas organizado por el Ayuntamiento de Picassent para premiar la creatividad en la ornamentación navideña. Se conceden varios premios económicos de 300 euros cada uno para los mejores balcones, calles y ambientaciones. Está dirigido a personas físicas o jurídicas de la localidad que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas o jurídicas de la localidad que no desarrollan actividad económica.",
+  "cuantia": "300 euros por cada premio establecido.",
+  "plazo": "Del 8 de diciembre de 2026 al 13 de diciembre de 2026.",
+  "finSolicitud": "2026-12-13",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones de la Ley General de Subvenciones.",
+   "Formalizar la inscripción en la Sede Electrónica del Ayuntamiento o de forma presencial.",
+   "Adjuntar una foto del balcón o fachada con la inscripción."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "picassent",
+   "premios",
+   "balcones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:38:53.811Z"
+ },
+ "iaIntentos": 0
+}

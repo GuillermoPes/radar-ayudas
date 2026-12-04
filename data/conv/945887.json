@@ -1,0 +1,71 @@
+{
+ "id": "945887",
+ "slug": "orden-1-de-diciembre-de-2026-de-la-consejeria-de-educacion-por-la-que-se-945887",
+ "titulo": "Orden 1 de diciembre de 2026, de la Consejería de Educación, por la que se convocan subvenciones llevadas a cabo por asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León para el curso 2026-2027.",
+ "organo": "CONSEJERÍA DE EDUCACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-05",
+ "textoInicio": "Día siguiente a la publicación de extracto de la convocatoria",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES41 - CASTILLA Y LEON"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 130000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bocyl.jcyl.es/boletines/2023/02/09/pdf/BOCYL-D-09022023-14.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945887",
+ "documentos": [
+  {
+   "id": "1567207",
+   "nombre": "365-2026 ORDEN_convocatoria_subv AMPAS_26_27_para BDNS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567207"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:54.544Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos en Castilla y León para el curso 2026-2027. Va dirigida a las AMPA inscritas en el censo de la Consejería de Educación y ofrece una cuantía individualizada máxima de 1.000 euros.",
+  "paraQuien": "Asociaciones de madres y padres de alumnos (AMPA) de Castilla y León.",
+  "cuantia": "Máximo 1.000,00 € por beneficiario.",
+  "plazo": "Hasta el 5 de febrero de 2027 incluido.",
+  "finSolicitud": "2027-02-05",
+  "requisitos": [
+   "Estar constituida como asociación de madres y padres de alumnos en centros docentes de Castilla y León y figurar inscrita en el censo de la Consejería de Educación.",
+   "Presentar un proyecto de actuación con las actividades subvencionables y un presupuesto económico desglosado.",
+   "Conseguir un mínimo de 3,5 puntos en los criterios de valoración.",
+   "Hallarse al corriente de las obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "educacion",
+   "ampas",
+   "castilla y leon",
+   "subvencion",
+   "participacion educativa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:56:48.980Z"
+ },
+ "iaIntentos": 0
+}

@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:13.153Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia el pago de las tasas de matrícula de doctorado para los beneficiarios de ayudas Grisolía y ACIF de la Generalitat Valenciana. Está destinada a personas físicas que no desarrollan actividad económica en el marco del programa propio de la Universidad de Alicante. El presupuesto total asignado para el conjunto de las ayudas de la convocatoria es de 20.000 euros.",
+  "paraQuien": "Personas beneficiarias de ayudas Grisolía y ACIF de la GVA que no desarrollan actividad económica.",
+  "cuantia": "20.000 euros (presupuesto total de la convocatoria)",
+  "plazo": "Del 03/05/2027 al 14/05/2027",
+  "finSolicitud": "2027-05-14",
+  "requisitos": [
+   "Disponer del número identificativo ORCID",
+   "Estar al corriente de las obligaciones con beneficiarios de convocatorias anteriores",
+   "Ser beneficiario de ayudas Grisolía y ACIF de la GVA",
+   "Cumplir los requisitos en la fecha de fin de plazo de presentación"
+  ],
+  "tags": [
+   "doctorado",
+   "universidad de alicante",
+   "grisolía",
+   "acif",
+   "matrícula"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:27:59.705Z"
+ },
  "iaIntentos": 0
 }

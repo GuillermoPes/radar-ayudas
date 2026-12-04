@@ -1,0 +1,71 @@
+{
+ "id": "945873",
+ "slug": "orden-de-la-consejeria-de-turismo-cultura-y-deportes-por-la-que-se-aprueba-la-945873",
+ "titulo": "Orden de la Consejería de Turismo, Cultura y Deportes por la que se aprueba la convocatoria de subvenciones en régimen de especial concurrencia, a ayuntamientos de la Región de Murcia, para la reparación, ampliación y mejora de instalaciones deportivas.",
+ "organo": "CONSEJERÍA DE TURISMO, CULTURA Y DEPORTES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-31",
+ "textoInicio": "al día siguiente de la publicación del extracto en el BORM",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 744966,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.borm.es/services/anuncio/ano/2026/numero/5015/pdf?id=845697",
+ "urlSede": "www.sede.carm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945873",
+ "documentos": [
+  {
+   "id": "1567142",
+   "nombre": "1-Orden Autorizacion y Convocatoria def (COPIA).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567142"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:56.542Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la reparación, ampliación y mejora de instalaciones deportivas municipales en la Región de Murcia. Está dirigida exclusivamente a ayuntamientos y cuenta con una cuantía máxima de 30.000 euros por beneficiario.",
+  "paraQuien": "Ayuntamientos de la Región de Murcia",
+  "cuantia": "Máximo de 30.000 euros por ayuntamiento",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación del extracto de la Orden en el BORM",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Ser un ayuntamiento de la Región de Murcia",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "Acreditar la titularidad de la instalación deportiva y que esté inscrita en el Censo de Instalaciones Deportivas",
+   "Haber justificado ayudas anteriores de la CARM"
+  ],
+  "tags": [
+   "deporte",
+   "ayuntamientos",
+   "murcia",
+   "subvencion",
+   "infraestructuras"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:57:02.867Z"
+ },
+ "iaIntentos": 0
+}

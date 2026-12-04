@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:37.171Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Cabildo de Gran Canaria convoca subvenciones para financiar gastos corrientes de proyectos de Carnaval de la edición 2027. Están dirigidas a entidades sin fines lucrativos y particulares que participen en las galas de la isla. Se financia hasta el 100% del coste de la actividad con importes máximos según la modalidad.",
+  "paraQuien": "Entidades sin fines lucrativos y particulares que realicen proyectos de Carnaval en Gran Canaria.",
+  "cuantia": "Hasta el 100% del coste total, con un máximo de 3.000 euros para murgas, comparsas y diseñadores, y 800 euros para drags.",
+  "plazo": "20 días hábiles a contar a partir del día siguiente a la fecha de publicación del anuncio de la formalización del convenio de colaboración.",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Haber participado al menos 2 veces en años distintos, en los últimos 2 años, en el Carnaval de cualquiera de los 21 municipios de Gran Canaria.",
+   "Tener sede o residencia habitual en la isla de Gran Canaria.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente de las obligaciones de justificación y reintegro de subvenciones anteriores del Cabildo de Gran Canaria."
+  ],
+  "tags": [
+   "carnaval",
+   "subvencion",
+   "gran canaria",
+   "cultura",
+   "ayudas",
+   "murgas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:32:03.056Z"
+ },
  "iaIntentos": 0
 }

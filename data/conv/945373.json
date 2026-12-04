@@ -1,0 +1,71 @@
+{
+ "id": "945373",
+ "slug": "bases-y-convocatoria-de-la-campana-de-promocion-comercial-navidad-2027-pasaporte-945373",
+ "titulo": "BASES Y CONVOCATORIA DE LA CAMPAÑA DE PROMOCIÓN COMERCIAL NAVIDAD 2027 “PASAPORTE DE LA NAVIDAD”",
+ "organo": "AYUNTAMIENTO DE CHIVA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2027-01-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "OTROS INSTRUMENTOS DE AYUDA"
+ ],
+ "urlBases": "https://chiva.sedelectronica.es/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945373",
+ "documentos": [
+  {
+   "id": "1564913",
+   "nombre": "BASES Y CONVOCATORIA DE LA CAMPAÑA DE PROMOCIÓN COMERCIAL NAVIDAD 2027 PASAPORTE DE LA NAVIDAD.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564913"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:10.558Z",
+ "ia": {
+  "resumen": "La campaña \"Pasaporte de la Navidad\" del Ayuntamiento de Chiva financia un total de 3.000 euros en premios mediante vales de compra para canjear en pequeños comercios locales. Está dirigida a personas mayores de 16 años que realicen compras en establecimientos del municipio. Los ganadores se seleccionan mediante un sorteo de tarjetas con cinco cuños.",
+  "paraQuien": "Personas físicas mayores de 16 años que realicen compras en comercios locales.",
+  "cuantia": "3.000 euros distribuidos en 7 premios (un primer premio de 1.000€, dos de 500€ y cuatro de 250€).",
+  "plazo": "Del 1 de diciembre de 2026 al 15 de enero de 2027 a las 20:00 horas.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Tener más de 16 años.",
+   "Realizar cinco compras en cinco establecimientos comerciales diferentes de Chiva entre el 1 de diciembre de 2026 y el 15 de enero de 2027.",
+   "Obtener los cinco cuños correspondientes en la tarjeta promocional.",
+   "Depositar la tarjeta debidamente cumplimentada en un establecimiento participante antes de que finalice el plazo."
+  ],
+  "tags": [
+   "comercio local",
+   "chiva",
+   "navidad",
+   "vales de compra",
+   "sorteo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:17:54.315Z"
+ },
+ "iaIntentos": 0
+}

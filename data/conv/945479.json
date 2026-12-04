@@ -1,0 +1,77 @@
+{
+ "id": "945479",
+ "slug": "ayudas-de-minimis-para-las-cuotas-del-sector-ecologico-del-ano-2026-operador-945479",
+ "titulo": "Ayudas de minimis para las cuotas del sector ecológico del año 2026 - OPERADOR ELABORADOR",
+ "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-29",
+ "textoInicio": "Desde el día siguiente a la publicación de la Resolución en el BOIB",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://boib.caib.es//pdf/2005043/mp4.pdf",
+ "urlSede": "http://www.caib.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945479",
+ "documentos": [
+  {
+   "id": "1565248",
+   "nombre": "AJ_66.26_-_Resolució_d'ajuda_quotes_Sector_Ecològic_2026_v5_REV_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565248"
+  },
+  {
+   "id": "1565247",
+   "nombre": "AJ_66.26_-_Resolució_d'ajuda_quotes_Sector_Ecològic_2026_v5_ES_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565247"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:50.544Z",
+ "ia": {
+  "resumen": "Ayuda destinada a sufragar los costes de las quotes de renovación del año 2026 abonadas al CBPAE por operadores productores y elaboradores. Financia el 80% de la despesa subvencionable con un importe máximo de 50.000,00 euros por persona beneficiaria. Va dirigida a PYMEs y personas físicas que desarrollan actividad económica inscritas en el Consell Balear de Producció Agrària Ecològica.",
+  "paraQuien": "Operadores productores y elaboradores inscritos en el Consell Balear de Producció Agrària Ecològica.",
+  "cuantia": "El 80% de la despesa subvencionable, con un límite máximo de 50.000,00 euros por beneficiario.",
+  "plazo": "Desde el día siguiente a la publicación de la Resolución en el BOIB hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar inscrito en el Consell Balear de Producció Agrària Ecològica como operador productor u operador elaborador a fecha de la solicitud.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber abonado las cuotas de renovación del año 2026 al CBPAE.",
+   "No estar incurso en las prohibiciones previstas en el Texto refundido de la Ley de subvenciones."
+  ],
+  "tags": [
+   "agricultura ecológica",
+   "illes balears",
+   "fogtiba",
+   "subvención",
+   "autónomos",
+   "minimis"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:09:39.129Z"
+ },
+ "iaIntentos": 0
+}

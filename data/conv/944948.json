@@ -1,0 +1,86 @@
+{
+ "id": "944948",
+ "slug": "resolucion-del-rector-de-la-universidad-de-burgos-por-la-que-se-publica-anexo-a-944948",
+ "titulo": "Resolución del Rector de la Universidad de Burgos, por la que se publica anexo a la convocatoria general abierta de la convocatoria de BIP nº 5 New Business with Open AI",
+ "organo": "UNIVERSIDAD DE BURGOS",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-15",
+ "textoInicio": "Desde el día siguiente a la publicación de este extracto en el Boletín Oficial de Castilla y León",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 5500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "BOCYL-D-15012020-3.html y otros formatos",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944948",
+ "documentos": [
+  {
+   "id": "1563591",
+   "nombre": "CONVOCATORIA AYUDAS BIP Nº 5.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563591"
+  },
+  {
+   "id": "1563600",
+   "nombre": "Anexo III. Declaración jurada país de residencia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563600"
+  },
+  {
+   "id": "1563597",
+   "nombre": "Anexo II-Declaración Responsable.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563597"
+  },
+  {
+   "id": "1563596",
+   "nombre": "Anexo I Formulario de solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563596"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:46.559Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la participación en el programa intensivo combinado Erasmus+ BIP titulado 'New Business with Open AI' organizado por la Universidad de Burgos. El importe máximo destinado a las ayudas de este anexo es de 5.500 euros. Está dirigido a estudiantes universitarios para explorar modelos de inteligencia artificial y desarrollar ideas de negocio.",
+  "paraQuien": "Estudiantes regulares matriculados en cualquier grado de la Universidad de Burgos en el curso 2026/2027.",
+  "cuantia": "El importe máximo de las ayudas de este anexo será de 5.500 €.",
+  "plazo": "Hasta el próximo 15 de enero de 2027.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar matriculado en cualquier grado de la Universidad de Burgos en el curso 2026/2027.",
+   "Haber sido aceptado para el BIP por la institución organizadora a través de la plataforma RUN-EU.",
+   "Acreditación de nivel de inglés B2 o superior mediante certificado reconocido.",
+   "Presentar la solicitud y la documentación obligatoria dentro del plazo establecido."
+  ],
+  "tags": [
+   "becas",
+   "erasmus",
+   "burgos",
+   "universidad",
+   "inteligencia artificial"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:27:11.228Z"
+ },
+ "iaIntentos": 0
+}

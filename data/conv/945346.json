@@ -1,0 +1,80 @@
+{
+ "id": "945346",
+ "slug": "resolucion-de-26-de-noviembre-de-2026-de-icex-espana-exportacion-e-inversiones-e-945346",
+ "titulo": "Resolución de 26 de noviembre de 2026 de ICEX España Exportación e Inversiones, E.P.E., por la que se convocan las Becas de Internacionalización Empresarial 52ª Promoción",
+ "organo": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2027-03-02",
+ "finSolicitud": "2027-03-16",
+ "textoInicio": null,
+ "textoFin": "a las 14:00 horas (en Madrid, España)",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "18",
+   "nombre": "Artes gráficas y reproducción de soportes grabados"
+  },
+  {
+   "codigo": "74",
+   "nombre": "Otras actividades profesionales, científicas y técnicas"
+  },
+  {
+   "codigo": "80",
+   "nombre": "Servicios de investigación y seguridad"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 15640900,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-3718",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945346",
+ "documentos": [
+  {
+   "id": "1564817",
+   "nombre": "report_Resolución Convocatoria Becas ICEX 52ª Promoción.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564817"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:15.557Z",
+ "ia": {
+  "resumen": "Ayuda económica para la realización de un máster universitario en gestión internacional y prácticas formativas en oficinas comerciales y empresas. Está dirigida a personas físicas con nacionalidad de la Unión Europea para facilitar su inserción laboral. La cuantía total máxima asciende a 15.640.900 euros con importes individualizados según la fase y el destino.",
+  "paraQuien": "Personas físicas con nacionalidad de un Estado miembro de la Unión Europea que cumplan los requisitos de titulación e idioma.",
+  "cuantia": "Cuantía total máxima de 15.640.900 euros, con dotaciones específicas por beneficiario según la fase formativa y el país de destino.",
+  "plazo": "Del 2 al 16 de marzo de 2027 hasta las 14:00 horas.",
+  "finSolicitud": "2027-03-16",
+  "requisitos": [
+   "Estar en posesión de la nacionalidad de un Estado miembro de la UE y haber residido en España al menos seis meses antes de la convocatoria.",
+   "Haber nacido a partir del 1 de enero de 1999.",
+   "Estar en posesión de una titulación universitaria superior de grado que permita el acceso a máster oficial.",
+   "Poseer un conocimiento avanzado de inglés de al menos nivel B2 y dominar el idioma español."
+  ],
+  "tags": [
+   "becas",
+   "internacionalizacion",
+   "icex",
+   "empleo",
+   "master",
+   "exportacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:18:58.827Z"
+ },
+ "iaIntentos": 0
+}

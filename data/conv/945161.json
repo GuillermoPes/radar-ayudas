@@ -1,0 +1,76 @@
+{
+ "id": "945161",
+ "slug": "concesion-de-subvenciones-destinadas-a-financiar-proyectos-y-actividades-de-las-945161",
+ "titulo": "Concesión de subvenciones, destinadas a financiar proyectos y actividades de las orquestas simfónicas o de cámara profesionales y estables con sede en la demarcación de Barcelona (excluyendo Barcelona ciudad) durante la temporada 2026-2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-20",
+ "textoInicio": "Al día siguiente de la fecha de publicación del extracto de la presente convocatoria en BOPB",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 140000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diba.cat/documents/446885/0/Ordenan%C3%A7a+General+Subvencions+17.pdf/01e71b5c-561b-4c94-a7a9-584247c623e5",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945161",
+ "documentos": [
+  {
+   "id": "1564250",
+   "nombre": "Bases específiques Orquestres simfòniques - Català.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564250"
+  },
+  {
+   "id": "1564249",
+   "nombre": "Bases específiques Orquestres simfòniques - castellà .pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564249"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:54.545Z",
+ "ia": {
+  "resumen": "Aquesta subvenció de la Diputació de Barcelona financia projectes i activitats d'orquestres simfòniques o de cambra professionals i estables durant la temporada 2026-2027. S'adreça a entitats sense ànim de lucre de la demarcació de Barcelona, excloent Barcelona ciutat. L'import total destinat és de 140.000 euros.",
+  "paraQuien": "Entitats privades sense ànim de lucre que gestionen orquestres simfòniques o de cambra professionals i estables a la demarcació de Barcelona (excloent Barcelona ciutat).",
+  "cuantia": "Pressupost total de 140.000 euros; l'import individualitzat es determina segons barems per punts (fins a 485 € per punt per a més de 85 punts) i no pot excedir el 50% del cost total del projecte.",
+  "plazo": "Fins al 20 de gener de 2027.",
+  "finSolicitud": "2027-01-20",
+  "requisitos": [
+   "Estar legalment constituïdes i inscrites en el registre corresponent com a entitats no lucratives.",
+   "Tenir el domicili social o la condició d'orquestra resident a la demarcació de Barcelona, excloent Barcelona ciutat.",
+   "Realitzar un mínim de vuit concerts oberts al públic entre l'1 de setembre de 2026 i el 31 d'agost de 2027.",
+   "Acreditar una trajectòria continuada d'activitat musical durant almenys les tres temporades anteriors."
+  ],
+  "tags": [
+   "cultura",
+   "orquestres",
+   "música",
+   "barcelona",
+   "subvencions"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:22:49.442Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,76 @@
+{
+ "id": "945872",
+ "slug": "vii-concurso-decoracion-navidena-2026-guadassuar-945872",
+ "titulo": "VII Concurso decoración navideña 2026 Guadassuar",
+ "organo": "AYUNTAMIENTO DE GUADASSUAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": "2026-12-14",
+ "finSolicitud": "2026-12-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 475,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.guadassuar.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945872",
+ "documentos": [
+  {
+   "id": "1567141",
+   "nombre": "1.2 VII Concurs engalanament nadalenc 2026 Guadassuar.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567141"
+  },
+  {
+   "id": "1567143",
+   "nombre": "1.1 VII Concurs engalanament nadalenc 2025 Guadassuar Castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567143"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:57.553Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para la decoración navideña de comercios y viviendas en Guadassuar. Va dirigida a personas físicas y pymes con actividad o residencia en el municipio. La cuantía total máxima estimada es de 475 euros repartida en varias categorías.",
+  "paraQuien": "PYME y personas físicas con comercio o vivienda en Guadassuar",
+  "cuantia": "475 euros en total (150 euros primer premio y 75 euros finalista para comercios)",
+  "plazo": "Del 14 al 18 de desembre de 2026",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ubicación del comercio o vivienda en el término municipal de Guadassuar",
+   "Elementos de iluminación y decorativos bien sujetos",
+   "No estar incurso en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones",
+   "Presentar inscripción con DNI, teléfono y datos de ubicación"
+  ],
+  "tags": [
+   "navidad",
+   "comercio",
+   "guadassuar",
+   "concurso",
+   "decoracion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:57:21.278Z"
+ },
+ "iaIntentos": 0
+}

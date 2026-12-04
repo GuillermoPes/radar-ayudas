@@ -1,0 +1,70 @@
+{
+ "id": "945384",
+ "slug": "convocatoria-subvenciones-entidades-deportivas-2026-945384",
+ "titulo": "CONVOCATORIA SUBVENCIONES ENTIDADES DEPORTIVAS 2026",
+ "organo": "AYUNTAMIENTO DE AGÜIMES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93.1",
+   "nombre": "Actividades deportivas"
+  }
+ ],
+ "regiones": [
+  "ES705 - Gran Canaria"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 123000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://aguimes.es/deportes/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945384",
+ "documentos": [
+  {
+   "id": "1564950",
+   "nombre": "Bases reguladoras subvención entidades deportivas.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564950"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:08.555Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Agüimes convoca subvenciones dirigidas a entidades deportivas sin ánimo de lucro del municipio para fomentar la práctica de diferentes modalidades deportivas. La cuantía total asciende a 123.000 euros y se distribuye proporcionalmente según las licencias federativas de cada club.",
+  "paraQuien": "Clubs deportivos federados del municipio de Agüimes.",
+  "cuantia": "123.000 euros en total, distribuidos proporcionalmente según licencias federativas.",
+  "plazo": "Diez días hábiles contados a partir del día siguiente a la publicación del anuncio de convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Asociaciones.",
+   "Participar en competiciones oficiales deportivas federadas.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No incurrir en las prohibiciones previstas en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "aguimes",
+   "clubes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:17:03.500Z"
+ },
+ "iaIntentos": 0
+}

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:21.146Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Foral de Bizkaia financia costes externos de asistencia técnica y consultoría para proyectos de la Unión Europea. Está dirigida a ayuntamientos de menos de 150.000 habitantes y entidades asociadas de Bizkaia. La cuantía cubre porcentajes de hasta el 100% de los costes según población, con límites máximos de 10.000 euros para la línea 1 y 15.000 euros para la línea 2.",
+  "paraQuien": "Ayuntamientos de Bizkaia de menos de 150.000 habitantes y entidades asociadas.",
+  "cuantia": "Financiación de un porcentaje de los costes externos (del 50% al 100% según población), con un límite máximo de 10.000 € en la línea 1 y 15.000 € en la línea 2.",
+  "plazo": "Desde el 11 de enero de 2027 hasta el 2 de noviembre de 2027.",
+  "finSolicitud": "2027-11-02",
+  "requisitos": [
+   "Pertenecer a entidades beneficiarias de Bizkaia de menos de 150.000 habitantes.",
+   "Cumplir con los requisitos específicos de la línea 1 o línea 2 de ayudas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud mediante el modelo específico en la sede electrónica de la Diputación Foral de Bizkaia."
+  ],
+  "tags": [
+   "bizkaia",
+   "ayuntamientos",
+   "europa",
+   "subvencion",
+   "consultoria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:28:53.362Z"
+ },
  "iaIntentos": 0
 }

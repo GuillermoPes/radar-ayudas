@@ -1,0 +1,87 @@
+{
+ "id": "946051",
+ "slug": "resolucion-de-25-de-noviembre-de-2026-de-la-direccion-general-de-produccion-946051",
+ "titulo": "Resolución de 25 de noviembre de 2026, de la Dirección General de Producción Agrícola y Ganadera por la que se convocan de forma anticipada para el ejercicio 2027 ayudas a la mejora de la competitividad y sostenibilidad explotaciones ganaderas de la CV",
+ "organo": "SECRETARÍA AUTONÓMICA DE AGRICULTURA, GANADERÍA Y PESCA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2026-12-09",
+ "finSolicitud": "2027-02-01",
+ "textoInicio": "desde el día siguiente al de la publicación del extracto en el DOGV",
+ "textoFin": "01/02/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 6300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/datos/2023/05/09/pdf/2023_4853.pdf",
+ "urlSede": "sede.gva.es/es/proc18528",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946051",
+ "documentos": [
+  {
+   "id": "1567842",
+   "nombre": "1__Resolución convocatoria competitividad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567842"
+  },
+  {
+   "id": "1567845",
+   "nombre": "4_ Extracto convocatoria ayuda competitividad 2027_26-010651_trad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567845"
+  },
+  {
+   "id": "1567844",
+   "nombre": "3_ Extracto convocatoria ayuda competitividad 2027_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567844"
+  },
+  {
+   "id": "1567843",
+   "nombre": "2_ Resolucin convocatoria competitividad_26-010650_trad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567843"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:22.556Z",
+ "ia": {
+  "resumen": "Estas ayudas financian inversiones para la mejora de la competitividad y sostenibilidad de las explotaciones ganaderas en la Comunitat Valenciana. Van dirigidas a pymes y personas físicas que desarrollan actividad económica en el sector. El importe global máximo de la convocatoria es de 6.300.000 euros.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica en explotaciones ganaderas de la Comunitat Valenciana.",
+  "cuantia": "Hasta el 60% o 70% de los gastos subvencionables, con un límite máximo anual de 140.000 euros por explotación y 400.000 euros en total por preceptor.",
+  "plazo": "Desde el 9 de diciembre de 2026 hasta el 1 de febrero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Tener la condición de pyme agraria y estar obligado a relacionarse electrónicamente con la administración.",
+   "Realizar las inversiones con posterioridad a la presentación de la solicitud y no haberlas iniciado antes.",
+   "Cumplir con la normativa de integración laboral de personas con discapacidad o estar exento.",
+   "No encontrarse en situación de empresa en crisis ni en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ganadería",
+   "subvención",
+   "comunitat valenciana",
+   "sostenibilidad",
+   "competitividad",
+   "ayudas públicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:51:16.604Z"
+ },
+ "iaIntentos": 0
+}

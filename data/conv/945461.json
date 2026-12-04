@@ -1,0 +1,77 @@
+{
+ "id": "945461",
+ "slug": "concurso-de-audiovisuales-y-derechos-humanos-de-la-plataforma-interactua-945461",
+ "titulo": "CONCURSO DE AUDIOVISUALES Y DERECHOS HUMANOS DE LA PLATAFORMA INTERACTUA- UNIVERSIDAD DE ALICANTE",
+ "organo": "UNIVERSIDAD DE ALICANTE",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": "2026-12-07",
+ "finSolicitud": "2027-02-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 465,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boua.ua.es/Acuerdos/DescargarAcuerdo/70981",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945461",
+ "documentos": [
+  {
+   "id": "1565214",
+   "nombre": "2027SBV026_conv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565214"
+  },
+  {
+   "id": "1565213",
+   "nombre": "2027SBV026_conv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565213"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:54.543Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia tres premios en metálico y una exposición para obras audiovisuales sobre derechos humanos de la Universidad de Alicante. Está dirigida al alumnado matriculado o que haya finalizado sus estudios recientemente. Las cuantías van desde los 115 hasta los 235 euros.",
+  "paraQuien": "Alumnado matriculado en la Universidad de Alicante o que haya finalizado sus estudios en el curso 2025-2026.",
+  "cuantia": "Tres premios dotados con 235 euros (primer premio) y 115 euros (segundo y tercer premio).",
+  "plazo": "Del 7 de diciembre de 2026 al 28 de febrero de 2027 a las 23:59 h.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Alicante durante el curso 2026-2027 o haber finalizado estudios en el curso 2025-2026.",
+   "Presentar una sola obra o serie original que trate sobre derechos humanos.",
+   "Cumplir con los formatos y límites establecidos (máximo 4 fotografías o vídeo de máximo 5 minutos).",
+   "Realizar la inscripción a través del formulario de UACloud dirigido al Servicio de Cultura."
+  ],
+  "tags": [
+   "universidad",
+   "audiovisual",
+   "derechos humanos",
+   "premios",
+   "alicante",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:10:50.292Z"
+ },
+ "iaIntentos": 0
+}

@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:37:02.148Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Puente Genil aprueba los premios de la XXXVII edición del Medio Maratón Villa de Puente Genil 2027. Financia premios económicos con una cuantía total máxima estimada de 3.800 euros para los participantes en la prueba deportiva. El plazo de inscripción finaliza el 18 de enero de 2027.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3.800 euros máximo estimado",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 18 de enero de 2027 a las 14:00 horas",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Inscribirse dentro del plazo establecido",
+   "Cumplir con lo establecido en las bases de la convocatoria",
+   "Participar en el evento deportivo"
+  ],
+  "tags": [
+   "deportes",
+   "premios",
+   "puente genil",
+   "medio maraton"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:35:28.905Z"
+ },
  "iaIntentos": 0
 }

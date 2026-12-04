@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:11.158Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar proyectos de recerca para la mejora de la formación inicial de maestros y profesorado de secundaria (ARMIF 2026). La convocatoria cuenta con un presupuesto total de 425.000 euros, siendo el importe máximo de 25.000 euros por entidad beneficiaria. Va dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "Máximo de 25.000 euros por entidad beneficiaria.",
+  "plazo": "Hasta el 28 de enero de 2027 a las 14.00 h.",
+  "finSolicitud": "2027-01-28",
+  "requisitos": [
+   "Estar en posesión de los requisitos para obtener la condición de entidad beneficiaria según las bases reguladoras.",
+   "Presentar el formulario normalizado junto con los documentos anexos imprescindibles para la evaluación.",
+   "Ejecutar las actividades en el plazo máximo de 24 meses desde la notificación de la concesión."
+  ],
+  "tags": [
+   "investigación",
+   "educación",
+   "cataluña",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:27:32.685Z"
+ },
  "iaIntentos": 0
 }

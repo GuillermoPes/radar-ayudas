@@ -1,0 +1,80 @@
+{
+ "id": "945252",
+ "slug": "programa-ayudas-sustitucion-personas-trabajadoras-autonomas-945252",
+ "titulo": "PROGRAMA AYUDAS SUSTITUCIÓN PERSONAS TRABAJADORAS AUTÓNOMAS",
+ "organo": "CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-02-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [],
+ "presupuesto": 2000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/09/28/BOCM-20260928-26.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945252",
+ "documentos": [
+  {
+   "id": "1564442",
+   "nombre": "Texto Convocatoria BDNS  ORDEN PROGRAMA AYUDAS SUSTITUCIÓN E IT AUTÓNOMOS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564442"
+  },
+  {
+   "id": "1564444",
+   "nombre": "Otros documentos  CERTIFICADO DE CONSEJO DE GOBIERNO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564444"
+  },
+  {
+   "id": "1564443",
+   "nombre": "Otros documentos  ORDEN 14/09/2026 AYUDAS SUSTITUCIÓN, IT AUTÓNOMOS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564443"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:39.541Z",
+ "ia": {
+  "resumen": "Este programa de la Comunidad de Madrid financia la contratación de personas desempleadas para sustituir a autónomos en situaciones de baja por nacimiento, adopción, riesgo o incapacidad temporal, y también apoya el pago de cuotas en situaciones de incapacidad temporal del autónomo. La dotación total asciende a 4.000.000 de euros distribuidos en dos líneas de ayuda.",
+  "paraQuien": "Personas trabajadoras autónomas y PYMES en la Comunidad de Madrid.",
+  "cuantia": "4.000.000 euros en total, divididos en 2.000.000 euros para la primera línea y 2.000.000 euros para la segunda línea.",
+  "plazo": "Del 1 de enero de 2027 al 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Haberse encontrado en situación de incapacidad temporal, riesgo durante el embarazo, nacimiento y cuidado de menor, o riesgo durante la lactancia natural.",
+   "Para la primera línea, haber contratado a una persona desempleada inscrita en las oficinas de empleo de la Comunidad de Madrid para la sustitución.",
+   "Para la segunda línea, haber estado en situación de incapacidad temporal durante el periodo subvencionable.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "autónomos",
+   "madrid",
+   "conciliación",
+   "incapacidad",
+   "sustitución",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:21:02.936Z"
+ },
+ "iaIntentos": 0
+}

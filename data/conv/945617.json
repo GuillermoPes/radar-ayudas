@@ -1,0 +1,79 @@
+{
+ "id": "945617",
+ "slug": "ayudas-para-tratamientos-psicopedagogicos-2027-945617",
+ "titulo": "Ayudas para Tratamientos Psicopedagógicos 2027",
+ "organo": "AYUNTAMIENTO DE BENIDORM",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-11-30",
+ "inicioSolicitud": "2026-11-30",
+ "finSolicitud": "2026-12-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.1",
+   "nombre": "Educación preprimaria"
+  },
+  {
+   "codigo": "85.2",
+   "nombre": "Educación primaria"
+  },
+  {
+   "codigo": "85.3",
+   "nombre": "Educación secundaria y educación postsecundaria no terciaria"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 210000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/boe/dias/2003/11/18/pdfs/A40505-40532.pdf",
+ "urlSede": "sede.benidorm.org",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945617",
+ "documentos": [
+  {
+   "id": "1565532",
+   "nombre": "27TRATAMIENTOS_BASES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565532"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:45:31.555Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Benidorm ofrece ayudas económicas destinadas a cubrir parcialmente los gastos de tratamientos psicopedagógicos privados para estudiantes durante el año 2027. Están dirigidas a alumnado con dificultades específicas de aprendizaje, de lenguaje, trastornos de conducta, altas capacidades o estimulación temprana. La cuantía máxima es de 1.140 euros anuales por beneficiario.",
+  "paraQuien": "Progenitores, tutores o representantes legales de alumnado matriculado en centros educativos de Benidorm.",
+  "cuantia": "Cuantía máxima de 1.140€ anuales por tratamiento.",
+  "plazo": "Del 30 de noviembre al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar matriculado en centros educativos del municipio en edad escolar obligatoria o etapas tempranas.",
+   "Tener diagnóstico de trastorno incluido en la convocatoria o informe sociopsicopedagógico en Itaca 3.",
+   "Estar toda la unidad familiar empadronada y residir en Benidorm desde antes del 1 de enero de 2026.",
+   "No superar los umbrales de renta familiar establecidos según el número de miembros."
+  ],
+  "tags": [
+   "educacion",
+   "benidorm",
+   "ayudas",
+   "psicopedagogia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:05:09.862Z"
+ },
+ "iaIntentos": 0
+}

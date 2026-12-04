@@ -1,0 +1,77 @@
+{
+ "id": "946382",
+ "slug": "subvenciones-para-inversiones-en-la-transformacion-comercializacion-y-desarrollo-946382",
+ "titulo": "Subvenciones para inversiones en la transformación, comercialización y desarrollo de productos agroalimentarios ecológicos del año 2026",
+ "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-26",
+ "textoInicio": "Desde el día siguiente a la publicación de la Resolución en el BOIB",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 1000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.caib.es/eboibfront/eli/es-ib/o/2023/04/05/10/dof/spa/html",
+ "urlSede": "http://www.caib.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946382",
+ "documentos": [
+  {
+   "id": "1568481",
+   "nombre": "AJ_63.26_-_ITC_ECOLÒGICA_2026_v.6_def_REV_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568481"
+  },
+  {
+   "id": "1568479",
+   "nombre": "AJ_63.26_-_ITC_ECOLÒGICA_2026_v.6_def_ES_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568479"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:28.552Z",
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona inversiones en transformación, comercialización y desarrollo de productos agroalimentarios ecológicos en las Illes Balears. Va dirigida a titulares de empresas del sector agroalimentario y esta dotada con un 60% de los costes elegibles. El presupuesto total es de un mión de euros.",
+  "paraQuien": "Titulares de empresas dedicadas a la transformación, comercialización y desarrollo de productos agroalimentarios e inscritas en el CBPAE.",
+  "cuantia": "60% de los costes elegibles, con un máximo de 1.500.000 euros por beneficiario e importes mínimos de inversión de 20.000 euros (5.000 euros en Eivissa y Formentera).",
+  "plazo": "Desde el día siguiente a la publicación en el BOIB hasta el 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Estar inscrito en el Consell Balear de la Producció Agrària Ecològica (CBPAE) como elaborador de producto exclusivamente ecológico.",
+   "Ser titular de una empresa dedicada a la transformación, comercialización y desarrollo de productos agroalimentarios incluidos en el anexo I del TFUE.",
+   "Realizar la inversión en el ámbito territorial de la Comunitat Autònoma de les Illes Balears.",
+   "Presentar una inversión mínima de 20.000 euros (5.000 euros en Eivissa y Formentera)."
+  ],
+  "tags": [
+   "agroalimentario",
+   "ecologico",
+   "illes balears",
+   "subvencion",
+   "inversion",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:39:37.787Z"
+ },
+ "iaIntentos": 0
+}

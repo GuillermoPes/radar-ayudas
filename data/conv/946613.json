@@ -61,6 +61,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:42.151Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de aforro e eficiencia enerxética en PEME e gran empresa do sector industrial en Galicia. Está dirixida a empresas dos sectores industriais e de servizos enerxéticos para mellorar tecnoloxías ou implantar sistemas de xestión enerxética. O orzamento total dispoñible é de 18.334.050,23 euros.",
+  "paraQuien": "PEME e grandes empresas do sector industrial con domicilio social ou centro de traballo en Galicia.",
+  "cuantia": "A contía varía do 35% ao 90% do custo subvencionable dependendo do réxime aplicable, cun investimento mínimo de 50.000 euros por actuación.",
+  "plazo": "Desde o 22 de decembro de 2026 ata o 30 de xuño de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Ter domicilio social ou centro de traballo en Galicia.",
+   "Cumprir cos códigos CNAE especificados na convocatoria.",
+   "Non iniciar os traballos con anterioridade á data de presentación da solicitude.",
+   "Presentar un investimento mínimo elixible de 50.000 euros por actuación."
+  ],
+  "tags": [
+   "eficiencia energética",
+   "industria",
+   "galicia",
+   "subvención",
+   "pymes",
+   "inega"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:32:52.365Z"
+ },
  "iaIntentos": 0
 }

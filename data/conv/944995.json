@@ -1,0 +1,72 @@
+{
+ "id": "944995",
+ "slug": "convocatoria-para-la-concesion-de-las-ayudas-individuales-al-profesorado-de-944995",
+ "titulo": "Convocatoria para la concesión de las ayudas individuales al profesorado de enseñanza no universitaria de la Comunidad Foral de Navarra para el aprendizaje o perfeccionamiento del euskera",
+ "organo": "DEPARTAMENTO DE EDUCACION",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-26",
+ "inicioSolicitud": "2027-09-01",
+ "finSolicitud": "2027-09-15",
+ "textoInicio": "1 de septiembre de 2027",
+ "textoFin": "15 de septiembre de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 20002,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944995",
+ "documentos": [
+  {
+   "id": "1563732",
+   "nombre": "Anexo -Ayudas profesorado euskera-2026-27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1563732"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:47:33.547Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia parcialmente los gastos de matrícula y alojamiento para cursos de aprendizaje o perfeccionamiento de euskera dirigidos al profesorado de enseñanza no universitaria en Navarra. La ayuda cubre en principio el 50% de los costes, con un límite máximo de 1.000 euros por adjudicatario.",
+  "paraQuien": "Personal docente de enseñanza no universitaria de centros públicos y concertados de Navarra.",
+  "cuantia": "El 50% de la matrícula y alojamiento, con un límite máximo de 1.000 euros.",
+  "plazo": "Del 1 de septiembre de 2027 al 15 de septiembre de 2027.",
+  "finSolicitud": "2027-09-15",
+  "requisitos": [
+   "Estar en servicio activo o disponer de contrato en centros públicos o concertados al inicio del curso o matrícula.",
+   "Realizar cursos de euskera entre el 1 de septiembre de 2026 y el 31 de agosto de 2027.",
+   "Tener como mínimo un 80% de asistencia al curso.",
+   "No superar los 1.000 euros de ayuda por beneficiario."
+  ],
+  "tags": [
+   "euskera",
+   "educacion",
+   "navarra",
+   "profesorado",
+   "subvencion",
+   "formacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:26:13.845Z"
+ },
+ "iaIntentos": 0
+}

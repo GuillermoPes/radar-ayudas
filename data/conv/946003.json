@@ -1,0 +1,70 @@
+{
+ "id": "946003",
+ "slug": "convocatoria-de-ayudas-a-estudiantes-del-municipio-de-el-pinar-de-el-hierro-que-946003",
+ "titulo": "CONVOCATORIA DE AYUDAS A ESTUDIANTES DEL MUNICIPIO DE EL PINAR DE EL HIERRO QUE HAYAN REALIZADO ESTUDIOS INTERNACIONALES DE IDIOMAS EN EL AÑO 2026.",
+ "organo": "AYUNTAMIENTO DE PINAR DE EL HIERRO, EL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": "2026-12-02",
+ "finSolicitud": "2026-12-24",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES703 - El Hierro"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 2600,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://elpinardeelhierro.sedelectronica.es/board",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946003",
+ "documentos": [
+  {
+   "id": "1567570",
+   "nombre": "DECRETO_P_F.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567570"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:28.557Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos derivados de la realización de estudios internacionales de idiomas. Está dirigida a estudiantes del municipio de El Pinar de El Hierro que hayan cursado dichos estudios en 2026. Cuenta con un presupuesto total de 2.600 euros.",
+  "paraQuien": "Estudiantes del municipio de El Pinar de El Hierro que hayan realizado estudios internacionales de idiomas en 2026.",
+  "cuantia": "2.600,00 euros en total",
+  "plazo": "Del 2 de diciembre de 2026 al 24 de diciembre de 2026",
+  "finSolicitud": "2026-12-24",
+  "requisitos": [
+   "Ser estudiante del municipio de El Pinar de El Hierro",
+   "Haber realizado estudios internacionales de idiomas en el año 2026",
+   "Cumplir con lo establecido en las bases reguladoras de la convocatoria"
+  ],
+  "tags": [
+   "educación",
+   "idiomas",
+   "estudiantes",
+   "ayuntamiento",
+   "el pinar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:51:29.589Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,88 @@
+{
+ "id": "946475",
+ "slug": "resolucion-de-2-de-diciembre-de-2026-de-la-fundacion-de-la-energia-de-la-946475",
+ "titulo": "Resolución de 2 de diciembre de 2026 de la Fundación de la Energía de la Comunidad de Madrid por la que se convocan ayudas para incentivar la sustitución de ventanas, en viviendas del sector residencial y zonas comunes de edificios de uso residencial.",
+ "organo": "FUNDACIÓN DE LA ENERGÍA DE LA COMUNIDAD DE MADRID",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-02",
+ "inicioSolicitud": "2027-01-13",
+ "finSolicitud": "2027-08-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "43",
+   "nombre": "Actividades de construcción especializada"
+  },
+  {
+   "codigo": "28",
+   "nombre": "Fabricación de maquinaria y equipo n.c.o.p."
+  },
+  {
+   "codigo": "25",
+   "nombre": "Fabricación de productos metálicos, excepto maquinaria y equipo"
+  },
+  {
+   "codigo": "42",
+   "nombre": "Ingeniería civil"
+  },
+  {
+   "codigo": "81",
+   "nombre": "Servicios a edificios y actividades de jardinería"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 3244565.07,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/10/02/BOCM-20261002-30.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946475",
+ "documentos": [
+  {
+   "id": "1568558",
+   "nombre": "Convocatoria_Plan_Renove_Ventanas_2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568558"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:43:17.546Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la sustitución de ventanas antiguas por otras de mayor eficiencia energética en viviendas y zonas comunes residenciales de la Comunidad de Madrid. Está dirigida a personas físicas empadronadas y comunidades de propietarios. Las cuantías generales son de 120 euros por metro cuadrado de vidrio instalado y 40 euros por motor de persiana.",
+  "paraQuien": "Personas físicas empadronadas en la Comunidad de Madrid y comunidades de propietarios de uso residencial.",
+  "cuantia": "120 EUR por m² de vidrio instalado y 40 EUR por motor de persiana (con un incremento de 60 EUR adicionales por m² en municipios afectados por los incendios de la Sierra Oeste), con un límite máximo de 3.000 EUR por beneficiario y expediente.",
+  "plazo": "Desde el 13 de enero de 2027 hasta el 31 de agosto de 2027.",
+  "finSolicitud": "2027-08-31",
+  "requisitos": [
+   "Estar empadronado en la Comunidad de Madrid (en el caso de personas físicas) o ser comunidad de propietarios de uso residencial.",
+   "Realizar la instalación a través de una empresa instaladora adherida al programa.",
+   "Alcanzar una superficie mínima de vidrio sustituido acumulado de al menos 2 m².",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ventanas",
+   "eficiencia energética",
+   "madrid",
+   "subvención",
+   "renove",
+   "reforma"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:37:20.972Z"
+ },
+ "iaIntentos": 0
+}

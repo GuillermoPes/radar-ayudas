@@ -1,0 +1,76 @@
+{
+ "id": "945290",
+ "slug": "subvencion-para-obtencion-do-permiso-de-conducir-clases-a2-e-b-945290",
+ "titulo": "Subvención para obtención do permiso de conducir clases A2 e B",
+ "organo": "CONSELLERÍA DE CULTURA, LENGUA Y JUVENTUD",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-27",
+ "inicioSolicitud": "2026-12-15",
+ "finSolicitud": "2027-03-15",
+ "textoInicio": "15 de decembro de 2026",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.2",
+   "nombre": "Prestación de servicios a la comunidad en general"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 800000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945290",
+ "documentos": [
+  {
+   "id": "1564563",
+   "nombre": "Orde carne conducir_anexo II_GAL_20261127_115442.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564563"
+  },
+  {
+   "id": "1564562",
+   "nombre": "Orde carne conducir_anexo II_ES_20261127_115513.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564562"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:46:30.541Z",
+ "ia": {
+  "resumen": "Esta ayuda financia parcialmente la obtención de los permisos de conducir de las clases A2 y B para personas jóvenes desempleadas residentes en Galicia. Su objetivo es mejorar su autonomía, movilidad y empleabilidad. La cuantía es de 200 euros para el carné A2 y de 400 euros para el carné B.",
+  "paraQuien": "Personas jóvenes desempleadas residentes en Galicia que hayan obtenido los permisos de conducir A2 o B.",
+  "cuantia": "200 euros para el permiso A2 y 400 euros para el permiso B, siendo acumulables si se obtienen ambos.",
+  "plazo": "Del 15 de decembro de 2026 al 15 de marzo de 2027",
+  "finSolicitud": "2027-03-15",
+  "requisitos": [
+   "Tener entre 18 y 30 años cumplidos en la fecha de solicitud.",
+   "Estar empadronado en la Comunidad Autónoma de Galicia con una antigüedad mínima de un año.",
+   "No estar trabajando por cuenta propia ni ajena.",
+   "Haber obtenido el permiso de conducir entre el 26 de septiembre de 2025 y la fecha de presentación de la solicitud."
+  ],
+  "tags": [
+   "galicia",
+   "permiso conducir",
+   "empleabilidad",
+   "jovenes",
+   "desempleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:19:48.291Z"
+ },
+ "iaIntentos": 0
+}

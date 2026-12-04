@@ -1,0 +1,73 @@
+{
+ "id": "945899",
+ "slug": "expediente-3100-2026-subvenciones-a-entidades-2026-945899",
+ "titulo": "Expediente 3100/2026 - - Subvenciones a entidades 2026",
+ "organo": "AYUNTAMIENTO DE BADIA DEL VALLÈS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2027-01-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 24000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anunci/4019524/aprovacio-definitiva-de-les-bases-especifiques-reguladores-de-subvencions-a-associacions-i-fundacions-per-l-any-2026-ajuntament-de-badia-del-valles",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945899",
+ "documentos": [
+  {
+   "id": "1567289",
+   "nombre": "Convocatoria_subvenciones_entidades_2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567289"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:51.543Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Badia del Vallès financia proyectos y actividades de interés público o social desarrollados por entidades sin ánimo de lucro. La cuantía total máxima es de 24.000 euros distribuidos entre el ámbito deportivo y el resto de ámbitos.",
+  "paraQuien": "Asociaciones, fundaciones y entidades privadas sin ánimo de lucro.",
+  "cuantia": "24.000 euros en total",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOP",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Tener el domicilio social o delegación permanente en Badia del Vallès y estar legalmente constituidas.",
+   "Estar inscritas en el Registro de Entidades y Asociaciones Ciudadanas de Badia del Vallès.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener suscrito un convenio con el Ayuntamiento por el mismo concepto."
+  ],
+  "tags": [
+   "subvencion",
+   "badia del valles",
+   "asociaciones",
+   "fundaciones",
+   "interes social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:56:04.914Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,70 @@
+{
+ "id": "944684",
+ "slug": "ayudas-a-entidades-locales-de-navarra-para-la-contratacion-de-guardas-de-caza-944684",
+ "titulo": "Ayudas a Entidades Locales de Navarra para la contratación de guardas de caza, 2027",
+ "organo": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-25",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-01-31",
+ "textoInicio": ".",
+ "textoFin": ".",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.7",
+   "nombre": "Caza, captura de animales y servicios relacionados"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 90000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bon.navarra.es/es/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944684",
+ "documentos": [
+  {
+   "id": "1562973",
+   "nombre": "RES. 1440E.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562973"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:48:49.552Z",
+ "ia": {
+  "resumen": "Esta ayuda financia la contratación de guardas de caza por parte de entidades locales en Navarra para apoyar la sostenibilidad de la actividad cinegética. El presupuesto total destinado a esta convocatoria asciende a 90.000 euros. Está dirigida exclusivamente a entidades locales de la Comunidad Foral de Navarra.",
+  "paraQuien": "Entidades Locales de Navarra",
+  "cuantia": "90.000 euros en total",
+  "plazo": "Treinta días naturales a contar desde el día siguiente al de la publicación de la Resolución en el Boletín Oficial de Navarra",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Ser Entidad Local de Navarra",
+   "Contratar guardas de caza cuyos servicios profesionales estén comprendidos entre el 1 de enero de 2027 y el 31 de octubre de 2027",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "caza",
+   "navarra",
+   "entidades locales",
+   "subvencion",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:34:26.455Z"
+ },
+ "iaIntentos": 0
+}

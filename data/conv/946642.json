@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:32.145Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia cursos de idiomas en el Centro Superior de Idiomas de la Universidad de Alicante para su estudiantado mediante una reducción del precio de matrícula. Se conceden un total de 494 becas con un importe de 330 euros cada una. Va dirigida a estudiantes matriculados en estudios oficiales de la Universidad de Alicante que cumplan los requisitos establecidos.",
+  "paraQuien": "Estudiantado de la Universidad de Alicante matriculado en cursos de idiomas del segundo semestre del curso 2026/2027.",
+  "cuantia": "330 € por beca mediante reducción en el pago de la matrícula.",
+  "plazo": "Del 15 de diciembre de 2026 hasta el 5 de febrero de 2027 a las 13:00 horas.",
+  "finSolicitud": "2027-02-05",
+  "requisitos": [
+   "Estar inscrito en los cursos de idiomas del segundo semestre del curso 2026/2027 en el Centro Superior de Idiomas.",
+   "Estar matriculado en estudios oficiales de Grado, Máster o Doctorado de la UA en el momento de la inscripción y mantener la matrícula.",
+   "No ser beneficiario de otra ayuda para la misma finalidad y cumplir los requisitos del artículo 13 de la Ley General de Subvenciones.",
+   "Los estudiantes extranjeros deberán acreditar autorización de residencia o estancia en España y utilizar el DNI/NIE en la solicitud."
+  ],
+  "tags": [
+   "universidad de alicante",
+   "idiomas",
+   "becas",
+   "formación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:30:52.857Z"
+ },
  "iaIntentos": 0
 }

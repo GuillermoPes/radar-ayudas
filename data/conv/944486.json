@@ -1,0 +1,71 @@
+{
+ "id": "944486",
+ "slug": "pequenas-actuaciones-en-infraestructuras-de-riego-944486",
+ "titulo": "Pequeñas actuaciones en infraestructuras de riego",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MUNDO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-11-24",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-12",
+ "textoInicio": "día siguiente a la publicación del extracto",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES230 - La Rioja"
+ ],
+ "ccaa": [
+  "la-rioja"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=21069694-1-PDF-546731",
+ "urlSede": "https://www.larioja.org/larioja-client/cm/oficina-electronica?web=000&proc=24233",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944486",
+ "documentos": [
+  {
+   "id": "1562439",
+   "nombre": "Resoluci_nconvoregadios2027-peque_asactuaciones_(1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562439"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:49:36.544Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia pequeñas actuaciones en infraestructuras de riego, mejoras energéticas y tecnologías de la información. Está dirigida a comunidades de regantes en La Rioja. Cuenta con un presupuesto total de 300.000 euros.",
+  "paraQuien": "Comunidades de regantes en La Rioja.",
+  "cuantia": "Hasta 100.000 euros de límite de inversión subvencionable por expediente.",
+  "plazo": "Hasta el 12 de marzo de 2027.",
+  "finSolicitud": "2027-03-12",
+  "requisitos": [
+   "Poseer derecho de agua y ámbito de actuación en La Rioja.",
+   "Ser titular o gestor de infraestructuras de regadío existentes.",
+   "Alcanzar una puntuación mínima de 7 puntos según los criterios de valoración.",
+   "Presentar la solicitud por vía electrónica en la sede del Gobierno de La Rioja."
+  ],
+  "tags": [
+   "riego",
+   "agricultura",
+   "la rioja",
+   "subvencion",
+   "infraestructuras"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T16:41:59.983Z"
+ },
+ "iaIntentos": 0
+}

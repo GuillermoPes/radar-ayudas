@@ -1,0 +1,72 @@
+{
+ "id": "945954",
+ "slug": "xvi-concurso-de-belenes-de-lliria-navidad-2026-945954",
+ "titulo": "XVI Concurso de Belenes de Llíria Navidad 2026",
+ "organo": "AYUNTAMIENTO DE LLÍRIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-01",
+ "inicioSolicitud": "2026-11-27",
+ "finSolicitud": "2026-12-11",
+ "textoInicio": "27/11/2026",
+ "textoFin": "11/12/2026",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 700,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.lliria.es",
+ "urlSede": "www.lliria.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945954",
+ "documentos": [
+  {
+   "id": "1567427",
+   "nombre": "03. Decreto convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567427"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:44:39.554Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Llíria financia el XVI Concurso de Belenes de Navidad 2026 para fomentar la actividad artístico-cultural. La cuantía total máxima es de 700 euros, con un importe máximo de 200 euros por beneficiario.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica.",
+  "cuantia": "Importe máximo de 200,00 euros por beneficiario, con un presupuesto total de 700,00 euros.",
+  "plazo": "Hasta las 14:00 horas del día 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Cumplir las normas de participación dispuestas en las bases y convocatoria.",
+   "Aportar los datos personales requeridos en el boletín de inscripción."
+  ],
+  "tags": [
+   "belenes",
+   "navidad",
+   "cultura",
+   "concurso",
+   "ayuntamiento",
+   "lliria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T15:53:22.360Z"
+ },
+ "iaIntentos": 0
+}
