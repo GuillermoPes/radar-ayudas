@@ -110,20 +110,29 @@ export function renderEmail({ titulo, intro, items }) {
   const gestion = 'Gestiona o cancela tu suscripción';
   const titular = [process.env.OWNER_NAME, process.env.OWNER_EMAIL].filter(Boolean).join(' · ');
   const bloques = items.map(({ conv: c, motivo }) => ({ c, motivo, d: datos(c) }));
-  const html = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titulo)}</title></head>
-<body style="margin:0;padding:0;background:#f4f5f7;font-family:Arial,Helvetica,sans-serif;color:#1f2937;">
-<div style="max-width:600px;margin:0 auto;padding:16px;">
-<h1 style="font-size:20px;margin:8px 0 12px;">${esc(titulo)}</h1>
-<p style="font-size:15px;line-height:1.5;margin:0 0 16px;">${esc(intro)}</p>
-${bloques.map(({ c, motivo, d }) => `<div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;padding:14px;margin:0 0 12px;">
-<a href="${esc(d.url)}" style="font-size:16px;font-weight:bold;color:#0b5cad;text-decoration:none;">${esc(tipoOracion(c.titulo))}</a>
-<p style="font-size:13px;color:#6b7280;margin:4px 0 8px;">${esc(tipoOracion(c.organo))}</p>
-${motivo ? `<p style="font-size:14px;margin:0 0 8px;"><strong>Por qué te encaja:</strong> ${esc(motivo)}</p>` : ''}
-${d.resumen ? `<p style="font-size:14px;line-height:1.5;margin:0 0 8px;">${esc(d.resumen)}</p>` : ''}
-<p style="font-size:13px;margin:0;"><strong>${d.plazoLabel}:</strong> ${esc(d.plazo)}<br><strong>Cuantía:</strong> ${esc(d.cuantia)}</p>
-</div>`).join('\n')}
-<p style="font-size:12px;color:#6b7280;line-height:1.5;margin:16px 0 0;">${portal ? `${gestion}: <a href="${esc(portal)}" style="color:#6b7280;">${esc(portal)}</a><br>` : ''}${esc(aviso)}<br>${esc(origen)}${titular ? `<br>Radar de Ayudas · ${esc(titular)}` : ''}</p>
-</div></body></html>`;
+  const F = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;";
+  const fila = (k, v) => `<tr><td style="${F}font-size:12px;line-height:18px;color:#64748b;padding:2px 12px 2px 0;white-space:nowrap;" valign="top">${k}</td><td style="${F}font-size:13px;line-height:18px;color:#0f172a;font-weight:600;padding:2px 0;" valign="top">${esc(v)}</td></tr>`;
+  const tarjeta = ({ c, motivo, d }) => `<tr><td style="padding:0 0 12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#ffffff;border:1px solid #e2e8f0;border-radius:12px;"><tr><td style="padding:18px 20px;">
+<a href="${esc(d.url)}" style="${F}font-size:17px;line-height:24px;font-weight:700;color:#1e1b4b;text-decoration:none;">${esc(tipoOracion(c.titulo))}</a>
+<div style="${F}font-size:13px;line-height:18px;color:#64748b;padding:4px 0 10px;">${esc(tipoOracion(c.organo))}</div>
+${motivo ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="${F}background:#eef2ff;border-radius:8px;padding:8px 12px;font-size:13px;line-height:19px;color:#3730a3;"><strong>Por qué te encaja:</strong> ${esc(motivo)}</td></tr></table><div style="height:10px;line-height:10px;font-size:10px;">&nbsp;</div>` : ''}
+<div style="${F}font-size:14px;line-height:21px;color:#334155;padding:0 0 12px;">${esc(d.resumen)}</div>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #e2e8f0;width:100%;"><tr><td style="padding-top:10px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0">${fila(d.plazoLabel, d.plazo)}${fila('Cuantía', d.cuantia)}</table></td></tr></table>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:14px;"><tr><td bgcolor="#4f46e5" style="border-radius:8px;background:#4f46e5;"><a href="${esc(d.url)}" style="${F}display:inline-block;padding:10px 18px;font-size:14px;font-weight:700;color:#ffffff;text-decoration:none;border-radius:8px;">Ver ficha completa &rarr;</a></td></tr></table>
+</td></tr></table></td></tr>`;
+  const html = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>${esc(titulo)}</title></head>
+<body style="margin:0;padding:0;background:#f1f5f9;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f1f5f9;font-size:1px;line-height:1px;">${esc(intro)}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f1f5f9;"><tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;">
+<tr><td bgcolor="#4f46e5" style="background:#4f46e5;background-image:linear-gradient(135deg,#4f46e5,#7c3aed);border-radius:12px 12px 0 0;padding:20px 24px;${F}font-size:18px;font-weight:800;color:#ffffff;letter-spacing:-0.2px;">&#9673;&nbsp; Radar de Ayudas</td></tr>
+<tr><td style="background:#ffffff;border:1px solid #e2e8f0;border-top:0;border-radius:0 0 12px 12px;padding:24px;">
+<h1 style="${F}font-size:22px;line-height:28px;margin:0 0 8px;color:#0f172a;">${esc(titulo)}</h1>
+<p style="${F}font-size:15px;line-height:23px;margin:0;color:#475569;">${esc(intro)}</p></td></tr>
+<tr><td style="height:16px;line-height:16px;font-size:16px;">&nbsp;</td></tr>
+${bloques.map(tarjeta).join('')}
+<tr><td style="${F}padding:12px 8px 0;font-size:12px;line-height:18px;color:#64748b;text-align:center;">${portal ? `<a href="${esc(portal)}" style="color:#4338ca;">${gestion}</a><br>` : ''}${esc(aviso)}<br>${esc(origen)}${titular ? `<br>Radar de Ayudas · ${esc(titular)}` : ''}</td></tr>
+</table></td></tr></table></body></html>`;
   const text = [titulo, '', intro, '',
     ...bloques.flatMap(({ c, motivo, d }) => [tipoOracion(c.titulo), tipoOracion(c.organo), motivo && `Por qué te encaja: ${motivo}`, d.resumen, `${d.plazoLabel}: ${d.plazo}`, `Cuantía: ${d.cuantia}`, d.url, '']),
     portal && `${gestion}: ${portal}`, aviso, origen, titular && `Radar de Ayudas · ${titular}`].filter((x) => x || x === '').join('\n');

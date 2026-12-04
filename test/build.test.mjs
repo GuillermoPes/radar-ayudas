@@ -36,7 +36,7 @@ test('esc() neutraliza el HTML de los datos', () => {
 });
 
 test('sin PAYMENT_LINK_URL el botón está deshabilitado; los enlaces /test_ se tratan como vacíos', () => {
-  assert.match(rd('alertas/index.html'), /<button class="btn big" disabled>Muy pronto<\/button>/);
+  assert.match(rd('alertas/index.html'), /<button class="btn lg" disabled>Muy pronto<\/button>/);
   const out2 = join(tmp, 'dist2');
   run(out2, { PAYMENT_LINK_URL: 'https://buy.stripe.com/test_x', PORTAL_URL: 'https://billing.stripe.com/p/login/test_y' });
   const h = readFileSync(join(out2, 'alertas/index.html'), 'utf8');
@@ -63,4 +63,17 @@ test('sin OWNER_EMAIL no hay enlace mailto en las páginas legales', () => {
 test('portada sin /para/otros/ y alertas con ejemplo real', () => {
   assert.ok(!rd('index.html').includes('/para/otros/'));
   assert.match(rd('alertas/index.html'), /Ejemplo con una convocatoria real/);
+});
+
+test('títulos <= 60 caracteres, GSC solo en portada y CSS < 25 KB', () => {
+  const out5 = join(tmp, 'd5');
+  run(out5, { GSC_VERIFICATION: 'abc123' });
+  const rd5 = (p) => readFileSync(join(out5, p), 'utf8');
+  assert.match(rd5('index.html'), /<meta name="google-site-verification" content="abc123">/);
+  assert.ok(!rd5('alertas/index.html').includes('google-site-verification'));
+  for (const p of ['index.html', 'alertas/index.html', `convocatoria/${conv.slug}/index.html`, 'ayudas/extremadura/index.html']) {
+    const t = rd5(p).match(/<title>(.*?)<\/title>/)[1].replace(/&[a-z#0-9]+;/g, 'x');
+    assert.ok(t.length <= 60, `${p}: ${t.length}`);
+  }
+  assert.ok(readFileSync(join(out5, 'assets/style.css')).length < 25000);
 });

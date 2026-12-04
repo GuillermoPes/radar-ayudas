@@ -58,8 +58,7 @@ for (const c of pend) {
     }
     let r = await generateJSON({ prompt: prompt(c, !!pdfBase64), schema, pdfBase64, model });
     if (!esCastellano(r)) { // reintenta una vez; si sigue sin ser castellano, cuenta como fallo de contenido
-      r = await generateJSON({ prompt: prompt(c, !!pdfBase64) + '
-IMPORTANTE: tu respuesta anterior no estaba en castellano. Escribe todo en castellano.', schema, pdfBase64, model });
+      r = await generateJSON({ prompt: prompt(c, !!pdfBase64) + '\nIMPORTANTE: tu respuesta anterior no estaba en castellano. Escribe todo en castellano.', schema, pdfBase64, model });
       if (!esCastellano(r)) throw new Error('respuesta no castellana');
     }
     c.ia = {

@@ -152,7 +152,19 @@ export function estaAbierta(conv, hoy = today()) {
 }
 
 // Solo para mostrar: si el texto viene mayoritariamente en MAYÚSCULAS lo pasa a tipo oración, conservando siglas cortas.
-// ponytail: no restaura nombres propios (queda "Ayuntamiento de puente genil"); aceptable frente a gritar en pantalla.
+// Nombres propios: tras "Ayuntamiento de", "Diputación de", etc. se pone Mayúscula Inicial a cada palabra hasta una preposición/verbo que corta el nombre.
+// ponytail: heurística simple (lista de cortes); un topónimo que contenga una de esas palabras se corta antes. Resto de nombres propios queda en minúscula.
+const ENTES = 'ayuntamiento|diputación|comunidad|consell|cabildo|junta|gobierno|consejo|mancomunidad|cámara|universidad|fundación';
+const NEXO = new Set('de del la las los el y e i d'.split(' '));
+const CORTE = new Set('para por con en a al sobre que se mediante durante hasta desde según como o u destinadas destinados destinada destinado dirigidas dirigidos'.split(' '));
+const NOMBRE = new RegExp(String.raw`\b(?:${ENTES}) (?:de la |de los |de las |del |de |d')((?:[\p{L}'’-]+ ?)+)`, 'giu');
+const propios = (t) => t.replace(NOMBRE, (m, run) => {
+  const ws = run.split(' '); let i = 0;
+  while (i < ws.length && !CORTE.has(ws[i])) i++;
+  const nombre = ws.slice(0, i).map((w, k) => (NEXO.has(w) && k > 0 ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
+  const pre = m.slice(0, m.length - run.length);
+  return pre.charAt(0).toUpperCase() + pre.slice(1) + nombre + (i < ws.length ? ' ' + ws.slice(i).join(' ') : '');
+});
 const SIGLAS = new Set('UE EU ONG ONU SEPE CSIC ICO ICEX IVA IRPF FEDER FSE FEADER INE TIC PYME PYMES I+D I+D+I'.split(' '));
 export function tipoOracion(s) {
   s = String(s ?? '');
@@ -162,5 +174,5 @@ export function tipoOracion(s) {
     const sigla = w.length >= 2 && w.length <= 5 && (SIGLAS.has(w) || /\./.test(w) || !/[aeiouáéíóúAEIOUÁÉÍÓÚ]/.test(w));
     return sigla ? w : w.toLowerCase();
   });
-  return t.replace(/^\p{L}/u, (b) => b.toUpperCase());
+  return propios(t).replace(/^\p{L}/u, (b) => b.toUpperCase());
 }

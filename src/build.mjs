@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync, readFileSync, rmSync, copyFileSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CCAA, BENEFICIARIOS, loadAll, loadState, estaAbierta, today, slugify, tipoOracion } from './lib/data.mjs';
+import { CCAA, BENEFICIARIOS, loadAll, loadState, estaAbierta, fechaLimite, today, slugify, tipoOracion } from './lib/data.mjs';
 import { esc, mesAnio, en, paraBen, homePage, listPage, detailPage, alertasPage, legalPage, notFoundPage } from './site/templates.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -19,7 +19,7 @@ export function build(env = process.env) {
   const state = loadState();
   // Los enlaces de Stripe en modo TEST nunca se publican.
   const live = (u) => (u && !u.includes('/test_') ? u : '');
-  const ctx = { site, hoy, actualizado: (state.lastIngest || hoy).slice(0, 10), payment: live(env.PAYMENT_LINK_URL), portal: live(env.PORTAL_URL), telegram: env.TELEGRAM_CHANNEL_URL || '' };
+  const ctx = { site, hoy, actualizado: (state.lastIngest || hoy).slice(0, 10), payment: live(env.PAYMENT_LINK_URL), portal: live(env.PORTAL_URL), telegram: env.TELEGRAM_CHANNEL_URL || '', gsc: env.GSC_VERIFICATION || '' };
   const faltan = ['OWNER_NAME', 'OWNER_NIF', 'OWNER_EMAIL'].filter((k) => !env[k]);
   if (ctx.payment && faltan.length) throw new Error(`build: se vende (PAYMENT_LINK_URL) pero faltan ${faltan.join(', ')}: son obligatorios en las páginas legales.`);
   const all = loadAll(); // una sola lectura; ya viene ordenada por fecha desc
@@ -29,7 +29,8 @@ export function build(env = process.env) {
   const delMes = all.filter((c) => c.fechaPublicacion >= hace30);
   // Media real por día natural, sobre los días que de verdad cubren los datos (máx. 30).
   const dias = Math.max(1, Math.min(30, Math.round((Date.parse(hoy) - Date.parse(delMes.at(-1)?.fechaPublicacion ?? hoy)) / 864e5) + 1));
-  const stats = { mes: delMes.length, abiertas: all.filter((c) => c.open).length, media: Math.round(delMes.length / dias), dias, conIa: all.filter((c) => c.ia).length, total: all.length };
+  const hace7 = new Date(Date.parse(hoy) - 7 * 864e5).toISOString().slice(0, 10);
+  const stats = { semana: all.filter((c) => c.fechaPublicacion >= hace7).length, mes: delMes.length, abiertas: all.filter((c) => c.open).length, media: Math.round(delMes.length / dias), dias, conIa: all.filter((c) => c.ia).length, total: all.length };
   // Ejemplo real para /alertas/: la abierta más reciente que ya tiene resumen de IA.
   stats.ejemplo = all.find((c) => c.open && c.ia) ?? null;
 
@@ -41,12 +42,14 @@ export function build(env = process.env) {
   rmSync(out, { recursive: true, force: true });
   const w = (rel, txt) => { const f = join(out, rel); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, txt); };
   const page = (path, html, lastmod = hoy, listado = false) => { w(`${path.slice(1)}index.html`, html); urls.push({ loc: site + path, lastmod }); if (listado) indexables.push(site + path); };
-  const top = (items) => [...items.filter((c) => c.open), ...items.filter((c) => !c.open)].slice(0, MAX_LISTADO);
+  // Abiertas primero y por cierre más próximo (las que no tienen fecha, al final de las abiertas); luego las cerradas.
+  const porCierre = (items) => [...items].sort((a, b) => (fechaLimite(a) || '9999') < (fechaLimite(b) || '9999') ? -1 : (fechaLimite(a) || '9999') > (fechaLimite(b) || '9999') ? 1 : 0);
+  const top = (items) => [...porCierre(items.filter((c) => c.open)), ...items.filter((c) => !c.open)].slice(0, MAX_LISTADO);
   const lista = (items, o) => { if (items.length) page(o.path, listPage(ctx, { ...o, items: top(items), total: items.length, abiertas: items.filter((c) => c.open).length }), hoy, true); };
 
   mkdirSync(join(out, 'assets'), { recursive: true }); copyFileSync(join(root, 'src/site/style.css'), join(out, 'assets/style.css'));
 
-  page('/', homePage(ctx, { recientes: incl.slice(0, 12), abiertas: incl.filter((c) => c.open).slice(0, 12), stats }), hoy, true);
+  page('/', homePage(ctx, { recientes: incl.slice(0, 6), abiertas: top(incl.filter((c) => c.open)).slice(0, 6), stats }), hoy, true);
   page('/alertas/', alertasPage(ctx, stats));
   for (const n of LEGALES) {
     const f = join(root, 'content', `${n}.html`);
@@ -62,7 +65,7 @@ export function build(env = process.env) {
   const mes = mesAnio(hoy);
   for (const cc of CCAA) {
     const delCc = incl.filter((c) => c.ccaa.includes(cc.slug));
-    page(`/ayudas/${cc.slug}/`, listPage(ctx, { h1: `Ayudas y subvenciones ${en(cc)}`, title: `Ayudas y subvenciones ${en(cc)} abiertas hoy · ${mes}`, desc: `${delCc.filter((c) => c.open).length} ayudas y subvenciones ${en(cc)} con el plazo abierto en ${mes}, explicadas en claro. Fuente oficial BDNS.`, path: `/ayudas/${cc.slug}/`, crumbs: [[cc.nombre, `/ayudas/${cc.slug}/`]], items: top(delCc), total: delCc.length, abiertas: delCc.filter((c) => c.open).length }), hoy, delCc.length > 0);
+    page(`/ayudas/${cc.slug}/`, listPage(ctx, { h1: `Ayudas y subvenciones ${en(cc)}`, title: `Ayudas y subvenciones ${en(cc)} abiertas hoy · ${mes}`, desc: `${delCc.filter((c) => c.open).length} ayudas y subvenciones ${en(cc)} con el plazo abierto en ${mes}, explicadas en claro. Fuente oficial BDNS.`, path: `/ayudas/${cc.slug}/`, crumbs: [[cc.nombre, `/ayudas/${cc.slug}/`]], items: top(delCc), total: delCc.length, filtros: `<ul class="chips">${BENEFICIARIOS.filter((b) => delCc.some((c) => c.beneficiarios.includes(b.slug))).map((b) => `<li><a href="/ayudas/${cc.slug}/${b.slug}/">${esc(b.nombre)}</a></li>`).join('')}</ul>`, abiertas: delCc.filter((c) => c.open).length }), hoy, delCc.length > 0);
     for (const b of BENEFICIARIOS) {
       const sub = delCc.filter((c) => c.beneficiarios.includes(b.slug));
       lista(sub, { h1: `Ayudas para ${paraBen(b)} ${en(cc)}`, title: `Ayudas para ${paraBen(b)} ${en(cc)} abiertas hoy · ${mes}`, desc: `Subvenciones para ${paraBen(b)} ${en(cc)} abiertas en ${mes}: plazos, cuantías y requisitos en lenguaje claro.`, path: `/ayudas/${cc.slug}/${b.slug}/`, crumbs: [[cc.nombre, `/ayudas/${cc.slug}/`], [b.nombre, `/ayudas/${cc.slug}/${b.slug}/`]] });

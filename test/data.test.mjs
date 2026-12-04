@@ -75,4 +75,8 @@ test('tipoOracion pasa MAYÚSCULAS a tipo oración y conserva siglas', () => {
   assert.equal(tipoOracion('AYUDAS A LA PYME DE LA UE Y S.A. CON CSV'), 'Ayudas a la PYME de la UE y S.A. con CSV');
   assert.equal(tipoOracion('Convocatoria de ayudas para la ONG'), 'Convocatoria de ayudas para la ONG');
   assert.equal(tipoOracion(null), '');
+  assert.equal(tipoOracion('AYUNTAMIENTO DE PUENTE GENIL'), 'Ayuntamiento de Puente Genil');
+  assert.equal(tipoOracion('SUBVENCIONES DEL AYUNTAMIENTO DE SAN JUAN DE AZNALFARACHE PARA COMERCIOS'), 'Subvenciones del Ayuntamiento de San Juan de Aznalfarache para comercios');
+  assert.equal(tipoOracion('DIPUTACIÓN DE LA CORUÑA, AYUDAS'), 'Diputación de la Coruña, ayudas');
+  assert.equal(tipoOracion('Ayuntamiento de puente genil'), 'Ayuntamiento de puente genil'); // no venía en mayúsculas: se respeta
 });

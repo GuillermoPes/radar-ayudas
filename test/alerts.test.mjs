@@ -65,7 +65,7 @@ test('email: plazo oficial por delante, sin IA "Resumen aún no disponible" y pi
     { conv: { ...base, id: '2', beneficiariosTexto: ['PYME'] } },
   ] });
   delete process.env.OWNER_NAME; delete process.env.OWNER_EMAIL;
-  assert.match(html, /Plazo oficial:<\/strong> hasta 31\/12\/2026 · 10 días/);
+  assert.match(html, /Plazo oficial[\s\S]*hasta 31\/12\/2026 · 10 días/);
   assert.match(html, /Resumen aún no disponible/);
   assert.ok(!html.includes('PYME') && html.includes('Ana Pérez') && html.includes('ana@example.com'));
 });
