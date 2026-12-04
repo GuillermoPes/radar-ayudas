@@ -21,12 +21,23 @@ export async function generateJSON({ prompt, schema, pdfBase64 = null, model = p
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
   for (let i = 0; ; i++) {
     await throttle();
-    const res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body });
+    let res;
+    try {
+      res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body, signal: AbortSignal.timeout(90000) });
+    } catch (e) { throw Object.assign(new Error(`Gemini red/timeout: ${e.name}`), { transient: true }); }
     if ((res.status === 429 || res.status === 503) && i < 2) { await sleep(10000 * (i + 1)); continue; }
     const j = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(`Gemini ${res.status}: ${j.error?.message || 'error'}`);
+    // transient = fallo del servicio, no del contenido: no debe gastar intentos de la convocatoria.
+    if (!res.ok) throw Object.assign(new Error(`Gemini ${res.status}: ${j.error?.message || 'error'}`), { transient: res.status === 429 || res.status >= 500 });
     const text = j.candidates?.[0]?.content?.parts?.map((p) => p.text).join('');
     if (!text) throw new Error(`Gemini sin texto (${j.candidates?.[0]?.finishReason || j.promptFeedback?.blockReason || '?'})`);
     try { return JSON.parse(text); } catch { throw new Error('Gemini devolvió JSON inválido'); }
   }
+}
+
+// Heurística: palabras catalanas, gallegas o vascas muy frecuentes que no existen en castellano.
+const NO_ES = /(?<!\p{L})(els|amb|dels|pels|aquest|aquesta|aquests|també|només|són|serà|ajuts|entitats|projectes|tamén|axudas|concello|non|ou|eta|dirulaguntzak|persoas|per a)(?!\p{L})|[àèòç·]|\p{L}(ció|cions|cións|ións)(?!\p{L})/giu;
+export function esCastellano(ia) {
+  const txt = [ia?.resumen, ia?.paraQuien, ia?.cuantia, ia?.plazo, ...(ia?.requisitos ?? [])].join(' ');
+  return (txt.match(NO_ES) || []).length < 2;
 }

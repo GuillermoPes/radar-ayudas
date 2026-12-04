@@ -18,3 +18,13 @@ for (const f of readdirSync(new URL('./fixtures/raw', import.meta.url))) {
     assert.deepEqual(got, want);
   });
 }
+
+import { merge } from '../src/lib/bdns.mjs';
+test('merge conserva ia salvo si cambian fechas o presupuesto', () => {
+  const old = { slug: 'a-1', ingestadoEn: 'T0', inicioSolicitud: null, finSolicitud: '2026-12-20', presupuesto: 100, ia: { resumen: 'r' }, iaIntentos: 2, titulo: 'viejo' };
+  const igual = merge(old, { ...old, titulo: 'nuevo', slug: 'otro', ingestadoEn: 'T9', ia: null, iaIntentos: 0 });
+  assert.deepEqual([igual.titulo, igual.slug, igual.ingestadoEn, igual.ia, igual.iaIntentos], ['nuevo', 'a-1', 'T0', { resumen: 'r' }, 2]);
+  const cambia = merge(old, { ...old, finSolicitud: '2026-12-31', ia: null, iaIntentos: 0 });
+  assert.deepEqual([cambia.ia, cambia.iaIntentos, cambia.finSolicitud], [null, 0, '2026-12-31']);
+  assert.equal(merge(old, { ...old, presupuesto: 200 }).ia, null);
+});

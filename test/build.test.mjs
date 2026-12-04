@@ -35,11 +35,32 @@ test('esc() neutraliza el HTML de los datos', () => {
   assert.ok(html.includes('&lt;script&gt;alert(1)'));
 });
 
-test('sin PAYMENT_LINK_URL el botón está deshabilitado', () => {
+test('sin PAYMENT_LINK_URL el botón está deshabilitado; los enlaces /test_ se tratan como vacíos', () => {
   assert.match(rd('alertas/index.html'), /<button class="btn big" disabled>Muy pronto<\/button>/);
   const out2 = join(tmp, 'dist2');
-  run(out2, { PAYMENT_LINK_URL: 'https://buy.stripe.com/test_x' });
+  run(out2, { PAYMENT_LINK_URL: 'https://buy.stripe.com/test_x', PORTAL_URL: 'https://billing.stripe.com/p/login/test_y' });
   const h = readFileSync(join(out2, 'alertas/index.html'), 'utf8');
-  assert.match(h, /href="https:\/\/buy\.stripe\.com\/test_x"/);
-  assert.ok(!h.includes('disabled'));
+  assert.ok(!h.includes('test_') && h.includes('disabled'));
+});
+
+const OWNER = { OWNER_NAME: 'Ana Pérez', OWNER_NIF: '12345678Z', OWNER_EMAIL: 'ana@example.com' };
+test('si se vende, el build exige OWNER_*; con ellos pone el enlace', () => {
+  const live = { PAYMENT_LINK_URL: 'https://buy.stripe.com/live_x' };
+  assert.throws(() => run(join(tmp, 'd3'), live), (e) => /OWNER_EMAIL/.test(String(e.stderr)));
+  const out4 = join(tmp, 'd4');
+  run(out4, { ...live, ...OWNER, TELEGRAM_CHANNEL_URL: 'https://t.me/x' });
+  const h = readFileSync(join(out4, 'alertas/index.html'), 'utf8');
+  assert.match(h, /href="https:\/\/buy\.stripe\.com\/live_x"/);
+  assert.match(h, /Probar 7 días gratis · después 4,99 €\/mes/);
+  assert.match(h, /https:\/\/t\.me\/x/);
+  assert.match(readFileSync(join(out4, 'aviso-legal/index.html'), 'utf8'), /mailto:ana@example\.com/);
+});
+
+test('sin OWNER_EMAIL no hay enlace mailto en las páginas legales', () => {
+  for (const p of ['aviso-legal', 'privacidad', 'condiciones', 'cookies', 'sobre']) assert.ok(!rd(`${p}/index.html`).includes('mailto:'), p);
+});
+
+test('portada sin /para/otros/ y alertas con ejemplo real', () => {
+  assert.ok(!rd('index.html').includes('/para/otros/'));
+  assert.match(rd('alertas/index.html'), /Ejemplo con una convocatoria real/);
 });

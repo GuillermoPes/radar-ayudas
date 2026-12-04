@@ -8,6 +8,7 @@
     "alerts": "node --env-file-if-exists=.env src/alerts.mjs",
     "welcome": "node --env-file-if-exists=.env src/alerts.mjs --welcome",
     "setup:stripe": "node --env-file-if-exists=.env src/setup-stripe.mjs",
+    "telegram": "node --env-file-if-exists=.env src/telegram.mjs",
     "indexnow": "node --env-file-if-exists=.env src/indexnow.mjs",
     "go-live": "node --env-file=.env src/go-live.mjs",
     "test": "node --test"

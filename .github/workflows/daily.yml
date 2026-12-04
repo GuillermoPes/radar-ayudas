@@ -28,6 +28,9 @@ jobs:
       OWNER_NAME: ${{ secrets.OWNER_NAME }}
       OWNER_NIF: ${{ secrets.OWNER_NIF }}
       OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+      TELEGRAM_CHANNEL_URL: ${{ secrets.TELEGRAM_CHANNEL_URL }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
@@ -39,8 +42,10 @@ jobs:
       - run: npm run summarize
         continue-on-error: true
       - run: npm run build
-      - run: npx -y wrangler@latest pages deploy dist --project-name radarayudas --branch main
+      - run: npx -y wrangler@4.171.0 pages deploy dist --project-name radarayudas --branch main
       - run: npm run indexnow
+        continue-on-error: true
+      - run: npm run telegram
         continue-on-error: true
       - run: npm run alerts
       - name: Commit data
@@ -51,6 +56,9 @@ jobs:
           git add data
           if git diff --cached --quiet; then echo "sin cambios"; else
             git commit -m "data: actualizacion diaria" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
-            git pull --rebase -q || true
-            git push
+            for i in 1 2 3; do
+              git pull --rebase -q && git push -q && ok=1 && break
+              echo "push fallido (intento $i)"; git rebase --abort 2>/dev/null || true; sleep 5
+            done
+            [ -n "$ok" ] || { echo "no se pudo hacer push"; exit 1; }
           fi

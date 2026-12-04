@@ -22,13 +22,13 @@ if (!price) {
 
 // Payment Link
 const opt = (label, value) => ({ label, value });
-const dropdown = (key, label, options) => ({ key, label: { type: 'custom', custom: label }, type: 'dropdown', dropdown: { options } });
+const dropdown = (key, label, options) => ({ key, label: { type: 'custom', custom: label }, type: 'dropdown', optional: false, dropdown: { options } });
 const linkParams = (terms) => ({
   'line_items': [{ price: price.id, quantity: 1 }],
   subscription_data: { trial_period_days: 7, metadata: APP },
   metadata: APP,
   allow_promotion_codes: true,
-  after_completion: { type: 'hosted_confirmation', hosted_confirmation: { custom_message: '¡Listo! En menos de una hora recibirás por email las ayudas abiertas que encajan contigo. Mira también en spam.' } },
+  after_completion: { type: 'hosted_confirmation', hosted_confirmation: { custom_message: '¡Listo! En breve (normalmente en menos de una hora) recibirás por email las ayudas abiertas que encajan contigo. Mira también en spam.' } },
   custom_text: { submit: { message: 'Prueba 7 días gratis. Cancela cuando quieras desde el enlace de cada email.' } },
   ...(terms ? { consent_collection: { terms_of_service: 'required' } } : {}),
   custom_fields: [
@@ -37,7 +37,7 @@ const linkParams = (terms) => ({
       opt('Toda España (todas las comunidades)', 'todas'),
     ]),
     dropdown('tipo', 'Eres…', BENEFICIARIOS.filter((b) => b.slug !== 'otros').map((b) => opt(b.nombre, sinGuiones(b.slug)))),
-    { key: 'actividad', label: { type: 'custom', custom: '¿A qué te dedicas? (ej: peluquería)' }, type: 'text', text: { maximum_length: 200 } },
+    { key: 'actividad', label: { type: 'custom', custom: '¿A qué te dedicas? (ej: peluquería)' }, type: 'text', optional: false, text: { maximum_length: 200 } },
   ],
 });
 
@@ -51,6 +51,9 @@ if (!link) {
     link = await stripe('POST', '/v1/payment_links', linkParams(false));
   }
   console.log('Payment Link creado', link.id);
+} else {
+  // Un link ya creado conserva su mensaje final antiguo: se actualiza.
+  link = await stripe('POST', `/v1/payment_links/${link.id}`, { after_completion: linkParams(false).after_completion });
 }
 
 // Portal

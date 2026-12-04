@@ -16,7 +16,7 @@ export async function stripe(method, path, params = {}) {
   const body = encode(params).join('&');
   const get = method === 'GET' || method === 'DELETE';
   const res = await fetch(`https://api.stripe.com${path}${get && body ? `?${body}` : ''}`, {
-    method,
+    method, signal: AbortSignal.timeout(30000),
     headers: { Authorization: `Bearer ${key}`, ...(get ? {} : { 'Content-Type': 'application/x-www-form-urlencoded' }) },
     body: get ? undefined : body,
   });

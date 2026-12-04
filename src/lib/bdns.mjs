@@ -19,7 +19,7 @@ async function get(url, json = true) {
     if (i) await sleep(2000 * 2 ** i);
     await throttle();
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': `RadarAyudas/1.0 (+${SITE})` } });
+      const res = await fetch(url, { headers: { 'User-Agent': `RadarAyudas/1.0 (+${SITE})` }, signal: AbortSignal.timeout(json ? 30000 : 90000) });
       if (res.ok) return json ? await res.json() : Buffer.from(await res.arrayBuffer());
       err = new Error(`BDNS ${res.status} ${url}`);
       if (res.status !== 429 && res.status < 500) throw Object.assign(err, { fatal: true });
@@ -71,7 +71,7 @@ export function normalize(raw, ingestadoEn) {
     beneficiariosTexto,
     sectores: (raw.sectores || []).map((s) => ({ codigo: s.codigo, nombre: s.descripcion })),
     regiones,
-    ccaa: ccaaDeRegiones(regiones, nivel),
+    ccaa: ccaaDeRegiones(regiones, nivel, [o.nivel2, o.nivel3]),
     presupuesto: raw.presupuestoTotal ?? null,
     tipo: raw.tipoConvocatoria || null,
     instrumentos: desc(raw.instrumentos).map((t) => t.trim()),
@@ -83,4 +83,11 @@ export function normalize(raw, ingestadoEn) {
     ia: null,
     iaIntentos: 0,
   };
+}
+
+// Resincronización: datos oficiales nuevos, conservando ia/iaIntentos/slug/ingestadoEn.
+// Si cambian fechas o presupuesto, el resumen de IA queda obsoleto: ia = null para rehacerlo.
+export function merge(old, fresh) {
+  const cambia = ['inicioSolicitud', 'finSolicitud', 'presupuesto'].some((k) => old[k] !== fresh[k]);
+  return { ...fresh, slug: old.slug, ingestadoEn: old.ingestadoEn, ia: cambia ? null : old.ia, iaIntentos: cambia ? 0 : old.iaIntentos };
 }

@@ -1,6 +1,6 @@
 // Alertas por email. `--welcome` (cada hora): ayudas abiertas para suscripciones nuevas. Sin flag (diario): novedades.
 import { pathToFileURL } from 'node:url';
-import { BENEFICIARIOS, CCAA, estaAbierta, fechaLimite, loadAll, loadState, saveState, today } from './lib/data.mjs';
+import { BENEFICIARIOS, CCAA, estaAbierta, fechaLimite, loadAll, tipoOracion, today } from './lib/data.mjs';
 import { mask, send } from './lib/mail.mjs';
 import { listAll, stripe } from './lib/stripe.mjs';
 
@@ -35,16 +35,18 @@ export function candidatas(perfil, convs, pred) {
     && (c.beneficiarios?.includes(perfil.tipo) || c.beneficiarios?.includes('otros')));
 }
 
-const STOP = new Set('de la el los las un una y o en a al del con por para que se su sus es lo como mas pero ya mi tu en sin sobre entre'.split(' '));
+const STOP = new Set(('de la el los las un una y o en a al del con por para que se su sus es lo como mas pero ya mi tu sin sobre entre '
+  + 'servicios servicio actividad actividades empresa empresas otros otras general ayuda ayudas subvencion subvenciones convocatoria '
+  + 'proyectos proyecto programa apoyo fomento gestion desarrollo').split(' '));
 const palabras = (s) => new Set(norm(s).split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w)));
 
-// Fallback sin IA: solapamiento de palabras clave. ponytail: sin stemming; usa lematización si hace falta.
+// Fallback sin IA: exige al menos 2 palabras significativas en común y nunca pasa de 70. ponytail: sin stemming.
 export function rankFallback(actividad, cands) {
   const q = palabras(actividad);
   return cands.map((c) => {
     const txt = palabras([c.titulo, ...(c.ia?.tags ?? []), ...(c.sectores ?? []).map((s) => s.nombre)].join(' '));
     const hits = [...q].filter((w) => txt.has(w));
-    return { id: c.id, relevancia: hits.length ? Math.min(100, 50 + 15 * hits.length) : 0, motivo: hits.length ? `Coincide con: ${hits.join(', ')}` : '' };
+    return { id: c.id, relevancia: hits.length >= 2 ? Math.min(70, 40 + 10 * hits.length) : 0, motivo: hits.length >= 2 ? `Coincide con: ${hits.join(', ')}` : '' };
   });
 }
 
@@ -87,10 +89,15 @@ const fecha = (d) => d.split('-').reverse().join('/');
 
 function datos(c) {
   const lim = fechaLimite(c);
+  const iaPlazo = c.ia?.plazo && c.ia.plazo !== 'No especificado' ? c.ia.plazo : '';
   return {
     url: `${SITE()}/convocatoria/${c.slug}/`,
-    resumen: c.ia?.resumen || (c.beneficiariosTexto ?? []).join(', ') || '',
-    plazo: c.ia?.plazo && c.ia.plazo !== 'No especificado' ? c.ia.plazo : lim ? `hasta el ${fecha(lim)}` : c.textoFin || 'No especificado',
+    resumen: c.ia?.resumen || 'Resumen aún no disponible',
+    // Si hay fecha OFICIAL, va por delante del texto de la IA.
+    plazoLabel: c.finSolicitud ? 'Plazo oficial' : 'Plazo',
+    plazo: c.finSolicitud
+      ? `hasta ${fecha(c.finSolicitud)}${iaPlazo ? ` · ${iaPlazo}` : ''}`
+      : iaPlazo || (lim ? `hasta el ${fecha(lim)}` : tipoOracion(c.textoFin) || 'No especificado'),
     cuantia: c.ia?.cuantia && c.ia.cuantia !== 'No especificado' ? c.ia.cuantia : c.presupuesto != null ? eur(c.presupuesto) : 'No especificado',
   };
 }
@@ -101,6 +108,7 @@ export function renderEmail({ titulo, intro, items }) {
   const aviso = 'Resúmenes generados con IA: comprueba siempre las bases oficiales.';
   const origen = 'Origen de los datos: Ministerio de Hacienda (BDNS)';
   const gestion = 'Gestiona o cancela tu suscripción';
+  const titular = [process.env.OWNER_NAME, process.env.OWNER_EMAIL].filter(Boolean).join(' · ');
   const bloques = items.map(({ conv: c, motivo }) => ({ c, motivo, d: datos(c) }));
   const html = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titulo)}</title></head>
 <body style="margin:0;padding:0;background:#f4f5f7;font-family:Arial,Helvetica,sans-serif;color:#1f2937;">
@@ -108,49 +116,55 @@ export function renderEmail({ titulo, intro, items }) {
 <h1 style="font-size:20px;margin:8px 0 12px;">${esc(titulo)}</h1>
 <p style="font-size:15px;line-height:1.5;margin:0 0 16px;">${esc(intro)}</p>
 ${bloques.map(({ c, motivo, d }) => `<div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;padding:14px;margin:0 0 12px;">
-<a href="${esc(d.url)}" style="font-size:16px;font-weight:bold;color:#0b5cad;text-decoration:none;">${esc(c.titulo)}</a>
-<p style="font-size:13px;color:#6b7280;margin:4px 0 8px;">${esc(c.organo)}</p>
+<a href="${esc(d.url)}" style="font-size:16px;font-weight:bold;color:#0b5cad;text-decoration:none;">${esc(tipoOracion(c.titulo))}</a>
+<p style="font-size:13px;color:#6b7280;margin:4px 0 8px;">${esc(tipoOracion(c.organo))}</p>
 ${motivo ? `<p style="font-size:14px;margin:0 0 8px;"><strong>Por qué te encaja:</strong> ${esc(motivo)}</p>` : ''}
 ${d.resumen ? `<p style="font-size:14px;line-height:1.5;margin:0 0 8px;">${esc(d.resumen)}</p>` : ''}
-<p style="font-size:13px;margin:0;"><strong>Plazo:</strong> ${esc(d.plazo)}<br><strong>Cuantía:</strong> ${esc(d.cuantia)}</p>
+<p style="font-size:13px;margin:0;"><strong>${d.plazoLabel}:</strong> ${esc(d.plazo)}<br><strong>Cuantía:</strong> ${esc(d.cuantia)}</p>
 </div>`).join('\n')}
-<p style="font-size:12px;color:#6b7280;line-height:1.5;margin:16px 0 0;">${portal ? `${gestion}: <a href="${esc(portal)}" style="color:#6b7280;">${esc(portal)}</a><br>` : ''}${esc(aviso)}<br>${esc(origen)}</p>
+<p style="font-size:12px;color:#6b7280;line-height:1.5;margin:16px 0 0;">${portal ? `${gestion}: <a href="${esc(portal)}" style="color:#6b7280;">${esc(portal)}</a><br>` : ''}${esc(aviso)}<br>${esc(origen)}${titular ? `<br>Radar de Ayudas · ${esc(titular)}` : ''}</p>
 </div></body></html>`;
   const text = [titulo, '', intro, '',
-    ...bloques.flatMap(({ c, motivo, d }) => [c.titulo, c.organo, motivo && `Por qué te encaja: ${motivo}`, d.resumen, `Plazo: ${d.plazo}`, `Cuantía: ${d.cuantia}`, d.url, '']),
-    portal && `${gestion}: ${portal}`, aviso, origen].filter((x) => x || x === '').join('\n');
+    ...bloques.flatMap(({ c, motivo, d }) => [tipoOracion(c.titulo), tipoOracion(c.organo), motivo && `Por qué te encaja: ${motivo}`, d.resumen, `${d.plazoLabel}: ${d.plazo}`, `Cuantía: ${d.cuantia}`, d.url, '']),
+    portal && `${gestion}: ${portal}`, aviso, origen, titular && `Radar de Ayudas · ${titular}`].filter((x) => x || x === '').join('\n');
   return { html, text };
 }
 
-async function perfilDe(sub) {
-  const { data } = await stripe('GET', '/v1/checkout/sessions', { subscription: sub.id, limit: 1 });
+async function perfilDe(sub, api) {
+  const { data } = await api.stripe('GET', '/v1/checkout/sessions', { subscription: sub.id, limit: 1 });
   return parseProfile(data[0], sub);
 }
 
-export async function main({ welcome = process.argv.includes('--welcome'), gen, sender = send } = {}) {
+// Candidatas de un suscriptor: ingeridas después de su último aviso (o de su alta, lo que sea más tarde).
+export const desdeDe = (sub) => [sub.metadata?.last_alert_at, new Date(sub.created * 1000).toISOString()].filter(Boolean).sort().at(-1);
+
+export async function main({ welcome = process.argv.includes('--welcome'), gen, sender = send, api = { listAll, stripe } } = {}) {
   const inicio = new Date();
   const dry = process.env.DRY_RUN === '1';
   const hoy = today();
+  if (!process.env.PORTAL_URL && !dry) { console.log('Sin PORTAL_URL: no envío nada (los emails deben llevar el enlace de gestión).'); return; }
   if (!gen) gen = (await import('./lib/gemini.mjs').then((m) => m.generateJSON).catch(() => null)) ?? (async () => { throw new Error('gemini.mjs no disponible'); });
   const convs = loadAll();
-  const state = loadState();
-  const desde = state.lastAlerts || new Date(inicio - 864e5).toISOString();
   const hace45 = new Date(Date.parse(hoy) - 45 * 864e5).toISOString().slice(0, 10);
-  const nuevas = convs.filter((c) => c.ingestadoEn > desde && estaAbierta(c, hoy));
-  const ids = new Set(nuevas.map((c) => c.id));
-  const pred = welcome ? (c) => estaAbierta(c, hoy) && c.fechaPublicacion >= hace45 : (c) => ids.has(c.id);
+  const hace7 = new Date(inicio - 7 * 864e5).toISOString();
+  const semana = convs.filter((c) => c.ingestadoEn > hace7).length;
   const lunes = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Madrid', weekday: 'short' }).format(inicio) === 'Mon';
 
-  const subs = (await listAll('/v1/subscriptions', { status: 'all', expand: ['data.customer'] }))
-    .filter((s) => ['active', 'trialing'].includes(s.status) && s.metadata?.app === 'radarayudas' && (!welcome || !s.metadata.welcome_sent));
-  console.log(`${welcome ? 'Bienvenida' : 'Diario'}: ${subs.length} suscripciones, ${welcome ? '' : nuevas.length + ' convocatorias nuevas'}`);
+  // El diario salta las suscripciones sin bienvenida: esa ya cubre sus últimos 45 días y fija last_alert_at.
+  const subs = (await api.listAll('/v1/subscriptions', { status: 'all', expand: ['data.customer'] }))
+    .filter((s) => ['active', 'trialing'].includes(s.status) && s.metadata?.app === 'radarayudas' && (welcome ? !s.metadata.welcome_sent : s.metadata.welcome_sent));
+  console.log(`${welcome ? 'Bienvenida' : 'Diario'}: ${subs.length} suscripciones`);
 
   let enviados = 0;
   for (const sub of subs) {
     const email = sub.customer?.email;
+    const marca = inicio.toISOString();
+    let reservada = false;
     try {
       if (!email) throw new Error('suscripción sin email');
-      const perfil = await perfilDe(sub);
+      const desde = desdeDe(sub);
+      const pred = welcome ? (c) => estaAbierta(c, hoy) && c.fechaPublicacion >= hace45 : (c) => c.ingestadoEn > desde && estaAbierta(c, hoy);
+      const perfil = await perfilDe(sub, api);
       const cands = candidatas(perfil, convs, pred);
       const buenas = (await rank(perfil, cands, gen)).filter((r) => r.relevancia >= MIN_REL).slice(0, MAX_MAIL);
       const porId = new Map(cands.map((c) => [c.id, c]));
@@ -161,22 +175,25 @@ export async function main({ welcome = process.argv.includes('--welcome'), gen, 
         msg = items.length
           ? { subject: `Tus primeras ayudas abiertas (${items.length})`, titulo: 'Ayudas abiertas que pueden encajar contigo', intro: `Hemos revisado las convocatorias abiertas de los últimos 45 días para «${act}». Estas son las que mejor encajan.` }
           : { subject: 'Bienvenido a Radar de Ayudas', titulo: 'Ya estás dentro', intro: `Ahora mismo no hay convocatorias abiertas que encajen claramente con «${act}». Te escribiremos en cuanto aparezcan nuevas.` };
+        // Se reserva ANTES de enviar: así el diario no repite estas ayudas. Si el envío falla se libera welcome_sent.
+        if (!dry) { await api.stripe('POST', `/v1/subscriptions/${sub.id}`, { metadata: { welcome_sent: hoy, last_alert_at: marca } }); reservada = true; }
       } else if (items.length) {
         msg = { subject: `${items.length} ayudas nuevas que pueden encajar contigo`, titulo: 'Nuevas ayudas para ti', intro: `Convocatorias nuevas que pueden encajar con «${act}».` };
       } else if (lunes) {
-        msg = { subject: 'Resumen semanal de Radar de Ayudas', titulo: 'Resumen semanal', intro: `Esta semana hemos revisado ${nuevas.length} convocatorias nuevas; ninguna encajaba con «${act}».` };
+        msg = { subject: 'Resumen semanal de Radar de Ayudas', titulo: 'Resumen semanal', intro: `En los últimos 7 días se han registrado ${semana} convocatorias nuevas. Desde tu último aviso, ninguna encaja claramente con «${act}».` };
       }
       if (msg) {
         const { html, text } = renderEmail({ ...msg, items });
         await sender({ to: email, subject: msg.subject, html, text, headers: process.env.PORTAL_URL ? { 'List-Unsubscribe': `<${process.env.PORTAL_URL}>` } : undefined });
         enviados++;
       }
-      if (welcome && !dry) await stripe('POST', `/v1/subscriptions/${sub.id}`, { metadata: { welcome_sent: hoy } });
+      // Solo tras un envío correcto (o tras evaluar sin nada que enviar) avanza last_alert_at.
+      if (!welcome && !dry) await api.stripe('POST', `/v1/subscriptions/${sub.id}`, { metadata: { last_alert_at: marca } });
     } catch (e) {
       console.error(`Error con ${email ? mask(email) : sub.id}: ${e.message}`);
+      if (reservada) await api.stripe('POST', `/v1/subscriptions/${sub.id}`, { metadata: { welcome_sent: '' } }).catch(() => {}); // best effort
     }
   }
-  if (!welcome && !dry) saveState({ ...loadState(), lastAlerts: inicio.toISOString() });
   console.log(`Emails enviados: ${enviados}`);
 }
 

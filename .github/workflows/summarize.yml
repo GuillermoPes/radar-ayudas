@@ -1,0 +1,50 @@
+name: summarize
+on:
+  schedule:
+    - cron: '30 12,18 * * *'
+  workflow_dispatch:
+concurrency:
+  group: daily
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      SITE_URL: ${{ secrets.SITE_URL }}
+      PORTAL_URL: ${{ secrets.PORTAL_URL }}
+      PAYMENT_LINK_URL: ${{ secrets.PAYMENT_LINK_URL }}
+      INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+      OWNER_NAME: ${{ secrets.OWNER_NAME }}
+      OWNER_NIF: ${{ secrets.OWNER_NIF }}
+      OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+      TELEGRAM_CHANNEL_URL: ${{ secrets.TELEGRAM_CHANNEL_URL }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run summarize
+        continue-on-error: true # ponytail: si Gemini falla igualmente se construye y despliega lo que haya
+      - run: npm run build
+      - run: npx -y wrangler@4.171.0 pages deploy dist --project-name radarayudas --branch main
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "Radar de Ayudas bot"
+          git config user.email "179116771+GuillermoPes@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "sin cambios"; else
+            git commit -m "data: resumenes IA" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+            for i in 1 2 3; do
+              git pull --rebase -q && git push -q && ok=1 && break
+              echo "push fallido (intento $i)"; git rebase --abort 2>/dev/null || true; sleep 5
+            done
+            [ -n "$ok" ] || { echo "no se pudo hacer push"; exit 1; }
+          fi

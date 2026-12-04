@@ -6,6 +6,12 @@ import { readFileSync } from 'node:fs';
 import { parseEnv } from 'node:util';
 
 const REPO = 'GuillermoPes/radar-ayudas';
+// Los datos del titular son obligatorios para vender: se comprueban antes de tocar nada.
+const owner = ['OWNER_NAME', 'OWNER_NIF', 'OWNER_EMAIL'].filter((k) => !process.env[k]);
+if (owner.length) {
+  console.error(`Faltan en .env: ${owner.join(', ')}. Son obligatorios para las páginas legales antes de cobrar.`);
+  process.exit(1);
+}
 if (!process.env.STRIPE_SECRET_KEY?.startsWith('sk_live_')) {
   console.error(`STRIPE_SECRET_KEY en .env no empieza por sk_live_.
 1. Activa tu cuenta en dashboard.stripe.com (datos de negocio y cuenta bancaria).
@@ -17,7 +23,7 @@ if (!process.env.STRIPE_SECRET_KEY?.startsWith('sk_live_')) {
 execFileSync(process.execPath, ['--env-file=.env', 'src/setup-stripe.mjs'], { stdio: 'inherit' });
 const env = parseEnv(readFileSync('.env', 'utf8'));
 for (const k of ['STRIPE_SECRET_KEY', 'PAYMENT_LINK_URL', 'PORTAL_URL', 'OWNER_NAME', 'OWNER_NIF', 'OWNER_EMAIL']) {
-  if (!env[k]) { if (k.startsWith('OWNER_')) console.warn(`AVISO: ${k} vacío en .env, no se sube.`); else { console.error(`Falta ${k} en .env`); process.exit(1); } continue; }
+  if (!env[k]) { console.error(`Falta ${k} en .env`); process.exit(1); }
   execFileSync('gh', ['secret', 'set', k, '--repo', REPO], { input: env[k], stdio: ['pipe', 'ignore', 'inherit'] });
   console.log('secret subido:', k);
 }

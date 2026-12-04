@@ -46,27 +46,6 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:21.544Z",
- "ia": {
-  "resumen": "Esta subvención de concesión directa del Ayuntamiento de Vic financia a la Congregació de la Mare de Déu dels Dolors. Cuenta con un presupuesto total de 3.000 euros para el ejercicio anual.",
-  "paraQuien": "PYMEs, personas físicas con actividad económica y entidades en Barcelona con actividades sanitarias y de servicios sociales.",
-  "cuantia": "3000 euros",
-  "plazo": "Desde el 2026-01-01 hasta el 2026-12-31",
-  "finSolicitud": "2026-12-31",
-  "requisitos": [
-   "Pertenecer a los sectores de actividades sanitarias y de servicios sociales",
-   "Estar ubicado en Barcelona",
-   "Desarrollar actividad económica o ser persona jurídica"
-  ],
-  "tags": [
-   "ayuntamiento de vic",
-   "subvencion",
-   "barcelona",
-   "servicios sociales",
-   "sanitarias"
-  ],
-  "conPdf": false,
-  "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T16:02:02.493Z"
- },
+ "ia": null,
  "iaIntentos": 0
 }

@@ -5,7 +5,7 @@ if (!process.env.INDEXNOW_KEY || !existsSync('out/indexnow.json')) process.exit(
 const { host, key, keyLocation, urlList } = JSON.parse(readFileSync('out/indexnow.json', 'utf8'));
 const urls = [...new Set(urlList)].slice(0, 10000);
 const res = await fetch('https://api.indexnow.org/indexnow', {
-  method: 'POST',
+  method: 'POST', signal: AbortSignal.timeout(30000),
   headers: { 'content-type': 'application/json; charset=utf-8' },
   body: JSON.stringify({ host, key, keyLocation, urlList: urls }),
 });

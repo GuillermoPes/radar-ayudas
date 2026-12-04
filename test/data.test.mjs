@@ -4,7 +4,7 @@ import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
-  slugify, ccaaDeRegiones, beneficiariosDeTextos, estaAbierta, loadAll, load, save,
+  slugify, ccaaDeRegiones, tipoOracion, beneficiariosDeTextos, estaAbierta, loadAll, load, save,
 } from '../src/lib/data.mjs';
 
 test('slugify quita tildes y deja kebab-case', () => {
@@ -14,7 +14,9 @@ test('slugify quita tildes y deja kebab-case', () => {
 test('ccaaDeRegiones mapea NUTS a CCAA y ámbito estatal', () => {
   assert.deepEqual(ccaaDeRegiones(['ES62 - REGION DE MURCIA'], 'AUTONOMICA'), ['region-de-murcia']);
   assert.deepEqual(ccaaDeRegiones(['ES618 - SEVILLA'], 'AUTONOMICA'), ['andalucia']);
-  assert.deepEqual(ccaaDeRegiones(['ES - ESPAÑA'], 'LOCAL'), ['estatal']);
+  assert.deepEqual(ccaaDeRegiones(['ES - ESPAÑA'], 'LOCAL'), []); // estatal SOLO si nivel1 es ESTADO
+  assert.deepEqual(ccaaDeRegiones(['ES63 - CEUTA'], 'ESTADO'), ['ceuta']); // un NUTS concreto manda
+  assert.deepEqual(ccaaDeRegiones(['ES3 - COMUNIDAD DE MADRID'], 'LOCAL'), ['madrid']);
   assert.deepEqual(ccaaDeRegiones(['ES41 - LEON', 'ES418 - LEON'], 'LOCAL'), ['castilla-y-leon']);
   assert.deepEqual(ccaaDeRegiones(['XXXX - TODO EL MUNDO'], 'OTROS'), []);
   assert.deepEqual(ccaaDeRegiones(['ES - ESPAÑA'], 'ESTADO'), ['estatal']);
@@ -59,4 +61,18 @@ test('save crea la carpeta y escribe el JSON', () => {
   process.env.DATA_DIR = join(mkdtempSync(join(tmpdir(), 'radar-data-')), 'nuevo');
   save(conv);
   assert.equal(load('944743').slug, conv.slug);
+});
+
+test('ccaaDeRegiones infiere la comunidad del órgano (comunidad o provincia) si no hay NUTS', () => {
+  assert.deepEqual(ccaaDeRegiones(['ES - ESPAÑA'], 'LOCAL', ['AYUNTAMIENTO DE ZARAGOZA']), ['aragon']);
+  assert.deepEqual(ccaaDeRegiones(['XXXX - TODO EL MUNDO'], 'OTROS', ['UNIVERSIDAD DE ALICANTE']), ['comunitat-valenciana']);
+  assert.deepEqual(ccaaDeRegiones([], 'AUTONOMICA', ['JUNTA DE ANDALUCÍA', 'CONSEJERÍA']), ['andalucia']);
+  assert.deepEqual(ccaaDeRegiones([], 'LOCAL', ['AYUNTAMIENTO DE PUENTE GENIL']), []);
+  assert.deepEqual(ccaaDeRegiones([], 'LOCAL', ['MANCOMUNIDAD MADRID TOLEDO']), []); // ambiguo
+});
+
+test('tipoOracion pasa MAYÚSCULAS a tipo oración y conserva siglas', () => {
+  assert.equal(tipoOracion('AYUDAS A LA PYME DE LA UE Y S.A. CON CSV'), 'Ayudas a la PYME de la UE y S.A. con CSV');
+  assert.equal(tipoOracion('Convocatoria de ayudas para la ONG'), 'Convocatoria de ayudas para la ONG');
+  assert.equal(tipoOracion(null), '');
 });

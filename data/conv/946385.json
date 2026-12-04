@@ -49,29 +49,6 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:27.542Z",
- "ia": {
-  "resumen": "Ayudas al estudio dirigidas al alumnado ganador de la fase local de la Olimpiada Lingüística en la Universitat de València. Financia con 1.000 euros a cada uno de los tres estudiantes ganadores matriculados en un grado de la UV. Su finalidad es premiar la excelencia académica y estimular la reflexión sobre el lenguaje.",
-  "paraQuien": "Alumnado matriculado en 1º o 2º de batxillerat en centros de la provincia de València.",
-  "cuantia": "1.000 euros por beneficiario (importe total de 3.000 euros).",
-  "plazo": "Desde el día siguiente a la publicación de la convocatoria hasta el 15 de enero de 2027.",
-  "finSolicitud": "2027-01-15",
-  "requisitos": [
-   "Estar matriculado en primero o segundo de batxillerat en un centro de la provincia de València.",
-   "Obtener uno de los tres mejores resultados en la prueba de selección de la fase local.",
-   "Matricularse en el primer curs de una titulación de grado de la Universitat de València durante los dos cursos lectivos siguientes.",
-   "Disponer de las autorizaciones legales correspondientes para la participación y tratamiento de datos."
-  ],
-  "tags": [
-   "educación",
-   "universidad",
-   "valencia",
-   "ayudas",
-   "estudiantes",
-   "premios"
-  ],
-  "conPdf": true,
-  "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T15:39:31.032Z"
- },
+ "ia": null,
  "iaIntentos": 0
 }

@@ -43,18 +43,47 @@ export function slugify(texto) {
     .replace(/^-+|-+$/g, '');
 }
 
-export function ccaaDeRegiones(regiones = [], nivel) {
+// Comunidad y provincias (sin tildes, minúsculas), separadas por comas -> CCAA. Sirve para inferir desde el órgano convocante.
+const TOPONIMOS = {
+  galicia: 'galicia,xunta,a coruna,la coruna,lugo,ourense,orense,pontevedra',
+  asturias: 'asturias',
+  cantabria: 'cantabria',
+  'pais-vasco': 'pais vasco,euskadi,araba,alava,bizkaia,vizcaya,gipuzkoa,guipuzcoa',
+  navarra: 'navarra,nafarroa',
+  'la-rioja': 'la rioja',
+  aragon: 'aragon,huesca,teruel,zaragoza',
+  madrid: 'madrid',
+  'castilla-y-leon': 'castilla y leon,avila,burgos,leon,palencia,salamanca,segovia,soria,valladolid,zamora',
+  'castilla-la-mancha': 'castilla la mancha,albacete,ciudad real,cuenca,guadalajara,toledo',
+  extremadura: 'extremadura,badajoz,caceres',
+  cataluna: 'cataluna,catalunya,barcelona,girona,gerona,lleida,lerida,tarragona',
+  'comunitat-valenciana': 'comunitat valenciana,comunidad valenciana,generalitat valenciana,alicante,alacant,castellon,castello,valencia',
+  'illes-balears': 'illes balears,baleares,mallorca,menorca,ibiza,eivissa,formentera',
+  andalucia: 'andalucia,almeria,cadiz,cordoba,granada,huelva,jaen,malaga,sevilla',
+  'region-de-murcia': 'region de murcia,murcia',
+  ceuta: 'ceuta',
+  melilla: 'melilla',
+  canarias: 'canarias,las palmas,santa cruz de tenerife,tenerife,lanzarote,fuerteventura,gran canaria',
+};
+const flat = (s) => ` ${sinTildes(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()} `;
+
+// 'estatal' SOLO si el órgano es de nivel ESTADO. Orden: NUTS concreto (ES11..ES70) > comunidad/provincia en el órgano > [].
+// `organos` = [nivel2, nivel3] (o el órgano ya resuelto). Ambiguo (varias comunidades) -> [].
+export function ccaaDeRegiones(regiones = [], nivel, organos = []) {
   const slugs = new Set();
-  if (nivel === 'ESTADO') slugs.add('estatal');
   for (const r of regiones) {
-    const code = String(r).split(' - ')[0].trim().toUpperCase();
-    if (code === 'ES') slugs.add('estatal');
-    else if (/^ES\d{2,3}$/.test(code)) {
-      const ccaa = CCAA.find((c) => c.nuts === code.slice(0, 4));
-      if (ccaa) slugs.add(ccaa.slug);
-    }
+    let code = String(r).split(' - ')[0].trim().toUpperCase();
+    if (code === 'ES3' || code === 'ES7') code += '0'; // NUTS1 de una sola comunidad: Madrid y Canarias
+    const ccaa = /^ES\d{2,3}$/.test(code) && CCAA.find((c) => c.nuts === code.slice(0, 4));
+    if (ccaa) slugs.add(ccaa.slug);
   }
-  return [...slugs];
+  if (slugs.size) return [...slugs];
+  if (nivel === 'ESTADO') return ['estatal'];
+  const txt = flat([].concat(organos).join(' '));
+  for (const [slug, nombres] of Object.entries(TOPONIMOS)) {
+    if (nombres.split(',').some((n) => txt.includes(` ${n} `))) slugs.add(slug);
+  }
+  return slugs.size === 1 ? [...slugs] : [];
 }
 
 export function beneficiariosDeTextos(textos = []) {
@@ -120,4 +149,18 @@ export function estaAbierta(conv, hoy = today()) {
   if (conv.abierto != null) return conv.abierto;
   const dias = (Date.parse(hoy) - Date.parse(conv.fechaPublicacion)) / 864e5;
   return dias <= 30;
+}
+
+// Solo para mostrar: si el texto viene mayoritariamente en MAYÚSCULAS lo pasa a tipo oración, conservando siglas cortas.
+// ponytail: no restaura nombres propios (queda "Ayuntamiento de puente genil"); aceptable frente a gritar en pantalla.
+const SIGLAS = new Set('UE EU ONG ONU SEPE CSIC ICO ICEX IVA IRPF FEDER FSE FEADER INE TIC PYME PYMES I+D I+D+I'.split(' '));
+export function tipoOracion(s) {
+  s = String(s ?? '');
+  const letras = s.match(/\p{L}/gu) || [];
+  if (letras.length < 3 || letras.filter((l) => l !== l.toLowerCase()).length / letras.length < 0.7) return s;
+  const t = s.replace(/[\p{L}.+]+/gu, (w) => {
+    const sigla = w.length >= 2 && w.length <= 5 && (SIGLAS.has(w) || /\./.test(w) || !/[aeiouáéíóúAEIOUÁÉÍÓÚ]/.test(w));
+    return sigla ? w : w.toLowerCase();
+  });
+  return t.replace(/^\p{L}/u, (b) => b.toUpperCase());
 }

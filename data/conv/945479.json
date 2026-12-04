@@ -49,29 +49,6 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:50.544Z",
- "ia": {
-  "resumen": "Ayuda destinada a sufragar los costes de las quotes de renovación del año 2026 abonadas al CBPAE por operadores productores y elaboradores. Financia el 80% de la despesa subvencionable con un importe máximo de 50.000,00 euros por persona beneficiaria. Va dirigida a PYMEs y personas físicas que desarrollan actividad económica inscritas en el Consell Balear de Producció Agrària Ecològica.",
-  "paraQuien": "Operadores productores y elaboradores inscritos en el Consell Balear de Producció Agrària Ecològica.",
-  "cuantia": "El 80% de la despesa subvencionable, con un límite máximo de 50.000,00 euros por beneficiario.",
-  "plazo": "Desde el día siguiente a la publicación de la Resolución en el BOIB hasta el 29 de enero de 2027.",
-  "finSolicitud": "2027-01-29",
-  "requisitos": [
-   "Estar inscrito en el Consell Balear de Producció Agrària Ecològica como operador productor u operador elaborador a fecha de la solicitud.",
-   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
-   "Haber abonado las cuotas de renovación del año 2026 al CBPAE.",
-   "No estar incurso en las prohibiciones previstas en el Texto refundido de la Ley de subvenciones."
-  ],
-  "tags": [
-   "agricultura ecológica",
-   "illes balears",
-   "fogtiba",
-   "subvención",
-   "autónomos",
-   "minimis"
-  ],
-  "conPdf": true,
-  "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T16:09:39.129Z"
- },
+ "ia": null,
  "iaIntentos": 0
 }

@@ -49,29 +49,6 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:52.544Z",
- "ia": {
-  "resumen": "Ayudas de minimis dirigidas a reparar las pérdidas y los daños causados al cultivo de la patata por las inclemencias climáticas en Mallorca entre febrero y abril de 2026. La subvención compensa a los productores de patata que disponían de seguro agrario y sufrieron perjuicios económicos no cubiertos íntegramente. El importe máximo por beneficiario es de 50.000,00 euros.",
-  "paraQuien": "Titulares de explotaciones agridas productoras de patata en Mallorca afectados por el temporal de 2026.",
-  "cuantia": "Importe máximo de 50.000,00 euros por beneficiario, calculado mediante un sistema de módulos aplicando un valor de 0,36 euros por kilo.",
-  "plazo": "Desde el día siguiente a la publicación de la Resolución en el BOIB hasta el 29 de enero de 2027.",
-  "finSolicitud": "2027-01-29",
-  "requisitos": [
-   "Estar inscrito en el Registre Autonòmic d'Explotacions Agrícoles (REA) a la data de publicació.",
-   "Tener patata cultivada i assegurada mitjançant una pòlissa d'assegurança agrària combinada entre febrer i abril de 2026.",
-   "El conjunt d'actuacions subvencionables ha de ser igual o superior a 200,00 euros.",
-   "Estar al corrent de les obligacions tributàries i amb la Seguretat Social."
-  ],
-  "tags": [
-   "patata",
-   "mallorca",
-   "agricultura",
-   "subvencion",
-   "fogtiba",
-   "minimiss"
-  ],
-  "conPdf": true,
-  "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T16:10:09.754Z"
- },
+ "ia": null,
  "iaIntentos": 0
 }
