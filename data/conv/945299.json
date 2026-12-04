@@ -5,11 +5,11 @@
  "organo": "DIRECCIÓN GENERAL DE MEDIO NATURAL Y BIODIVERSIDAD",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-11-27",
- "inicioSolicitud": null,
- "finSolicitud": null,
+ "inicioSolicitud": "2026-12-07",
+ "finSolicitud": "2026-12-29",
  "textoInicio": "Desde el día siguiente al de publicación en el DOCM",
  "textoFin": "15 días hábiles desde el día siguiente al de publicación en el DOCM",
- "abierto": true,
+ "abierto": false,
  "beneficiarios": [
   "entidades-sin-animo-de-lucro"
  ],
@@ -38,32 +38,12 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945299",
  "documentos": [
   {
-   "id": "1564593",
+   "id": "1570561",
    "nombre": "1.3 CONVOCATORIA_AYTO 2026_TRAS IGS_FDO (1)_134746.PDF",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564593"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570561"
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:28.557Z",
- "ia": {
-  "resumen": "Esta convocatoria financia proyectos para ayuntamientos en áreas de influencia socioeconómica de Parques Nacionales en Castilla-La Mancha mediante concesión directa. El presupuesto total asciende a 310720 euros y está dirigida a entidades que cumplen los requisitos específicos de la convocatoria. Las solicitudes deben presentarse en el plazo establecido tras la publicación oficial.",
-  "paraQuien": "Ayuntamientos en las áreas de influencia socioeconómica de los Parques Nacionales en Castilla-La Mancha",
-  "cuantia": "310720 euros",
-  "plazo": "15 días hábiles desde el día siguiente al de publicación en el DOCM",
-  "finSolicitud": null,
-  "requisitos": [
-   "Ser ayuntamiento en el área de influencia socioeconómica de Parques Nacionales en Castilla-La Mancha",
-   "Presentar la solicitud dentro del plazo establecido de 15 días hábiles"
-  ],
-  "tags": [
-   "parques nacionales",
-   "castilla la mancha",
-   "ayuntamientos",
-   "medio ambiente",
-   "subvencion"
-  ],
-  "conPdf": false,
-  "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T16:19:29.800Z"
- },
+ "ia": null,
  "iaIntentos": 0
 }

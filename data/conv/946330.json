@@ -5,8 +5,8 @@
  "organo": "AYUNTAMIENTO DE DOS HERMANAS",
  "nivel": "LOCAL",
  "fechaPublicacion": "2026-12-02",
- "inicioSolicitud": "2026-12-10",
- "finSolicitud": "2027-01-12",
+ "inicioSolicitud": "2026-12-09",
+ "finSolicitud": "2027-01-11",
  "textoInicio": null,
  "textoFin": null,
  "abierto": false,
@@ -44,29 +44,6 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:42.552Z",
- "ia": {
-  "resumen": "Esta convocatoria del Ayuntamiento de Dos Hermanas financia itinerarios formativos para mejorar la empleabilidad de personas desempleadas mediante becas de formación. Ofrece formación en diversas especialidades con becas de 13,45 euros brutos por día asistido.",
-  "paraQuien": "Personas físicas desempleadas e inscritas en el Servicio Andaluz de Empleo.",
-  "cuantia": "13,45 euros brutos por cada día realmente asistido al itinerario formativo.",
-  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Sevilla.",
-  "finSolicitud": "2027-01-12",
-  "requisitos": [
-   "Estar desempleada e inscrita como demandante de empleo en el Servicio Andaluz de Empleo.",
-   "Cumplir con los requisitos de ingresos económicos individuales establecidos en las bases.",
-   "Poseer conocimientos de lectoescritura, comprensión y cálculo superando una prueba de nivel para itinerarios de nivel 1.",
-   "Cumplir con los requisitos específicos del itinerario formativo solicitado."
-  ],
-  "tags": [
-   "empleo",
-   "formación",
-   "dos hermanas",
-   "desempleados",
-   "becas",
-   "fse+"
-  ],
-  "conPdf": true,
-  "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T15:43:04.963Z"
- },
+ "ia": null,
  "iaIntentos": 0
 }
