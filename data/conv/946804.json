@@ -1,0 +1,76 @@
+{
+ "id": "946804",
+ "slug": "concurso-de-dulces-tradicionales-de-navidad-de-la-villa-de-catadau-2026-946804",
+ "titulo": "Concurso de dulces tradicionales de Navidad de la villa de Catadau 2026",
+ "organo": "AYUNTAMIENTO DE CATADAU",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-03",
+ "inicioSolicitud": "2026-12-04",
+ "finSolicitud": "2026-12-11",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 600,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://catadau.sede.dival.es/carpetaciudadana/tramite.aspx?idtramite=20916",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946804",
+ "documentos": [
+  {
+   "id": "1570111",
+   "nombre": "Resolución Nº 1109 de 03_12_2026 _5. DECRET BASES Premis del ?IV concurs de dolços tradicionals de Nadal__ - SEGRA 1274892.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570111"
+  },
+  {
+   "id": "1570110",
+   "nombre": "Resolución Nº 1109 de 03_12_2026 _5. DECRET BASES Premis del ?IV concurs de dolços tradicionals de Nadal__ - SEGRA 1274892.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570110"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:35:58.160Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Catadau organiza la cuarta edición de su concurso de dulces tradicionales de Navidad para fomentar la gastronomía local. La iniciativa premia las mejores elaboraciones reposteras divididas en dos categorías con un presupuesto total de 600 euros. Está dirigido a personas físicas mayores de 14 años.",
+  "paraQuien": "Personas físicas mayores de 14 años que no desarrollan actividad económica.",
+  "cuantia": "Premios de 200 euros para el primer puesto y 100 euros para el segundo en cada una de las dos categorías.",
+  "plazo": "Desde el 3 de diciembre hasta las 23:59 h del 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Ser persona física mayor de 14 años.",
+   "Presentar una solicitud individual mediante el modelo normalizado.",
+   "Aportar fotocopia del DNI o NIE.",
+   "Presentar al menos 12 unidades o raciones del dulce navideño."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "gastronomia",
+   "catadau",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T14:38:27.561Z"
+ },
+ "iaIntentos": 0
+}

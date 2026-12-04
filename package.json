@@ -1,0 +1,14 @@
+{
+  "name": "radar-ayudas", "private": true, "type": "module",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "ingest": "node --env-file-if-exists=.env src/ingest.mjs",
+    "summarize": "node --env-file-if-exists=.env src/summarize.mjs",
+    "build": "node --env-file-if-exists=.env src/build.mjs",
+    "alerts": "node --env-file-if-exists=.env src/alerts.mjs",
+    "welcome": "node --env-file-if-exists=.env src/alerts.mjs --welcome",
+    "setup:stripe": "node --env-file-if-exists=.env src/setup-stripe.mjs",
+    "indexnow": "node --env-file-if-exists=.env src/indexnow.mjs",
+    "test": "node --test"
+  }
+}

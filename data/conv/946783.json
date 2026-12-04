@@ -1,0 +1,77 @@
+{
+ "id": "946783",
+ "slug": "programa-de-subvenciones-a-empresas-de-produccion-y-distribucion-audiovisual-946783",
+ "titulo": "Programa de subvenciones a empresas de producción y distribución audiovisual para el apoyo a la distribución, comercialización y exhibición audiovisual en lengua gallega en la provincia de A Coruña durante el año 2027. (FO301/2027)",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CORUÑA, A",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-03",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-18",
+ "textoInicio": "18/01/2027 08:00",
+ "textoFin": "18/02/2027 14:00",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  }
+ ],
+ "regiones": [
+  "ES111 - A Coruña"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dacoruna.gal/bopportal/publicado/2025/09/29/2025_0000006296.pdf",
+ "urlSede": "https://sede.dacoruna.gal/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946783",
+ "documentos": [
+  {
+   "id": "1570063",
+   "nombre": "Bases e convocatoria FO301-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570063"
+  },
+  {
+   "id": "1570062",
+   "nombre": "Bases y convocatoria FO301-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570062"
+  }
+ ],
+ "ingestadoEn": "2026-12-04T14:36:02.135Z",
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar actividades de distribución, comercialización y exhibición de producciones cinematográficas y audiovisuales en lengua gallega en la provincia durante 2027. Está dirigido a empresas y autónomos del sector audiovisual con un importe máximo de 30.000 euros por proyecto y hasta el 75% del presupuesto subvencionable.",
+  "paraQuien": "Empresas y personas físicas productoras o distribuidoras audiovisuales independientes establecidas en la Unión Europea.",
+  "cuantia": "Máximo de 30.000 euros por solicitud y hasta el 75% del presupuesto de gastos subvencionable, con un límite total de 45.000 euros por empresa.",
+  "plazo": "Del 18 de enero de 2027 a las 08:00 horas al 18 de febrero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-02-18",
+  "requisitos": [
+   "Estar constituido como entidad lucrativa productora o distribuidora audiovisual independiente antes de presentar la solicitud.",
+   "Realizar por sí misma la distribución, comercialización y exhibición de la pieza audiovisual en la provincia de A Coruña.",
+   "El proyecto y la material de visionado deben estar mayoritariamente en lengua gallega o acreditar subtitulación o doblaje al galego.",
+   "Realizar proyecciones en al menos tres concellos diferentes de la provincia de A Coruña."
+  ],
+  "tags": [
+   "audiovisual",
+   "cultura",
+   "a coruña",
+   "subvencion",
+   "cine",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-04T14:38:51.907Z"
+ },
+ "iaIntentos": 0
+}
