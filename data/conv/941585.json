@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:24.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Llanes destinadas a entidades y asociaciones para financiar actividades de acción social y apoyo a personas mayores. Cuenta con un presupuesto total de 41.000 euros repartido en dos líneas de actuación. El procedimiento de concesión se realiza en régimen de concurrencia competitiva.",
+  "paraQuien": "Entidades o asociaciones legalmente constituidas que no desarrollen actividad económica.",
+  "cuantia": "41.000,00 € en total (31.000 € para la línea de acción social y 10.000 € para la de mayores), sin superar el 100% del coste del proyecto.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOPA hasta el 31 de enero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita o haber solicitado la inscripción en el Registro Municipal de Asociaciones.",
+   "Estar al corriente de las obligaciones fiscales y tributarias con el Ayuntamiento de Llanes y con la Seguridad Social.",
+   "No tener pendiente de justificar ninguna subvención municipal concedida con anterioridad.",
+   "Presentar la solicitud junto con la documentación justificativa de la realización de la actividad en un único acto."
+  ],
+  "tags": [
+   "acción social",
+   "mayores",
+   "llanes",
+   "ayuntamiento",
+   "subvención",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:05:16.225Z"
+ },
  "iaIntentos": 0
 }

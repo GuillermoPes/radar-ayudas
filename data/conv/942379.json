@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:37.036Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad Complutense de Madrid convoca las ayudas de continuidad al estudio Concepción Arenal para estudiantes matriculados en el curso 2026-2027 que ya fueron beneficiarios en el curso anterior. Financia bien con un pago único de 4.500 euros o cubriendo el 100% de los gastos de estancia en Colegios Mayores de la UCM para evitar el abandono por motivos socioeconómicos.",
+  "paraQuien": "Estudiantes de grado, doble grado o máster en la UCM que fueron beneficiarios de esta ayuda en el curso 2025-2026 y se encuentran en situación de vulnerabilidad.",
+  "cuantia": "Modalidad A de 4.500 euros en pago único, o Modalidad B que cubre el 100% de los gastos de estancia en Colegios Mayores propios de la UCM.",
+  "plazo": "Del 25 de noviembre de 2026 al 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Haber sido beneficiario/a de la Beca Concepción Arenal en el curso 2025-26.",
+   "Tener nacionalidad española, de la UE, o residencia legal en España (excluyendo situación de estancia/estudiante).",
+   "Estar matriculado/a de al menos 48 créditos en la UCM en el curso 2026-2027 en estudios oficiales de grado, doble grado o máster.",
+   "No superar los umbrales de renta y patrimonio establecidos, ni ser deudor de la UCM."
+  ],
+  "tags": [
+   "becas",
+   "ucm",
+   "estudiantes",
+   "universidad",
+   "ayudas",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:55:25.000Z"
+ },
  "iaIntentos": 0
 }

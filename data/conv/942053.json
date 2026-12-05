@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:22.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva destinadas a financiar programas de incubación de proyectos en el ámbito de la creatividad digital en Cataluña. La dotación máxima de la convocatoria es de 600.000 euros distribuidos entre los años 2027 y 2028. Está dirigida a pymes, personas físicas y jurídicas que desarrollen actividad económica, así como entidades sin actividad económica.",
+  "paraQuien": "PYMEs, autónomos y personas jurídicas o físicas de Cataluña que desarrollen actividad económica.",
+  "cuantia": "600.000,00 euros (480.000 euros para el año 2027 y 120.000 euros para el año 2028).",
+  "plazo": "Del 20 de noviembre de 2026 al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Presentar la solicitud dentro del plazo establecido, exclusivamente por vía electrónica.",
+   "Cumplir con los requisitos específicos de las bases reguladoras para programas de incubación de creatividad digital.",
+   "Disponer de un sistema de identificación y firma electrónica válido.",
+   "Estar domiciliado o actuar en el ámbito territorial correspondiente a Cataluña."
+  ],
+  "tags": [
+   "creatividad digital",
+   "incubacion",
+   "catalunya",
+   "subvencion",
+   "cultura",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:22.020Z"
+ },
  "iaIntentos": 0
 }

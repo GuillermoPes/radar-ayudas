@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:34.650Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso de balcones, fachadas y calles navideñas 2026 organizada por el Ayuntamiento de Castillo de Locubín. Financia premios en metálico para la decoración navideña de viviendas y calles del municipio. El presupuesto total asciende a 800 euros distribuidos en distintas categorías.",
+  "paraQuien": "Personas físicas que decoren sus viviendas o calles en el término municipal de Castillo de Locubín.",
+  "cuantia": "Un total de 800 euros divididos en premios de 150 €, 100 € y 50 € para balcones y fachadas, y un premio especial de 500 € para la calle mejor decorada.",
+  "plazo": "Del 18 de noviembre al 7 de diciembre de 2026.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Decorar balcones, fachadas o espacios visibles con motivos navideños en el término municipal de Castillo de Locubín.",
+   "Mantener la decoración instalada desde el 9 de diciembre de 2026 hasta el 6 de enero de 2027.",
+   "Para la categoría de calle, más del 50% de las viviendas deben estar decoradas.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social y sin deudas pendientes con el Ayuntamiento."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "castillo de locubín",
+   "premios",
+   "fachadas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:52:46.935Z"
+ },
  "iaIntentos": 0
 }

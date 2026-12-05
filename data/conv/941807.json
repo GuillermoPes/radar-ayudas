@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:11.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios extraordinarios del Ayuntamiento de Caravaca de la Cruz para incentivar el rendimiento académico de estudiantes con mejores expedientes en Bachillerato, Formación Profesional y Enseñanzas Profesionales de Música del curso 2025-2026. Se otorgan premios en metálico de 150€ o 250€ según modalidad junto a un diploma acreditativo.",
+  "paraQuien": "Estudiantes residentes en el municipio que hayan finalizado estudios de Bachillerato, FP o Enseñanzas Profesionales de Música en centros docentes de la zona.",
+  "cuantia": "Premios de 150€ o 250€ en metálico más diploma, con un presupuesto total de 6.000€.",
+  "plazo": "10 días hábiles a partir del siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Región de Murcia (BORM).",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar residiendo en el municipio de Caravaca de la Cruz.",
+   "Haber cursado el ciclo completo de los estudios en centros docentes públicos o concertados del municipio.",
+   "Obtener una nota media del expediente académico igual o superior a 9 (o 8,5 en supuestos específicos).",
+   "Presentar la solicitud junto al certificado IBAN, certificado académico y fotocopia del DNI a través de la Sede Electrónica."
+  ],
+  "tags": [
+   "educacion",
+   "premios",
+   "bachillerato",
+   "formacion profesional",
+   "musica",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:50.355Z"
+ },
  "iaIntentos": 0
 }

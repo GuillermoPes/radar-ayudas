@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:06.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Grupo de Acción Local CEIP Rural en La Rioja para financiar inversiones y proyectos en el medio rural, incluyendo la creación de microempresas no agrarias mediante el Ticket Rural. El presupuesto total asciende a 800.000 euros y los porcentajes de ayuda varían entre el 25% y el 80% según la puntuación obtenida y el tipo de proyecto.",
+  "paraQuien": "Autónomos, pymes y personas físicas o jurídicas que desarrollen actividades económicas en el medio rural de La Rioja.",
+  "cuantia": "Importe máximo de ayuda por beneficiario de 200.000 euros. Para el Ticket Rural se prevé una prima de 15.000 euros (ampliable en 5.000 euros en municipios de menos de 1.000 habitantes).",
+  "plazo": "Un mes contado a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Alcanzar una puntuación mínima de 30 puntos en la valoración de la solicitud.",
+   "Presentar la solicitud obligatoriamente por vía electrónica a través de la aplicación PDR LEADER.",
+   "Cumplir con las inversiones y gastos subvencionables establecidos en la Orden reguladora.",
+   "Disponer de dirección electrónica habilitada en el sistema de notificaciones de la administración."
+  ],
+  "tags": [
+   "la rioja",
+   "rural",
+   "autónomos",
+   "pymes",
+   "ticket rural",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:56:47.914Z"
+ },
  "iaIntentos": 0
 }

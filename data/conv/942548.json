@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:58.046Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Amorebieta-Etxano para subvencionar los gastos de desplazamiento mediante el servicio de Auzotaxi. Está dirigida a vecinos empadronados que cumplan requisitos específicos de ubicación o situación familiar y carezcan de vehículo propio. El presupuesto total es de 75.000 euros.",
+  "paraQuien": "Personas físicas mayores de 16 años empadronadas en Amorebieta-Etxano que no desarrollan actividad económica.",
+  "cuantia": "El coste de cada trayecto es de 16 €, subvencionando el Ayuntamiento entre 7 € y 12 € según el número de trayectos acumulados.",
+  "plazo": "Del 1 de enero de 2027 al 30 de diciembre de 2027.",
+  "finSolicitud": "2027-12-30",
+  "requisitos": [
+   "Estar empadronado en el municipio de Amorebieta-Etxano y ser mayor de 16 años.",
+   "No disponer de vehículo propio y cumplir con las condiciones geográficas o de residencia familiar establecidas.",
+   "Estar al corriente en las obligaciones municipales, fiscales y con la Seguridad Social.",
+   "No incurrir en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "transporte",
+   "ayuntamiento",
+   "movilidad",
+   "subvencion",
+   "amorebieta",
+   "vecinos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:30.850Z"
+ },
  "iaIntentos": 0
 }

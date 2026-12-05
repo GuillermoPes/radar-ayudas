@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:59.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención del Ayuntamiento de Ascó destinada a fomentar la inclusión de viviendas privadas en la bolsa de alquiler municipal para evitar su desocupación. Ofrece ayudas económicas para compensar la limitación de precios, sufragar reparaciones y cubrir posibles impagados de alquiler.",
+  "paraQuien": "Personas físicas o jurídicas propietarias, usufructuarias o titulares de un derecho de superficie de una vivienda en el mercado libre que la pongan a disposición de la Borsa d'Habitatge de lloguer d'Ascó.",
+  "cuantia": "Hasta 3.000 euros por limitación de precio, hasta 1.500 euros para reparaciones y un máximo de dos mensualidades para impagados.",
+  "plazo": "Del 16 de noviembre de 2026 al 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar empadronado en el municipio d'Ascó (para personas físicas).",
+   "Ser propietario, usufructuario o titular de un derecho de superficie de una vivienda del mercado libre.",
+   "Poner la vivienda a disposición de la Borsa d'Habitatge de lloguer d'Ascó."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "ayuntamiento",
+   "ascó",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:04:06.121Z"
+ },
  "iaIntentos": 0
 }

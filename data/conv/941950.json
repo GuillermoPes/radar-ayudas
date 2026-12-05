@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:50.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas de la Universidad de Salamanca destinadas a estudiantes afectados por situaciones sobrevenidas de urgencia o grave necesidad para facilitar la continuación de sus estudios. El presupuesto total de la convocatoria asciende a 60.000 euros. Se destinan preferentemente a cubrir tasas de matrícula pendientes u otros gastos justificados.",
+  "paraQuien": "Estudiantes de la Universidad de Salamanca matriculados en títulos oficiales de grado o máster.",
+  "cuantia": "Máximo general de 1.400 euros, ampliable hasta 2.000 euros en situaciones de extrema necesidad acreditada.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOCyL hasta el 10 de diciembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar matriculado en un título oficial de grado o máster en la Universidad de Salamanca en el curso 2026-2027.",
+   "Acreditar serias dificultades económicas sobrevenidas en situación de urgencia o grave necesidad que afecten a la continuidad de los estudios.",
+   "No disponer de otras ayudas públicas o privadas destinadas a la misma finalidad.",
+   "Poseer nacionalidad española, de la UE, o ser extranjero residente legal en España."
+  ],
+  "tags": [
+   "universidad",
+   "estudiantes",
+   "salamanca",
+   "becas",
+   "ayudas",
+   "emergencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:04.222Z"
+ },
  "iaIntentos": 0
 }

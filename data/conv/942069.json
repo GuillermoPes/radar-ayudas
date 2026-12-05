@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:15.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de la Diputación Provincial de Valladolid para financiar a los ayuntamientos de la provincia en la contratación de servicios de redacción, revisión o modificación de instrumentos de planeamiento urbanístico general y de desarrollo. El presupuesto total asciende a 250.000 euros.",
+  "paraQuien": "Ayuntamientos de la provincia de Valladolid con una población no superior a 20.000 habitantes.",
+  "cuantia": "Hasta el 60% del importe de adjudicación del contrato, con un límite general de 40.000 euros por ayuntamiento.",
+  "plazo": "Del 19 de noviembre de 2026 al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Pertenecer a un ayuntamiento de la provincia de Valladolid con un máximo de 20.000 habitantes.",
+   "No haber sido beneficiario de subvenciones para la redacción y/o revisión de planeamiento general en ejercicios anteriores en fase de tramitación.",
+   "Formalizar la contratación entre el 1 de enero de 2026 y la conclusión del plazo de justificación.",
+   "Presentar la solicitud y documentación por vía electrónica a través de la Sede Electrónica de la Diputación de Valladolid."
+  ],
+  "tags": [
+   "urbanismo",
+   "ayuntamientos",
+   "valladolid",
+   "subvencion",
+   "planeamiento",
+   "contratacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:06.465Z"
+ },
  "iaIntentos": 0
 }

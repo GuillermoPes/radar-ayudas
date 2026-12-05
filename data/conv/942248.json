@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:32.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de San Lorenzo de El Escorial convoca la séptima edición de su concurso de escaparates navideños para impulsar la actividad comercial del municipio. Se premia la creatividad, el diseño y la iluminación de los escaparates con dos premios económicos de 299 euros cada uno.",
+  "paraQuien": "Establecimientos comerciales con escaparate visible desde la vía pública.",
+  "cuantia": "299 euros por categoría (Premio al escaparate más popular y Premio al escaparate mejor valorado del jurado), con un presupuesto total de 598 euros.",
+  "plazo": "Desde el día siguiente de la publicación en el Boletín Oficial de la Comunidad de Madrid hasta el 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Disponer de un establecimiento comercial con escaparate visible desde la vía pública.",
+   "Inscribirse gratuitamente a través de la sede electrónica, el registro general del Ayuntamiento o por correo electrónico.",
+   "Enviar fotografías del escaparate y mantenerlo invariable del 18 al 23 de diciembre de 2026."
+  ],
+  "tags": [
+   "comercio",
+   "escaparates",
+   "navidad",
+   "san lorenzo",
+   "ayuntamiento",
+   "premio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:57:49.072Z"
+ },
  "iaIntentos": 0
 }

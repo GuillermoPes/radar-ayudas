@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:30.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Cáceres convoca el XXIII Concurso El Brocense de Microrrelatos 2027 para fomentar la creación literaria. La dotación total asciende a 6.000 euros distribuidos en premios y accésits para las categorías de Secundaria y Bachillerato. Las obras deben enviarse de forma telemática en formato PDF.",
+  "paraQuien": "Alumnos de 2º, 3º y 4º de ESO, Bachillerato y ciclos formativos de grado medio y superior.",
+  "cuantia": "6.000 euros en total, con premios de hasta 1.000 euros por categoría y 500 euros para los profesores avalistas.",
+  "plazo": "Desde el día siguiente a la publicación del extracto hasta el 19 de febrero de 2027 a las 23:59 horas.",
+  "finSolicitud": "2027-01-19",
+  "requisitos": [
+   "Estar matriculado en el curso 2026-2027 en los niveles educativos indicados.",
+   "Presentar una obra original, inédita y escrita en castellano.",
+   "Extensión máxima de 500 palabras en tipo Arial 12.",
+   "Enviar la solicitud a través de la sede electrónica habilitada."
+  ],
+  "tags": [
+   "microrrelatos",
+   "cultura",
+   "premios",
+   "educacion",
+   "caceres"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:02:06.431Z"
+ },
  "iaIntentos": 0
 }

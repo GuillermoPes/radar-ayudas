@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:29.046Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Cabildo Insular de El Hierro financia inversiones en bodegas inscritas en el Consejo Regulador de la Denominación de Origen Vinos de El Hierro y en queserías de la isla. Está destinada a personas físicas y jurídicas titulares de estas instalaciones para realizar obras de mejora o adquirir maquinaria. La ayuda cubre hasta el 70 % del presupuesto justificado con un límite máximo de 6.000 euros.",
+  "paraQuien": "Titulares de bodegas inscritas en el CRDO Vinos de El Hierro y queserías en la isla de El Hierro.",
+  "cuantia": "Hasta el 70% del presupuesto justificado, con un máximo de 6.000 euros.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación de las bases en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de una bodega inscrita en el Consejo Regulador de la Denominación de Origen Vinos de El Hierro o de una quesería en la isla.",
+   "Realizar las inversiones en la isla de El Hierro dentro del plazo establecido entre el 1 de enero de 2025 y el 31 de octubre de 2026.",
+   "Cumplir los requisitos para obtener la condición de beneficiario establecidos en el artículo 13 de la Ley General de Subvenciones.",
+   "Aportar la documentación requerida, incluyendo la memoria descriptiva y los justificantes de gasto o presupuesto detallado."
+  ],
+  "tags": [
+   "bodegas",
+   "queserías",
+   "el hierro",
+   "vino",
+   "queso",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:55:01.094Z"
+ },
  "iaIntentos": 0
 }

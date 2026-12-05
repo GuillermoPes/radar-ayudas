@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:03.036Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian proyectos de inversiones materiales e inmateriales en instalaciones de transformación y comercialización vitivinícolas para mejorar la competitividad del sector en Cataluña. Están dirigidas a pymes y personas físicas que desarrollan actividad económica en este ámbito. Cuentan con un presupuesto total de 5.600.000 euros distribuidos en anualidades plurianuales.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica en el sector vitivinícola en Cataluña.",
+  "cuantia": "5.600.000,00 euros",
+  "plazo": "Desde el 20 de noviembre de 2026 hasta el 31 de marzo de 2027",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Cumplir los requisitos de los artículos 3 y 19 del Real decreto 905/2022",
+   "Presentar la solicitud de manera telemática en la Sede electrónica",
+   "Aportar la documentación y declaraciones responsables establecidas en la Orden ACC/43/2023",
+   "Ejecutar y justificar las actividades subvencionadas en los plazos previstos"
+  ],
+  "tags": [
+   "vitivinícola",
+   "subvención",
+   "cataluña",
+   "pyme",
+   "agricultura",
+   "inversión"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:43.892Z"
+ },
  "iaIntentos": 0
 }

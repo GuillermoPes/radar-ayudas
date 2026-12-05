@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:14.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia plazas de movilidad y ayudas económicas para estudiantes de la Universidad de Alicante que realicen una estancia de estudios en universidades no europeas en el marco del programa Erasmus+. La ayuda incluye contribuciones para gastos de viaje y una cantidad mensual ordinaria para la estancia. El presupuesto total máximo asciende a 175.000 euros.",
+  "paraQuien": "Alumnado matriculado en grados oficiales de la Universidad de Alicante.",
+  "cuantia": "Máximo de 175.000 euros en total, con una ayuda ordinaria de 700 euros mensuales y complemento de viaje según distancia.",
+  "plazo": "Del 25 de noviembre al 10 de diciembre de 2026.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar matriculado en la UA en el curso académico 2026-27 en una titulación de grado con oferta de plazas.",
+   "Haber superado 60 créditos de los estudios de grado hasta la convocatoria C1 del curso 2026-27.",
+   "Tener acreditado en la UA el nivel de idioma requerido por la universidad de destino.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "becas",
+   "movilidad",
+   "alicante",
+   "estudios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:57:02.616Z"
+ },
  "iaIntentos": 0
 }

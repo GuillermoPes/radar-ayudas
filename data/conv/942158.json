@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:52.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Alquerías del Niño Perdido financia la adquisición de material lectivo diverso para el curso escolar 2026/2027. Está dirigida a los padres o tutores legales de alumnos empadronados que cursen educación primaria o la ESO. La cuantía máxima es de 60 euros por alumno, repartidos con un presupuesto total de 16.000 euros.",
+  "paraQuien": "Padres o tutores legales de alumnos empadronados que cursen primaria o ESO en el municipio.",
+  "cuantia": "Máximo de 60 euros por alumno, resultado de dividir el crédito disponible de 16.000 euros entre los solicitantes.",
+  "plazo": "10 días hábiles a partir de la publicación de la convocatoria en el B.O.P. y en el tablón de anuncios.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Estar empadronado en el municipio de Alquerías del Niño Perdido.",
+   "Cursar enseñanza primaria o de 1º a 4º de la ESO en colegios o institutos públicos, concertados o privados.",
+   "No ser deudor de la Hacienda Municipal ni estar incurso en las prohibiciones de la Ley General de Subvenciones.",
+   "Presentar la factura original detallada del material adquirido y la documentación requerida."
+  ],
+  "tags": [
+   "ayudas escolares",
+   "material lectivo",
+   "alquerias del nino perdido",
+   "educacion",
+   "primaria",
+   "eso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:16.005Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:36.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia el mantenimiento de programas en políticas de género, igualdad de oportunidades, lucha contra violencias machistas y diversidad sexual en A Coruña. Está dirigida a entidades privadas sin ánimo de lucro que desarrollen su actividad en la provincia. La ayuda cubre un máximo de 40.000 euros por beneficiaria dentro de una dotación total de 600.000 euros.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro con sede en A Coruña o que realicen su actividad en la provincia.",
+  "cuantia": "Máximo de 40.000 euros por ayuda, con un presupuesto total de 600.000 euros.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida como entidad sin ánimo de lucro e inscrita en el registro público correspondiente.",
+   "Contar con las autorizaciones administrativas necesarias para el desarrollo de las actividades.",
+   "No haber sido sancionada ni condenada por resolución o sentencia firme por discriminación.",
+   "Presentar la solicitud por vía telemática a través de la plataforma SUBTEL."
+  ],
+  "tags": [
+   "igualdad",
+   "genero",
+   "a coruña",
+   "subvencion",
+   "social",
+   "ong"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:02:15.873Z"
+ },
  "iaIntentos": 0
 }

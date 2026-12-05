@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:27.533Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el LII Premio Cáceres de Novela Corta 2027 mediante una subvención y entrega dineraria sin contraprestación. Está destinada a personas físicas que no desarrollan actividad económica, con un presupuesto total de 9000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "9000 euros en total.",
+  "plazo": "Del 16 de noviembre de 2026 al 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "La obra presentada debe ser original e inédita.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "premio literario",
+   "novela corta",
+   "cáceres",
+   "cultura",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:01:50.710Z"
+ },
  "iaIntentos": 0
 }

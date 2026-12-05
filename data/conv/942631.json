@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:40.658Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ribamontán al Mar convoca el Concurso de Belenes 2026 para premiar la creación de belenes tradicionales en el municipio. Se reparten diez premios económicos con un presupuesto total de 1.000 euros.",
+  "paraQuien": "Personas físicas, jurídicas, asociaciones y entidades que ubiquen un belén visible y accesible al público en el municipio.",
+  "cuantia": "Diez premios económicos que van desde los 50 euros hasta los 250 euros, con un total de 1.000 euros.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto en el BOC hasta el 7 de diciembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Situar el belén en el término municipal de Ribamontán al Mar en un lugar visible y accesible al público.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social y no tener deudas con el Ayuntamiento.",
+   "Aportar certificado bancario de la cuenta del titular solicitante.",
+   "Obtener una puntuación mínima de 40 puntos en la valoración del jurado."
+  ],
+  "tags": [
+   "navidad",
+   "belenes",
+   "cantabria",
+   "premios",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:10.908Z"
+ },
  "iaIntentos": 0
 }

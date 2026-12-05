@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:11.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos de profesionales que desarrollan el servicio de apoyo Infanto-Juvenil en asociaciones y fundaciones. Está dirigida a entidades sin ánimo de lucro en la provincia de Toledo para prevenir y mejorar problemas de comunicación y aprendizaje en menores de familias vulnerables. La cuantía individualizada es de 7.500 euros por beneficiario.",
+  "paraQuien": "Asociaciones y fundaciones sin ánimo de lucro de personas con discapacidad diversa o enfermedades raras en la provincia de Toledo.",
+  "cuantia": "7.500 euros por beneficiario, con un presupuesto total máximo de 150.000 euros.",
+  "plazo": "15 días a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Toledo.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Estar válidamente constituida y formalmente inscrita en los registros oficiales y desarrollar actividad sin ánimo de lucro en la provincia de Toledo.",
+   "Contar con una experiencia previa de al menos dos años en la atención y apoyo de niños y jóvenes de 0 a 17 años y en la gestión de programas de intervención.",
+   "Disponer de capacidad técnica con trabajadores cualificados y formados para ofrecer un apoyo integral y de calidad.",
+   "Hallarse al corriente en las obligaciones tributarias, con la Seguridad Social, con la Diputación Provincial de Toledo y de reintegro de subvenciones."
+  ],
+  "tags": [
+   "discapacidad",
+   "enfermedades raras",
+   "toledo",
+   "social",
+   "infancia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:01.494Z"
+ },
  "iaIntentos": 0
 }

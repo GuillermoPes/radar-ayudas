@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:22.035Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de subvenciones de la estrategia GAL ADR en La Rioja financia inversiones y proyectos productivos y no productivos para el desarrollo rural y la creación de empresas. Está dirigida a autónomos, pymes, personas jurídicas y promotores de actividades en la región. El presupuesto máximo asciende a 1.300.000 euros con porcentajes y cuantías variables según el tipo de proyecto.",
+  "paraQuien": "Autónomos, pymes, personas jurídicas y promotores de actividades e inversiones en el medio rural de La Rioja.",
+  "cuantia": "Máximo de 100.000 euros para proyectos no productivos y 125.000 euros para proyectos productivos, con inversión máxima subvencionable de 166.666,70 euros y 416.666,70 euros respectivamente.",
+  "plazo": "Desde el 16 de noviembre de 2026 hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Alcanzar una puntuación mínima de 40 puntos en los criterios de valoración.",
+   "Presentar la solicitud de forma electrónica a través de la aplicación PDR LEADER.",
+   "Aportar la documentación requerida en el artículo 20 de la Orden reguladora.",
+   "Cumplir con las inversiones y gastos subvencionables establecidos en la normativa."
+  ],
+  "tags": [
+   "ayudas",
+   "subvenciones",
+   "la rioja",
+   "rural",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:54:38.581Z"
+ },
  "iaIntentos": 0
 }

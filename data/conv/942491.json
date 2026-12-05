@@ -55,6 +55,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:12.037Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones de la Diputación de Girona destinadas a financiar programas y proyectos educativos en la provincia de Girona para el año 2027. La cuantía varía según la línea de actuación, con importes que oscilan entre un mínimo de 1.000 euros y un máximo de 25.000 euros por proyecto.",
+  "paraQuien": "Ayuntamientos, entes públicos y entidades de la demarcación de Girona vinculados a la educación.",
+  "cuantia": "Entre 1.000,00 euros y 25.000,00 euros según la línea de subvención, con un presupuesto total estimado de 822.000,00 euros.",
+  "plazo": "Desde el día siguiente de la publicación del extracto de la convocatoria en el BOPG hasta el 15 de enero de 2027.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Presentar la solicitud mediante el modelo normalizado disponible en la web de la Diputación de Girona.",
+   "Aportar la documentación prevista en el artículo 7 de las bases reguladoras.",
+   "Firmar digitalmente la solicitud y presentarla a través de la plataforma de subvenciones de la Diputación.",
+   "Obtener la puntuación mínima exigida de 20 puntos en los criterios de valoración según la línea correspondiente."
+  ],
+  "tags": [
+   "educacion",
+   "girona",
+   "subvencion",
+   "proyectos",
+   "escuelas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:54:06.324Z"
+ },
  "iaIntentos": 0
 }

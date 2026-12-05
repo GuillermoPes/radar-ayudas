@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:31.034Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades de ámbito intersectorial orientadas a la prevención de riesgos laborales y la mejora de la seguridad y salud en el trabajo en Aragón, especialmente en pequeñas empresas. El presupuesto total asciende a 477.728,26 euros repartidos de forma plurianual para los ejercicios 2026 y 2027.",
+  "paraQuien": "Organizaciones empresariales, sindicales y fundaciones o agrupaciones constituidas por estas en Aragón.",
+  "cuantia": "Hasta el 100% del presupuesto subvencionable según puntuación, con un límite máximo de 119.000,00 euros por entidad beneficiaria.",
+  "plazo": "Diez días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Aragón.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente con ámbito en Aragón.",
+   "Tener personalidad jurídica propia y capacidad de obrar.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incursos en las prohibiciones previstas en la legislación general de subvenciones."
+  ],
+  "tags": [
+   "aragón",
+   "prevención riesgos",
+   "seguridad laboral",
+   "subvenciones",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:55:07.399Z"
+ },
  "iaIntentos": 0
 }

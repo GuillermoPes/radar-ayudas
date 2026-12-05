@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:57.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas para el servicio de comedor escolar destinada al alumnado de enseñanzas obligatorias y de educación infantil en centros educativos sufragados con fondos públicos en el Alt Empordà. El presupuesto total máximo de la convocatoria es de 1.024.346,02 euros. El plazo de presentación de solicitudes está abierto desde el 10 de junio hasta el 3 de julio de 2026.",
+  "paraQuien": "Alumnado de enseñanzas obligatorias y de educación infantil escolarizado en centros educativos sufragados con fondos públicos.",
+  "cuantia": "1.024.346,02 euros de presupuesto total máximo.",
+  "plazo": "Del 10 de junio de 2026 al 3 de julio de 2026.",
+  "finSolicitud": "2026-07-03",
+  "requisitos": [
+   "Estar escolarizado en enseñanzas obligatorias o educación infantil.",
+   "Cursar los estudios en un centro educativo sufragado con fondos públicos."
+  ],
+  "tags": [
+   "comedor",
+   "educación",
+   "ayudas",
+   "alt empordà",
+   "escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:52:15.737Z"
+ },
  "iaIntentos": 1
 }

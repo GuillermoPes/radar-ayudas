@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:51.035Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios para el Certamen de Belenes, Christmas y Decoración Navideña de Escaparates 2026 de la Junta Municipal de Distrito 2 - Málaga Este. Financia la participación en actividades culturales navideñas mediante premios en efectivo y en especie para comercios y vecinos de la zona. El importe total de la convocatoria es de 4.600 euros.",
+  "paraQuien": "Comercios, entidades, centros escolares y particulares con residencia o razón social en el Distrito Málaga Este.",
+  "cuantia": "4.600,00 € en total (4.000,00 € en efectivo y 600,00 € en especie), con premios que varían entre 150,00 € y 600,00 € según la modalidad.",
+  "plazo": "Hasta el martes 9 de diciembre de 2026 a partir del día siguiente a la publicación en el BOP.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Tener residencia o razón social en el Distrito Málaga Este.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias con el Ayuntamiento de Málaga, la Agencia Tributaria y la Seguridad Social.",
+   "Presentar la solicitud de participación (Anexo I) a través de la sede electrónica del Registro General.",
+   "Presentar el documento de aportación de datos bancarios (Anexo II) en los casos que proceda."
+  ],
+  "tags": [
+   "ayuntamiento de málaga",
+   "navidad",
+   "escaparates",
+   "belenes",
+   "premios",
+   "málaga este"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:22.677Z"
+ },
  "iaIntentos": 0
 }

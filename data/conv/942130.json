@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:55.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este plan especial financia inversiones municipales en infraestructuras destinadas a la cultura, el deporte, el ocio, el turismo y la igualdad. Está dirigido a municipios de la provincia de Jaén con menos de 5.000 habitantes que no hayan recibido fondos FEDER. La cuantía oscila entre un mínimo de 104.774 euros y un máximo de 200.000 euros según la puntuación obtenida.",
+  "paraQuien": "Ayuntamientos de municipios de la provincia de Jaén con menos de 5.000 habitantes que no sean beneficiarios de PAI/FEDER.",
+  "cuantia": "Entre 104.774 euros y 200.000 euros por beneficiario.",
+  "plazo": "30 días hábiles a partir de la publicación del extracto en el BOP",
+  "finSolicitud": "2027-01-07",
+  "requisitos": [
+   "Pertenecer a un municipio de la provincia de Jaén con población inferior a 5.000 habitantes.",
+   "No haber resultado beneficiario de Planes de Actuación Integrados financiados con fondos FEDER.",
+   "Presentar una propuesta de inversión vinculada a cultura, deporte, ocio, turismo o igualdad.",
+   "Hallarse al corriente de pago por obligaciones de reintegro firme con la Diputación Provincial de Jaén."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "inversión",
+   "jaén",
+   "infraestructuras",
+   "subvención",
+   "municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:25.310Z"
+ },
  "iaIntentos": 0
 }

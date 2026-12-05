@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:57.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Cerdedo-Cotobade convoca un concurso de decoración navideña para premiar los mejores escaparates, fachadas y espacios decorados con motivos navideños y materiales reciclados. Está dirigido a establecimientos, asociaciones y familias del municipio. Los premios varían entre 100 y 300 euros según la categoría.",
+  "paraQuien": "Negocios, autónomos con establecimiento abierto al público, asociaciones y comunidades de montes en Cerdedo-Cotobade.",
+  "cuantia": "Premios de hasta 300 euros para la categoría colectiva y hasta 200 euros para la familiar/individual.",
+  "plazo": "Del 30 de noviembre al 16 de diciembre de 2026.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Estar en posesión de la Licencia Municipal de Actividad correspondiente para los negocios.",
+   "Realizar la decoración navideña empleando mayoritariamente materiales reciclados o de la naturaleza.",
+   "Enviar hasta 5 fotografías digitales y la inscripción por correo electrónico junto con los datos requeridos.",
+   "Mantener la decoración expuesta y visible desde la vía pública hasta el 7 de enero de 2027."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "decoración",
+   "comercio",
+   "pontevedra",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:16.197Z"
+ },
  "iaIntentos": 0
 }

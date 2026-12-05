@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:50.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la participación agrupada en la Feria SangriLa Chengdu para empresas y autónomos de Castilla-La Mancha. El presupuesto total de la convocatoria asciende a 40.000 euros para fomentar la internacionalización de los sectores admitidos.",
+  "paraQuien": "Autónomos, pymes y grandes empresas con actividad económica en Castilla-La Mancha.",
+  "cuantia": "40000 euros",
+  "plazo": "Desde el 19-11-2026 hasta el 17-12-2026",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "No hallarse incurso en ninguna de las prohibiciones del artículo 13 de la Ley General de Subvenciones",
+   "Cumplir con la normativa de prevención de riesgos laborales"
+  ],
+  "tags": [
+   "internacionalizacion",
+   "feria",
+   "castilla la mancha",
+   "subvencion",
+   "autonomos",
+   "exportacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:03:48.936Z"
+ },
  "iaIntentos": 0
 }

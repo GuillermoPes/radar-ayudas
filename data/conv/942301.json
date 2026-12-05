@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:09.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Valdepeñas convoca el VII Concurso Local de Decoración Navideña para premiar la ornamentación de fachadas, balcones y escaparates de establecimientos comerciales y de hostelería. Se reparten premios económicos y diplomas de entre 50 y 500 euros según la categoría.",
+  "paraQuien": "Establecimientos comerciales y de hostelería, particulares y calles o zonas residenciales de Valdepeñas.",
+  "cuantia": "Premios económicos entre 50 y 500 euros más diploma, con un presupuesto total máximo de 3.235 euros.",
+  "plazo": "Desde el 23 de noviembre hasta el 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Decorar el establecimiento o fachada con temática navideña utilizando elementos ornamentales o luces, sin emplear fuego o pirotecnia.",
+   "Presentar la inscripción a través de la sede electrónica o en el Registro del Ayuntamiento dentro del plazo establecido.",
+   "Estar al corriente de las obligaciones tributarias para poder acceder al cobro de los premios.",
+   "Aceptar las bases del concurso."
+  ],
+  "tags": [
+   "valdepeñas",
+   "navidad",
+   "comercio",
+   "hostelería",
+   "concurso",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:56:51.705Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:04.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta campaña comercial del Ayuntamiento de Segorbe fomenta las compras navideñas en el comercio local mediante la entrega de papeletas para un sorteo. Está dirigida a pymes y personas físicas que desarrollan actividad económica en el municipio. No otorga una subvención económica directa inicial, sino que implica el cobro posterior de vales canjeados por los clientes premiados.",
+  "paraQuien": "Pymes y autónomos con actividad económica en Segorbe.",
+  "cuantia": "No especificado",
+  "plazo": "Del 13 de noviembre de 2026 al 5 de enero de 2027.",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "Desarrollar actividad económica como pyme o persona física.",
+   "Estar adherido a la campaña comercial del Ayuntamiento de Segorbe.",
+   "Ofrecer papeletas a clientes por compras iguales o superiores a 20 euros."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "segorbe",
+   "ayuntamiento",
+   "campaña comercial"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:52.884Z"
+ },
  "iaIntentos": 0
 }

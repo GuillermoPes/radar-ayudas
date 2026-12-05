@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:25.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Llanes para financiar la organización, promoción y difusión de ferias ganaderas en el medio rural durante el año 2026. Está dirigida a entidades, asociaciones y personas organizadoras. El presupuesto total de la convocatoria es de 15.000,00 euros con límites máximos específicos por feria.",
+  "paraQuien": "Entidades, asociaciones y personas físicas o jurídicas que organicen ferias ganaderas en el Concejo de Llanes.",
+  "cuantia": "Presupuesto total de 15.000,00 euros, con un reparto máximo de 9.000,00 euros para Porrúa y 6.000,00 euros para Nueva.",
+  "plazo": "Del 18 de noviembre de 2026 al 31 de enero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Celebrar la actividad en el Concejo de Llanes durante el año natural 2026.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No ser deudor del Ayuntamiento de Llanes.",
+   "No concurrir en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ganadería",
+   "ferias",
+   "llanes",
+   "asturias",
+   "subvención",
+   "rural"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:05:24.485Z"
+ },
  "iaIntentos": 0
 }

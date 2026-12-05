@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:05.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad Complutense de Madrid convoca el Premio Complutense de Literatura 2027 para estimular y reconocer la creación literaria en las modalidades de narrativa y poesía. Está dirigido a estudiantes universitarios y egresados de entre 18 y 35 años. La dotación total es de 6.000 euros, repartida en dos premios de 3.000 euros cada uno.",
+  "paraQuien": "Estudiantes universitarios y egresados de entre 18 y 35 años de cualquier universidad nacional o extranjera.",
+  "cuantia": "6.000,00 € en total, divididos en dos premios de 3.000,00 € cada uno (uno para narrativa y otro para poesía).",
+  "plazo": "Dos meses desde la fecha de inicio de solicitud.",
+  "finSolicitud": "2027-01-24",
+  "requisitos": [
+   "Tener entre 18 y 35 años a fecha de publicación de la convocatoria y ser estudiante universitario o egresado.",
+   "Presentar una obra original, inédita y escrita en castellano en formato PDF.",
+   "Cumplir con los requisitos de extensión específicos para narrativa (100-150 páginas) o poesía (600-800 versos).",
+   "Aportar formulario de participación, fotocopia del DNI/NIE o pasaporte y documentación acreditativa si no se tiene relación con la UCM."
+  ],
+  "tags": [
+   "literatura",
+   "premios",
+   "narrativa",
+   "poesia",
+   "universidad",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:57.537Z"
+ },
  "iaIntentos": 0
 }

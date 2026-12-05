@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:30.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Onda convoca un concurso de decoración navideña de calles, balcones y fachadas para estimular el embellecimiento urbano y el comercio local. La iniciativa está dirigida a particulares y colectivos del municipio, con premios económicos que van desde los 200 hasta los 900 euros.",
+  "paraQuien": "Personas físicas sin actividad económica, comunidades de vecinos y asociaciones de barrio del municipio de Onda.",
+  "cuantia": "Premios de entre 200 y 900 euros según la categoría (particular o colectiva), con un presupuesto total de 3.750 euros.",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria en el BOP hasta el 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Realizar el montaje de decoración navideña en el exterior de la vivienda, edificio o calle en el municipio de Onda.",
+   "Mantener la decoración instalada al menos entre el 11 de diciembre de 2026 y el 6 de enero de 2027.",
+   "Colocar de forma visible el cartel facilitado por el Ayuntamiento con el lema Concurs de decoració nadalenca.",
+   "Presentar la solicitud en el Registro de Entrada del Ayuntamiento junto con la documentación identificativa requerida."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "onda",
+   "fachadas",
+   "premios",
+   "decoracion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:57:41.495Z"
+ },
  "iaIntentos": 0
 }

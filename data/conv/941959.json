@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:47.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Sant Martí d'Albars ofrece subvenciones para familias con alumnos empadronados para financiar gastos educativos como libros de texto, material escolar, cuotas de AMPA, excursiones, colonias o guardería. La cuantía máxima individual es de 100,00 euros con un presupuesto total de 2.000 euros.",
+  "paraQuien": "Familias con alumnos empadornados en Sant Martí d'Albars que cursen estudios en centros educativos.",
+  "cuantia": "Máximo 100,00 euros por beneficiario.",
+  "plazo": "Del 19 de noviembre de 2026 al 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar empadronado en Sant Martí d'Albars.",
+   "Estar matriculado en centros públicos o privados concertados de educación infantil, primaria o secundaria.",
+   "Presentar la solicitud y la documentación justificativa requerida dentro de plazo.",
+   "Cumplir con los requisitos del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "educacion",
+   "ayuntamiento",
+   "material escolar",
+   "guarderia",
+   "barcelona",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:41.826Z"
+ },
  "iaIntentos": 0
 }

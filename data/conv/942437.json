@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:24.062Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia subvenciones en especie para la contratación de espectáculos profesionales incluidos en el catálogo Programa.cat. La dotación máxima total es de 4.375.000,00 euros y está dirigida a entidades públicas y beneficiarios específicos para fomentar la actividad cultural en Cataluña.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entes públicos de Cataluña.",
+  "cuantia": "4.375.000,00 euros",
+  "plazo": "Del 24 de noviembre de 2026 al 28 de octubre de 2027",
+  "finSolicitud": "2027-10-28",
+  "requisitos": [
+   "Estar incluido o contratar espectáculos del catálogo Programa.cat",
+   "Presentar la solicitud exclusivamente por vía telemática a través de eacat.cat",
+   "Firmar la solicitud con el certificado T-CAT u otro sistema de firma electrónica admitido",
+   "Cumplir con las bases reguladoras generales y específicas de la convocatoria"
+  ],
+  "tags": [
+   "cultura",
+   "artes escénicas",
+   "espectáculos",
+   "subvención en especie",
+   "cataluña",
+   "ayuntamientos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:54:49.083Z"
+ },
  "iaIntentos": 0
 }

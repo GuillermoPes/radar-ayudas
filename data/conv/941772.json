@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:22.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del III Certamen de Pintura Rápida al Aire Libre Ciudad de Trujillo para fomentar la creación artística y la difusión del patrimonio local. Va dirigida a personas físicas mayores de edad y cuenta con un presupuesto total de 4.300 euros repartido en varios galardones.",
+  "paraQuien": "Personas físicas, artistas profesionales o aficionados, mayores de edad.",
+  "cuantia": "4.300,00 euros en total (Primer premio: 1.800€, Segundo premio: 1.200€, Tercer premio: 800€ y Premio artista local: 500€).",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-05",
+  "requisitos": [
+   "Ser persona física mayor de edad.",
+   "Realizar personalmente la obra durante la jornada del certamen (5 de diciembre de 2026).",
+   "Presentar la solicitud mediante el modelo normalizado dentro del plazo establecido.",
+   "No encontrarse incurso en las prohibiciones previstas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "pintura",
+   "arte",
+   "trujillo",
+   "cáceres",
+   "certamen",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:01:09.004Z"
+ },
  "iaIntentos": 0
 }

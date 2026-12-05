@@ -133,6 +133,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:29.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "El programa BALIDATU financia proyectos piloto para que startups innovadoras de base tecnológica validen sus soluciones en un entorno real con una entidad tractora. La ayuda cubre hasta el 70% de los gastos subvencionables con un límite máximo de 20.000 euros por proyecto.",
+  "paraQuien": "Startups innovadoras de base tecnológica con domicilio social o lantokia en Donostia y que hayan participado en programas de Fomento de San Sebastián.",
+  "cuantia": "Hasta 20.000 euros por proyecto (máximo 70% de los gastos subvencionables)",
+  "plazo": "Desde el día siguiente al de la publicación del extracto en el Boletín Oficial de Gipuzkoa hasta el 10 de diciembre de 2026",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Ser una startup innovadora de base tecnológica con actividad económica en Donostia.",
+   "Cumplir con los requisitos de pequeña empresa y estar dada de alta en el Impuesto de Actividades Económicas.",
+   "Tener identificada una entidad tractora con la que se aporte un compromiso firmado.",
+   "Haber participado previamente en programas de innovación de Fomento de San Sebastián."
+  ],
+  "tags": [
+   "san sebastian",
+   "startup",
+   "innovacion",
+   "tecnologia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:05:30.983Z"
+ },
  "iaIntentos": 0
 }

@@ -154,6 +154,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:25.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la participación de empresas en la Feria Internacional Blueberries Perú 2027 para impulsar la internacionalización del sector de tecnología agrícola de la Región de Murcia. Otorga una subvención de hasta el 70% de los gastos elegibles con un límite máximo de 6.416,67 euros por beneficiario. Está dirigida a pymes y autónomos con los CNAE correspondientes.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en los sectores de tecnología agrícola de la Región de Murcia.",
+  "cuantia": "Hasta 6.416,67 euros de subvención bruta, con una intensidad máxima del 70%.",
+  "plazo": "Desde el día siguiente a la publicación en el BORM hasta el 29 de diciembre de 2026.",
+  "finSolicitud": "2026-12-29",
+  "requisitos": [
+   "Cumplir con los códigos CNAE establecidos en la convocatoria.",
+   "Presentar la solicitud de forma telemática con certificado electrónico en la sede del INFO.",
+   "Abonar la cuota de participación de 2.750 euros más IVA.",
+   "Estar dado de alta en una actividad económica dentro de la Región de Murcia."
+  ],
+  "tags": [
+   "internacionalizacion",
+   "murcia",
+   "feria",
+   "agricultura",
+   "ayudas",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:57:29.467Z"
+ },
  "iaIntentos": 0
 }

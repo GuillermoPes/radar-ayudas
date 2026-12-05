@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:02.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades de promoción y comunicación del sector vitivinícola en mercados de terceros países para mejorar la competitividad de los vinos gallegos. Está dirigida a empresas vinícolas, cooperativas y otras entidades del sector en Galicia. Cuenta con un presupuesto de 1.700.000 euros para el año 2027.",
+  "paraQuien": "Empresas vinícolas, cooperativas y organizaciones del sector vitivinícola con domicilio fiscal en Galicia.",
+  "cuantia": "1.700.000 euros",
+  "plazo": "Desde el 20 de noviembre de 2026 hasta el 30 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Tener domicilio fiscal en la Comunidad Autónoma de Galicia.",
+   "Empresas vinícolas con más del 50% de facturación procedente de productos admisibles o producción superior a 500 hl.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Garantizar la disponibilidad de recursos técnicos y financieros suficientes."
+  ],
+  "tags": [
+   "vino",
+   "promocion",
+   "galicia",
+   "terceros paises",
+   "vitivinicola",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:50.021Z"
+ },
  "iaIntentos": 0
 }

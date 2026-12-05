@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:04.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Burgos convoca la XI Liga de Debate Universitaria para fomentar la oratoria entre sus estudiantes. Se otorgan premios económicos de 125 euros para cada participante del equipo ganador, 100 euros para el segundo clasificado y 100 euros para el mejor orador. La competición se celebra en equipos de cuatro o cinco personas.",
+  "paraQuien": "Estudiantes matriculados en la Universidad de Burgos durante el curso académico 2026/2027.",
+  "cuantia": "Primer premio de 125 euros por participante, segundo premio de 100 euros por participante y 100 euros para el mejor orador.",
+  "plazo": "Hasta el 15 de enero de 2027.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar matriculado en cualquier titulación impartida por la Universidad de Burgos en el curso 2026/2027.",
+   "Presentar la solicitud de forma conjunta como equipo de debate.",
+   "Formar equipos compuestos por un máximo de 5 estudiantes y un mínimo de 4.",
+   "Participar a título individual como estudiantes, sin patrocinio de entidades o empresas externas."
+  ],
+  "tags": [
+   "universidad",
+   "debate",
+   "burgos",
+   "estudiantes",
+   "premios",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:56:44.020Z"
+ },
  "iaIntentos": 0
 }

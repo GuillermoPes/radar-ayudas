@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:55.047Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención directa financia los gastos de funcionamiento de la Asociación Valenciana de Consumidores y Usuarios (AVACU) destinados a realizar talleres de sensibilitzación y formación sobre el uso responsable de dispositivos móviles. Cuenta con un presupuesto total de 30.000,00 euros y se dirige a cubrir los costes de personal, desplazamientos y servicios externos relacionados con estas actividades educativas en la Comunitat Valenciana.",
+  "paraQuien": "Asociación Valenciana de Consumidores y Usuarios (AVACU)",
+  "cuantia": "30.000,00 euros",
+  "plazo": "Del 1 de enero de 2026 al 11 de diciembre de 2026",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Ser la entidad beneficiaria designada nominativamente (AVACU)",
+   "Realizar las actividades subvencionadas entre el 1 de enero y el 11 de diciembre de 2026",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "Justificar la aplicación de la ayuda mediante cuenta justificativa y certificación del centro educativo"
+  ],
+  "tags": [
+   "educacion",
+   "consumidores",
+   "dispositivos moviles",
+   "comunitat valenciana",
+   "subvencion directa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:26.356Z"
+ },
  "iaIntentos": 0
 }

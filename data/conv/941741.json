@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:33.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el XXXVII Premio Ciudad de Coria de Cuentos 2027, convocado por la Diputación Provincial de Cáceres. Está dirigido a personas físicas para premiar obras literarias originales e inéditas. Cuenta con un presupuesto total de 3.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3.000 euros",
+  "plazo": "Del 16 de noviembre de 2026 al 29 de enero de 2027",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "La obra presentada debe ser original e inédita.",
+   "Hallarse al corriente de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "No ser deudor en vía ejecutiva por reintegro de subvenciones."
+  ],
+  "tags": [
+   "premios",
+   "cultura",
+   "cuentos",
+   "cáceres",
+   "literatura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:02:08.931Z"
+ },
  "iaIntentos": 0
 }

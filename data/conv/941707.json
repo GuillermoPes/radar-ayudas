@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:43.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la participación de centros escolares en el XXVII Certemén Literario Escolar del Ayuntamiento de Torrejón de Ardoz. Está dirigida a centros educativos del municipio y ofrece una dotación presupuestaria máxima de 2.000 euros para premios a la mayor participación escolar.",
+  "paraQuien": "Centros escolares públicos, concertados y privados de Torrejón de Ardoz.",
+  "cuantia": "Importe máximo total de 2.000,00 € (primer premio de 850 €, segundo de 700 € y tercer premio de 450 €).",
+  "plazo": "Desde el día siguiente a la publicación en el BOCM hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Ser centro escolar de Torrejón de Ardoz con participación efectiva en el certamen.",
+   "Presentar los trabajos seleccionados y no seleccionados en la Concejalía de Educación antes del plazo límite.",
+   "Cumplir con las normas de extensión y formato de los trabajos literarios.",
+   "Presentar la solicitud a través de la sede electrónica municipal."
+  ],
+  "tags": [
+   "educación",
+   "certamen literario",
+   "torrejón de ardoz",
+   "ayuntamiento",
+   "premios escolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:02:38.745Z"
+ },
  "iaIntentos": 0
 }

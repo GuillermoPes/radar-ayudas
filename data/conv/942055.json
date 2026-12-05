@@ -59,6 +59,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:21.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del XL Concurso Literario de Lasarte-Oria 2026 para promover la creación literaria y la actividad cultural en el municipio. Está destinada a personas físicas que no desarrollan actividad económica, con un presupuesto total de 11.500 euros para premios y jurado.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "11.500 euros en total destinados a premios y honorarios del jurado.",
+  "plazo": "A partir del día siguiente a su publicación en el Boletín Oficial de Gipuzkoa hasta el 22 de diciembre de 2026.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Participar en las modalidades del concurso literario"
+  ],
+  "tags": [
+   "concurso",
+   "literatura",
+   "cultura",
+   "lasarte-oria",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:17.599Z"
+ },
  "iaIntentos": 0
 }

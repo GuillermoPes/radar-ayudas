@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:36.049Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de la Universidad Complutense de Madrid dirigidas a estudiantes de grado o doble grado en riesgo de abandono escolar por motivos socioeconómicos. Ofrece dos modalidades incompatibles: 4.500 euros en pago único o la cobertura del 100% de los gastos de estancia en colegios mayores propios.",
+  "paraQuien": "Estudiantes de grado o doble grado matriculados en la Universidad Complutense de Madrid en el curso 2026-2027.",
+  "cuantia": "Hasta 4.500 euros en pago único (Modalidad A) o cobertura del 100% de los gastos de residencia en colegios mayores UCM (Modalidad B). Presupuesto total de 191.000 euros.",
+  "plazo": "Del 25 de noviembre de 2026 al 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar matriculado de al menos 48 créditos en estudios oficiales de grado o doble grado en la UCM para el curso 2026-2027.",
+   "No superar los umbrales de renta y patrimonio establecidos en la convocatoria.",
+   "Estar en situación de riesgo de abandono de estudios por razones socioeconómicas, de salud o familiares.",
+   "No ser deudor de la UCM por deudas vencidas y exigibles."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "estudiantes",
+   "ucm",
+   "ayudas",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:55:19.703Z"
+ },
  "iaIntentos": 0
 }

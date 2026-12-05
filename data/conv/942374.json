@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:39.043Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Santiago Millas concede ayudas económicas directas para la adquisición de libros de texto y material escolar correspondientes al curso 2026/2027. Van destinadas a familias empadronadas en el municipio con hijos escolarizados en etapas obligatorias y de educación infantil. El presupuesto total de la convocatoria es de 3.500 euros.",
+  "paraQuien": "Familias empadronadas en el municipio de Santiago Millas con hijos escolarizados en Educación Infantil, Primaria, Secundaria o Bachillerato.",
+  "cuantia": "150,00 euros por alumno para Educación Infantil, Primaria y Secundaria. En Bachillerato dependerá del remanente existente.",
+  "plazo": "30 días hábiles a contar desde la publicación en el B.O.P. o tablón de anuncios municipal.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Estar empadronado en el término municipal de Santiago Millas al menos un progenitor o tutor y el alumno beneficiario.",
+   "Tener al alumno matriculado en centros educativos públicos o concertados de Castilla y León para el curso 2026/2027.",
+   "Presentar la solicitud junto con la factura original de compra de libros con fecha entre el 1 de julio y el 1 de diciembre de 2026.",
+   "No haber percibido otras ayudas públicas o privadas para el mismo concepto."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "ayudas",
+   "santiago millas",
+   "familias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:55:30.278Z"
+ },
  "iaIntentos": 0
 }

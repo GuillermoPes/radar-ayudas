@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:11.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Valdepeñas convoca el Concurso Local de Belenes 2026 para premiar los mejores nacimientos navideños instalados por particulares, asociaciones y establecimientos comerciales. La iniciativa cuenta con un presupuesto total de 1.230 euros repartidos en varias categorías y premios económicos.",
+  "paraQuien": "Personas físicas, asociaciones, instituciones, peñas y establecimientos comerciales que instalen un nacimiento visitable.",
+  "cuantia": "Premios económicos de entre 40 y 175 euros, más un premio especial de 100 euros.",
+  "plazo": "Del 23 de noviembre al 8 de diciembre de 2026.",
+  "finSolicitud": "2026-12-08",
+  "requisitos": [
+   "Instalar un nacimiento que pueda ser visitado por el público.",
+   "El belén debe ser reverente y ajustarse a las normas de tradición popular y litúrgica.",
+   "Presentar la inscripción dentro del plazo establecido a través de la sede electrónica o registro.",
+   "Estar al corriente con las obligaciones tributarias para acceder al cobro de los premios."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "belenes",
+   "valdepeñas",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:56:55.267Z"
+ },
  "iaIntentos": 0
 }

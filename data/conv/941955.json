@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:48.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas financieras destinadas a la producción de cortometrajes ya realizados para fomentar el sector cinematográfico y apoyar a productores independientes en España. El presupuesto total asciende a 1.000.000 de euros para cubrir un porcentaje del coste reconocido de las obras. La cuantía máxima es de hasta 70.000 euros por película o 130.000 euros en el caso de animación.",
+  "paraQuien": "Empresas productoras independientes y autónomos con actividad económica en el sector cinematográfico.",
+  "cuantia": "Máximo de 70.000 euros por película o 130.000 euros para animación.",
+  "plazo": "Del 29 de marzo de 2027 al 16 de abril de 2027 a las 14 horas.",
+  "finSolicitud": "2027-04-16",
+  "requisitos": [
+   "Tener residencia legal o establecimiento en España en el momento de la percepción efectiva de la ayuda.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Ser titular de los derechos de propiedad de la obra audiovisual por un periodo mínimo de tres años.",
+   "Haber obtenido una puntuación mínima de 40 puntos en la valoración de la convocatoria."
+  ],
+  "tags": [
+   "cine",
+   "cortometrajes",
+   "cultura",
+   "subvencion",
+   "autonomos",
+   "produccion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:49.299Z"
+ },
  "iaIntentos": 0
 }

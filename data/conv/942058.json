@@ -51,6 +51,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:19.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en concurrencia competitiva para financiar proyectos culturals que utilicen tecnología immersiva. Van dirigidas a pymes, personas físicas y jurídicas que desarrollen actividad económica o entidades sin actividad económica en Cataluña. El presupuesto total de la convocatoria asciende a 2.000.000 de euros.",
+  "paraQuien": "PYME, personas físicas y jurídicas con o sin actividad económica en Cataluña.",
+  "cuantia": "2.000.000,00 euros de presupuesto máximo total.",
+  "plazo": "Del 20 de noviembre al 15 de diciembre del 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Presentar un proyecto cultural que haga servir tecnología immersiva.",
+   "Realizar la solicitud exclusivamente por vía electrónica con firma digital.",
+   "Cumplir con las bases reguladoras generales y específicas de la convocatoria."
+  ],
+  "tags": [
+   "cultura",
+   "tecnologia immersiva",
+   "cataluña",
+   "subvencion",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:10.238Z"
+ },
  "iaIntentos": 0
 }

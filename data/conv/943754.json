@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:23.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar becas para la realización de prácticas académicas externas en empresas o grupos de investigación del sector de la microelectrónica. Va dirigida a estudiantes del Máster de Formación Permanente en Diseño Microelectrónico de la UPV. La cuantía máxima es de 937,50 euros brutos por estudiante para un máximo de 125 horas.",
+  "paraQuien": "Estudiantes del Máster de Formación Permanente en Diseño Microelectrónico de la UPV.",
+  "cuantia": "Hasta 937,50 euros brutos por estudiante (125 horas a razón de 7,50 euros/hora).",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar matriculado/a en el Máster de Formación Permanente en Diseño Microelectrónico de la UPV.",
+   "Estar matriculado/a en la asignatura Prácticas en Empresas (5 ECTS) del citado máster.",
+   "Tener disponibles un mínimo de 125 horas para la realización de prácticas.",
+   "No haber sido beneficiario de la misma convocatoria de becas en el año 2026."
+  ],
+  "tags": [
+   "becas",
+   "prácticas",
+   "microelectrónica",
+   "upv",
+   "universidad",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:51:27.944Z"
+ },
  "iaIntentos": 1
 }

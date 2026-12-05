@@ -56,6 +56,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:01.045Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a PYMEs y autónomos de Extremadura para financiar proyectos de internacionalización y comercialización exterior, incluyendo ferias, misiones comerciales, patentes y publicidad. El presupuesto total asciende a 650.000 euros.",
+  "paraQuien": "Pequeñas y medianas empresas, autónomos y entidades sin personalidad jurídica con actividad económica en Extremadura.",
+  "cuantia": "650.000 euros (inversión mínima subvencionable de 1.000 euros IVA excluido).",
+  "plazo": "Desde el día siguiente a la publicación en el DOE hasta el 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Tener la consideración de PYME o autónomo y ejercer actividad económica en Extremadura.",
+   "Desarrollar actividades de transformación, fabricación, construcción, instalación, producción, comercio al por mayor o de servicios.",
+   "Alcanzar una inversión mínima subvencionable de 1.000 euros (IVA excluido).",
+   "Cumplir las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "internacionalizacion",
+   "extremadura",
+   "pymes",
+   "autonomos",
+   "comercio",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:40.820Z"
+ },
  "iaIntentos": 0
 }

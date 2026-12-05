@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:03.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Barcelona convoca subvenciones destinadas a financiar proyectos de interés público o social en el ámbito de la sostenibilidad social, ciclo de vida y comunidad para el año 2027. El presupuesto total asciende a 2.349.930 euros y se dirige a entidades sin ánimo de lucro y cooperativas que cumplan con los requisitos de la convocatoria.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro y sociedades cooperatives legalmente constituidas con sede social o delegación en la provincia de Barcelona.",
+  "cuantia": "2.349.930,00 euros en total, con un importe individualizado según tramos de puntuación que no puede superar el 50% del coste total del proyecto.",
+  "plazo": "Del 23 de noviembre de 2026 al 28 de enero de 2027.",
+  "finSolicitud": "2027-01-28",
+  "requisitos": [
+   "Estar legalmente constituida como entidad privada sin ánimo de lucro o sociedad cooperativa con sede en la provincia de Barcelona.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Desarrollar actuaciones coincidentes con la finalidad de la subvención enmarcadas en los programas establecidos.",
+   "No haber sido sancionada ni condenada por prácticas laborales discriminatorias o contrarias a la igualdad."
+  ],
+  "tags": [
+   "subvencion",
+   "social",
+   "barcelona",
+   "diputacio",
+   "2027",
+   "tercersector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:31.500Z"
+ },
  "iaIntentos": 0
 }

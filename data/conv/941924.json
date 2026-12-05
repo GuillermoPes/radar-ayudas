@@ -76,6 +76,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:54.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención apoya al sector de la alimentación itinerante, fabricantes de pan y servicios esenciales de cuidado personal en el medio rural de Soria. Cuenta con un presupuesto total de 60.000 euros para autónomos y pymes que desarrollan estas actividades.",
+  "paraQuien": "Autónomos y pymes que realizan comercio de alimentación itinerante, fabricación de pan o servicios de cuidado personal en el medio rural de Soria.",
+  "cuantia": "Presupuesto total de la convocatoria: 60.000 euros.",
+  "plazo": "Del 14 de noviembre de 2026 al 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Desarrollar la actividad de comercio o servicios esenciales de manera itinerante en localidades sin establecimientos permanentes equivalentes.",
+   "Disponer de los certificados municipales que acrediten la realización efectiva de la actividad, su frecuencia y las autorizaciones necesarias.",
+   "Contar con la tarjeta de transporte, permiso de circulación y ficha técnica del vehículo asociado, así como certificado ATP si procede.",
+   "Estar al corriente de las cuotas de autónomo a la Seguridad Social entre el 1 de enero de 2026 y el 31 de octubre de 2026."
+  ],
+  "tags": [
+   "soria",
+   "alimentacion itinerante",
+   "panaderia",
+   "autonomos",
+   "medio rural",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:11.322Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:16.073Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Segorbe convoca el 7º Concurso de Fotografía 'La Navidad en la calle' para fomentar la participación navideña a través de imágenes inéditas. Está dirigido a personas aficionadas o profesionales de la fotografía y ofrece un primer premio de 150 euros y un segundo de 75 euros.",
+  "paraQuien": "Personas aficionadas o profesionales del mundo de la fotografía que no desarrollen actividad económica.",
+  "cuantia": "225 euros en total (primer premio de 150 euros y segundo premio de 75 euros).",
+  "plazo": "Hasta el 7 de enero de 2027 a las 23:59 horas.",
+  "finSolicitud": "2027-01-07",
+  "requisitos": [
+   "Presentar hasta un máximo de tres fotografías originales, inéditas y que ilustren la Navidad en Segorbe, Peñalba y Villatorcas.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No estar incurso en las causas de prohibición para percibir subvenciones establecidas en el artículo 13 de la Ley General de Subvenciones.",
+   "Aportar la ficha de inscripción (Anexo I) y, en caso de menores de edad, la autorización firmada por padres o tutores (Anexo II)."
+  ],
+  "tags": [
+   "fotografia",
+   "navidad",
+   "segorbe",
+   "concurso",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:54:25.910Z"
+ },
  "iaIntentos": 0
 }

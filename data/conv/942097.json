@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:00.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de ayudas Bono-Consumo 2026 de Formentera del Segura destinado a incentivar el consumo local en comercios y servicios del municipio. Financia la adhesión de establecimientos para descontar bonos a los consumidores, con un presupuesto total de 9.930 euros. Dirigido a autónomos, pymes y microempresas locales.",
+  "paraQuien": "Autónomos, pymes y microempresas con actividad económica en Formentera del Segura.",
+  "cuantia": "9.930 euros en total para la campaña",
+  "plazo": "Del 13 de diciembre de 2026 al 18 de diciembre de 2026",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ejercer actividad económica en el término municipal de Formentera del Segura.",
+   "Estar incluido en alguno de los IAE recogidos en la convocatoria.",
+   "Ser autónomo, pyme o microempresa.",
+   "Asumir el compromiso de descontar el importe del bono-consumo al consumidor."
+  ],
+  "tags": [
+   "bono consumo",
+   "comercio local",
+   "formentera del segura",
+   "ayudas",
+   "autónomos",
+   "navidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:42.318Z"
+ },
  "iaIntentos": 0
 }

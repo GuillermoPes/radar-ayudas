@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:16.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la adquisición de fondos bibliográficos o documentales destinados a bibliotecas del Sistema de Lectura Pública de Cataluña en ferias o mercados especializados. Cuenta con un presupuesto máximo de 400.000 euros y se dirige a entidades sin actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "Dotación máxima de la convocatoria de 400.000,00 euros.",
+  "plazo": "Del 19 de noviembre al 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Presentar la solicitud obligatoriamente por vía electrónica a través de la extranet EACAT.",
+   "Firmar el formulario de solicitud con el certificado T-CAT por parte del representante del ente solicitante.",
+   "Destinar los fondos adquiridos a las bibliotecas del Sistema de Lectura Pública de Cataluña en las ferias o mercados especializados autorizados."
+  ],
+  "tags": [
+   "bibliotecas",
+   "cultura",
+   "cataluña",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:05:05.681Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:47.034Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa de la Diputación Provincial de A Coruña financia programas sociosanitarios desarrollados por entidades sin ánimo de lucro para el apoyo a personas afectadas por diversas enfermedades y sus familias. El presupuesto total de la convocatoria es de 500.000 euros, con ayudas por beneficiario que oscilan entre 1.000 y 40.000 euros.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro con domicilio en A Coruña o que realicen las actividades en dicha provincia.",
+  "cuantia": "Máximo de 40.000 euros y mínimo de 1.000 euros por ayuda, dentro de un presupuesto total de 500.000 euros.",
+  "plazo": "Del 20 de noviembre de 2026 al 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar inscritas en el Rexistro Único de Entidades Prestadoras de Servizos Sociais (RUEPSS) de la Xunta de Galicia como entidad de iniciativa social.",
+   "Estar legalmente constituidas antes de la presentación de la solicitud con estatutos adaptados.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "sociosanitario",
+   "a coruña",
+   "sin ánimo de lucro",
+   "social",
+   "salud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:56:01.660Z"
+ },
  "iaIntentos": 0
 }

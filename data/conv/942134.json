@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:53.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Carlet financia premios económicos para el concurso de belenes y árboles de Navidad. Está dirigida a vecinos y entidades locales que realicen esta actividad en el municipio. El presupuesto total es de 1.425 euros.",
+  "paraQuien": "Vecinos empadronados y entidades que desarrollen su actividad y monten un belén o árbol en Carlet.",
+  "cuantia": "Entre 75 y 500 euros según la categoría y posición, con un presupuesto total de 1.425 euros.",
+  "plazo": "Del 20 de noviembre de 2026 al 14 de diciembre de 2026",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar empadronado en Carlet o que la entidad desarrolle su actividad en el municipio.",
+   "Montar un belén o árbol de Navidad en un domicilio de Carlet que cumpla con las dimensiones y requisitos técnicos.",
+   "Presentar la instancia específica y la declaración responsable dentro del plazo establecido.",
+   "No tener deudas en ejecutiva con el Ayuntamiento de Carlet."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "carlet",
+   "ayuntamiento",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:19.572Z"
+ },
  "iaIntentos": 0
 }

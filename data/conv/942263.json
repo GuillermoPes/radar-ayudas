@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:26.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar la organización de concursos morfológicos de ganado bovino o equino y ferias agrarias en Inca y Sineu para el año 2026. Van dirigidas a ayuntamientos y entidades u organizaciones que promuevan el sector ganadero en las Illes Balears. El presupuesto total de la convocatoria asciende a 60.000 euros.",
+  "paraQuien": "Ayuntamientos, organizaciones y asociaciones que organicen ferias agrarias o concursos morfológicos en las Illes Balears.",
+  "cuantia": "Hasta el 90 % de las despeses elegibles, con máximos de 30.000 o 50.000 euros para concursos morfológicos y 10.000 euros para las ferias de Inca y Sineu.",
+  "plazo": "Del 25 de noviembre de 2026 al 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud obligatoriamente por medios telemáticos en la Sede Electrónica de la CAIB.",
+   "Disponer de autorización previa para los concursos morfológicos por la conselleria competente o consell insular.",
+   "No incurrir en las prohibiciones previstas en el texto refundido de la Ley de subvenciones."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "illes balears",
+   "subvenciones",
+   "ferias",
+   "concursos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:57:33.469Z"
+ },
  "iaIntentos": 0
 }

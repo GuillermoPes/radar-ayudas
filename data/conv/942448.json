@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:21.036Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas subvenciones de la estrategia LEADER en La Rioja Alta financian proyectos productivos, no productivos y de creación de microempresas (ticket rural) para impulsar el desarrollo de la zona. Van dirigidas a pymes, autónomos y personas jurídicas de la región. La cuantía máxima por promotor es de hasta 80.000 euros para proyectos productivos y 60.000 euros para los no productivos.",
+  "paraQuien": "Autónomos, pymes y personas físicas o jurídicas que realicen inversiones y actividades elegibles en La Rioja Alta.",
+  "cuantia": "Hasta 80.000 euros para proyectos productivos y hasta 60.000 euros para proyectos no productivos, con porcentajes de ayuda según baremo.",
+  "plazo": "Desde el día siguiente a la publicación en el BOR hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Alcanzar al menos el 50% de la puntuación máxima posible en la valoración del proyecto.",
+   "Presentar la solicitud de forma electrónica a través de la aplicación PDR LEADER.",
+   "Cumplir con las inversiones y gastos subvencionables establecidos en la normativa reguladora.",
+   "Cumplir con los plazos de ejecución y justificación especificados en la convocatoria."
+  ],
+  "tags": [
+   "leader",
+   "la rioja",
+   "ticket rural",
+   "subvencion",
+   "autonomos",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:54:34.544Z"
+ },
  "iaIntentos": 0
 }

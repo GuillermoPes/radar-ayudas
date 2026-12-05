@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:53.793Z",
- "ia": null,
+ "ia": {
+  "resumen": "La campaña «Compra en Padul 2026» premia mediante sorteo público a las personas físicas que realicen compras en el comercio local del municipio. Se conceden diez premios de cien euros cada uno para fomentar el consumo en los establecimientos de la zona.",
+  "paraQuien": "Personas físicas mayores de 18 años que realicen compras en establecimientos locales de Padul.",
+  "cuantia": "10 premios de 100,00 euros cada uno.",
+  "plazo": "Comienza el día siguiente al de la publicación del extracto en el BOP y finaliza el 11 de diciembre de 2026, inclusive.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Ser mayor de 18 años en la fecha de presentación de la solicitud.",
+   "Haber realizado compras o contratados servicios en establecimientos comerciales o de servicios con establecimiento físico abierto al público en Padul entre el 18 de noviembre de 2026 y la fecha de finalización del plazo.",
+   "Disponer de tickets o facturas simplificadas de importe igual o superior a 20,00 euros (máximo 10 participaciones por persona).",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social y con el Ayuntamiento de Padul."
+  ],
+  "tags": [
+   "comercio",
+   "padul",
+   "premios",
+   "consumo",
+   "sorteo",
+   "granada"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:56:06.039Z"
+ },
  "iaIntentos": 0
 }

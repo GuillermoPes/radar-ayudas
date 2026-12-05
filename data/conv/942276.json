@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:19.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Alicante ofrece plazas de movilidad internacional fuera de Europa y ayudas económicas asociadas para el alumnado de grado. Financia parcialmente estancias de estudio en universidades extranjeras asociadas durante el curso 2027-28. La dotación presupuestaria máxima estimada es de 650.000 euros.",
+  "paraQuien": "Alumnado matriculado en estudios oficiales de Grado en la Universidad de Alicante.",
+  "cuantia": "Importe variable según el tipo de plaza, país de destino y duración real de la estancia (con un presupuesto total estimado de hasta 650.000 euros, incluyendo becas Santander de 1.500 euros).",
+  "plazo": "Primer plazo del 25 de noviembre al 10 de diciembre de 2026; segundo plazo del 4 al 17 de marzo de 2027.",
+  "finSolicitud": "2027-03-17",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Alicante durante el curso académico 2026-27 en una titulación oficial de Grado con oferta de movilidad.",
+   "Haber superado un mínimo de 60 créditos de los estudios de Grado en el momento de la solicitud.",
+   "Tener acreditado en la UA el nivel de idioma requerido para la universidad de destino.",
+   "No haber superado el período máximo de estancias de movilidad global permitidas."
+  ],
+  "tags": [
+   "universidad",
+   "movilidad",
+   "becas",
+   "internacional",
+   "estudiantes",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:57:07.777Z"
+ },
  "iaIntentos": 0
 }

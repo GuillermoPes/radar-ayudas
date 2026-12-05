@@ -55,6 +55,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:24.533Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia las pólizas de seguros agrarios en la Comunidad de Madrid para el año 2027. Va dirigida a grandes empresas, pymes y personas físicas que desarrollan actividad económica en el sector agrario y ganadero. Cuenta con un presupuesto total de 1.800.000 euros.",
+  "paraQuien": "Grandes empresas, pymes y autónomos con actividad en los sectores agrícola y ganadero en la Comunidad de Madrid.",
+  "cuantia": "1.800.000 euros en total.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Desarrollar actividad económica en los sectores de apoyo a la agricultura, ganadería o producción ganadera.",
+   "Estar ubicado en la Comunidad de Madrid.",
+   "Suscribir una póliza de seguro agrario cubierta por la convocatoria."
+  ],
+  "tags": [
+   "seguros agrarios",
+   "agricultura",
+   "ganadería",
+   "comunidad de madrid",
+   "ayudas autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:01:47.967Z"
+ },
  "iaIntentos": 0
 }

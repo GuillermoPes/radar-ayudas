@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:42.034Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar los gastos de mantenimiento de centros de servicios sociales y sociosanitarios en el año 2027. Está dirigido a entidades sin ánimo de lucro titulares de dichos centros en la provincia. La cuantía máxima por ayuda es de 80.000 euros dentro de un presupuesto total de 900.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro titulares de centros de servicios sociales y sociosanitarios en la provincia de A Coruña.",
+  "cuantia": "Máximo 80.000 euros por ayuda, con un presupuesto total de la convocatoria de 900.000 euros.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas al 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida y disponer de estatutos adaptados a la ley vigente.",
+   "Estar inscrita en el Rexistro Único de Entidades Prestadoras de Servizos Sociais (RUEPSS) de la Xunta de Galicia o en el Rexistro de Centros Especiais de Emprego, o en el Rexistro de Centros, Servizos e Establecementos Sanitarios de Galicia según corresponda.",
+   "Los bancos de alimentos deben formar parte de la Federación Española de Bancos de Alimentos (FESBAL).",
+   "Hallarse al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "servicios sociales",
+   "sociosanitario",
+   "a coruña",
+   "mantenimiento",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:55:44.529Z"
+ },
  "iaIntentos": 0
 }

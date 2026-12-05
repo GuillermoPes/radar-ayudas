@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:43.623Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia la mejor Tesis Doctoral y los mejores Trabajos Académicos (TFG o TFM) en el ámbito de la Ingeniería del Agua en universidades españolas. Está dirigida a personas físicas que no desarrollan actividad económica y busca reconocer la calidad técnica, científica y el impacto positivo de estos trabajos. La cuantía total de los premios asciende a 6.500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "6.500 euros en total (premios individuales entre 500 y 2.500 euros más gastos de desplazamiento).",
+  "plazo": "Desde el 2026-12-09 hasta el 2026-12-24.",
+  "finSolicitud": "2026-12-24",
+  "requisitos": [
+   "Haber defendido la Tesis Doctoral o el Trabajo Académico en una universidad española durante los cursos 2024/2025 o 2025/2026.",
+   "Estar relacionado con alguna de las líneas de investigación del IIAMA.",
+   "En el caso de la Tesis Doctoral, haber obtenido la calificación de Sobresaliente Cum Laude."
+  ],
+  "tags": [
+   "premios",
+   "ingeniería del agua",
+   "tesis doctoral",
+   "trabajo fin de grado",
+   "trabajo fin de máster",
+   "universitat politècnica de valència"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:48:32.395Z"
+ },
  "iaIntentos": 1
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:06.035Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Valga convoca la segunda edición del concurso de decoración navideña y belenes artesanales para fomentar el embellecimiento de espacios públicos. Está dirigido a establecimientos, vecinos y agrupaciones, otorgando premios en vales canjeables en el comercio local de entre 50 y 300 euros.",
+  "paraQuien": "Establecimientos, vecinos, comunidades de propietarios, asociaciones y aldeas del municipio de Valga.",
+  "cuantia": "Vales de compra entre 50€ y 300€ para gastar en el comercio local de Valga, con un presupuesto total de 1.850€.",
+  "plazo": "Hasta las 14:00 horas del 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "La decoración debe estar relacionada con la temática navideña y ser visible desde la vía pública.",
+   "Mantener la decoración expuesta desde el 18 de diciembre de 2026 hasta el 7 de enero de 2027.",
+   "Presentar la solicitud mediante la hoja de inscripción (Anexo I), fotocopia del DNI y una fotografía de la zona.",
+   "Efectuar el gasto del premio obtenido obligatoriamente en el comercio local de Valga."
+  ],
+  "tags": [
+   "valga",
+   "navidad",
+   "concurso",
+   "comercio local",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:49.784Z"
+ },
  "iaIntentos": 0
 }

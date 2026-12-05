@@ -48,6 +48,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:56.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia acciones de formación con compromiso de contratación para trabajadores desempleados en la Comunidad de Madrid. Está dirigida a entidades de formación que asuman la contratación de al menos el 40 % de los alumnos aptos. El presupuesto total para esta línea es de 4.560.000 euros.",
+  "paraQuien": "Entidades de formación",
+  "cuantia": "4.560.000 euros",
+  "plazo": "Hasta el 30 de noviembre de 2027",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Estar en posesión de centros de trabajo o actividad en la Comunidad de Madrid",
+   "Asumir el compromiso de contratación de al menos el 40 % de los alumnos que finalicen con resultado de apto",
+   "Impartir acciones de formación dirigidas a trabajadores desempleados"
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "madrid",
+   "desempleados",
+   "contratación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:56:22.932Z"
+ },
  "iaIntentos": 0
 }

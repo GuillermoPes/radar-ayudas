@@ -57,6 +57,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:42.533Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar el certamen tradicional de rondas navideñas en el municipio de Torija para el año 2026. El presupuesto total asciende a 1.500 euros y se otorga mediante concurrencia competitiva.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1.500 euros en total",
+  "plazo": "Desde la publicación de las presentes Bases hasta el 05/12/2026",
+  "finSolicitud": "2026-12-05",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con las bases de la convocatoria del certamen de rondas navideñas"
+  ],
+  "tags": [
+   "navidad",
+   "cultura",
+   "ayuntamiento",
+   "torija",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:33.692Z"
+ },
  "iaIntentos": 0
 }

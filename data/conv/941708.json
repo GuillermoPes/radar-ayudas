@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:42.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Carballiño convoca el concurso de decoración de Navidad 2026 para premiar la originalidad y el esfuerzo en la ornamentación de comercios y locales de hostelería del municipio. Se establecen dos categorías (comercio y hostelería) con premios económicos que van desde los 100 hasta los 200 euros por modalidad.",
+  "paraQuien": "Establecimientos comerciales y de hostelería del municipio de O Carballiño.",
+  "cuantia": "Premios de 200 €, 150 € y 100 € para los tres primeros clasificados de cada una de las dos categorías (Comercio y Hostelería).",
+  "plazo": "Hasta las 12:00 horas del día 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Estar dado de alta en el Imposto de Actividades Económicas (IAE).",
+   "Tener el establecimiento abierto al público en el término municipal de O Carballiño.",
+   "Mantener la decoración del escaparate/espacio visible e iluminado desde el 11 de diciembre hasta el 6 de enero.",
+   "Presentar la solicitud junto con la documentación requerida a través de la sede electrónica o registro municipal."
+  ],
+  "tags": [
+   "navidad",
+   "comercio",
+   "hosteleria",
+   "premios",
+   "carballino",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:02:23.317Z"
+ },
  "iaIntentos": 0
 }

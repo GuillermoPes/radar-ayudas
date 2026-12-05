@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:59.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Roquetas de Mar convoca el Concurso de Belenes 2026 dirigido a las AMPAS de CEIPs e IES. Esta convocatoria premia la originalidad, estética y creación propia con materiales reciclados en la representación plástica de belenes.",
+  "paraQuien": "AMPAS de CEIPs e IES de Roquetas de Mar",
+  "cuantia": "Dotación total de 1.800 euros distribuida en premios de 450, 300 y 150 euros para CEIPs e IES.",
+  "plazo": "Del 23 de noviembre de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Pertenecer a AMPAS de CEIPS e IES",
+   "Presentar una representación plástica del nacimiento de Jesucristo",
+   "Utilizar materiales reciclados y creación propia",
+   "Cumplir con los plazos de la convocatoria"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "concurso",
+   "educacion",
+   "navidad",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:19.311Z"
+ },
  "iaIntentos": 0
 }

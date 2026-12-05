@@ -65,6 +65,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:57.660Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Lleida financia proyectos de acción asistencial en salud y bienestar comunitario desarrollados por entidades sin ánimo de lucro y colegios profesionales. El presupuesto total asciende a 600.000,00 euros con ayudas que van desde los 2.000 hasta los 18.000 euros por actuación.",
+  "paraQuien": "Entidades sin ánimo de lucro y colegios profesionales que operen en la demarcación de Lleida.",
+  "cuantia": "Entre 2.000,00 € y 18.000,00 € por proyecto.",
+  "plazo": "20 días naturales a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar legalmente constituido y registrado en el registro correspondiente de la Generalitat de Catalunya o de Colegios Profesionales.",
+   "Llevar a cabo las actividades dentro de la demarcación de Lleida.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Aportar memoria técnica y presupuesto detallado de la actuación."
+  ],
+  "tags": [
+   "salud",
+   "lleida",
+   "asistencial",
+   "subvencion",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:38.459Z"
+ },
  "iaIntentos": 0
 }

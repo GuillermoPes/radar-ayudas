@@ -59,6 +59,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:12.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convenio de colaboración entre el Ayuntamiento de Colmenar Viejo y la Fundación UAPO para financiar el desarrollo de un programa de apoyo al paciente oncológico a través del ejercicio físico. La aportación económica asciende a un total de 20.000 euros para el ejercicio 2026.",
+  "paraQuien": "Fundación UAPO",
+  "cuantia": "20.000 euros",
+  "plazo": "Año 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Presentación del proyecto por parte de la Fundación",
+   "Firma del convenio de colaboración y anexos",
+   "Justificación conforme a la normativa municipal"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "colmenar viejo",
+   "salud",
+   "deportes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:04:51.983Z"
+ },
  "iaIntentos": 0
 }

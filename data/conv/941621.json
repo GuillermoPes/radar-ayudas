@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:08.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Garai financia actividades deportivas realizadas durante el ejercicio 2025. Cuenta con un presupuesto total de 3.500 euros y está dirigida a personas físicas que no desarrollan actividad económica. El plazo de presentación de solicitudes finaliza el 16 de diciembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en el municipio de Garai.",
+  "cuantia": "Presupuesto total de la convocatoria de 3.500 euros.",
+  "plazo": "Del 16 de noviembre de 2026 al 16 de diciembre de 2026.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Realizar actividades deportivas durante el ejercicio 2025.",
+   "Presentar la solicitud mediante el modelo normalizado establecido.",
+   "Cumplir con los requisitos establecidos en la ordenanza reguladora del Ayuntamiento de Garai."
+  ],
+  "tags": [
+   "deportes",
+   "garai",
+   "subvencion",
+   "bizkaia",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:04:14.731Z"
+ },
  "iaIntentos": 0
 }

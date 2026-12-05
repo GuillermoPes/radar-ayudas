@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:23.042Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tacoronte convoca ayudas destinadas a la rehabilitación de viviendas para familias sin recursos económicos suficientes y cuyas viviendas carezcan de condiciones de habitabilidad. La cuantía total del presupuesto asciende a 125.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, propietarias, copropietarias o usufructuarias de la vivienda en Tacoronte.",
+  "cuantia": "Máximo 15.000 euros por ayuda individual (ampliable excepcionalmente hasta 25.000 euros).",
+  "plazo": "Quince días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Ser propietario, copropietario o usufructuario de la vivienda y que constituya su residencia habitual y permanente.",
+   "Estar empadronado en el municipio de Tacoronte con al menos seis meses de antelación.",
+   "No superar los umbrales de renta per cápita familiar establecidos en la convocatoria.",
+   "Ninguno de los miembros de la unidad familiar puede ser titular de otra vivienda."
+  ],
+  "tags": [
+   "rehabilitación",
+   "vivienda",
+   "tacoronte",
+   "subvención",
+   "habitabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:54:45.230Z"
+ },
  "iaIntentos": 0
 }

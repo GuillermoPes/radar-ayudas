@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:16.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Villa del Prado convoca subvenciones destinadas a actuaciones de accesibilidad, conservación, salubridad y seguridad en comunidades de propietarios. El presupuesto total asciende a 150.000 euros y cubre hasta el 80% del coste subvencionable.",
+  "paraQuien": "Comunidades de propietarios, mancomunidades y agrupaciones en Villa del Prado.",
+  "cuantia": "Hasta el 80% del coste total subvencionable, dentro de un presupuesto máximo de convocatoria de 150.000 euros.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar ubicadas en el término municipal de Villa del Prado.",
+   "Realizar actuaciones sobre elementos comunes de uso residencial.",
+   "No haber iniciado las actuaciones en el momento de presentar la solicitud.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "accesibilidad",
+   "conservación",
+   "comunidades",
+   "vivienda",
+   "ayuntamiento",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:55.731Z"
+ },
  "iaIntentos": 0
 }

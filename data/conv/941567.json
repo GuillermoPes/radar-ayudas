@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:33.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Carrión de los Condes convoca el I Concurso de Ollas Ferroviarias \"Carrión KMCERO\" para promover la gastronomía tradicional y los productos locales. Está dirigido a personas físicas mayores de edad e incluye premios en metálico y en especie que ascienden a un total de 900 euros.",
+  "paraQuien": "Personas físicas mayores de edad, a título individual o en grupo.",
+  "cuantia": "900,00 euros distribuidos en premios generales de 300 €, 200 €, 150 €, 100 €, un lote de 75 € y un premio especial local valorado en 75 €.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia hasta las 14:00 horas del 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Ser persona física mayor de edad.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de olla ferroviaria o anafre y combustible propio.",
+   "Donar un mínimo de 8 raciones del guiso para la degustación popular."
+  ],
+  "tags": [
+   "concurso",
+   "gastronomia",
+   "ollas ferroviarias",
+   "carrion de los condes",
+   "palencia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:06:35.689Z"
+ },
  "iaIntentos": 0
 }

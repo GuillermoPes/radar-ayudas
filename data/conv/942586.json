@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:50.031Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Noja financia la adquisición de libros de texto, licencias digitales y material escolar para el curso 2026/2027. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 6.400 euros. Las ayudas disponibles son de tipo ordinario (50 euros) o reforzado (100 euros).",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica (familias o tutores legales).",
+  "cuantia": "50,00 euros para la modalidad ordinaria y 100,00 euros para la modalidad reforzada.",
+  "plazo": "Del 23 de noviembre de 2026 al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias.",
+   "No haber recibido otra ayuda para el mismo fin por otra entidad pública o privada.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley 38/2003.",
+   "Aportar la factura original que justifique la adquisición de los libros y material escolar."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "libros de texto",
+   "ayudas",
+   "noja",
+   "cantabria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:18.142Z"
+ },
  "iaIntentos": 0
 }

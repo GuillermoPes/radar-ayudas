@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:56.534Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la 68ª edición del Concurso Internacional de Piano Premio Jaén 2027, organizada por la Diputación Provincial de Jaén. Financia premios económicos de hasta 20.000 euros, bolsas de viaje y cobertura de alojamiento para pianistas participantes. Está dirigida a personas físicas menores de 32 años de cualquier nacionalidad.",
+  "paraQuien": "Pianistas de cualquier nacionalidad nacidos entre el 1 de abril de 1995 y el 1 de abril de 2013.",
+  "cuantia": "83000 euros en presupuesto total, con premios desde 6.000 hasta 20.000 euros y bolsas de viaje de 300 a 400 euros.",
+  "plazo": "Desde el día siguiente de la publicación en el BOP y BDNS hasta el 28 de enero de 2027.",
+  "finSolicitud": "2027-01-28",
+  "requisitos": [
+   "Tener menos de 32 años (nacidos entre el 1 de abril de 1995 y el 1 de abril de 2013).",
+   "No haber obtenido el Primer Premio en ediciones anteriores.",
+   "Abonar la cuota de inscripción de 80 euros.",
+   "Presentar un enlace a una grabación reciente con las obras requeridas para la preselección."
+  ],
+  "tags": [
+   "piano",
+   "concurso",
+   "cultura",
+   "música",
+   "jaén",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:30.675Z"
+ },
  "iaIntentos": 0
 }

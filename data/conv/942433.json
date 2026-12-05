@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:26.043Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Cabildo Insular de El Hierro financia nuevas plantaciones de viña y la recuperación de parcelas vitícolas afectadas por plagas o sequías. Va dirigida a pymes y personas físicas que desarrollen o vayan a desarrollar actividad económica en la isla, con un presupuesto total de 250.000 euros.",
+  "paraQuien": "PYME y personas físicas que ejerzan o vayan a ejercer la actividad vitícola en la isla de El Hierro.",
+  "cuantia": "Cuantía básica según sistema de plantación (desde 6.875,72 €/Ha hasta 22.357,64 €/Ha), con posibles incrementos y un límite máximo de 29.357,64 €/Ha.",
+  "plazo": "15 días hábiles a partir del día siguiente a la publicación de las bases en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ejercer o iniciar la actividad vitícola en la isla de El Hierro.",
+   "Acreditar la titularidad de la parcela mediante propiedad o contrato de arrendamiento por un mínimo de 10 años.",
+   "Utilizar variedades de viña preferentes características de El Hierro e incluidas en la DOP Vinos El Hierro.",
+   "Mantener el cultivo y destinar la producción a bodegas de la denominación de origen durante un periodo mínimo de ocho años."
+  ],
+  "tags": [
+   "viña",
+   "agricultura",
+   "el hierro",
+   "subvencion",
+   "viticultura",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:54:54.753Z"
+ },
  "iaIntentos": 0
 }

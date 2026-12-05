@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:19.077Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de A Guarda convoca subvenciones destinadas a financiar entidades locales, asociaciones y colectivos para la realización de actividades de interés social, cultural, deportivo y medioambiental. El presupuesto total asciende a 131.610 euros distribuidos en varias líneas de concesión directa y concurrencia competitiva.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, asociaciones y entidades locales de A Guarda.",
+  "cuantia": "131.610 euros en total, con diferentes importes según la línea y entidad beneficiaria.",
+  "plazo": "Del 01/01/2026 al 31/12/2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar integrado en el Registro de Asociaciones del concello de A Guarda o cumplir con los requisitos específicos de las bases.",
+   "Cumplir con los requisitos administrativos que se publiquen en las bases correspondientes.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Justificar los fines de utilidad pública o interese social y deportivo de la actividad."
+  ],
+  "tags": [
+   "ayudas",
+   "subvenciones",
+   "a guarda",
+   "pontevedra",
+   "local",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:01:01.750Z"
+ },
  "iaIntentos": 0
 }

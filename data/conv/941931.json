@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:52.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del programa de dinamización e incentivación del consumo en el comercio y la hostelería de Santiago de Compostela a través de los Bonos Corazón Compostela 2026. Financia la emisión de bonos de descuento por valor de 50 euros cada uno, cofinanciados en un 40% por el Ayuntamiento y un 60% por la persona solicitante. Cuenta con un presupuesto total de 300.000 euros para fomentar las compras en establecimientos locales adheridos.",
+  "paraQuien": "Comercios minoristas y establecimientos de hostelería ubicados en el municipio de Santiago de Compostela que cumplan los requisitos de la convocatoria.",
+  "cuantia": "Bono de 50 euros con una aportación del 40% por parte del Ayuntamiento (hasta 15.000 euros de límite máximo subvencionado por establecimiento).",
+  "plazo": "Del 23 de noviembre de 2026 al 12 de diciembre de 2026.",
+  "finSolicitud": "2026-12-12",
+  "requisitos": [
+   "Tener la sede de actividad en el municipio de Santiago de Compostela y cumplir la normativa aplicable.",
+   "Tratándose de establecimientos comerciales, contar con una superficie de venta inferior a 500 metros cuadrados.",
+   "Ser persona empresaria autónoma o pequeña y mediana empresa según la normativa de la UE.",
+   "Estar dado de alta en los grupos o epígrafes del IAE especificados en las bases de la convocatoria."
+  ],
+  "tags": [
+   "comercio",
+   "hostelería",
+   "bonos",
+   "santiago",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:08.393Z"
+ },
  "iaIntentos": 0
 }

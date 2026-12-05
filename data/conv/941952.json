@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:49.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ribadeo convoca subvenciones para financiar actividades de naturaleza cultural realizadas durante el año 2026. Está dirigida a entidades y asociaciones sin ánimo de lucro o colectivos con iniciativas ciudadanas, contando con un presupuesto total de 4.000 euros.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro domiciliadas en Ribadeo, así como colectivos o personas físicas para iniciativas temporales de interés ciudadano.",
+  "cuantia": "Importe máximo global de 4.000,00 euros.",
+  "plazo": "20 días naturales a partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia de Lugo.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Municipal de Asociacións, salvo excepciones de interés municipal.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No encontrarse incursas en ninguna de las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Presentar el programa detallado y presupuesto desagregado de la actividad a realizar."
+  ],
+  "tags": [
+   "cultura",
+   "ribadeo",
+   "ayudas",
+   "asociaciones",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:58.692Z"
+ },
  "iaIntentos": 0
 }

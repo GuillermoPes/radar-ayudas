@@ -55,6 +55,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:39.661Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Instituto de Promoción Exterior de Castilla-La Mancha ofrece esta subvención dirigida a la participación agrupada en la misión comercial directa a Australia. Está destinada a empresas y autónomos de Castilla-La Mancha para impulsar su internacionalización en el sector comercial. El presupuesto total de la convocatoria asciende a 24.000 euros.",
+  "paraQuien": "Autónomos, pymes y grandes empresas con actividad económica en Castilla-La Mancha.",
+  "cuantia": "24.000 euros de presupuesto total",
+  "plazo": "Del 24 de noviembre de 2026 al 14 de enero de 2027",
+  "finSolicitud": "2027-01-14",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "No encontrarse en ninguna de las circunstancias que impiden obtener la condición de beneficiario según la Ley General de Subvenciones",
+   "Cumplir con la normativa de prevención de riesgos laborales"
+  ],
+  "tags": [
+   "internacionalizacion",
+   "australia",
+   "castilla la mancha",
+   "exportacion",
+   "comercio",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:05.576Z"
+ },
  "iaIntentos": 0
 }

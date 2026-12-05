@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:46.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Burgos financia una campaña de bonos al consumo por un importe total de 300.000 euros para dinamizar el comercio minorista local. La iniciativa emite bonos de 10 euros de subvención municipal para fomentar las compras en establecimientos y autónomos adheridos de la ciudad.",
+  "paraQuien": "Personas físicas empadronadas en Burgos y establecimientos comerciales minoristas de la localidad.",
+  "cuantia": "300.000 euros de presupuesto total, con un valor de 10 euros por bono (máximo 3 bonos por consumidor).",
+  "plazo": "Del 30 de noviembre de 2026 al 29 de diciembre de 2026, dividido en un periodo inicial y una extensión.",
+  "finSolicitud": "2026-12-29",
+  "requisitos": [
+   "Estar empadronado en el municipio de Burgos.",
+   "Tener cumplidos 18 años o más.",
+   "El establecimiento debe tener su domicilio fiscal y local abierto al público en Burgos.",
+   "Estar dado de alta en los epígrafes del IAE incluidos en la convocatoria."
+  ],
+  "tags": [
+   "burgos",
+   "comercio",
+   "bonos",
+   "consumo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:38.509Z"
+ },
  "iaIntentos": 0
 }

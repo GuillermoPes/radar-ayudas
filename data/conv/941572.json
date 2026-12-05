@@ -133,6 +133,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:30.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas de Donostia Sustapena financian la contratación indefinida de personas desempleadas para fomentar el empleo estable y de calidad en empresas de Donostia. El importe base es de 3.500 euros, pudiendo incrementarse hasta 8.400 euros según criterios de salarios, planes de acogida, conciliación y contratación de colectivos prioritarios.",
+  "paraQuien": "Pequeñas empresas y personas físicas con actividad económica y centro de trabajo en Donostia.",
+  "cuantia": "Hasta 8.400 euros por cada contrato a jornada completa, dependiendo de la cuantía base y los complementos por calidad de empleo y colectivos.",
+  "plazo": "Desde el día siguiente al de la publicación del anuncio de las bases en el BOG hasta el 31 de enero de 2027 o agotar el presupuesto.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Tener la sede fiscal y/o centro de trabajo en Donostia y cumplir los requisitos de empresa pequeña.",
+   "Formalizar un contrato indefinido a jornada completa (o parcial de al menos el 50%) entre el 2 de enero de 2026 y el 31 de diciembre de 2026.",
+   "La persona contratada debe estar en situación de desempleo e inscrita en Lanbide con alta por intermediación.",
+   "La contratación debe suponer un incremento neto de plantilla respecto a los seis meses anteriores."
+  ],
+  "tags": [
+   "contratación",
+   "empleo",
+   "donostia",
+   "autónomos",
+   "pymes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:05:36.858Z"
+ },
  "iaIntentos": 0
 }

@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:34.050Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia las obras ganadoras del XV Concurso de ARTE \"SOY CAPAZitado 2026\" organizado por el Ayuntamiento de Santander. Destina un presupuesto total de 2.500 euros dividido en diferentes premios según la categoría y modalidad. Está dirigido a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "2.500 euros en total, con premios individuales por modalidad de 325 euros (primer premio), 200 euros (segundo premio) y 100 euros (tercer premio).",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el BOC hasta el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Presentar las obras dentro del plazo establecido.",
+   "Cumplir con las bases reguladoras del XV Concurso de ARTE \"SOY CAPAZitado 2026\"."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "santander",
+   "arte",
+   "concurso",
+   "premios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:55:14.867Z"
+ },
  "iaIntentos": 0
 }

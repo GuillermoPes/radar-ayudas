@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:19.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el Premio Flor de Jara de Poesía 2027 convocado por la Diputación Provincial de Cáceres. Está dirigida a personas físicas que no desarrollan actividad económica para premiar obras originales e inéditas. La cuantía total presupuestada es de 6000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "6000 euros",
+  "plazo": "Del 16 de noviembre de 2026 al 29 de enero de 2027",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "La obra presentada debe ser original e inédita.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones.",
+   "No ser deudor en vía ejecutiva por reintegro de subvenciones con la Diputación."
+  ],
+  "tags": [
+   "poesia",
+   "premio",
+   "caceres",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:01:05.378Z"
+ },
  "iaIntentos": 0
 }

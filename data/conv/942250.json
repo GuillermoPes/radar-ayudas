@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:31.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Elche destinadas a financiar la conservación, mejora de la accesibilidad y ornato en edificios de viviendas de tipología residencial colectiva. El presupuesto total es de 700.000 euros y cubre hasta el 15% del coste subvencionable de las actuaciones.",
+  "paraQuien": "Comunidades de propietarios, agrupaciones, cooperativas o propietarios únicos de edificios de uso residencial colectivo en Elche.",
+  "cuantia": "El 15% del coste subvencionable total, con límites máximos que van desde 1.000 hasta 2.500 euros por vivienda o local según el tipo de actuación y protección del edificio.",
+  "plazo": "3 meses a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP de Alicante.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Estar el edificio finalizado antes de 2001 (salvo excepciones de accesibilidad).",
+   "Contar con Informe de Evaluación del Edificio (IEE.CV) registrado.",
+   "Al menos el 70% de la superficie construida sobre rasante debe tener uso residencial.",
+   "Disponer del acuerdo de la comunidad de propietarios aprobando las obras."
+  ],
+  "tags": [
+   "rehabilitacion",
+   "edificios",
+   "elche",
+   "accesibilidad",
+   "vivienda",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:57:46.330Z"
+ },
  "iaIntentos": 0
 }

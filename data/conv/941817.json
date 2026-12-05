@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:08.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Ribera del Fresno destinada a fomentar la natalidad mediante la subvención por nacimientos y adopciones. Va dirigida a personas físicas por hijos menores de 3 años nacidos o adoptados durante el año 2025. El presupuesto total de la convocatoria asciende a 10.000 euros.",
+  "paraQuien": "Personas físicas con hijos menores de 3 años nacidos o adoptados en 2025.",
+  "cuantia": "10.000,00 euros de presupuesto total para la convocatoria.",
+  "plazo": "Hasta el 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Al menos uno de los progenitores debe estar empadronado ininterrumpidamente en Ribera del Fresno durante los tres años anteriores al nacimiento o adopción.",
+   "El menor debe estar empadronado en el domicilio del solicitante.",
+   "Estar al corriente de pagos con Hacienda, Seguridad Social y el Ayuntamiento de Ribera del Fresno.",
+   "Compromiso de permanencia y empadronamiento en el municipio al menos 1 año tras la resolución."
+  ],
+  "tags": [
+   "natalidad",
+   "ayuntamiento",
+   "ribera del fresno",
+   "badajoz",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:45.211Z"
+ },
  "iaIntentos": 0
 }

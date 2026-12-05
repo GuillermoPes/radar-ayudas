@@ -57,6 +57,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:00.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sopela convoca un concurso de escaparates de Navidad dirigido a establecimientos comerciales y de servicios. Financia premios económicos de hasta 295 euros para los mejores escaparates decorados del municipio.",
+  "paraQuien": "Establecimientos comerciales y de servicios de Sopela.",
+  "cuantia": "Premios de 295€, 200€, 150€ y 100€ para el sector comercial, además de un premio popular de 100€.",
+  "plazo": "7 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Bizkaia (BOB).",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No incurrir en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Decorar y mantener iluminado el escaparate con motivos navideños del 11 de diciembre de 2026 al 6 de enero de 2027.",
+   "Presentar los anexos obligatorios de solicitud, declaración responsable y ficha de terceros."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "sopela",
+   "escaparates",
+   "premios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:56:35.494Z"
+ },
  "iaIntentos": 0
 }

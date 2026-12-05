@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:48.045Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Villamanrique de la Condesa convoca el III Concurso de Belenes para fomentar las tradiciones navideñas y la creación de belenes en el municipio. Está dirigido a personas físicas que no desarrollan actividad económica e incluye premios en metálico y en especie de hasta 371 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Hasta 371 euros para el primer premio de adultos, 150 euros para el segundo y categoría infantil, y 50 euros para el tercero.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP hasta el 21 de diciembre de 2026.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Cumplimentar y firmar el Anexo I de inscripción disponible en la sede electrónica.",
+   "El belén debe contar como mínimo con la escenificación del Nacimiento de Jesús.",
+   "Estar emplazado dentro del término municipal de Villamanrique de la Condesa.",
+   "Presentar un único belén por participante."
+  ],
+  "tags": [
+   "concurso",
+   "belenes",
+   "navidad",
+   "villamanrique",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:14.426Z"
+ },
  "iaIntentos": 0
 }

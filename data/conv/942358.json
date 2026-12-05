@@ -42,6 +42,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:45.042Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de cooperación internacional para el desarrollo en favor de poblaciones vulnerables, divididos en dos modalidades (África y resto del mundo). Está dirigida a agentes de la cooperación canaria y cuenta con un presupuesto total de 4.320.000 euros. Las ayudas pueden cubrir hasta el 100% del coste de cada proyecto con un límite de 80.000 euros.",
+  "paraQuien": "Agentes de la cooperación internacional para el desarrollo en Canarias con personalidad jurídica propia y sede o delegación permanente en la comunidad.",
+  "cuantia": "Hasta el 100% del coste total, con un máximo de 80.000 euros por proyecto.",
+  "plazo": "20 días hábiles a contar desde el día siguiente al de la publicación de las bases en el Boletín Oficial de Canarias.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Tener personalidad jurídica propia y sede social o delegación permanente en la Comunidad Autónoma de Canarias.",
+   "Haberse constituido legalmente, como mínimo, un año antes de la publicación de la convocatoria.",
+   "Disponer de la organización y estructura técnica adecuada, habiendo realizado proyectos de cooperación en los últimos 2 años.",
+   "Contar con un socio o contraparte local en la zona donde se lleven a cabo las actuaciones."
+  ],
+  "tags": [
+   "cooperacion",
+   "desarrollo",
+   "canarias",
+   "internacional",
+   "africa",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:55:49.442Z"
+ },
  "iaIntentos": 0
 }

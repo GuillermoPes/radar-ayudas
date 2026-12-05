@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:15.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Selección de una entidad colaboradora para la entrega y distribución de los fondos del programa de dinamización y incentivación del consumo local mediante los bonos Bonolugo Comercio en Lugo. El presupuesto destinado es de 275.000 euros para financiar esta infraestructura de ayudas al comercio.",
+  "paraQuien": "Entidades financieras privadas con personalidad jurídica y plena capacidad de obrar.",
+  "cuantia": "275.000 euros (con un límite máximo de compensación de 20.000 euros para la entidad colaboradora)",
+  "plazo": "Diez días naturales contados a partir del siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia de Lugo.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Disponer de oficinas comerciales abiertas al público en el municipio de Lugo.",
+   "Estar al corriente en el pago de obligaciones tributarias con la AEAT, la administración autonómica, la Seguridad Social y el Concello de Lugo.",
+   "Contar con los medios técnicos, tecnológicos y de personal idóneos para desarrollar y mantener operativa la plataforma tecnológica y aplicación móvil.",
+   "Acreditar experiencia previa en el desarrollo de campañas y programas públicos de dinamización comercial."
+  ],
+  "tags": [
+   "bonolugo",
+   "comercio",
+   "lugo",
+   "subvencion",
+   "entidad",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:50:11.711Z"
+ },
  "iaIntentos": 1
 }

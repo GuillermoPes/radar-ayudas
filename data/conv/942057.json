@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:20.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de entidades que articulen el sector de la cultura digital para el año 2027 en Cataluña. Cuenta con una dotación máxima global de 300.000 euros para los beneficiarios elegibles. Las solicitudes deben tramitarse de forma telemática dentro del plazo establecido.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica dedicadas a proyectos que articulen el sector de la cultura digital.",
+  "cuantia": "300.000,00 euros",
+  "plazo": "Del 20 de noviembre al 15 de desembre de 2026",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Presentar la solicitud exclusivamente por vía electrónica a través del web de Tràmits Gencat",
+   "Disponer de un sistema de firma electrónica y mecanismos de identificación admitidos",
+   "Cumplir con las bases reguladoras generales y específicas de la convocatoria",
+   "Formar parte del sector de la cultura digital y cumplir con la naturaleza jurídica requerida"
+  ],
+  "tags": [
+   "cultura digital",
+   "cataluña",
+   "subvención",
+   "entidades",
+   "proyectos",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:14.176Z"
+ },
  "iaIntentos": 0
 }

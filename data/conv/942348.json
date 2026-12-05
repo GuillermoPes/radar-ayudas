@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:55.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia acciones de formación con compromiso de contratación para trabajadores desempleados en la Comunidad de Madrid. Está dirigida a empresas titulares de centros de trabajo en la región y cuenta con un presupuesto de 3.040.000 euros para esta línea.",
+  "paraQuien": "Empresas y pymes con centros de trabajo en la Comunidad de Madrid.",
+  "cuantia": "3.040.000 euros para la Línea 1 de empresas.",
+  "plazo": "Desde el día siguiente a la publicación de la orden hasta el 2027-11-30.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Ser titular de un centro de trabajo ubicado en la Comunidad de Madrid.",
+   "Asumir el compromiso de contratación de al menos el 40% de los alumnos aptos.",
+   "Impartir acciones de formación dirigidas a trabajadores desempleados."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "madrid",
+   "subvención",
+   "contratación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:56:19.388Z"
+ },
  "iaIntentos": 0
 }

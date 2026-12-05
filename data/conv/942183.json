@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:45.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia viajes turísticos organizados dentro de Castilla-La Mancha para promocionar el patrimonio de la región. Está dirigida a entidades sin ánimo de lucro de naturaleza privada en ámbitos culturales, educativos, juveniles, de mujeres, mayores o de discapacidad. La cuantía cubre hasta el 100% del coste subvencionable con un límite máximo de 2.000 euros.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro en ámbitos cultural, educativo, juvenil, de mujeres, mayores o de personas con discapacidad.",
+  "cuantia": "Hasta el 100% del coste subvencionable con un límite máximo de 2.000 euros.",
+  "plazo": "1 mes desde el día siguiente al de la publicación de la resolución en el DOCM.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Carecer de ánimo de lucro, tener naturaleza privada y actuar en ámbitos cultural, educativo, juvenil, de mujeres, mayores o de personas con discapacidad.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de un plan de prevención de riesgos laborales cuando proceda.",
+   "Realizar viajes con destino único en Castilla-La Mancha y una ocupación mínima del autobús del 80%."
+  ],
+  "tags": [
+   "turismo",
+   "castilla-la mancha",
+   "viajes",
+   "subvencion",
+   "asociaciones",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:07.138Z"
+ },
  "iaIntentos": 0
 }

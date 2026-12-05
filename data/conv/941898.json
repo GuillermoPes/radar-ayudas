@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:04.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alginet convoca el XIII Concurso de Poesía Jaume Escrivà para premiar obras originales e inéditas escritas en valenciano. Está dirigido a personas físicas mayores de edad aficionados a la poesía en la comarca de la Ribera. Se reparten tres premios en metálico que suman un total de 600 euros.",
+  "paraQuien": "Escritores aficionados mayores de edad residentes en la comarca de la Ribera.",
+  "cuantia": "600 euros en total, divididos en tres premios: 1er premio de 250 euros, 2º premio de 200 euros y 3er premio de 150 euros.",
+  "plazo": "Del 20 de noviembre de 2026 al 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-05",
+  "requisitos": [
+   "Ser mayor de edad y residir en la comarca de la Ribera.",
+   "Presentar un trabajo original, inédito y escrito íntegramente en valenciano.",
+   "Entregar la obra en un sobre cerrado con el título y otro sobre interior con los datos personales en la Casa de la Cultura.",
+   "No haber obtenido el premio de primera categoría en las dos ediciones anteriores."
+  ],
+  "tags": [
+   "concurso",
+   "poesia",
+   "alginet",
+   "valenciano",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:34.177Z"
+ },
  "iaIntentos": 0
 }

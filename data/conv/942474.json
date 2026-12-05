@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:18.043Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Segorbe convoca el 6º Concurso de Dibujo Infantil y Juvenil \"La Navidad en Segorbe\" 2026 para fomentar la participación artística navideña entre menores de la comarca. Está dirigido a niños y jóvenes de hasta 14 años divididos en tres categorías. Los premios consisten en la entrega de un diploma y material escolar por cada categoría.",
+  "paraQuien": "Niños y jóvenes de Segorbe, pedanías o la comarca de hasta 14 años.",
+  "cuantia": "Tres premios por categoría consistentes en diploma y material escolar.",
+  "plazo": "Del 19 de noviembre de 2026 al 23 de diciembre de 2026.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Tener entre 0 y 14 años de edad.",
+   "Realizar el dibujo el día 22 de diciembre de 2026 en la Plaza del Alto Palancia.",
+   "Contar con autorización expresa de los padres, tutores o representantes legales.",
+   "Presentar un solo trabajo por participante."
+  ],
+  "tags": [
+   "concurso",
+   "dibujo",
+   "infantil",
+   "navidad",
+   "segorbe",
+   "juventud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:54:29.684Z"
+ },
  "iaIntentos": 0
 }

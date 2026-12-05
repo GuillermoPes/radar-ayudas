@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:41.038Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar gastos derivados del desarrollo de programas, actividades y servicios de carácter social o sociosanitario durante el año 2027. Va dirigido a entidades sin ánimo de lucro que actúen en el ámbito territorial de la provincia. El presupuesto total de la convocatoria es de 900.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro con domicilio o actividades en la provincia de A Coruña.",
+  "cuantia": "Hasta un máximo de 40.000 euros por beneficiario, dentro de un presupuesto total de 900.000 euros.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas al 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida antes de la presentación de la solicitud con los estatutos adaptados.",
+   "Estar inscrita en el Rexistro Único de Entidades Prestadoras de Servizos Sociais (RUEPSS) de la Xunta de Galicia como entidad de iniciativa social.",
+   "Contar con la autorización de la Xunta de Galicia para el funcionamiento del centro, servicio o programa objeto de la solicitud con permiso definitivo.",
+   "Disponer de personal que no haya sido condenado por sentencia firme por delitos contra la libertad sexual, trata de seres humanos o violencia doméstica en actividades con contacto habitual con menores o personas en situación de dependencia."
+  ],
+  "tags": [
+   "servicios sociales",
+   "sociosanitario",
+   "a coruña",
+   "subvencion",
+   "tercer sector",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:55:39.034Z"
+ },
  "iaIntentos": 0
 }

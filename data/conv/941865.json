@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:05.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la compra de equipos de elevación y desplazamiento, como camas elevables o carros motorizados, para establecimientos turísticos en Canarias. Está destinada a empresas y autónomos del sector alojativo para mejorar las condiciones de trabajo y la prevención de riesgos laborales. Cubre el 50% del gasto elegible hasta un máximo de 50.000 euros por solicitud.",
+  "paraQuien": "Explotadores y propietarios de establecimientos de alojamiento turístico en Canarias inscritos en el Registro General Turístico.",
+  "cuantia": "El 50% del gasto elegible, con un máximo de 50.000 euros por solicitud y establecimiento turístico.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Canarias.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar inscrito en el Registro General Turístico de Canarias.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en situación de crisis conforme a la normativa de la Unión Europea.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario establecidas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "canarias",
+   "turismo",
+   "subvencion",
+   "prevencion",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:00:41.146Z"
+ },
  "iaIntentos": 0
 }

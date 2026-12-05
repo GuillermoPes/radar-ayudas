@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:50.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la creación, mejora y mantenimiento de caminos rurales y otras infraestructuras agrarias de carácter municipal en La Rioja. Está dirigida a Ayuntamientos y entidades locales menores de la comunidad autónoma. El presupuesto total asciende a 1.500.000 euros.",
+  "paraQuien": "Ayuntamientos de la Comunidad Autónoma de La Rioja y sus entidades locales menores.",
+  "cuantia": "El máximo de inversión subvencionable es de 100.000 euros (150.000 euros para municipios con superficie superior a 100 km2 y hasta 250.000 euros para inversiones derivadas de daños por catástrofes naturales).",
+  "plazo": "Del 16 de noviembre de 2026 al 16 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Disponer de Ordenanzas municipales para la conservación de los caminos y del resto de infraestructuras municipales.",
+   "Presentar la solicitud de forma exclusivamente electrónica a través de la aplicación Desarrollo Rural. Caminos.",
+   "Aportar un plano con la red de caminos principal y secundaria en formato SHP.",
+   "Alcanzar la puntuación mínima requerida según el tipo de actuación (35 puntos para caminos y 30 puntos para otras infraestructuras)."
+  ],
+  "tags": [
+   "caminos rurales",
+   "infraestructuras",
+   "la rioja",
+   "ayuntamientos",
+   "agricultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:12.066Z"
+ },
  "iaIntentos": 0
 }

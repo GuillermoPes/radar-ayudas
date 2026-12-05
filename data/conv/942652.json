@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:37.648Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones de la Diputación de Sevilla y la Junta de Andalucía destinadas a cofinanciar los costes de adquisición de materiales para proyectos de obras y servicios del Programa de Fomento de Empleo Agrario (PFEA) 2026. Van dirigidas a entidades locales de la provincia de Sevilla que cuenten con subvención para mano de obra del SEPE. El presupuesto global asciende a 19.209.166,24 euros.",
+  "paraQuien": "Entidades Locales de la provincia de Sevilla beneficiarias de subvenciones PFEA.",
+  "cuantia": "19.209.166,24 euros en total, calculándose por proyecto el 45% de la aportación del SEPE para obras y el 10% para servicios.",
+  "plazo": "Hasta el 31 de enero de 2027.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Acreditar el otorgamiento por parte del SEPE de subvención para mano de obra del PFEA de la anualidad correspondiente.",
+   "Presentar la solicitud telemáticamente a través de la aplicación SIDERAL o cauces de la Ley 39/2015.",
+   "Aportar la documentación complementaria obligatoria, incluyendo la resolución del SEPE y certificación de titularidad o disponibilidad de inmuebles.",
+   "Cumplir con las obligaciones de ejecución y justificación de los proyectos en los plazos establecidos."
+  ],
+  "tags": [
+   "pfea",
+   "sevilla",
+   "obras",
+   "empleo",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:53:01.299Z"
+ },
  "iaIntentos": 0
 }

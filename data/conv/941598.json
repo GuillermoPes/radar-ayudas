@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:17.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Navalmoral de la Mata financia premios para los concursos del Carnaval del Campo Arañuelo 2027. Cuenta con un presupuesto total de 34.850 euros en concepto de premios.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollan actividad económica.",
+  "cuantia": "34.850 euros en total en concepto de premios",
+  "plazo": "Hasta el 15 de enero de 2027",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con las bases de los concursos del Carnaval",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "carnaval",
+   "premios",
+   "ayuntamiento",
+   "navalmoral",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:05:09.245Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:38.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda en especie del Ayuntamiento de Torrejón de Ardoz para financiar el servicio de comida y/o cena a domicilio a través del programa \"Mejor Comemos en Casa\". Está dirigida a personas mayores o en situación de vulnerabilidad social y cubre total o parcialmente el coste de los menús.",
+  "paraQuien": "Personas mayores de 65 años o en situación de dependencia o vulnerabilidad social en Torrejón de Ardoz.",
+  "cuantia": "Hasta el 100% del coste de los menús para casos preferentes, o descuento de 5,50 € por menú con un máximo de 60,00 €/mes/beneficiario para otros usuarios. Presupuesto total de 110.000,00 €.",
+  "plazo": "Hasta el 13 de diciembre de 2027 para usuarios del programa con requisitos específicos, y hasta el 3 de diciembre de 2027 para otros usuarios.",
+  "finSolicitud": "2027-12-13",
+  "requisitos": [
+   "Estar empadronado en Torrejón de Ardoz con una antigüedad mínima de dos meses.",
+   "Ser mayor de 65 años o menor con grado de dependencia reconocido o discapacidad superior al 66%.",
+   "Que la renta per cápita de la unidad familiar no supere el Salario Mínimo Interprofesional.",
+   "Vivir solo, con personas que cumplan los requisitos o carecer de apoyos familiares suficientes."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "torrejón de ardoz",
+   "ayuda social",
+   "comida a domicilio",
+   "mayores",
+   "dependencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:02:20.562Z"
+ },
  "iaIntentos": 0
 }

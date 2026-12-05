@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:35.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento des Mercadal financia premios económicos para fomentar la decoración navideña de fachadas, balcones y ventanas en los núcleos de Es Mercadal, Fornells y Ses Salines. Va dirigida a personas físicas empadronadas y cuenta con un presupuesto total de 1.000 euros repartido en varias categorías.",
+  "paraQuien": "Vecinos y vecinas de Es Mercadal, Fornells y Ses Salines empadronados en dichos núcleos.",
+  "cuantia": "Premios entre 80 y 140 euros según la categoría y modalidad.",
+  "plazo": "Desde el día siguiente de la publicación en el BOIB hasta el 10 de diciembre de 2026.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar empadronado en Es Mercadal, Fornells o Ses Salines.",
+   "Decorar la fachada, ventana o balcón con temática navideña.",
+   "Tener la instalación y la iluminación visibles para el público antes del 11 de diciembre.",
+   "Presentar la solicitud mediante el formulario y DNI en formato PDF."
+  ],
+  "tags": [
+   "navidad",
+   "ayuntamiento",
+   "es mercadal",
+   "concurso",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:57:53.412Z"
+ },
  "iaIntentos": 0
 }

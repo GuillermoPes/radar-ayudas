@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:33.684Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Córdoba convoca becas para financiar total o parcialmente los precios públicos del alumnado del Centro Intergeneracional \"Francisco Santisteban\" 2026-2027. Las ayudas están dirigidas a estudiantes de dichos programas para garantizar la igualdad de oportunidades y apoyar a quienes tienen dificultades económicas. El importe máximo total de la convocatoria es de 3.500 euros.",
+  "paraQuien": "Alumnado del Programa de Estudios para Mayores del Centro Intergeneracional Francisco Santisteban.",
+  "cuantia": "El 70% de la matrícula abonada, con un máximo de 105 euros para Córdoba capital y 28 euros para sedes provinciales.",
+  "plazo": "30 días naturales a partir del día siguiente al de la publicación del extracto en el BOUCO.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Estar matriculado/a durante el curso académico correspondiente.",
+   "Estar al corriente de pago del curso actual y de los anteriores.",
+   "No estar incurso en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones.",
+   "Estar al corriente en obligaciones tributarias, con la Seguridad Social y de reintegro de subvenciones."
+  ],
+  "tags": [
+   "universidad",
+   "córdoba",
+   "becas",
+   "educación",
+   "mayores",
+   "precios públicos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:52:37.910Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:28.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Jacarilla financian parcialmente los gastos de transporte para estudiantes desplazados fuera del municipio durante el curso 2025/2026. El presupuesto total destinado a esta convocatoria es de 2.000 euros. Va dirigida a estudiantes empadronados que cursan estudios homologados fuera de la localidad, excluyendo la ESO.",
+  "paraQuien": "Estudiantes empadronados en Jacarilla que cursan estudios fuera del municipio, excluida la ESO.",
+  "cuantia": "2.000 euros en total para la convocatoria, repartidos según concurrencia competitiva.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Jacarilla.",
+   "Cursar estudios homologados que no se impartan en la localidad durante el curso 2025/2026.",
+   "Realizar los estudios fuera del término municipal y dentro del territorio nacional.",
+   "Queda excluida la etapa de la ESO."
+  ],
+  "tags": [
+   "transporte escolar",
+   "estudiantes",
+   "ayuntamiento",
+   "jacarilla",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:57:37.494Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:36.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar la organización y coordinación de Programas Intensivos Combinados (BIP) Erasmus+ en la Universidad de Salamanca. Van dirigidas al personal docente e investigador de dicha universidad. La cuantía global estimada de la convocatoria es de 32.000 euros.",
+  "paraQuien": "Personal Docente e Investigador (PDI) y personal de administración y servicios (PTGAS) vinculado a la Universidad de Salamanca.",
+  "cuantia": "32.000 euros globales estimados para la convocatoria.",
+  "plazo": "Desde el 19 de noviembre de 2026 hasta el 30 de junio de 2027 para el proyecto 2025 y hasta el 30 de junio de 2029 para el proyecto 2026.",
+  "finSolicitud": "2029-06-30",
+  "requisitos": [
+   "Estar vinculado a la Universidad de Salamanca con nombramiento o contrato como Personal Docente e Investigador o personal autorizado.",
+   "Presentar la solicitud normalizada firmada con el visto bueno del Coordinador Internacional del Centro junto a la memoria descriptiva.",
+   "Incluir el logotipo Cofinanciado por la Unión Europea en todos los documentos de la actividad."
+  ],
+  "tags": [
+   "universidad",
+   "erasmus",
+   "educacion",
+   "salamanca",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:59:29.693Z"
+ },
  "iaIntentos": 0
 }

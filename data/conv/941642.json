@@ -54,6 +54,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:04.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la II Residencia de creación teatral de la Universidad de Alicante mediante una subvención directa. Está dirigida a personas físicas que no desarrollan actividad económica en el ámbito de la educación terciaria. El presupuesto máximo total es de 1.500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Un máximo de 1.500 euros.",
+  "plazo": "Del 23 de noviembre de 2026 al 22 de febrero de 2027.",
+  "finSolicitud": "2027-02-22",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Cumplir con las bases de la II Residencia de creación teatral de la Universidad de Alicante."
+  ],
+  "tags": [
+   "teatro",
+   "universidad",
+   "cultura",
+   "subvencion",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T21:04:10.870Z"
+ },
  "iaIntentos": 0
 }

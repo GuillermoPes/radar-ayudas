@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:40.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades que fomentan la participación estudiantil y el asociacionismo en la Universidad de Alicante. Va dirigida a asociaciones universitarias inscritas en estado activo. La cuantía máxima es de 2.500 euros por curso académico.",
+  "paraQuien": "Asociaciones universitarias inscritas en el registro de la Universidad de Alicante y del Hotel Asociaciones.",
+  "cuantia": "Hasta 2.500 euros por curso académico por asociación (con un presupuesto total de la convocatoria de 6.000 euros).",
+  "plazo": "Tres plazos: del 30 de noviembre de 2026 al 31 de enero de 2027, del 1 de febrero al 15 de abril de 2027, y del 16 de abril al 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Estar inscritas en el Registro de Asociaciones de la Universidad de Alicante y en el Registro del Hotel Asociaciones del Consejo de Estudiantes en estado activo.",
+   "Haber realizado al menos dos actividades abiertas y dedicadas exclusivamente al estudiantado en el curso 2025/2026.",
+   "Haber justificado correctamente las actividades subvencionadas en convocatorias anteriores.",
+   "Presentar la solicitud a través de la web del Consejo de Estudiantes por la presidencia o secretaría de la asociación."
+  ],
+  "tags": [
+   "universidad",
+   "estudiantes",
+   "asociaciones",
+   "alicante",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:57:58.338Z"
+ },
  "iaIntentos": 0
 }

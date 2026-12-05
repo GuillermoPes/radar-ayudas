@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:41.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a sufragar los gastos de asistencia en el Centro de Día municipal de Nuestra Señora del Castellar para usuarios locales. Financia la diferencia entre el coste del servicio municipal y un máximo del 25% de la renta per cápita. El presupuesto total de la convocatoria asciende a 22.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, usuarios del Centro de Día municipal de Torres de Berrellén.",
+  "cuantia": "Cuantía variable calculada para que el usuario satisfaga un máximo del 25% de su renta per cápita, con un mínimo a satisfacer de 250 euros.",
+  "plazo": "Desde la publicación en la Base de Datos Nacional Subvenciones.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser usuario del servicio completo del Centro de Día municipal de Torres de Berrellén con ingreso desde la entrada en vigor de la Ordenanza fiscal.",
+   "Estar empadronado de forma continuada en Torres de Berrellén al menos en los últimos tres años, o ser familiar al cuidado y cargo de un vecino residente.",
+   "Solicitar las ayudas de dependencia u otras equivalentes vinculadas al servicio y comprometerse a destinarlas al Ayuntamiento.",
+   "Estar al corriente de pago de las tasas y tributos municipales, así como de las cuotas del servicio del centro de día."
+  ],
+  "tags": [
+   "centro de dia",
+   "ayudas sociales",
+   "torres de berrellen",
+   "personas mayores",
+   "subvencion municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:58:01.859Z"
+ },
  "iaIntentos": 0
 }

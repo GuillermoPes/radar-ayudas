@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:40.047Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas al sector agrícola y ganadero de Formentera para paliar el sobrecoste de la insularidad y reducir los efectos de la sequía. Financian explotaciones de ovino, cabrum y agrícolas mediante subvenciones directas por animal o porcentaje de costes.",
+  "paraQuien": "Titulares de explotaciones agrícolas y ganaderas en la isla de Formentera.",
+  "cuantia": "Presupuesto total de 55.000 €. Ayudas de hasta 4.000 € por titular en ganadería y hasta 6.000 € en agricultura según tipología.",
+  "plazo": "15 días naturales desde el día siguiente a la publicación.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de obligaciones económicas con el Consell Insular de Formentera, AEAT y Seguridad Social.",
+   "Tener el ámbito territorial de la actividad en la isla de Formentera.",
+   "Cumplir los requisitos específicos de las explotaciones ganaderas o agrícolas.",
+   "No incurrir en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "formentera",
+   "subvención",
+   "autónomos",
+   "sequía"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T20:55:34.793Z"
+ },
  "iaIntentos": 0
 }
