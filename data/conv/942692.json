@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:30.648Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia premios en metálico para los participantes en el XII Concurso de Escaparates Navideños en Los Santos de Maimona. Está dirigida a comercios locales y autónomos del municipio con una cuantía total máxima de 450 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollen actividad económica en el sector del comercio en Los Santos de Maimona.",
+  "cuantia": "450,00 euros de presupuesto total máximo para premios.",
+  "plazo": "Hasta el 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Ser PYME o persona física que desarrolle una actividad económica.",
+   "Pertenecer al sector del comercio al por mayor y al por menor.",
+   "Participar en el XII Concurso de Escaparates Navideños 2026.",
+   "Desarrollar la actividad en Los Santos de Maimona."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "premios",
+   "ayuntamiento",
+   "badajoz",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:14:20.413Z"
+ },
  "iaIntentos": 0
 }

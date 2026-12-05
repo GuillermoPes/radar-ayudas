@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:08.567Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia los gastos extraordinarios por el transporte de agua mediante camiones cisterna en municipios de las Illes Balears afectados por sequía (en alerta o prealerta según el caso). Está destinada a ayuntamientos y mancomunidades locales para garantizar el suministro de agua potable. El presupuesto total de la convocatoria asciende a 700.000,00 euros.",
+  "paraQuien": "Ayuntamientos y mancomunidades de las Illes Balears con competencias en abastecimiento de agua.",
+  "cuantia": "700.000,00 euros.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el Butlletí Oficial de les Illes Balears.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber contratado el transporte de agua mediante camiones cisterna entre el 1 de noviembre de 2025 y el 30 de septiembre de 2026.",
+   "Tener las captaciones de abastecimiento municipal en unidades de demanda en estado de alerta o, en municipios de menos de 5.000 habitantes, en prealerta.",
+   "No disponer de conexión operativa a la red en alta de distribución de agua.",
+   "Haber presentado a la Administración hidráulica el Plan de Gestión Sostenible de la Agua."
+  ],
+  "tags": [
+   "sequía",
+   "agua",
+   "transporte",
+   "illes balears",
+   "ayuntamientos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:02:03.234Z"
+ },
  "iaIntentos": 0
 }

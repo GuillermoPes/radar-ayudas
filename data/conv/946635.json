@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:35.147Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta iniciativa del Ayuntamiento de Vilagarcía de Arousa busca dinamizar el comercio local y la hostelería mediante la emisión de paquetes de bonos de consumo. La campaña cuenta con un presupuesto total de 37.500 euros para subvencionar parte de las compras de proximidad.",
+  "paraQuien": "Establecimientos comerciales y de hostelería de Vilagarcía de Arousa.",
+  "cuantia": "37.500 euros en total, emitidos en 3.750 paquetes de bonos por valor de 30 euros cada uno.",
+  "plazo": "Del 1 de diciembre de 2026 hasta el 5 de enero de 2027.",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "Presentar el modelo de instancia genérica a través de la sede electrónica del Ayuntamiento.",
+   "Aportar los datos del negocio y un certificado de titularidad de la cuenta bancaria.",
+   "Tener a disposición de la clientela una copia de las bases para su consulta.",
+   "Situar en lugar visible el cartel identificativo de la campaña en la entrada del establecimiento."
+  ],
+  "tags": [
+   "comercio local",
+   "hosteleria",
+   "vilagarcia",
+   "bonos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:49:00.447Z"
+ },
  "iaIntentos": 1
 }

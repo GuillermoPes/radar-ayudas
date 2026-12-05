@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:45.637Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas económicas del Ayuntamiento de Naut Aran para financiar actividades extraescolares de niños y jóvenes. Está dirigida a menores de 0 a 18 años empadronados y residentes en el municipio. Cubre hasta el 20% del coste de las actividades con un máximo de 200 euros por beneficiario y año.",
+  "paraQuien": "Infantes y jóvenes de 0 a 18 años empadronados y residentes en el municipio de Naut Aran.",
+  "cuantia": "Hasta el 20% del coste de las actividades extraescolares presentadas, con un máximo de 200,00 € por beneficiario y año.",
+  "plazo": "Del 4 de desembre fins el 23 de desembre del 2026.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Estar empadronado y residir en el municipio de Naut Aran.",
+   "Tener entre 0 y 18 años de edad.",
+   "Estar inscrito en actividades extraescolares organizadas por asociaciones, entidades o por el Ayuntamiento.",
+   "Presentar la justificación de gastos mediante facturas o recibos y los datos bancarios del beneficiario."
+  ],
+  "tags": [
+   "ayudas",
+   "extraescolares",
+   "educacion",
+   "naut aran",
+   "infantil",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:07.037Z"
+ },
  "iaIntentos": 0
 }

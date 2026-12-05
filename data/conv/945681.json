@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:21.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda directa del Ayuntamiento de Vic financia actividades sanitarias y de servicios sociales con un presupuesto total de 3.000 euros. Está destinada a personas jurídicas, pymes y personas físicas que desarrollan actividad económica. El plazo de solicitud finaliza el 31 de diciembre de 2026.",
+  "paraQuien": "Personas jurídicas, pymes y autónomos en Vic.",
+  "cuantia": "3000 euros",
+  "plazo": "Del 2026-01-01 al 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Desarrollar actividad económica",
+   "Pertenecer al sector de actividades sanitarias y de servicios sociales",
+   "Estar ubicado en Barcelona"
+  ],
+  "tags": [
+   "vic",
+   "ayuda",
+   "pyme",
+   "autonomos",
+   "servicios sociales"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:52:48.905Z"
+ },
  "iaIntentos": 0
 }

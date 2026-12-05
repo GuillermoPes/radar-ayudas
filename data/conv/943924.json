@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:45.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Loeches convoca el XIII Concurso de Escaparates y Decoración Navideña para premiar la decoración comercial navideña. Va dirigido a pymes y personas físicas que desarrollan actividad económica en la localidad. El presupuesto total de la convocatoria asciende a 1.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica.",
+  "cuantia": "1.000 euros en total para la convocatoria.",
+  "plazo": "Del 03/12/2026 al 14/12/2026",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Desarrollar actividad económica como pyme o persona física",
+   "Participar en el concurso de escaparates y decoración navideña"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "comercio",
+   "navidad",
+   "escaparates",
+   "loeches",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:01:07.451Z"
+ },
  "iaIntentos": 0
 }

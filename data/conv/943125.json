@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:41.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la producción y difusión de proyectos editoriales y audiovisuales relacionados con la Euskal Diaspora durante 2026. Está dirigida a empresas del sector cultural, asociaciones culturales, Euskal Etxeak y personas físicas o jurídicas vinculadas. El importe máximo por proyecto es de 10.000 euros.",
+  "paraQuien": "Empresas del sector cultural, asociaciones, Euskal Etxeak y personas físicas o jurídicas vinculadas a la Euskal Diaspora.",
+  "cuantia": "Máximo 10.000 euros por proyecto, con un presupuesto total de 70.000 euros.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación de la resolución en el Boletín Oficial del País Vasco.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la memoria detallada del proyecto de producción y difusión.",
+   "Cumplir con los requisitos de presencia de euskera y perspectiva de género establecidos en las bases.",
+   "No encontrarse en ninguna de las prohibiciones recogidas en la normativa aplicable de subvenciones."
+  ],
+  "tags": [
+   "cultura",
+   "audiovisual",
+   "editorial",
+   "diaspora",
+   "euskera",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:10:22.616Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:10.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso para seleccionar el cartel anunciador del Carnaval de Archidona 2027. Está dirigida a artistas, diseñadores y fotógrafos, y ofrece un premio único de 600 euros para la obra ganadora.",
+  "paraQuien": "Personas físicas o jurídicas, artistas, diseñadores y fotógrafos interesados individualmente o en equipo.",
+  "cuantia": "600 euros",
+  "plazo": "Hasta el martes 22 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Presentar obras originales e inéditas con dimensiones mínimas de 50 x 70 cm en cartón pluma y formato digital.",
+   "Incluir como texto único la leyenda CARNAVAL 2027 ARCHIDONA.",
+   "Aportar sobre aparte cerrado con los datos personales y lema identificativo.",
+   "Estar al corriente de las obligaciones tributarias con la entidad local y asistir a la presentación del cartel si resulta ganador."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura",
+   "arte",
+   "diseño",
+   "fotografía",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:59:19.651Z"
+ },
  "iaIntentos": 0
 }

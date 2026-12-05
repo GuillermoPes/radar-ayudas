@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:37.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Manises convoca el XIX Concurso de Belenes \"Ciutat de Manises\" para fomentar la tradición belenista con motivo de las fiestas de Navidad. La convocatoria otorga premios económicos de entre 100 y 350 euros y diplomas según la categoría. El presupuesto total destinado a esta finalidad es de 1.900 euros.",
+  "paraQuien": "Personas residentes o colectivos con ámbito de actuación en Manises.",
+  "cuantia": "Premios de hasta 350 euros en metálico y diplomas según la categoría, con un presupuesto total de 1.900 euros.",
+  "plazo": "Hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar residiendo en Manises o ser un colectivo con ámbito de actuación en la ciudad.",
+   "Tener plena capacidad de obrar ante las Administraciones Públicas.",
+   "No estar incurso en prohibiciones para obtener subvenciones públicas.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Manises."
+  ],
+  "tags": [
+   "belenes",
+   "navidad",
+   "cultura",
+   "manises",
+   "concurso",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:03:43.663Z"
+ },
  "iaIntentos": 0
 }

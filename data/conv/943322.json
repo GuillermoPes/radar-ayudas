@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:50.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia parcialmente el coste de los abonos de temporada de las piscinas municipales de municipios limítrofes para la temporada de verano de 2026. Está dirigida a personas físicas empadronadas en el municipio de Tricio que no desarrollan actividad económica. La ayuda cubre el 50 % del importe abonado.",
+  "paraQuien": "Personas físicas empadronadas en Tricio que no desarrollan actividad económica.",
+  "cuantia": "El 50 % del importe efectivamente abonado por la adquisición del abono.",
+  "plazo": "Quince días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar empadronadas en el municipio de Tricio en la fecha de adquisición del abono y de presentación de la solicitud.",
+   "Haber adquirido y abonado un abono de temporada para piscinas municipales de un municipio limítrofe con Tricio.",
+   "No tener deudas pendientes de pago con el Ayuntamiento de Tricio.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "ayuntamiento de tricio",
+   "piscinas",
+   "verano 2026",
+   "subvencion",
+   "la rioja"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:07:53.502Z"
+ },
  "iaIntentos": 0
 }

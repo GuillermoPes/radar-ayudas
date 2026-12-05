@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:31.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Granada convoca los premios \"Tres Minutos Tesis\" para premiar a doctorandos que expongan una síntesis de su investigación en tres minutos. Está dirigido a estudiantes de doctorado de la institución y otorga un presupuesto total de 1.500 euros repartido en tres premios.",
+  "paraQuien": "Doctorandos de la Universidad de Granada, excluyendo a los matriculados por primera vez en el curso académico 2026-2027.",
+  "cuantia": "Primer premio de 700 euros, segundo premio de 400 euros y premio del público de 400 euros.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el BOUGR.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Estar matriculado en los programas de las Escuelas de Doctorado de la Universidad de Granada (excepto matriculados por primera vez en 2026-2027).",
+   "Tener presentado y aprobado el Plan de Investigación.",
+   "No haber disfrutado de esta ayuda en años anteriores.",
+   "No estar incurso en las prohibiciones previstas en el art. 13 de la Ley 38/2003 General de Subvenciones."
+  ],
+  "tags": [
+   "doctorado",
+   "universidad",
+   "granada",
+   "investigacion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:03:28.974Z"
+ },
  "iaIntentos": 0
 }

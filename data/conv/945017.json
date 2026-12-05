@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:26.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la destilación de subproductos de la vinificación correspondientes a la campaña 2026-2027 en Cataluña. Está dirigida a destiladores autorizados para fomentar la industria agroalimentaria y la regulación de mercados. La cuantía máxima total de la convocatoria es de 1.800.000,00 euros.",
+  "paraQuien": "Destiladores autorizados que hayan destilado subproductos de la vinificación en Cataluña.",
+  "cuantia": "1,100 euros por % vol y hl para alcohol de brises, y 0,500 euros por % vol y hl para alcohol de vi y orujos. El presupuesto total máximo es de 1.800.000,00 euros.",
+  "plazo": "Desde el 2 de diciembre de 2026 hasta el 20 de julio de 2027.",
+  "finSolicitud": "2027-07-20",
+  "requisitos": [
+   "Haber obtenido alcohol con un grado mínimo del 92% en volumen destinado a finalidades industriales o energéticas.",
+   "Estar autorizado para la destilación de subproductos por la Dirección General de Empresas Agroalimentarias, Calidad y Gastronomía.",
+   "Estar inscrito en el registro territorial de impuestos especiales y disponer del código de actividad y establecimiento (CAE).",
+   "Cumplir la cuota de reserva para la integración social de personas con discapacidad mediante declaración responsable."
+  ],
+  "tags": [
+   "destilación",
+   "vino",
+   "subproductos",
+   "agricultura",
+   "cataluña",
+   "industria agroalimentaria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:54:31.114Z"
+ },
  "iaIntentos": 0
 }

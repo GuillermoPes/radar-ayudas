@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:42.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona los gastos de desplazamientos a actividades deportivas de ámbito interinsular, estatal e internacional. Está dirigida a personas físicas y jurídicas que no desarrollan actividad económica, con un presupuesto total de 1.397.978 euros repartido en tres periodos.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1.397.978,00 euros distribuidos en tres periodos según las fechas de los desplazamientos.",
+  "plazo": "Plazos específicos por periodos: del 12 al 22 de enero de 2027 (para desplazamientos de septiembre a diciembre de 2026), del 4 al 14 de mayo de 2027 (para desplazamientos de enero a abril de 2027) y del 1 al 10 de septiembre de 2027 (para desplazamientos de mayo a agosto de 2027).",
+  "finSolicitud": "2027-09-10",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Realizar desplazamientos a actividades deportivas de ámbito interinsular, estatal e internacional.",
+   "Presentar la solicitud dentro de los plazos establecidos para cada periodo.",
+   "Cumplir con las bases reguladoras de la convocatoria."
+  ],
+  "tags": [
+   "deportes",
+   "desplazamientos",
+   "canarias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:57:30.001Z"
+ },
  "iaIntentos": 0
 }

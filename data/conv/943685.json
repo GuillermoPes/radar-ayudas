@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:45.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Castilla-La Mancha convoca los V Premios Alumni 2026 para reconocer la excelencia, trayectoria e iniciativas de los integrantes de su programa alumni. Se conceden cinco premios económicos de 500 euros cada uno en diferentes categorías como emprendimiento, investigación, solidaridad, cultura y trayectoria profesional.",
+  "paraQuien": "Personas integrantes del Programa Alumni UCLM con al menos seis meses de antigüedad que hayan obtenido una titulación en la universidad.",
+  "cuantia": "500 euros por categoría (5 categorías en total).",
+  "plazo": "Desde el 20 de noviembre de 2026 hasta el 9 de diciembre de 2026 a las 23:59h.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Ser integrante del Programa Alumni UCLM con un mínimo de seis meses de antigüedad.",
+   "Haber obtenido un título de grado, máster, máster propio o doctorado en la UCLM.",
+   "Tener una edad máxima de 35 años cumplidos a fecha de finalización del plazo de presentación (excepto en la categoría de trayectoria profesional).",
+   "Presentar la solicitud mediante formulario junto con carta de presentación, currículum vitae y memoria descriptiva de méritos."
+  ],
+  "tags": [
+   "premios",
+   "uclm",
+   "alumni",
+   "emprendimiento",
+   "castilla-la mancha",
+   "universidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:04:17.191Z"
+ },
  "iaIntentos": 0
 }

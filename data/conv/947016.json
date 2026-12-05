@@ -55,6 +55,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:25.634Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto de Promoción Exterior de Castilla-La Mancha financia la participación agrupada en acciones de internacionalización para la presentación de producto de vino en Kazajistán. Está dirigida a autónomos, pymes y grandes empresas que desarrollen actividad económica en Castilla-La Mancha. El presupuesto total asignado es de 39.015 euros.",
+  "paraQuien": "Autónomos, pymes y grandes empresas con actividad económica en Castilla-La Mancha.",
+  "cuantia": "39.015 euros (presupuesto total de la convocatoria)",
+  "plazo": "Desde el día siguiente de su publicación en el DOCM hasta el 8 de enero de 2027.",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Desarrollar actividad económica en Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente en el cumplimiento de las obligaciones por reintegro de subvenciones.",
+   "Cumplir con la normativa de prevención de riesgos laborales cuando proceda."
+  ],
+  "tags": [
+   "vino",
+   "internacionalizacion",
+   "castilla la mancha",
+   "kazajistan",
+   "exportacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:47:09.291Z"
+ },
  "iaIntentos": 0
 }

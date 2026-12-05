@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:30.561Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios del Ayuntamiento de Viladecans destinada a fomentar la participación en la Rúa de Carnaval 2027 mediante subvenciones a comparsas y carrozas. Va dirigida tanto a entidades sin ánimo de lucro como a grupos de amigos y amigas participantes. El presupuesto total asciende a 23.000,00 euros distribuidos en diversas modalidades y categorías.",
+  "paraQuien": "Entidades sin ánimo de lucro y grupos de amigos y amigas participantes en la Rúa de Carnaval.",
+  "cuantia": "23.000,00 euros en total, con premios específicos por comparsa de hasta 450 euros y por carroza y comparsa de hasta 800 euros, además de galardones a las mejores comparsas y carrozas entre 250 y 900 euros.",
+  "plazo": "Desde el 2026-12-08 hasta el 2027-01-07",
+  "finSolicitud": "2027-01-07",
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Entidades Ciudadanas de Viladecans o formar parte de un grupo de amigos debidamente identificado con representante empadronado.",
+   "Formar un grupo con un mínimo de 15 personas disfrazadas para entidades o 10 para grupos de amigos.",
+   "Presentar la solicitud de participación telemáticamente en la sede electrónica del Ayuntamiento de Viladecans.",
+   "Cumplir con las condiciones específicas de participación y dimensiones de las carrozas estipuladas en las bases."
+  ],
+  "tags": [
+   "viladecans",
+   "carnaval",
+   "premios",
+   "subvencion",
+   "cultura",
+   "comparsas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:56:40.771Z"
+ },
  "iaIntentos": 0
 }

@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:30.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de la fase autonómica del concurso escolar Consumópolis 2026-2027 en Cantabria para fomentar el consumo responsable. Financia premios en especie consistentes en tabletas o relojes inteligentes para los alumnos y docentes ganadores. El presupuesto máximo es de 4.000 euros.",
+  "paraQuien": "Escolares matriculados en centros educativos de Cantabria en Primaria, ESO o Formación Profesional Básica, organizados en equipos de cinco con un docente coordinador.",
+  "cuantia": "Máximo 4.000 euros en total, concediendo premios en especie (tableta o reloj inteligente) a los equipos ganadores.",
+  "plazo": "Del 5 de octubre de 2026 al 1 de marzo de 2027 para la inscripción de equipos.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Estar matriculado en un centro educativo de Cantabria en los niveles educativos indicados.",
+   "Formar un equipo de cinco participantes coordinados por un docente.",
+   "Estar registrado y completar el recorrido por la ciudad virtual de Consumópolis.",
+   "Presentar el trabajo en equipo en formato electrónico y la solicitud con las autorizaciones preceptivas."
+  ],
+  "tags": [
+   "educación",
+   "consumo",
+   "cantabria",
+   "premios",
+   "escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:07:08.977Z"
+ },
  "iaIntentos": 0
 }

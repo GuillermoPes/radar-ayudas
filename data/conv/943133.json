@@ -61,6 +61,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:38.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Consell Insular de Menorca financian acciones de formación, estudios técnicos o científicos y la edición de materiales divulgativos para los sectores agrario, ramader, pesquero, aqüícola y cinegético. Van dirigidas a asociaciones, autónomos, empresas y entidades relacionadas con estos sectores. El presupuesto global es de 50.000 euros.",
+  "paraQuien": "Asociaciones, autónomos, pymes y entidades que desarrollen su actividad en los sectores agrario, ganadero, pesquero, aqüícola o cinegético de Menorca.",
+  "cuantia": "Hasta 6.000 euros por curso (máximo 8.000 euros por solicitante en la línea 1), hasta 8.000 euros por estudio (línea 2), y hasta 5.000 euros para edición (línea 3), con un límite total de 12.000 euros por solicitante.",
+  "plazo": "10 días hábiles a partir del día siguiente de haberse publicado la convocatoria en el BOIB.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud formalizada de manera electrónica a través de la sede electrónica del Consell Insular de Menorca.",
+   "Cumplir con los requisitos específicos de solvencia técnica o experiencia según la línea de ayuda solicitada.",
+   "Desarrollar la actividad u objeto de la subvención en el ámbito territorial de la isla de Menorca."
+  ],
+  "tags": [
+   "menorca",
+   "agricultura",
+   "ganaderia",
+   "pesca",
+   "subvencion",
+   "formacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:10:10.098Z"
+ },
  "iaIntentos": 0
 }

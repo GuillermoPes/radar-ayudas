@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:41.624Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Berantevilla financia acciones para la promoción de la cultura y el deporte realizadas entre el 1 de enero y el 31 de octubre de 2026. Está dirigida a asociaciones sin ánimo de lucro, clubes deportivos y juntas administrativas locales, con un presupuesto total de 4.000 euros.",
+  "paraQuien": "Asociaciones sin ánimo de lucro, clubes deportivos y Juntas Administrativas con domicilio social en Berantevilla.",
+  "cuantia": "4.000 euros en total (1.000 euros para juntas administrativas y 3.000 euros para asociaciones deportivas), con porcentajes subvencionables según el tipo de gasto entre el 30% y el 90%.",
+  "plazo": "Del 16 de octubre al 10 de diciembre de 2026.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Tener domicilio y sede social en el término municipal de Berantevilla y ámbito de actuación local.",
+   "Estar al corriente de las obligaciones fiscales, tributarias y con la Seguridad Social y el Ayuntamiento.",
+   "Garantizar la igualdad de oportunidades y la participación de hombres y mujeres en su organización y actividades.",
+   "Presentar la solicitud a través de la Sede Electrónica del Ayuntamiento de Berantevilla."
+  ],
+  "tags": [
+   "cultura",
+   "deporte",
+   "berantevilla",
+   "subvencion",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:47:39.585Z"
+ },
  "iaIntentos": 0
 }

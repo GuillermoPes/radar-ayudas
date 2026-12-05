@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:15.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria corresponde al II Concurso de Fachadas Navideñas organizado por el Ayuntamiento de Aldeamayor de San Martín. Está dirigida a personas físicas sin actividad económica para subvencionar la decoración navideña de fachadas en el municipio. El presupuesto total es de 450 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "450 euros",
+  "plazo": "Hasta el 9 de diciembre de 2026",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "No hallarse incurso en las prohibiciones del artículo 13 de la Ley 38/2003 General de Subvenciones",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Aldeamayor de San Martín",
+   "Conocer y aceptar las bases del concurso publicadas en el tablón de edictos"
+  ],
+  "tags": [
+   "navidad",
+   "ayuntamiento",
+   "valladolid",
+   "concurso",
+   "fachadas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:02:29.307Z"
+ },
  "iaIntentos": 0
 }

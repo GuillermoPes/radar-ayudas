@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:35.563Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas financieras destinadas a la reestructuración y reconversión de viñedos en las Islas Baleares, financiando acciones como replantaciones, cambios de variedad y mejoras de gestión. Van dirigidas a viticultores y PYMES del sector agrícola con una inversión total de 100.000 euros para esta convocatoria. Su objetivo es mejorar la competitividad y sostenibilidad de las explotaciones vitícolas.",
+  "paraQuien": "Personas viticultoras y PYMES que desarrollen actividad económica en el sector agrícola en las Illes Balears.",
+  "cuantia": "100.000 euros de presupuesto total, aplicando porcentajes sobre baremos estándar de costes unitarios según el tipo de operación.",
+  "plazo": "Del 1 de enero de 2027 al 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Destinar las viñas a la producción de raïm para vinificación y cumplir la normativa vigente de plantaciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber renunciado ni incumplido solicitudes en las dos convocatorias anteriores del programa.",
+   "Aportar la autorización del propietario en caso de no ser el titular de la superficie de la viña."
+  ],
+  "tags": [
+   "viñedo",
+   "agricultura",
+   "ayudas",
+   "baleares",
+   "subvención",
+   "vino"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:12.031Z"
+ },
  "iaIntentos": 0
 }

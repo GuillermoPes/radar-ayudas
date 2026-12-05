@@ -55,6 +55,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:16.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona la rehabilitacion de viviendas vacias en la Comunidad Valenciana para destinarlas a alquiler social o asequible. Esta dirigida a personas propietarias o usufructuarias, ofreciendo una ayuda maxima de hasta 30.000 o 35.000 euros por vivienda segun el municipio.",
+  "paraQuien": "Propietarios o usufructuarios de viviendas vacias en edificios plurifamiliares, sean personas fisicas o juridicas.",
+  "cuantia": "Hasta 30.000 euros por vivienda, o hasta 35.000 euros si se situa en un municipio de 10.000 habitantes o menos.",
+  "plazo": "Del 16/11/2026 al 16/02/2027",
+  "finSolicitud": "2027-02-16",
+  "requisitos": [
+   "La vivienda debe haber permanecido vacia un minimo de dos anos antes de la publicacion.",
+   "Estar construida antes del ano 2006.",
+   "Destinar la vivienda a alquiler social o asequible durante al menos cinco anos tras la rehabilitacion.",
+   "No alquilar a personas con parentesco hasta segundo grado."
+  ],
+  "tags": [
+   "vivienda",
+   "alquiler social",
+   "rehabilitacion",
+   "comunidad valenciana",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:02:39.686Z"
+ },
  "iaIntentos": 0
 }

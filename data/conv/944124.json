@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:51.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "El programa Onekin 2026 financia servicios de consultoría y asesoramiento para la puesta en marcha de negocios, patentes, seguridad alimentaria e innovación en la cadena de valor de la alimentación y la madera en el País Vasco. Está dirigido a autónomos y pymes del sector y cubre hasta el 50% o 60% de los costes subvencionables.",
+  "paraQuien": "Autónomos y pymes de la cadena de valor de la alimentación y la madera en el País Vasco.",
+  "cuantia": "Hasta un máximo de 14.999 euros por solicitante.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial del País Vasco.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Tener la residencia o domicilio social en el ámbito territorial del País Vasco.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No encontrarse incurso en ninguna de las prohibiciones para obtener la condición de beneficiario según la normativa aplicable.",
+   "Cumplir con las normativas medioambientales e higiénico-sanitarias aplicables."
+  ],
+  "tags": [
+   "alimentación",
+   "innovación",
+   "digitalización",
+   "autónomos",
+   "país vasco",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:57:46.590Z"
+ },
  "iaIntentos": 0
 }

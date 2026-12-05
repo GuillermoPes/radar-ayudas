@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:42.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia itinerarios formativos en el marco del programa CLAVE DH para mejorar la empleabilidad de personas desempleadas. Incluye la concesión de becas de formación por asistencia para los participantes seleccionados. El presupuesto total asignado es de 92.199,75 euros.",
+  "paraQuien": "Personas físicas desempleadas e inscritas como demandantes de empleo en el Servicio Andaluz de Empleo.",
+  "cuantia": "13,45 euros brutos por día de asistencia efectiva al itinerario formativo.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Sevilla.",
+  "finSolicitud": "2027-01-11",
+  "requisitos": [
+   "Estar desempleado e inscrito como demandante de empleo en el Servicio Andaluz de Empleo.",
+   "Cumplir con los requisitos de ingresos económicos individuales establecidos en las bases.",
+   "Poseer los conocimientos de lectoescritura, comprensión y cálculo requeridos para los itinerarios de nivel 1.",
+   "Presentar la solicitud y la documentación obligatoria dentro del plazo establecido."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "becas",
+   "dos hermanas",
+   "desempleados",
+   "fondo social europeo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:22.007Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:22.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Palencia convoca el XXI Concurso Provincial de Belenes para premiar los mejores montajes navideños realizados por entidades y particulares. El presupuesto total de la convocatoria asciende a 2.200 euros distribuidos en diferentes categorías y premios especiales.",
+  "paraQuien": "Establecimientos comerciales, asociaciones, entidades y particulares de la provincia de Palencia en municipios menores de 20.000 habitantes.",
+  "cuantia": "Premios económicos entre 100 y 500 euros según la categoría y modalidad.",
+  "plazo": "Hasta el 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Instalar un belén con dimensiones mínimas de 6 metros cuadrados para entidades y 3 metros cuadrados para particulares.",
+   "Pertenecer a una localidad de la provincia de Palencia con población inferior a 20.000 habitantes.",
+   "Formalizar la inscripción mediante el formulario web oficial aportando al menos cuatro fotografías del belén.",
+   "Presentar un único trabajo por entidad o participante."
+  ],
+  "tags": [
+   "cultura",
+   "navidad",
+   "concurso",
+   "palencia",
+   "belenes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:06:41.657Z"
+ },
  "iaIntentos": 0
 }

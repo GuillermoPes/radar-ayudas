@@ -128,6 +128,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:35.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Cámara de Comercio de Madrid financia la contratación de jóvenes inscritos en el Sistema Nacional de Garantía Juvenil. Está dirigida a pymes y autónomos con centro de trabajo en Madrid que formalicen contratos indefinidos, temporales por circunstancias de la producción o formativos a jornada completa. La ayuda concede una cuantía fija de 5.000 euros por cada contrato subvencionado.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica en la Comunidad de Madrid.",
+  "cuantia": "5.000,00 € por contratación.",
+  "plazo": "Hasta el 18 de diciembre de 2026 o hasta agotar el presupuesto.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Contratar a un menor de 30 años beneficiario del Sistema Nacional de Garantía Juvenil que haya finalizado la orientación vocacional del programa Talento Joven.",
+   "El centro de trabajo de la empresa beneficiaria debe estar ubicado en la demarcación de la Cámara de Comercio de Madrid.",
+   "Mantener el contrato y el nivel de empleo durante un periodo mínimo de seis meses.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "empleo juvenil",
+   "garantía juvenil",
+   "contratación",
+   "autónomos",
+   "madrid",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:57:04.659Z"
+ },
  "iaIntentos": 0
 }

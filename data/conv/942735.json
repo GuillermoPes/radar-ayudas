@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:20.655Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Guardo convoca el VII Concurso Infantil y Juvenil de Creación Navideña para premiar obras originales de temática navideña en categorías de dibujo y cuento. Está dirigido a escolares de 6 a 18 años y ofrece premios económicos de 150 y 75 euros por categoría. El presupuesto total de la convocatoria asciende a 675 euros.",
+  "paraQuien": "Escolares con edades comprendidas entre los 6 y los 18 años.",
+  "cuantia": "Primer premio de 150 euros y trofeo; segundo premio de 75 euros y trofeo por cada categoría.",
+  "plazo": "Desde el 17 de noviembre de 2026 hasta el 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Tener entre 6 y 18 años de edad.",
+   "Presentar trabajos originales, inéditos y relacionados con la Navidad.",
+   "Redactar los textos o lemas en castellano.",
+   "Entregar las obras en sobre cerrado mediante el sistema de plica."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "infantil",
+   "juvenil",
+   "cultura",
+   "ayuntamiento de guardo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:13:40.751Z"
+ },
  "iaIntentos": 0
 }

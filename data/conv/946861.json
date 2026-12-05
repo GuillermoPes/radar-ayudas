@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:52.628Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Los Santos de Maimona convoca el Concurso de Belenes Navideños para fomentar la participación social y la tradición de elaborar belenes. La convocatoria cuenta con un presupuesto total máximo de 1020 euros destinado a premios en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y escolares.",
+  "cuantia": "1020,00 euros como importe máximo total de la convocatoria.",
+  "plazo": "Hasta el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Participar en el concurso de belenes navideños",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "navidad",
+   "belenes",
+   "concurso",
+   "subvencion",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:28.208Z"
+ },
  "iaIntentos": 0
 }

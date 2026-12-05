@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:31.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Córdoba financia los gastos de estancia, alojamiento y manutención en residencias universitarias para estudiantes iraníes en situación de vulnerabilidad por el conflicto en su país. La ayuda cubre hasta un máximo de 889,72 euros por persona mediante la exención del pago correspondiente.",
+  "paraQuien": "Estudiantes de postgrado con nacionalidad iraní matriculados en la Universidad de Córdoba en situación de vulnerabilidad económica.",
+  "cuantia": "Hasta un máximo de 889,72 euros por persona.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOUCO.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Tener nacionalidad iraní.",
+   "Estar matriculadas en estudios de postgrado en la Universidad de Córdoba durante el curso 25/26.",
+   "Encontrarse en situación de necesidad económica que imposibilite hacerse cargo de los costes de estancia durante su formación en la UCO."
+  ],
+  "tags": [
+   "universidad de córdoba",
+   "ayudas de emergencia",
+   "estudiantes iraníes",
+   "alojamiento",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:56:45.359Z"
+ },
  "iaIntentos": 0
 }

@@ -60,6 +60,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:52.648Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Benidorm convoca la campaña de fomento del consumo #BenidormTeDaMás2026 para incentivar las compras en establecimientos locales mediante un sistema de bono-consumo. Cuenta con un presupuesto inicial de 1.507.244 euros dirigido a dinamizar el tejido empresarial del municipio.",
+  "paraQuien": "Establecimientos comerciales y de servicios en Benidorm en establecimiento permanente.",
+  "cuantia": "1.507.244,00 euros de presupuesto total para la convocatoria.",
+  "plazo": "Del 1 al 30 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Tener el domicilio fiscal o local en el municipio de Benidorm.",
+   "Disponer de licencia de apertura o declaración responsable.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar dado de alta en el epígrafe 647.4."
+  ],
+  "tags": [
+   "benidorm",
+   "bono-consumo",
+   "comercio",
+   "hosteleria",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:12:52.306Z"
+ },
  "iaIntentos": 0
 }

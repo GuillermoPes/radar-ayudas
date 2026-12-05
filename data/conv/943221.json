@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:17.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Cabildo Insular de El Hierro financia la compensación del precio de producción a agricultores, ganaderos y pescadores locales de determinadas variedades del sector primario. Cuenta con un presupuesto total de 1.450.600 euros para fomentar la producción insular afectada por el incremento de costes. Las cuantías varían según el tipo de producto por kilo o litro producido entre 2025 y 2026.",
+  "paraQuien": "PYMEs y personas físicas del sector primario que ejerzan su actividad profesional en la isla de El Hierro (pescadores, agricultores y ganaderos).",
+  "cuantia": "Compensación unitaria por kilo o litro según producto (ej. plátano 0,17 €/kg en 2026, leche 0,25 €/L en 2026). Máximo de 25.000 euros por beneficiario y anualidad, salvo en miel que es de 1.000 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación de las bases específicas en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ejercer la actividad profesional objeto de la ayuda en la isla de El Hierro y cumplir con los registros específicos de cada sector (REAC, REGA, RIIA, etc.).",
+   "Acreditar la producción y comercialización o entrega de los kilos o litros correspondientes al periodo subvencionable.",
+   "Mantener la actividad económica durante dos años a partir del inicio de la actividad fijado en la declaración censal.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "sector primario",
+   "agricultura",
+   "ganadería",
+   "pesca",
+   "el hierro",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:09:03.195Z"
+ },
  "iaIntentos": 0
 }

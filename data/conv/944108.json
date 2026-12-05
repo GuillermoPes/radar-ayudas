@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:58.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de San Fernando de Henares financia proyectos y programas educativos desarrollados por AMPAs durante el curso escolar 2026/2027. Cuenta con un presupuesto total de 20.000,00 euros y cubre hasta el 75% del coste del proyecto.",
+  "paraQuien": "Federaciones de asociaciones de madres y padres de alumnos y AMPAs de centros educativos de San Fernando de Henares.",
+  "cuantia": "Hasta el 75% del coste del proyecto, con un presupuesto total de la convocatoria de 20.000,00 euros.",
+  "plazo": "Del 18/01/2027 al 29/01/2027",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Desarrollar la actividad en el territorio municipal de San Fernando de Henares.",
+   "Estar inscritas en el Registro de Entidades Ciudadanas del Ayuntamiento con los datos actualizados.",
+   "Estar al corriente de pago en obligaciones tributarias y de la Seguridad Social.",
+   "Acreditar la aprobación por el Consejo Escolar y su inclusión en la Programación General Anual del centro."
+  ],
+  "tags": [
+   "educación",
+   "ampas",
+   "san fernando de henares",
+   "subvención",
+   "madrid",
+   "proyectos educativos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:58:10.518Z"
+ },
  "iaIntentos": 0
 }

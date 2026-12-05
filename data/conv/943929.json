@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:42.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Loeches convoca el IV Concurso de belenes en familia mediante subvención en concurrencia competitiva. El presupuesto total destinado a los premios es de 525,00 euros. Está dirigido exclusivamente a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "525,00 euros en total para los premios.",
+  "plazo": "Del 2026-12-04 al 2026-12-18.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Participar en el IV Concurso de belenes en familia"
+  ],
+  "tags": [
+   "ayuntamiento de loeches",
+   "concurso",
+   "belenes",
+   "familia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:00:57.274Z"
+ },
  "iaIntentos": 0
 }

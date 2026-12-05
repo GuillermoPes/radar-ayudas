@@ -47,6 +47,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:44.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas de movilidad internacional Erasmus+ e Internacional para estudiantes de máster de la Universidad de Valladolid. Financia parcialmente los gastos de estancia y viaje en universidades extranjeras asociadas durante el curso 2026/2027. El presupuesto total de la convocatoria asciende a 31.000 euros.",
+  "paraQuien": "Estudiantes de la Universidad de Valladolid matriculados en másteres universitarios específicos.",
+  "cuantia": "Ayudas variables según destino y tipo de movilidad (máximo 2.400 euros para estancia Erasmus+ y otras cuantías adicionales por viaje o inclusión).",
+  "plazo": "Desde el 23 de noviembre de 2026 hasta el 10 de diciembre de 2026.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar matriculado en estudios de grado, máster o doctorado en la Universidad de Valladolid.",
+   "Acreditar el conocimiento de la lengua de impartición en la universidad de destino.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones.",
+   "Cumplimentar y presentar la solicitud por vía electrónica en la sede de la UVa."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "becas",
+   "estudios",
+   "internacional",
+   "valladolid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:57:34.884Z"
+ },
  "iaIntentos": 0
 }

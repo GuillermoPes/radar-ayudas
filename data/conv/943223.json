@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:15.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades organizadoras de fiestas populares y festejos tradicionales (bandos) en la Villa de Llanes. Financian actividades festivas vinculadas al concejo con un presupuesto total de 48.000 euros, otorgando un máximo de 16.000 euros por solicitud.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro organizadoras de bandos de fiestas en Llanes con más de 300 socios.",
+  "cuantia": "Máximo de 16.000,00 € por solicitud y hasta el 80% del coste del proyecto.",
+  "plazo": "Desde el día siguiente a la publicación en el BOPA hasta el 31 de enero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Estar legalmente constituida como asociación sin ánimo de lucro y disponer de más de 300 socios.",
+   "Estar al corriente de las obligaciones tributarias, fiscales con el Ayuntamiento de Llanes y con la Seguridad Social.",
+   "No tener pendiente de justificar subvenciones municipales anteriores.",
+   "Presentar la solicitud y la documentación justificativa de forma electrónica."
+  ],
+  "tags": [
+   "llanes",
+   "fiestas",
+   "subvencion",
+   "cultura",
+   "asociaciones",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:08:56.408Z"
+ },
  "iaIntentos": 0
 }

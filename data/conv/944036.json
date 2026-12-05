@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:13.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Xove financian la compensación a titulares de explotaciones ganaderas de vacuno por las pérdidas derivadas de la muerte de reses durante el ejercicio 2027. La cuantía varía en función de la edad del animal hasta un máximo de diez reses por explotación y un presupuesto total de 17.000 euros.",
+  "paraQuien": "Titulares de explotaciones ganaderas de ganado vacuno censados en el Ayuntamiento de Xove con la explotación en el término municipal.",
+  "cuantia": "Variable según la edad del animal, desde 120 euros para menores de 1 mes hasta 500 euros para animales entre 2 y 4 años, con un máximo de diez reses por explotación.",
+  "plazo": "Todo el ejercicio 2027, debiendo presentarse las solicitudes antes de que transcurran 2 meses desde la fecha de la muerte del animal.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar censado en el Ayuntamiento de Xove y tener la explotación en su término municipal.",
+   "Estar al corriente del pago de los tributos del Ayuntamiento de Xove.",
+   "Para el gando comprado, tener una estadía mínima de dos meses en la explotación del solicitante.",
+   "Presentar la solicitud antes de que transcurran 2 meses desde la fecha de la muerte del animal."
+  ],
+  "tags": [
+   "ganaderia",
+   "vacuno",
+   "ayudas",
+   "xove",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:59:25.450Z"
+ },
  "iaIntentos": 0
 }

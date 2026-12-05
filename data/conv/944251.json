@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:18.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Leioa financia desplazamientos en taxi a precio reducido para residentes de ciertos barrios con necesidades de movilidad. Está dirigida a personas mayores, con discapacidad o movilidad reducida temporal, con un presupuesto total de 10.000 euros.",
+  "paraQuien": "Personas físicas empadronadas en los barrios de Santimami, Santsoena y Peruri que cumplan requisitos de edad o movilidad.",
+  "cuantia": "Máximo de 12,5 euros por trayecto subvencionado por el Ayuntamiento, con un límite de 100 desplazamientos por beneficiaria.",
+  "plazo": "Desde el día siguiente a la publicación en el Boletín Oficial de Bizkaia hasta el 30 de noviembre de 2027.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Estar empadronado en los barrios de Santimami, Santsoena o Peruri.",
+   "Ser mayor de 65 años, tener movilidad reducida reconocida, grado de discapacidad igual o superior al 33% o movilidad reducida temporal por causas médicas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No incurrir en las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "transporte",
+   "taxi",
+   "leioa",
+   "movilidad",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:55:52.762Z"
+ },
  "iaIntentos": 0
 }

@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:59.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Lorquí convoca el XVI Concurso de Desfiles de Carnaval y Comparsas «Villa de Lorquí 2027». Está dirigido a personas físicas y jurídicas que no desarrollan actividad económica para fomentar su participación en el desfile. El presupuesto total de la convocatoria es de 1350 euros.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1350 euros",
+  "plazo": "Desde el día siguiente de la publicación de las bases en el Boletín Oficial de la Región de Murcia hasta el 5 de enero de 2027.",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Completar la solicitud de inscripción para el concurso de comparsas.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Aceptar las bases reguladoras del concurso."
+  ],
+  "tags": [
+   "carnaval",
+   "lorquí",
+   "comparsas",
+   "subvención",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:58:15.628Z"
+ },
  "iaIntentos": 0
 }

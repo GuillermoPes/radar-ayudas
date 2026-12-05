@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:58.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Alicante convoca incentivos mediante sorteo dirigidos a estudiantes matriculados en grados y másteres oficiales que participen en las encuestas docentes del primer cuatrimestre del curso 2026/2027. La ayuda financia la entrega de cinco ordenadores portátiles valorados en aproximadamente 525 euros cada uno. No está destinada a autónomos ni a empresas.",
+  "paraQuien": "Estudiantes matriculados en titulaciones oficiales de grado y máster de la Universidad de Alicante.",
+  "cuantia": "5 ordenadores portátiles ASUS Vivobook Go 15 con un valor aproximado de 525 € cada uno.",
+  "plazo": "Del 23 de noviembre de 2026 a las 10:00 h al 6 de enero de 2027 a las 15:00 h.",
+  "finSolicitud": "2027-01-06",
+  "requisitos": [
+   "Estar matriculado/a en asignaturas de primer cuatrimestre en estudios oficiales de Grado o de Máster en la Universidad de Alicante en el curso 2026/2027.",
+   "Cumplimentar las encuestas docentes del primer cuatrimestre a través de la aplicación UACloud.",
+   "Rellenar las encuestas de todo el profesorado al que se haya confirmado como docente en el periodo.",
+   "Expresar el deseo de participar en el sorteo al iniciar la encuesta."
+  ],
+  "tags": [
+   "universidad",
+   "estudiantes",
+   "sorteo",
+   "alicante",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:08:27.045Z"
+ },
  "iaIntentos": 0
 }

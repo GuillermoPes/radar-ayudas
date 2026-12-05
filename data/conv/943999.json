@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:22.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Soto del Barco convoca el VII Concurso de fachadas navideñas para premiar la decoración con luces y adornos en establecimientos y viviendas. El presupuesto total es de 1.100 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el concejo.",
+  "cuantia": "1100 euros",
+  "plazo": "Del 25 de noviembre de 2026 al 11 de diciembre de 2026",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Desarrollar una actividad económica o ser pyme",
+   "Decorar la fachada del establecimiento con motivos navideños"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "navidad",
+   "fachadas",
+   "soto del barco",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:59:56.187Z"
+ },
  "iaIntentos": 0
 }

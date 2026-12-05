@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:34.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas Joan Oró destinadas a promover la contratación de personal investigador predoctoral en formación que desarrolle estudios de doctorado en Cataluña. Financia los costes de contratación, indemnizaciones, estancias y tutorías. La cuantía máxima total de la convocatoria es de 23.127.236,93 euros.",
+  "paraQuien": "Entidades y empresas que contraten personal investigador predoctoral en formación.",
+  "cuantia": "Variable según la anualidad y concepto (módulos anuales entre 25.007,91 y 32.427,98 euros por persona investigadora, más complementos específicos).",
+  "plazo": "Del 26 de noviembre de 2026 hasta las 14:00 horas del 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Cumplir los requisitos establecidos en las bases reguladoras para la entidad solicitante.",
+   "Cumplir los requisitos establecidos en las bases reguladoras para la persona candidata.",
+   "Presentar la solicitud de forma telemática a través de la Seu electrònica de l'AGAUR.",
+   "Desarrollar los estudios de doctorado dentro del sistema universitario y de recerca de Catalunya."
+  ],
+  "tags": [
+   "investigación",
+   "doctorado",
+   "contratación",
+   "cataluña",
+   "predoctoral",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:03:38.083Z"
+ },
  "iaIntentos": 0
 }

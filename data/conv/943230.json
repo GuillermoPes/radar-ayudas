@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:11.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el desarrollo y ejecución de acciones formativas destinadas a implantar el modelo de atención integral centrado en la persona en residencias y centros de personas mayores en la Comunitat Valenciana. Está dirigida a entidades sin ánimo de lucro que cumplan con los requisitos establecidos y cuenta con un presupuesto total de 500.000 euros para el ejercicio 2026.",
+  "paraQuien": "Entidades sin ánimo de lucro con fines institucionales formativos.",
+  "cuantia": "500.000,00 euros con posibilidad de ampliación adicional de 250.000 euros.",
+  "plazo": "15 días hábiles contados a partir del día siguiente al de la publicación del extracto en el DOGV.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Ser entidades sin ánimo de lucro.",
+   "Estar inscritas en el registro administrativo correspondiente.",
+   "Tener recogido entre sus fines institucionales el desarrollo de actividades de formación.",
+   "No incurrir en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "formación",
+   "mayores",
+   "atención sociosanitaria",
+   "comunidad valenciana",
+   "subvención",
+   "tercera edad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:08:41.487Z"
+ },
  "iaIntentos": 0
 }

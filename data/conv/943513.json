@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:15.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Valladolid financia gastos corrientes y de inversión a ayuntamientos y entidades locales menores para actividades vinculadas al eclipse solar del 12 de agosto de 2026. El presupuesto total asciende a 440.000,00 euros distribuidos según población y cantidades fijas por entidad.",
+  "paraQuien": "Ayuntamientos y Entidades Locales Menores de la provincia de Valladolid con menos de 20.000 habitantes.",
+  "cuantia": "Importe máximo calculado mediante una cantidad fija de 1.500 euros por ayuntamiento o 750 euros por entidad local menor, más una parte variable de 0,64 euros por habitante.",
+  "plazo": "Del 25 de noviembre de 2026 al 24 de diciembre de 2026.",
+  "finSolicitud": "2026-12-24",
+  "requisitos": [
+   "Pertenecer a un municipio de la provincia de Valladolid con menos de 20.000 habitantes.",
+   "Realizar actividades relacionadas con el evento del eclipse solar de 2026 bajo el programa El sol de nuestra tierra.",
+   "Presentar la solicitud de forma electrónica a través de la sede de la Diputación de Valladolid.",
+   "No tener deudas con Hacienda, la Seguridad Social ni con la Diputación de Valladolid."
+  ],
+  "tags": [
+   "valladolid",
+   "ayuntamientos",
+   "turismo",
+   "eclipse",
+   "inversion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:06:05.255Z"
+ },
  "iaIntentos": 0
 }

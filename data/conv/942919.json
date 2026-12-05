@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:43.662Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar inversiones en nuevas infraestructuras civiles o digitales, así como su adecuación o mejora para reforzar la movilidad sostenible en vías urbanas de los municipios de Gran Canaria. Va dirigida exclusivamente a ayuntamientos de la isla y cuenta con un presupuesto total de 436.945,01 euros.",
+  "paraQuien": "Ayuntamientos de la isla de Gran Canaria.",
+  "cuantia": "436.945,01 euros.",
+  "plazo": "15 días naturales contados a partir del día siguiente a la publicación de la convocatoria en el B.O.P. de Las Palmas.",
+  "finSolicitud": "2026-12-08",
+  "requisitos": [
+   "Ser un ayuntamiento de la isla de Gran Canaria.",
+   "No hallarse incurso en las causas de prohibición previstas en la Ley General de Subvenciones.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud, memoria detallada y la documentación requerida a través de la Sede Electrónica o Registro Virtual."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "gran canaria",
+   "movilidad sostenible",
+   "infraestructuras",
+   "transporte",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:12:31.809Z"
+ },
  "iaIntentos": 0
 }

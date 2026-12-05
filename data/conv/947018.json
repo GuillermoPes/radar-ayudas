@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:24.638Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica en forma de tarjeta bono-taxi destinada a facilitar el transporte de personas con discapacidad o problemas de movilidad en el Valle de Egüés. Financia los desplazamientos en taxi con un límite máximo de 720 euros anuales por beneficiario. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas con discapacidad o dificultades para usar el transporte colectivo y empadronadas en el Valle de Egüés.",
+  "cuantia": "Máximo de 720 euros anuales por persona beneficiaria.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 30 de noviembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Tener reconocida la condición legal de discapacidad con dificultades de movilidad o baremo específico.",
+   "Estar empadronada en el Valle de Egüés con una antigüedad mínima de 3 meses.",
+   "No superar los límites de ingresos establecidos según el IPREM para la unidad familiar.",
+   "Estar al corriente de pago de obligaciones tributarias municipales."
+  ],
+  "tags": [
+   "bono-taxi",
+   "transporte",
+   "discapacidad",
+   "valle de egüés",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:47:00.424Z"
+ },
  "iaIntentos": 0
 }

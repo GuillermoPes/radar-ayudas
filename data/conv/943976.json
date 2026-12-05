@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:31.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar el mantenimiento del empleo indefinido creado al amparo de la ayuda PEL-Pemes Creación y Ampliación 2026. Está dirigido a pequeñas y medianas empresas, microempresas y autónomos de municipios de la provincia con menos de 20.000 habitantes. La ayuda cubre hasta el 50% de los costes salariales y de seguridad social del puesto subvencionado.",
+  "paraQuien": "Pequeñas, medianas empresas, microempresas y autónomos beneficiarios de la ayuda PEL-Pemes Creación y Ampliación 2026 en la provincia de A Coruña.",
+  "cuantia": "Entre 5.000 € y 10.000 € para contratos indefinidos generales, y entre 5.500 € y 11.000 € si pertenecen a colectivos vulnerables, cubriendo como máximo el 50% del presupuesto de gastos subvencionable.",
+  "plazo": "Desde el día de la publicación de la convocatoria a las 09:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Tener el domicilio fiscal en un municipio de la provincia de A Coruña con población inferior a 20.000 habitantes.",
+   "Ser beneficiario de la subvención PEL-Pemes Creación y Ampliación 2026 y haber mantenido o transformado el contrato a indefinido antes del 1 de enero de 2027.",
+   "Estar dado de alta en la actividad económica y en el RETA (o régimen correspondiente) o mutualidad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "autónomos",
+   "empleo",
+   "a coruña",
+   "contratación",
+   "subvención",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:00:23.608Z"
+ },
  "iaIntentos": 0
 }

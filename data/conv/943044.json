@@ -59,6 +59,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:09.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Planes financia bonos consumo para fomentar el comercio local mediante la entrega de ayudas directas. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 33.286 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica empadronadas en el municipio.",
+  "cuantia": "33.286 euros de presupuesto total",
+  "plazo": "Del 25 de noviembre de 2026 al 20 de diciembre de 2026",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar empadronado en el municipio"
+  ],
+  "tags": [
+   "bono consumo",
+   "comercio",
+   "planes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:11:22.836Z"
+ },
  "iaIntentos": 0
 }

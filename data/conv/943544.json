@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:06.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso de escaparates navideños convocado por el Ayuntamiento de Arteixo para incentivar la decoración comercial durante las fiestas de Navidad. Va dirigido a pequeños comercios, servicios personales y hostelería del municipio. Los premios oscilan entre los 450 y los 1.000 euros según las distintas modalidades.",
+  "paraQuien": "Pequeños comercios, servicios personales y hostelería en Arteixo.",
+  "cuantia": "Premios entre 450 y 1.000 euros.",
+  "plazo": "Del 1 de diciembre de 2026 al 14 de diciembre de 2026",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Desarrollar la actividad en el término municipal de Arteixo.",
+   "Cumplir todos los requisitos legales para el ejercicio de la actividad.",
+   "Tener el escaparate decorado con motivos navideños al menos entre el 5 de diciembre de 2026 y el 6 de enero de 2027.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "arteixo",
+   "escaparates",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:36.554Z"
+ },
  "iaIntentos": 0
 }

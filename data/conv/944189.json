@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:29.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa concedida al Excmo. Ateneo de Sevilla por el Instituto de la Cultura y las Artes de Sevilla (ICAS) para financiar la organización y celebración de los Premios de Novela Ateneo de Sevilla edición 2026. La ayuda asciende a 15.000,00 euros y cubre los gastos de la actividad realizados entre el 1 de enero y el 31 de octubre de 2026.",
+  "paraQuien": "Excmo. Ateneo de Sevilla",
+  "cuantia": "15.000,00 euros",
+  "plazo": "De enero a octubre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los objetivos y ejecutar el proyecto subvencionado en el plazo establecido.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Justificar los gastos conforme a los requisitos y modelos establecidos por el ICAS.",
+   "Dar adecuada publicidad al carácter público de la financiación incluyendo el logotipo del ICAS."
+  ],
+  "tags": [
+   "cultura",
+   "sevilla",
+   "premios literarios",
+   "subvención nominativa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:56:36.329Z"
+ },
  "iaIntentos": 0
 }

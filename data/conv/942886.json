@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:47.648Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones extraordinarias del Cabildo de Gran Canaria para compensar la pérdida de ingresos por el incremento de los costes de los insumos agrícolas debido a la crisis de Oriente Próximo. Está dirigida a titulares de explotaciones agrícolas en la isla y cuenta con un presupuesto de 1.750.000,00 €.",
+  "paraQuien": "Titulares de explotaciones agrícolas (personas físicas o jurídicas) radicadas en Gran Canaria.",
+  "cuantia": "Un mínimo de 1.000,00 € más una cantidad proporcional a las hectáreas registradas en el POSEI 2025 (mínimo 5.000 m2), sin superar los 1.800,00 € por hectárea ni los 50.000,00 € por beneficiario.",
+  "plazo": "10 días hábiles a contar a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "Tener inscrita la explotación agrícola en el Registro de Explotaciones Agrícolas de Canarias (REAC) a 31 de mayo de 2025.",
+   "No superar el importe de 50.000,00 € de ayudas de mínimis en el sector agrícola durante el periodo de tres años.",
+   "Cumplir con los plazos de pago previstos en la Ley 3/2004 de lucha contra la morosidad."
+  ],
+  "tags": [
+   "agricultura",
+   "gran canaria",
+   "subvencion",
+   "crisis",
+   "autonomos",
+   "ayudas agrarias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:12:36.674Z"
+ },
  "iaIntentos": 0
 }

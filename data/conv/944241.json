@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:21.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar actividades de fomento pesquero y festas de exaltación en el año 2027. Va dirigido a cofradías, federaciones provinciales y agrupaciones de mariscadoras y mariscadores. La cuantía total de la convocatoria asciende a 650.000 euros, con ayudas que oscilan entre 1.500 y 30.000 euros para el Eje 1, y entre 1.200 y 15.000 euros para el Eje 2.",
+  "paraQuien": "Cofradías de pescadores, federaciones provinciales de cofradías y agrupaciones de mariscadoras y mariscadores de la provincia de A Coruña.",
+  "cuantia": "Presupuesto total de 650.000 euros. Eje 1: de 1.500,00 € a 30.000,00 €. Eje 2: de 1.200,00 € a 15.000,00 €.",
+  "plazo": "Desde las 08:00 horas del día siguiente al de la publicación en el BOP hasta las 14:00 horas del día 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida antes de la presentación de la solicitud y disponer de estatutos adaptados.",
+   "Pertenecer al ámbito de cofradías de pescadores, federaciones provinciales o agrupaciones de mariscadoras y mariscadores de la provincia de A Coruña.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud de forma telemática a través de la plataforma SUBTEL."
+  ],
+  "tags": [
+   "pesca",
+   "marisqueo",
+   "a coruña",
+   "subvencion",
+   "fomento pesquero"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:56:01.342Z"
+ },
  "iaIntentos": 0
 }

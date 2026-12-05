@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:10.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de subvenciones de la Comunidad Autónoma de La Rioja financia la contratación indefinida y la adaptación de puestos de trabajo para personas con discapacidad en la empresa ordinaria. El presupuesto total asciende a 55.000 euros para el ejercicio 2027.",
+  "paraQuien": "Empresas y personas físicas o jurídicas que contraten indefinidamente o adapten puestos para personas con discapacidad en La Rioja.",
+  "cuantia": "55.000,00 euros",
+  "plazo": "Hasta el 30 de noviembre de 2027",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Formalizar contratos indefinidos iniciales o transformaciones desde el 1 de noviembre de 2026 hasta el 31 de octubre de 2027.",
+   "Las nuevas contrataciones deben representar un incremento neto en la plantilla fija.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de un plan de igualdad en vigor cuando resulte obligatorio."
+  ],
+  "tags": [
+   "discapacidad",
+   "empleo",
+   "contratacion",
+   "la rioja",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:02:08.351Z"
+ },
  "iaIntentos": 0
 }

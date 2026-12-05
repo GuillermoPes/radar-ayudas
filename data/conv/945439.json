@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:59.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de I+D de carácter no económico orientados a la excelencia y mejora competitiva de los centros tecnológicos en Castilla y León. Está dirigida a centros tecnológicos inscritos en el registro correspondiente de la comunidad. La cuantía consiste en una subvención a fondo perdido calculada como un porcentaje de los costes subvencionables con un límite de hasta el 98%.",
+  "paraQuien": "Centros tecnológicos inscritos en el Registro de Centros Tecnológicos de Castilla y León.",
+  "cuantia": "Subvención a fondo perdido con un límite máximo del 98% de los costes subvencionables, sin acumular más de 1.800.000 € por solicitante.",
+  "plazo": "Desde el 3 de diciembre de 2026 hasta el 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Estar inscrito en el Registro de Centros Tecnológicos de Castilla y León.",
+   "El presupuesto elegible debe estar comprendido entre 150.000 € y 1.000.000 € para proyectos individuales, o entre 300.000 € y 1.500.000 € para cooperación.",
+   "No tener en ejecución más de 5 proyectos de I+D al amparo de esta convocatoria.",
+   "Alcanzar una puntuación mínima de 70 puntos en los criterios de valoración."
+  ],
+  "tags": [
+   "i+d",
+   "castilla y leon",
+   "subvencion",
+   "centros tecnologicos",
+   "feder",
+   "innovacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:53:37.503Z"
+ },
  "iaIntentos": 1
 }

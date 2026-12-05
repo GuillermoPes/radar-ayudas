@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:57.634Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Pozuelo de Alarcón convoca un concurso de ideas para el diseño de un edificio cultural en la parcela Casablanca. Está dirigido a estudiantes de arquitectura y reparte un total de 3.000 euros en premios.",
+  "paraQuien": "Estudiantes universitarios de los últimos cursos de Arquitectura en la Comunidad de Madrid.",
+  "cuantia": "3.000 euros en total (primer premio de 1.500 euros, segundo de 1.000 euros y tercero de 500 euros).",
+  "plazo": "Hasta el 15 de febrero de 2027.",
+  "finSolicitud": "2027-02-20",
+  "requisitos": [
+   "Estar matriculado en el curso académico 2026-2027 en cuarto, quinto o equivalente de Grado en Arquitectura o titulaciones habilitantes en universidades de la Comunidad de Madrid.",
+   "Presentar una propuesta conceptual inédita y original adaptada al programa de necesidades.",
+   "Entregar la documentación digital y la solicitud de participación a través del registro electrónico."
+  ],
+  "tags": [
+   "arquitectura",
+   "concurso",
+   "cultura",
+   "pozuelo",
+   "estudiantes",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:52:45.117Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:20.501Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Cabildo de El Hierro financia los costes de las cuotas de la Seguridad Social para profesionales autónomos y empresas del sector turístico en la isla. El presupuesto total asciende a 200.000 euros para apoyar el mantenimiento de la actividad económica y del empleo. La ayuda cubre hasta doce mensualidades de cotización.",
+  "paraQuien": "Autónomos y empresas del sector turístico de El Hierro.",
+  "cuantia": "100% de la cuota de la Seguridad Social, hasta un máximo de doce mensualidades (para autónomos o un trabajador por cuenta ajena).",
+  "plazo": "15 días hábiles a partir del día siguiente a la publicación de las bases en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el Registro General Turístico de Canarias en la isla de El Hierro.",
+   "Figurar de alta en la Tesorería de la Seguridad Social antes del 1 de enero de 2023.",
+   "Tener domicilio social y fiscal en la isla de El Hierro.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "turismo",
+   "seguridad social",
+   "autónomos",
+   "el hierro",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:11:47.654Z"
+ },
  "iaIntentos": 0
 }

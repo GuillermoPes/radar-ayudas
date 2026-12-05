@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:14.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Paracuellos de Jarama financia actividades y gastos de funcionamiento de asociaciones del ámbito educativo para el año 2026. Está dirigida a asociaciones de padres y madres de alumnos de centros educativos sostenidos con fondos públicos del municipio. El presupuesto total destinado asciende a 20.000 euros.",
+  "paraQuien": "Asociaciones de padres y madres de alumnos de centros educativos de Paracuellos de Jarama",
+  "cuantia": "20.000 euros en total, repartidos en función de la puntuación de los proyectos presentados",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación del extracto en el BOCM",
+  "finSolicitud": "2027-01-03",
+  "requisitos": [
+   "Tener sede en el término municipal de Paracuellos de Jarama.",
+   "Estar debidamente inscritas en el registro de asociaciones del Ayuntamiento.",
+   "Tener objetivos y finalidades acordes al objeto de la convocatoria.",
+   "Haber justificado correctamente subvenciones anteriores concedidas por el Ayuntamiento."
+  ],
+  "tags": [
+   "educación",
+   "ayudas",
+   "madrid",
+   "asociaciones",
+   "extraescolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:11:33.344Z"
+ },
  "iaIntentos": 0
 }

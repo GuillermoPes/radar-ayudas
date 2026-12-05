@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:53.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia los gastos corrientes de federaciones y asociaciones empresariales de transporte público de mercancías por carretera en Castilla-La Mancha. Está dirigida a entidades legalmente constituidas para cubrir costes como alquileres, suministros o seguros sociales. La ayuda cubre el 40% de los gastos subvencionables con un límite máximo de 12.500 euros por entidad.",
+  "paraQuien": "Federaciones y asociaciones empresariales de transporte público de mercancías por carretera en Castilla-La Mancha.",
+  "cuantia": "40% de los gastos corrientes subvencionables, con un máximo de 12.500 euros por entidad.",
+  "plazo": "3 meses desde el día siguiente al de la publicación en el DOCM.",
+  "finSolicitud": "2027-02-25",
+  "requisitos": [
+   "Estar legalmente constituidas y tener domicilio fiscal en Castilla-La Mancha en la fecha de publicación.",
+   "Estar inscritas en el registro de Organizaciones Sindicales y Empresariales y en el Censo de la AEAT.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de plan de prevención de riesgos laborales si procede."
+  ],
+  "tags": [
+   "transporte",
+   "asociaciones",
+   "mercancías",
+   "castilla la mancha",
+   "gastos corrientes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:01:31.840Z"
+ },
  "iaIntentos": 0
 }

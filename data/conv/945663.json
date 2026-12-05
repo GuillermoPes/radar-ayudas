@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:24.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Soria financia la bonificación de intereses de préstamos para jóvenes agricultores, destinada a paliar el intervalo hasta el cobro de subvenciones regionales. Va dirigida a PYMES y personas físicas que realizan su primera instalación agraria en Soria con un préstamo formalizado. El presupuesto total es de 25.000 euros.",
+  "paraQuien": "Jóvenes agricultores que realizan su primera instalación o modernización de explotación en Soria con préstamo suscrito.",
+  "cuantia": "Hasta 1,5 puntos porcentuales anuales del tipo de interés nominal durante un máximo de cuatro años, con un límite de 100.000 euros por expediente.",
+  "plazo": "Desde el 28 de noviembre de 2026 hasta el 30 de diciembre de 2026.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Estar realizando la primera instalación con acceso a la titularidad de una explotación agraria o tener aprobada la bonificación en ejercicios anteriores.",
+   "Tener suscrito un préstamo acogido a los convenios de colaboración entre la Diputación Provincial de Soria y las entidades financieras.",
+   "Contar con resolución favorable de concesión de ayuda de la Junta de Castilla y León para la primera instalación o modernización.",
+   "Cumplir los requisitos establecidos en el artículo 13 de la Ley 38/2003, General de Subvenciones."
+  ],
+  "tags": [
+   "agricultura",
+   "jóvenes agricultores",
+   "soria",
+   "préstamos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:52:53.051Z"
+ },
  "iaIntentos": 1
 }

@@ -133,6 +133,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:17.651Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sant Jaume d'Enveja convoca subvenciones para pequeños comercios y empresas de servicios destinadas a reformas y nueva creación. La ayuda cuenta con un presupuesto total de 6.000,00 euros y va dirigida a autónomos y pymes que desarrollen su actividad en el municipio.",
+  "paraQuien": "Pequeños comercios, empresas de servicios, pymes y personas físicas que desarrollan actividad económica en Sant Jaume d'Enveja.",
+  "cuantia": "6.000,00 euros de presupuesto total para la convocatoria.",
+  "plazo": "Del 17 de noviembre al 11 de diciembre de 2026, ambos inclusive.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Cumplir con las bases reguladoras de las subvenciones municipales para pequeños comercios y empresas de servicios, reformas y nueva creación en Sant Jaume d'Enveja.",
+   "Desarrollar actividad económica como pyme o persona física en el municipio.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "comercio",
+   "reformas",
+   "creacion",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:13:36.973Z"
+ },
  "iaIntentos": 0
 }

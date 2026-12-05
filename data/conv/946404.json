@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:23.560Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian la creación o adquisición de microempresas en traspaso o relleu con una actividad económica no agraria en zonas rurales de Cataluña en el marco LEADER. Van destinadas a pymes y personas físicas que desarrollan actividad económica, ofreciendo un pago a tanto alzado de hasta 35.000 euros.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica en el ámbito territorial LEADER.",
+  "cuantia": "Hasta 35.000 euros en un pago a tanto alzado, calculado a razón de 100 euros por cada punto obtenido en la valoración.",
+  "plazo": "Desde el día siguiente a la publicación de la resolución en el Diari Oficial de la Generalitat de Catalunya hasta el 1 de marzo de 2027.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Crear una microempresa o adquirir una empresa en traspaso o relleu con actividad económica no agraria.",
+   "Desarrollar la actividad en zonas rurales dentro del ámbito territorial LEADER de Cataluña.",
+   "Presentar la solicitud de forma telemática mediante la aplicación SIDER.",
+   "Cumplir con los requisitos establecidos en las bases reguladoras de la convocatoria."
+  ],
+  "tags": [
+   "ticket rural",
+   "desarrollo rural",
+   "cataluña",
+   "autónomos",
+   "emprendimiento",
+   "leader"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:50:18.010Z"
+ },
  "iaIntentos": 0
 }

@@ -61,6 +61,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:08.150Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios económicos para los participantes en el concurso de pesebres de Tordera, dirigido a particulares, entidades y empresas. Los importes de los premios oscilan entre los 50 y los 150 euros según la categoría.",
+  "paraQuien": "Personas físicas, jurídicas, pymes y entidades que instalen un pesebre en el término municipal de Tordera.",
+  "cuantia": "Premios económicos de 50€, 75€, 100€ y 150€ según la modalidad.",
+  "plazo": "Desde el día siguiente de la publicación en la BDNS hasta el 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "El pesebre debe estar ubicado en el término municipal de Tordera.",
+   "Debe figurar obligatoriamente el nacimiento.",
+   "No se pueden utilizar plantas protegidas como musgo o acebo recolectadas directamente del bosque.",
+   "Todos los trabajos deben ser totalmente inéditos."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "tordera",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:41.234Z"
+ },
  "iaIntentos": 2
 }

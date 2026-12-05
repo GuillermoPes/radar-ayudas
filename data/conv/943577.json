@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:00.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios económicos para los mejores disfraces del Concurso de Nochevieja de Gerena 2026. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 800 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Hasta 250 euros para el primer premio de la categoría absoluta y 110 euros para la infantil.",
+  "plazo": "Desde el día siguiente a la publicación de las bases en el BOP de Sevilla hasta el 30 de diciembre de 2026 a las 13:00 horas.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Inscripción previa obligatoria dentro del plazo establecido.",
+   "Presentar el modelo de solicitud de inscripción (Anexo I) y DNI.",
+   "Los disfraces deben ser de temática libre y no estar comprados o prefabricados en su totalidad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "gerena",
+   "disfraces",
+   "nochevieja",
+   "premios",
+   "juventud",
+   "sevilla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:19.875Z"
+ },
  "iaIntentos": 0
 }

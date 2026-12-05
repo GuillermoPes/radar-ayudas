@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:52.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia dos prácticas becadas en el departamento de Tecnología Informática y Computación de la Universidad de Alicante, centradas en inteligencia artificial y telecomunicaciones. Van dirigidas a estudiantes de máster oficial de dicha universidad para complementar su formación académica y profesional. La cuantía de la ayuda es de 700 euros brutos mensuales.",
+  "paraQuien": "Estudiantes matriculados en másteres oficiales de Inteligencia Artificial o Ingeniería de Telecomunicaciones en la Universidad de Alicante.",
+  "cuantia": "700 euros brutos mensuales",
+  "plazo": "Del 3 de diciembre de 2026 al 17 de diciembre de 2026",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Alicante durante el curso 2026-27 en el máster oficial de Inteligencia Artificial o de Ingeniería de Telecomunicaciones.",
+   "Acreditar nivel C1 de inglés para el perfil de Inteligencia Artificial o nivel B1 para el de Ingeniería de Telecomunicaciones.",
+   "No mantener relación contractual de tipo laboral o de prestación de servicios con la Universidad de Alicante.",
+   "Cumplir los requisitos para realizar prácticas a través del centro según la normativa aplicable."
+  ],
+  "tags": [
+   "becas",
+   "universidad",
+   "inteligencia artificial",
+   "telecomunicaciones",
+   "alicante",
+   "practicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:04:45.638Z"
+ },
  "iaIntentos": 0
 }

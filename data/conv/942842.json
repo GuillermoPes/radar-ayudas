@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:01.652Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para la selección de cortometrajes en el 12º Festival de Cine de Paterna Antonio Ferrandis 2027. Va dirigida a personas físicas y jurídicas realizadoras o directoras de obras audiovisuales. El presupuesto máximo total es de 3.000 euros distribuidos en diferentes categorías.",
+  "paraQuien": "Personas físicas y jurídicas realizadoras o directoras de cortometrajes.",
+  "cuantia": "3.000 euros en total (premios de 1.500 euros por categoría y accésits de 750 euros si procede).",
+  "plazo": "Desde el día siguiente de la publicación en el BOP hasta el 15 de diciembre a las 14:00 horas.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Cortometrajes producidos a partir del 1 de agosto de 2025 con una duración máxima de 25 minutos.",
+   "Presentar una sola obra por participante.",
+   "Ostentar todos los derechos relativos a la obra presentada a concurso.",
+   "Presentar la obra a través de la Plataforma MOVIBETA o en memoria USB física."
+  ],
+  "tags": [
+   "cine",
+   "cortometrajes",
+   "cultura",
+   "premios",
+   "paterna",
+   "festival"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:13:15.125Z"
+ },
  "iaIntentos": 0
 }

@@ -69,6 +69,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:20.560Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas a clubes deportivos de Alcalá de Henares para impulsar la participación de sus equipos en competiciones oficiales de ámbito nacional y carácter no profesional. El presupuesto total asciende a 96.824,16 euros. Está dirigida a entidades deportivas inscritas que cumplan los requisitos establecidos.",
+  "paraQuien": "Clubes deportivos, agrupaciones deportivas y secciones de acción deportiva de Alcalá de Henares.",
+  "cuantia": "96.824,16 euros en total",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación del extracto en el BOCM",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar inscrito en el registro de entidades deportivas de la Comunidad de Madrid antes de la convocatoria.",
+   "Tener domicilio social en Alcalá de Henares o actividad principal allí durante los últimos 5 años.",
+   "Haber tenido equipos participantes en la temporada 2025-2026 en liga oficial federada de ámbito nacional o internacional no profesional.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "alcalá de henares",
+   "subvención",
+   "competición",
+   "clubes deportivos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:02:53.398Z"
+ },
  "iaIntentos": 0
 }

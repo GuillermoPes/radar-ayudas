@@ -55,6 +55,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:23.658Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades jurídicas y autónomos para financiar acciones de creación de públicos para la cultura en la provincia de Girona. La dotación presupuestaria total asciende a 500.000,00 euros y cubre proyectos realizados entre el 1 de octubre de 2026 y el 30 de septiembre de 2027.",
+  "paraQuien": "Entidades jurídicas públicas o privadas con ánimo de lucro y autónomos.",
+  "cuantia": "Entre 1.000,00 € y 18.000,00 € para las líneas 1, 2 y 4; y entre 1.000,00 € y 35.000,00 € para la línea 3.",
+  "plazo": "Del 13 de febrero al 12 de marzo de 2027 a las 14:30 h.",
+  "finSolicitud": "2027-03-12",
+  "requisitos": [
+   "Presentar la solicitud mediante el modelo normalizado de la Diputación de Girona",
+   "Firmar digitalmente la solicitud por la persona interesada o su representante legal",
+   "Aportar la documentación prevista en el artículo 7 de las bases reguladoras",
+   "Realizar las actuaciones subvencionables entre el 1 de octubre de 2026 y el 30 de septiembre de 2027"
+  ],
+  "tags": [
+   "cultura",
+   "autónomos",
+   "girona",
+   "subvención",
+   "creación de públicos",
+   "artes escénicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:13:57.802Z"
+ },
  "iaIntentos": 0
 }

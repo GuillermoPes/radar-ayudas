@@ -58,6 +58,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:28.662Z",
- "ia": null,
+ "ia": {
+  "resumen": "La campaña \"Bono Sestao 2026\" financia descuentos aplicados directamente en el momento de la compra para incentivar el consumo en establecimientos comerciales y de servicios locales de Sestao. El presupuesto total destinado es de 56.800 euros, abonando a los comercios adheridos el importe del descuento aplicado a los consumidores.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en establecimientos de Sestao.",
+  "cuantia": "56.800,00 euros de presupuesto máximo destinado a la campaña.",
+  "plazo": "Del 18-11-2026 al 10-12-2026",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Disponer de establecimiento abierto al público en Sestao y estar dado de alta en el IAE correspondiente.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener pendiente de justificación ninguna subvención municipal anterior cuyo plazo haya vencido.",
+   "Disponer de los medios necesarios para aplicar los bonos y registrar las operaciones."
+  ],
+  "tags": [
+   "bono consumo",
+   "sestao",
+   "comercio local",
+   "subvencion",
+   "bizkaia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:11:53.393Z"
+ },
  "iaIntentos": 0
 }

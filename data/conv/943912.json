@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:47.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Loeches para el VI Concurso de Balcones y Fachadas Navideñas. Su objetivo es premiar la decoración navideña de balcones y fachadas particulares con un presupuesto total de 1.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1.000 euros en total",
+  "plazo": "Del 2026-12-03 al 2026-12-14",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica",
+   "Participar en el VI Concurso de Balcones y Fachadas Navideñas de Loeches"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "loeches",
+   "navidad",
+   "concurso",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:01:16.558Z"
+ },
  "iaIntentos": 0
 }

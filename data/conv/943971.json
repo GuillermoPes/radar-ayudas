@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:34.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sisante convoca la VII edición del concurso de fachadas, belenes y árboles de Navidad (año 2026). Su objetivo es dinamizar el comercio local y fomentar las tradiciones navideñas mediante premios económicos para las mejores decoraciones.",
+  "paraQuien": "Personas físicas residentes o con vinculación con inmuebles en Sisante.",
+  "cuantia": "700 euros en total, con premios de hasta 50 euros por modalidad, más accésits y premios especiales.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP de Cuenca hasta el 17 de diciembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Las obras deben estar localizadas en inmuebles del municipio de Sisante.",
+   "La persona participante debe ser residente o tener vinculación directa con el inmueble.",
+   "Las obras deben ser originales, inéditas y no premiadas anteriormente.",
+   "Mantener la decoración instalada desde el 18 de diciembre de 2026 hasta el 8 de enero de 2027."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "sisante",
+   "fachadas",
+   "belenes",
+   "comercio local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:00:46.869Z"
+ },
  "iaIntentos": 0
 }

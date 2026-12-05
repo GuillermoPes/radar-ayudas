@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:20.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Instituto de Promoción Exterior de Castilla-La Mancha convoca subvenciones para financiar la participación agrupada de empresas en la Feria Millesime Bio. La ayuda está destinada a autónomos y pymes que desarrollen su actividad económica en la región, con un presupuesto total de 9.849 euros.",
+  "paraQuien": "Autónomos, pymes y grandes empresas con actividad económica en Castilla-La Mancha.",
+  "cuantia": "9.849 euros en total",
+  "plazo": "Del 2026-11-28 al 2026-12-22",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en ninguna de las prohibiciones de la Ley General de Subvenciones.",
+   "Cumplir con la normativa de prevención de riesgos laborales."
+  ],
+  "tags": [
+   "feria",
+   "internacionalizacion",
+   "castilla la mancha",
+   "subvencion",
+   "agroalimentario"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:55:56.207Z"
+ },
  "iaIntentos": 0
 }

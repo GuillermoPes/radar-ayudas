@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:02.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia la decoración navideña en balcones, ventanas y fachadas de viviendas en Tres Cantos para fomentar la participación ciudadana y la ambientación festiva. Se dirige a vecinos y comunidades de propietarios del municipio con un presupuesto total de 1.600 euros repartido en varios premios.",
+  "paraQuien": "Vecinos y comunidades de propietarios de Tres Cantos.",
+  "cuantia": "1.600 euros en total (premios de 500 y 600 euros según categoría).",
+  "plazo": "Del 24 de noviembre de 2026 al 13 de diciembre de 2026.",
+  "finSolicitud": "2026-12-13",
+  "requisitos": [
+   "No tener deudas en periodo ejecutivo de pago con el Ayuntamiento de Tres Cantos.",
+   "No incurrir en las prohibiciones para obtener la condición de beneficiario de subvenciones.",
+   "Estar al corriente de pago de obligaciones por reintegro de subvenciones concedidas anteriormente.",
+   "La decoración debe ser visible desde el exterior y no incluir elementos prohibidos como fuego o publicidad."
+  ],
+  "tags": [
+   "ayudas",
+   "navidad",
+   "tres cantos",
+   "premios",
+   "decoracion",
+   "vecinos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:24.795Z"
+ },
  "iaIntentos": 0
 }

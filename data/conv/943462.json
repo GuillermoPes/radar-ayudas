@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:19.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios a los dos mejores Trabajos de Fin de Máster (TFM) centrados en el desarrollo del mundo rural y con perspectiva de género. Está dirigida a estudiantes que hayan defendido su TFM en una universidad española durante el curso 2025-2026. Cuenta con una cuantía de 2.000 euros por categoría.",
+  "paraQuien": "Estudiantes que hayan cursado un Máster Oficial o de Formación Permanente y defendido su TFM en una universidad española durante el curso 2025-2026.",
+  "cuantia": "2.000 euros por cada una de las dos categorías convocadas (presupuesto total máximo de 4.000 euros).",
+  "plazo": "Desde el 19 de noviembre de 2026 hasta las 14:00 h del 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Haber cursado un Máster Universitario (Oficial) o Máster de Formación Permanente y haber defendido el TFM en una universidad española durante el curso académico 2025-2026.",
+   "Haber obtenido una calificación mínima de 9.0 sobre 10 en el TFM.",
+   "Presentar un trabajo original e inédito que aborde el desarrollo del mundo rural y aporte una perspectiva de género.",
+   "Estar al corriente de las obligaciones legales, tributarias y con la Seguridad Social, sin incurrir en prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "premios",
+   "universidad",
+   "mundo rural",
+   "genero",
+   "master",
+   "investigacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:06:23.072Z"
+ },
  "iaIntentos": 0
 }

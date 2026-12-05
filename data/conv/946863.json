@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:51.625Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios del Concurso Escolar y Local de Cuentos Navideños 2026 para promover la participación cultural. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 570 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "570 euros",
+  "plazo": "Desde el día siguiente a la publicación hasta el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Redacción de cuentos y textos de temática navideña",
+   "Presentar solicitud previa"
+  ],
+  "tags": [
+   "cultura",
+   "premios",
+   "navidad",
+   "ayuntamiento",
+   "badajoz"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:22.930Z"
+ },
  "iaIntentos": 0
 }

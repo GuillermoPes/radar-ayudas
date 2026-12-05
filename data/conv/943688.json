@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:44.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones institucionales dirigida a federaciones deportivas melillenses para financiar proyectos de administración, campeonatos autonómicos, tecnificación, promoción y formación para el ejercicio 2027. El presupuesto total asciende a 1.000.000,00 euros financiados al 100% por la Ciudad Autónoma de Melilla.",
+  "paraQuien": "Federaciones deportivas melillenses inscritas en el Registro General de Asociaciones Deportivas de la Ciudad Autónoma de Melilla.",
+  "cuantia": "1.000.000,00 euros en total, distribuidos en porcentajes según el tipo de proyecto (administración, campeonato autonómico, tecnificación, promoción y formación).",
+  "plazo": "Quince días naturales a contar desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Ciudad de Melilla.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar inscrito en el Registro General de Asociaciones Deportivas de la Ciudad Autónoma de Melilla.",
+   "Haber llevado a cabo actividad alguna en los dos años anteriores al ejercicio presupuestario a financiar.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en ninguna de las prohibiciones para obtener la condición de beneficiario de subvenciones."
+  ],
+  "tags": [
+   "deportes",
+   "melilla",
+   "federaciones",
+   "subvencion",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:04:12.140Z"
+ },
  "iaIntentos": 0
 }

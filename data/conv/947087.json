@@ -36,8 +36,46 @@
  "urlBases": "https://www.donostia.eus/es/tramites/servicio-de-intervencion-socioeducativa-y-psicosocial-para-personas-en-riesgo-de-exclusion",
  "urlSede": "https://www.donostia.eus/es/tramites/servicio-de-intervencion-socioeducativa-y-psicosocial-para-personas-en-riesgo-de-exclusion",
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947087",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1571052",
+   "nombre": "DIL_OINARRIAK BEKAK 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571052"
+  },
+  {
+   "id": "1571054",
+   "nombre": "D-26033_DIL_INT_Bekak_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571054"
+  },
+  {
+   "id": "1571053",
+   "nombre": "DIL_OINARRIAK BEKAK 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571053"
+  }
+ ],
  "ingestadoEn": "2026-12-04T20:55:15.998Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Donostia/San Sebastián ofrece becas mensuales de formación para personas en situación o riesgo de exclusión social que participan en el Servicio de Intervención Socioeducativa y Psicosocial durante el año 2027. La cuantía se calcula según las horas de asistencia real a razón de 2 euros por hora, con un presupuesto total de 55.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en situación o riesgo de exclusión social.",
+  "cuantia": "2 euros por cada hora de asistencia real. Máximo de 1.704 euros para grupos Bidean, Aurrera y Elkarrekin, y máximo de 1.278 euros para el grupo Emari.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOG hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar participando en el Servicio de Intervención Socioeducativa y Psicosocial.",
+   "Asistir a las actividades formativas organizadas desde el programa.",
+   "Presentar la solicitud anual correspondiente."
+  ],
+  "tags": [
+   "becas",
+   "formación",
+   "exclusión social",
+   "donostia",
+   "ayudas sociales",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:46:01.435Z"
+ },
  "iaIntentos": 0
 }

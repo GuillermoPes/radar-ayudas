@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:34.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia estancias de movilidad internacional para la realización de prácticas curriculares en el extranjero dentro del programa Erasmus+ KA131. Está dirigida a estudiantes de grado y máster de la Universidad de Castilla-La Mancha durante el curso 2027/28. El presupuesto total asciende a 130.875 euros y las ayudas individuales varían entre 450 y 550 euros mensuales según el país de destino.",
+  "paraQuien": "Estudiantes de grado y máster de la Universidad de Castilla-La Mancha.",
+  "cuantia": "130.875 euros de presupuesto máximo total, con ayudas mensuales de 450 a 550 euros según el país de acogida, más complementos por viaje e inclusión si procede.",
+  "plazo": "Desde el 11 de noviembre de 2026 hasta las 14:00 horas del 11 de enero de 2027.",
+  "finSolicitud": "2027-01-11",
+  "requisitos": [
+   "Estar matriculado en titulaciones oficiales de grado y máster en la UCLM durante el curso de solicitud y formalizar la matrícula en el curso de la estancia.",
+   "Tener nacionalidad de la UE, de un país participante en Erasmus+ o permiso válido de residencia en España.",
+   "Tener superados un mínimo de 30 créditos en grado antes de la publicación o estar matriculado en máster.",
+   "Acreditar el nivel de idioma requerido por la universidad de destino en los casos que proceda."
+  ],
+  "tags": [
+   "erasmus",
+   "uclm",
+   "becas",
+   "movilidad",
+   "practicas",
+   "universidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:53:09.259Z"
+ },
  "iaIntentos": 1
 }

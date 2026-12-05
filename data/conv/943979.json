@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:30.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica directa para financiar obras en la iglesia de Sant Aniol de Finestres, gestionada por la Diputación Provincial de Girona. Está dirigida a personas físicas y jurídicas, incluyendo pymes, y cuenta con un presupuesto total de 6.800 euros.",
+  "paraQuien": "Personas físicas, jurídicas y pymes que desarrollen actividad económica o no.",
+  "cuantia": "6.800 euros",
+  "plazo": "Del 1 de enero de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Presentar la solicitud conforme a los modelos normalizados.",
+   "Acreditar el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse en ninguna de las incompatibilidades establecidas en la legislación general de subvenciones."
+  ],
+  "tags": [
+   "subvención",
+   "girona",
+   "obras",
+   "construcción",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:00:14.767Z"
+ },
  "iaIntentos": 0
 }

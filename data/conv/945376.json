@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:09.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a colaborar con salas privadas de Cataluña para apoyar la programación de espectáculos de artes escénicas. La dotación máxima total es de 2.300.000,00 euros distribuidos en varias modalidades de programación. Está destinado a empresas y autónomos del sector cultural.",
+  "paraQuien": "Salas privadas de Cataluña, grandes empresas, pymes y personas físicas que desarrollan actividad económica en el sector cultural.",
+  "cuantia": "2.300.000,00 euros de dotación máxima total.",
+  "plazo": "Del 18 de diciembre de 2026 al 18 de enero de 2027.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Tramitar la solicitud por medios telemáticos a través del portal Gencat.cat.",
+   "Cumplir con las bases reguladoras generales y específicas del ICEC.",
+   "Desarrollar la actividad en el ámbito territorial de Cataluña.",
+   "Formar parte de los sectores de creación artística y artes escénicas."
+  ],
+  "tags": [
+   "artes escénicas",
+   "cultura",
+   "cataluña",
+   "subvención",
+   "pymes",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:53:41.134Z"
+ },
  "iaIntentos": 1
 }

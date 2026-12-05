@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:58.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Llanes convoca subvenciones destinadas a asociaciones y entidades sin ánimo de lucro para financiar la organización de fiestas populares y festejos tradicionales durante el año 2026. El presupuesto total de la convocatoria asciende a 35.000 euros, con un límite máximo de 6.000 euros por beneficiario.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro del concejo de Llanes organizadoras de fiestas populares (excluyendo bandos).",
+  "cuantia": "Importe máximo de 6.000 euros por subvención, dentro de un presupuesto total de 35.000 euros.",
+  "plazo": "Del 30 de noviembre de 2026 al 1 de febrero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Estar constituido como asociación o entidad sin ánimo de lucro en el municipio de Llanes.",
+   "Hallarse al corriente de las obligaciones fiscales con el Ayuntamiento de Llanes, tributarias y con la Seguridad Social.",
+   "Presentar el proyecto lúdico-festivo a realizar en el concejo de Llanes durante 2026.",
+   "Realizar la presentación electrónica obligatoria para personas jurídicas a través de la sede electrónica del Ayuntamiento."
+  ],
+  "tags": [
+   "ayuntamiento de llanes",
+   "fiestas populares",
+   "subvenciones",
+   "festejos",
+   "asociaciones",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:01:39.847Z"
+ },
  "iaIntentos": 0
 }

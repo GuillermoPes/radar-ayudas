@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:46.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia cinco becas destinadas a la formación en asuntos europeos en el ejercicio 2027, divididas en modalidad de formación académica (posgrados) y de formación práctica en Bruselas. Está dirigida a personas físicas que cumplan los requisitos de residencia y titulación universitaria en Canarias, con un presupuesto total de 111.000,00 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, con residencia en Canarias y titulación universitaria.",
+  "cuantia": "111.000,00 euros en total, con importes individuales entre 18.000 y 30.000 euros según la modalidad.",
+  "plazo": "Desde el día siguiente hábil a la publicación del extracto en el BOC hasta el 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ser nacional de un Estado miembro de la Unión Europea.",
+   "Tener residencia en Canarias durante al menos los cuatro años inmediatamente anteriores.",
+   "Estar en posesión de un título universitario de grado o equivalente obtenido en los cinco años anteriores.",
+   "No haber sido beneficiaria con anterioridad de la misma modalidad de estas becas."
+  ],
+  "tags": [
+   "becas",
+   "unión europea",
+   "canarias",
+   "formación",
+   "posgrado",
+   "prácticas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:10:39.509Z"
+ },
  "iaIntentos": 0
 }

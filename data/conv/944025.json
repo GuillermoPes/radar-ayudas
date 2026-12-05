@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:18.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Xove convoca ayudas para financiar el vaciado de fosas sépticas y sistemas de gestión de aguas residuales en inmuebles residenciales o de hostelería sin red de saneamiento. La subvención cubre hasta el 100% del coste de la limpieza con un límite máximo de 200 euros por beneficiario.",
+  "paraQuien": "Personas físicas y pymes titulares de inmuebles residenciales, de alojamiento turístico o de restauración en Xove sin red de saneamiento.",
+  "cuantia": "Hasta el 100% del coste de la limpieza con un máximo de 200 euros.",
+  "plazo": "Del 1 de enero de 2027 al 10 de diciembre de 2027.",
+  "finSolicitud": "2027-12-10",
+  "requisitos": [
+   "Ser titular de un inmueble residencial, de alojamiento turístico o de restauración en Xove sin red de saneamiento municipal.",
+   "Disponer de fosa séptica u otro sistema individual de gestión de aguas residuales.",
+   "Presentar factura de una empresa homologada emitida entre el 10 de diciembre de 2026 y el 10 de diciembre de 2027 junto con justificante bancario de pago.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Xove."
+  ],
+  "tags": [
+   "fosas sépticas",
+   "aguas residuales",
+   "ayuntamiento de xove",
+   "medio ambiente",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:59:38.151Z"
+ },
  "iaIntentos": 0
 }

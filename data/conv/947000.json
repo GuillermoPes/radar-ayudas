@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:28.637Z",
- "ia": null,
+ "ia": {
+  "resumen": "Prestaciones económicas directas y ayudas en especie del Ayuntamiento del Valle de Egüés destinadas a personas y familias en situación de emergencia social para cubrir necesidades básicas. Las ayudas financian conceptos como alojamiento, energía, nutrición, salud, educación y conciliación. El presupuesto asciende a 90.000 euros para el ejercicio 2027.",
+  "paraQuien": "Personas individuales y/o unidades familiares en situación de exclusión social o en riesgo de estarlo vecinas del Valle de Egüés.",
+  "cuantia": "Variable según el concepto, vinculada a múltiplos de la Renta Garantizada o importes máximos específicos (por ejemplo, hasta 3.5 veces la Renta Garantizada con carácter general).",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado y residir efectivamente en el Valle de Egüés con al menos 3 meses de antigüedad.",
+   "Ser mayor de 18 años o menor emancipada o en proceso de emancipación.",
+   "Estar siendo atendidas o haber sido valoradas por el Servicio Social de Base.",
+   "Carecer de medios económicos suficientes y de apoyo socio-familiar ante una situación de emergencia."
+  ],
+  "tags": [
+   "emergencia social",
+   "valle de egüés",
+   "ayudas económicas",
+   "prestaciones en especie",
+   "servicios sociales",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:47:15.486Z"
+ },
  "iaIntentos": 0
 }

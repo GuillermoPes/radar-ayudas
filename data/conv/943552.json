@@ -51,6 +51,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:04.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la creatividad en la decoración de escaparates navideños de los comercios locales en Villanueva del Pardillo. Está dirigido a establecimientos comerciales y otorga premios económicos de hasta 300 euros para los mejores escaparates votados por vecinos y jurado.",
+  "paraQuien": "Establecimientos comerciales de Villanueva del Pardillo, ya sean de proximidad o online, con sede social en el municipio.",
+  "cuantia": "900 euros en total, con un primer premio de 300 euros, segundo de 200 euros y tercero de 150 euros para los comercios.",
+  "plazo": "Hasta el 9 de diciembre de 2026",
+  "finSolicitud": "2027-01-10",
+  "requisitos": [
+   "Tener un establecimiento comercial de proximidad u online con sede social en Villanueva del Pardillo.",
+   "Enviar el formulario de inscripción cumplimentado antes de la fecha límite.",
+   "Decorar un escaparate navideño de forma física u online."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "villanueva del pardillo",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:33.140Z"
+ },
  "iaIntentos": 0
 }

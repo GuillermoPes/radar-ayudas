@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:37.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la adquisición, mejora e instalación de equipamiento científico-técnico e infraestructuras de I+D para agentes del Sistema Navarro de I+D+i (SINAI). La cuantía cubre hasta el 50% del gasto subvencionable, con límites máximos de 400.000 euros para universidades y 60.000 euros para unidades de I+D+i empresarial.",
+  "paraQuien": "Universidades y Unidades de I+D+i Empresarial (UIEs) registradas en el SINAIDI.",
+  "cuantia": "Hasta el 50% del gasto subvencionable. Máximo de 400.000 euros para universidades y 60.000 euros para entidades de I+D+i empresarial.",
+  "plazo": "Del 7 de enero de 2027 al 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar acreditado como agente de ejecución en el Registro del SINAI (SINAIDI).",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley Foral de Subvenciones.",
+   "Cumplir con las obligaciones en materia de igualdad entre mujeres y hombres.",
+   "No iniciar las actividades subvencionables antes de la presentación de la solicitud."
+  ],
+  "tags": [
+   "navarra",
+   "i+d+i",
+   "equipamiento",
+   "universidades",
+   "empresas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:57:16.917Z"
+ },
  "iaIntentos": 0
 }

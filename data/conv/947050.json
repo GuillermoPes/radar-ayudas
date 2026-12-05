@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:19.634Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de investigación innovadores en materia de prevención de riesgos laborales en Andalucía. Está dirigida a universidades, entidades académicas, asociaciones y entidades sin ánimo de lucro que realicen este tipo de proyectos. Las ayudas cubren el 100% del coste subvencionable, con cuantías que van desde los 20.000 hasta los 40.000 euros.",
+  "paraQuien": "Universidades, cátedras en prevención de riesgos laborales, entidades académicas, asociaciones y entidades sin ánimo de lucro.",
+  "cuantia": "Máximo 40.000 euros y mínimo 20.000 euros por proyecto, cubriendo el 100% del presupuesto aceptado.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto de la convocatoria en el BOJA hasta el 1 de febrero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Tener domicilio social y fiscal en la Comunidad Autónoma de Andalucía.",
+   "Estar legalmente constituida e inscrita en el registro correspondiente.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No hallarse incursa en ninguna de las prohibiciones para obtener la condición de beneficiaria establecidas en la normativa."
+  ],
+  "tags": [
+   "prevención",
+   "riesgos laborales",
+   "investigación",
+   "andalucía",
+   "subvención",
+   "innovación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:46:16.450Z"
+ },
  "iaIntentos": 0
 }

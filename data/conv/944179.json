@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:33.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del 36º Certamen de Narraciones Breves Manuel Murguía del Ayuntamiento de Arteixo. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 7.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "7.000 euros",
+  "plazo": "Hasta el 01/02/2027",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Presentar una obra inédita y que no haya sido premiada en ningún otro certamen.",
+   "No hallarse incurso en ninguna de las causas de prohibición para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Consentir la cesión de los derechos de edición de la obra por un plazo de 5 años.",
+   "Aportar la documentación de identidad y los datos de contacto y currículo literario requeridos."
+  ],
+  "tags": [
+   "cultura",
+   "premios",
+   "narrativa",
+   "arteixo",
+   "galicia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:56:58.395Z"
+ },
  "iaIntentos": 0
 }

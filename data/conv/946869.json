@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:49.625Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en especie para un concurso escolar de postales navideñas en Los Santos de Maimona. Está dirigida a personas físicas que no desarrollan actividad económica, con un presupuesto total de 360 euros.",
+  "paraQuien": "Alumnado y personas físicas que no desarrollan actividad económica.",
+  "cuantia": "360,00 euros en total para los premios.",
+  "plazo": "Hasta el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Pertenecer al alumnado de la localidad",
+   "Realizar una postal de temática navideña",
+   "Presentar la solicitud dentro de plazo"
+  ],
+  "tags": [
+   "concurso",
+   "escolar",
+   "navidad",
+   "badajoz",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:18.753Z"
+ },
  "iaIntentos": 0
 }

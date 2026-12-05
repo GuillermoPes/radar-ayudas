@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:28.559Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona proyectos en materia de empleo, emprendimiento y desarrollo local en el marco de los Pactos territoriales de la Comunitat Valenciana. Financia principalmente los costes salariales y de cotización a la Seguridad Social del equipo técnico adscrito a los proyectos, con un presupuesto total plurianual de 16.000.000 de euros.",
+  "paraQuien": "Entidades locales, mancomunidades y entidades con personalidad jurídica vinculadas a pactos territoriales de empleo en la Comunitat Valenciana.",
+  "cuantia": "Hasta 16.000.000 de euros en total (8.000.000 para 2027 y 8.000.000 para 2028), con límites máximos anuales por puesto de 39.900 euros para coordinación, 35.000 euros para personal técnico y 26.600 euros para apoyo.",
+  "plazo": "Quince días hábiles a contar desde el día siguiente al de la publicación del extracto de la resolución en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": "2027-02-09",
+  "requisitos": [
+   "Haber suscrito un Pacto territorial en materia de empleo y desarrollo local inscrito en el registro correspondiente.",
+   "Contar con un equipo mínimo de tres personas (dos técnicos, uno de ellos coordinador, y un personal de apoyo).",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Presentar la solicitud de forma telemática en la sede electrónica de la Generalitat Valenciana."
+  ],
+  "tags": [
+   "empleo",
+   "desarrollo local",
+   "comunitat valenciana",
+   "labora",
+   "pactos territoriales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:53:01.050Z"
+ },
  "iaIntentos": 1
 }

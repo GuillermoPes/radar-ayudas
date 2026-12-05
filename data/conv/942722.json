@@ -55,6 +55,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:25.649Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Girona convoca subvenciones para financiar acciones de creación de públicos para la cultura en la provincia. Va dirigida a ayuntamientos, entes dependientes y entidades municipales descentralizadas. El presupuesto total estimado es de 600.000 euros.",
+  "paraQuien": "Ayuntamientos, entes dependientes y entidades municipales descentralizadas de la provincia de Girona.",
+  "cuantia": "El importe concedido no podrá ser superior a 18.000 euros ni inferior a 1.000 euros en las líneas 1, 2 y 4, y no podrá ser superior a 35.000 euros ni inferior a 1.000 euros en la línea 3.",
+  "plazo": "Del 16 de enero al 12 de febrero de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Formular la solicitud mediante el modelo normalizado disponible en la web de la Diputació de Girona.",
+   "Acompañar la solicitud con la documentación prevista en el artículo 7 de las bases reguladoras.",
+   "Presentar la solicitud firmada digitalmente a través de la plataforma de subvenciones de la Sede electrónica.",
+   "Justificar la subvención mediante la cuenta justificativa y la memoria correspondiente dentro del plazo establecido."
+  ],
+  "tags": [
+   "cultura",
+   "girona",
+   "ayuntamientos",
+   "subvencion",
+   "creacion de publicos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:14:01.841Z"
+ },
  "iaIntentos": 0
 }

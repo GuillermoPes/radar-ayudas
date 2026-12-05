@@ -72,6 +72,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:18.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la decoración navideña de escaparates en establecimientos del municipio de A Laracha. Va dirigido a empresarios con escaparates exteriores y reparte un total de 1.800 euros en premios divididos entre la valoración de un jurado y votación popular en Facebook.",
+  "paraQuien": "Empresarios y comerciantes con escaparates exteriores en el término municipal de A Laracha.",
+  "cuantia": "Entre 50 € y 500 € por premio, con un presupuesto total de 1.800 €.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 20 de diciembre de 2026.",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "Tener un escaparate de exterior en cualquier parroquia de A Laracha.",
+   "Mantener el escaparate adornado desde el 18 de diciembre de 2026 hasta el 6 de enero de 2027.",
+   "Presentar la solicitud mediante el formulario web o en la Casa de la Cultura.",
+   "Aportar fotografía del escaparate para la modalidad de Facebook si se participa en ella."
+  ],
+  "tags": [
+   "comercio",
+   "escaparates",
+   "navidad",
+   "premios",
+   "a laracha",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:09:06.867Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:43.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Albinyana para premiar los mejores pesebres navideños con el fin de potenciar la cultura popular y las tradiciones locales. Está dirigida a cualquier persona, entidad o comercio del municipio. La cuantía total máxima de los premios convocados es de 300 euros repartidos en distintas categorías.",
+  "paraQuien": "Cualquier persona, entidad o comercio del municipio de Albinyana.",
+  "cuantia": "Premios de hasta 125 euros y lotes de productos locales o libros, con un presupuesto total de 300 euros.",
+  "plazo": "Hasta el 30 de diciembre de 2026 a las 14:00h.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Estar abierto a cualquier persona, entidad o comercio del municipio de Albinyana.",
+   "Realizar la inscripción de forma gratuita aportando nombre, apellidos y edad.",
+   "Construir un pesebre en la época navideña conforme a las bases.",
+   "Permitir la valoración de los pesebres en el domicilio de cada participante."
+  ],
+  "tags": [
+   "ayudas",
+   "cultura",
+   "navidad",
+   "premios",
+   "albinyana",
+   "comercio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:01:01.663Z"
+ },
  "iaIntentos": 0
 }

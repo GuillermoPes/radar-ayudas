@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:21.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Roquetas de Mar convoca el VI Concurso de Belenes 2026 para premiar representaciones artísticas navideñas elaboradas por asociaciones y entidades locales. Cuenta con un presupuesto total de 1.900 euros distribuido en premios para dos modalidades diferentes de participación. Está dirigido a asociaciones municipales, cofradías, centros de día y residencias del municipio.",
+  "paraQuien": "Asociaciones municipales de mayores, centros de día, residencias de mayores, cofradías y asociaciones que residan en el municipio.",
+  "cuantia": "Dotación total de 1.900 euros con premios que van desde los 200 hasta los 450 euros según la modalidad.",
+  "plazo": "Del 23 de noviembre de 2026 al 21 de diciembre de 2026.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Residir en el municipio de Roquetas de Mar.",
+   "Pertenecer a una de las entidades participantes elegibles (asociaciones de mayores, centros de día, residencias o cofradías).",
+   "Inscribirse en el periodo establecido."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "belenes",
+   "roquetas de mar",
+   "cultura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:09:12.421Z"
+ },
  "iaIntentos": 0
 }

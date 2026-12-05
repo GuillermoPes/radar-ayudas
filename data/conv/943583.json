@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:59.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para la 34ª Edición de la Feria del Gallo de Navidad en Arteixo. Va dirigida a personas físicas que presenten galos vivos de curral o cestas con galos preparados. Las cuantías de los premios varían entre 75 y 300 euros según la categoría.",
+  "paraQuien": "Personas físicas que presenten galos vivos de curral o cestas con galos de curral preparados.",
+  "cuantia": "Premios desde 75,00 euros hasta 300,00 euros según categoría.",
+  "plazo": "Entre as 8:00 h e as 11:00 h do día 19-12-2026",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "Presentar galos vivos de curral ou cestas con galos de curral preparados",
+   "Entregar la solicitud de inscripción entre las 8:00 h y las 11:00 h del día 19-12-2026",
+   "Cumplir con los criterios de los galos presentados como ser de curral, alimentados con millo y criados en liberdade",
+   "No encontrarse en las prohibiciones del artículo 13 de la Ley 38/2003 General de Subvenciones"
+  ],
+  "tags": [
+   "arteixo",
+   "feria",
+   "gallo",
+   "navidad",
+   "concurso",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:12.427Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:50.660Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la concesión de una subvención destinada a financiar la animación y el recorrido de la Cabalgata de Reyes de la ciudad de Trujillo para el año 2027. La ayuda cubre un presupuesto total de 3.500 euros y está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "3.500 euros",
+  "plazo": "Desde la publicación hasta el 10 de diciembre de 2026",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "cabalgata",
+   "reyes magos",
+   "trujillo",
+   "subvencion",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:12:44.987Z"
+ },
  "iaIntentos": 0
 }

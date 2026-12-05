@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:57.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la implantación y desarrollo de líneas de investigación vinculadas a personal investigador distinguido en la Comunitat Valenciana. Está dirigida a centros de investigación y entidades sin actividad económica. Se convocan 10 subvenciones con una cuantía máxima de 150.075 euros por cada ayuda.",
+  "paraQuien": "Centros de investigación y entidades que cumplan los requisitos para el personal investigador distinguido.",
+  "cuantia": "Máximo de 150.075 euros por cada ayuda, distribuidos en tres anualidades.",
+  "plazo": "Del 1 al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Contar con la firma de la representación legal de la entidad solicitante y del investigador.",
+   "Presentar la solicitud exclusivamente mediante la Sede Electrónica de la Generalitat con firma digital.",
+   "Aportar el plan de implantación de la línea de investigación y la memoria de resultados.",
+   "Incluir el contrato laboral vigente y el currículum del candidato como contenido mínimo."
+  ],
+  "tags": [
+   "investigación",
+   "comunitat valenciana",
+   "subvención",
+   "ciencia",
+   "universidades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:06.443Z"
+ },
  "iaIntentos": 0
 }

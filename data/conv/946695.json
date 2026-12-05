@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:54.625Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Manresa financia actuaciones de mejora en habitabilidad, accesibilidad, eficiencia energética de viviendas y adecuación de locales comerciales vacíos situados en el Área de Atención Especial del centro histórico. Va dirigida a propietarios de viviendas y locales, cubriendo un porcentaje variable del coste subvencionable que oscila entre el 25% y el 85% según el tipo de beneficiario, ubicación y criterios sociales. El presupuesto total asignado para el año 2026 es de 114.519,16 euros.",
+  "paraQuien": "Personas físicas o jurídicas propietarias de viviendas y locales en el centro histórico de Manresa.",
+  "cuantia": "Porcentaje variable de la inversión (entre el 25% y el 85%), con límites máximos por sublínea que van de 8.800 € a 17.500 €.",
+  "plazo": "Hasta el 31 de diciembre de 2026 o hasta agotar el crédito presupuestario.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Promover las actuaciones como propietario de inmuebles en el Área de Atención Especial del centro histórico de Manresa.",
+   "Disponer de la cédula de habitabilidad vigente una vez finalizadas las obras.",
+   "No haber iniciado las actuaciones antes del 2 de marzo de 2026.",
+   "Presentar la solicitud acompañada de la documentación técnica y presupuesto detallado."
+  ],
+  "tags": [
+   "vivienda",
+   "rehabilitacion",
+   "manresa",
+   "eficiencia energetica",
+   "accesibilidad",
+   "local comercial"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:45.065Z"
+ },
  "iaIntentos": 0
 }

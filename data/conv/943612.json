@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:55.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la decoración y ornamentación navideña de viviendas y negocios situados en el municipio de Frades. Otorga tres premios en forma de cesta de productos valorados entre 50 y 150 euros para fomentar el espíritu festivo y la creatividad local. Podrán participar personas mayores de edad propietarias o arrendatarias con inmuebles empadronados en la zona.",
+  "paraQuien": "Propietarios o arrendatarios mayores de edad de viviendas o negocios en el municipio de Frades.",
+  "cuantia": "Importe total máximo de 300 euros repartido en tres premios: 150 euros para el primer premio, 100 euros para el segundo y 50 euros para el tercero.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP hasta el 21 de diciembre de 2026 inclusive.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar un único proyecto de decoración navideña visible desde la vía pública.",
+   "Enviar cuatro fotografías y/o un vídeo de la decoración al correo municipal antes del fin de plazo.",
+   "No utilizar elementos pirotécnicos ni incluir publicidad o eslóganes en la decoración."
+  ],
+  "tags": [
+   "navidad",
+   "decoración",
+   "frades",
+   "concurso",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:04:54.151Z"
+ },
  "iaIntentos": 0
 }

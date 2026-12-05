@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:01.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas destinadas a financiar los gastos corrientes de desplazamiento fuera del término municipal para estudiantes universitarios y de ciclos formativos que no se impartan en Pilar de la Horadada. La cuantía máxima a conceder es de hasta 360 euros por estudiante, con un presupuesto total de 40.000 euros.",
+  "paraQuien": "Estudiantes universitarios y de ciclos formativos de grado medio o superior empadronados en Pilar de la Horadada que no rebasen los 30 años.",
+  "cuantia": "Hasta 360 euros por estudiante.",
+  "plazo": "Desde el 26 de noviembre de 2026 hasta el 7 de enero de 2027.",
+  "finSolicitud": "2027-01-07",
+  "requisitos": [
+   "Estar empadronado en Pilar de la Horadada al menos un año ininterrumpido e inmediato a la convocatoria.",
+   "No sobrepasar la edad de 30 años a fecha de 31/12/2026.",
+   "Estar matriculado en enseñanzas de régimen presencial.",
+   "Cursar estudios oficiales que no se impartan en el municipio."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "universitarios",
+   "ayuntamiento",
+   "pilar de la horadada",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:58:32.663Z"
+ },
  "iaIntentos": 0
 }

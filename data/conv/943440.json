@@ -57,6 +57,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:23.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria regula el sorteo de premios de la Campaña de Navidad 2026 del Ayuntamiento de Sant Andreu de la Barca, destinado a fomentar el consumo en el comercio local. Financia varios premios en forma de vales de compra y pequeños electrodomésticos para los clientes que realicen compras en los establecimientos adheridos. El presupuesto total asciende a 13.089,11 euros.",
+  "paraQuien": "Personas físicas mayores de 18 años que realicen compras en los establecimientos comerciales y de servicios adheridos a la campaña.",
+  "cuantia": "Premios valorados en un total de 13.089,11 euros, incluyendo vales de compra de entre 100€ y 2.000€ y pequeños electrodomésticos.",
+  "plazo": "Del 1 de diciembre de 2026 al 5 de enero de 2027.",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "Tener al menos 18 años de edad.",
+   "Dipositar el tiquet de compra o butlleta de participació con los datos de contacto y el sello del establecimiento en una urna habilitada.",
+   "No ser propietario, familiar de propietario o empleado del establecimiento donde se deposita el tiquet.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social en caso de resultar ganador."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "sorteo",
+   "vales de compra",
+   "sant andreu de la barca",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:06:48.342Z"
+ },
  "iaIntentos": 0
 }

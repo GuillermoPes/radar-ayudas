@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:45.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Santander financia la participación de agrupaciones carnavalescas en el Carnaval 2027 mediante subvenciones sin contraprestación. Cuenta con un presupuesto total de 14.550 euros destinado a personas jurídicas que no desarrollan actividad económica. El plazo de presentación de solicitudes está abierto desde el 16 de noviembre de 2026 hasta el 11 de enero de 2027.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y agrupaciones carnavalescas.",
+  "cuantia": "14.550 euros en total para la convocatoria.",
+  "plazo": "Del 16 de noviembre de 2026 al 11 de enero de 2027.",
+  "finSolicitud": "2027-01-11",
+  "requisitos": [
+   "Formar parte de una agrupación carnavalesca participante en los actos programados del Carnaval 2027.",
+   "Cumplimentar y presentar los anexos oficiales de solicitud y la documentación requerida.",
+   "Disponer de certificado digital o DNI electrónico para la tramitación telemática obligatoria."
+  ],
+  "tags": [
+   "carnaval",
+   "santander",
+   "subvencion",
+   "cultura",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:10:32.536Z"
+ },
  "iaIntentos": 0
 }

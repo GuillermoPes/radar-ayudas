@@ -63,6 +63,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:31.147Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Inega para financiar proyectos de ahorro y eficiencia energética en industrias situadas en Galicia. Van dirigidas a pymes y grandes empresas de determinados sectores industriales y se otorgan en régimen de concurrencia no competitiva.",
+  "paraQuien": "Pymes y grandes empresas del sector industrial con domicilio social o centro de trabajo en Galicia.",
+  "cuantia": "Presupuesto total de la convocatoria de 14.674.050,23 euros. Inversión mínima elixible de 50.000 euros por actuación (sin IVA).",
+  "plazo": "Del 22 de diciembre de 2026 al 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Tener domicilio social o centro de trabajo en Galicia.",
+   "Pertenecer a los sectores de actividad o CNAE contemplados en las bases.",
+   "Inversión mínima elixible de 50.000 euros por actuación.",
+   "No iniciar los trabajos con anterioridad a la fecha de presentación de la solicitud."
+  ],
+  "tags": [
+   "eficiencia energética",
+   "industria",
+   "galicia",
+   "inega",
+   "pymes",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:55.210Z"
+ },
  "iaIntentos": 1
 }

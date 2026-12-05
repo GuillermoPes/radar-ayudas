@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:36.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia los costes salariales y de seguridad social para la creación y ampliación de empleo mediante la contratación indefinida o temporal de trabajadores. Está dirigida a autónomos, microempresas y pequeñas o medianas empresas de municipios coruñeses de menos de 20.000 habitantes. La subvención cubre hasta el 60% de los costes, con un máximo de 12.000 euros por contrato.",
+  "paraQuien": "Autónomos, microempresas y pymes con domicilio fiscal en municipios de A Coruña de menos de 20.000 habitantes.",
+  "cuantia": "Hasta el 60% del presupuesto subvencionable, con un máximo de 12.000 euros por contratación a jornada completa (mínimo de 3.000 euros).",
+  "plazo": "Desde el día de publicación de la convocatoria a las 09:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Tener el domicilio fiscal en un municipio de la provincia de A Coruña con población inferior a 20.000 habitantes.",
+   "Estar dado de alta en la actividad económica y en el régimen correspondiente de la Seguridad Social.",
+   "Realizar una contratación laboral a jornada completa o parcial (mínimo del 50%) por un período de entre 6 y 12 meses dentro de la anualidad 2027.",
+   "No encontrarse en los supuestos de exclusión relativos a la forma jurídica o a la vinculación previa del trabajador con la empresa."
+  ],
+  "tags": [
+   "contratación",
+   "empleo",
+   "autónomos",
+   "pymes",
+   "a coruña",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:00:54.413Z"
+ },
  "iaIntentos": 0
 }

@@ -55,6 +55,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:22.648Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación de Girona subvenciona acciones para la creación de públicos para la cultura, abarcando actividades, festivales y producciones culturales. Está destinada a personas físicas y entidades jurídicas, públicas o privadas, sin ánimo de lucro, con un presupuesto total de 1.000.000,00 euros. Las cuantías de las ayudas oscilan entre 1.000 y 35.000 euros según la línea correspondiente.",
+  "paraQuien": "Personas físicas y entidades jurídicas, públicas o privadas, sin ánimo de lucro.",
+  "cuantia": "De 1.000,00 euros a 18.000,00 euros en las líneas 1, 2 y 4, y de 1.000,00 euros a 35.000,00 euros en la línea 3.",
+  "plazo": "Desde el día siguiente de la publicación de l'extracte en el BOPG hasta el 15 de enero de 2027 a las 14:30 h.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Presentar la solicitud mediante el modelo normalizado disponible en la web de la Diputación de Girona.",
+   "Firmar digitalmente la solicitud y presentarla a través de la plataforma de subvenciones de la Diputación de Girona.",
+   "Aportar la documentación prevista en el artículo 7 de las bases reguladoras.",
+   "Justificar la subvención antes del 15 de octubre de 2027."
+  ],
+  "tags": [
+   "cultura",
+   "girona",
+   "subvencion",
+   "creacion de publicos",
+   "artes escenicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:13:51.403Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:02.661Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcalá de Henares convoca el IX Certamen de Teatro Juvenil \"OFM\" para fomentar la actividad teatral juvenil. La ayuda financia con 300 euros a cada una de las 10 obras seleccionadas para su representación, además de diversos premios. Está dirigido a grupos de teatro juvenil no profesionales de la Comunidad de Madrid.",
+  "paraQuien": "Grupos de teatro juvenil no profesionales de la Comunidad de Madrid con componentes de entre 13 y 35 años.",
+  "cuantia": "3.000 euros en total, con 300 euros para cada una de las 10 obras seleccionadas.",
+  "plazo": "Desde el día siguiente a la publicación de las bases hasta el 10 de enero de 2027.",
+  "finSolicitud": "2027-01-10",
+  "requisitos": [
+   "Grupos de teatro no profesionales de la Comunidad de Madrid con miembros de entre 13 y 35 años.",
+   "Presentar una sola obra de duración no inferior a 30 minutos.",
+   "Inscripción mediante solicitud genérica y formulario oficial con la documentación requerida.",
+   "Aportar grabación de un ensayo de la obra."
+  ],
+  "tags": [
+   "teatro",
+   "cultura",
+   "juventud",
+   "madrid",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:13:26.052Z"
+ },
  "iaIntentos": 0
 }

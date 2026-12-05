@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:37.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia obras en el castillo de Juià en Girona. Está destinada a personas físicas, jurídicas y pymes del sector de la construcción. El presupuesto total asignado es de 8.600 euros.",
+  "paraQuien": "Personas físicas y jurídicas, incluidas pymes, que desarrollan actividad económica en el sector de la construcción.",
+  "cuantia": "8.600 euros",
+  "plazo": "Del 1 de enero de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Pertenecer al sector de la construcción de edificios.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "obras",
+   "castillo",
+   "girona",
+   "construcción",
+   "pymes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:09:49.411Z"
+ },
  "iaIntentos": 0
 }

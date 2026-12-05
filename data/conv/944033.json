@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:14.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la decoración y ambientación navideña de escaparates en comercios locales para fomentar el atractivo comercial durante las fiestas. Está dirigido a personas físicas o jurídicas interesadas y reparte un total de 570 euros en cinco premios económicos y diplomas.",
+  "paraQuien": "Personas físicas o jurídicas interesadas que desarrollen actividad económica o comercio.",
+  "cuantia": "Cinco premios de 200, 150, 100, 70 y 50 euros respectivamente, acompañados de diploma.",
+  "plazo": "Hasta el lunes 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Inscribirse en el Registro de Entrada del Ayuntamiento o mediante Sede Electrónica utilizando el modelo oficial.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Archidona.",
+   "Cumplimentar los datos personales y el número de cuenta bancaria en la solicitud."
+  ],
+  "tags": [
+   "comercio",
+   "escaparates",
+   "navidad",
+   "premios",
+   "archidona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:59:28.655Z"
+ },
  "iaIntentos": 0
 }

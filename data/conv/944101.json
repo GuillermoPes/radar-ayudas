@@ -57,6 +57,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:02.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Andratx convoca el concurso \"Engalana tu local 2026\" para dinamizar el comercio local durante las fiestas navideñas premiando la mejor decoración de escaparates. Se conceden tres premios económicos de 600, 400 y 300 euros para los establecimientos participantes que cumplan con los requisitos establecidos.",
+  "paraQuien": "Comercios y personas físicas que desarrollan actividad económica con local abierto en Andratx durante las fiestas de Navidad.",
+  "cuantia": "1.300 euros en total, distribuidos en tres premios: 1r Premio: 600 €, 2n Premio: 400 € y 3r Premio: 300 €.",
+  "plazo": "Desde el día siguiente hábil a la publicación en el BOIB hasta el 5 de diciembre de 2026.",
+  "finSolicitud": "2026-12-05",
+  "requisitos": [
+   "Mantener el local abierto y el escaparate decorado con motivos navideños del 5 de diciembre de 2026 al 7 de enero de 2026.",
+   "Estar al corriente de las obligaciones tributarias con la ATIB, la AEAT, la Seguridad Social y el Ayuntamiento de Andratx.",
+   "Presentar la solicitud telemáticamente a través de la Sede Electrónica del Ayuntamiento de Andratx junto con la documentación requerida.",
+   "Enviar un mínimo de tres fotografías generales y de detalle de la decoración al correo electrónico de promoción económica antes del 9 de diciembre de 2026."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "andratx",
+   "premios",
+   "escaparates",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:58:38.001Z"
+ },
  "iaIntentos": 0
 }

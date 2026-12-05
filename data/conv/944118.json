@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:54.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Instituto Valenciano de Competitividad Empresarial (IVACE) convoca ayudas para financiar instalaciones de almacenamiento de energía eléctrica procedente de fuentes renovables en régimen de autoconsumo. Va dirigido a pymes y personas físicas con actividad económica en la Comunidad Valenciana. La cuantía máxima es de hasta 50.000 euros por proyecto, con porcentajes de ayuda que varían entre el 15% y el 25% según la capacidad.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en la Comunidad Valenciana.",
+  "cuantia": "Máximo de 50.000 euros por proyecto, cubriendo entre el 15% y el 25% del coste subvencionable según la capacidad.",
+  "plazo": "Del 27 de noviembre de 2026 al 13 de enero de 2027.",
+  "finSolicitud": "2027-01-13",
+  "requisitos": [
+   "Tener la consideración de PYME o persona física con actividad económica.",
+   "Las actuaciones deben realizarse en la Comunidad Valenciana.",
+   "Las solicitudes deben presentarse antes del inicio del proyecto.",
+   "No se admiten sistemas de almacenamiento que utilicen tecnología plomo-ácido."
+  ],
+  "tags": [
+   "ivace",
+   "autoconsumo",
+   "baterías",
+   "renovables",
+   "comunidad valenciana",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:58:00.555Z"
+ },
  "iaIntentos": 0
 }

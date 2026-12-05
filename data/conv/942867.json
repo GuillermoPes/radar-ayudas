@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:54.648Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de Balmaseda financia Proyectos de Cooperación y Desarrollo para el año 2026. Cuenta con un presupuesto total de 70.660 euros y va dirigida a personas jurídicas que no desarrollan actividad económica. El plazo de presentación de solicitudes está abierto del 1 al 18 de diciembre de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "70660 euros en total",
+  "plazo": "Del 1 al 18 de diciembre de 2026",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Presentar solicitud dentro del plazo establecido",
+   "Cumplir con las bases reguladoras de la convocatoria"
+  ],
+  "tags": [
+   "cooperacion",
+   "desarrollo",
+   "ayuntamiento",
+   "balmaseda",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:13:05.294Z"
+ },
  "iaIntentos": 0
 }

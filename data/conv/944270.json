@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:16.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de entidades sin ánimo de lucro para la provisión y entrega de tarjetas o vales destinados a la adquisición gratuita de productos de alimentación e higiene por familias vulnerables. El presupuesto asciende a 11.095.417,11 euros distribuidos entre las anualidades 2027, 2028 y 2029.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro inscritas en el Registro de Entidades, Servicios y Centros de Carácter Social de Castilla y León.",
+  "cuantia": "11.095.417,11 euros en total para el periodo 2027-2029, desglosados por anualidades para gastos de tarjetas y asistencia técnica.",
+  "plazo": "Diez días naturales contados a partir del día siguiente al de la publicación del extracto de la orden en el Boletín Oficial de Castilla y León.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar inscrita en el Registro de Entidades, Servicios y Centros de Carácter Social de Castilla y León.",
+   "Formar parte de la Red de protección e inclusión a personas y familias en situación de mayor vulnerabilidad social o económica en Castilla y León.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones según la Ley General de Subvenciones.",
+   "Acreditar la observancia o la exención de la normativa sobre integración laboral de personas con discapacidad."
+  ],
+  "tags": [
+   "castilla y leon",
+   "asistencia basica",
+   "fse+",
+   "servicios sociales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:55:46.899Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:19.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Archidona financia premios para el V Concurso de Decoración de Fachadas en viviendas particulares para Navidad 2026 y Reyes Magos 2027. Está dirigida a personas físicas o jurídicas interesadas en participar. La cuantía total destinada es de 570 euros repartida en cinco premios económicos.",
+  "paraQuien": "Personas físicas o jurídicas interesadas en decorar fachadas para Navidad.",
+  "cuantia": "Cinco premios de 200, 150, 100, 70 y 50 euros.",
+  "plazo": "Desde el 30 de noviembre de 2026 hasta el 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Inscribirse en el Registro de Entrada del Ayuntamiento de forma presencial o por Sede Electrónica.",
+   "Presentar el modelo oficial de solicitud completado.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento.",
+   "Consignar los datos personales y el número de cuenta bancaria del titular."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "fachadas",
+   "archidona",
+   "premios",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:02:48.922Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:57.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Cabildo Insular de El Hierro compensa la pérdida de renta y los costes de producción de los ganaderos debido a la escasez de pastos y al aumento de precios de los alimentos para el ganado. Financia la adquisición de alimentación animal con un presupuesto total de 340.000,00 euros, calculándose mediante cuantías fijas por cabeza de ganado o colmena.",
+  "paraQuien": "Ganaderos y personas físicas o jurídicas que ejerzan la actividad ganadera en la isla de El Hierro.",
+  "cuantia": "340.000,00 euros en total, con importes variables por cabeza o colmena según especie (por ejemplo, 39 € por caprino, 95 € por vacuno de leche, 10 € por colmena) y un límite máximo de 25.000 euros por ganadero.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación de las bases en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar actualizado en el Registro de Explotaciones Ganaderas (REGA) del año 2026.",
+   "Tener la correcta identificación de los animales e inscripción en el RIIA.",
+   "Cumplir con los requisitos y obligaciones establecidos en la normativa y presentar declaración responsable.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ganadería",
+   "el hierro",
+   "subvención",
+   "alimentación animal",
+   "ayuda agraria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:10:56.678Z"
+ },
  "iaIntentos": 0
 }

@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:01.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ponferrada convoca el IV Concurso de Decoración Navideña para fomentar el embellecimiento de la ciudad durante las fiestas 2026-2027. La dotación presupuestaria total asciende a 4.700 euros distribuidos en premios para las diferentes categorías.",
+  "paraQuien": "Personas físicas mayores de edad, comunidades de propietarios, asociaciones vecinales y pedanías del municipio de Ponferrada.",
+  "cuantia": "Premios desde 200 hasta 1.500 euros según categoría, dentro de una dotación presupuestaria total de 4.700 euros.",
+  "plazo": "Del 23 de noviembre de 2026 al 17 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Estar inscrito previamente mediante la ficha de inscripción y declaración responsable.",
+   "Presentar fotocopia del DNI y máximo tres fotografías del montaje decorativo finalizado.",
+   "Aportar justificante de solicitud de ocupación de vía pública si procede.",
+   "Mantener la decoración expuesta del 17 de diciembre de 2026 al 6 de enero de 2027."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "ponferrada",
+   "decoracion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:08:34.333Z"
+ },
  "iaIntentos": 0
 }

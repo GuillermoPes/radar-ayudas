@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:07.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Córdoba ofrece plazas de movilidad internacional Erasmus+ para el curso 2027/28 destinadas a estudiantes de Grado y Máster. Su finalidad es financiar parcialmente estancias de estudios en universidades europeas socias mediante aportaciones de fondos externos.",
+  "paraQuien": "Estudiantes matriculados en estudios oficiales de Grado o Máster en la Universidad de Córdoba.",
+  "cuantia": "3.540.000 euros de presupuesto máximo estimado global, condicionado a la financiación externa recibida.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOUCO.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Córdoba en estudios oficiales de Grado o Máster.",
+   "Ser nacional de un país del Programa Erasmus+ o poseer permiso válido de residencia en España.",
+   "Para estudiantes de Grado, haber superado un mínimo de 51 créditos a fecha de 30 de septiembre de 2026.",
+   "Cumplir con los requisitos específicos de competencia lingüística y académica de la universidad de destino."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "becas",
+   "movilidad",
+   "estudios",
+   "cordoba"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:58:58.462Z"
+ },
  "iaIntentos": 0
 }

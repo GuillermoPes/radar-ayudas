@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:42.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "La VIII Campaña Fomento del Comercio Local 'REACTIVEM CABANES' del Ayuntamiento de Cabanes destina 5.000 euros a la concesión de premios para consumidores que adquieran bienes y servicios en los establecimientos locales adheridos. Esta iniciativa busca fomentar el consumo en el comercio de proximidad del municipio.",
+  "paraQuien": "Consumidores que adquieran bienes y servicios en establecimientos de la localidad.",
+  "cuantia": "5.000 euros en total para el conjunto de premios.",
+  "plazo": "Del 14 de diciembre de 2026 al 26 de marzo de 2027.",
+  "finSolicitud": "2027-03-26",
+  "requisitos": [
+   "Adquirir bienes y servicios en los establecimientos de la localidad adheridos a la campaña entre el 14 de diciembre de 2026 y el 4 de enero de 2027.",
+   "Disponer de las papeletas numeradas y selladas por los comercios participantes según el importe gastado.",
+   "Presentar la solicitud mediante instancia general con la papeleta original agraciada y la factura o facturas del gasto.",
+   "Aportar fotocopia del DNI, NIE o pasaporte y la ficha de mantenimiento de terceros."
+  ],
+  "tags": [
+   "comercio local",
+   "cabanes",
+   "premios",
+   "consumo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:07:29.770Z"
+ },
  "iaIntentos": 0
 }

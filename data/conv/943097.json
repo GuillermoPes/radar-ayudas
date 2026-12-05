@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:51.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia gastos derivados de la organización de actividades formativas, científicas y solidarias organizadas por asociaciones de estudiantes y antiguos alumnos de la UCLM. El presupuesto total asciende a 20.000 euros para el curso 2026/2027.",
+  "paraQuien": "Asociaciones de estudiantes y de antiguos alumnos (Alumni) de la Universidad de Castilla-La Mancha.",
+  "cuantia": "Máximo de 2.000 euros por solicitud.",
+  "plazo": "Desde el 11 de noviembre de 2026 hasta el 20 de enero de 2027.",
+  "finSolicitud": "2027-01-20",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el Registro de Asociaciones de Estudiantes de la UCLM o en el de antiguos alumnos.",
+   "Tener como finalidad participar en la vida universitaria respetando las normas democráticas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber justificado debidamente los importes percibidos en convocatorias anteriores."
+  ],
+  "tags": [
+   "uclm",
+   "estudiantes",
+   "alumni",
+   "castilla la mancha",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:10:45.668Z"
+ },
  "iaIntentos": 0
 }

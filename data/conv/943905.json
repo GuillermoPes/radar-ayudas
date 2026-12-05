@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:50.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el Premio María la Jabalina de Memoria Democrática en su modalidad de investigación. Está dirigida a estudiantes universitarios o graduados menores de 30 años con nacionalidad de la Unión Europea y titulación española. El importe total de la ayuda para el premio es de 6.000 euros.",
+  "paraQuien": "Estudiantes universitarios o graduados menores de 30 años con nacionalidad de la UE y titulación española.",
+  "cuantia": "6.000 euros para el premio.",
+  "plazo": "Desde el 2 de diciembre de 2026 hasta el 15 de septiembre de 2027.",
+  "finSolicitud": "2027-09-15",
+  "requisitos": [
+   "Ser estudiante universitario o graduado, nacional de la UE con titulación española y menor de 30 años.",
+   "Presentar un trabajo de investigación inédito, original y que respete el método científico sobre el periodo entre 1931 y 1982.",
+   "No haber sido editado, expuesto, publicado o premiado anteriormente ni hacer uso de inteligencia artificial.",
+   "Estar al corriente con la Agencia Tributaria y la Seguridad Social."
+  ],
+  "tags": [
+   "memoria democrática",
+   "investigación",
+   "premio",
+   "valencia",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:01:27.027Z"
+ },
  "iaIntentos": 0
 }

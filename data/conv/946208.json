@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:05.560Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas para la movilidad del personal técnico, de gestión y de administración y servicios (PTGAS) de la Universidad de Salamanca con fines de formación en instituciones extranjeras. Cuenta con un presupuesto global máximo estimado de 48.000 euros para cubrir gastos de viaje y subsistencia. Está dirigida al personal que cumpla los requisitos de vinculación y situación administrativa en la Universidad de Salamanca.",
+  "paraQuien": "Personal Técnico, de Gestión y de Administración y Servicios (PTGAS) de la Universidad de Salamanca.",
+  "cuantia": "Cuantía global máxima estimada de 48.000 euros (24.000 euros indicados en bases), con ayudas diarias de 148 a 190 euros según el país de destino y ayudas de viaje variables según distancia.",
+  "plazo": "Desde el 10 de diciembre de 2026 hasta el 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Ser funcionario de carrera o interino (subgrupos A1, A2, C1 y C2) o personal laboral (grupos I, II, III y IV) de la Universidad de Salamanca.",
+   "Estar en situación administrativa de servicio activo o permiso previsto en la legislación vigente.",
+   "Estar al corriente de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Presentar la solicitud con una antelación mínima de un mes a la fecha de inicio de la movilidad."
+  ],
+  "tags": [
+   "universidad",
+   "erasmus",
+   "movilidad",
+   "formación",
+   "becas",
+   "salamanca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:37.465Z"
+ },
  "iaIntentos": 1
 }

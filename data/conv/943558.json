@@ -61,6 +61,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:03.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la participación y régimen de premios en la Cabalgata de Reyes 2027 de Alcalá la Real. Financia de forma global con un importe máximo de 20.000 € a asociaciones, cofradías, hermandades, instituciones, centros educativos, peñas y colectivos vecinales.",
+  "paraQuien": "Asociaciones, cofradías, hermandades, instituciones, centros educativos, peñas y colectivos vecinales formalmente constituidos.",
+  "cuantia": "Importe global máximo de 20.000 €.",
+  "plazo": "Desde el día de su publicación en el BOP de Jaén hasta el día 27 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-27",
+  "requisitos": [
+   "Estar formalmente constituido como asociación, cofradía, hermandad, institución, centro educativo, peña o colectivo vecinal.",
+   "Adoptar una indumentaria y medios de transporte adecuados a la temática navideña.",
+   "Formar un grupo mínimo de 15 personas en el caso de las agrupaciones navideñas a pie.",
+   "Aportar la documentación técnica, administrativa y de seguridad exigida para los vehículos."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "alcalá la real",
+   "cabalgata",
+   "reyes magos",
+   "subvención",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:28.732Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:28.557Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de subvenciones en régimen de concesión directa financia proyectos y actividades en áreas de influencia socioeconómica de los Parques Nacionales de Cabañeros y Las Tablas de Daimiel. Está dirigida a ayuntamientos situados en estas zonas para mejorar la calidad de vida y el desarrollo económico local. El presupuesto máximo es de 310.720,00 euros.",
+  "paraQuien": "Ayuntamientos de los municipios situados en las áreas de influencia socioeconómica de los Parques Nacionales de Cabañeros y Las Tablas de Daimiel en Castilla-La Mancha.",
+  "cuantia": "Hasta el 100% de la inversión o gasto subvencionable aprobado, con un presupuesto total máximo de convocatoria de 310.720,00 euros distribuido entre los ayuntamientos beneficiarios.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación en el Diario Oficial de Castilla-La Mancha.",
+  "finSolicitud": "2026-12-29",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias, de la Seguridad Social y del reintegro de subvenciones.",
+   "Disponer de un plan de prevención de riesgos laborales y no haber sido sancionado por falta muy grave en esta materia.",
+   "Disponer de un Plan de Igualdad cuando así lo establezca la ley.",
+   "No haber sido sancionado por prácticas laborales discriminatorias."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "parques nacionales",
+   "castilla-la mancha",
+   "medio ambiente",
+   "inversión local",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:53:48.314Z"
+ },
  "iaIntentos": 0
 }

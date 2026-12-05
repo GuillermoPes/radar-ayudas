@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:28.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia parcialmente costes en ayuntamientos y entidades locales menores de la provincia de Toledo para la contratación de desempleados y la prestación de servicios municipales. El presupuesto total asciende a 2.500.000 euros distribuidos según criterios de población y desempleo.",
+  "paraQuien": "Ayuntamientos y Entidades Locales Menores de la provincia de Toledo con menos de 20.000 habitantes.",
+  "cuantia": "Variable según municipio, con un mínimo de 6.000 euros y un límite máximo de 45.000 euros para la anualidad 2026.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto en el BOP de Toledo.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Pertenecer a un municipio o entidad local menor de la provincia de Toledo con población inferior a 20.000 habitantes.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Hallarse al corriente en el cumplimiento de obligaciones por reintegro de subvenciones.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "empleo",
+   "ayuntamientos",
+   "toledo",
+   "subvencion",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:06:58.461Z"
+ },
  "iaIntentos": 0
 }

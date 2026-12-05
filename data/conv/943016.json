@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:15.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la organización de acontecimientos de contenido cultural digital en Cataluña para el año 2027. Está dirigida a pymes, personas físicas que desarrollan actividad económica y otros colectivos en régimen de concurrencia competitiva. Cuenta con un presupuesto total de 1.750.000,00 euros distribuidos entre las anualidades de 2027 y 2028.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica, así como personas físicas que no desarrollan actividad económica y entidades públicas.",
+  "cuantia": "1.750.000,00 euros de dotación máxima total para la convocatoria.",
+  "plazo": "Del 26 de noviembre al 17 de diciembre del 2026, finalizando a las 14:00:00 horas.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Realizar la tramitación exclusivamente por vía electrónica utilizando el sistema de firma electrónica.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Cumplir con las bases generales y específicas reguladoras de la convocatoria.",
+   "Disponer de los mecanismos de identificación y firma electrónica admitidos."
+  ],
+  "tags": [
+   "cultura digital",
+   "cataluña",
+   "subvencion",
+   "eventos",
+   "pymes",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:11:37.560Z"
+ },
  "iaIntentos": 0
 }

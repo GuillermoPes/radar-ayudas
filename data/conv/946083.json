@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:18.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Valle de Mena concede subvenciones dirigidas a asociaciones sin ánimo de lucro para financiar parcialmente actividades de carácter social y municipal. La ayuda cubre un máximo del 50% del coste de la actividad y cuenta con un presupuesto total de 15.000 euros.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro domiciliadas en el municipio de Valle de Mena.",
+  "cuantia": "Hasta el 50% del coste de la actividad subvencionada, dentro de un presupuesto total de 15.000 euros.",
+  "plazo": "A partir del día siguiente de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": "2026-12-25",
+  "requisitos": [
+   "Estar formal y legalmente constituidas e inscritas con al menos un año de antelación.",
+   "Estar domiciliadas en el municipio del Valle de Mena y tener datos actualizados en el Registro Municipal.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber justificado debidamente ayudas recibidas en el año anterior."
+  ],
+  "tags": [
+   "subvencion",
+   "valledemena",
+   "asociaciones",
+   "social",
+   "ayuntamiento",
+   "burgos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:50.318Z"
+ },
  "iaIntentos": 1
 }

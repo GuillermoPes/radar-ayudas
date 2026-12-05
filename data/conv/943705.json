@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:39.594Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la modernización de la flota de autotaxis y eurotaxis en la Ciudad Autónoma de Ceuta. Está dirigida a personas físicas titulares de licencias municipales de taxi para la adquisición de vehículos eficientes, adaptación de eurotaxis e instalación de sistemas de seguridad. El presupuesto total asciende a 75.402,75 euros.",
+  "paraQuien": "Personas físicas titulares de licencia municipal de autotaxi o eurotaxi en Ceuta.",
+  "cuantia": "Hasta el 50% para vehículos CERO Emisiones (máximo 17.500 €), 35% para vehículos ECO (máximo 9.800 €), 50% para adaptación de Eurotaxi (máximo 7.000 €) y 50% para videovigilancia (máximo 100 €).",
+  "plazo": "Del 11 de enero de 2027 a las 08:00 horas hasta el 29 de enero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Ser titular de licencia municipal de autotaxi o eurotaxi otorgada por la Ciudad Autónoma de Ceuta.",
+   "Ejecutar alguna de las inversiones subvencionables previstas.",
+   "Haber realizado y abonado las inversiones desde el 1 de enero de 2026.",
+   "Presentar la solicitud obligatoriamente por medios electrónicos a través de la sede electrónica de PROCESA."
+  ],
+  "tags": [
+   "taxi",
+   "transporte",
+   "movilidad",
+   "ceuta",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:03:50.544Z"
+ },
  "iaIntentos": 0
 }

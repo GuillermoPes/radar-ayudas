@@ -76,6 +76,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:28.657Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas y premios destinados a fomentar la participación de asociaciones, comparsas y grupos en los actos del Carnaval de Laredo 2027. La cuantía total del crédito municipal es de 7.250 euros para los participantes en los desfiles y eventos programados.",
+  "paraQuien": "Asociaciones, entidades legalmente constituidas y grupos ocasionales o espontáneos participantes en el Carnaval de Laredo.",
+  "cuantia": "Crédito total de 7.250 euros en el presupuesto municipal.",
+  "plazo": "Del 25 de enero al 2 de febrero de 2027.",
+  "finSolicitud": "2027-02-02",
+  "requisitos": [
+   "Estar constituido como asociación, entidad o grupo ocasional o espontáneo.",
+   "Designar un representante facultado en caso de grupos ocasionales.",
+   "Intervenir en los actos programados para los días 6 y 13 de febrero de 2027.",
+   "Presentar la solicitud ajustada al modelo establecido dentro del plazo."
+  ],
+  "tags": [
+   "carnaval",
+   "laredo",
+   "ayudas",
+   "cultura",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:14:15.114Z"
+ },
  "iaIntentos": 0
 }

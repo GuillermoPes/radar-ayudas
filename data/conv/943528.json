@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:09.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Campaña comercial de dinamización y apoyo al consumo local en Benigànim mediante un sorteo de premios dirigido a compradores. Se sortean un total de 14.101,85 euros en bruto distribuidos en diferentes premios que deberán destinarse a nuevas compras en los establecimientos adheridos.",
+  "paraQuien": "Personas físicas mayores de 18 años que realicen compras en los establecimientos locales adheridos.",
+  "cuantia": "14.101,85 euros en total, con premios individuales de 250, 500 y 1.000 euros netos.",
+  "plazo": "Del 18 de diciembre de 2026 al 6 de enero de 2027 para el desarrollo de la campaña y consumo de los premios.",
+  "finSolicitud": "2027-01-06",
+  "requisitos": [
+   "Realizar una compra igual o superior a 10 euros en un establecimiento adherido.",
+   "Conservar el tiquet de compra y rellenar la papereta de participación correctamente.",
+   "Destinar el importe neto del premio a nuevas compras en los establecimientos adheridos.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social en caso de resultar premiado."
+  ],
+  "tags": [
+   "comercio local",
+   "benigánim",
+   "sorteo",
+   "navidad",
+   "valencia",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:53.028Z"
+ },
  "iaIntentos": 0
 }

@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:18.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la organización de congresos, convenciones y eventos profesionales presenciales en Castilla-La Mancha. Está dirigida a entidades y autónomos que organicen este tipo de turismo de reuniones. La cuantía varía entre 2.000 y 10.000 euros por evento según el número de participantes.",
+  "paraQuien": "Entidades públicas o privadas, autónomos y pymes que organicen eventos profesionales y de turismo de reuniones en Castilla-La Mancha.",
+  "cuantia": "Hasta 10.000 euros por evento según asistencia y un máximo de 28.000 euros por entidad beneficiaria.",
+  "plazo": "Desde el 25 de noviembre de 2026 hasta el 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Realizar el evento profesional de forma presencial en el ámbito territorial de Castilla-La Mancha.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de un plan de prevención de riesgos laborales cuando resulte obligatorio.",
+   "Elaborar y aplicar un Plan de igualdad cuando sea obligatorio por normativa."
+  ],
+  "tags": [
+   "turismo",
+   "mice",
+   "congresos",
+   "castilla la mancha",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:11:43.106Z"
+ },
  "iaIntentos": 0
 }

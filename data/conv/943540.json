@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:07.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de investigación en ciencia aplicada a iniciar en el año 2027 en Castilla y León. Cuenta con un presupuesto total de 5.400.000 euros y está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "Presupuesto total de la convocatoria de 5.400.000 euros.",
+  "plazo": "Del 25 de noviembre de 2026 al 21 de diciembre de 2026.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Presentar un proyecto de investigación en ciencia aplicada a iniciar en el año 2027.",
+   "Cumplir con los plazos de solicitud establecidos."
+  ],
+  "tags": [
+   "investigación",
+   "ciencia",
+   "castilla y león",
+   "feder",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:41.694Z"
+ },
  "iaIntentos": 0
 }

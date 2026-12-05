@@ -69,6 +69,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:53.624Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actuaciones en edificios residenciales de Manresa para la rehabilitación de elementos comunes, mejora de accesibilidad y supresión del suministro de agua por aforo. Está dirigida a comunidades de propietarios y personas propietarias en el área de atención especial, con porcentajes de ayuda que varían según el tipo de beneficiario y condiciones sociales.",
+  "paraQuien": "Comunidades de propietarios y personas físicas o jurídicas propietarias en el centro histórico de Manresa.",
+  "cuantia": "Porcentaje variable según beneficiario (entre un 25% y un 55% general, ampliable hasta el 85% o 100% por criterios sociales), sujeto a importes máximos por vivienda según sublínea.",
+  "plazo": "Abierta hasta el 31 de diciembre de 2026 o hasta agotar el crédito presupuestario.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Inmueble ubicado en el Área de Atención Especial del centro histórico de Manresa.",
+   "Disponer de Informe de Inspección Técnica del Edificio (IITE) o Certificado de Aptitud vigente sin deficiencias graves no resueltas.",
+   "Al menos el 70% de la superficie sobre rasante (excluida planta baja) destinada a vivienda.",
+   "Las actuaciones no pueden haberse iniciado antes del 2 de marzo de 2026."
+  ],
+  "tags": [
+   "rehabilitación",
+   "accesibilidad",
+   "vivienda",
+   "manresa",
+   "ayuda local",
+   "eficiencia energética"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:33.226Z"
+ },
  "iaIntentos": 0
 }

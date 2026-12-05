@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:32.660Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia gastos de material, montaje y disfraces para la participación en el concurso de carrozas y comparsas de la Cabalgata de Reyes 2027 de Arroyomolinos. Está dirigida a asociaciones, fundaciones, peñas, comerciantes, centros educativos y colectivos inscritos. El presupuesto total destinado es de 17.000 euros.",
+  "paraQuien": "Asociaciones, fundaciones, peñas, comerciantes, centros educativos y colectivos inscritos en Arroyomolinos.",
+  "cuantia": "Máximo de 500 euros por carroza y 200 euros por comparsa, con un presupuesto global de 17.000 euros.",
+  "plazo": "Del 25 de noviembre al 16 de diciembre de 2026.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Presentar la solicitud y la documentación en el plazo establecido entre el 25 de noviembre y el 16 de diciembre de 2026.",
+   "Cumplir con las dimensiones establecidas para las carrozas o contar con un mínimo de 10 participantes en la modalidad de comparsa.",
+   "La temática debe ser de contenido navideño o infantil.",
+   "Justificar la correcta inversión de la subvención realizada hasta el 22 de enero de 2027."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "arroyomolinos",
+   "navidad",
+   "carrozas",
+   "comparsas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:12:00.323Z"
+ },
  "iaIntentos": 0
 }

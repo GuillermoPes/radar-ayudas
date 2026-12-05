@@ -50,6 +50,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:34.652Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Toledo convoca el concurso de elementos colgantes para premiar nueve propuestas de diseño urbano que mejoren el Casco Histórico. Está dirigido a cualquier persona física, jurídica, asociación o agrupación interesada. Se reparten un total de 15.000 euros en premios.",
+  "paraQuien": "Personas físicas, jurídicas, asociaciones o agrupaciones interesadas en el diseño urbano de Toledo.",
+  "cuantia": "15.000 euros en total repartidos en 9 premios: dos primeros de 3.000 €, dos segundos de 2.000 € y cinco terceros de 1.000 €.",
+  "plazo": "Hasta el 9 de diciembre de 2026 inclusive.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Presentar una memoria descriptiva con el diseño, materiales, colores y proceso de fabricación de los elementos colgantes.",
+   "Plantear la ubicación y características de los elementos para el recorrido establecido en el Casco Histórico de Toledo.",
+   "Incluir los datos de la persona representante en la documentación presentada.",
+   "Registrar la propuesta en el Ayuntamiento de Toledo y depositar las maquetas o muestras en las dependencias del Área de Urbanismo."
+  ],
+  "tags": [
+   "toledo",
+   "concurso",
+   "diseño",
+   "urbanismo",
+   "premios",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:12:04.833Z"
+ },
  "iaIntentos": 0
 }

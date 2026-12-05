@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:27.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de prestaciones económicas individualizadas en materia de servicios sociales (PEISS) del Ayuntamiento de Burjassot para el ejercicio 2026. Financia situaciones de extrema necesidad y necesidades básicas de individuos o unidades de convivencia sin recursos suficientes. Cuenta con un presupuesto total de 123.683,30 euros.",
+  "paraQuien": "Personas físicas residentes en Burjassot que no desarrollan actividad económica y se hallan en situación de extrema necesidad.",
+  "cuantia": "123.683,30 euros en total para la convocatoria.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP hasta el 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar empadronado y residir de forma habitual en el municipio de Burjassot.",
+   "Disponer de una renta de la unidad de convivencia no superior a la establecida en el Anexo I de la convocatoria.",
+   "Tener valorada la situación de necesidad e idoneidad social por los profesionales de Trabajo Social municipales.",
+   "No disponer de ningún otro tipo de ayuda o beneficio para el mismo fin concedido por organismo público o privado."
+  ],
+  "tags": [
+   "servicios sociales",
+   "burjassot",
+   "ayudas de emergencia",
+   "prestaciones económicas",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:00:01.631Z"
+ },
  "iaIntentos": 0
 }

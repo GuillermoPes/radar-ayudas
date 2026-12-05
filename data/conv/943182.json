@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:25.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Níjar financia actividades de promoción del deporte en régimen de concurrencia competitiva. Está destinada a PYMEs y personas físicas que desarrollan actividad económica en el sector de actividades artísticas, deportivas y de entretenimiento. El presupuesto total asignado para la convocatoria asciende a 75.000 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector de actividades artísticas, deportivas y de entretenimiento.",
+  "cuantia": "75.000 euros en total para la convocatoria.",
+  "plazo": "Del 23 de noviembre de 2026 al 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Desarrollar actividad económica en el sector de actividades artísticas, deportivas y de entretenimiento.",
+   "Cumplir con los requisitos establecidos en las bases reguladoras para la promoción del deporte.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "nijar",
+   "almeria",
+   "autonomos",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:09:31.932Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:57.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda excepcional dirigida a las explotaciones ganaderas de ovino, caprino, vacuno y equino en Navarra para paliar los perjuicios económicos causados por la sequía de 2026. Financia sobrecostes y pérdidas de rentabilidad mediante un importe único por cabeza de ganado con un límite de 10.000 euros por beneficiario.",
+  "paraQuien": "Titulares de explotaciones ganaderas de ovino, caprino, vacuno y equino en Navarra.",
+  "cuantia": "Importe unitario por animal según especie (50€ vacuno de carne y equino, 30€ vacuno de leche, 10€ ovino, 8€ caprino), con un máximo de 10.000 euros por beneficiario y exclusión si la ayuda es inferior a 300 euros.",
+  "plazo": "Hasta el 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar inscrito en el Registro General de Explotaciones Ganaderas de Navarra (REGA) y radicado en la comunidad.",
+   "Haber presentado la Solicitud Única de la PAC 2026.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir con las clasificaciones zootécnicas elegibles a fecha 31 de julio de 2026."
+  ],
+  "tags": [
+   "ganadería",
+   "sequía",
+   "navarra",
+   "ayudas",
+   "subvención",
+   "agrario"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:58:05.830Z"
+ },
  "iaIntentos": 0
 }

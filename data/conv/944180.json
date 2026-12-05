@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:32.575Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa concedida por el Instituto de la Cultura y las Artes de Sevilla (ICAS) a la Fundación José Manuel Lara para financiar el programa cultural de acompañamiento lector 'LEER+'. Cuenta con un presupuesto total de 21.000 euros para el desarrollo de la actividad durante el año 2026 en Sevilla.",
+  "paraQuien": "Fundación José Manuel Lara",
+  "cuantia": "21.000 euros",
+  "plazo": "Del 1 de enero al 31 de diciembre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los objetivos y ejecutar el proyecto en el plazo establecido",
+   "Justificar ante el ICAS la realización de la actividad y el cumplimiento de la finalidad",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social",
+   "Dar adecuada publicidad al carácter público de la financiación con el logotipo del ICAS"
+  ],
+  "tags": [
+   "cultura",
+   "sevilla",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:56:55.281Z"
+ },
  "iaIntentos": 0
 }

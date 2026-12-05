@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:23.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de la Diputación Foral de Bizkaia dirigidas a financiar proyectos de participación ciudadana y social promovidos por entidades locales. El presupuesto total asciende a 400.000 euros y cubre hasta el 80% del coste de la actividad.",
+  "paraQuien": "Entidades locales de Bizkaia (municipios y mancomunidades).",
+  "cuantia": "Hasta 12.000 euros por proyecto (máximo 80% del coste total).",
+  "plazo": "Del 25 de enero de 2027 al 12 de febrero de 2027 a las 13:30 horas.",
+  "finSolicitud": "2027-02-12",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias, frente a la Seguridad Social y por reintegro de subvenciones.",
+   "No haber sido sancionada en firme por vulneración del derecho a la igualdad y no discriminación por razón de sexo.",
+   "Presentar el proyecto de participación dentro de las áreas de actuación subvencionables.",
+   "Formalizar la solicitud exclusivamente a través de la sede electrónica de la Diputación Foral de Bizkaia."
+  ],
+  "tags": [
+   "bizkaia",
+   "participacion ciudadana",
+   "entidades locales",
+   "subvencion",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:56:09.786Z"
+ },
  "iaIntentos": 0
 }

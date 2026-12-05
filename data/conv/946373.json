@@ -50,6 +50,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:29.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia el mantenimiento de explotaciones de bovino de leche en las Illes Balears y apoya los procesos de digitalización en su gestión. Está dirigida a titulares de explotaciones ganaderas y cuenta con un presupuesto total de 395000 euros para el sector.",
+  "paraQuien": "Titulares de explotaciones ramaderes de boví de llet o mixta a les Illes Balears.",
+  "cuantia": "Variable según módulos por vaca reproductora y litros de leche producidos, con un límite máximo de 50000 euros por beneficiario.",
+  "plazo": "Desde el día siguiente a la publicación de la Resolución en el BOIB hasta el 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Estar inscrito y actualizado en el Registro de Explotaciones Ganaderas (REGA) como titular de una explotación de bovino de leche o mixta dentro del año 2025.",
+   "Tener la explotación ubicada en las Illes Balears.",
+   "Haber producido leche durante el año 2025 y tener los datos actualizados en el sistema INFOLAC.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "bovino",
+   "leche",
+   "ganadería",
+   "digitalización",
+   "baleares",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:04.056Z"
+ },
  "iaIntentos": 1
 }

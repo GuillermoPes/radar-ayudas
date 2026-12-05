@@ -57,6 +57,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:48.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para el desarrollo de proyectos de doctorado industrial financiando actividades de investigación en colaboración entre el entorno empresarial y académico. Va dirigido a empresas, pymes y personas físicas con actividad económica. La cuantía máxima es de hasta 71.500 euros para proyectos cofinanciados y 39.800 euros para proyectos específicos.",
+  "paraQuien": "Empresas, pymes y personas físicas que desarrollan actividad económica.",
+  "cuantia": "Hasta 71.500,00 € para proyectos cofinanciados y hasta 39.800,00 € para proyectos específicos.",
+  "plazo": "Desde el 2026-12-01 hasta el 2027-01-26 a las 14:00 horas.",
+  "finSolicitud": "2027-01-26",
+  "requisitos": [
+   "Presentar la solicitud de forma telemática con los formularios y anexos requeridos.",
+   "Aportar los certificados académicos de la persona candidata.",
+   "Disponer del documento d’admissió al doctorat o matrícula de doctorat.",
+   "Presentar el convenio de colaboración entre las entidades de l’entorn empresarial y l’acadèmic."
+  ],
+  "tags": [
+   "doctorado industrial",
+   "investigación",
+   "subvención",
+   "cataluña",
+   "pyme",
+   "i+d"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:57:41.102Z"
+ },
  "iaIntentos": 0
 }

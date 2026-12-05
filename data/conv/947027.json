@@ -63,6 +63,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:22.638Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Begues financia la adquisición de productos y servicios en comercios locales para crear paneras destinadas a los ganadores de un sorteo navideño. Está dirigida a establecimientos y clientes de la campaña comercial local. El presupuesto máximo asciende a 10.000 euros.",
+  "paraQuien": "Comercios locales y ciudadanía participante en la campaña de Navidad en Begues.",
+  "cuantia": "Máximo de 10.000 euros en total para la línea de subvenciones destinadas a las paneras.",
+  "plazo": "Del 5 de diciembre de 2026 al 5 de enero de 2027.",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "Realizar una compra en los establecimientos colaboradores durante el periodo de la campaña.",
+   "Cumplimentar la butlleta con los datos de contacto y depositarla en la urna del establecimiento.",
+   "No incurrir en causa de prohibición para obtener subvenciones según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "begues",
+   "sorteo",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:46:46.970Z"
+ },
  "iaIntentos": 0
 }

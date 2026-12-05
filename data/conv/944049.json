@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:09.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de emergencia social del Ayuntamiento de Xove para cubrir necesidades básicas, imprevistos o situaciones de vulnerabilidad grave. Van dirigidas a personas físicas o unidades familiares con escasez de recursos y se conceden por concurrencia no competitiva con un presupuesto total de 7.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y unidades familiares en situación de vulnerabilidad o exclusión social en Xove.",
+  "cuantia": "Variable según el concepto solicitado y el tamaño de la unidad familiar, con un presupuesto total de la convocatoria de 7.000 euros.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado y residir efectivamente en el Concello de Xove con al menos seis meses de antelación al hecho causante (salvo urgente necesidad social).",
+   "Carecer de recursos económicos suficientes para hacer frente a los gastos específicos solicitados.",
+   "Presentar la solicitud en el modelo establecido acompañada de la documentación requerida (DNI, libro de familia y justificantes de ingresos)."
+  ],
+  "tags": [
+   "emergencia social",
+   "ayuntamiento de xove",
+   "ayudas sociales",
+   "lugo",
+   "vulnerabilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:59:16.000Z"
+ },
  "iaIntentos": 0
 }

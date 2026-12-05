@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:39.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar los gastos de transporte y eliminación de subproductos animales no destinados al consumo humano (SANDACH) derivados de acciones cinegéticas de caza mayor colectiva. Está destinada a Sociedades Locales de Cazadores titulares de cotos en Extremadura y cubre el 50% de los gastos admisibles con un máximo de 400 euros por entidad.",
+  "paraQuien": "Sociedades Locales de Cazadores titulares de cotos en la Comunidad Autónoma de Extremadura.",
+  "cuantia": "El 50% de los gastos subvencionables con un límite máximo de 400 euros por entidad beneficiaria y convocatoria.",
+  "plazo": "15 días hábiles desde el día siguiente al de la finalización del periodo hábil para caza mayor, iniciándose el 22 de febrero de 2027.",
+  "finSolicitud": "2027-03-15",
+  "requisitos": [
+   "Estar inscrita en el Registro de Sociedades Locales de Cazadores a fecha de finalización del plazo de solicitudes.",
+   "Contar con un Plan Técnico de Caza aprobado y vigente que incluya acciones de caza mayor colectiva o haberlo presentado.",
+   "Disponer de un nombramiento de representante o apoderado único de la entidad titular del coto.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "caza",
+   "sandach",
+   "extremadura",
+   "subvencion",
+   "cotos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:10:15.751Z"
+ },
  "iaIntentos": 0
 }

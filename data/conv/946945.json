@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:37.627Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios literarios del Ayuntamiento de Cerdanyola del Vallès dirigida a personas físicas sin actividad económica para subvencionar y premiar obras originales e inéditas en lengua catalana. El presupuesto total de la convocatoria asciende a 4.500 euros distribuidos entre las diferentes categorías de premios.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "4.500 euros en total (según la categoría, premios de 3.000 €, 1.000 € o 500 €).",
+  "plazo": "Del 11 de diciembre de 2026 al 5 de febrero de 2027.",
+  "finSolicitud": "2027-02-05",
+  "requisitos": [
+   "Presentar obras originales, escritas en lengua catalana e inéditas.",
+   "No haber sido escritas ni traducidas mediante inteligencia artificial.",
+   "No haber ganado convocatorias anteriores del mismo premio.",
+   "Presentar una única obra por autor bajo pseudónimo."
+  ],
+  "tags": [
+   "premios literarios",
+   "cultura",
+   "creación artística",
+   "ayuntamiento",
+   "barcelona",
+   "catalán"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:47:28.830Z"
+ },
  "iaIntentos": 0
 }

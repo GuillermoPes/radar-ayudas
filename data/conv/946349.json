@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:56.640Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia estancias de movilidad internacional para docencia o formación del personal docente e investigador (PDI) y del personal técnico, de gestión y de administración y servicios (PTGAS) de la Universidad de Córdoba en terceros países no asociados al programa Erasmus+. El presupuesto total asciende a 80.000 euros para la concesión de 28 ayudas individuales.",
+  "paraQuien": "Personal docente e investigador (PDI) y personal técnico, de gestión y administración y servicios (PTGAS) de la Universidad de Córdoba.",
+  "cuantia": "80.000 euros en total. Las ayudas individuales incluyen 190 euros por día de actividad y de viaje, más una ayuda de viaje variable según la distancia.",
+  "plazo": "Quince días hábiles a partir del día hábil siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Universidad de Córdoba.",
+  "finSolicitud": "2026-12-29",
+  "requisitos": [
+   "Pertenecer a la plantilla de la Universidad de Córdoba como PDI o PTGAS.",
+   "Hallarse en situación administrativa de servicio activo en la UCO.",
+   "Contar con la documentación específica exigida, incluyendo la carta de invitación de la institución de destino y la memoria breve.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social o presentar declaración responsable."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "cordoba",
+   "movilidad",
+   "pdi",
+   "ptgas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:17.753Z"
+ },
  "iaIntentos": 0
 }

@@ -57,6 +57,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:15.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la decoración navideña de escaparates en establecimientos comerciales para potenciar la imagen del municipio. Va dirigido a negocios locales con escaparate a la calle y reparte tres premios de 300, 200 y 100 euros.",
+  "paraQuien": "Establecimientos comerciales y personas físicas con actividad económica en Castroverde que dispongan de escaparate a la calle.",
+  "cuantia": "Primer premio de 300 euros, segundo premio de 200 euros y tercer premio de 100 euros, acompañados de diploma acreditativo.",
+  "plazo": "Hasta el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Disponer de un establecimiento comercial en el municipio de Castroverde con escaparate expuesto a la calle.",
+   "Presentar la solicitud de inscripción junto con una o varias fotografías en formato digital del escaparate.",
+   "Mantener la decoración y el cartel acreditativo de participante visibles desde el 11 de diciembre hasta el 7 de enero.",
+   "Justificar el gasto del premio mediante tickets o facturas antes del 31 de enero."
+  ],
+  "tags": [
+   "navidad",
+   "escaparates",
+   "comercio",
+   "premios",
+   "castroverde"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:55:42.080Z"
+ },
  "iaIntentos": 0
 }

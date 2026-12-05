@@ -104,6 +104,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:11.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas públicas dirigidas a financiar actividades de difusión, fomento e investigación en el ámbito de la arquitectura. Está destinada a personas físicas y jurídicas, incluyendo PYMES y autónomos, con residencia fiscal en España. Cuenta con un presupuesto total de 3.000.000,00 euros para apoyar proyectos en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas físicas, jurídicas y PYMES que desarrollen actividades económicas, así como entidades sin ánimo de actividad económica y universidades.",
+  "cuantia": "3.000.000,00 euros de presupuesto máximo total para la convocatoria.",
+  "plazo": "Cuarenta días hábiles a partir del día siguiente a la publicación del extracto en el BOE.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Tener residencia fiscal en España y encontrarse legalmente constituida a la fecha de finalización del plazo de solicitudes.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud y la documentación requerida exclusivamente por vía electrónica a través de la sede del MIVAU.",
+   "No encontrarse incurso en ninguna de las prohibiciones previstas en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "arquitectura",
+   "subvencion",
+   "cultura",
+   "investigacion",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:54:48.763Z"
+ },
  "iaIntentos": 1
 }

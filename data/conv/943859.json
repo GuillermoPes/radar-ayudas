@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:59.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Cadrete para los concursos navideños de belenes, postales y decoración e iluminación navideña del año 2026. Financia premios en metálico para personas físicas y jurídicas que participen en las diferentes modalidades navideñas. Las cuantías varían según el concurso.",
+  "paraQuien": "Personas físicas y jurídicas.",
+  "cuantia": "Premios de entre 50 y 300 euros según la categoría y concurso específico.",
+  "plazo": "Del 23 de noviembre de 2026 al 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "No estar incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud y documentación requerida dentro de plazo.",
+   "Cumplir con las bases específicas de cada concurso navideño."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "premios",
+   "cadrete",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:01:57.595Z"
+ },
  "iaIntentos": 0
 }

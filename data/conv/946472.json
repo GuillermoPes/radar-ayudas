@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:18.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar la contratación de personal investigador postdoctoral procedente de Estados Unidos de América para su incorporación al sistema catalán de ciencia y tecnología. El presupuesto total de la convocatoria asciende a 1.948.487,20 euros para conceder un máximo de once ayudas. Cada ayuda cuenta con un importe de 177.135,20 euros para cubrir costes de contratación, indemnización, complementos y gastos de traslado.",
+  "paraQuien": "Universidades del sistema universitario de Catalunya, centros de investigación, fundaciones hospitalarias e infraestructuras de recerca acreditadas.",
+  "cuantia": "177.135,20 euros por cada ayuda otorgada.",
+  "plazo": "Del día siguiente de la publicación hasta el 20/01/2027 a las 14:00 horas para solicitudes provisionales.",
+  "finSolicitud": "2027-01-20",
+  "requisitos": [
+   "Estar en posesión de los requisitos establecidos en las bases reguladoras para entidades y personas solicitantes.",
+   "Presentar el formulario normalizado junto con el documento annex obligatorio.",
+   "Incorporar personal investigador postdoctoral provinent de Estados Unidos de América.",
+   "Tramitar la solicitud de manera telemática a través de la Seu electrònica."
+  ],
+  "tags": [
+   "investigación",
+   "postdoctoral",
+   "cataluña",
+   "subvención",
+   "ciencia",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:50:12.964Z"
+ },
  "iaIntentos": 0
 }

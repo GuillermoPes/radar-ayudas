@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:20.639Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia acciones de formación en materia de prevención de riesgos laborales y fomento de la cultura preventiva en Andalucía. Está dirigida a personas jurídicas que no desarrollan actividad económica con un presupuesto total de 700.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en Andalucía.",
+  "cuantia": "700.000 euros de presupuesto total.",
+  "plazo": "Desde el día siguiente al de la publicación en BOJA hasta el 1 de febrero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Desarrollar acciones de formación en materia de prevención de riesgos laborales",
+   "Fomentar la cultura preventiva"
+  ],
+  "tags": [
+   "prevencion",
+   "riesgos",
+   "laborales",
+   "andalucia",
+   "formacion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:46:37.835Z"
+ },
  "iaIntentos": 0
 }

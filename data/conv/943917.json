@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:46.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la IV edición del maratón fotográfico nocturno navideño en Sisante (año 2026), destinada a premiar obras fotográficas originales realizadas durante el evento. Financia premios en metálico mediante cheques canjeables en el comercio local de Sisante por un total máximo de 150 euros.",
+  "paraQuien": "Personas físicas aficionadas a la fotografía de todas las edades.",
+  "cuantia": "150 euros en total (premios de 60 y 30 euros para la categoría de cámara fotográfica, y de 40 y 20 euros para la de otros dispositivos digitales).",
+  "plazo": "Desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Cuenca hasta el 29 de diciembre de 2026 a las 18:50 horas.",
+  "finSolicitud": "2026-12-29",
+  "requisitos": [
+   "Inscribirse en el modelo oficial aportando la solicitud de inscripción y declaración responsable.",
+   "Realizar las fotografías durante el maratón nocturno el 29 de diciembre de 2026 cumpliendo las condiciones técnicas.",
+   "No incurrir en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social mediante declaración responsable."
+  ],
+  "tags": [
+   "fotografia",
+   "navidad",
+   "concurso",
+   "cultura",
+   "sisante",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:01:12.346Z"
+ },
  "iaIntentos": 0
 }

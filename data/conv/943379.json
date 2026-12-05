@@ -77,6 +77,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:37.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Concurso de Villancicos de Navidad 2026 del Ayuntamiento de A Laracha para estimular a las asociaciones y coros del municipio mediante piezas navideñas. Se otorgan premios desde 150€ hasta 500€ y una gratificación de 200€ por participar (máximo 10 participantes). El presupuesto total es de 4.150€.",
+  "paraQuien": "Asociaciones y coros de las parroquias de A Laracha.",
+  "cuantia": "Gratificación de 200€ por participar (máximo 10 entidades) y premios de 150€ a 500€.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Grupos con un mínimo de 5 componentes.",
+   "Duración máxima del villancico de 10 minutos.",
+   "Presentar la solicitud de forma telemática o presencial.",
+   "Nombrar un representante legal si no es una asociación."
+  ],
+  "tags": [
+   "navidad",
+   "cultura",
+   "concurso",
+   "villancicos",
+   "a laracha"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:07:22.101Z"
+ },
  "iaIntentos": 0
 }

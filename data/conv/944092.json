@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:03.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa destinada a financiar la realización de la decimonovena edición del Festival Circada en Sevilla durante el año 2026. Concedida a la entidad Noletia S.L. por un importe total de 65.000 euros para cubrir los costes de programación y actividades culturales.",
+  "paraQuien": "La entidad Noletia, S.L.",
+  "cuantia": "65.000 euros",
+  "plazo": "Del 1 de enero al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Cumplir los objetivos y ejecutar el proyecto del Festival Circada en el plazo establecido.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Justificar la subvención mediante cuenta justificativa con aportación de justificantes de gasto.",
+   "Dar adecuada publicidad al carácter público de la financiación incorporando el logotipo del ICAS."
+  ],
+  "tags": [
+   "cultura",
+   "sevilla",
+   "subvencion",
+   "festival",
+   "circo",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:58:46.225Z"
+ },
  "iaIntentos": 0
 }

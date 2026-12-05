@@ -60,6 +60,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:55.633Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Manresa financia trabajos técnicos y profesionales en inmuebles del centro histórico. Ofrece ayudas de hasta el 100% para la constitución de comunidades, defensa jurídica por impagos y la Inspección Técnica del Edificio (ITE).",
+  "paraQuien": "Comunidades de propietarios, personas físicas o jurídicas propietarias y agrupaciones en el centro histórico de Manresa.",
+  "cuantia": "Máximo de 500 € + 50 € por entidad para administración de fincas, hasta 2.100 € para defensa jurídica, y hasta 850 € para la ITE.",
+  "plazo": "Abierta hasta el 31 de diciembre de 2026 o hasta agotar el presupuesto.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "El inmueble debe estar situado en el área de atención especial del centro histórico de Manresa.",
+   "Las actuaciones no pueden haberse iniciado antes del 2 de marzo de 2026.",
+   "Cumplir con los requisitos establecidos en la cláusula 4 de las bases reguladoras.",
+   "Presentar la documentación general y específica requerida en la convocatoria."
+  ],
+  "tags": [
+   "manresa",
+   "vivienda",
+   "rehabilitacion",
+   "com comunidades",
+   "ite",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:48.451Z"
+ },
  "iaIntentos": 0
 }

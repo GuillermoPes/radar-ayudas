@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:47.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de La Pedraja de Portillo financia la adquisición de prótesis oculares, auditivas y ortopédicas. Cuenta con un presupuesto total de 5.200 euros para los beneficiarios elegibles.",
+  "paraQuien": "Personas físicas residentes en el municipio.",
+  "cuantia": "Hasta agotar el presupuesto total de 5.200 euros de la convocatoria.",
+  "plazo": "Del 27 de noviembre de 2026 al 16 de diciembre de 2026.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Estar empadronado en el municipio.",
+   "Haber adquirido una prótesis ocular, auditiva u ortopédica.",
+   "Presentar la factura de compra correspondiente.",
+   "Declarar otras ayudas recibidas para la misma finalidad."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "prótesis",
+   "ayudas",
+   "salud",
+   "valladolid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:04:28.190Z"
+ },
  "iaIntentos": 0
 }

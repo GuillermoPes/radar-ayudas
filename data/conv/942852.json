@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:00.649Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta campaña navideña fomenta el consumo en el comercio local mediante un concurso con premios para clientes que se pueden canjear en los establecimientos adheridos. El Ayuntamiento destina un presupuesto total de 900 euros repartidos en seis premios de 150 euros cada uno.",
+  "paraQuien": "Comercios locales, bares, restaurantes y establecimientos de Villamanrique de la Condesa.",
+  "cuantia": "900 euros en total, divididos en 6 premios de 150 euros cada uno.",
+  "plazo": "Del 4 de diciembre de 2026 al 5 de enero de 2027.",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "Inscribirse en el Ayuntamiento mediante modelo de solicitud de adhesión.",
+   "Recoger el cartel y las papeletas en el Ayuntamiento de forma presencial.",
+   "Tener en lugar visible para los clientes el distintivo de establecimiento adherido.",
+   "Sellar correctamente las papeletas entregadas a los clientes por sus compras."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "villamanrique",
+   "premios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:13:09.841Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:51.661Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones para financiar actividades en el ámbito de la prevención de riesgos laborales en Castilla-La Mancha durante el ejercicio 2026. Van dirigidas a organizaciones empresariales, sindicales y asociaciones profesionales para fomentar la seguridad, la formación y el cumplimiento normativo. El importe total de la convocatoria asciende a 746.336,23 euros.",
+  "paraQuien": "Organizaciones empresariales, sindicales, fundaciones y asociaciones de autónomos en Castilla-La Mancha.",
+  "cuantia": "746.336,23 euros en total, cubriendo el 100 por ciento del coste subvencionable de las acciones aprobadas según límites por línea.",
+  "plazo": "10 días desde el día siguiente al de la publicación de la resolución en el D.O.C.M.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Tener sede en España y estar legalmente constituidas e inscritas.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de un plan de prevención de riesgos laborales.",
+   "No haber sido sancionado por infracciones muy graves en prevención de riesgos laborales en el año anterior."
+  ],
+  "tags": [
+   "prevención",
+   "riesgos laborales",
+   "castilla la mancha",
+   "autónomos",
+   "formación",
+   "seguridad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:12:48.811Z"
+ },
  "iaIntentos": 0
 }

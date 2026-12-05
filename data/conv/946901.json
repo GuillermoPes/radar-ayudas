@@ -62,6 +62,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:44.641Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda apoya la creación de talleres artesanos y su adaptación a necesidades productivas, comerciales y formativas en Cantabria. Financia inversiones en locales y maquinaria hasta 15.000 euros, así como la asistencia a ferias y cursos de formación hasta 4.000 euros. Está dirigida a personas físicas o jurídicas titulares de empresas artesanas.",
+  "paraQuien": "Personas físicas o jurídicas titulares de empresas artesanas en Cantabria.",
+  "cuantia": "Máximo de 15.000 euros para inversiones y adaptación de locales, y máximo de 4.000 euros para asistencia a ferias y cursos.",
+  "plazo": "Del 2 de enero de 2027 al 31 de julio de 2027.",
+  "finSolicitud": "2027-07-31",
+  "requisitos": [
+   "Estar inscrito en el Registro de artesanos y talleres artesanos de la Comunidad Autónoma de Cantabria.",
+   "Estar dado de alta en la Seguridad Social y en el epígrafe correspondiente del IAE.",
+   "Cumplir los requisitos establecidos en el artículo 13 de la Ley General de Subvenciones.",
+   "Realizar las actuaciones y los pagos dentro del plazo de ejecución establecido."
+  ],
+  "tags": [
+   "artesanía",
+   "cantabria",
+   "subvención",
+   "autónomos",
+   "talleres",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:03.113Z"
+ },
  "iaIntentos": 0
 }

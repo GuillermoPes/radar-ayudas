@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:54.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Barcelona convoca subvenciones destinadas a financiar proyectos y actividades de orquestas sinfónicas o de cámara profesionales y estables para la temporada 2026-2027. El presupuesto total asciende a 140.000 euros y se dirige a entidades privadas sin ánimo de lucro de la demarcación, excluyendo Barcelona ciudad.",
+  "paraQuien": "Personas jurídicas privadas no lucrativas que gestionen orquestras sinfónicas o de cámara profesionales y estables con sede en la demarcación de Barcelona (excluyendo Barcelona ciudad).",
+  "cuantia": "140.000 € en total, con importes individualizados según baremo por puntos y hasta un máximo del 50% del coste total del proyecto.",
+  "plazo": "Hasta el 20 de enero de 2027.",
+  "finSolicitud": "2027-01-20",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente y no tener ánimo de lucro.",
+   "Tener el domicilio social o la condición de orquesta residente en un municipio de la demarcación de Barcelona (excluida Barcelona ciudad).",
+   "Realizar un mínimo de ocho conciertos abiertos al público durante el periodo comprendido entre el 1 de septiembre de 2026 y el 31 de agosto de 2027.",
+   "Acreditar una trayectoria continuada de actividad musical durante al menos las tres temporadas anteriores."
+  ],
+  "tags": [
+   "cultura",
+   "orquesta",
+   "musica",
+   "barcelona",
+   "subvencion",
+   "artes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:53:54.815Z"
+ },
  "iaIntentos": 0
 }

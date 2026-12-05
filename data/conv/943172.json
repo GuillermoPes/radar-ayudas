@@ -79,6 +79,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:27.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas convocadas por el Ayuntamiento de Mairena del Aljarafe para financiar proyectos educativos y actividades complementarias en centros educativos durante el curso 2026/2027. Están destinadas a personas jurídicas sin actividad económica para promover la cultura, el deporte, la inclusión y la convivencia. El presupuesto total de la convocatoria es de 34.000 euros.",
+  "paraQuien": "Centros educativos y personas jurídicas que no desarrollan actividad económica en Mairena del Aljarafe.",
+  "cuantia": "Hasta un total de 34.000 euros para el conjunto de la convocatoria.",
+  "plazo": "Del 24 de noviembre de 2026 al 8 de diciembre de 2026.",
+  "finSolicitud": "2026-12-08",
+  "requisitos": [
+   "Presentar la solicitud y la documentación requerida debidamente firmada de forma electrónica.",
+   "El proyecto debe destinarse a promover cultura, deporte, ocio, medioambiente, convivencia o inclusión.",
+   "Realizar las actividades entre la fecha de resolución definitiva y el 30 de abril de 2027."
+  ],
+  "tags": [
+   "educacion",
+   "ayudas",
+   "mairena del aljarafe",
+   "sevilla",
+   "actividades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:09:36.591Z"
+ },
  "iaIntentos": 0
 }

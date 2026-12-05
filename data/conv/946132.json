@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:10.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar inversiones en transformación, comercialización o desarrollo de productos agroalimentarios en la Comunidad Foral de Navarra. La convocatoria cuenta con un presupuesto total de 13.500.000 euros y busca fomentar la competitividad y la sostenibilidad del sector.",
+  "paraQuien": "Empresas, autónomos y entidades que realicen inversiones en industrias agroalimentarias en Navarra.",
+  "cuantia": "13.500.000 euros de presupuesto total con porcentajes de intensidad según tipo de empresa y proyecto.",
+  "plazo": "Del 11 de enero de 2027 al 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Realizar la inversión subvencionada en Navarra.",
+   "Desarrollar actividades de transformación, comercialización o desarrollo de productos agroalimentarios elegibles.",
+   "Estar inscrito o haber solicitado la inscripción en el Registro Industrial de Navarra cuando proceda.",
+   "No incurrir en las prohibiciones para obtener la condición de beneficiaria según la legislación de subvenciones."
+  ],
+  "tags": [
+   "agroalimentaria",
+   "navarra",
+   "inversion",
+   "industria",
+   "subvencion",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:46.783Z"
+ },
  "iaIntentos": 1
 }

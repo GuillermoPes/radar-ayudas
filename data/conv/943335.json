@@ -77,6 +77,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:45.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de A Laracha convoca el IV Concurso de fachadas y jardines de Navidad 2026 para premiar la decoración navideña de viviendas unifamiliares del municipio. Se establecen premios por valorización del jurado y votación en Facebook, con una cuantía total máxima de 1.200 euros.",
+  "paraQuien": "Viviendas unifamiliares del término municipal de A Laracha que adornen sus casas, fachadas, balcones o jardines.",
+  "cuantia": "Premios de jurado de 400€, 300€ y 200€; premios de Facebook de 150€, 100€ y 50€.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP hasta el 20 de diciembre de 2026 a las 23:59h.",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "La decoración debe estar relacionada con la festividad navideña y ser visible desde el exterior.",
+   "No se permite el uso de fuego o pirotecnia, estando permitida la iluminación.",
+   "La decoración debe permanecer sin variaciones desde el 18 de diciembre de 2026 hasta el 6 de enero de 2027.",
+   "Enviar o aportar una única fotografía para la modalidad de votación en Facebook dentro de plazo."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "a laracha",
+   "fachadas",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:07:39.034Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:26.645Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Badajoz convoca subvenciones destinadas a asociaciones sin fines de lucro para financiar proyectos de actividades educativas, culturales y fiestas populares durante el año 2027. La dotación presupuestaria total asciende a 425.000 euros y la cuantía máxima por proyecto es de 6.000 euros.",
+  "paraQuien": "Asociaciones sin fines de lucro y fundaciones de la provincia de Badajoz.",
+  "cuantia": "Máximo de 6.000 euros por proyecto, con una dotación total de 425.000 euros.",
+  "plazo": "Primera resolución parcial hasta el 28 de enero de 2027 y segunda resolución parcial hasta el 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente de asociaciones o fundaciones.",
+   "Tener capacidad jurídica y de obrar, con domicilio social en la provincia de Badajoz o delegación permanente.",
+   "Carecer de fines de lucro y tener entre sus fines estatutarios actividades culturales y/o educativas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cultura",
+   "educación",
+   "badajoz",
+   "subvención",
+   "asociaciones",
+   "fiestas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:14:11.988Z"
+ },
  "iaIntentos": 0
 }

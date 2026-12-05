@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:40.637Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de plazas y ayudas económicas de movilidad internacional Erasmus+ (acción KA131) y becas complementarias para estudiantes de la Universidad de Alicante durante el curso académico 2027-28. Está destinada al alumnado de grado y máster para realizar una estancia de estudios en universidades europeas con reconocimiento académico. El presupuesto total estimado asciende a 2.600.000 euros.",
+  "paraQuien": "Alumnado matriculado en titulaciones oficiales de Grado o Máster en la Universidad de Alicante.",
+  "cuantia": "Máximo de 2.600.000 euros distribuidos entre ayudas SEPIE, Becas Santander (1.000 euros cada una) y ayudas complementarias de la GVA.",
+  "plazo": "Tres plazos: del 11 de diciembre de 2026 al 12 de enero de 2027, del 12 al 25 de mayo de 2027, y del 9 al 22 de septiembre de 2027.",
+  "finSolicitud": "2027-09-22",
+  "requisitos": [
+   "Estar matriculado en la UA en el momento de la solicitud en una titulación oficial de Grado o Máster con oferta de plazas.",
+   "Haber superado 30 créditos en los estudios de Grado en el momento de la solicitud según los plazos establecidos.",
+   "Tener acreditado en la UA el nivel de idioma requerido por la universidad de destino.",
+   "No haber superado el período máximo de estancias Erasmus permitidas según el nivel de estudios."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "movilidad",
+   "becas",
+   "alicante",
+   "estudios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:47:35.396Z"
+ },
  "iaIntentos": 0
 }

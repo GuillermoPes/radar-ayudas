@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:05.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Archidona convoca el concurso de carrozas para la Cabalgata de Reyes Magos 2027. Se reparten premios en metálico para las mejores carrozas según su decoración, originalidad y relación con la festividad. Está dirigido a personas físicas o jurídicas interesadas en participar.",
+  "paraQuien": "Personas físicas o jurídicas interesadas en participar en el concurso de carrozas.",
+  "cuantia": "Un total de 1.000 euros repartidos en tres premios (600 €, 250 € y 150 €).",
+  "plazo": "Desde el día siguiente a la publicación de las bases hasta el lunes 4 de enero de 2027.",
+  "finSolicitud": "2027-01-04",
+  "requisitos": [
+   "Inscribirse en el Registro de Entrada del Ayuntamiento de forma presencial o por Sede Electrónica.",
+   "Cumplimentar el modelo oficial de solicitud.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Archidona.",
+   "Cumplir con las dimensiones y características técnicas establecidas para las carrozas."
+  ],
+  "tags": [
+   "archidona",
+   "reyes magos",
+   "concurso",
+   "carrozas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:58:49.418Z"
+ },
  "iaIntentos": 0
 }

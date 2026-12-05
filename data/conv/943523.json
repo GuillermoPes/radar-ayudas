@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:11.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico y diplomas para los mejores belenes presentados en el concurso navideño del Ayuntamiento de Palencia. Está dirigida tanto a particulares como a entidades sin ánimo de lucro, centros escolares, comercios y empresas del municipio. Los premios principales incluyen 250 euros para los ganadores por categoría y un premio especial de 250 euros al belén más original.",
+  "paraQuien": "Personas físicas, entidades sin ánimo de lucro, centros escolares y comercios o empresas con belenes en Palencia.",
+  "cuantia": "Primer premio de 250 euros y diploma por categoría, segundo premio con diploma, y un premio especial de 250 euros y diploma al belén más original.",
+  "plazo": "Diez días hábiles contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Palencia.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Presentar un único Belén por participante ubicado en el término municipal de Palencia.",
+   "Presentar la solicitud mediante tramitación electrónica en la Sede Electrónica del Ayuntamiento o por los medios previstos.",
+   "Estar al corriente de pagos con la Hacienda Municipal, la Seguridad Social y obligaciones tributarias.",
+   "Mantener el belén terminado y accesible para su visita por el jurado a partir del 15 de diciembre de 2026."
+  ],
+  "tags": [
+   "navidad",
+   "belenes",
+   "palencia",
+   "cultura",
+   "premios",
+   "comercios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:59.187Z"
+ },
  "iaIntentos": 0
 }

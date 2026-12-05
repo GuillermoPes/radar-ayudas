@@ -61,6 +61,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:42.151Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Instituto Energético de Galicia convoca ayudas destinadas a financiar proyectos de mejora de la eficiencia energética y optimización de equipos y procesos en pymes y grandes empresas del sector industrial en Galicia. El presupuesto total asciende a 3.660.000 euros para fomentar una economía baja en carbono. Las actuaciones deben iniciarse una vez presentada la solicitud y cumplir con los requisitos específicos establecidos.",
+  "paraQuien": "Pymes y grandes empresas del sector industrial con domicilio social o centro de trabajo en Galicia.",
+  "cuantia": "Hasta el 90% del coste subvencionable para solicitudes en régimen de minimis, o el 35% bajo el Reglamento de Exención por Categorías (con un incremento del 10% para medianas empresas).",
+  "plazo": "Desde el 22 de diciembre de 2026 hasta el 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Tener domicilio social o centro de trabajo en Galicia y pertenecer a los sectores de actividad subvencionables.",
+   "El investimento mínimo elixible debe ser de 50.000 euros por actuación, sin incluir el IVE.",
+   "No iniciar los trabajos con anterioridad a la fecha de presentación de la solicitud.",
+   "Acreditar una reducción del consumo de energía final mínima del 10% en equipos, instalaciones o procesos para la tipoloxía 1."
+  ],
+  "tags": [
+   "eficiencia energética",
+   "industria",
+   "galicia",
+   "pyme",
+   "subvención",
+   "inega"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:49:26.472Z"
+ },
  "iaIntentos": 0
 }

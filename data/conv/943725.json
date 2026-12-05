@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:33.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Archidona convoca el Concurso de Belenes de Navidad 2026 para premiar los mejores belenes en modalidad familiar y de centros. Los premios oscilan entre los 50 y los 200 euros en metálico junto con diplomas acreditativos.",
+  "paraQuien": "Personas físicas o jurídicas interesadas, incluyendo hogares, instituciones, centros docentes, asociaciones y cofradías.",
+  "cuantia": "Premios en metálico entre 50 € y 200 € según la modalidad (hasta un total de 800 €).",
+  "plazo": "Del 30 de noviembre al 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Inscribirse en el Registro de Entrada del Ayuntamiento de forma presencial o por Sede Electrónica.",
+   "Presentar el modelo oficial de solicitud completado con los datos personales y número de cuenta bancaria.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Archidona."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "belenes",
+   "archidona",
+   "premios",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:03:33.625Z"
+ },
  "iaIntentos": 0
 }

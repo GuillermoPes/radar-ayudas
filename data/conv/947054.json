@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:16.649Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sant Esteve Sesrovires convoca subvenciones destinadas a autónomos y pymes del sector de actividades artísticas, deportivas y de entretenimiento en Barcelona. Cuenta con un presupuesto total de 20.000 euros para la temporada 2026-2027.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector deportivo y de entretenimiento.",
+  "cuantia": "20000 euros de presupuesto total",
+  "plazo": "Del 15 de diciembre de 2026 al 18 de enero de 2027",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Estar matriculado en un programa deportivo para la temporada 2026-2027",
+   "Desarrollar actividad económica dentro del sector subvencionado",
+   "Cumplir con los requisitos de la concurrencia competitiva"
+  ],
+  "tags": [
+   "deportes",
+   "sant esteve sesrovires",
+   "autónomos",
+   "pymes",
+   "subvención"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:46:03.415Z"
+ },
  "iaIntentos": 0
 }

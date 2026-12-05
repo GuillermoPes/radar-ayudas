@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:36.658Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los servicios sociales comunitarios municipales en la provincia de A Coruña para el año 2027. Está dirigida a concellos y entidades locales de menos de 20.000 habitantes para sufragar gastos de personal y del Servizo de Axuda no Fogar (SAF). El presupuesto total asciende a 9.631.311,56 euros.",
+  "paraQuien": "Ayuntamientos y entidades locales de la provincia de A Coruña con menos de 20.000 habitantes.",
+  "cuantia": "9.631.311,56 euros",
+  "plazo": "Del 25 de noviembre de 2026 al 18 de diciembre de 2026",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ser un concello o entidad local de la provincia de A Coruña con menos de 20.000 habitantes.",
+   "Presentar la solicitud de forma telemática a través de la plataforma SUBTEL.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Aportar la documentación requerida, incluyendo el proyecto técnico."
+  ],
+  "tags": [
+   "servicios sociales",
+   "a coruña",
+   "ayuntamientos",
+   "ayuda en el hogar",
+   "subvención",
+   "empleo público"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:12:11.686Z"
+ },
  "iaIntentos": 0
 }

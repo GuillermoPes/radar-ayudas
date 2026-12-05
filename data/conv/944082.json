@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:06.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este decreto convoca el XII Concurso de Relatos Breves organizado por el Ayuntamiento de Cabanillas del Campo. Ofrece premios en forma de vales para canjear por libros u otro material en las librerías locales, dirigidos a personas físicas divididas por franjas de edad.",
+  "paraQuien": "Personas físicas a partir de los 6 años de edad, de cualquier nacionalidad.",
+  "cuantia": "200 euros para las modalidades A, B, C y D; 400 euros para la Modalidad E.",
+  "plazo": "Hasta el 26 de febrero de 2027",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Presentar un máximo de dos obras originales, inéditas y escritas en lengua castellana.",
+   "Extensión máxima de 2 folios mecanografiados a ordenador o manuscritos según la modalidad.",
+   "Entregar la solicitud cumplimentada junto con el relato y el sobre pequeño con los datos personales.",
+   "Cumplir con los requisitos de edad establecidos para cada una de las cinco modalidades."
+  ],
+  "tags": [
+   "concurso",
+   "relatos",
+   "cultura",
+   "premios",
+   "biblioteca",
+   "cabanillas del campo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:58:53.980Z"
+ },
  "iaIntentos": 0
 }

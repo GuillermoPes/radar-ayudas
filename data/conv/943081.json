@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:59.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Cabildo Insular de El Hierro financia el coste del transporte de forrajes y piensos importados a la isla para el ganado. Va dirigida a pymes y personas físicas que desarrollan actividad ganadera en El Hierro, con un presupuesto total de 150.000 euros.",
+  "paraQuien": "PYMEs y personas físicas que ejercen la actividad ganadera en la isla de El Hierro.",
+  "cuantia": "0,07 euros por kilogramo de forraje transportado, con un máximo de 10.000 euros por beneficiario.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación de las bases específicas en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar actualizado en el Registro de Explotaciones Ganaderas (REGA).",
+   "Tener los animales correctamente identificados e inscritos en el RIIA.",
+   "Presentar factura original del transporte de forrajes o certificado de la cooperativa/proveedor.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ganadería",
+   "transporte",
+   "forraje",
+   "el hierro",
+   "subvención",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:11:17.797Z"
+ },
  "iaIntentos": 0
 }

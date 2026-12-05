@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:12.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas destinadas a financiar los gastos de comedor escolar de los meses de septiembre, octubre y noviembre de 2026. La convocatoria cuenta con un presupuesto máximo de 2.810 euros y va dirigida a familias del municipio de Campllong.",
+  "paraQuien": "Familias del municipio de Campllong con niños que asisten al comedor de la escuela local.",
+  "cuantia": "Consignación máxima total de 2.810 € (importe detallado en las bases reguladoras).",
+  "plazo": "Del 1 de diciembre de 2026 al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar empadronat en el municipio de Campllong (como mínimo el menor y uno de los progenitores o tutores) con residencia efectiva.",
+   "Presentar la solicitud mediante el modelo oficial en el plazo establecido.",
+   "No tener deudas tributarias o de otra naturaleza con el Ayuntamiento de Campllong.",
+   "No encontrarse en los supuestos que impiden ser beneficiario según el artículo 13.2 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "comedor escolar",
+   "campllong",
+   "ayudas familias",
+   "educación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:55:18.411Z"
+ },
  "iaIntentos": 0
 }

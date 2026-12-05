@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:48.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de dos becas de prácticas en el departamento de Tecnología Informática y Computación de la Universidad de Alicante, orientadas a los perfiles de Inteligencia Artificial y Robótica. Financian la realización de prácticas formativas remuneradas de 20 horas semanales dentro del proyecto CIAICO de la Generalitat Valenciana. La cuantía asciende a 700 euros brutos mensuales durante un periodo inicial de tres meses.",
+  "paraQuien": "Estudiantes matriculados en el curso académico 2026-2027 en el máster universitario en Inteligencia Artificial o en Automática y Robótica de la Universidad de Alicante.",
+  "cuantia": "700 euros brutos mensuales por beca.",
+  "plazo": "Del 3 de diciembre de 2026 al 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Estar matriculado en el curso 2026-2027 en el máster oficial en Inteligencia Artificial o máster en Automática y Robótica de la Universidad de Alicante.",
+   "No mantener relación contractual de tipo laboral, de prestación de servicios o asimilable con la Universidad de Alicante.",
+   "Cumplir los requisitos de la normativa de prácticas externas de la Universidad de Alicante.",
+   "Disponer de DNI o NIE en vigor."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "inteligencia artificial",
+   "robotica",
+   "alicante",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:04:33.639Z"
+ },
  "iaIntentos": 0
 }

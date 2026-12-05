@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:31.634Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia becas de formación para participantes en los nuevos itinerarios formativos del Proyecto Aquileo+ en Málaga. Está dirigida a personas físicas sin actividad económica que cumplan requisitos de ingresos. El presupuesto total asignado para estas ayudas es de 377.945 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y participan en los itinerarios formativos.",
+  "cuantia": "13,45 euros por persona formada y día de asistencia efectiva, con un importe máximo total de 377.945,00 euros.",
+  "plazo": "Desde el 4 de diciembre de 2026 hasta el 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Carecer al inicio del itinerario de rentas o ingresos mensuales iguales o superiores al 75 % del IPREM.",
+   "Obtener la condición de persona formada.",
+   "Asistir efectivamente a los días del itinerario formativo."
+  ],
+  "tags": [
+   "becas",
+   "formación",
+   "empleo",
+   "málaga",
+   "fse+"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:47:22.908Z"
+ },
  "iaIntentos": 0
 }

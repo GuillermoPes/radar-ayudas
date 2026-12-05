@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:25.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvencion del Ayuntamiento de Fuenlabrada dirigida a asociaciones y entidades ciudadanas para financiar la construccion de carrozas para la Cabalgata de Reyes 2027. La cuantia varia entre 1.100 y 1.500 euros segun las necesidades de grúa de cada entidad.",
+  "paraQuien": "Asociaciones y entidades ciudadanas inscritas en el Registro Municipal de Entidades Ciudadanas de Fuenlabrada.",
+  "cuantia": "1.100 euros para asociaciones que precisan grúa y 1.500 euros para las que no precisan grúa (presupuesto total de 54.000 euros).",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Comunidad de Madrid.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar legalmente constituida y con personalidad jurídica.",
+   "Estar inscrita y con los datos actualizados en el Registro Municipal de Entidades Ciudadanas de Fuenlabrada.",
+   "Estar al corriente de las obligaciones tributarias con el Estado, la Seguridad Social y el Ayuntamiento de Fuenlabrada.",
+   "Presentar la solicitud junto con el impreso, boceto de la carroza, hoja de participación y declaración responsable."
+  ],
+  "tags": [
+   "ayudas",
+   "fuenlabrada",
+   "cultura",
+   "cabalgata",
+   "asociaciones",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:56:20.311Z"
+ },
  "iaIntentos": 0
 }

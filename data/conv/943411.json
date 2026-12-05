@@ -77,6 +77,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:29.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso de postales de Navidad del Ayuntamiento de A Laracha dirigida al alumnado de centros escolares del municipio. El presupuesto global es de 2.000 euros en premios consistentes en juegos, material educativo y libros.",
+  "paraQuien": "Alumnado de educación infantil y primaria de los centros escolares del municipio de A Laracha.",
+  "cuantia": "Importe global aproximado de 2.000 euros en premios de juegos, material educativo y libros.",
+  "plazo": "A partir del día siguiente al de la publicación del extracto en el BOP de A Coruña y hasta el 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Pertenecer al alumnado de educación infantil o primaria de los centros escolares del municipio de A Laracha.",
+   "Presentar el trabajo a través del personal de los centros escolares en la Casa de la Cultura.",
+   "Incluir en la parte posterior de la obra el nombre, apellidos, curso escolar y centro.",
+   "Garantizar que las postales de educación primaria sean diferenciadas para cada participante."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "escolar",
+   "premios",
+   "a laracha",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:07:03.822Z"
+ },
  "iaIntentos": 0
 }

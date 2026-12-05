@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:09.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Segorbe convoca el XLIX Certamen Literario Comarcal para fomentar la creatividad literaria y la lectura. La convocatoria premia obras literarias originales e inéditas divididas en diferentes categorías infantiles, juveniles y de adultos. Las cuantías varían según la categoría premiada, combinando aportaciones en metálico y lotes de libros.",
+  "paraQuien": "Personas físicas nacidas o residentes en la comarca del Alto Palancia, o estudiantes en centros de la misma.",
+  "cuantia": "Premios en metálico desde 10 € hasta 150 €, acompañados en la mayoría de casos por un lote de libros valorado en 30 €.",
+  "plazo": "Hasta el 26 de febrero de 2027 a las 20 horas para categorías infantil y juvenil, y hasta el 28 de febrero de 2027 a las 24 horas para la categoría de adultos.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Presentar trabajos originales e inéditos según las normas específicas de cada categoría.",
+   "Acreditar nacimiento o residencia en la Comarca del Alto Palancia.",
+   "Cumplir con los formatos de extensión, presentación y plazos establecidos en las bases.",
+   "No estar incurso en las prohibiciones para percibir subvenciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "certamen literario",
+   "segorbe",
+   "premios",
+   "cultura",
+   "literatura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:40.470Z"
+ },
  "iaIntentos": 1
 }

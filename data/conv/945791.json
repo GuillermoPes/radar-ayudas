@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:08.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Premi L’H Confidencial de novela negra para el año 2027, promovida por el Ayuntamiento de L'Hospitalet de Llobregat. Financia con 12.000 euros y la publicación de la obra la creación literaria inédita en castellano o catalán. Está dirigida a personas físicas residentes en España que no desarrollen actividad económica.",
+  "paraQuien": "Personas físicas residentes en España que no desarrollan actividad económica.",
+  "cuantia": "12.000 euros más la edición y publicación de la obra.",
+  "plazo": "Del 7 de enero de 2027 al 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Presentar una novela inédita y original de género negro o policíaco, escrita en castellano o catalán.",
+   "Tener una extensión máxima de 300 páginas en formato DIN A4 a doble espacio.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber recibido ningún premio anterior por la misma obra."
+  ],
+  "tags": [
+   "novela negra",
+   "premio literario",
+   "hospitalet",
+   "cultura",
+   "creación literaria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:52:19.621Z"
+ },
  "iaIntentos": 0
 }

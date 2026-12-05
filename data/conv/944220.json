@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:24.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la contratación laboral temporal de personal predoctoral para la realización de proyectos de investigación científica y técnica en la Universidad de Oviedo. Va dirigida a personas físicas que cumplan los requisitos académicos y de titulación exigidos. El presupuesto total asciende a 27.581,62 euros.",
+  "paraQuien": "Personas físicas que cumplan los requisitos académicos y de titulación para contratos predoctorales.",
+  "cuantia": "27.581,62 euros",
+  "plazo": "7 días hábiles a partir del día siguiente de la publicación en el BOPA",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Tener nacionalidad española o de un Estado miembro de la U.E. con derechos equivalentes.",
+   "Cumplir las condiciones académicas o de titulación requeridas.",
+   "Estar matriculado o admitido en un programa oficial de Doctorado de la Universidad de Oviedo."
+  ],
+  "tags": [
+   "investigación",
+   "predoctoral",
+   "universidad",
+   "asturias",
+   "empleo",
+   "beca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:56:14.991Z"
+ },
  "iaIntentos": 0
 }

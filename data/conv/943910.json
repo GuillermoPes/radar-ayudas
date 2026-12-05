@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:48.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Albinyana financia la participación en las comparsas del carnaval local. Cuenta con un presupuesto total de 3.175 euros en régimen de concurrencia competitiva. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3.175 euros en total",
+  "plazo": "Del 15 de diciembre de 2026 al 13 de febrero de 2027",
+  "finSolicitud": "2027-02-13",
+  "requisitos": [
+   "Completar el formulario de inscripción para comparsas",
+   "Adjuntar la documentación requerida en las condiciones de participación",
+   "Disponer de un número de cuenta bancaria para la subvención"
+  ],
+  "tags": [
+   "carnaval",
+   "albinyana",
+   "ayuntamiento",
+   "subvencion",
+   "comparsas",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:01:19.507Z"
+ },
  "iaIntentos": 0
 }

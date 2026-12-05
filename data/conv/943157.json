@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:32.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del primer concurso de decoración de Navidad en balcones, ventanas, fachadas y jardines en Figueres, dirigida a ciudadanía y entidades sin actividad económica. Se otorgan varios premios de 300 euros cada uno para fomentar la participación ciudadana y el embellecimiento del municipio.",
+  "paraQuien": "Personas físicas empadronadas y entidades legalmente constituidas sin actividad económica en Figueres.",
+  "cuantia": "1.500,00 euros en total, con premios individuales de 300,00 euros por categoría.",
+  "plazo": "Del 27 de noviembre al 13 de diciembre de 2026.",
+  "finSolicitud": "2026-12-13",
+  "requisitos": [
+   "Estar empadronado en Figueres o ser una entidad inscrita en el Registro Municipal de Entidades.",
+   "Presentar una única solicitud por participante acompañada de una fotografía del espacio.",
+   "Mantener la decoración visible desde el exterior entre el 14 de diciembre de 2026 y el 6 de enero de 2027.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Figueres, la Generalitat de Cataluña, el Estado y la Seguridad Social."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "figueres",
+   "decoracion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:09:42.161Z"
+ },
  "iaIntentos": 0
 }

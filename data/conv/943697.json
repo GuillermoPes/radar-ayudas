@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:41.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar gastos del hogar (como comunidad o IBI) para nuevos propietarios de viviendas en el centro histórico de Valls que tengan entre 18 y 40 años. La ayuda cubre el 100% de dichos gastos con el límite del 1,20% del valor catastral. El presupuesto total de la convocatoria es de 7.619,21 euros.",
+  "paraQuien": "Personas físicas de entre 18 y 40 años que hayan adquirido una vivienda en el centro histórico de Valls a partir de 2023.",
+  "cuantia": "El 100% de los gastos derivados de la propiedad (comunidad, IBI, etc.) con el límite del 1,20% del valor catastral del inmueble. Importe total de la convocatoria de 7.619,21 euros.",
+  "plazo": "3 meses a contar desde el día siguiente a la publicación de la convocatoria en el Butlletí Oficial de la Província de Tarragona.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Haber adquirido un vivienda en el centro histórico de Valls a partir del año 2023.",
+   "Tener una edad entre 18 y 40 años a fecha 1 de enero del año en curso.",
+   "Estar empadronado en el centro histórico de Valls en la vivienda objeto de la solicitud y mantener el empadronamiento durante el año anterior.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Valls."
+  ],
+  "tags": [
+   "vivienda",
+   "jovenes",
+   "ayuntamiento",
+   "valls",
+   "subvencion",
+   "gastos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:04:04.085Z"
+ },
  "iaIntentos": 0
 }

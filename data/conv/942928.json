@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:40.651Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos para modernizar, fortalecer y optimizar el funcionamiento de la industria editorial y las revistas culturales en España. Está dirigida a entidades sin fines de lucro con residencia fiscal en España. La cuantía máxima solicitada por proyecto es de 10.000 euros.",
+  "paraQuien": "Entidades sin fines de lucro que promueven y fortalecen la industria editorial.",
+  "cuantia": "Hasta un máximo de 10.000,00 euros por proyecto, con un presupuesto total de 245.000,00 euros.",
+  "plazo": "15 días hábiles contados a partir del día siguiente al de la publicación del extracto en el Boletín Oficial del Estado.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar legalmente constituidas y tener residencia fiscal en España en el momento de solicitar la ayuda.",
+   "Acreditar haber realizado actuaciones de promoción del libro o de las publicaciones culturales.",
+   "No encontrarse incursas en las prohibiciones previstas en el artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Presentar un máximo de dos proyectos por entidad."
+  ],
+  "tags": [
+   "editorial",
+   "cultura",
+   "libros",
+   "subvencion",
+   "ministerio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:12:25.279Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:28.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña dirigido a personas autónomas para financiar cuotas de la Seguridad Social y/o gastos de alquiler de oficinas, locales comerciales o centros de trabajo correspondientes al año 2027. La cuantía por beneficiario oscila entre un mínimo de 1.200 euros y un máximo de 8.400 euros.",
+  "paraQuien": "Personas autónomas con actividad económica y domicilio fiscal en municipios de la provincia de A Coruña de menos de 10.000 habitantes.",
+  "cuantia": "Mínimo 1.200,00 € y máximo 8.400,00 € por beneficiario.",
+  "plazo": "Desde el día de la publicación de la convocatoria a las 09:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar de alta en el RETA u otro régimen especial por cuenta propia de la Seguridad Social y mantener la actividad ininterrumpida hasta el 31 de diciembre de 2027.",
+   "Tener el domicilio fiscal en un municipio de la provincia de A Coruña de menos de 10.000 habitantes.",
+   "No haber sido beneficiario de las ayudas PEL-Autónomos/as en la anualidad 2026.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "autónomos",
+   "a coruña",
+   "alquiler",
+   "seguridad social",
+   "emprendimiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:00:07.831Z"
+ },
  "iaIntentos": 0
 }

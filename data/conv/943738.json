@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:26.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas prestaciones económicas directas del Ayuntamiento de Viana están dirigidas a personas o familias en situación de emergencia social para cubrir necesidades básicas. Financian conceptos como alojamiento, suministros, nutrición, salud, conciliación y educación, con un presupuesto total de 20.000 euros. La cuantía máxima general es de 1.000 euros por unidad familiar al año.",
+  "paraQuien": "Personas físicas y familias en situación de exclusión social o riesgo de estarlo en Viana.",
+  "cuantia": "Máximo de 1.000 euros anuales por unidad familiar, según baremos e ingresos.",
+  "plazo": "Del 1 de enero de 2027 al 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Ser mayor de 18 años o menor emancipado legalmente.",
+   "Acreditar residencia en Navarra con una antigüedad mínima de año y medio y empadronamiento en Viana de al menos tres meses.",
+   "Estar implicado en un Proceso de Intervención Social con los Servicios Sociales de Base.",
+   "Carecer de medios económicos suficientes y estar al corriente de pago con la hacienda municipal."
+  ],
+  "tags": [
+   "emergencia social",
+   "ayuntamiento de viana",
+   "ayudas económicas",
+   "prestaciones sociales",
+   "navarra"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:03:14.764Z"
+ },
  "iaIntentos": 0
 }

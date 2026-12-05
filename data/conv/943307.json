@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:53.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a entidades privadas del tercer sector para financiar proyectos integrales que favorezcan la inclusión socioeducativa de jóvenes gitanos y gitanas en Andalucía. La convocatoria cuenta con un presupuesto total de 10.000.000 euros cofinanciados por el Fondo Social Europeo Plus.",
+  "paraQuien": "Entidades privadas y organizaciones sin ánimo de lucro del tercer sector con fines de acción social en Andalucía.",
+  "cuantia": "Hasta el 100% del importe solicitado, con una cuantía máxima total de 10.000.000 euros distribuida por provincias.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOJA.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar legalmente constituidas y tener ámbito de actuación en la Comunidad Autónoma de Andalucía.",
+   "Estar inscritas en el Registro de Entidades, Servicios y Centros de Servicios Sociales de Andalucía.",
+   "Contar con una experiencia mínima de tres años en el desarrollo de proyectos socioeducativos para la inclusión de la población gitana financiados por Administraciones públicas.",
+   "Tener fines institucionales adecuados en sus estatutos para la realización de las actuaciones financiables."
+  ],
+  "tags": [
+   "tercer sector",
+   "inclusión social",
+   "educación",
+   "población gitana",
+   "fse+",
+   "andalucía"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:08:05.705Z"
+ },
  "iaIntentos": 0
 }

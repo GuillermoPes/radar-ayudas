@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:40.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones para financiar la gestión, administración y participación en campeonatos autonómicos de clubes deportivos en Melilla durante el ejercicio 2027. Va dirigida a entidades inscritas en el Registro General de Asociaciones Deportivas de la Ciudad Autónoma de Melilla. El presupuesto total asciende a 400.000 euros.",
+  "paraQuien": "Clubes deportivos implantados en la Ciudad Autónoma de Melilla.",
+  "cuantia": "400.000,00 euros",
+  "plazo": "15 días naturales desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Ciudad de Melilla",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar inscrito en el Registro General de Asociaciones Deportivas de la Ciudad Autónoma de Melilla.",
+   "Haber llevado a cabo actividad en los dos años anteriores al ejercicio presupuestario a financiar.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deportes",
+   "melilla",
+   "subvencion",
+   "clubes",
+   "autonomica",
+   "gestion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:03:57.432Z"
+ },
  "iaIntentos": 0
 }

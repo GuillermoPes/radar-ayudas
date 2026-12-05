@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:47.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Campaña de dinamización comercial del Ayuntamiento de Cabanillas del Campo para fomentar las compras navideñas mediante el sorteo de vales regalo entre los clientes de los establecimientos adheridos. El presupuesto total destinado a los premios asciende a 1.000 euros, repartidos en cinco premios de 200 euros cada uno. Está dirigida a comercios minoristas, hostelería y servicios locales.",
+  "paraQuien": "Establecimientos comerciales, de hostelería y servicios de Cabanillas del Campo.",
+  "cuantia": "1.000 euros en total, distribuidos en 5 premios de 200 euros en vales de compra.",
+  "plazo": "Hasta el 9 de diciembre de 2026 para la inscripción de los establecimientos.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar ubicado en el término municipal de Cabanillas del Campo con licencia de apertura en vigor.",
+   "Ser establecimiento minorista comercial, de hostelería o de servicios.",
+   "Rellenar y presentar el formulario de inscripción en el Registro General o Sede Electrónica.",
+   "Colocar la cartelería visible y ofrecer papeletas a los clientes por compras superiores a 10 euros."
+  ],
+  "tags": [
+   "comercio",
+   "hostelería",
+   "cabanillas del campo",
+   "vales compra",
+   "navidad",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:26.585Z"
+ },
  "iaIntentos": 1
 }

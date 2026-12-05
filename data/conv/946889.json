@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:46.623Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria ofrece una beca de colaboración para la creación, edición y difusión de material audiovisual en la Escuela Superior de Informática de Ciudad Real de la UCLM. Está dirigida a estudiantes del Grado en Ingeniería Informática de la propia universidad. La ayuda cuenta con un importe mensual bruto de 426,67 euros.",
+  "paraQuien": "Estudiantes matriculados en el Grado en Ingeniería Informática de la UCLM.",
+  "cuantia": "426,67 euros brutos mensuales.",
+  "plazo": "Desde el día de la firma de la convocatoria hasta las 23:59 horas del 10 de diciembre de 2026.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar matriculado/a en enseñanza oficial de Grado en Ingeniería Informática de la UCLM durante el curso 2026/2027.",
+   "No estar en posesión o disposición legal de obtener un título universitario oficial, salvo que sea requisito para máster o doctorado en la UCLM.",
+   "No haber disfrutado en cursos anteriores de becas de colaboración de la UCLM que sumen 22 meses o más.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "uclm",
+   "beca",
+   "informática",
+   "audiovisual",
+   "ciudad real",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:48:13.114Z"
+ },
  "iaIntentos": 0
 }

@@ -81,6 +81,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:38.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para contribuir a la reducción del precio de las entradas de eventos culturales en Cataluña adquiridas por jóvenes de 18 a 30 años a través de la plataforma Cultura Jove. Va dirigida a promotores culturales, pymes y personas físicas que desarrollan actividad económica. La cuantía varía en función del precio de la entrada y la modalidad elegida, con un máximo de 100.000 euros por solicitante.",
+  "paraQuien": "Promotores culturales, pymes y autónomos que organicen espectáculos y eventos culturales en Cataluña.",
+  "cuantia": "Importe variable según el precio de la entrada y la modalidad de participación, con un límite máximo de 100.000 euros por convocatoría.",
+  "plazo": "Del 9 de diciembre de 2026 al 9 de diciembre de 2027.",
+  "finSolicitud": "2027-12-09",
+  "requisitos": [
+   "Ser promotor de los esdevenimientos culturales ofrecidos a través de la plataforma Cultura Jove.",
+   "Ofertar un número mínimo de entradas según la modalidad y aforamiento seleccionados.",
+   "Cumplir con la normativa de la convocatoria y aportar la documentación exigida.",
+   "Mantener la oferta de entradas durante todo el periodo indicado."
+  ],
+  "tags": [
+   "cultura",
+   "jovenes",
+   "cataluña",
+   "subvencion",
+   "autonomos",
+   "espectaculos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:54.881Z"
+ },
  "iaIntentos": 0
 }

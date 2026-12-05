@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:17.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Córdoba convoca ayudas destinadas al estudiantado en situación de vulnerabilidad o riesgo de exclusión social para el curso 2026/2027. Financia los gastos de matrícula, alojamiento, manutención o transporte con un importe máximo general de 700 euros. Cuenta con un presupuesto total de 30.000 euros.",
+  "paraQuien": "Estudiantes de Grado o Máster de la Universidad de Córdoba en situación socioeconómica extrema o riesgo de exclusión social.",
+  "cuantia": "Máximo de 700 euros en su totalidad, ampliable hasta un 20% según circunstancias socioeconómicas debidamente acreditadas.",
+  "plazo": "Desde el 25 de noviembre de 2026 hasta el 11 de junio de 2027.",
+  "finSolicitud": "2027-06-11",
+  "requisitos": [
+   "Estar matriculado de al menos 30 créditos en un Grado o Máster oficial de la Universidad de Córdoba en el curso 2026/2027 (o la totalidad si es para finalizar estudios).",
+   "Cumplir con los umbrales de renta y patrimonio establecidos en la convocatoria.",
+   "Alcanzar el rendimiento académico mínimo exigido en el curso anterior.",
+   "Estar en situación de dificultad socioeconómica extrema por circunstancias sobrevenidas e inesperadas."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "exclusión social",
+   "córdoba",
+   "estudiantes",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:59:34.413Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:55.562Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Cabildo de El Hierro financia proyectos y actividades deportivas para fomentar el deporte insular con un presupuesto total de 250.000 euros. Está dirigida a entidades deportivas, federaciones y deportistas individuales de la isla. Las cuantías varían según el beneficiario, alcanzando hasta 20.000 euros para clubes.",
+  "paraQuien": "PYME, personas físicas con actividad económica, entidades deportivas, federaciones y deportistas con sede o residencia en El Hierro.",
+  "cuantia": "Hasta 20.000 euros para clubes, hasta 2.800 euros para federaciones y hasta 1.000 euros para deportistas individuales.",
+  "plazo": "Diez días a contar desde el día siguiente de la publicación de la convocatoria en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la seguridad social.",
+   "Disponer de sede social en la Isla de El Hierro o residencia en la misma según corresponda y estar debidamente inscrito en el registro correspondiente.",
+   "Presentar un proyecto deportivo y la previsión de ingresos y gastos para el ejercicio económico igualada.",
+   "Tener justificadas las subvenciones anteriores concedidas por el Cabildo de El Hierro."
+  ],
+  "tags": [
+   "deporte",
+   "el hierro",
+   "subvencion",
+   "ayudas",
+   "clubes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:10:51.250Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:10.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Cabildo de El Hierro convoca subvenciones para fomentar la plantación de nuevas higueras, recuperar plantaciones existentes y adquirir secaderos de higos. Las ayudas están dirigidas a autónomos y empresas del sector agrícola en la isla, con un presupuesto total de 74.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas que ejerzan o pretendan ejercer la actividad agrícola en El Hierro relacionada con el cultivo de higueras.",
+  "cuantia": "74.000,00 € en total, con un límite máximo de 9.000 euros por solicitante según módulos específicos por hectárea, planta o porcentaje de inversión.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Acreditar la personalidad jurídica y la titularidad o derecho de explotación de las parcelas.",
+   "Presentar una memoria detallada de las actuaciones a ejecutar junto con la relación de fincas.",
+   "Cumplir con los marcos de plantación establecidos entre 6x6 metros y 12x12 metros.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "higueras",
+   "el hierro",
+   "subvencion",
+   "secaderos",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:11:27.682Z"
+ },
  "iaIntentos": 0
 }

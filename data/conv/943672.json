@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:46.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Granada financia desplazamientos internacionales para la realización de trabajos de fin de grado (TFG) o fin de máster (TFM) centrados en el ámbito de la cooperación al desarrollo. Está dirigida a estudiantes universitarios y cuenta con un presupuesto total de 22.900 euros.",
+  "paraQuien": "Estudiantes de la Universidad de Granada que realizan su TFG o TFM en cooperación al desarrollo.",
+  "cuantia": "22.900 euros de presupuesto global para la convocatoria.",
+  "plazo": "Desde el 26 de noviembre de 2026 hasta el 19 de marzo de 2027.",
+  "finSolicitud": "2027-03-19",
+  "requisitos": [
+   "Estar matriculado en el TFG o TFM en el curso académico de la convocatoria.",
+   "Realizar una estancia internacional vinculada a la cooperación al desarrollo.",
+   "No haber sido beneficiario de esta ayuda en convocatorias anteriores para el mismo nivel académico.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "internacional",
+   "cooperacion",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:04:22.053Z"
+ },
  "iaIntentos": 0
 }

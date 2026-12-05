@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:20.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de investigación e intervención arqueológica española en el exterior entre septiembre de 2026 y febrero de 2028. Está dirigida a personas jurídicas sin ánimo de lucro y administraciones públicas elegibles, cubriendo hasta el 90% del coste total del proyecto con un límite de 40.000 euros por iniciativa.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro del sector público o privado y entidades sin fines de lucro.",
+  "cuantia": "Hasta un máximo de 40.000 euros por proyecto, sin superar el 90% del coste total de este.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación del extracto en el Boletín Oficial del Estado.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituidas a la fecha de finalización del plazo de presentación de solicitudes.",
+   "Contar con un equipo de investigadores de probada solvencia en la materia objeto de la convocatoria.",
+   "El director científico del proyecto debe poseer Grado o Licenciatura en Humanidades con desarrollo curricular en arqueología y experiencia acreditada.",
+   "Aportar como financiación propia al proyecto al menos el 10% del coste total declarado."
+  ],
+  "tags": [
+   "arqueología",
+   "patrimonio",
+   "cultura",
+   "subvención",
+   "investigación",
+   "exterior"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:59:52.027Z"
+ },
  "iaIntentos": 0
 }

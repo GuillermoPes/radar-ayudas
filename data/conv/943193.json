@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:23.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el alquiler de vivienda habitual para mujeres víctimas de violencia de género y huérfanos víctimas de feminicidio en Castilla-La Mancha. La ayuda cubre el 100% de la renta mensual con un límite máximo de 750 euros al mes. El presupuesto total de la convocatoria es de 1.150.000 euros.",
+  "paraQuien": "Mujeres víctimas de violencia de género y huérfanos víctimas de feminicidio en Castilla-La Mancha.",
+  "cuantia": "El 100% de la renta mensual de alquiler, con un límite máximo de 750 euros mensuales.",
+  "plazo": "Desde el 27 de noviembre de 2026 hasta el 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar en posesión o condiciones de suscribir un contrato de arrendamiento en Castilla-La Mancha.",
+   "Que la vivienda constituya la residencia habitual y permanente.",
+   "Que los ingresos no superen 3 veces el IPREM (14 pagas).",
+   "Que la renta del alquiler no sea superior a 750 euros mensuales."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "violencia de género",
+   "castilla-la mancha",
+   "subvención",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:09:24.696Z"
+ },
  "iaIntentos": 0
 }

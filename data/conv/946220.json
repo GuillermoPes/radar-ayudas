@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:03.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian proyectos de innovación, investigación y divulgación forestal en la Comunidad Foral de Navarra para los años 2027 y 2028. Van dirigidas a personas jurídicas que no desarrollan actividad económica, con un presupuesto total de 326.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "326.000,00 euros en total (repartidos en 163.000 euros para 2027 y 163.000 euros para 2028).",
+  "plazo": "Treinta días naturales a contar desde el día siguiente al de la publicación de la resolución en el Boletín Oficial de Navarra.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Plantear una iniciativa para investigación de nuevos productos forestales o actividades de divulgación y formación forestal.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Cumplir con la condición de persona jurídica que no desarrolla actividad económica."
+  ],
+  "tags": [
+   "navarra",
+   "forestal",
+   "innovacion",
+   "divulgacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:29.730Z"
+ },
  "iaIntentos": 1
 }

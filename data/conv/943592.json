@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:58.569Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Montmeló financia el concurso de decoración de balcones, fachadas y calles con motivo de las Fiestas de Navidad 2026. Está destinada a personas jurídicas que no desarrollan actividad económica en Barcelona. Cuenta con un presupuesto total de 900 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "900 euros",
+  "plazo": "Del 16 de noviembre de 2026 al 7 de diciembre de 2026",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Participar en el concurso de decoración de balcones, fachadas y calles de Montmeló",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "navidad",
+   "montmeló",
+   "decoración",
+   "subvención",
+   "cultura"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:05:07.466Z"
+ },
  "iaIntentos": 0
 }

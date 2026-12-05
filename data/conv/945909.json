@@ -38,17 +38,38 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945909",
  "documentos": [
   {
-   "id": "1567297",
-   "nombre": "BASES AYUDA POR NACIMIENTO O ADOPCION AÑO 2027.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567297"
-  },
-  {
    "id": "1567298",
    "nombre": "ANEXO I SOLICITUD AYUDA POR NACIMIENTO O ADOPCION.pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567298"
+  },
+  {
+   "id": "1567297",
+   "nombre": "BASES AYUDA POR NACIMIENTO O ADOPCION AÑO 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567297"
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:48.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica directa concedida por el Ayuntamiento de Dueñas para apoyar a las familias por el nacimiento o adopción de hijos. Está dirigida a personas físicas que no desarrollan actividad económica en el municipio.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Presupuesto total de la convocatoria de 10.000 euros.",
+  "plazo": "Desde el 2027-01-01 hasta el 2027-12-31.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Haber tenido un hijo o realizado una adopción.",
+   "Estar empadronado o cumplir con los criterios del municipio de Dueñas."
+  ],
+  "tags": [
+   "nacimiento",
+   "adopcion",
+   "ayuda familiar",
+   "dueñas",
+   "palencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:51:57.280Z"
+ },
  "iaIntentos": 1
 }

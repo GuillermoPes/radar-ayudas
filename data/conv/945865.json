@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:59.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para el diseño y realización de belenes ubicados en el municipio de Guadassuar. Está dirigida a personas físicas y pymes que desarrollen actividad económica o participen con un belén en el término municipal. La cuantía total estimada es de 285 euros dividida en tres premios.",
+  "paraQuien": "Personas físicas y pymes que ubiquen el belén en el término municipal de Guadassuar.",
+  "cuantia": "285 euros en total, distribuidos en 120 euros para el primer premio, 90 euros para el segundo y 75 euros para el tercero.",
+  "plazo": "Del 14 al 18 de diciembre de 2026, hasta las 19:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Tener la ubicación del belén en el término municipal de Guadassuar.",
+   "No estar incurso en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones.",
+   "Presentar la inscripción y documentación en el Centre Cultural de Guadassuar dentro del plazo establecido."
+  ],
+  "tags": [
+   "guadassuar",
+   "ayudas",
+   "premios",
+   "pymes",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:52:12.467Z"
+ },
  "iaIntentos": 1
 }

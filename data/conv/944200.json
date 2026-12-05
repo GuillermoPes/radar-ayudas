@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:27.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención nominativa financia la programación de actividades culturales de la Real Academia de Bellas Artes de Santa Isabel de Hungría durante el año 2026. Está destinada exclusivamente a esta entidad cultural en Sevilla y cuenta con un presupuesto total de 30.000 euros.",
+  "paraQuien": "Real Academia de Bellas Artes de Santa Isabel de Hungría",
+  "cuantia": "30.000 euros",
+  "plazo": "Del 1 de enero al 31 de diciembre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los objetivos y ejecutar el proyecto cultural en el plazo establecido",
+   "Justificar los gastos mediante cuenta justificativa y aportación de justificantes",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social",
+   "Dar publicidad al carácter público de la financiación incluyendo el logotipo del ICAS"
+  ],
+  "tags": [
+   "cultura",
+   "sevilla",
+   "subvencion nominativa",
+   "bellas artes",
+   "icas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:56:28.271Z"
+ },
  "iaIntentos": 0
 }

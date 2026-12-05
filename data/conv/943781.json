@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:17.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso municipal fomenta la decoración navideña y de escaparates en Manzanares el Real para dinamizar el entorno comercial y urbano. Está dirigido a establecimientos comerciales y vecinos, otorgando premios económicos por categoría. La cuantía total del presupuesto es de 1000 euros.",
+  "paraQuien": "Establecimientos comerciales que ejerzan su actividad en Manzanares el Real y vecinos empadronados.",
+  "cuantia": "200 euros por premio según la categoría (incluyendo escaparates de comercio local).",
+  "plazo": "Del 24 de noviembre al 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Ejercer la actividad comercial en el municipio de Manzanares el Real para la categoría de escaparates.",
+   "Decorar el escaparate con motivos navideños o belenistas y mantenerlo expuesto desde el 14 de diciembre de 2026 hasta el 6 de enero de 2027.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento.",
+   "Presentar la solicitud en el Registro del Ayuntamiento o mediante instancia general dentro de plazo."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "escaparates",
+   "ayuntamiento",
+   "madrid",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:02:43.813Z"
+ },
  "iaIntentos": 0
 }

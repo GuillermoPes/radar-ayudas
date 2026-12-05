@@ -82,6 +82,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:37.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la participación agrupada de empresas de la Región de Murcia en la feria internacional Wine Paris & Vinexpo Paris 2027. Está dirigida a pymes y autónomos del sector vitivinícola y actividades conexas, cubriendo diversos servicios de promoción y organización con una intensidad de hasta el 75%.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector del vino y afines en la Región de Murcia.",
+  "cuantia": "Hasta 7.000 euros de subvención bruta, con una intensidad máxima del 75%.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BORM.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Estar dado de alta con una actividad económica encuadrada en los CNAE especificados en la convocatoria.",
+   "Desarrollar la actividad en la Región de Murcia.",
+   "Abonar la cuota de participación inicial de 2.600 euros.",
+   "Presentar la solicitud telemáticamente con certificado digital a través de la sede electrónica del INFO."
+  ],
+  "tags": [
+   "internacionalización",
+   "murcia",
+   "feria",
+   "vino",
+   "subvención",
+   "exportación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:53:13.611Z"
+ },
  "iaIntentos": 1
 }

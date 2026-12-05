@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:27.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de La Pedraja de Portillo ofrece ayudas económicas para el apoyo a la natalidad en 2026. Cuenta con un presupuesto total de 4.800 euros dirigido a personas físicas que no desarrollan actividad económica. El plazo de presentación de solicitudes finaliza el 16 de diciembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en La Pedraja de Portillo.",
+  "cuantia": "4.800 euros de presupuesto total para la convocatoria.",
+  "plazo": "Del 27 de noviembre de 2026 al 16 de diciembre de 2026.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Presentar el modelo de solicitud con datos de los progenitores y del menor.",
+   "Aportar certificados de empadronamiento históricos de los progenitores y del niño o niña.",
+   "Adjuntar el certificado de nacimiento del menor.",
+   "Presentar copia de la sentencia de separación o divorcio, en su caso."
+  ],
+  "tags": [
+   "natalidad",
+   "ayuntamiento",
+   "ayudas",
+   "valladolid",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:06:50.707Z"
+ },
  "iaIntentos": 0
 }

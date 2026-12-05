@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:39.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar programas de promoción del deporte y discapacidad y a clubes deportivos en Canarias. Cuentan con un presupuesto total de 150.000 euros dividido en dos líneas de actuación para colectivos y clubes específicos. El plazo de solicitud varía según la línea elegida durante el mes de septiembre de 2027.",
+  "paraQuien": "Clubes deportivos y entidades que realizan programas para personas con discapacidad en Canarias.",
+  "cuantia": "150.000,00 € en total (100.000 € para la línea 1 y 50.000 € para la línea 2).",
+  "plazo": "Línea 1 del 1 al 10 de septiembre de 2027; Línea 2 del 21 al 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Estar enfocado a la promoción del deporte para personas con discapacidad o ser un club de deporte adaptado e inclusivo",
+   "Presentar la solicitud dentro del plazo establecido para cada línea",
+   "Cumplir con las bases reguladoras de la subvención"
+  ],
+  "tags": [
+   "deporte",
+   "discapacidad",
+   "canarias",
+   "clubes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:57:20.880Z"
+ },
  "iaIntentos": 0
 }

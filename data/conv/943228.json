@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:13.575Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia programas de formación y capacitación dirigidos a la eliminación y reducción de sujeciones en residencias y centros de mayores. Está destinada a entidades sin ánimo de lucro en la Comunitat Valenciana. El presupuesto total es de 500.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro de la Comunitat Valenciana.",
+  "cuantia": "500.000,00 euros en total.",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación del extracto en el DOGV.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Ser entidades sin ánimo de lucro.",
+   "Estar inscritas en el registro administrativo correspondiente.",
+   "Tener recogido entre sus fines institucionales el desarrollo de actividades de formación.",
+   "No incurrir en las prohibiciones para obtener la condición de beneficiario de subvenciones."
+  ],
+  "tags": [
+   "formación",
+   "mayores",
+   "dependencia",
+   "subvención",
+   "comunitat valenciana",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:08:46.730Z"
+ },
  "iaIntentos": 0
 }

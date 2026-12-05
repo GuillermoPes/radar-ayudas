@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:06.656Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa directa concedida por el Ayuntamiento de Cuenca a la Asociación Banco de Alimentos de Cuenca para financiar la adquisición de alimentos, productos de primera necesidad e higiene destinados a personas vulnerables. La cuantía total es de 20.000 euros para el ejercicio 2026.",
+  "paraQuien": "Asociación Banco de Alimentos de Cuenca",
+  "cuantia": "20.000 euros",
+  "plazo": "Gastos admisibles del 1 de enero al 31 de diciembre de 2026; justificación hasta el 31 de enero de 2027",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser la entidad beneficiaria designada en el convenio nominativo",
+   "Destinar los fondos a la compra de alimentos, productos de primera necesidad e higiene para personas vulnerables",
+   "Justificar la aplicación de los fondos antes del 31 de enero de 2027",
+   "Cumplir con las obligaciones de la Ley General de Subvenciones"
+  ],
+  "tags": [
+   "ayuntamiento de cuenca",
+   "banco de alimentos",
+   "subvencion nominativa",
+   "social",
+   "cuenca",
+   "primera necesidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T15:13:32.942Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:17.623Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de plazas de movilidad internacional dentro del programa ISEP para estudiantes de grado de la Universidad de Murcia en Estados Unidos, Canadá y Australia. Financia estancias académicas con ayudas de hasta 4.000 euros para curso completo y 3.000 euros para cuatrimestres. Dirigido a estudiantes matriculados que cumplan los requisitos académicos y de idioma.",
+  "paraQuien": "Estudiantes de grado de la Universidad de Murcia.",
+  "cuantia": "4.000 euros para curso completo y 3.000 euros para periodos cuatrimestrales.",
+  "plazo": "Hasta el 8 de enero de 2027.",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Estar matriculado en un programa de estudios de grado en la Universidad de Murcia.",
+   "Haber superado todos los créditos del primer curso o un mínimo de 60 créditos.",
+   "Acreditar nivel B2 de inglés o superior mediante las titulaciones o certificados admitidos, incluyendo el examen TOEFL."
+  ],
+  "tags": [
+   "movilidad",
+   "internacional",
+   "universidad",
+   "murcia",
+   "estudiantes",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-05T14:46:09.954Z"
+ },
  "iaIntentos": 0
 }
