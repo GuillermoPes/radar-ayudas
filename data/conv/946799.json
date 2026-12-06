@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:59.139Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Badajoz convoca ayudas para financiar acciones del plan de control de mosquitos en los municipios de las Vegas Altas del Guadiana durante 2026. Está dirigida a entidades locales de la zona para cubrir tratamientos biocidas y de larvas. El presupuesto total asciende a 107.290,13 euros.",
+  "paraQuien": "Municipios con población inferior a 20.000 habitantes y entidades locales menores de la provincia de Badajoz incluidos en el Plan de Acción de Mosquitos.",
+  "cuantia": "Hasta el 80% del gasto elegible, con un presupuesto total máximo de la convocatoria de 107.290,13 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar incluidas dentro del Plan de acción anual de 2026 del control de mosquitos en el municipio.",
+   "Haber realizado los tratamientos biocidas con arreglo al Plan antes del 30 de septiembre de 2026.",
+   "Disponer de título suficiente para realizar las actuaciones subvencionadas en el caso de Entidades Locales Menores."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "badajoz",
+   "control de plagas",
+   "mosquitos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:30.415Z"
+ },
  "iaIntentos": 0
 }

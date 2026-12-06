@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:42.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del VIII Certamen Literario Rectora Rosario Valpuesta del Ayuntamiento de Dos Hermanas para premiar obras de poesía y relato corto. Financia premios en metálico de hasta 500 euros, tablets y vales para libros destinados a jóvenes creadores de entre 12 y 35 años. Cuenta con un presupuesto total de 3.400 euros.",
+  "paraQuien": "Personas físicas con nacionalidad española o residencia en España de entre 12 y 35 años.",
+  "cuantia": "Premios en metálico de 500 euros y 200 euros, además de tablets y vales de 500 euros.",
+  "plazo": "Desde el 27 de octubre de 2026 hasta el 13 de diciembre de 2026.",
+  "finSolicitud": "2026-12-13",
+  "requisitos": [
+   "Tener entre 12 y 35 años de edad.",
+   "Tener nacionalidad española o residencia en España.",
+   "Presentar obras inéditas escritas en español.",
+   "No haber utilizado Inteligencia Artificial en la creación de la obra."
+  ],
+  "tags": [
+   "certamen literario",
+   "poesía",
+   "relato corto",
+   "juventud",
+   "dos hermanas",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:59:56.855Z"
+ },
  "iaIntentos": 0
 }

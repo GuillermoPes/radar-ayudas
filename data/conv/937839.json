@@ -65,6 +65,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:50.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Ordizia para financiar programas curriculares, extraescolares y de conciliación en centros educativos y asociaciones de padres y madres. El presupuesto total asciende a 130.000,00 euros y la cuantía máxima por centro se calcula en función del número de alumnos.",
+  "paraQuien": "Centros escolares y asociaciones de padres y madres de Ordizia.",
+  "cuantia": "130.000,00 euros en total, con un límite máximo por centro educativo calculado según el número de alumnos.",
+  "plazo": "Hasta el 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No mantener deudas o sanciones tributarias en periodo ejecutivo con el Ayuntamiento de Ordizia.",
+   "Presentar la solicitud mediante registro electrónico.",
+   "En el caso de asociaciones, estar inscritas en el Registro de Asociaciones."
+  ],
+  "tags": [
+   "educación",
+   "conciliación",
+   "ordizia",
+   "subvención",
+   "gipuzkoa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:04.273Z"
+ },
  "iaIntentos": 0
 }

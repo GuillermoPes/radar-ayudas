@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:53.148Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la mejor decoración navideña de fachadas en el municipio de Torija. La ayuda consiste en un premio único en metálico para la fachada ganadora. Está dirigido a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "100 euros a la mejor fachada.",
+  "plazo": "Desde el 4 de diciembre de 2026 hasta el 12 de diciembre de 2026.",
+  "finSolicitud": "2026-12-12",
+  "requisitos": [
+   "Presentar la inscripción dentro del plazo establecido con los datos personales y dirección del inmueble.",
+   "Mantener la fachada ornamentada con elementos navideños desde el 13 de diciembre hasta el 6 de enero."
+  ],
+  "tags": [
+   "ayuntamiento de torija",
+   "concurso",
+   "navidad",
+   "fachadas",
+   "guadalajara",
+   "premio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:06:25.260Z"
+ },
  "iaIntentos": 0
 }

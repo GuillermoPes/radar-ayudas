@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:19.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de los Premis Literaris Ciutat de Tarragona 2026-2027 impulsada por el Ayuntamiento de Tarragona para premiar obras literarias inéditas en modalidades como novela, traducción y narrativa curta. El presupuesto total es de 34.000 euros destinado a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "34.000 euros",
+  "plazo": "Desde el 26 de octubre de 2026 hasta el 15 de enero de 2027.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Presentar trabajos rigurosamente inèdits, originales y que no hayan sido premiados en otros concursos.",
+   "No estar incurs en las circunstancias que impiden obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT, con la TGSS y no tener deudas en periodo ejecutivo con el Ayuntamiento de Tarragona."
+  ],
+  "tags": [
+   "premios literarios",
+   "cultura",
+   "tarragona",
+   "literatura",
+   "novela",
+   "traduccion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:54:40.005Z"
+ },
  "iaIntentos": 0
 }

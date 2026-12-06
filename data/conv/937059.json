@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:38.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la selección y premio de la obra ganadora para el cartel anunciador de la Semana Santa de Alcalá del Río del año 2027. Está dirigida a personas interesadas, profesionales o aficionadas, sin límite de edad. Ofrece un premio único de 600 euros.",
+  "paraQuien": "Personas interesadas, profesionales o aficionadas, sin límite de edad.",
+  "cuantia": "600 euros brutos.",
+  "plazo": "Desde el día posterior a la publicación en el Boletín Oficial Provincial hasta el 30 de diciembre de 2026.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "La obra debe estar dedicada al Viernes Santo y la Hermandad de la Soledad de Alcalá del Río.",
+   "Las obras deben ser originales, inéditas y no generadas mediante inteligencia artificial.",
+   "Presentar la obra en formato físico sobre soporte rígido con medidas aproximadas de 70x50 cm.",
+   "Incluir los textos obligatorios y el escudo de Alcalá del Río en la imagen."
+  ],
+  "tags": [
+   "concurso",
+   "cartel",
+   "semana santa",
+   "arte",
+   "cultura",
+   "sevilla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:59:51.332Z"
+ },
  "iaIntentos": 0
 }

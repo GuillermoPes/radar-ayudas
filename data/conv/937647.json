@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:42.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona mediante premios económicos la participación de carros engalanados en las Fiestas de la Magdalena 2027 en Castellón. Está dirigida a asociaciones legalmente constituidas y el presupuesto total asciende a 1.200 euros repartidos en tres galardones.",
+  "paraQuien": "Asociaciones legalmente constituidas sin actividad económica.",
+  "cuantia": "Primer premio de 650 €, segundo premio de 350 € y tercer premio de 200 €.",
+  "plazo": "Hasta las 20h. del día 26 de enero de 2027.",
+  "finSolicitud": "2027-01-26",
+  "requisitos": [
+   "Aportar fotocopia del seguro de responsabilidad civil del vehículo.",
+   "Aportar fotocopia del CIF de la asociación.",
+   "Disponer de la iluminación reglamentaria y luz rotativa amarilla.",
+   "No superar en ningún caso los 25 km/h."
+  ],
+  "tags": [
+   "castellón",
+   "fiestas",
+   "concurso",
+   "carros",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:56:11.749Z"
+ },
  "iaIntentos": 0
 }

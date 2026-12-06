@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:48.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del XXXIX Concurso de Llibrets de la Magdalena 2027 del Patronato Municipal de Fiestas de Castellón. Financia con premios económicos y pergaminos los mejores llibrets, artículos inéditos y portadas presentados por las Comisiones de Sector. Los importes de los premios oscilan entre 200 y 750 euros.",
+  "paraQuien": "Comisiones de Sector de Castellón inscritas en el registro del Patronato Municipal de Fiestas.",
+  "cuantia": "Premios económicos de 750, 350, 250 y 200 euros según la categoría.",
+  "plazo": "Hasta el 1 de febrero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Ser una Comisión de Sector inscrita en el registro del Patronato Municipal de Festes.",
+   "Presentar el boletín de inscripción debidamente cumplimentado en el Patronato Municipal de Festes.",
+   "Entregar la documentación y los artículos en sobre cerrado y sellado dentro del plazo establecido.",
+   "Aportar posteriormente los ejemplares editados del llibret en las fechas indicadas."
+  ],
+  "tags": [
+   "castellon",
+   "fiestas",
+   "magdalena",
+   "llibrets",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:56:20.242Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:39.633Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a premiar y seleccionar a la colla que representará al municipio en el Carnaval 2027 de Santa Cristina d'Aro. Está dirigida a colles de carnaval legalmente constituidas e inscritas en el registro municipal. Cuenta con un importe total de 3.100 euros.",
+  "paraQuien": "Colles de Carnaval legalmente constituidas y miembros de la asociación correspondiente en Santa Cristina d'Aro.",
+  "cuantia": "3.100,00 euros",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación de la convocatoria en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituida legalmente como colla de carnaval y tener domicilio social en Santa Cristina d'Aro.",
+   "Estar al corriente de la documentación en el registro Municipal d'Entitats.",
+   "No haber sido excluida de la participación en el Carnaval 2027.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura",
+   "subvencion",
+   "santa cristina d'aro",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:22.474Z"
+ },
  "iaIntentos": 0
 }

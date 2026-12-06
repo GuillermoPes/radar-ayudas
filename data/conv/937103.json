@@ -72,6 +72,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:23.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Benilloba convoca bonos consumo para activar la economía local mediante descuentos en comercios, hostelería y servicios del municipio. La subvención asciende a 34.151,00 euros en total, con bonos de 70 euros para cada beneficiario. Está dirigida a micropymes, autónomos y profesionales adheridos al programa.",
+  "paraQuien": "Micropymes, autónomos y profesionales con menos de 10 trabajadores ubicados en Benilloba.",
+  "cuantia": "70,00 euros por bono (presupuesto total de 34.151,00 euros)",
+  "plazo": "Del 2 de noviembre de 2026 hasta el 9 de diciembre de 2026",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Tener la consideración de micropyme, empresario autónomo o profesional con menos de 10 trabajadores.",
+   "Ejercer la actividad económica en el término municipal de Benilloba.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de alta en el Impuesto de Actividades Económicas (IAE) en los epígrafes subvencionables."
+  ],
+  "tags": [
+   "bonos consumo",
+   "comercio local",
+   "benilloba",
+   "autónomos",
+   "micropymes",
+   "hostelería"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:59:33.203Z"
+ },
  "iaIntentos": 0
 }

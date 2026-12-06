@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:16.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en régimen de concurrencia competitiva para agrupaciones carnavalescas participantes en el XVIII Concurso de Agrupaciones Carnavalescas Ciudad de Arahal 2027. Va dirigida a personas físicas sin actividad económica y el presupuesto total asciende a 11.462 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "11.462 euros de presupuesto total; premios variables según categoría (hasta 2.250 euros para el primer premio de comparsas y chirigotas).",
+  "plazo": "Hasta el 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Cumplimentar el boletín de inscripción (Anexo I).",
+   "Aportar certificado bancario o modelo Anexo II.",
+   "Aportar justificante de ingreso de la fianza de 50,00 euros.",
+   "Cumplir con los requisitos de componentes y repertorio de comparsas o chirigotas."
+  ],
+  "tags": [
+   "carnaval",
+   "arahal",
+   "concurso",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:00:50.260Z"
+ },
  "iaIntentos": 0
 }

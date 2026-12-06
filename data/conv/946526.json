@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:37:05.136Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Totana financia la gestión y atención sanitaria de gatos en colonias felinas, así como la ampliación del proyecto mediante el método CER. Está dirigida a asociaciones y entidades sin ánimo de lucro del municipio. Cuenta con un presupuesto total de 7.000,00 euros.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro de Totana con fines de protección animal.",
+  "cuantia": "7.000,00 euros en total.",
+  "plazo": "5 días naturales desde el siguiente a la publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y tener sede social en Totana.",
+   "Estar inscritas en el Registro municipal de Entidades y Asociaciones del Ayuntamiento de Totana.",
+   "Tener entre sus fines estatutarios la protección y bienestar de los animales.",
+   "Cumplir con los requisitos y obligaciones de los artículos 13 y 14 de la Ley 38/2003 General de Subvenciones."
+  ],
+  "tags": [
+   "subvencion",
+   "totana",
+   "gatos",
+   "metodo cer",
+   "bienestar animal",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:07:14.996Z"
+ },
  "iaIntentos": 0
 }

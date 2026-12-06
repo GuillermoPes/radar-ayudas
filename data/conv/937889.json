@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:40.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria compensa económicamente a los armadores de embarcaciones de arrastre por los días de pesca perdidos debido a la captura accidental de balas de paja o atunes en descomposición en el fondo marino. Está dirigida a profesionales del sector pesquero en Illes Balears. El importe máximo es de 1.500 euros por accidente con un límite de 40.000 euros por beneficiario.",
+  "paraQuien": "Armadores de embarcaciones con licencia de pesca de arrastre de fondo en Illes Balears.",
+  "cuantia": "Máximo de 1.500 euros por accidente, limitado a 40.000 euros por persona beneficiaria.",
+  "plazo": "Desde el día siguiente al de la publicación en el BOIB hasta el 15 de enero de 2027.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar en posesión de la licencia de pesca y autorizaciones para la modalidad de arrastre de fondo.",
+   "Haber notificado y documentado gráficamente el accidente ante la Dirección General de Pesca antes de llegar a puerto.",
+   "Estar inscrito en la lista tercera del Registro Oficial de Matrícula de Barcos y dado de alta en la Flota Pesquera.",
+   "Tener el puerto base en las Illes Balears."
+  ],
+  "tags": [
+   "pesca",
+   "ayudas",
+   "illes balears",
+   "minimis",
+   "arrastre",
+   "compensacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:54:53.942Z"
+ },
  "iaIntentos": 0
 }

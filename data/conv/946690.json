@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:18.160Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Güímar financia los gastos de transporte para personas con discapacidad o patologías cognitivas hacia centros de asistencia especializada durante el ejercicio 2026. Está dirigida a personas físicas que cumplan los requisitos de residencia y situación de dependencia. La cuantía por beneficiario oscila entre un mínimo de 250 euros y un máximo de 800 euros.",
+  "paraQuien": "Personas físicas con discapacidad o patologías cognitivas acreditadas que acuden a centros de asistencia especializada.",
+  "cuantia": "Máximo de 800 euros y mínimo de 250 euros por ayuda individual, con un presupuesto total de 8.000 euros.",
+  "plazo": "Diez días naturales a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronada y residir en Güímar de forma continuada durante al menos el año anterior a la solicitud.",
+   "Tener reconocida situación de dependencia, discapacidad o patología de carácter cognitivo acreditada.",
+   "Tener acreditada la asistencia a un centro de asistencia especializada durante 2026 y el uso de transporte para ello.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "transporte",
+   "discapacidad",
+   "dependencia",
+   "ayuntamiento",
+   "güímar",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:00.963Z"
+ },
  "iaIntentos": 0
 }

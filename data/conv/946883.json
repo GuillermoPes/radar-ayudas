@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:47.627Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la elección y adquisición de la imagen gráfica oficial para el Carnaval 2027 de Santa Cristina d'Aro. Va dirigida a personas físicas mayores de 16 años y otorga un premio único de 300 euros al cartel ganador.",
+  "paraQuien": "Personas físicas mayores de 16 años.",
+  "cuantia": "300,00 euros",
+  "plazo": "Hasta el día 15 de enero de 2027",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Presentar un máximo de dos obras originales e inéditas, en formato digital.",
+   "No se admitirán carteles creados con inteligencia artificial.",
+   "Incluir el texto obligatorio, el logotipo del Ayuntamiento y el de la Diputació de Girona.",
+   "Aportar la declaración responsable de aceptación de bases y estar al corriente de obligaciones tributarias."
+  ],
+  "tags": [
+   "cartel",
+   "carnaval",
+   "premio",
+   "arte",
+   "girona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:28.187Z"
+ },
  "iaIntentos": 0
 }

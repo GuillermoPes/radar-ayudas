@@ -69,6 +69,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:31.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Òdena subvenciona actividades relacionadas con la educación para el curso 2026/2027. Va dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 27.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Presupuesto total de la convocatoria de 27.000 euros.",
+  "plazo": "Del 02/11/2026 al 30/09/2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Cumplir las condiciones exigidas en las bases de la convocatoria.",
+   "Presentar la fotocopia del DNI, NIE o pasaporte del solicitante.",
+   "Aportar el certificado de convivencia de la unidad familiar.",
+   "Presentar el documento acreditativo de la despesa del transport."
+  ],
+  "tags": [
+   "educacion",
+   "ayuntamiento",
+   "subvencion",
+   "barcelona",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:59:45.438Z"
+ },
  "iaIntentos": 0
 }

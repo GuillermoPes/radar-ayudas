@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:51.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso convocado por el Patronato Municipal de Fiestas de Castellón premia la elaboración de llibrets y artículos inéditos relacionados con las Fiestas de la Magdalena. Está dirigido a asociaciones culturales legalmente constituidas y ofrece ayudas económicas de hasta 300 euros y pergaminos acreditativos.",
+  "paraQuien": "Asociaciones culturales legalmente constituidas",
+  "cuantia": "Hasta 300 euros y pergaminos acreditativos según la categoría del premio",
+  "plazo": "Hasta el 1 de febrero de 2027 a las 14 horas",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Ser una asociación cultural legalmente constituida",
+   "Presentar el boletín de inscripción debidamente cumplimentado",
+   "Entregar la solicitud junto con el artículo original en sobre cerrado antes del plazo establecido",
+   "Aportar posteriormente los ejemplares del llibret editado y el enlace en formato PDF"
+  ],
+  "tags": [
+   "cultura",
+   "castellón",
+   "concurso",
+   "premios",
+   "asociaciones",
+   "fiestas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:59:13.105Z"
+ },
  "iaIntentos": 0
 }

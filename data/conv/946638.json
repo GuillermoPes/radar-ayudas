@@ -58,6 +58,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:33.143Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Langreo convoca ayudas dirigidas al fomento del deporte femenino y la práctica de la actividad física entre niñas y mujeres. La subvención financia parcialmente los costes de los proyectos seleccionados con un presupuesto total de 4.000 euros.",
+  "paraQuien": "Entidades sin fines de lucro y clubs deportivos de Langreo con sección o equipos femeninos.",
+  "cuantia": "Máximo de 4.000 euros en total, sin superar el 80% del coste del proyecto.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a su publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido e inscrito en los registros correspondientes.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Tener debidamente justificados los gastos de subvenciones anteriores concedidas por el Ayuntamiento."
+  ],
+  "tags": [
+   "deporte",
+   "femenino",
+   "langreo",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:28.291Z"
+ },
  "iaIntentos": 0
 }

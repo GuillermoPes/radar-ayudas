@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:57.151Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Puerto Lumbreras convoca subvenciones destinadas a instituciones y asociaciones sin ánimo de lucro del municipio para financiar programas de actividades, gastos generales y de mantenimiento de carácter cultural, deportivo o vecinal. La dotación máxima presupuestaria asciende a 31.900 euros con pago anticipado del 100%.",
+  "paraQuien": "Instituciones y asociaciones sin ánimo de lucro inscritas en el Registro Municipal de Asociaciones de Puerto Lumbreras.",
+  "cuantia": "31.900 € en total (distribuido en 3.400 € para culturales, 2.500 € para vecinos y 26.000 € para deportivas)",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Región de Murcia",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Asociaciones y desarrollar la actividad en Puerto Lumbreras",
+   "No percibir otras subvenciones del Ayuntamiento para el mismo proyecto o actividad",
+   "Haber justificado subvenciones anteriores y no hallarse en procedimientos de reintegro o sanción",
+   "Estar al corriente de obligaciones tributarias, con la Seguridad Social y con la Hacienda Municipal"
+  ],
+  "tags": [
+   "subvencion",
+   "asociaciones",
+   "puerto lumbreras",
+   "cultura",
+   "deporte",
+   "vecinos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:24.204Z"
+ },
  "iaIntentos": 0
 }

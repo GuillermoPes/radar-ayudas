@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:15.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la organización de ferias de artesanía y cursos de formación profesional para el sector artesano en Asturias. Está dirigida a asociaciones de empresas, talleres artesanos y entidades culturales sin ánimo de lucro. El presupuesto total es de 205.000 euros con cuantías variables según baremos.",
+  "paraQuien": "Asociaciones de empresas, talleres artesanos y entidades sin ánimo de lucro de carácter cultural en el Principado de Asturias.",
+  "cuantia": "Hasta un 90% del importe de la inversión (máximo 2.000 € por curso de formación). Presupuesto total de 205.000 euros.",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente con domicilio social y fiscal en Asturias.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No ser deudor de la Hacienda del Principado de Asturias y haber justificado ayudas anteriores.",
+   "No superar el límite de ayudas de mínimis establecido en la normativa europea."
+  ],
+  "tags": [
+   "artesanía",
+   "ferias",
+   "formación",
+   "asturias",
+   "subvención",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:07:35.560Z"
+ },
  "iaIntentos": 0
 }

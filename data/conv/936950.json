@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:11.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de desarrollo experimental para el reciclaje de residuos textiles posconsumo en Cataluña, con una cuantía total de 3.000.000 euros. Está dirigida a pymes y autónomos para fomentar soluciones industriales innovadoras que reintroduzcan materiales reciclados en el mercado. El importe máximo por proyecto varía entre 600.000 y 1.000.000 euros según la categoría.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica.",
+  "cuantia": "3.000.000 euros en total, con un máximo de 1.000.000 euros por proyecto para la categoría a y 600.000 euros para la categoría b.",
+  "plazo": "Del 6 de noviembre de 2026 al 16 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Desarrollar los proyectos y recoger los residuos textiles posconsumo en Cataluña.",
+   "Cumplir con los niveles de madurez tecnológica TRL entre 5 y 9.",
+   "Procesar las cantidades mínimas de residuo textil establecidas según la categoría del proyecto.",
+   "Presentar la solicitud de forma telemática con la documentación esencial requerida."
+  ],
+  "tags": [
+   "reciclaje textil",
+   "cataluña",
+   "economia circular",
+   "ayudas autónomos",
+   "sostenibilidad",
+   "innovacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:00:34.105Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:33.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios del Cabildo Insular de Tenerife para reconocer intervenciones de conservación y restauración de bienes muebles e inmuebles con valor patrimonial realizadas en la isla en los últimos diez años. La dotación presupuestaria total asciende a 28.000 euros distribuidos en varias modalidades para premiar las mejores prácticas de protección del patrimonio cultural.",
+  "paraQuien": "Propietarios, arquitectos, técnicos restauradores y promotores de intervenciones en bienes culturales muebles o inmuebles en Tenerife.",
+  "cuantia": "28.000,00 euros en total, con premios específicos de hasta 8.000,00 euros según la modalidad.",
+  "plazo": "Dos meses contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-28",
+  "requisitos": [
+   "Haber finalizado la intervención en un plazo no superior a los últimos diez años antes de finalizar el plazo de solicitudes.",
+   "Presentar la solicitud en el modelo oficial del Cabildo Insular de Tenerife junto con la documentación técnica y gráfica en formato PDF.",
+   "Aportar la conformidad de las partes intervinientes no solicitantes según la modalidad (propietario, arquitecto o restaurador).",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social exigidas en las bases."
+  ],
+  "tags": [
+   "patrimonio cultural",
+   "tenerife",
+   "premios",
+   "restauración",
+   "inmuebles",
+   "bienes muebles"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:56:52.896Z"
+ },
  "iaIntentos": 0
 }

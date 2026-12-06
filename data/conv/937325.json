@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:32.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Ponferrada financia premios en metálico para un concurso literario juvenil. El importe global destinado a los premios asciende a 750 euros. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "750 euros de importe global de los premios.",
+  "plazo": "Del 09/12/2026 al 22/12/2026.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Participar en el concurso de cuentos de navidad."
+  ],
+  "tags": [
+   "concurso",
+   "cultura",
+   "premios",
+   "ponferrada",
+   "juventud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:58:42.225Z"
+ },
  "iaIntentos": 0
 }

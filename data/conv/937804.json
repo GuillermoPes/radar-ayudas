@@ -55,6 +55,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:01.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones para financiar festivales o ciclos artísticos de carácter singular organizados en municipios rurales de las comarcas de Girona. La ayuda está dirigida a entidades y autónomos que organicen estos eventos culturales y el presupuesto total asciende a 200.000 euros.",
+  "paraQuien": "PYMEs, autónomos y entidades que organicen festivales o ciclos artísticos en municipios rurales de Girona.",
+  "cuantia": "Entre 1.000,00 € y 35.000,00 € por subvención.",
+  "plazo": "Del 13 de febrero de 2027 al 12 de marzo de 2027 a las 14:30 h.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Celebrar el festival o ciclo artístico en municipios rurales de hasta 1.000 habitantes de las comarcas gerundenses.",
+   "Presentar la solicitud mediante el modelo normalizado a través de la plataforma de subvenciones de la Diputación de Girona.",
+   "Aportar la documentación requerida en las bases reguladoras.",
+   "Realizar las actuaciones subvencionables entre el 1 de octubre de 2026 y el 30 de septiembre de 2027."
+  ],
+  "tags": [
+   "cultura",
+   "festival",
+   "girona",
+   "rural",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:21.694Z"
+ },
  "iaIntentos": 0
 }

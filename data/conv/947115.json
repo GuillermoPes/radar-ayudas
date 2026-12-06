@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-06T14:35:30.328Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de El Burgo de Ebro convoca subvenciones para sufragar el coste de ingreso y estancia en residencias de la tercera edad del municipio. El presupuesto total es de 40.000 euros con un límite máximo de 1.200 euros por beneficiario.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Máximo de 1.200,00 euros por beneficiario dentro de un presupuesto total de 40.000,00 euros.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Padrón Municipal de Habitantes de El Burgo de Ebro con una antigüedad de al menos cuatro años antes de la solicitud.",
+   "Hallarse al corriente de pago de obligaciones tributarias y sociales.",
+   "No percibir otra ayuda para el mismo fin que cubra la totalidad de los gastos.",
+   "Que la capacidad económica individual no supere el coste de la estancia subvencionable."
+  ],
+  "tags": [
+   "residencias",
+   "tercera edad",
+   "social",
+   "el burgo de ebro",
+   "zaragoza"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:02:11.860Z"
+ },
  "iaIntentos": 0
 }

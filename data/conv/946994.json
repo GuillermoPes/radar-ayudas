@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:30.654Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el 50% de los gastos ocasionados por actividades arqueológicas y paleontológicas obligatorias en Bizkaia. Está dirigida a personas físicas y pymes afectadas por obras que incidan en bienes protegidos o zonas de presunción arqueológica. El presupuesto total asciende a 80.000 euros.",
+  "paraQuien": "Personas físicas y pymes que desarrollen actividad económica en Bizkaia y realicen intervenciones arqueológicas o paleontológicas obligatorias por obras.",
+  "cuantia": "El 50% de los gastos presentados subvencionables, con un presupuesto total de la convocatoria de 80.000,00 euros.",
+  "plazo": "Desde el día siguiente al de la publicación en el Boletín Oficial de Bizkaia hasta el 6 de julio de 2027.",
+  "finSolicitud": "2027-07-06",
+  "requisitos": [
+   "Disponer de título jurídico adecuado y suficiente para la intervención.",
+   "Haber obtenido las autorizaciones, licencias y permisos requeridos.",
+   "Estar dado de alta en el Impuesto de Actividades Económicas (IAE), cuando proceda.",
+   "No encontrarse incurso en las prohibiciones previstas en el artículo 12 de la Norma Foral 5/2005."
+  ],
+  "tags": [
+   "arqueología",
+   "bizkaia",
+   "subvención",
+   "pyme",
+   "autónomos",
+   "patrimonio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:02:51.672Z"
+ },
  "iaIntentos": 0
 }

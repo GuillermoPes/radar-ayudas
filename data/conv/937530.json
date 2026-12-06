@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:15.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas en Extremadura destinada a sufragar gastos de atención logopédica, apoyo educativo domiciliario y psicoterapia para el alumnado con necesidades específicas durante el curso 2026/2027. Las cuantías varían según la línea, alcanzando hasta 540 euros para logopedia y psicoterapia, y hasta 3.600 euros para apoyo domiciliario.",
+  "paraQuien": "Alumnado con necesidades específicas de apoyo educativo escolarizado en centros sostenidos con fondos públicos en Extremadura.",
+  "cuantia": "Hasta 540 euros para Línea A y C; hasta 3.600 euros (400 euros por mes completo) para Línea B.",
+  "plazo": "Para las líneas A y C, 15 días hábiles desde el día siguiente a la publicación en el DOE. Para la línea B, desde el día siguiente a la publicación hasta el 24 de mayo del curso escolar.",
+  "finSolicitud": "2027-05-24",
+  "requisitos": [
+   "Tener residencia familiar en Extremadura a la fecha de presentación de la solicitud.",
+   "Estar escolarizado en centros docentes sostenidos con fondos públicos de la Comunidad Autónoma de Extremadura en el curso escolar 2026/2027.",
+   "Presentar necesidades específicas de apoyo educativo asociadas a las modalidades de la ayuda (logopedia, apoyo domiciliario o psicoterapia).",
+   "No superar los umbrales de renta de la unidad familiar establecidos para las líneas A y C."
+  ],
+  "tags": [
+   "educación",
+   "apoyo educativo",
+   "extremadura",
+   "ayudas",
+   "logopedia",
+   "psicoterapia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:56:30.575Z"
+ },
  "iaIntentos": 0
 }

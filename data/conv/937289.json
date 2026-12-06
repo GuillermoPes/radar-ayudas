@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:42.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones para proyectos de inversiones productivas industriales en Cataluña orientadas a nuevas plantas o mejoras en procesos productivos. Van dirigidas a grandes empresas, pymes y personas físicas con actividad económica. La ayuda cubre hasta un máximo del 20% del presupuesto de la actividad subvencionada con un límite de 500.000 euros.",
+  "paraQuien": "Grandes empresas, pymes y personas físicas que desarrollan actividad económica en Cataluña.",
+  "cuantia": "Hasta un máximo del 20% del presupuesto de la actividad, con un límite de 500.000 euros.",
+  "plazo": "Del 29 de octubre de 2026 al 2 de marzo de 2027.",
+  "finSolicitud": "2027-03-02",
+  "requisitos": [
+   "Cumplir los requisitos establecidos en la base 6 de l'annex 1 de l'Ordre EMT/42/2024.",
+   "Presentar proyectos de inversiones industrials para nuevas plantas de producción o mejoras de procesos productivos.",
+   "Garantizar el mantenimiento o un incremento net dels llocs de treball.",
+   "Obtener una puntuación mínima de 175 puntos en la valoración."
+  ],
+  "tags": [
+   "cataluña",
+   "industria",
+   "inversión",
+   "pymes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:58:57.688Z"
+ },
  "iaIntentos": 0
 }

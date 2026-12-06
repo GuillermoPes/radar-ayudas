@@ -64,6 +64,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:50.149Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Langreo convoca subvenciones para proyectos de cooperación internacional con un presupuesto total de 82.000 euros. Está dirigido a personas jurídicas que no desarrollan actividad económica en el Principado de Asturias.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "82000 euros en total",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Presentar la solicitud en el plazo establecido",
+   "Aportar la ficha de tercero y datos bancarios correctos"
+  ],
+  "tags": [
+   "cooperacion",
+   "internacional",
+   "langreo",
+   "subvencion",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:06:21.051Z"
+ },
  "iaIntentos": 0
 }

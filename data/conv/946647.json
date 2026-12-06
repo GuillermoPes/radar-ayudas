@@ -58,6 +58,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:30.149Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas convocadas por el Ayuntamiento de Langreo destinadas a financiar proyectos de deporte inclusivo para personas con discapacidad física o psíquica. Van dirigidas a entidades y clubs deportivos del municipio. El presupuesto total máximo de la convocatoria es de 1.500 euros.",
+  "paraQuien": "Entidades deportivas y clubs langreanos con secciones para personas con discapacidad",
+  "cuantia": "Máximo de 1.500,00 euros totales para la convocatoria, cubriendo hasta el 80% del coste de la actividad",
+  "plazo": "15 días hábiles a contar desde el día siguiente a su publicación en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido e inscrito en los registros correspondientes",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones",
+   "Tener justificadas subvenciones anteriores concedidas por el Ayuntamiento de Langreo"
+  ],
+  "tags": [
+   "deporte inclusivo",
+   "langreo",
+   "subvención",
+   "discapacidad",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:23.927Z"
+ },
  "iaIntentos": 0
 }

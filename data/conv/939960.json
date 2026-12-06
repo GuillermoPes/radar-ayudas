@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:19.011Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar los gastos derivados de la participación en competiciones oficiales federadas de ámbito local, provincial o autonómico durante el año 2027. Está dirigido a clubes deportivos sin ánimo de lucro de la provincia. La cuantía a conceder por ayuda oscila entre 1.000 € y 25.000 €.",
+  "paraQuien": "Clubes deportivos sin fines de lucro con domicilio fiscal en la provincia de A Coruña.",
+  "cuantia": "Entre 1.000 € y 25.000 € de subvención concedida, sobre un presupuesto de gastos de entre 5.000 € y 31.250 €.",
+  "plazo": "Desde el 20 de noviembre de 2026 hasta el 2 de febrero de 2027.",
+  "finSolicitud": "2027-02-02",
+  "requisitos": [
+   "Estar legalmente constituidos y con domicilio fiscal en la provincia de A Coruña.",
+   "Contar con un mínimo de 25 personas socias de pleno derecho.",
+   "Estar inscritos en el Registro de Entidades Deportivas de la Xunta de Galicia.",
+   "Tener equipos o deportistas en competiciones oficiales federadas de ámbito local, provincial o autonómico durante 2027."
+  ],
+  "tags": [
+   "deportes",
+   "clubes",
+   "a coruña",
+   "subvencion",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:51:45.927Z"
+ },
  "iaIntentos": 0
 }

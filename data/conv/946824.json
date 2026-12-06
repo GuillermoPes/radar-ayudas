@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:54.144Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Fuente Álamo de Murcia financia la Campaña Navideña 2026 \"la Navidad que nos une\" dentro del proyecto \"Fuente Álamo se mueve\". Está dirigida a pymes y personas físicas que desarrollan actividad económica en el sector del comercio, con un presupuesto total de 10.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector comercio en Fuente Álamo de Murcia.",
+  "cuantia": "10.000,00 €",
+  "plazo": "Hasta el 14 de diciembre de 2026",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Desarrollar actividad económica en el sector del comercio al por mayor y al por menor.",
+   "Estar ubicado en el municipio de Fuente Álamo de Murcia."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "murcia",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:08.989Z"
+ },
  "iaIntentos": 0
 }

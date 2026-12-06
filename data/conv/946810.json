@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:56.156Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ames convoca la campaña de Bonos Consuma 2026/2027 para reactivar el comercio y la hostelería local mediante descuentos directos a consumidores. El presupuesto total asciende a 80.000 euros financiados con fondos municipales. Los bonos ofrecen descuentos de hasta 50 euros en compras realizadas en los establecimientos adheridos.",
+  "paraQuien": "Personas físicas mayores de 18 años que realicen compras en comercios y hostelería de Ames adheridos al programa.",
+  "cuantia": "Descuentos de 5 euros (compras de 10 a 30 euros), 10 euros (compras de 30 a 50 euros) y 15 euros (compras superiores a 50 euros), con un valor máximo de bono de hasta 50 euros.",
+  "plazo": "Del 12 de diciembre de 2026 al 19 de febrero de 2027 o hasta agotar fondos.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Ser mayor de 18 años.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones de la Ley General de Subvenciones.",
+   "Realizar las compras en establecimientos adheridos de Ames."
+  ],
+  "tags": [
+   "comercio",
+   "hosteleria",
+   "bonos",
+   "ames",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:20.749Z"
+ },
  "iaIntentos": 0
 }

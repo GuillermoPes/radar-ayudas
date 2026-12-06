@@ -109,6 +109,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:37.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia nuevos proyectos empresariales innovadores, generadores de actividad económica y empleo en la comarca de Pallars Jussà. Se otorgan tres galardones económicos a los mejores proyectos presentados por emprendedores y pymes.",
+  "paraQuien": "Jóvenes emprendedores y pymes que desarrollen actividad económica.",
+  "cuantia": "Tres premios de 1.500 euros, 1.000 euros y 500 euros para el primero, segundo y tercer puesto respectivamente.",
+  "plazo": "El plazo de presentación finaliza el 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Presentar un proyecto empresarial innovador y generador de actividad económica y ocupación.",
+   "Cumplir con la documentación señalada en la Cláusula 4ª de las Bases reguladoras."
+  ],
+  "tags": [
+   "emprendedor",
+   "premios",
+   "pallars jussà",
+   "innovación",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:56:57.048Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:04.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a los ayuntamientos de las comarcas de Girona para financiar la realización del Cicle d'Orquestra durante la temporada 2026-2027. La subvención cubre parte del coste de los conciertos de orquestras seleccionadas, destinando un presupuesto total de 87.000,00 €.",
+  "paraQuien": "Ayuntamientos de las comarcas de Girona.",
+  "cuantia": "Importes variables según la propuesta de concierto, entre 3.000,00 € y 12.500,00 € por concierto.",
+  "plazo": "10 días hábiles desde el día siguiente de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser un ayuntamiento situado en las comarcas de Girona.",
+   "Presentar la solicitud mediante el modelo normalizado en la plataforma de subvenciones de la Diputació de Girona.",
+   "Adjuntar la documentación requerida en el artículo 7 de las bases reguladoras.",
+   "Firmar digitalmente la solicitud por la persona interesada o representante legal."
+  ],
+  "tags": [
+   "girona",
+   "cultura",
+   "musica",
+   "orquestra",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:56:23.697Z"
+ },
  "iaIntentos": 0
 }

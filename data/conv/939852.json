@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:47.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la participación agrupada de empresas en la Feria Fruit Logística para impulsar su internacionalización. Está dirigida a autónomos, pymes y grandes empresas de Castilla-La Mancha. El presupuesto total de la convocatoria es de 26.000 euros.",
+  "paraQuien": "Autónomos, pymes y grandes empresas con actividad económica en Castilla-La Mancha.",
+  "cuantia": "26.000 euros",
+  "plazo": "Desde el 2026-11-11 hasta el 2026-12-11",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir con la normativa de prevención de riesgos laborales.",
+   "No superar el límite de ayudas de minimis."
+  ],
+  "tags": [
+   "internacionalizacion",
+   "feria",
+   "castilla la mancha",
+   "agroalimentario",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:51:59.015Z"
+ },
  "iaIntentos": 0
 }

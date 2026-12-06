@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:32.637Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Moraleja organiza el sorteo \"La cesta de la Encomiend@\" para fomentar las compras durante la XI Feria Encomiend@ 2026. Está dirigido a personas mayores de edad que realicen compras superiores a 10 euros en los stands participantes. El premio consiste en una cesta de productos agroalimentarios de la feria.",
+  "paraQuien": "Personas mayores de edad que realicen compras en los stands de la feria.",
+  "cuantia": "Una cesta de productos agroalimentarios.",
+  "plazo": "Del 18 al 20 de diciembre de 2026.",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "Ser mayor de edad.",
+   "Realizar una compra por un importe igual o superior a 10 euros en los stands participantes.",
+   "Cumplimentar la papeleta con nombre, apellidos y teléfono de contacto.",
+   "Depositar la papeleta en la urna habilitada en el recinto ferial durante los días del evento."
+  ],
+  "tags": [
+   "sorteo",
+   "comercio",
+   "feria",
+   "moraleja",
+   "alimentacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:02:54.802Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:19.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Meliana concede subvenciones destinadas a agricultores y pequeños negocios del sector agrario para hacer frente a los gastos propios de su actividad. La ayuda financia la explotación de tierras en el municipio con un importe que varía según el número de hanegadas cultivadas. El presupuesto total de la convocatoria asciende a 9.000 euros.",
+  "paraQuien": "Personas físicas y jurídicas del sector agrícola con tierras cultivadas en el término municipal de Meliana.",
+  "cuantia": "Entre 100 y 500 euros según las hanegadas cultivadas, con posibilidad de un importe adicional de 50 euros por participación en ferias locales.",
+  "plazo": "Cinco días hábiles a contar desde el día siguiente al de la publicación de las bases en el Boletín Oficial de la Provincia de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta fiscal en el régimen especial agrario o asimilado con una antigüedad mínima de 6 meses.",
+   "Estar dado de alta en la TGSS en el Sistema Especial para Trabajadores por Cuenta Propia Agrarios con una antigüedad mínima de 6 meses.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y sin deudas con el Ayuntamiento de Meliana.",
+   "Acreditar la posesión efectiva y la producción de las parcelas declaradas."
+  ],
+  "tags": [
+   "agricultura",
+   "ayudas",
+   "meliana",
+   "autónomos",
+   "subvención",
+   "campo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:07:44.354Z"
+ },
  "iaIntentos": 0
 }

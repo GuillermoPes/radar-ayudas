@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:31.643Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Barcelona subvenciona la adquisición de ciclomotores eléctricos nuevos junto con el desguace voluntario de un ciclomotor de combustión antiguo. Está dirigida tanto a particulares como a autónomos y empresas con domicilio social en Barcelona. La ayuda máxima es de 600 euros por vehículo sin superar el 50 % del precio de adquisición.",
+  "paraQuien": "Personas físicas y jurídicas que realicen actividades económicas o dispongan de flota, con domicilio social en Barcelona.",
+  "cuantia": "600 euros por ciclomotor, con un límite máximo del 50 % del precio de adquisición sin IVA.",
+  "plazo": "Del 15 de septiembre de 2026 al 30 de septiembre de 2028.",
+  "finSolicitud": "2028-09-30",
+  "requisitos": [
+   "Adquirir un ciclomotor eléctrico nuevo clasificado en la categoría L1eB y matricularlo en Barcelona.",
+   "Aportar certificado de baja definitiva y desguace de un ciclomotor de combustión antiguo titularidad del solicitante.",
+   "Estar al corriente de las obligaciones tributarias, fiscales y con la Seguridad Social.",
+   "Mantener la titularidad y matriculación del nuevo ciclomotor durante al menos dos años."
+  ],
+  "tags": [
+   "movilidad",
+   "electrica",
+   "ciclomotores",
+   "barcelona",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:02:08.245Z"
+ },
  "iaIntentos": 0
 }

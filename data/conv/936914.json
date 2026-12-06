@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:19.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convenio de concesión directa del Ayuntamiento de Orís para financiar actividades de promoción educativa y cultural en el municipio. Está destinado específicamente a la Escuela Lloriana. El presupuesto total es de 480 euros.",
+  "paraQuien": "Escuela Lloriana",
+  "cuantia": "480 euros",
+  "plazo": "Del 1 de enero de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser la Escuela Lloriana",
+   "Impartir enseñanzas regladas de segundo ciclo de Educación Infantil y Educación Primaria",
+   "Justificar la realización de la actividad antes del 30 de noviembre de 2026",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social"
+  ],
+  "tags": [
+   "educacion",
+   "ayuntamiento",
+   "oris",
+   "subvencion",
+   "infantil",
+   "primaria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:00:59.439Z"
+ },
  "iaIntentos": 0
 }

@@ -55,6 +55,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:11.890Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva destinadas a financiar programas y proyectos contra el abandono escolar prematur (AEP) en la provincia de Girona. El presupuesto total es de 100.000 euros para actividades realizadas entre octubre de 2026 y agosto de 2027.",
+  "paraQuien": "Entidades y solicitantes que desarrollen proyectos educativos y sociales en las comarcas gironinas.",
+  "cuantia": "Entre 1.000,00 euros y 10.000,00 euros por proyecto.",
+  "plazo": "Del 1 de febrero de 2027 al 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Presentar la solicitud mediante el modelo normalizado en la plataforma de la Diputación de Girona.",
+   "Obtener una puntuación mínima de 20 puntos según los criterios de valoración.",
+   "Realizar las actuaciones subvencionables entre el 1 de octubre de 2026 y el 30 de agosto de 2027.",
+   "Justificar la subvención antes del 15 de septiembre de 2027."
+  ],
+  "tags": [
+   "girona",
+   "educacion",
+   "abandono escolar",
+   "subvencion",
+   "jovenes",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:54.290Z"
+ },
  "iaIntentos": 0
 }

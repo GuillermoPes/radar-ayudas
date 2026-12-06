@@ -55,6 +55,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:02.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación de Girona financia actividades y proyectos culturales vinculados a oficinas jóvenes, capitales de comarca y municipios de más de 15.000 habitantes. El presupuesto total asciende a 85.000 euros con ayudas que van desde los 1.000 hasta los 5.000 euros por proyecto. Las solicitudes deben presentarse mediante modelo normalizado en la plataforma de la Diputación.",
+  "paraQuien": "Consells comarcals con oficina joven, capitales de comarca y municipios de más de 15.000 habitantes de la demarcación de Girona.",
+  "cuantia": "Entre 1.000 y 5.000 euros por solicitud.",
+  "plazo": "Del 16 de enero al 12 de febrero de 2027.",
+  "finSolicitud": "2027-02-12",
+  "requisitos": [
+   "Presentar el modelo normalizado disponible en la web de la Diputación de Girona junto con la documentación prevista en el artículo 7 de las bases reguladoras.",
+   "Firmar digitalmente la solicitud por la persona interesada o representante legal.",
+   "Presentar la solicitud a través de la plataforma de subvenciones de la Diputación de Girona."
+  ],
+  "tags": [
+   "cultura",
+   "girona",
+   "juventud",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:30.424Z"
+ },
  "iaIntentos": 0
 }

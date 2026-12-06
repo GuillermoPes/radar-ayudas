@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:51.135Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Binaced para financiar actividades de acción social, cultura y deporte desarrolladas en el municipio durante 2026. Está dirigida a asociaciones y entidades sin ánimo de lucro y cubre hasta el 80% del presupuesto de la actividad.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro inscritas en el registro del Ayuntamiento y con sede en Binaced o Valcarca.",
+  "cuantia": "Máximo 7.000 euros en total, sin superar el 80% del presupuesto de la actividad.",
+  "plazo": "10 días hábiles desde la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido con sede en Binaced o Valcarca y desarrollar la actividad en el municipio.",
+   "Estar inscrito en el registro de asociaciones del Ayuntamiento.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayudas",
+   "cultura",
+   "deporte",
+   "asociaciones",
+   "binaced",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:57.558Z"
+ },
  "iaIntentos": 0
 }

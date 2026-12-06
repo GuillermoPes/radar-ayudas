@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:34.157Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar actuaciones dentro del Parc Natural i Reserva de la Biosfera del Montseny para el periodo 2027-2028. Financia actividades forestales, agrícolas, ganaderas, empresariales y de mejora arquitectónica o energética. El presupuesto total estimado es de 403.500 euros.",
+  "paraQuien": "Personas físicas o jurídicas, pymes y entidades que desarrollen actividades económicas o proyectos dentro del ámbito del Parc Natural del Montseny.",
+  "cuantia": "403.500,00 euros distribuidos en varias líneas específicas para los ejercicios 2027 y 2028.",
+  "plazo": "Del día siguiente de la publicación de la convocatoria al BOPG hasta el 12 de febrero de 2027.",
+  "finSolicitud": "2027-02-12",
+  "requisitos": [
+   "Realizar la actuación dentro del Parc Natural i Reserva de la Biosfera del Montseny.",
+   "Presentar la solicitud mediante la plataforma de tramitación telemática de la Diputació de Girona.",
+   "Cumplir con los requisitos específicos de la línea de subvención solicitada.",
+   "Aportar la documentación obligatoria requerida en los modelos normalizados."
+  ],
+  "tags": [
+   "montseny",
+   "girona",
+   "subvencion",
+   "medio ambiente",
+   "agricultura",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:33.209Z"
+ },
  "iaIntentos": 0
 }

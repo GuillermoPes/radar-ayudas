@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:28.153Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de León convoca el concurso para elegir el cartel anunciador de las Fiestas de Carnaval 2027. Financia la creación artística premiando la obra ganadora con un presupuesto total de 1.400 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1.400,00 €",
+  "plazo": "A partir del día siguiente de la publicación en el BOP y hasta las 14:00 horas del 4 de enero de 2027.",
+  "finSolicitud": "2027-01-04",
+  "requisitos": [
+   "Ser mayor de edad.",
+   "No ser trabajador del Excmo. Ayuntamiento de León."
+  ],
+  "tags": [
+   "ayuntamiento de león",
+   "carnaval 2027",
+   "cartel anunciador",
+   "arte",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:15.445Z"
+ },
  "iaIntentos": 0
 }

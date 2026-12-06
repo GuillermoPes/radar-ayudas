@@ -87,6 +87,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:54.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Cabildo de El Hierro financia los gastos de normal funcionamiento, concretamente las cuotas a la Seguridad Social o mutualidad, para autónomos y pymes con actividad económica en la isla. Cuenta con un presupuesto total de 1.400.000 euros para la consolidación y mantenimiento de la actividad y del empleo.",
+  "paraQuien": "Autónomos, pymes, profesionales y comunidades de bienes con centro de trabajo en la isla de El Hierro.",
+  "cuantia": "Un importe máximo equivalente a doce cuotas de seguridad social o mutualidad correspondientes a los meses de septiembre de 2025 a agosto de 2026.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación de las bases específicas en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener establecido el domicilio social y fiscal en la isla de El Hierro y contar con centro de trabajo en la misma.",
+   "Haber iniciado la actividad económica antes del 1 de enero de 2025 y figurar de alta en la Seguridad Social o mutualidad.",
+   "Desarrollar actividades profesionales o empresariales incluidas en las divisiones del IAE subvencionables.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y con el Cabildo Insular de El Hierro."
+  ],
+  "tags": [
+   "el hierro",
+   "autónomos",
+   "pymes",
+   "seguridad social",
+   "subvención",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:00:25.172Z"
+ },
  "iaIntentos": 0
 }

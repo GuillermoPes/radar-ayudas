@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:04.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Amurrio convoca el concurso de pintura navideña de 2026 para incentivar la creación artística infantil y juvenil. La convocatoria está dirigida a menores de edad divididos en tres categorías y reparte premios de hasta 70 euros en material de pintura y diplomas.",
+  "paraQuien": "Menores de hasta catorce años divididos en tres categorías según su año de nacimiento.",
+  "cuantia": "330 euros en total destinados a varios premios que incluyen diplomas, regalos y material de pintura de hasta 70 euros.",
+  "plazo": "Del 1 al 20 de diciembre de 2026.",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "Presentar una única obra por concursante con unas dimensiones máximas de 50x40 cm.",
+   "Incluir en el reverso de la obra los datos del autor: nombre, apellidos, edad, teléfono, correo electrónico y título."
+  ],
+  "tags": [
+   "concurso",
+   "pintura",
+   "navidad",
+   "amurrio",
+   "infantil",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:33.775Z"
+ },
  "iaIntentos": 0
 }

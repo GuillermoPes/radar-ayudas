@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:02.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alginet convoca ayudas económicas en régimen de concurrencia competitiva para financiar total o parcialmente el coste del servicio de comedor escolar. Estas ayudas van dirigidas al alumnado escolarizado en centros educativos no universitarios de Alginet, públicos o concertados, para el curso 2026-2027. El presupuesto total asignado es de 85.000,00 euros.",
+  "paraQuien": "Alumnado matriculado en centros educativos no universitarios de Alginet, públicos o concertados, con niveles de educación infantil y primaria.",
+  "cuantia": "Importe variable en función de la baremación de la Generalitat Valenciana y del Ayuntamiento, con un presupuesto total de 85.000,00 euros.",
+  "plazo": "10 días contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar matriculado en un centro educativo autorizado de educación infantil o primaria situado en Alginet, público o concertado, durante el curso 2026-2027.",
+   "Haber presentado la solicitud y la documentación requerida dentro del plazo establecido.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario establecidas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "comedor escolar",
+   "ayudas",
+   "alginet",
+   "educacion",
+   "infantil",
+   "primaria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:57:07.091Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:27.642Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso fomenta la participación ciudadana mediante la decoración navideña de fachadas y balcones en Alcalá del Río y sus núcleos de población. Está dirigido a vecinos y vecinas, otorgando tres premios en forma de cestas de Navidad de diferentes cuantías.",
+  "paraQuien": "Vecinos y vecinas de Alcalá del Río, San Ignacio del Viar, Esquivel y El Viar.",
+  "cuantia": "Primer premio de 250 euros, segundo de 200 euros y tercero de 150 euros en cestas de Navidad.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "La vivienda participante debe estar situada en Alcalá del Río, San Ignacio del Viar, Esquivel o El Viar.",
+   "La decoración debe tener carácter y temática navideña y ser visible desde la vía pública.",
+   "Respetar las condiciones necesarias de seguridad sin contener elementos ofensivos o inapropiados.",
+   "Inscribirse mediante Instancia General en la Sede Electrónica aportando fotografías de la decoración."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "decoracion",
+   "alcala del rio",
+   "premios",
+   "fachadas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:01:59.872Z"
+ },
  "iaIntentos": 0
 }

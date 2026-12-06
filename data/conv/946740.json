@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:07.153Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria plurianual de subvenciones para financiar proyectos de inclusión social dirigidos a la atención de situaciones de riesgo o exclusión social en Castilla-La Mancha. Va dirigida a entidades del tercer sector social, universidades e instituciones científicas. Cuenta con un presupuesto total máximo de 11.676.160,00 euros.",
+  "paraQuien": "Entidades del tercer sector social de acción social, universidades e instituciones científicas.",
+  "cuantia": "11.676.160,00 euros (el importe máximo por solicitud no excederá de 1.000.000,00 euros para expedientes regionales y 200.000,00 euros para provinciales).",
+  "plazo": "15 días a partir del día siguiente al de la publicación de la convocatoria en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas formalmente en los registros que correspondan y, en todo caso, en el Registro de Servicios Sociales de Castilla-La Mancha.",
+   "Carecer de fin de lucro.",
+   "Hallarse al corriente en el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social, así como en el pago de obligaciones por reintegro de subvenciones.",
+   "Disponer de un plan de prevención de riesgos laborales si procede y cumplir con la normativa vigente en materia de igualdad."
+  ],
+  "tags": [
+   "inclusion social",
+   "servicios sociales",
+   "castilla la mancha",
+   "tercer sector",
+   "fse plus"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:43.747Z"
+ },
  "iaIntentos": 0
 }

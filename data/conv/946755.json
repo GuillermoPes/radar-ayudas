@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:05.152Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de El Boalo financia una campaña de dinamización del comercio local mediante un sorteo de cheques regalo para incentivar las compras de Navidad. Está dirigida a personas físicas que no desarrollan actividad económica y fomenta el comercio de proximidad con un presupuesto total de 2.500 euros.",
+  "paraQuien": "Personas físicas que realizan compras en el comercio local.",
+  "cuantia": "2.500,00 euros distribuidos en varios cheques regalo (de 50 a 300 euros).",
+  "plazo": "Del 4 de diciembre de 2026 al 10 de enero de 2027.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Realizar una compra mínima de 5,00 euros en los establecimientos participantes.",
+   "Comprar dentro del periodo comprendido entre el 4 de diciembre de 2026 y el 10 de enero de 2027."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "el boalo",
+   "sorteo",
+   "cheques regalo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:38.530Z"
+ },
  "iaIntentos": 0
 }

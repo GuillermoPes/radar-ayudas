@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:48.631Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para obras fotográficas originales e inéditas sobre el distrito de Villa de Vallecas. Está dirigida a personas físicas residentes en la Comunidad de Madrid y mayores de edad. El importe total destinado asciende a 1.500 euros distribuidos en dos premios.",
+  "paraQuien": "Personas físicas mayores de edad residentes en la Comunidad de Madrid.",
+  "cuantia": "1.500,00 euros en total (Primer premio de 1.000,00 euros y segundo premio de 500,00 euros).",
+  "plazo": "Desde el día siguiente a su publicación hasta el 8 de febrero de 2027.",
+  "finSolicitud": "2027-02-08",
+  "requisitos": [
+   "Ser mayor de edad y residente en la Comunidad de Madrid.",
+   "Presentar una única obra fotográfica original e inédita sobre el distrito de Villa de Vallecas.",
+   "Entregar la obra en formato digital (JPEG, TIFF, RAW o NEF) de 12 megapíxeles junto con el boletín de inscripción.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "fotografia",
+   "cultura",
+   "villa de vallecas",
+   "ayuntamiento de madrid",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:32.492Z"
+ },
  "iaIntentos": 0
 }

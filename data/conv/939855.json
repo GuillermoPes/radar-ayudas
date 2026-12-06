@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:45.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a autónomos y pymes para financiar la decoración navideña de establecimientos comerciales en Igualada. Cubre hasta el 75% de la despesa con un límite máximo de 300 euros por establecimiento. Se conceden en régimen de concurrencia no competitiva hasta agotar presupuesto.",
+  "paraQuien": "Titulares de comercio al detall, hostelería, restauración o servicios assimilats en Igualada.",
+  "cuantia": "Hasta el 75% de la despesa subvencionable, con un máximo de 300 euros por establecimiento.",
+  "plazo": "Del 9 de novembre al 7 de desembre de 2026.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Desarrollar actividad económica en Igualada en un local a pie de calle con aparador o fachada visible.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "Disponer de título habilitante de la actividad.",
+   "Mantener la decoración instalada entre el 27 de noviembre de 2026 y el 7 de enero de 2027."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "igualada",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:51:53.819Z"
+ },
  "iaIntentos": 1
 }

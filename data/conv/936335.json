@@ -50,6 +50,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:29.642Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para los mejores escaparates y belenes navideños en comercios y centros educativos del Distrito Los Remedios en Sevilla. Los premios van desde los 100 hasta los 350 euros por categoría. Está dirigida a comercios y entidades de la zona que se inscriban dentro del plazo establecido.",
+  "paraQuien": "Comercios y centros educativos ubicados en el Distrito Los Remedios de Sevilla.",
+  "cuantia": "Premios de 350€ (1º), 250€ (2º) y 100€ (3º) para cada una de las categorías de escaparates y belenes.",
+  "plazo": "Del 9 al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar ubicado en el ámbito del Distrito Los Remedios.",
+   "Presentar la solicitud en el plazo establecido.",
+   "Aportar la acreditación bancaria de la cuenta corriente y la documentación de identidad correspondiente."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "sevilla",
+   "escaparates",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:02:04.006Z"
+ },
  "iaIntentos": 0
 }

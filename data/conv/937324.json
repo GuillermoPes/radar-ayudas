@@ -44,6 +44,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:33.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para el certamen de cartas a los Reyes Magos impulsado por el Ayuntamiento de Ponferrada. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto global de 150 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "150,00 € como importe global del premio.",
+  "plazo": "Del 09/12/2026 al 22/12/2026.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Ser persona física.",
+   "No desarrollar actividad económica."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "ponferrada",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:58:46.019Z"
+ },
  "iaIntentos": 0
 }

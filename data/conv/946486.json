@@ -88,6 +88,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:14.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el complemento al capital social para socios trabajadores y de trabajo en sociedades cooperativas y laborales. Está destinada a personas físicas que se incorporen o realicen ampliaciones de capital, o que pasen a ser socios indefinidos. La cuantía cubre el 50% del capital desembolsado con un máximo de 5.000 euros por beneficiario.",
+  "paraQuien": "Personas físicas que se incorporen o realicen aportaciones al capital social en sociedades cooperativas y laborales en Asturias.",
+  "cuantia": "El 50% del capital desembolsado mediante aportaciones dinerarias con un máximo de 5.000 euros por beneficiario.",
+  "plazo": "Un mes a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Incorporarse a una sociedad cooperativa o laboral o realizar una ampliación de capital entre el 1 de julio de 2024 y el 31 de diciembre de 2026.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber sido beneficiario de esta misma ayuda en los tres años anteriores.",
+   "Cumplir con el régimen de mínimis establecido en la normativa europea."
+  ],
+  "tags": [
+   "cooperativas",
+   "sociedades laborales",
+   "capital social",
+   "autoempleo",
+   "asturias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:07:29.909Z"
+ },
  "iaIntentos": 0
 }

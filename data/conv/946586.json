@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:49.153Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la Fase III del proyecto de instalación de una estación desaladora de agua de mar en régimen de autoconsumo para el riego agrícola en Los Silos y Buenavista del Norte. Va dirigida a la entidad Regantes Funche S.L. y la cuantía asciende a 221.304,92 euros.",
+  "paraQuien": "Regantes Funche S.L.",
+  "cuantia": "221.304,92 euros",
+  "plazo": "8 meses para la ejecución de la actuación",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Estar al corriente en el pago de obligaciones tributarias y con la Seguridad Social",
+   "No hallarse en los supuestos de prohibición para ser beneficiario de subvenciones",
+   "Aportar el proyecto técnico de la actuación"
+  ],
+  "tags": [
+   "agua",
+   "riego",
+   "desaladora",
+   "tenerife",
+   "autoconsumo",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:06:16.872Z"
+ },
  "iaIntentos": 0
 }

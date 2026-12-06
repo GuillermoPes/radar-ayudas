@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:45.144Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona gastos corrientes vinculados a la participación en competiciones federadas y actividades deportivas. Está dirigida a deportistas individuales empadronados en Azuqueca de Henares. El presupuesto total de la convocatoria asciende a 5.000 euros.",
+  "paraQuien": "Deportistas individuales federados y empadronados en Azuqueca de Henares.",
+  "cuantia": "5.000,00 euros en total para la convocatoria.",
+  "plazo": "10 días naturales desde el día siguiente a la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser deportista de competición con licencia federativa en vigor para la temporada.",
+   "Estar empadronado en Azuqueca de Henares con una antigüedad mínima de un año.",
+   "Estar al corriente en las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento.",
+   "No encontrarse en ninguna de las prohibiciones para obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "azuqueca",
+   "federados",
+   "guadalajara"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:58.355Z"
+ },
  "iaIntentos": 0
 }

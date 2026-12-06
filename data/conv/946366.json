@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:32.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Lena convoca subvenciones para asociaciones de madres y padres de alumnos durante el ejercicio 2026. El presupuesto total asciende a 4.000,00 euros con cargo al presupuesto municipal. Esta ayuda está destinada a entidades sin actividad económica en el concejo.",
+  "paraQuien": "Asociaciones de madres y padres de alumnos del concejo de Lena.",
+  "cuantia": "Importe global máximo de 4.000,00 euros.",
+  "plazo": "A los diez días hábiles a contar desde el día siguiente al de la publicación de este anuncio en BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una asociación de madres y padres de alumnos del concejo de Lena",
+   "No desarrollar actividad económica",
+   "Cumplir con lo establecido en la Ordenanza específica reguladora"
+  ],
+  "tags": [
+   "ampas",
+   "educación",
+   "lena",
+   "subvención",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:09:05.857Z"
+ },
  "iaIntentos": 0
 }

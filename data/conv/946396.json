@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:26.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones de la Diputación de Badajoz dirigidas a asociaciones sin fines de lucro para financiar la celebración de proyectos y actividades deportivas durante el año 2027 en la provincia. La cuantía máxima por proyecto es de 6.000 euros, con un presupuesto total estimado de 270.000 euros.",
+  "paraQuien": "Asociaciones y fundaciones sin fines de lucro de la provincia de Badajoz.",
+  "cuantia": "Hasta 6.000 euros por proyecto, según la puntuación obtenida en concurrencia competitiva.",
+  "plazo": "Convocatoria abierta con dos resoluciones parciales: la primera hasta el 28 de enero de 2027 y la segunda del 29 de enero al 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente.",
+   "Tener capacidad jurídica y de obrar y domicilio social o delegación permanente en la provincia de Badajoz.",
+   "Carecer de fines de lucro y tener entre sus objetivos la realización de actividades deportivas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "badajoz",
+   "subvencion",
+   "asociaciones",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:07:54.138Z"
+ },
  "iaIntentos": 0
 }

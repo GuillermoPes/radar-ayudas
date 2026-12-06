@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:36.625Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de becas de prácticas remuneradas destinado a nacionales españoles con títulos específicos de máster en diplomacia y relaciones internacionales. Financia la realización de prácticas formativas en servicios centrales o en representaciones diplomáticas en el exterior con un presupuesto máximo global de 351.563,54 euros.",
+  "paraQuien": "Personas físicas con nacionalidad española y titulación de máster específica en diplomacia y relaciones internacionales.",
+  "cuantia": "Importe variable según el destino, con becas de 1.000 euros mensuales en servicios centrales y cuantías superiores (hasta 2.645 euros mensuales) para destinos en el extranjero, además de una ayuda de viaje si procede.",
+  "plazo": "15 días hábiles a partir de la publicación del extracto de la convocatoria en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la nacionalidad española y un grado universitario.",
+   "Estar en posesión del título de Máster de Formación Permanente en Diplomacia y Relaciones Internacionales de la Escuela Diplomática o del Máster Universitario en Diplomacia y Organizaciones Internacionales del CEI.",
+   "No haber sido beneficiario de este programa de becas con anterioridad.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "becas",
+   "diplomacia",
+   "prácticas",
+   "relaciones internacionales",
+   "empleo público"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:14.276Z"
+ },
  "iaIntentos": 0
 }

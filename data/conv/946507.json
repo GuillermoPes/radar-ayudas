@@ -66,6 +66,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:12.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto de Fomento de la Región de Murcia financia proyectos de dotación y rehabilitación de parques empresariales. Está dirigida a administraciones locales, empresas públicas, promotores privados, EUCYM y asociaciones de empresarios o comunidades de propietarios que actúen como entidades gestoras. La cuantía máxima de la subvención es de 100.000 euros por beneficiario.",
+  "paraQuien": "Administraciones locales, empresas públicas, promotores privados, EUCYM, asociaciones de empresarios y comunidades de propietarios de parques empresariales.",
+  "cuantia": "Inversión elegible mínima de 50.000 euros y máxima de 200.000 euros. Subvención máxima de 100.000 euros por beneficiario con una intensidad del 50% (o del 60% en municipios de menos de 20.000 habitantes).",
+  "plazo": "Desde las 9:00 horas del día siguiente de la publicación del extracto en el BORM y hasta transcurridos tres meses desde dicha publicación.",
+  "finSolicitud": null,
+  "requisitos": [
+   "La inversión elegible debe ser de un mínimo de 50.000 euros.",
+   "El proyecto de inversión debe ejecutarse en un plazo máximo de 18 meses desde la solicitud.",
+   "Actuar en el ámbito de parques o polígonos industriales de la Región de Murcia.",
+   "Cumplir con las condiciones de beneficiario como entidad gestora, promotora o administración competente."
+  ],
+  "tags": [
+   "parques empresariales",
+   "murcia",
+   "industria",
+   "infraestructuras",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:07:18.954Z"
+ },
  "iaIntentos": 0
 }

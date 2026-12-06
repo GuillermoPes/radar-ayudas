@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:27.634Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Distrito de Villa de Vallecas financia proyectos de fomento del asociacionismo y gastos de funcionamiento de sedes sociales para entidades sin ánimo de lucro. Cuenta con un presupuesto total de 65.000 euros para el año 2027 en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones de base con sede social en el distrito de Villa de Vallecas e inscritas en el Censo Municipal.",
+  "cuantia": "Hasta 2.500 euros para proyectos y hasta 2.000 euros para gastos de funcionamiento.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el BOCAM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en la sección 1ª del Censo Municipal de Entidades y Colectivos Ciudadanos del Ayuntamiento de Madrid.",
+   "Tener su sede social en el distrito de Villa de Vallecas.",
+   "Estar al corriente de pago en obligaciones tributarias y de Seguridad Social.",
+   "Haber presentado las cuentas justificativas de subvenciones anteriores otorgadas por el Ayuntamiento de Madrid."
+  ],
+  "tags": [
+   "asociacionismo",
+   "vallecas",
+   "ayuntamiento de madrid",
+   "subvvenciones",
+   "participacion ciudadana"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:02:41.322Z"
+ },
  "iaIntentos": 0
 }

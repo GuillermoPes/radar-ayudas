@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:29.159Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad Rey Juan Carlos convoca 30 plazas y ayudas económicas Erasmus+ para estancias de movilidad internacional de estudiantes de la Universidad de Mayores durante el curso 2026-2027. La cuantía total máxima de la convocatoria es de 42.440 euros, financiando costes de estancia, manutención y desplazamiento según destino.",
+  "paraQuien": "Estudiantes matriculados en el quinto curso del Programa General de la Universidad de Mayores de la URJC.",
+  "cuantia": "Importe total máximo de la convocatoria de 42.440 euros, con ayudas de apoyo individual entre 93 y 127 euros diarios y pluses por desplazamiento según distancia y tipo de viaje.",
+  "plazo": "12 días hábiles a partir del día siguiente de la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el quinto curso del Programa General de la Universidad de Mayores de la URJC durante el curso 2026-2027.",
+   "Tener nacionalidad española, de la UE, de un Estado participante en Erasmus+ o ser oficialmente reconocido como refugiado, apátrida o residente.",
+   "No superar la duración máxima de las estancias Erasmus (12 meses) por ciclo de estudios.",
+   "No haber renunciado fuera de plazo o sin causa justificada a una movilidad anterior del Vicerrectorado de Internacionalización."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "movilidad",
+   "becas",
+   "educacion",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:19.459Z"
+ },
  "iaIntentos": 0
 }

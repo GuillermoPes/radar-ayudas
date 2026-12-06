@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:25.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcantarilla convoca el VI Certamen Investigarco para premiar proyectos de innovación, emprendimiento e investigación desarrollados por estudiantes. Financia con premios económicos de hasta 1.500 euros a los mejores trabajos en diferentes modalidades. Está dirigido a alumnado de Bachillerato y Formación Profesional de centros de la Región de Murcia.",
+  "paraQuien": "Alumnado de Bachillerato y Formación Profesional de centros educativos de la Región de Murcia.",
+  "cuantia": "Premios de 1.500 € para el primer premio y 1.000 € para el segundo premio en cada modalidad.",
+  "plazo": "Del 9 al 19 de enero de 2027",
+  "finSolicitud": "2027-01-19",
+  "requisitos": [
+   "Estar matriculado en Bachillerato o Formación Profesional de Grado Medio o Superior en el curso 2026/2027.",
+   "Pertenecer a un centro educativo sostenido con fondos públicos o privado/concertado de la Región de Murcia.",
+   "Presentar los trabajos de forma individual o en grupos de un máximo de 3 personas.",
+   "Entregar la solicitud a través de la sede electrónica del Ayuntamiento de Alcantarilla."
+  ],
+  "tags": [
+   "educación",
+   "investigación",
+   "innovación",
+   "premios",
+   "murcia",
+   "jóvenes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:56:02.480Z"
+ },
  "iaIntentos": 0
 }

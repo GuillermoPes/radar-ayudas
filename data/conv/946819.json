@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:55.149Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona la contratación indefinida de personas jóvenes desempleadas en PYMEs del Principado de Asturias. Financia los costes de creación de empleo juvenil con 12.800 euros por contrato a jornada completa, con un presupuesto total de 724.726 euros.",
+  "paraQuien": "PYMEs y autónomos con centro de trabajo en el Principado de Asturias que contraten indefinidamente a jóvenes desempleados.",
+  "cuantia": "12.800 euros por contrato indefinido a jornada completa (proporcional si es a tiempo parcial), con un máximo de 38.400 euros por solicitud.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente al de la formalización del contrato.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la consideración de PYME y centro de trabajo en el Principado de Asturias.",
+   "Contratar a personas de entre 16 y 29 años inscritas como desempleadas en el SEPEPA.",
+   "Suponer un incremento neto de plantilla o cubrir vacantes por bajas justificadas.",
+   "Mantener el empleo subvencionado durante un periodo mínimo de 18 meses."
+  ],
+  "tags": [
+   "empleo juvenil",
+   "contratacion indefinida",
+   "asturias",
+   "pymes",
+   "fondos europeos",
+   "transicion justa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:15.744Z"
+ },
  "iaIntentos": 0
 }

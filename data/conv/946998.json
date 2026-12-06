@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:29.626Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Mocejón convoca premios al rendimiento académico destinados a los mejores expedientes de Bachillerato o Ciclo Formativo de Grado Superior. La cuantía total asciende a 3.300 euros distribuidos en premios que van desde los 200 hasta los 1.200 euros brutos.",
+  "paraQuien": "Estudiantes que hayan finalizado Bachillerato o Ciclo Formativo de Grado Superior en el curso 2025-2026 y se matriculen en primer curso universitario o de grado superior en 2026-2027.",
+  "cuantia": "3.300 euros en total (premios individuales de 1.200 €, 900 €, 600 €, 400 € y 200 €)",
+  "plazo": "Diez días hábiles desde el día siguiente al de la publicación del extracto en el BOP de Toledo",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Mocejón desde al menos dos años antes de la convocatoria",
+   "Haber obtenido una nota media igual o superior a 8,5 puntos en la etapa finalizada",
+   "Estar matriculado en el primer curso de grado universitario o ciclo formativo de grado superior en el curso 2026-2027",
+   "No haber sido beneficiario de estos premios en anteriores convocatorias"
+  ],
+  "tags": [
+   "educación",
+   "becas",
+   "premios",
+   "mocejón",
+   "estudiantes",
+   "rendimiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:02:45.451Z"
+ },
  "iaIntentos": 0
 }

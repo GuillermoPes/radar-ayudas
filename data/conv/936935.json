@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:15.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la decoración navideña de establecimientos comerciales y hosteleros, así como de calles, barrios y fachadas en Alcázar de San Juan. Cuenta con un presupuesto total de 2.500 euros repartido en 12 premios en efectivo o en especie.",
+  "paraQuien": "Pequeño y mediano comercio, hostelería, personas físicas empadronadas y entidades vecinales.",
+  "cuantia": "Un total de 2.500 euros divididos en 12 premios. Los premios monetarios para comercio y hostelería van de 150 a 350 euros brutos.",
+  "plazo": "Del 2 de noviembre de 2026 al 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar empadronado en la localidad o contar con sede social en ella.",
+   "Presentar la solicitud en plazo a través de la Sede Electrónica o registros habilitados.",
+   "Aportar la ficha de terceros con el número de cuenta bancaria.",
+   "Mantener la decoración expuesta e iluminada en los periodos establecidos."
+  ],
+  "tags": [
+   "comercio",
+   "hosteleria",
+   "navidad",
+   "premios",
+   "alcazar de san juan"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:00:42.694Z"
+ },
  "iaIntentos": 0
 }

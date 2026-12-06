@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:38.634Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Zorita de los Canes financian parcialmente el incremento del gasto en energía eléctrica para autónomos, pymes y particulares del municipio. Cubren facturas emitidas entre el 1 de diciembre de 2025 y el 30 de noviembre de 2026, excluyendo el IVA.",
+  "paraQuien": "Autónomos, pymes y vecinos empadronados en Zorita de los Canes con domicilio fiscal y actividad en el municipio.",
+  "cuantia": "Hasta 2.000 euros para autónomos y pymes, y hasta 500 euros para particulares.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto en el BOP de Guadalajara.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar la actividad y tener el domicilio fiscal en Zorita de los Canes con una antigüedad mínima de seis meses.",
+   "Estar al corriente de pago con el Ayuntamiento, AEAT, JCCM y Seguridad Social.",
+   "Presentar facturas completas de suministro eléctrico del periodo subvencionable sin incluir el IVA.",
+   "Aportar la documentación acreditativa correspondiente, incluyendo modelo 036 o alta en RETA."
+  ],
+  "tags": [
+   "autónomos",
+   "pymes",
+   "energía eléctrica",
+   "ayudas municipales",
+   "guadalajara",
+   "zorita de los canes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:17.995Z"
+ },
  "iaIntentos": 0
 }

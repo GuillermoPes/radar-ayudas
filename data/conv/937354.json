@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:17.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de interés general para atender fines de interés social en la Comunidad Autónoma de Canarias, con cargo a la asignación tributaria del IRPF y del Impuesto sobre Sociedades. Va dirigida a entidades del Tercer sector y cuenta con un presupuesto total de 8.886.669,00 euros distribuidos en 16 líneas de subvención.",
+  "paraQuien": "Entidades del Tercer sector en la Comunidad Autónoma de Canarias.",
+  "cuantia": "Depende de cada línea de subvención, con importes mínimos solicitados generalmente de 8.000,00 euros (o 5.000,00 euros según el programa de inversión) y máximos que varían según la línea.",
+  "plazo": "15 días hábiles contados a partir del día siguiente al de su publicación en el Boletín Oficial de Canarias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Reunir los requisitos establecidos en la Orden departamental de bases reguladoras.",
+   "Presentar un proyecto cuyo importe solicitado se encuentre dentro de los límites mínimo y máximo de cada línea.",
+   "Presentar un máximo de 9 solicitudes de subvención por entidad en la totalidad de las líneas.",
+   "Realizar la presentación de forma telemática a través de la sede electrónica del Gobierno de Canarias."
+  ],
+  "tags": [
+   "subvencion",
+   "canarias",
+   "irpf",
+   "tercer sector",
+   "social",
+   "proyectos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:57:18.974Z"
+ },
  "iaIntentos": 0
 }

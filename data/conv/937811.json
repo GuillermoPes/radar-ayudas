@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:57.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa de ayudas financia bonos de descuento para estimular el consumo en los comercios minoristas de Melilla. Está dirigido a consumidores y pequeños negocios locales, con un presupuesto total de 300.000 euros. Los bonos cubren hasta el 40% de la compra con un límite máximo de 80 euros.",
+  "paraQuien": "Personas físicas mayores de edad empadronadas en Melilla y comercios minoristas locales adheridos.",
+  "cuantia": "Hasta 80 euros por bono, sin superar el 40% del importe de la compra efectuada.",
+  "plazo": "Del 28 de octubre de 2026 al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar empadronado en Melilla para los beneficiarios de los bonos.",
+   "Tratarse de un comercio minorista local con establecimiento permanente y alta en el IAE correspondiente.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT, la TGSS y la Hacienda de la Ciudad Autónoma de Melilla.",
+   "Registrarse en la plataforma telemática habilitada al efecto."
+  ],
+  "tags": [
+   "comercio",
+   "bonos",
+   "melilla",
+   "subvencion",
+   "consumo",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:18.378Z"
+ },
  "iaIntentos": 0
 }

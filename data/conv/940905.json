@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:14.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención directa de la Diputación Provincial de Segovia destinada a financiar los gastos de celebración de la 18ª edición del Festival de Femuka 2026. La ayuda asciende a 700 euros y se concede de forma directa a la Asociación Músico-Gastronómica El Puntillo Canalla.",
+  "paraQuien": "Asociación Músico-Gastronómica El Puntillo Canalla.",
+  "cuantia": "700 euros",
+  "plazo": "Hasta el 31 de octubre de 2026 para la presentación de la justificación.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y frente a la Seguridad Social.",
+   "Realizar la actividad subvencionada y justificar los gastos conforme a lo establecido.",
+   "Hacer constar la colaboración de Prodestur Segovia en la difusión y materiales de la actividad."
+  ],
+  "tags": [
+   "segovia",
+   "festival",
+   "cultura",
+   "subvencion",
+   "turismo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:51:26.692Z"
+ },
  "iaIntentos": 0
 }

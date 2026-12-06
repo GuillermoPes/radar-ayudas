@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:56.146Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar la adquisición e instalación de barreras antiinundación en locales comerciales y viviendas en plantas bajas de Torrent. El importe cubre hasta el 70% del coste con un máximo de 500 euros por inmueble.",
+  "paraQuien": "Autónomos, pymes y personas físicas propietarias de locales o viviendas en plantas bajas en Torrent, así como comunidades de propietarios.",
+  "cuantia": "Hasta el 70% del coste subvencionable, con un máximo de 500 euros por vivienda, local o patio de entrada.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber adquirido o instalado la barrera en el año 2026 o en el plazo de tres meses desde su concesión.",
+   "Ser propietario de viviendas o locales situados en plantas bajas en el término municipal de Torrent, o comunidad de propietarios.",
+   "No incurrir en las prohibiciones previstas en el artículo 13 de la Ley General de Subvenciones.",
+   "Presentar la solicitud acompañada de la factura o presupuesto y la documentación acreditativa correspondiente."
+  ],
+  "tags": [
+   "inundaciones",
+   "torrent",
+   "comercios",
+   "autónomos",
+   "seguridad",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:06:42.610Z"
+ },
  "iaIntentos": 0
 }

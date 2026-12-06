@@ -58,6 +58,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:16.139Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades y clubes deportivos para financiar actividades y programas de interés general en el Concejo de Langreo durante el año 2026. La cuantía total máxima asciende a 20.000,00 euros para cubrir parte de los costes de los proyectos seleccionados.",
+  "paraQuien": "Entidades y clubs deportivos legalmente constituidos e inscritos en los registros correspondientes.",
+  "cuantia": "20.000,00 euros en total, con un límite máximo del 80% del presupuesto de la actividad subvencionada.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a su publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido e inscrito en el Registro de Entidades del Ayuntamiento de Langreo y de la comunidad autónoma.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social, y no ser deudor del Ayuntamiento de Langreo.",
+   "Desarrollar las actividades directamente por los beneficiarios inscritos.",
+   "Tener debidamente justificados los gastos de subvenciones anteriores concedidas por el Ayuntamiento de Langreo."
+  ],
+  "tags": [
+   "deportes",
+   "langreo",
+   "subvencion",
+   "asociaciones",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:57.465Z"
+ },
  "iaIntentos": 0
 }

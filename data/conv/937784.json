@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:09.929Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia servicios de conciliación como aulas madrugadoras y de tarde en centros docentes privados no universitarios de Aragón durante el curso 2026-2027. Va dirigida a centros sostenidos con fondos públicos que impartan educación infantil, primaria o especial. El presupuesto total asciende a 950.000 euros.",
+  "paraQuien": "Centros docentes privados no universitarios sostenidos con fondos públicos en Aragón.",
+  "cuantia": "Se financia el 100% de la actividad subvencionable a razón de 25 euros por grupo y hora, con un presupuesto total de 950.000 euros.",
+  "plazo": "Diez días hábiles a partir del siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Aragón.",
+  "finSolicitud": "2027-07-15",
+  "requisitos": [
+   "Ser un centro docente privado no universitario sostenido con fondos públicos en Aragón que imparta educación infantil, primaria o especial.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en ninguna de las prohibiciones establecidas en la normativa vigente de subvenciones.",
+   "Presentar la solicitud de forma electrónica acompañada de la memoria correspondiente."
+  ],
+  "tags": [
+   "aragón",
+   "educación",
+   "conciliación",
+   "subvención",
+   "plan corresponsables"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:46.246Z"
+ },
  "iaIntentos": 0
 }

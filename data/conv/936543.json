@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:20.658Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Soria financia inversiones en equipamientos de uso colectivo y herramientas digitales para asociaciones sectoriales agrarias. Financia el 75% de los gastos subvencionables con un límite máximo de 5.000 euros por entidad.",
+  "paraQuien": "Asociaciones sectoriales agrarias sin ánimo de lucro en la provincia de Soria",
+  "cuantia": "El 75% de los gastos subvencionables, con un límite máximo de 5.000 euros por entidad beneficiaria.",
+  "plazo": "Desde el 17 de octubre de 2026 hasta el 15 de diciembre de 2026",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas con domicilio social en la provincia de Soria.",
+   "Estar al corriente en obligaciones tributarias, con la Seguridad Social y sin deudas con la Diputación de Soria.",
+   "Presentar la solicitud y la documentación justificativa de forma conjunta por medios electrónicos."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "soria",
+   "subvención",
+   "asociaciones",
+   "inversión"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:01:33.061Z"
+ },
  "iaIntentos": 0
 }

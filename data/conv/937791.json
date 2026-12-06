@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:06.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Albatera convoca la VII campaña de fomento del consumo mediante bonos de comercio para impulsar la economía local. La ayuda consiste en bonos canjeables por importe de 30 euros por habitante destinado a compras en establecimientos locales adheridos. El presupuesto total de la convocatoria asciende a 227.855 euros.",
+  "paraQuien": "Autónomos, microempresas y pymes con establecimiento o domicilio fiscal en Albatera.",
+  "cuantia": "227855 euros en total (bonos de 30 euros por consumidor).",
+  "plazo": "Hasta el 12/11/2026 para la adhesión de los establecimientos.",
+  "finSolicitud": "2026-12-06",
+  "requisitos": [
+   "Tener el domicilio fiscal o establecimiento físico en el municipio de Albatera.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT, la TGSS y el Ayuntamiento.",
+   "No encontrarse en las prohibiciones de la Ley General de Subvenciones.",
+   "Presentar la solicitud de adhesión a través de la Sede Electrónica con la documentación requerida."
+  ],
+  "tags": [
+   "bonos comercio",
+   "albatera",
+   "autónomos",
+   "comercio local",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:38.153Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:44.141Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Torija convoca el I Concurso de Belenes Navideños 2026 para premiar el mejor belén instalado en el municipio. Se otorga un premio único de 100 euros al ganador tras la valoración del jurado.",
+  "paraQuien": "Personas, familias, asociaciones, colectivos y establecimientos con un belén en Torija y Rebollosa de Hita.",
+  "cuantia": "100 euros al mejor belén.",
+  "plazo": "Del 4 de diciembre de 2026 al 12 de diciembre de 2026.",
+  "finSolicitud": "2026-12-12",
+  "requisitos": [
+   "Disponer de un belén instalado en el término municipal de Torija y Rebollosa de Hita.",
+   "Presentar una composición ornamental propia de la tradición navideña.",
+   "Inscribirse dentro del plazo establecido aportando datos de contacto y ubicación.",
+   "Facilitar el acceso al lugar de instalación para la visita y valoración del Jurado."
+  ],
+  "tags": [
+   "navidad",
+   "belenes",
+   "torija",
+   "concurso",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:50.599Z"
+ },
  "iaIntentos": 0
 }

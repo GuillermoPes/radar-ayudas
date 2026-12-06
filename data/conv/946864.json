@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:50.625Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso para la selección y premiación del cartel anunciador del Carnaval de Calañas 2027. Va dirigido a artistas y personas mayores de 14 años interesadas en participar con obras originales e inéditas. Ofrece un premio único de 150 euros para la obra ganadora.",
+  "paraQuien": "Artistas y personas mayores de 14 años, sea cual fuere su nacionalidad o tendencia artística.",
+  "cuantia": "150 euros",
+  "plazo": "Desde la publicación de las bases hasta el 7 de enero de 2027.",
+  "finSolicitud": "2027-01-07",
+  "requisitos": [
+   "La obra debe ser original e inédita.",
+   "Tamaño A3 en vertical o equivalente digital (2480 x 3508 píxeles).",
+   "Las obras no deben estar firmadas.",
+   "Debe incluir obligatoriamente la inscripción \"CARNAVAL DE CALAÑAS 2027\"."
+  ],
+  "tags": [
+   "concurso",
+   "cartel",
+   "carnaval",
+   "calañas",
+   "arte",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:35.722Z"
+ },
  "iaIntentos": 0
 }

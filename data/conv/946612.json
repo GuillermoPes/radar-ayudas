@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:43.155Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a la promoción turística de la imagen de Burriana mediante la celebración de eventos deportivos durante el año 2026. Financia proyectos deportivos con un importe máximo de 15.000 euros por proyecto, dentro de un presupuesto total de 30.000 euros.",
+  "paraQuien": "Empresas, asociaciones y entidades públicas o privadas que realicen eventos deportivos.",
+  "cuantia": "Máximo 15.000 € por proyecto (presupuesto total de la convocatoria de 30.000 €).",
+  "plazo": "10 días naturales siguientes a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias con la Agencia Tributaria, la Seguridad Social y el Ayuntamiento.",
+   "No estar incurso en ninguna de las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Realizar el evento deportivo entre el 1 de enero y el 31 de octubre de 2026.",
+   "Alcanzar una puntuación mínima del 60% en los criterios de valoración de la convocatoria."
+  ],
+  "tags": [
+   "deportes",
+   "turismo",
+   "burriana",
+   "subvencion",
+   "eventos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:47.906Z"
+ },
  "iaIntentos": 0
 }

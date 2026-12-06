@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:47.148Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Fuente Álamo de Murcia convoca subvenciones en régimen de concurrencia competitiva para proyectos en el ámbito de la tercera edad durante el año 2026. El presupuesto total destinado a esta convocatoria es de 5.250,00 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "5.250,00 euros en total.",
+  "plazo": "10 días naturales desde la publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Cumplir con lo dispuesto en la Ordenanza General reguladora de las subvenciones del Ayuntamiento de Fuente Álamo de Murcia."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "tercera edad",
+   "murcia",
+   "subvencion",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:39.613Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:27.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia bolsas y subvenciones para personas trabajadoras desempleadas que participen en acciones formativas de formación profesional en Galicia. El objetivo es cubrir gastos de asistencia, transporte, manutención, alojamiento y conciliación. El presupuesto total de la convocatoria asciende a 10.200.000 euros.",
+  "paraQuien": "Personas trabajadoras desempleadas inscritas en el Servizo Público de Emprego de Galicia que participen en acciones formativas.",
+  "cuantia": "Varía según el tipo de ayuda: 9 euros/día para ciertos colectivos, 10 euros/día para víctimas de violencia de género, 1,5 €/día para transporte público, 0,19 €/km en vehículo propio (máx. 25 €/día), hasta 12 €/día por manutención, hasta 80 €/día por alojamiento y manutención, y el 75% del IPREM diario para conciliación.",
+  "plazo": "Presentar la solicitud en el plazo de un mes desde la incorporación a la acción formativa o desde que tenga lugar el hecho causante.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar inscrito como demandante de empleo en situación de no ocupado en la fecha de inicio de la acción formativa.",
+   "Cumplir con los requisitos específicos de cada tipo de bolsa o ayuda solicitada.",
+   "Carecer de rentas iguales o superiores al 75% del IPREM cuando se exija para determinadas ayudas.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "galicia",
+   "desempleados",
+   "subvención",
+   "conciliación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:54:49.188Z"
+ },
  "iaIntentos": 0
 }

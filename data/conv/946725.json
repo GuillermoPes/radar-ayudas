@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:10.144Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la redacción de planes municipales ante riesgos de inundación, la adquisición de equipos de protección y actuaciones preventivas en cauces y terrenos municipales en Aragón. Va dirigida a las entidades locales de la comunidad para el periodo 2027-2028. El presupuesto total asciende a 1.000.000 de euros.",
+  "paraQuien": "Entidades locales de la Comunidad Autónoma de Aragón.",
+  "cuantia": "Máximo de 1.000.000 euros en total; por línea: Línea 1 hasta 6.000 €, Línea 2 hasta 10.000 €, Línea 3 hasta 50.000 €.",
+  "plazo": "30 días hábiles desde el día siguiente a la publicación en el Boletín Oficial de Aragón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad local de la Comunidad Autónoma de Aragón afectada por riesgo de inundación o incluida en los mapas de riesgo.",
+   "Presentar la solicitud obligatoriamente por vía electrónica a través de la Sede Electrónica del Gobierno de Aragón.",
+   "Estar al corriente de obligaciones tributarias, con la Seguridad Social y con el Instituto Aragonés del Agua.",
+   "Cumplir con las condiciones específicas de cada línea de subvención relativas a planes de actuación o titularidad de terrenos."
+  ],
+  "tags": [
+   "inundaciones",
+   "aragon",
+   "entidades locales",
+   "prevencion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:49.566Z"
+ },
  "iaIntentos": 0
 }

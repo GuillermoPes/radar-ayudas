@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:15.144Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica de pago único destinada a financiar la adquisición de libros y material escolar para el curso 2026-2027 en el Ayuntamiento de Villazanzo de Valderaduey. Va dirigida a progenitores con hijos escolarizados en los niveles educativos especificados que cumplan los requisitos de empadronamiento y transporte. El importe máximo es de 80 euros por solicitud dentro de un presupuesto global de 1.600 euros.",
+  "paraQuien": "Progenitores o tutores legales con residencia y empadronamiento en Villazanzo de Valderaduey cuyos hijos cursen estudios en centros docentes de Sahagún utilizando la ruta de transporte escolar.",
+  "cuantia": "Importe máximo de 80,00 euros por solicitud, con un presupuesto global de 1.600,00 euros.",
+  "plazo": "Durante quince días naturales desde el día siguiente a la fecha de publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el Ayuntamiento de Villazanzo de Valderaduey junto al menor beneficiario a la fecha de anuncio de la convocatoria.",
+   "Estar matriculado en el curso escolar 2026-2027 en educación infantil, primaria, secundaria o bachillerato en centros de Sahagún y utilizar la ruta de transporte escolar asignada.",
+   "Aportar factura acreditativa de la adquisición de libros y/o material escolar para el curso 2026-2027.",
+   "Estar al corriente en el pago de obligaciones con el Ayuntamiento y no tener deudas con la Hacienda Municipal."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "villazanzo de valderaduey",
+   "ayudas",
+   "libros"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:53.029Z"
+ },
  "iaIntentos": 0
 }

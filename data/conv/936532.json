@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:24.654Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia los gastos corrientes de gestión y mantenimiento del Centro Paleontológico de Enciso. Está dirigida al Ayuntamiento de Enciso para apoyar la actividad investigadora y divulgativa del centro. Cuenta con un presupuesto total de 30.000 euros.",
+  "paraQuien": "Ayuntamiento de Enciso como titular del Centro Paleontológico de Enciso.",
+  "cuantia": "30.000 euros",
+  "plazo": "Desde el 1 de enero de 2026 hasta el 10 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Aportar memoria-programa de las actividades a subvencionar",
+   "Justificar los gastos corrientes subvencionables mediante cuenta justificativa",
+   "Permitir el uso de las instalaciones para actividades de educación y divulgación ambiental",
+   "Realizar 150 servicios de interpretación"
+  ],
+  "tags": [
+   "paleontologia",
+   "la rioja",
+   "subvencion nominativa",
+   "patrimonio",
+   "investigacion",
+   "turismo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:01:39.729Z"
+ },
  "iaIntentos": 0
 }

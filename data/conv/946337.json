@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:40.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia un concurso escolar para premiar el mejor belén de Navidad en centros educativos de Campanillas, Málaga. Está dirigido a las Asociaciones de Madres y Padres de Alumnos (AMPAS) del distrito. Se concede un único premio de 180 euros.",
+  "paraQuien": "Asociaciones de Madres y Padres de Alumnos de Centros de Educación Primaria del Distrito 9 - Campanillas.",
+  "cuantia": "180,00 €",
+  "plazo": "10 días hábiles desde el siguiente al de la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y sociales.",
+   "Pertenecer a un Centro de Educación Primaria del Distrito Campanillas.",
+   "Realizar el belén en el centro educativo con participación de los alumnos.",
+   "Presentar la solicitud en la sede electrónica del Ayuntamiento de Málaga dentro de plazo."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "belen",
+   "ampas",
+   "malaga",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:10:19.101Z"
+ },
  "iaIntentos": 0
 }

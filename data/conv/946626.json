@@ -58,6 +58,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:38.145Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Langreo financia proyectos para el diseño y desarrollo de carreras de montaña en el municipio. Está dirigida a entidades y clubs organizadores, con un presupuesto total máximo de 6.200,00 euros.",
+  "paraQuien": "Clubs y entidades organizadoras de carreras de montaña en el Concejo de Langreo.",
+  "cuantia": "Máximo de 6.200,00 euros en total, sin superar el 80% del coste de la actividad.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a su publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidos e inscritos en los registros correspondientes.",
+   "No estar incursos en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social, y no ser deudor del Ayuntamiento de Langreo.",
+   "Desarrollar las actividades directamente por los beneficiarios y tener justificadas subvenciones anteriores del Ayuntamiento."
+  ],
+  "tags": [
+   "deportes",
+   "carreras",
+   "montaña",
+   "langreo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:43.710Z"
+ },
  "iaIntentos": 0
 }

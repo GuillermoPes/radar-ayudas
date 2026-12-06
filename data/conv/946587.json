@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:48.147Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Villanueva de los Castillejos convoca ayudas económicas destinadas a deportistas locales federados para sufragar gastos de material, equipamiento y participación en competiciones deportivas de la temporada 2026. La cuantía total máxima asciende a 2.000 euros distribuidos en régimen de concurrencia competitiva.",
+  "paraQuien": "Deportistas locales federados de Villanueva de los Castillejos.",
+  "cuantia": "2.000,00 euros en total, determinándose la cuantía individual mediante baremo de puntos.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación del extracto en el BOP de Huelva.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber participado en fases finales de campeonatos oficiales (provincial, regional, nacional) o competiciones internacionales.",
+   "Estar empadronado y ser residente en Villanueva de los Castillejos.",
+   "Estar en posesión de la licencia federativa en vigor.",
+   "No estar pendiente de justificación de ayudas municipales anteriores."
+  ],
+  "tags": [
+   "deportes",
+   "subvención",
+   "villanueva de los castillejos",
+   "deportista",
+   "huelva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:06:10.299Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:26.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Paiporta financia gastos de preparación y participación en competiciones oficiales del ejercicio 2025 para jóvenes deportistas locales. Cuenta con un presupuesto máximo de 8.000 euros distribuidos en régimen de concurrencia competitiva.",
+  "paraQuien": "Jóvenes deportistas federados menores de 18 años del municipio de Paiporta.",
+  "cuantia": "Máximo de 8.000 euros en total para la convocatoria.",
+  "plazo": "10 días hábiles contados a partir del día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia de Valencia.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser menor de 18 años o cumplir dicha edad durante 2025.",
+   "Estar empadronado/a en Paiporta al menos desde el 1 de enero de 2025.",
+   "Poseer licencia federativa en vigor y pertenecer a un club inscrito en el registro de asociaciones de Paiporta.",
+   "No estar pendiente de justificación de ninguna ayuda municipal concedida anteriormente."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "paiporta",
+   "jovenes",
+   "competicion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:59:38.002Z"
+ },
  "iaIntentos": 0
 }

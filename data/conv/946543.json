@@ -54,6 +54,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:37:00.136Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Piñor convoca subvenciones de apoyo a la escolaridad para el curso 2026-2027. Cuenta con un presupuesto total de 3.000 euros destinado a financiar gastos educativos. Las solicitudes se pueden presentar conforme a los plazos establecidos tras la publicación oficial.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3000 euros en total",
+  "plazo": "Hasta el 21/12/2026",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Residir en el ámbito de aplicación de la convocatoria"
+  ],
+  "tags": [
+   "educacion",
+   "escolaridad",
+   "ayuntamiento de pinor",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:07:01.812Z"
+ },
  "iaIntentos": 0
 }

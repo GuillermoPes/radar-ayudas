@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:50.147Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Fuente Álamo de Murcia financia proyectos en el ámbito de la mujer mediante subvenciones en régimen de concurrencia competitiva. El presupuesto total asignado es de 11.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "11.000 euros en total.",
+  "plazo": "10 días naturales desde la publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica.",
+   "Cumplir con lo dispuesto en la Ordenanza General reguladora de las subvenciones del Ayuntamiento de Fuente Álamo de Murcia."
+  ],
+  "tags": [
+   "mujer",
+   "subvencion",
+   "ayuntamiento",
+   "murcia",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:52.401Z"
+ },
  "iaIntentos": 0
 }

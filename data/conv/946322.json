@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:43.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas directas del Ayuntamiento de Sedaví para financiar la adquisición de material destinado a restablecer la accesibilidad universal y la autonomía personal de personas con discapacidad afectadas por la DANA. Se subvencionan gastos en material ortoprotésico, comunicación oral, productos de apoyo y transporte accesible hasta un máximo de 2.000 euros por persona.",
+  "paraQuien": "Personas físicas residentes en Sedaví con certificado de discapacidad que hayan sufrido pérdidas o daños irreparables en material de autonomía personal por la DANA.",
+  "cuantia": "Hasta un máximo de 2.000 euros por persona, con un presupuesto total de 60.167 euros.",
+  "plazo": "5 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar residiendo en el municipio de Sedaví y tener acreditada la residencia antes del 29 de octubre de 2024.",
+   "Disponer de reconocimiento de grado de discapacidad mínimo de 33%.",
+   "Haber sufrido pérdidas o daños irreparables en material o productos para la autonomía personal como consecuencia de la DANA del 29 de octubre de 2024.",
+   "Aportar el justificante de compra de la reposición del material con fecha posterior al 29 de octubre de 2024."
+  ],
+  "tags": [
+   "ayudas dana",
+   "sedaví",
+   "discapacidad",
+   "autonomía personal",
+   "accesibilidad",
+   "subvención directa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:10:23.495Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:45.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Consell Comarcal del Moianès otorga ayudas individuales de comedor escolar dirigidas a alumnado de enseñanzas obligatorias y educación infantil. El presupuesto total asciende a 33146.38 euros según los datos oficiales de la convocatoria.",
+  "paraQuien": "Alumnado de enseñanzas obligatorias y educación infantil escolarizado en centros educativos sufragados con fondos públicos.",
+  "cuantia": "33.146,38 euros",
+  "plazo": "Del 19 de mayo de 2026 al 30 de junio de 2027",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Estar escolarizado en enseñanzas obligatorias o educación infantil",
+   "Estudiar en un centro educativo sufragado con fondos públicos",
+   "Cumplir con los criterios específicos establecidos en las bases reguladoras"
+  ],
+  "tags": [
+   "comedor escolar",
+   "moianès",
+   "educación",
+   "ayudas",
+   "barcelona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:56:14.789Z"
+ },
  "iaIntentos": 0
 }

@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:50.642Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcoy convoca el programa Bons Consum Alcoi para incentivar las ventas en el comercio minorista, hostelería y servicios locales. La ayuda consiste en bonos de consumo de 20 euros financiados al 50% para personas mayores de 18 años. El presupuesto total asciende a 742.366 euros.",
+  "paraQuien": "Personas mayores de 18 años y comercios, hostelería y servicios de Alcoy.",
+  "cuantia": "Bonos de 20 euros con un 50% de subvención (máximo 10 bonos por beneficiario).",
+  "plazo": "Desde el día siguiente a su publicación en el BOP hasta el 15 de noviembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar en posesión del DNI/NIE.",
+   "Ser mayor de 18 años.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Alcoy.",
+   "Disponer de un establecimiento en Alcoy con alta en el IAE correspondiente para los comercios."
+  ],
+  "tags": [
+   "bono consumo",
+   "alcoy",
+   "comercio local",
+   "hostelería",
+   "subvención",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:01:48.054Z"
+ },
  "iaIntentos": 0
 }

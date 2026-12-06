@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:52.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención directa del Ayuntamiento de Cuenca financia parcialmente la organización y desarrollo del Congreso Nacional e Internacional por la Autonomía y la Soledad No Deseada. Está destinada a la Asociación Provincial de Pensionistas y Jubilados 'San Julian' U.D.P. con una cuantía total de 8.000 euros.",
+  "paraQuien": "Asociación Provincial de Pensionistas y Jubilados 'San Julian' U.D.P.",
+  "cuantia": "8.000,00 euros",
+  "plazo": "Del 1 de enero al 31 de diciembre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la condición de beneficiario según la normativa aplicable y el expediente administrativo",
+   "Ejecutar la actividad prevista en la memoria del convenio",
+   "Destinar los fondos a la finalidad subvencionada",
+   "Justificar los gastos realizados antes del 1 de febrero de 2027"
+  ],
+  "tags": [
+   "ayuntamiento de cuenca",
+   "subvencion",
+   "congreso",
+   "personas mayores",
+   "soledad no deseada"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:59:27.317Z"
+ },
  "iaIntentos": 0
 }

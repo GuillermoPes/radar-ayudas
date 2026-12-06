@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:44.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico destinados a centros educativos para la adquisición de material o actividades formativas en el marco del concurso escolar Consumópolis en Extremadura. Va dirigida a equipos de estudiantes coordinados por docentes. El presupuesto total asciende a 4.500 euros distribuidos en premios de 1.000 y 500 euros por nivel educativo.",
+  "paraQuien": "Alumnado matriculado en centros educativos de Extremadura organizados en equipos de cinco personas con un docente coordinador.",
+  "cuantia": "Primer premio de 1.000 euros y segundo premio de 500 euros por cada uno de los tres niveles de participación.",
+  "plazo": "Del 5 de octubre de 2026 al 12 de abril de 2027.",
+  "finSolicitud": "2027-04-12",
+  "requisitos": [
+   "Estar matriculado en centros educativos públicos, concertados o privados de Extremadura en los niveles de Primaria o Secundaria indicados.",
+   "Formar equipos de cinco alumnos de un mismo nivel de participación bajo la coordinación de un docente.",
+   "Realizar las actividades del juego interactivo Consumópolis y presentar un vídeo corto sobre consumo responsable.",
+   "Presentar la solicitud de participación y la documentación requerida a través del Registro Electrónico General de la Junta de Extremadura."
+  ],
+  "tags": [
+   "consumópolis",
+   "extremadura",
+   "educación",
+   "consumo",
+   "premios",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:00:01.766Z"
+ },
  "iaIntentos": 0
 }

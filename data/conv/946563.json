@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:55.145Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Fuenlabrada convoca subvenciones para financiar la adquisición de disfraces y atrezo destinados a la participación en los desfiles de Carnaval 2027. Va dirigida a asociaciones y entidades ciudadanas locales sin ánimo de lucro. La cuantía varía entre 375 y 750 euros según el número de participantes de la comparsa.",
+  "paraQuien": "Asociaciones y entidades ciudadanas con personalidad jurídica debidamente inscritas en el Registro Municipal de Entidades Ciudadanas de Fuenlabrada.",
+  "cuantia": "De 375 a 750 euros por desfile según el número de participantes (10-20, 21-40 o más de 40 integrantes), con un presupuesto total de 60.000 euros.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Comunidad de Madrid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido y debidamente inscrito en el Registro Municipal de Entidades Ciudadanas de Fuenlabrada.",
+   "Estar al corriente de las obligaciones tributarias con el Estado, la Seguridad Social y el Ayuntamiento de Fuenlabrada.",
+   "Participar en el desfile de Domingo de Carnaval y/o en el Entierro de la Sardina formando una comparsa con unidad temática.",
+   "No tener pendiente de justificación ninguna subvención previa concedida por el Ayuntamiento de Fuenlabrada."
+  ],
+  "tags": [
+   "carnaval",
+   "fuenlabrada",
+   "subvenciones",
+   "cultura",
+   "asociaciones",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:06:38.345Z"
+ },
  "iaIntentos": 0
 }

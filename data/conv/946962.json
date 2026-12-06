@@ -44,6 +44,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:35.640Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Torrejón de Ardoz convoca ayudas económicas de carácter dinerario destinadas a mujeres víctimas de violencia de género para favorecer su independencia y conciliación. El presupuesto total asciende a 41.000 euros para el año 2027.",
+  "paraQuien": "Mujeres víctimas de violencia de género atendidas a través de la Concejalía de Igualdad.",
+  "cuantia": "Importe máximo total de 41.000,00 euros.",
+  "plazo": "Según informe de TS / Diciembre o hasta agotar crédito",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mujer víctima de violencia de género",
+   "Estar vinculada a la intervención social del Punto Municipal del Observatorio Regional de Violencia de Género (PMORVG)"
+  ],
+  "tags": [
+   "violencia de genero",
+   "ayuntamiento torrejon",
+   "ayudas sociales",
+   "igualdad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:07.596Z"
+ },
  "iaIntentos": 0
 }

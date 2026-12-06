@@ -42,6 +42,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:44.674Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del XXVI Certamen Internacional de Poesía Joven 'Martín García Ramos' que premia obras literarias originales e inéditas en lengua española. Está dirigido a escritores jóvenes y otorga un premio único en metálico junto con la publicación de la obra. La gestión y financiación del premio corre a cargo de la Fundación Martín García Ramos.",
+  "paraQuien": "Escritores de cualquier nacionalidad que no superen los 29 años de edad en la fecha de cierre.",
+  "cuantia": "6.000 euros",
+  "plazo": "Hasta el 12 de febrero de 2027 a las 23:59 horas",
+  "finSolicitud": "2027-02-12",
+  "requisitos": [
+   "Tener una edad no superior a 29 años en la fecha de cierre de la convocatoria.",
+   "Presentar una obra original, inédita y escrita en lengua española.",
+   "La extensión de la obra debe estar comprendida entre 700 y 1.000 versos.",
+   "Enviar la solicitud a través del formulario en línea en formato PDF con un peso máximo de 5 MB."
+  ],
+  "tags": [
+   "poesia",
+   "certamen",
+   "cultura",
+   "premios literarios",
+   "escritores"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:01:43.811Z"
+ },
  "iaIntentos": 0
 }

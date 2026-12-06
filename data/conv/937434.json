@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:49.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia el mantenimiento de la Residencia Tercera Edad de Morella. Está destinada específicamente a la Congregación Hermanas Ntra. Señora de la Consolación y cuenta con un presupuesto de 1.854.000 euros.",
+  "paraQuien": "Congregación Hermanas Ntra. Señora de la Consolación",
+  "cuantia": "1.854.000 euros",
+  "plazo": "Desde el 2026-01-01 hasta el 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser la entidad beneficiaria prevista (Congregación Hermanas Ntra. Señora de la Consolación)",
+   "Destinar los fondos al mantenimiento de la Residencia Tercera Edad de Morella",
+   "Cumplir con las condiciones de la concesión directa"
+  ],
+  "tags": [
+   "residencia",
+   "mayores",
+   "social",
+   "valencia",
+   "mantenimiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:57:00.798Z"
+ },
  "iaIntentos": 0
 }

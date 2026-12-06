@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:21.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tomelloso convoca el XIII Concurso de Escaparatismo de Navidad 2026 para premiar la creatividad de los comercios locales. Ofrece premios económicos de hasta 800 euros para los mejores escaparates del sector servicios. La cuantía total destinada a los premios asciende a 1.500 euros.",
+  "paraQuien": "Empresarios del sector servicios con establecimiento abierto en Tomelloso que cuenten con escaparates de exposición al público.",
+  "cuantia": "Primer premio de 800 euros y trofeo, segundo premio de 400 euros y trofeo, y tercer premio de 300 euros y trofeo.",
+  "plazo": "Desde el día siguiente de la publicación de las bases en el BOP hasta el 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Disponer de un establecimiento con escaparate abierto al público en Tomelloso.",
+   "Presentar el modelo de solicitud en el Registro del Ayuntamiento dentro del plazo establecido.",
+   "Enviar una fotografía de día y otra de noche del escaparate al correo clipe@aytotomelloso.es durante el plazo de inscripción.",
+   "Mantener el escaparate montado con motivos navideños del 6 de diciembre de 2026 al 6 de enero de 2027."
+  ],
+  "tags": [
+   "escaparatismo",
+   "comercio",
+   "navidad",
+   "tomelloso",
+   "premios",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:58.166Z"
+ },
  "iaIntentos": 0
 }

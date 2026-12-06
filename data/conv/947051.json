@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:18.627Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Galdakao destinadas a financiar proyectos integrales de empleo protegido mediante la contratación en el mercado no ordinario de trabajo. La convocatoria cuenta con un presupuesto total máximo de 455.000,00 euros dirigido a entidades sin ánimo de lucro del tercer sector social.",
+  "paraQuien": "Entidades sin ánimo de lucro del tercer sector social de Euskadi dedicadas a la integración socio-laboral.",
+  "cuantia": "455.000,00 euros en total (Proyecto 1: 216.000,00 €; Proyecto 2: 239.000,00 €)",
+  "plazo": "3 días hábiles a partir del día siguiente de la publicación de la convocatoria en el B.O.B.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social",
+   "Pertenecer al tercer sector social de Euskadi y estar dedicado a la integración socio-laboral",
+   "No estar incurso en las prohibiciones previstas en la Ley de Subvenciones",
+   "Garantizar el cumplimiento de los derechos lingüísticos y de igualdad de género"
+  ],
+  "tags": [
+   "empleo protegido",
+   "galdakao",
+   "subvencion",
+   "tercer sector",
+   "contratacion",
+   "bizkaia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:02:25.041Z"
+ },
  "iaIntentos": 0
 }

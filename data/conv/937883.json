@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:42.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Vilamarxant convoca ayudas económicas individualizadas de emergencia social para cubrir necesidades básicas, gastos excepcionales y suministros. El presupuesto total asciende a 11.500 euros y se dirige a personas en situación de necesidad que cumplan los requisitos establecidos.",
+  "paraQuien": "Personas físicas que se hallen en situación de necesidad y cumplan los requisitos de empadronamiento y renta.",
+  "cuantia": "Variable según el concepto (por ejemplo, hasta 30-40 euros mensuales para alimentación, o hasta 850 euros anuales para alojamiento urgente).",
+  "plazo": "Primera quincena de marzo, junio y octubre.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residir en Vilamarxant con al menos un año de antigüedad.",
+   "Ser mayor de edad o estar emancipado legalmente.",
+   "No superar la renta per cápita bruta máxima establecida según el IPREM.",
+   "No disponer de bienes inmuebles distintos a la vivienda habitual que indiquen medios suficientes de subsistencia."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "emergencia social",
+   "vilamarxant",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:54:58.800Z"
+ },
  "iaIntentos": 0
 }

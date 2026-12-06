@@ -208,6 +208,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:51.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones a fondo perdido destinadas a financiar proyectos de digitalización básica en microempresas de Castilla y León. La ayuda cubre la implementación de software, hardware necesario y colaboraciones externas para modernizar la gestión interna del negocio.",
+  "paraQuien": "Microempresas y personas físicas que desarrollan actividad económica en Castilla y León.",
+  "cuantia": "600.000 euros de presupuesto total, determinado en función de los tramos establecidos en las bases.",
+  "plazo": "Del 29 de octubre de 2026 al 15 de febrero de 2027.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Realizar el proyecto en un centro de trabajo de Castilla y León.",
+   "El proyecto debe estar finalizado, facturado y pagado antes de presentar la solicitud.",
+   "El gasto total subvencionable debe ser igual o superior a 1.500 euros (base imponible).",
+   "Los proyectos deben ejecutarse y pagarse entre el 1 de enero y el 31 de diciembre de 2026."
+  ],
+  "tags": [
+   "digitalizacion",
+   "microempresas",
+   "castilla y leon",
+   "software",
+   "subvencion",
+   "icecyl"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:09.351Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:30.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas directas del Ayuntamiento de Sedaví para financiar la adquisición de material que restablezca la accesibilidad universal y autonomía personal dañado por la DANA. Están dirigidas a personas con discapacidad residentes en el municipio que hayan sufrido pérdidas irreparables. La cuantía máxima es de hasta 2.000 euros por persona.",
+  "paraQuien": "Personas físicas residentes en Sedaví con certificado de discapacidad que hayan sufrido daños por la DANA.",
+  "cuantia": "Hasta un máximo de 2.000 euros por persona (presupuesto total de 60.167 euros).",
+  "plazo": "5 días hábiles desde la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar residente y empadronado en el municipio de Sedaví antes del 29 de octubre de 2024.",
+   "Disponer de certificado de discapacidad con un grado mínimo del 33%.",
+   "Haber sufrido pérdidas o daños irreparables en material o productos para la autonomía personal como consecuencia de la DANA.",
+   "Aportar justificante de compra de la reposición del material con fecha posterior al 29 de octubre de 2024."
+  ],
+  "tags": [
+   "discapacidad",
+   "dana",
+   "sedaví",
+   "accesibilidad",
+   "ayudas sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:08:29.822Z"
+ },
  "iaIntentos": 0
 }

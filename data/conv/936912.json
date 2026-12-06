@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:20.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la labor de promoción del deporte y del medio ambiente desarrollada por el Real Club Colombófilo de Cataluña. La subvención asciende a un importe total de 1.000 euros para cubrir gastos derivados de la cría y entrenamiento de palomas mensajeras y la organización de competiciones. Se otorga mediante concesión directa por parte del Ayuntamiento de Orís.",
+  "paraQuien": "Entidades sin ánimo de lucro y clubes deportivos específicos como el Real Club Colombófilo de Cataluña.",
+  "cuantia": "1.000 euros",
+  "plazo": "Del 1 de enero de 2026 al 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar memoria justificativa de la actividad realizada y de los resultados obtenidos.",
+   "Presentar memoria económica justificativa del coste de la actividad.",
+   "Conservar los documentos justificativos durante al menos 6 años."
+  ],
+  "tags": [
+   "deporte",
+   "medio ambiente",
+   "ayuntamiento de orís",
+   "subvención",
+   "barcelona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:01:02.900Z"
+ },
  "iaIntentos": 0
 }

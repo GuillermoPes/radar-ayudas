@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:49.156Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Balboa financia la organización de fiestas populares en las pedanías del municipio durante el año 2026. Está dirigida a entidades locales sin actividad económica y cuenta con un importe máximo de 500 euros por pedanía.",
+  "paraQuien": "Pedanías del municipio de Balboa.",
+  "cuantia": "Máximo de 500 euros por pedanía (presupuesto total de 1.500 euros).",
+  "plazo": "Cinco días desde la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Tener domicilio social en el municipio de Balboa.",
+   "Haber justificado correctamente subvenciones anteriores con el Ayuntamiento de Balboa."
+  ],
+  "tags": [
+   "ayudas",
+   "fiestas",
+   "balboa",
+   "pedanias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:49.826Z"
+ },
  "iaIntentos": 0
 }

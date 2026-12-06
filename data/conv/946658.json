@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:24.150Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia los costes salariales de la contratación de gerentes para la dinamización del comercio minorista durante un periodo de tres años en ayuntamientos y mancomunidades de Extremadura. Está dirigida a entidades locales que cumplan los requisitos de población y competencias, cubriendo el 75% de los gastos elegibles hasta un máximo de 18.750 euros anuales.",
+  "paraQuien": "Ayuntamientos y mancomunidades de municipios de la Comunidad Autónoma de Extremadura.",
+  "cuantia": "El 75% de los gastos subvencionables, con un importe máximo de 25.000 euros de gastos al año y un límite de ayuda de 18.750 euros por año de prestación del servicio.",
+  "plazo": "Diez días hábiles a partir del día siguiente al que se publique la correspondiente convocatoria en el Diario Oficial de Extremadura.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ayuntamientos con población superior a 5.000 habitantes con atracción comercial y turística, o mancomunidades cuyos municipios no cumplan individualmente los requisitos y asuman competencias de comercio interior.",
+   "La persona gerente debe contar con titulación universitaria o de grado en ámbitos de empresa, economía, marketing, comercio o relaciones públicas, o módulo formativo superior en comercio y marketing.",
+   "Jornada laboral de la persona gerente a tiempo completo.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "comercio",
+   "ayuntamientos",
+   "extremadura",
+   "empleo",
+   "gerentes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:05.107Z"
+ },
  "iaIntentos": 0
 }

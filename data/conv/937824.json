@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:54.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del IV Concurso de composición de polifonía sacra Villa de Leganés 2027 para financiar una obra de música sacra para coro mixto a capella. Está dirigida a compositores nacionales, incluyendo autónomos y pymes del sector de la creación artística. Se concede un único premio de 4.000 euros.",
+  "paraQuien": "Compositores nacionales, autónomos y pymes que desarrollan actividad en creación artística.",
+  "cuantia": "Un único premio de 4.000 euros.",
+  "plazo": "Desde el día siguiente de la publicación de la convocatoria en el BOCM.",
+  "finSolicitud": "2027-01-12",
+  "requisitos": [
+   "Ser autor o autora de la obra presentada.",
+   "Presentar una composición para coro mixto a capella con temática de música sacra.",
+   "Tener nacionalidad española o ser residente."
+  ],
+  "tags": [
+   "cultura",
+   "musica",
+   "premios",
+   "leganes",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:55:13.238Z"
+ },
  "iaIntentos": 0
 }

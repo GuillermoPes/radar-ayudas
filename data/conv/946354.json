@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:36.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso para seleccionar las mejores postales escolares de Navidad 2026 en el Distrito 9 de Campanillas, Málaga. Financia premios en metálico destinados a las AMPA de los centros educativos participantes. El presupuesto total de la convocatoria es de 400 euros.",
+  "paraQuien": "Asociaciones de Madres y Padres de Alumnos (AMPA) de centros educativos de educación primaria y secundaria del Distrito 9 de Campanillas.",
+  "cuantia": "Un único premio de 100,00 euros por categoría (cuatro categorías en total).",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el BOPMA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y sociales.",
+   "Presentar la solicitud mediante trámite específico en la sede electrónica del Ayuntamiento de Málaga.",
+   "Entregar las postales navideñas en el Centro de Servicios Sociales y Comunitarios antes del 16 de diciembre de 2026."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "málaga",
+   "ampa",
+   "escolar",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:09:40.471Z"
+ },
  "iaIntentos": 0
 }

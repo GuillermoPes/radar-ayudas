@@ -92,6 +92,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:53.168Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para la rehabilitación de viviendas de titularidad privada en el municipio de La Aldea de San Nicolás destinadas a mejorar la habitabilidad, accesibilidad y eficiencia energética. Financia obras en viviendas unifamiliares y edificios residenciales, cubriendo hasta el 50% del coste general o el 100% para colectivos vulnerables.",
+  "paraQuien": "Personas físicas propietarias, copropietarias o usufructuarias de viviendas, o representantes de comunidades de propietarios.",
+  "cuantia": "Hasta 10.000 euros por vivienda unifamiliar y hasta 8.000 euros por vivienda en edificios colectivos, con porcentajes del 50% general o hasta el 100% para vulnerables.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "La vivienda debe constituir el domicilio habitual y permanente del beneficiario o comprometerse a destinarla a tal fin en un plazo de dos meses tras las obras.",
+   "Las viviendas deben tener una antigüedad general de al menos 20 años.",
+   "Estar empadronado y residir de forma efectiva en el municipio o adquirir el compromiso de empadronamiento.",
+   "La obra subvencionable no se puede haber iniciado antes de la fecha de solicitud."
+  ],
+  "tags": [
+   "rehabilitacion",
+   "vivienda",
+   "ayudas",
+   "canarias",
+   "accesibilidad",
+   "eficiencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:06.166Z"
+ },
  "iaIntentos": 0
 }

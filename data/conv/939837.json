@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:51.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Fuendetodos financia gastos de suministro eléctrico e internet de la vivienda habitual incurridos durante 2025. Está dirigida a unidades familiares en situación o riesgo de exclusión social, jubilados, familias con menores o parados de larga duración. El presupuesto total es de 50.000 euros.",
+  "paraQuien": "Personas físicas que integran unidades familiares en situación de vulnerabilidad, jubilados, familias con menores a cargo o parados de larga duración.",
+  "cuantia": "Importe máximo de 1.800 euros por unidad familiar.",
+  "plazo": "Del 20 de noviembre de 2026 al 20 de diciembre de 2026.",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "Estar empadronado en Fuendetodos con un mínimo de 6 meses de antelación.",
+   "Que la vivienda objeto de los suministros radique en Fuendetodos y sea la habitual.",
+   "No superar los límites de ingresos mensuales establecidos según el número de miembros de la unidad familiar.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "suministro eléctrico",
+   "fuendetodos",
+   "vivienda habitual",
+   "internet",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:52:05.274Z"
+ },
  "iaIntentos": 0
 }

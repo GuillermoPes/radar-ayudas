@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:00.151Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica de pago único para la adquisición de libros y material escolar destinada a familias con hijos en educación infantil, primaria o secundaria. El presupuesto global es de 1.500 euros y la cuantía final por solicitante depende del número total de solicitudes y el importe justificado.",
+  "paraQuien": "Progenitores o tutores legales con hijos escolarizados que cumplan los requisitos de empadronamiento en Gusendos de los Oteros.",
+  "cuantia": "1.500 euros de presupuesto global a repartir entre los beneficiarios según solicitudes e importe justificado.",
+  "plazo": "Quince días naturales desde el día siguiente a la fecha de publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Niño beneficiario empadronado en el Ayuntamiento de Gusendos de los Oteros.",
+   "Estar matriculado en el segundo ciclo de educación infantil, primaria o secundaria obligatoria.",
+   "Al menos uno de los progenitores debe figurar en el Padrón municipal con anterioridad al anuncio.",
+   "Aportar factura acreditativa de la adquisición de libros y material escolar para el curso 2026-2027."
+  ],
+  "tags": [
+   "ayudas",
+   "educacion",
+   "material escolar",
+   "libros",
+   "gusendos de los oteros"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:04:34.558Z"
+ },
  "iaIntentos": 0
 }

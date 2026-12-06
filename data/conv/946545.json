@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:58.134Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en régimen de concurrencia competitiva del Ayuntamiento de Azuqueca de Henares para financiar gastos corrientes de proyectos y actividades deportivas de entidades, clubes y sociedades anónimas deportivas. El presupuesto total de la convocatoria asciende a 230.000,00 euros.",
+  "paraQuien": "Entidades, clubes y sociedades anónimas deportivas sin actividad económica.",
+  "cuantia": "230.000,00 euros en total",
+  "plazo": "Diez días naturales desde el día siguiente a la publicación de la convocatoria en el BOP Guadalajara",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar domiciliadas en Azuqueca de Henares e inscritas en el Registro Municipal de asociaciones.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y para con la Seguridad Social.",
+   "Estar al corriente en el pago de obligaciones fiscales, o de otro tipo, con el Ayuntamiento de Azuqueca de Henares.",
+   "No estar incursas en las prohibiciones para obtener la condición de beneficiario de subvenciones públicas."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "azuqueca",
+   "clubes",
+   "guadalajara",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:07:00.611Z"
+ },
  "iaIntentos": 0
 }

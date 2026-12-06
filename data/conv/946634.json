@@ -58,6 +58,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:36.140Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Langreo dirigida a financiar gastos de desplazamientos y manutención para deportistas. Cuenta con un presupuesto total de 10.450 euros distribuidos en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas físicas deportistas en el ámbito de Langreo.",
+  "cuantia": "10.450 euros en total para la convocatoria, repartidos de forma proporcional según puntuación.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a su publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar federado/a en el deporte o modalidad deportiva para el que se solicita la subvención.",
+   "Estar inscrito/a en el Padrón Municipal del Ayuntamiento de Langreo.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No recibir subvención nominativa por parte del Ayuntamiento de Langreo."
+  ],
+  "tags": [
+   "deportistas",
+   "langreo",
+   "subvencion",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:05:37.656Z"
+ },
  "iaIntentos": 0
 }

@@ -96,6 +96,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:16.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de la Diputación de León destinadas a apoyar la promoción de productos agroalimentarios leoneses de calidad y mejorar la gestión de consejos reguladores y asociaciones de productores. Financia acciones de promoción, difusión y misiones inversas con un presupuesto total de 250.000,00 €. La ayuda máxima por beneficiario es de 17.500,00 €, cubriendo hasta el 90% de los gastos justificados.",
+  "paraQuien": "Consejos reguladores y asociaciones de productores de la provincia de León.",
+  "cuantia": "Hasta un máximo de 17.500,00 € por beneficiario, cubriendo hasta el 90% del importe de los gastos justificados.",
+  "plazo": "20 días hábiles desde la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituido legalmente y tener domicilio en la provincia de León (o cumplir el porcentaje de envasadoras/transformadoras en la provincia).",
+   "Tener entre los fines estatutarios la promoción, defensa o control de productos prioritarios del Programa Productos de León.",
+   "Haber participado en las actividades del Programa Productos de León o haber solicitado su inclusión.",
+   "Cumplir con la normativa vigente en materia de morosidad cuando sea aplicable."
+  ],
+  "tags": [
+   "diputacion leon",
+   "agroalimentario",
+   "promocion",
+   "consejos reguladores",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:07:39.580Z"
+ },
  "iaIntentos": 0
 }

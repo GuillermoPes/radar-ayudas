@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T20:55:33.624Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a asociaciones culturales sin ánimo de lucro para financiar la realización de actividades culturales en el municipio durante el año 2026. El importe global máximo de la convocatoria asciende a 1.800 euros para apoyar el tejido asociativo local.",
+  "paraQuien": "Asociaciones culturales sin ánimo de lucro con sede y actividad en Valfermoso de Tajuña.",
+  "cuantia": "Importe global máximo de 1.800 euros a distribuir mediante concurrencia competitiva.",
+  "plazo": "30 días naturales a partir del día siguiente al de la publicación.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas como 'Asociación Cultural' en el Registro correspondiente de la Junta de Comunidades de Castilla-La Mancha.",
+   "Tener la sede social y desarrollar la actividad en el término municipal de Valfermoso de Tajuña.",
+   "Estar al corriente de pago con Hacienda y la Seguridad Social.",
+   "Disponer de estatutos en vigor debidamente registrados y CIF de la asociación."
+  ],
+  "tags": [
+   "cultura",
+   "asociaciones",
+   "valfermoso de tajuña",
+   "guadalajara",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:00.188Z"
+ },
  "iaIntentos": 0
 }

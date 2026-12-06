@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:35:48.149Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Arteixo financia el mantenimiento, conservación, reparación y actualización técnica del equipamiento tecnológico educativo. Está dirigida a centros educativos públicos del municipio con un presupuesto total de 95.000 euros. La cuantía cubre hasta un máximo del 80% del coste subvencionable según la puntuación obtenida en concurrencia competitiva.",
+  "paraQuien": "Centros educativos públicos ubicados en el término municipal de Arteixo.",
+  "cuantia": "Hasta el 80% del gasto subvencionable según baremo, con un presupuesto total de 95.000 €.",
+  "plazo": "5 días a contar desde el día siguiente a la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un centro educativo público ubicado en el término municipal de Arteixo que oferte enseñanzas autorizadas.",
+   "Disponer de equipamiento tecnológico destinado a uso educativo enmarcado en las convocatorias de Arteixo Innovación.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones previstas en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "educacion",
+   "tecnologia",
+   "ayuntamiento",
+   "arteixo",
+   "mantenimiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:03:44.188Z"
+ },
  "iaIntentos": 0
 }

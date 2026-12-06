@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:40.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención nominativa de la Diputación Provincial de Girona financia actividades administrativas y servicios auxiliares en la EMD de l'Estartit. Cuenta con un presupuesto total de 38.000 euros y está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "38.000 euros",
+  "plazo": "Desde el 1 de enero de 2026 hasta el 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Pertenecer al sector de actividades administrativas y servicios auxiliares",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social",
+   "Presentar la solicitud en el modelo normalizado establecido"
+  ],
+  "tags": [
+   "girona",
+   "subvencion",
+   "estartit",
+   "2026",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T20:58:52.637Z"
+ },
  "iaIntentos": 0
 }

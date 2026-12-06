@@ -74,6 +74,27 @@
   }
  ],
  "ingestadoEn": "2026-12-05T14:35:55.202Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Anoeta ofrece ayudas para aliviar la carga del pago de la matrícula a quienes han estudiado euskera durante el curso 2025-2026 y en verano. El presupuesto total es de 5.000 euros. Está destinada exclusivamente a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Ciudadanía de Anoeta que no desarrolla actividad económica y ha cursado estudios de euskera.",
+  "cuantia": "5.000 euros en total para la partida presupuestaria.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del anuncio en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Anoeta",
+   "Haber estado estudiando euskera durante el curso 2025-2026 y en verano",
+   "Cumplir con los requisitos señalados en el artículo segundo de las Bases específicas"
+  ],
+  "tags": [
+   "euskera",
+   "ayuntamiento",
+   "anoeta",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T21:02:15.625Z"
+ },
  "iaIntentos": 0
 }
