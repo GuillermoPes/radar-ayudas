@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:16.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia cinco becas de prácticas profesionales en la Dirección General de Dependencia y de las Personas Mayores de la Comunitat Valenciana. Está dirigida a personas físicas tituladas universitarias en áreas como Dret, ADE, Economía o Gestión y Administració Pública. Ofrece una dotación bruta mensual de 1.248,40 euros durante un periodo inicial de 8 meses.",
+  "paraQuien": "Personas físicas tituladas universitarias en Dret, ADE, Economía, Gestión y Administración Pública o Ciencias Políticas.",
+  "cuantia": "1.248,40 euros brutos mensuales",
+  "plazo": "15 días hábiles",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Estar en posesión de la titulación universitaria exigida para cada especialidad.",
+   "No estar disfrutando de otra beca de prácticas en la Generalitat salvo que falten menos de dos meses para su finalización.",
+   "Presentar la solicitud de forma telemática con el currículum correspondiente.",
+   "Asistir a la entrevista personal en caso de ser convocado."
+  ],
+  "tags": [
+   "becas",
+   "practicas",
+   "empleo publico",
+   "comunitat valenciana",
+   "universitarios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:20.272Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:00.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de recuperación y valoración de recursos agrarios endóxenos para asociaciones de cazadores en la provincia de A Coruña. Las ayudas cubren actividades como rozas, sementas, podas, seguros y gardería del TECOR durante el año 2027. La cuantía a conceder oscila entre un mínimo de 1.000,00 euros y un máximo de 8.000,00 euros.",
+  "paraQuien": "Asociaciones, federaciones y agrupaciones de asociaciones de cazadores sin ánimo de lucro de la provincia de A Coruña.",
+  "cuantia": "El importe total de la convocatoria es de 100.000,00 euros, con ayudas por beneficiario que oscilan entre un mínimo de 1.000,00 euros y un máximo de 8.000,00 euros.",
+  "plazo": "Desde el 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida antes de la presentación de la solicitud y disponer de estatutos adaptados.",
+   "Tener domicilio fiscal en la provincia de A Coruña o acreditar que las actividades se realizarán en su ámbito territorial.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud de forma telemática a través de la plataforma SUBTEL."
+  ],
+  "tags": [
+   "caza",
+   "a coruña",
+   "subvencion",
+   "medio rural",
+   "asociaciones",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:09:31.116Z"
+ },
  "iaIntentos": 0
 }

@@ -64,6 +64,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:56.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Mocejón financia la participación en las carrozas de la Cabalgata de Reyes 2027. Cuenta con un presupuesto total de 1.000 euros destinado a personas jurídicas que no desarrollan actividad económica. El plazo de presentación de solicitudes está abierto del 21 de diciembre de 2026 al 30 de diciembre de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1000 euros de presupuesto total.",
+  "plazo": "Del 21 de diciembre de 2026 al 30 de diciembre de 2026.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Presentar la solicitud dentro del plazo establecido",
+   "Completar la ficha de terceros y datos bancarios"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "mocejon",
+   "reyes magos",
+   "carrozas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:23:03.420Z"
+ },
  "iaIntentos": 0
 }

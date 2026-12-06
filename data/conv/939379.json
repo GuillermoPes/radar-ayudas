@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:58.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar proyectos y actividades culturales durante el año 2027. Está dirigido a fundaciones y entidades privadas sin ánimo de lucro titulares de museos, centros de interpretación o bibliotecas, así como a entidades de representación sectorial de la cultura gallega. Las ayudas oscilan entre un mínimo de 5.000 y un máximo de 30.000 euros.",
+  "paraQuien": "Fundaciones y entidades privadas sin fines de lucro vinculadas a la cultura gallega y a la gestión de museos, bibliotecas o centros de interpretación.",
+  "cuantia": "Mínimo 5.000 €, máximo 30.000 € (hasta el 80% del presupuesto subvencionable).",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas al 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida antes de la presentación de la solicitud con los estatutos adaptados.",
+   "Desarrollar las actividades objeto de la subvención en el ámbito territorial de la provincia de A Coruña.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Utilizar la lingua galega en el desarrollo del proyecto y en los soportes de difusión."
+  ],
+  "tags": [
+   "cultura",
+   "a coruña",
+   "subvencion",
+   "museos",
+   "bibliotecas",
+   "galicia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:13:47.905Z"
+ },
  "iaIntentos": 0
 }

@@ -67,6 +67,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:34.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso de escaparates de Navidad 2026 organizada por el Ayuntamiento de Sagunto para premiar la decoración navideña de comercios locales. Está dirigida a autónomos y pymes que desarrollen actividad económica en el sector del comercio y servicios. El presupuesto total de la convocatoria es de 900 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Sagunto.",
+  "cuantia": "900 euros en total",
+  "plazo": "Del 13 de noviembre al 14 de diciembre de 2026",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Desarrollar una actividad económica en el municipio de Sagunto",
+   "Pertenecer a los sectores de comercio o servicios",
+   "Presentar la solicitud dentro del plazo establecido",
+   "Decorar el escaparate conforme a las fechas fijadas"
+  ],
+  "tags": [
+   "navidad",
+   "escaparates",
+   "comercio",
+   "sagunto",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:14:45.392Z"
+ },
  "iaIntentos": 0
 }

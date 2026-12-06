@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:11.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia primas de participación para el Certamen de Cuelga de Peleles dentro del Carnavalcázar 2026. Está dirigida a personas físicas mayores de edad empadronadas y entidades con sede social en Alcázar de San Juan. Se otorgan primas de 30,00 euros hasta un total de 1.200,00 euros.",
+  "paraQuien": "Personas físicas mayores de edad empadronadas en Alcázar de San Juan y entidades con personalidad jurídica con sede social en la localidad.",
+  "cuantia": "30,00 euros por pelele, con un total presupuestado de 1.200,00 euros.",
+  "plazo": "Desde el 23 de noviembre de 2026 a las 9:00 h hasta el 9 de diciembre de 2026 a las 14:00 h.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Ser persona física mayor de edad empadronada en Alcázar de San Juan o entidad con sede social en la localidad.",
+   "Presentar la solicitud de inscripción dentro del plazo establecido.",
+   "Adjuntar el impreso ficha de terceros debidamente cumplimentado y firmado con los datos bancarios.",
+   "Comunicar el lugar público donde se realizará la cuelga del pelele."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura",
+   "alcázar de san juan",
+   "subvención",
+   "certamen"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:11:11.760Z"
+ },
  "iaIntentos": 0
 }

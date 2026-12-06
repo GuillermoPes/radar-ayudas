@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:49.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los grupos de entretenimiento y comparsas que participan en la Cabalgata de Reyes 2027 del Ayuntamiento de El Masnou. Está dirigida a entidades sin ánimo de lucro y el presupuesto total es de 4.000,00 €, con un máximo de 1.000,00 € por entidad.",
+  "paraQuien": "Entidades sin ánimo de lucro que participan en la Cabalgata de Reyes 2027 de El Masnou.",
+  "cuantia": "Máximo de 1.000,00 euros por entidad (dentro de un presupuesto total de 4.000,00 euros).",
+  "plazo": "Del 7 de enero de 2027 al 5 de febrero de 2027, ambos inclusive.",
+  "finSolicitud": "2027-02-05",
+  "requisitos": [
+   "Haber participado en la Cabalgata de Reyes 2027 del Ayuntamiento de El Masnou.",
+   "Estar registrada en el Registro de Entidades del Ayuntamiento de El Masnou o solicitarlo junto con la ayuda.",
+   "Haber realizado el gasto entre el 1 de septiembre de 2026 y el 1 de febrero de 2027 en consumibles, ropa, accesorios, maquillaje y artículos similares."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "el masnou",
+   "subvencion",
+   "reyes magos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:50:47.799Z"
+ },
  "iaIntentos": 0
 }

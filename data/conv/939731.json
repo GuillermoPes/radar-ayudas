@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:20.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este convenio financia actuaciones para facilitar el acceso a la vivienda y paliar las dificultades en el municipio de Ibiza mediante ayudas al alquiler y la rehabilitación de viviendas públicas para jóvenes. El presupuesto total asciende a 997.680,58 euros aportados por el Consejo Insular de Ibiza al Ayuntamiento de Ibiza.",
+  "paraQuien": "Ayuntamiento de Ibiza",
+  "cuantia": "997.680,58 euros",
+  "plazo": "Del 02/11/2026 al 02/11/2030",
+  "finSolicitud": "2030-11-02",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica (destinatarios directos de la convocatoria oficial)",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social",
+   "No incurrir en prohibiciones para ser beneficiario de subvenciones"
+  ],
+  "tags": [
+   "vivienda",
+   "alquiler",
+   "rehabilitación",
+   "ibiza",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:09:46.704Z"
+ },
  "iaIntentos": 0
 }

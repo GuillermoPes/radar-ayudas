@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:02.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas dirigidas a Entidades Locales de Navarra para la prevención de daños causados por especies cinegéticas en los cultivos. El presupuesto total asciende a 40000 euros para apoyar la gestión de los cotos locales.",
+  "paraQuien": "Entidades Locales de Navarra titulares de cotos de caza.",
+  "cuantia": "40000 euros",
+  "plazo": "Del 1 de diciembre de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser entidad local titular de cotos en Navarra",
+   "Realizar actividades de prevención de daños provocados por especies cinegéticas"
+  ],
+  "tags": [
+   "navarra",
+   "caza",
+   "agricultura",
+   "ayudas",
+   "entidades locales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:52:56.682Z"
+ },
  "iaIntentos": 0
 }

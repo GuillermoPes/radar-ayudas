@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:30.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña dirigido a financiar la adquisición de vehículos de uso deportivo, tanto nuevos como usados, para facilitar las actividades de clubes deportivos federados. Las ayudas alcanzan un máximo de 30.000 euros para vehículos nuevos y 20.000 euros para usados.",
+  "paraQuien": "Clubes deportivos sin ánimo de lucro de la provincia de A Coruña inscritos en el Registro de Entidades Deportivas de la Xunta de Galicia que hayan participado en competición federada durante 2026.",
+  "cuantia": "Máximo de 30.000 euros para vehículos nuevos y 20.000 euros para vehículos usados.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituido y contar con domicilio fiscal en la provincia de A Coruña.",
+   "Haber participado en competición federada durante el año 2026 y contar con un mínimo de 25 socios de pleno derecho.",
+   "Estar inscrito en el Registro de Entidades Deportivas de la Xunta de Galicia con los datos de la junta directiva actualizados.",
+   "Presentar la solicitud de forma telemática a través de la plataforma SUBTEL."
+  ],
+  "tags": [
+   "deportes",
+   "vehiculos",
+   "subvencion",
+   "a coruña",
+   "clubs"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:51:59.798Z"
+ },
  "iaIntentos": 0
 }

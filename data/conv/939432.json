@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:34.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa de subvenciones de la Diputación Provincial de A Coruña financia inversiones culturales para el desarrollo de proyectos en la provincia, con un presupuesto total de 525.000 euros. Está dirigido a entidades sin ánimo de lucro y las ayudas oscilan entre un mínimo de 3.000 euros y un máximo de 15.000 euros según la modalidad.",
+  "paraQuien": "Entidades sin fines de lucro con domicilio fiscal en la provincia de A Coruña.",
+  "cuantia": "Entre 3.000 € y un máximo de 15.000 € según la modalidad.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas al 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Tener domicilio fiscal en la provincia de A Coruña y realizar las actividades en su ámbito territorial.",
+   "Estar legalmente constituida antes de la presentación de la solicitud con estatutos adaptados.",
+   "Estar al corrente en las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud de forma telemática a través de la plataforma SUBTEL."
+  ],
+  "tags": [
+   "cultura",
+   "inversiones",
+   "a coruña",
+   "subvencion",
+   "entidades sin fines de lucro",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:11:54.085Z"
+ },
  "iaIntentos": 0
 }

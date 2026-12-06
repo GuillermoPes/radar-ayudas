@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:19.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de El Bonillo convoca el concurso para la selección del cartel anunciador de la Semana Santa 2027. Financia premios en metálico para obras pictóricas o fotográficas originales e inéditas orientadas a este evento cultural. Se destinan 600 euros en total para premiar a los mejores trabajos presentados.",
+  "paraQuien": "Personas físicas que deseen participar con un máximo de 10 trabajos por autor.",
+  "cuantia": "Primer premio de 400 euros con obsequio y diploma, más dos accésit de 100 euros y diploma cada uno.",
+  "plazo": "Desde la publicación en el Boletín Oficial de la Provincia de Albacete hasta el 8 de enero de 2027.",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Presentar trabajos originales, inéditos y no premiados con anterioridad sobre la Cofradía de Nuestro Padre Jesús de Nazareno de El Bonillo.",
+   "Cumplir con la técnica pictórica o fotográfica en formato DIN A3 vertical y los elementos obligatorios exigidos.",
+   "Entregar la solicitud presencialmente en sobre cerrado siguiendo las normas de anonimato y acompañando la documentación del sobre B.",
+   "Estar al corriente en el cumplimiento de las obligaciones con el Ayuntamiento de El Bonillo, la Agencia Tributaria y la Seguridad Social."
+  ],
+  "tags": [
+   "cultura",
+   "concurso",
+   "cartel",
+   "semana santa",
+   "albacete",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:53:56.944Z"
+ },
  "iaIntentos": 0
 }

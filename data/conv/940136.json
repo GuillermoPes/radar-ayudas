@@ -47,6 +47,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:20.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa concedida por el Ayuntamiento de Puente Genil al Club Ciclista Puente Genil para financiar las actividades de promoción y práctica deportiva del ciclismo durante el año 2026. El importe asciende a 1.200 euros destinados a sufragar gastos de transporte y material propio de las actividades lúdicas.",
+  "paraQuien": "Club Ciclista Puente Genil",
+  "cuantia": "1.200,00 euros",
+  "plazo": "Del 1 de enero hasta el 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social",
+   "Cumplir con la realización de la actividad sujeta a convenio durante el ejercicio 2026",
+   "Presentar la cuenta justificativa en el plazo máximo de tres meses desde la finalización de las actividades y como máximo hasta el 31-03-2027",
+   "Hacer constar la colaboración del Ayuntamiento de Puente Genil en toda la información y publicidad"
+  ],
+  "tags": [
+   "deporte",
+   "ciclismo",
+   "puente genil",
+   "subvencion",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:02:11.328Z"
+ },
  "iaIntentos": 0
 }

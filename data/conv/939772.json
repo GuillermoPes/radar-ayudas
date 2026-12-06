@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:02.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Loja convoca el XXIX Concurso de Agrupaciones de Carnaval 2027 para formaciones carnavalescas en modalidades de comparsa, murga, chirigota y cuarteto. Se financian premios económicos y ayudas de desplazamiento para los participantes. El presupuesto total de la convocatoria asciende a 11.640 euros.",
+  "paraQuien": "Agrupaciones carnavalescas (comparsas, murgas, chirigotas y cuartetos).",
+  "cuantia": "Premios de hasta 1.700 euros e incentivos al desplazamiento de 75 o 130 euros según procedencia.",
+  "plazo": "Hasta el 15 de enero de 2027.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Presentar la solicitud en el modelo oficial y enviarla al correo cultura@aytoloja.org",
+   "Realizar el depósito previo de fianza de inscripción de 100 euros.",
+   "Inscribirse con nombre y disfraz original e inédito.",
+   "Cumplir con las restricciones de edad y composición de cada modalidad."
+  ],
+  "tags": [
+   "carnaval",
+   "loja",
+   "concurso",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:09:36.284Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:15.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la selección del cartel oficial de las fiestas de Carnaval de Albacete 2027. Está abierta a autores nacionales y extranjeros, así como a profesionales del sector, y ofrece un premio único de 1.500 euros para la obra ganadora.",
+  "paraQuien": "Autores nacionales y extranjeros, profesionales del sector o uniones temporales de empresas.",
+  "cuantia": "1.500 euros",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP de Albacete hasta el 8 de enero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Presentar un máximo de una obra de técnica libre en formato vertical (70x100 cm) con adaptación horizontal (200x80 cm).",
+   "Incluir los textos obligatorios: Carnaval 2027, Ayuntamiento de Albacete y el escudo oficial de la ciudad.",
+   "Aportar un documento en PDF con la guía del proceso y un sobre cerrado con los datos personales.",
+   "Cumplir con los requisitos del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "carnaval",
+   "albacete",
+   "cartel",
+   "concurso",
+   "diseño",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:16:09.627Z"
+ },
  "iaIntentos": 0
 }

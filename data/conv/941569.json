@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:31.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos destinados a la lucha contra la privación material en el marco del Fondo Social Europeo Plus (FSE+) en Canarias. Está dirigida a entidades sin ánimo de lucro para la entrega de tarjetas o vales de asistencia material básica y medidas de acompañamiento a familias vulnerables. El presupuesto total asciende a 21.270.623 euros distribuidos entre los años 2026 y 2028.",
+  "paraQuien": "Personas jurídicas sin fines de lucro que cumplan con los requisitos específicos en la convocatoria.",
+  "cuantia": "21.270.623 euros en régimen plurianual (2026-2028).",
+  "plazo": "15 días hábiles a contar desde el día siguiente de su publicación en el Boletín Oficial de Canarias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida con una antigüedad de al menos dos años y carecer de fines de lucro.",
+   "Disponer de estructura y capacidad administrativa, operativa y financiera para el desarrollo del objeto de la subvención.",
+   "Tener estatutos afines a la prestación de asistencia social a personas desfavorecidas.",
+   "Estar inscrita en el Registro Regional de Entidades Colaboradoras en la prestación de servicios sociales en Canarias de la DGSSI."
+  ],
+  "tags": [
+   "canarias",
+   "fse+",
+   "servicios sociales",
+   "privación material",
+   "subvención",
+   "asistencia básica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:50:29.409Z"
+ },
  "iaIntentos": 0
 }

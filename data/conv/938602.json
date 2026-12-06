@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:21.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Cabildo Insular de El Hierro financia las cuotas de la Seguridad Social de los profesionales autónomos y trabajadores por cuenta ajena del sector primario. Destinada a autónomos y empresas de la isla con un presupuesto total de 1.238.933,91 euros, cubre hasta el 100% de las cuotas de autónomos (base mínima) y el 50% de las cotizaciones de trabajadores por cuenta ajena.",
+  "paraQuien": "Profesionales autónomos y trabajadores por cuenta ajena de los sectores agrícola, ganadero y pesquero de la isla de El Hierro.",
+  "cuantia": "Hasta el 100% de las cuotas de la Seguridad Social para autónomos (base mínima) y hasta el 50% para trabajadores por cuenta ajena. Presupuesto total: 1.238.933,91 euros.",
+  "plazo": "15 días hábiles a partir del día siguiente a la publicación de las bases en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la residencia habitual y ejercer la actividad en la isla de El Hierro.",
+   "Estar dado de alta y realizar actividades en los sectores agrícola, ganadero o pesquero.",
+   "Acreditar la dedicación exclusiva o mayoritaria a actividades propias del sector primario mediante certificado de la AEAT.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social cuando el importe solicitado supere los 3.000 euros."
+  ],
+  "tags": [
+   "el hierro",
+   "sector primario",
+   "autónomos",
+   "seguridad social",
+   "agricultura",
+   "ganadería"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:20:28.660Z"
+ },
  "iaIntentos": 0
 }

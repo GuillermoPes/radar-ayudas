@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:17.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia programas generales de distribución de alimentos para personas en situación o riesgo de exclusión social en el Principado de Asturias. Está dirigida a entidades sin ánimo de lucro y cuenta con un presupuesto total de 800.000 euros. Las ayudas se otorgan en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro que no desarrollan actividad económica.",
+  "cuantia": "800.000,00 euros",
+  "plazo": "Un mes desde el día siguiente de la publicación del extracto en el BOPA",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de capacidad logística para hacer frente a grandes volúmenes de alimentos.",
+   "Llevar un control y registro sobre la compra, clasificación y reparto de alimentos.",
+   "Seleccionar a entidades sin ánimo de lucro que efectúen la distribución gratuita."
+  ],
+  "tags": [
+   "asturias",
+   "social",
+   "alimentos",
+   "vulnerabilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:20:23.683Z"
+ },
  "iaIntentos": 0
 }

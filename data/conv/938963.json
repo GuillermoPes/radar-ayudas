@@ -182,6 +182,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:38.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda destinada a financiar la participación en la feria Macfruit-Growtech Europe 2027 en Italia para pymes y autónomos de la Región de Murcia en sectores agrícolas y de tecnología asociada. Ofrece una subvención bruta máxima de hasta 7.350 euros con una intensidad del 70%.",
+  "paraQuien": "PYMEs y autónomos con actividad en la Región de Murcia del sector de tecnología agrícola, envases, embalajes y maquinaria.",
+  "cuantia": "Hasta 7.350 euros de subvención bruta por beneficiario, con una intensidad del 70%.",
+  "plazo": "Desde el día siguiente a la publicación en el BORM hasta el 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Tener la actividad en la Comunidad Autónoma de Murcia.",
+   "Pertenecer a los sectores y CNAE subvencionables de tecnología y comercialización agrícola.",
+   "Disponer de certificado electrónico para la presentación telemática.",
+   "Abonar la cuota de participación inicial de 3.150 euros más IVA."
+  ],
+  "tags": [
+   "internacionalizacion",
+   "feria",
+   "agricultura",
+   "murcia",
+   "pyme",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:16:48.205Z"
+ },
  "iaIntentos": 0
 }

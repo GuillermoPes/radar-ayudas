@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:28.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Xove dirigidas a fomentar la contratación laboral y el autoempleo de personas empadronadas en el municipio. Se financian mediante subvenciones con importes máximos de hasta 5.400 euros para hombres y 6.300 euros para mujeres en un periodo de tres años.",
+  "paraQuien": "PYMEs, autónomos y personas físicas que desarrollen actividad económica en Xove y contraten trabajadores o inicien un autoempleo.",
+  "cuantia": "Hasta 5.400 euros para hombres y hasta 6.300 euros para mujeres en los tres primeros años, además de un incentivo de formación opcional de 200 euros.",
+  "plazo": "Del 1 de enero de 2027 al 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado y con residencia efectiva en el municipio de Xove con un mínimo de 3 meses de antelación.",
+   "Estar inscrito en la Oficina Pública de Empleo como demandante de empleo y sin ocupación en el momento de la contratación o alta.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "En el caso de autoempleo, darse de alta en el régimen correspondiente de la Seguridad Social y en el IAE con dirección en Xove."
+  ],
+  "tags": [
+   "empleo",
+   "autoempleo",
+   "xove",
+   "contratacion",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:16:40.596Z"
+ },
  "iaIntentos": 0
 }

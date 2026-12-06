@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:50.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades de formación agraria para el año 2027 a través del Instituto Navarro de Tecnologías e Infraestructuras Agroalimentarias (INTIA). Cuenta con un presupuesto de 300.000 euros para fomentar el intercambio de conocimientos y la digitalización en el sector agrícola.",
+  "paraQuien": "Instituto Navarro de Tecnologías e Infraestructuras Agroalimentarias (INTIA)",
+  "cuantia": "300.000 euros",
+  "plazo": "Del 1 de enero de 2027 al 1 de marzo de 2027",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Presentar la solicitud anual dentro del plazo establecido",
+   "Canalizar la ayuda a través de INTIA para la formación agraria"
+  ],
+  "tags": [
+   "formación agraria",
+   "navarra",
+   "intia",
+   "agricultura",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:50:51.792Z"
+ },
  "iaIntentos": 0
 }

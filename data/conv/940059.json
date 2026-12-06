@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:48.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la Gymkhana juvenil \"La ruta de los Reyes Magos\" en Olvera, dirigida a jóvenes entre 14 y 30 años organizados en grupos de 4 personas. Ofrece dos premios económicos de 120 y 80 euros para los equipos que terminen la prueba correctamente en el menor tiempo posible.",
+  "paraQuien": "Jóvenes de entre 14 y 30 años en grupos de 4 personas.",
+  "cuantia": "Dos cheques-premios valorados en 120 € y 80 €.",
+  "plazo": "Desde la publicación en el B.O.P. hasta el 28 de diciembre.",
+  "finSolicitud": "2026-12-28",
+  "requisitos": [
+   "Participar en grupos de 4 personas.",
+   "Tener edades comprendidas entre los 14 y 30 años y aportar DNI.",
+   "Llevar un bolígrafo y una cámara de fotos o móvil con cámara por grupo.",
+   "Completar la prueba correctamente."
+  ],
+  "tags": [
+   "juventud",
+   "cultura",
+   "deportes",
+   "olvera",
+   "navidad",
+   "premio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:02:37.017Z"
+ },
  "iaIntentos": 0
 }

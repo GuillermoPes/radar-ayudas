@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:55.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia proyectos de recerca y produccion artistica vinculados a Menorca que combinen las artes visuales y la investigacion cientifica. Se dirige a creadores y entidades que no hayan iniciado el proyecto previamente. Cuenta con una cuantia de 5000 euros.",
+  "paraQuien": "Creadores, personas fisicas, juridicas o agrupaciones que trabajen en el ambito de las artes visuals.",
+  "cuantia": "5000 euros",
+  "plazo": "30 dias naturales a partir del dia siguiente de la publicacion en el BOIB",
+  "finSolicitud": "2026-12-24",
+  "requisitos": [
+   "Presentar un proyecto original de artes visuales e investigacion cientifica relacionado con Menorca que no se haya iniciado previamente.",
+   "Realizar una estancia de 30 dias naturales en la residencia de artistas Casa Gracia.",
+   "Aportar la documentacion administrativa general, curriculum, portafolio y la descripcion detallada del proyecto.",
+   "No estar incurso en las prohibiciones establecidas en el articulo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "arte",
+   "menorca",
+   "cultura",
+   "subvencion",
+   "artes visuales",
+   "residencia artistica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:48:22.793Z"
+ },
  "iaIntentos": 2
 }

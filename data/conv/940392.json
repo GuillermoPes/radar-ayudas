@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:01.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar actividades de promoción económica, fomento del empleo y apoyo al comercio y hostelería realizadas durante el año 2027. Va dirigido a entidades y asociaciones empresariales sin ánimo de lucro de la provincia. Las ayudas a conceder oscilan entre un mínimo de 1.500,00 euros y un máximo de 21.000,00 euros.",
+  "paraQuien": "Entidades y asociaciones empresariales de la provincia de A Coruña sin ánimo de lucro.",
+  "cuantia": "Entre 1.500,00 € y 21.000,00 € por beneficiario, con un presupuesto total de 975.000,00 €.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas al 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Tener domicilio fiscal en la provincia de A Coruña o acreditar que las actividades se realizarán en su ámbito territorial.",
+   "Estar legalmente constituida antes de la presentación de la solicitud con los estatutos adaptados a la ley vigente.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incursa en las prohibiciones previstas en la legislación general de subvenciones."
+  ],
+  "tags": [
+   "a coruña",
+   "promoción económica",
+   "asociaciones",
+   "comercio",
+   "subvención",
+   "hostelería"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:59:13.725Z"
+ },
  "iaIntentos": 0
 }

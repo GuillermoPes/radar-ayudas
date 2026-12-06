@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:06.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para el IV Torneo Joven de Fútbol Sala de invierno en Aljaraque destinada a la población juvenil. Financia premios en especie consistentes en vales de compra para el comercio local por un importe unitario de 110 euros para los campeones de cada categoría, con un presupuesto total de 440 euros.",
+  "paraQuien": "Personas físicas residentes en Aljaraque con edades entre 12 y 26 años.",
+  "cuantia": "Cuatro vales de compra por importe de 110,00 euros cada uno (440,00 euros en total).",
+  "plazo": "Desde el 12 de noviembre de 2026 hasta el 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Tener una edad comprendida entre los 12 y los 26 años.",
+   "Estar empadronado o ser residente en el municipio de Aljaraque.",
+   "Presentar la solicitud de inscripción en plazo a través de los registros oficiales del Ayuntamiento."
+  ],
+  "tags": [
+   "deporte",
+   "fútbol sala",
+   "juventud",
+   "aljaraque",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:53:12.921Z"
+ },
  "iaIntentos": 0
 }

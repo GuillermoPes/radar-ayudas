@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:33.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Alcorcón financia actuaciones y proyectos impulsados por Asociaciones de Madres y Padres del Alumnado (AMPAS) para fomentar la participación, la conciliación y la calidad educativa. Cubre hasta el 100% del coste de las actividades con un máximo de 5.000 euros por entidad beneficiaria, con un presupuesto total de 80.000 euros.",
+  "paraQuien": "Asociaciones de Madres y Padres del Alumnado (AMPAS) de centros educativos de Alcorcón.",
+  "cuantia": "Hasta el 100% del coste justificado con un límite máximo de 5.000 euros por entidad.",
+  "plazo": "Desde el día siguiente a la publicación en el BOCM hasta el 30 de noviembre de 2026 (ampliable hasta el 30 de diciembre de 2026).",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el Registro de Asociaciones y en el Registro Municipal de Alcorcón.",
+   "Estar vinculada a centros educativos de enseñanza no universitaria sostenidos con fondos públicos en Alcorcón.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Haber justificado debidamente subvenciones municipales anteriores."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "alcorcon",
+   "conciliacion",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:05:56.921Z"
+ },
  "iaIntentos": 0
 }

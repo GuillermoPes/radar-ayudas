@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:07.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tomelloso convoca el VI Concurso Local del Entierro de la Sardina del Carnaval 2027 para premiar a grupos participantes en el desfile. Se otorgan seis premios económicos en la categoría de grupo para los mejores disfraces y la elaboración de una sardina.",
+  "paraQuien": "Personas de la localidad mayores de 16 años, asociaciones o colectivos en categoría de grupo.",
+  "cuantia": "Seis premios de 500 €, 450 €, 400 €, 350 €, 300 € y 250 €.",
+  "plazo": "Hasta las 14:00 horas del martes 9 de febrero de 2027.",
+  "finSolicitud": "2027-02-09",
+  "requisitos": [
+   "Grupos compuestos como mínimo por 15 participantes.",
+   "Estar empadronado o ser de la localidad y ser mayor de 16 años.",
+   "Participar en el desfile con una sardina construida para la ocasión de entre uno y cuatro metros de largo.",
+   "Realizar la inscripción previa en el Departamento de Servicios Culturales."
+  ],
+  "tags": [
+   "carnaval",
+   "concurso",
+   "tomelloso",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:14:24.350Z"
+ },
  "iaIntentos": 0
 }

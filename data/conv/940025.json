@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:54.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de La Nucía impulsa la campaña de bonos-consumo para 2026 con un presupuesto de 277.373 euros, destinada a reactivar el comercio, la hostelería y los servicios locales. La subvención financia hasta el 50% de las compras realizadas por la ciudadanía mediante bonos canjeables en los establecimientos adheridos.",
+  "paraQuien": "Autónomos, microempresas y pymes con domicilio fiscal o establecimiento en La Nucía cuyas actividades estén incluidas en las bases.",
+  "cuantia": "Presupuesto total de 277.373,00 euros para la campaña. Los bonos tienen un valor de entre 5 y 100 euros, subvencionados al 50% por el Ayuntamiento hasta un máximo de 200 euros en bonos (100 euros de aportación máxima) por DNI.",
+  "plazo": "Del 9 de noviembre al 24 de diciembre de 2026 para la obtención de bonos y adhesión de establecimientos.",
+  "finSolicitud": "2026-12-24",
+  "requisitos": [
+   "Tener la condición de autónomo, microempresa o pyme con domicilio fiscal o establecimiento en La Nucía.",
+   "Estar dado de alta en las actividades económicas incluidas en el Anexo I de la convocatoria.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones.",
+   "Presentar la solicitud de adhesión junto con el certificado de situación en el censo de la AEAT, titularidad bancaria y fotografía del establecimiento."
+  ],
+  "tags": [
+   "bono consumo",
+   "comercio local",
+   "la nucía",
+   "subvención",
+   "autónomos",
+   "hostelería"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:02:43.412Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:20.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Lloret de Mar financia proyectos de interés público o social dirigidos a personas con diversidad funcional durante 2026. Está destinada a entidades sin ánimo de lucro y cubre hasta el 50% del coste de las actividades. El presupuesto total es de 25.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro que realicen actividades para personas con diversidad funcional en Lloret de Mar.",
+  "cuantia": "Hasta un máximo de 6.000 euros para entidades inscritas en el registro municipal de Lloret de Mar, y hasta 2.000 euros para entidades de ámbito catalán inscritas en el registro de la Generalitat.",
+  "plazo": "Del 15 de enero al 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar legalmente constituida como entidad sin ánimo de lucro y debidamente inscrita en el registro correspondiente.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT, la TGSS y con el Ayuntamiento de Lloret de Mar.",
+   "No tener pendientes de reintegro subvenciones anteriores concedidas por el Ayuntamiento.",
+   "Garantizar que las actividades subvencionadas sean totalmente gratuitas para los usuarios."
+  ],
+  "tags": [
+   "subvencion",
+   "diversidad funcional",
+   "lloret de mar",
+   "entidades sociales",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:16:35.361Z"
+ },
  "iaIntentos": 0
 }

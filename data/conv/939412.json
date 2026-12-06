@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:43.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia inversiones culturales para el desarrollo de proyectos en la provincia de A Coruña por parte de entidades sin fines de lucro. El importe total de la convocatoria asciende a 225.000 euros, concediendo ayudas individuales de entre 1.500 y 15.000 euros.",
+  "paraQuien": "Entidades sin fines de lucro y cooperativas con corales, bandas de música, grupos de baile tradicional o formaciones musicales en A Coruña.",
+  "cuantia": "Mínimo 1.500 euros y máximo 15.000 euros por beneficiario.",
+  "plazo": "Del 20 de noviembre de 2026 al 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida y disponer de domicilio fiscal en la provincia de A Coruña.",
+   "Presentar la solicitud de forma telemática a través de la plataforma SUBTEL.",
+   "Cumplir con los requisitos y obligaciones establecidos en la Ordenanza general de subvenciones.",
+   "Destinar los bienes subvencionados a los fines previstos durante el periodo mínimo de adscripción."
+  ],
+  "tags": [
+   "cultura",
+   "música",
+   "a coruña",
+   "subvención",
+   "inversión",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:13:24.378Z"
+ },
  "iaIntentos": 0
 }

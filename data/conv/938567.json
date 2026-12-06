@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:27.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica municipal destinada a coadyuvar los gastos de la asistencia domiciliaria (personal, educativo y doméstico) para personas físicas que no desarrollan actividad económica en Benidorm. Cuenta con un presupuesto total de 500.000 euros y cubre un máximo de 15 euros por hora hasta un límite de 40 horas mensuales.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en Benidorm con necesidades de apoyo o atención domiciliaria.",
+  "cuantia": "Máximo de 15,00 euros por hora y hasta un límite de 40 horas mensuales por unidad familiar.",
+  "plazo": "Durante el ejercicio 2027 hasta el 30 de septiembre.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Tener residencia legal en España y al menos un año de antigüedad en el padrón municipal de Benidorm.",
+   "Presentar una necesidad constatable de apoyo en el domicilio para el ejercicio de su autonomía.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No superar los límites de patrimonio y saldo medio bancario establecidos en las bases."
+  ],
+  "tags": [
+   "ayuda domiciliaria",
+   "benidorm",
+   "asistencia social",
+   "dependencia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:20:43.784Z"
+ },
  "iaIntentos": 0
 }

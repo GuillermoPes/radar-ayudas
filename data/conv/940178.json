@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:10.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Chumillas para subvencionar la adquisición de material escolar y apoyar el nacimiento o adopción de hijos. Va dirigida a personas físicas empadronadas en el municipio con alumnos matriculados o nuevos nacimientos. Las cuantías varían entre 500 y 1.000 euros según la modalidad.",
+  "paraQuien": "Personas físicas residentes en el municipio con hijos en edad escolar o recién nacidos/adoptados.",
+  "cuantia": "Entre 500 y 1.000 euros según la modalidad y nivel educativo.",
+  "plazo": "Hasta el 23 de diciembre de 2026 para material escolar, y 6 meses desde el nacimiento o adopción para la modalidad de natalidad.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Estar empadronado en el municipio de Chumillas, al menos uno de los progenitores con una antigüedad de 2 años ininterrumpidos.",
+   "Estar matriculado en el centro escolar correspondiente según los niveles establecidos.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y de los tributos locales.",
+   "Presentar la solicitud y la documentación requerida en los plazos establecidos."
+  ],
+  "tags": [
+   "ayudas",
+   "material escolar",
+   "natalidad",
+   "chumillas",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:01:42.225Z"
+ },
  "iaIntentos": 0
 }

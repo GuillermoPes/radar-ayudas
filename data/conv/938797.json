@@ -120,6 +120,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:17.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Línea de préstamos bonificados destinada a financiar inversiones productivas para la creación, ampliación o mejora de actividades económicas en los municipios beneficiarios del Fons de Transició Nuclear. Está dirigida a autónomos, pymes y grandes empresas que realicen proyectos en las zonas establecidas. Los préstamos oscilan entre 150.000 y 1.500.000 euros.",
+  "paraQuien": "Autónomos, pymes y grandes empresas ubicadas o con previsión de ubicarse en los municipios beneficiarios.",
+  "cuantia": "Entre 150.000 y 1.500.000 euros.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria hasta el 31 de agosto de 2030 o agotar presupuesto.",
+  "finSolicitud": "2030-08-31",
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No tener incidencias en RAI, ASNEF o de carácter judicial.",
+   "Disponer de sede social u operativa en Cataluña o adquirir el compromiso antes del desembolso.",
+   "Cumplir con los límites de ayudas de minimis o exenciones aplicables."
+  ],
+  "tags": [
+   "préstamos",
+   "transición nuclear",
+   "inversión",
+   "autónomos",
+   "pymes",
+   "cataluña"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:18:50.485Z"
+ },
  "iaIntentos": 0
 }

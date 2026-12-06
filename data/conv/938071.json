@@ -47,6 +47,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:47.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Foios financia los premios del IX Certamen de Pintura Foios 2026. Está dirigida a artistas mayores de edad residentes en España. Cuenta con un presupuesto total de 5.500 euros para premiar las obras seleccionadas y un premio principal.",
+  "paraQuien": "Artistas mayores de edad residentes en España.",
+  "cuantia": "5.500 euros en total (4.000 euros para el premio principal y 100 euros para cada una de las hasta 15 obras seleccionadas).",
+  "plazo": "Desde el día siguiente de la publicación del extracto en el BOP València hasta el 8 de diciembre de 2026.",
+  "finSolicitud": "2026-12-08",
+  "requisitos": [
+   "Ser mayor de edad y residir en España.",
+   "Presentar una sola obra original, debidamente firmada y no premiada en otros concursos.",
+   "Cumplir con las dimensiones establecidas (entre 90 y 140 cm por cada lado).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "pintura",
+   "arte",
+   "premio",
+   "cultura",
+   "foios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:22:49.083Z"
+ },
  "iaIntentos": 0
 }

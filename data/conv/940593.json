@@ -50,6 +50,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:10.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Coslada convoca la XIII Edición de los Premios Educación para reconocer proyectos de mejora del éxito escolar, el esfuerzo personal del alumnado y el rendimiento académico. Las ayudas consisten en premios económicos de entre 250 y 500 euros destinados a centros educativos, asociaciones de madres y padres (AMPAS) y alumnos.",
+  "paraQuien": "Centros educativos sostenidos con fondos públicos, AMPAS y alumnos de Coslada.",
+  "cuantia": "Premios de 500 euros para proyectos educativos, 300 o 250 euros para alumnos, y 200 euros para centros según modalidad.",
+  "plazo": "Desde la publicación en el Boletín Oficial de la Comunidad de Madrid hasta el 11 de febrero de 2027.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con el Ayuntamiento de Coslada.",
+   "Presentar la solicitud y la documentación requerida en el Registro Auxiliar de la Concejalía de Educación o Registro Electrónico General.",
+   "No encontrarse en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Cumplir con los criterios específicos de cada modalidad (proyectos educativos, esfuerzo personal o rendimiento académico)."
+  ],
+  "tags": [
+   "educación",
+   "premios",
+   "coslada",
+   "ayudas escolares",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:58:21.573Z"
+ },
  "iaIntentos": 0
 }

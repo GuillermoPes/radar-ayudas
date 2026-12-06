@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:48.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Burgos convoca la XI Liga de Debate Preuniversitaria para estudiantes de bachillerato y ciclos formativos. Financia premios económicos de 100 euros para el equipo ganador, 75 euros para el segundo y 75 euros para el mejor orador. El presupuesto total de la convocatoria asciende a 950 euros.",
+  "paraQuien": "Estudiantes de bachillerato y ciclos formativos de centros educativos de Burgos o radicados en la provincia.",
+  "cuantia": "100 euros para cada participante del equipo ganador, 75 euros para cada participante del segundo y 75 euros para el mejor orador.",
+  "plazo": "Hasta el 22 de diciembre de 2026.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Estar cursando bachillerato o ciclos formativos de grado superior en centros educativos de Burgos.",
+   "Formar un equipo de entre 4 y 5 estudiantes.",
+   "Presentar la solicitud de forma conjunta como equipo.",
+   "Un único equipo por centro educativo."
+  ],
+  "tags": [
+   "burgos",
+   "educacion",
+   "estudiantes",
+   "debate",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:50:18.274Z"
+ },
  "iaIntentos": 0
 }

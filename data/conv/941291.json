@@ -52,6 +52,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:26.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico y ayudas de transporte para grupos de teatro aficionado que participen en el XXV Certamen de Teatro Aficionado Ana María Vidal en Brunete. El presupuesto total máximo es de 6.750,00 euros para premiar categorías como mejor grupo, finalista, dirección e interpretaciones, además de una ayuda fija de 200 euros por representación.",
+  "paraQuien": "Grupos de teatro aficionado y no profesional legalmente constituidos en el territorio nacional.",
+  "cuantia": "Máximo de 6.750,00 euros en total, con premios que van desde los 150 hasta los 2.500 euros y una ayuda fija de 200 euros por representación para gastos de transporte.",
+  "plazo": "Del 20 de noviembre de 2026 al 30 de diciembre de 2026.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Ser un grupo de teatro aficionado y no profesional legalmente constituido en España.",
+   "Aportar la hoja de inscripción oficial junto al historial, texto íntegro de la obra, archivo audiovisual y material gráfico.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT y la Seguridad Social antes del cobro.",
+   "Asistir obligatoriamente a la Gala de Clausura y Entrega de Premios."
+  ],
+  "tags": [
+   "teatro",
+   "cultura",
+   "ayuntamiento de brunete",
+   "premios",
+   "artes escénicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:51:54.946Z"
+ },
  "iaIntentos": 0
 }

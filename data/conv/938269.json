@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:03.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Salou dirigidas a financiar actividades, proyectos y entidades que fomenten el ocio, la formación, la integración y el medio ambiente para la infancia y juventud. La cuantía total destinada es de 13.220,00 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones y entidades jurídicas con domicilio social en Salou inscritas en el Registro municipal de Entidades.",
+  "cuantia": "13.220,00 euros en total.",
+  "plazo": "20 días hábiles desde la publicación en el BOPT (del 2026-10-26 al 2026-12-30).",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Tener el domicilio social en Salou.",
+   "Estar inscritas en el Registro municipal de Entidades, en su caso.",
+   "Promover actividades destinadas a la infancia y juventud en el ámbito del ocio, formación, integración o medio ambiente.",
+   "Presentar la solicitud en el registro electrónico municipal junto con el modelo y la documentación requerida."
+  ],
+  "tags": [
+   "salou",
+   "juventud",
+   "infancia",
+   "subvencion",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:22:08.677Z"
+ },
  "iaIntentos": 0
 }

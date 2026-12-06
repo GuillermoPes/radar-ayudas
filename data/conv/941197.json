@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:51.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso digital del Ayuntamiento de Albacete para fomentar las tradiciones navideñas mediante la creación de belenes familiares. Se otorgan tres premios económicos de 250, 150 y 100 euros a las mejores obras presentadas mediante fotografía o vídeo.",
+  "paraQuien": "Familias residentes en el término municipal de Albacete y sus pedanías.",
+  "cuantia": "Primer premio: 250 euros, segundo premio: 150 euros y tercer premio: 100 euros.",
+  "plazo": "Del 1 al 22 de diciembre de 2026 hasta las 14:00 horas.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Residir en el término municipal de Albacete o sus pedanías.",
+   "Presentar una única obra por concursante mediante fotografía en formato JPG o vídeo de máximo 2 minutos.",
+   "Enviar la obra al correo cultura@albacete.es indicando los datos requeridos y el asunto Concurso de Belenes 2026.",
+   "No haber obtenido el primer premio en la edición anterior del concurso."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "belenes",
+   "albacete",
+   "cultura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:52:46.517Z"
+ },
  "iaIntentos": 0
 }

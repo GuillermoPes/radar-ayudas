@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:18.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la participación de asociaciones en la Cabalgata de los Reyes Magos 2027 del Ayuntamiento de Arganda del Rey. La cuantía total máxima estimada es de 32.000 euros, calculada en función de la puntuación obtenida en concurrencia competitiva.",
+  "paraQuien": "Asociaciones de Arganda del Rey dadas de alta en el Registro Municipal de Asociaciones Vecinales.",
+  "cuantia": "Cuantía total máxima estimada de 32.000 euros, calculada mediante la fórmula: Importe Máximo por Puntuación obtenida entre 100.",
+  "plazo": "Desde el día siguiente de la publicación de la convocatoria hasta el 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ser asociación de Arganda del Rey y estar dada de alta en el Registro Municipal de Asociaciones Vecinales.",
+   "Presentar solicitud y memoria justificativa de la participación en la Cabalgata junto con memoria de gastos y facturas.",
+   "Contar con la aprobación del proyecto por parte de la Concejalía de Cultura.",
+   "Aportar declaración responsable de no tener obligaciones con la Seguridad Social ni con la Hacienda Pública."
+  ],
+  "tags": [
+   "ayudas",
+   "cultura",
+   "navidad",
+   "arganda",
+   "asociaciones",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:24:07.823Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:08.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de dinamización y animación comercial en Extremadura desarrollados por asociaciones, federaciones y confederaciones del sector. La ayuda cubre el 90% de los gastos elegibles con un importe máximo variable según la población del municipio donde se realice la acción.",
+  "paraQuien": "Asociaciones, federaciones y confederaciones del sector comercio de Extremadura sin ánimo de lucro.",
+  "cuantia": "Subvención del 90% de los gastos elegibles, con un máximo de hasta 8.000 euros según los habitantes del municipio.",
+  "plazo": "Desde el día siguiente a la publicación en el DOE hasta el 31 de julio de 2027.",
+  "finSolicitud": "2027-07-31",
+  "requisitos": [
+   "Estar constituidas como entidades sin ánimo de lucro antes de la solicitud y desarrollar la actividad en Extremadura.",
+   "Que más del 50% de los socios sean empresarios del sector comercio minorista o en establecimientos permanentes.",
+   "Que más del 80% de los socios tengan la categoría de pequeña y mediana empresa.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "comercio",
+   "extremadura",
+   "asociaciones",
+   "dinamizacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:01:29.290Z"
+ },
  "iaIntentos": 0
 }

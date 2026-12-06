@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:05.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de Ciempozuelos financia subvenciones en forma de premios para fomentar el comercio local dentro de la campaña Rompe y Gana Navidad 2026/2027. Está dirigida a pymes y personas físicas con actividad económica del sector comercial. El presupuesto total es de 5.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector del comercio.",
+  "cuantia": "5000 euros",
+  "plazo": "Desde el 25 de noviembre de 2026 hasta el 12 de diciembre de 2026",
+  "finSolicitud": "2026-12-12",
+  "requisitos": [
+   "Desarrollar una actividad económica enmarcada en el comercio al por mayor y al por menor",
+   "Adherirse a la campaña de fomento del comercio local Rompe y Gana Navidad 2026/2027",
+   "Presentar la solicitud dentro del plazo establecido hasta el 12 de diciembre de 2026"
+  ],
+  "tags": [
+   "comercio local",
+   "premio",
+   "navidad",
+   "ayuntamiento",
+   "ciempozuelos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:15.146Z"
+ },
  "iaIntentos": 0
 }

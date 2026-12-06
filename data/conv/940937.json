@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:02.533Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la mejora, actualización, conservación y reparación de equipamientos en campos municipales de fútbol y otras instalaciones deportivas en Zaragoza. Está dirigida a entidades sin ánimo de lucro que gestionan dichas instalaciones y cuenta con un presupuesto total de 160.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro que gestionan campos de fútbol y otras instalaciones deportivas municipales en Zaragoza.",
+  "cuantia": "Hasta el 60% del coste (máximo 3.000 euros o 6.000 euros para LED) en campos de césped artificial; hasta el 100% sin límite específico en instalaciones sin césped artificial.",
+  "plazo": "10 días hábiles contados desde el día siguiente a la publicación del extracto de la convocatoria en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro de Entidades Deportivas de Aragón y en el Registro Municipal de Entidades Ciudadanas de Zaragoza.",
+   "Tener entre sus fines el desarrollo del fútbol u otras disciplinas deportivas y gestionar una instalación deportiva municipal en Zaragoza.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber presentado en plazo la justificación de subvenciones anteriores concedidas por el Ayuntamiento."
+  ],
+  "tags": [
+   "ayuntamiento de zaragoza",
+   "instalaciones deportivas",
+   "subvenciones",
+   "deporte base",
+   "mejora instalaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:54:41.599Z"
+ },
  "iaIntentos": 0
 }

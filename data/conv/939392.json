@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:52.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia un premio único para estudiantes de la Universidad de Alicante mediante un concurso de conocimientos. El importe total es de 250 euros para el equipo ganador. Está dirigida a estudiantes matriculados en el Grado de Óptica y Optometría.",
+  "paraQuien": "Estudiantes matriculados en el Grado de Óptica y Optometría de la Universidad de Alicante organizados en equipos.",
+  "cuantia": "250 euros",
+  "plazo": "Del 1 al 10 de diciembre de 2026",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar matriculado en el curso 2026-27 en el Grado de Óptica y Optometría de la Universidad de Alicante",
+   "Organizarse en equipos de un mínimo de 3 personas y un máximo de 5 personas",
+   "Firmar una declaración responsable de no estar incurso en prohibiciones de la Ley General de Subvenciones",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social"
+  ],
+  "tags": [
+   "universidad",
+   "premio",
+   "optica",
+   "alicante",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:13:41.584Z"
+ },
  "iaIntentos": 0
 }

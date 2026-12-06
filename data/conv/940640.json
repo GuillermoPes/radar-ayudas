@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:58.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la limpieza, retirada, transporte y tratamiento de residuos de amiantos (fibrociment) en cubiertas dañadas por episodios meteorológicos excepcionales. Está destinada a personas jurídicas sin actividad económica, pymes y personas físicas con actividad económica en Cataluña. El importe cubre hasta el 100% de la actividad subvencionada dentro de la dotación presupuestaria disponible.",
+  "paraQuien": "PYME, personas físicas que desarrollan actividad económica y personas jurídicas sin actividad económica.",
+  "cuantia": "669.016,00 euros en total, con un importe de subvención de hasta el 100% de la actividad subvencionada.",
+  "plazo": "Desde las 9:00 h del 17 de noviembre de 2026 hasta las 14:00 h del 17 de diciembre de 2026.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Estar en posesión de los requisitos para obtener la condición de persona beneficiaria según las bases reguladoras.",
+   "Realizar las actuaciones con empresas inscritas en el Registro de empresas con riesgo de amianto (RERA).",
+   "Tratar los residuos de amiantos mediante empresas inscritas en el Registro general de personas gestoras de residuos de Cataluña.",
+   "Presentar la documentación exigida incluyendo la memoria descriptiva de los daños y el presupuesto o factura."
+  ],
+  "tags": [
+   "amianto",
+   "cataluña",
+   "subvención",
+   "residuos",
+   "pymes",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:58:12.534Z"
+ },
  "iaIntentos": 0
 }

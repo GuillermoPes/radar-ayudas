@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:59.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Irun convoca una campaña para concienciar sobre los derechos de los consumidores y fomentar el consumo local mediante un sorteo de vales de compra. Está dirigida a comercios minoristas de la localidad que actúan como entidades colaboradoras y aceptan vales para los clientes premiados. El presupuesto total de la campaña asciende a 3.500 euros, de los cuales 1.500 euros se destinan directamente a vales de compra.",
+  "paraQuien": "Comercios minoristas y de hostelería con sede o establecimiento en Irun incluidos en los epígrafes de IAE subvencionables.",
+  "cuantia": "3.500 euros en total para la campaña (1.500 euros destinados a vales de compra para clientes).",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el BOG hasta el 22 de enero de 2027.",
+  "finSolicitud": "2027-01-22",
+  "requisitos": [
+   "Tener sede social y/o establecimiento en Irun con epígrafe principal de IAE en agrupaciones 64, 65 o 662.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud de adhesión a través de la Sede Electrónica del Ayuntamiento de Irun.",
+   "Formular declaración responsable de cumplir los requisitos establecidos en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "comercio local",
+   "irun",
+   "subvencion",
+   "consumo",
+   "autonomos",
+   "vales compra"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:54:29.197Z"
+ },
  "iaIntentos": 0
 }

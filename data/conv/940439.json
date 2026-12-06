@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:41.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de La Romana pone en marcha la campaña 'Bono Consumo La Romana 2026' para impulsar el comercio local mediante bonos de 40 euros dirigidos a los ciudadanos. Cuenta con un presupuesto total de 75.338 euros destinado a reactivar la economía y apoyar a los establecimientos de proximidad.",
+  "paraQuien": "Micropymes, autónomos, pequeños empresarios y profesionales con establecimiento en La Romana.",
+  "cuantia": "75.338,00 euros en total (bonos de 40 euros cada uno para los consumidores).",
+  "plazo": "Solicitud de adhesión de 5 días naturales a partir del día siguiente de la publicación en el BOP.",
+  "finSolicitud": "2026-12-06",
+  "requisitos": [
+   "Tener la consideración de micropyme, pequeño empresario, autónomo o profesional.",
+   "El establecimiento debe estar localizado en el término municipal de La Romana.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y el Ayuntamiento.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "bono consumo",
+   "comercio local",
+   "la romana",
+   "subvencion",
+   "autonomos",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:59:00.948Z"
+ },
  "iaIntentos": 0
 }

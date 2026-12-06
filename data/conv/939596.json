@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:54.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de San Miguel de Salinas convoca el concurso gastronómico 'Ruta de las Tapas 2026' para fomentar el sector hostelero local. Está dirigido a bares, cafeterías y restaurantes del municipio, ofreciendo premios monetarios de hasta 500 euros para las mejores tapas.",
+  "paraQuien": "Bares, cafeterías, restaurantes y PYME de hostelería en San Miguel de Salinas.",
+  "cuantia": "1.050,00 euros en total (primer premio 500 €, segundo premio 300 €, tercer premio 100 €, más premios para ruteros).",
+  "plazo": "2 días hábiles contados a partir del día siguiente a la publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Disponer de licencia de apertura y funcionamiento.",
+   "Estar dado de alta en el Impuesto de Actividades Económicas en actividad de hostelería-restauración.",
+   "Cumplir la normativa vigente en materia de sanidad, higiene, limpieza y seguridad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "hosteleria",
+   "tapas",
+   "concurso",
+   "subvencion",
+   "san miguel de salinas",
+   "gastronomia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:10:41.865Z"
+ },
  "iaIntentos": 0
 }

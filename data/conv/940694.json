@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:28.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para la creación de piezas audiovisuales basadas en relatos breves de la Universidad Rey Juan Carlos. Está dirigida a miembros de la comunidad universitaria y reparte un total de 1.000 euros divididos en tres premios.",
+  "paraQuien": "Miembros de la comunidad universitaria de la URJC.",
+  "cuantia": "1.000,00 € en total (primer premio de 500 €, segundo de 300 € y tercer premio de 200 €).",
+  "plazo": "30 días hábiles a partir del día siguiente de la publicación del extracto en el BOCM.",
+  "finSolicitud": "2027-01-19",
+  "requisitos": [
+   "Pertenecer a la comunidad universitaria de la URJC en el momento de la publicación.",
+   "Presentar una única obra original e inédita por autor o equipo (hasta 5 coautores).",
+   "Ceñirse a la temática propuesta indicando el relato referenciado.",
+   "Hallarse al corriente en obligaciones tributarias, con la Seguridad Social y de pago por reintegro de subvenciones."
+  ],
+  "tags": [
+   "audiovisual",
+   "universidad",
+   "cultura",
+   "premios",
+   "madrid",
+   "cine"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:35.880Z"
+ },
  "iaIntentos": 0
 }

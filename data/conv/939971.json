@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:13.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Dos Hermanas selecciona participantes para itinerarios formativos del programa CLAVE DH financiados por el Fondo Social Europeo Plus. Ofrece becas de formación para mejorar la empleabilidad de personas desempleadas.",
+  "paraQuien": "Personas físicas desempleadas e inscritas en el Servicio Andaluz de Empleo, preferentemente de colectivos alejados del mercado laboral.",
+  "cuantia": "13,45 euros brutos por cada día de asistencia efectiva al itinerario formativo.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Sevilla.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar desempleado e inscrito como demandante de empleo en el Servicio Andaluz de Empleo.",
+   "Cumplir con los requisitos específicos de titulación o nivel de estudios según el itinerario formativo.",
+   "Presentar la solicitud en plazo acompañada de la documentación obligatoria requerida.",
+   "Cumplir los requisitos de ingresos económicos individuales establecidos."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "becas",
+   "dos hermanas",
+   "fse"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:03:31.346Z"
+ },
  "iaIntentos": 0
 }

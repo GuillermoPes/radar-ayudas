@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:55.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia actividades para agrupaciones y asociaciones de voluntarios de protección civil en la provincia de A Coruña durante el año 2027. Las ayudas cubren gastos como vestuario no inventariable, formación, organización de jornadas y retribuciones de personal administrativo. El presupuesto total es de 75.000,00 € y las ayudas por entidad oscilan entre 1.000,00 € y 12.000,00 €.",
+  "paraQuien": "Agrupaciones, asociaciones y asociaciones de agrupaciones de voluntarios de protección civil de ayuntamientos de menos de 50.000 habitantes en la provincia de A Coruña.",
+  "cuantia": "Entre 1.000,00 € y 12.000,00 € por ayuda, dentro de un presupuesto total de la convocatoria de 75.000,00 €.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas al 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Disponer de un mínimo de 5 miembros y realizar labores de colaboración con el ayuntamiento al que pertenecen.",
+   "Estar legalmente constituidas antes de la presentación de la solicitud con los estatutos adaptados.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Realizar las actividades subvencionadas dentro del período comprendido entre el 1 de enero y el 31 de diciembre de 2027."
+  ],
+  "tags": [
+   "proteccion civil",
+   "a coruña",
+   "voluntariado",
+   "subvencion",
+   "ayudas locales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:59:05.249Z"
+ },
  "iaIntentos": 0
 }

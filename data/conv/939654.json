@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:40.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcalá de Henares convoca los concursos de disfraces del Carnaval 2027, que incluyen categorías para comparsas, infantil y general. Se otorgan premios económicos y en especie por un importe total de 5.255 euros para fomentar la participación cultural en el municipio.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y entidades interesadas en participar en los concursos del Carnaval 2027.",
+  "cuantia": "Importe total de premios de 5.255 euros distribuidos entre las diferentes categorías de comparsas, infantil y general.",
+  "plazo": "Desde el 5 de noviembre de 2026 hasta el 2 de febrero de 2027 a las 23:59 horas.",
+  "finSolicitud": "2027-02-02",
+  "requisitos": [
+   "Estar inscrito correctamente según las bases y formularios establecidos dentro del plazo.",
+   "No tener pendiente de justificación, fuera de plazo, subvenciones otorgadas por el Ayuntamiento de Alcalá de Henares.",
+   "En el concurso de comparsas, al menos uno de los componentes debe ser mayor de edad y desfilar con un mínimo de 5 personas.",
+   "Presentar la autorización correspondiente en el caso de participantes menores de edad."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura",
+   "premios",
+   "alcalá de henares",
+   "ayuntamiento",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:10:22.752Z"
+ },
  "iaIntentos": 0
 }

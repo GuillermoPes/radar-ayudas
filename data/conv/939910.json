@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:27.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Toén para el II Concurso de dibujo infantil de Navidad dirigida a menores escolarizados en el CEIP Saco y Arce. Financia con un premio único de 100,00 euros el dibujo ganador que servirá como imagen oficial de felicitación navideña de la alcaldía.",
+  "paraQuien": "Niños y niñas matriculados en el CEIP Saco y Arce del Ayuntamiento de Toén durante el curso escolar 2026-2027.",
+  "cuantia": "100,00 euros.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP de Ourense hasta el 11/12/2026 a las 14:30 horas.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Estar matriculado en el CEIP Saco y Arce de Toén en el curso 2026-2027.",
+   "Presentar un único dibujo por participante con temática navideña en formato A4.",
+   "Adjuntar la autorización firmada por el representante legal del menor.",
+   "Presentar la solicitud mediante el Anexo I firmado por el centro escolar en el Registro General del Ayuntamiento."
+  ],
+  "tags": [
+   "concurso",
+   "dibujo",
+   "navidad",
+   "toén",
+   "infantil"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:05:51.859Z"
+ },
  "iaIntentos": 0
 }

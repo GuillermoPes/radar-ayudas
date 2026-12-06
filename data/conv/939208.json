@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:40.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios destinados a comisiones falleras y autores que participan en el concurso literario de obras de teatro, microteatro, apropòsits, sainetes y patrimonio en valenciano. El presupuesto total es de 3.500 euros distribuidos en diferentes categorías.",
+  "paraQuien": "Comisiones falleras y autores que presenten obras literarias inéditas en valenciano.",
+  "cuantia": "3.500,00 euros en total, con premios por categoría que oscilan entre los 105 y los 405 euros además de recordatorios.",
+  "plazo": "20 días naturales a contar desde el día siguiente al de la publicación de la convocatoria en la página web de la Junta Central Fallera.",
+  "finSolicitud": "2027-03-19",
+  "requisitos": [
+   "Estar censadas y registradas en la Junta Central Fallera de Valencia e inscritas en el Registro de entidades municipales del Ayuntamiento.",
+   "No incurrir en las prohibiciones para ser beneficiario establecidas en la Ley General de Subvenciones.",
+   "Estar al corriente en las obligaciones tributarias, con la Seguridad Social y sin deudas en periodo ejecutivo con el Ayuntamiento de Valencia.",
+   "No tener pendiente de justificar subvenciones anteriores concedidas por el Ayuntamiento de Valencia cuyo plazo haya finalizado."
+  ],
+  "tags": [
+   "cultura",
+   "teatro",
+   "valenciano",
+   "fallas",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:14:54.581Z"
+ },
  "iaIntentos": 0
 }

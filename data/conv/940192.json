@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:03.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia una beca Erasmus de movilidad para estudiantes de doctorado de la Universidad de Salamanca en la University of Rwanda. Ofrece ayuda individual de 79 euros por día y 1.188 euros para gastos de viaje.",
+  "paraQuien": "Estudiantes de doctorado de la Universidad de Salamanca matriculados en el curso 2026/2027.",
+  "cuantia": "79 euros al día para ayuda individual, 1.188 euros para ayuda de viaje estándar y un presupuesto global de 2.394 euros.",
+  "plazo": "Del 9 de noviembre de 2026 hasta el 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Estar matriculado en estudios de Doctorado en la Universidad de Salamanca durante el curso 2026/2027.",
+   "Tener un nivel de idioma inglés B2 o equivalente acreditado documentalmente.",
+   "Realizar una estancia de corta duración en la University of Rwanda del 30 de noviembre al 11 de diciembre de 2026."
+  ],
+  "tags": [
+   "erasmus",
+   "doctorado",
+   "beca",
+   "universidad",
+   "ruanda",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:01:16.121Z"
+ },
  "iaIntentos": 0
 }

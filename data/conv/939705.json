@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:28.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa financia gastos corrientes relacionados con la protección, recogida, atención y cuidado de animales domésticos (especies canina y felina) realizados durante el año 2027. Está dirigido a asociaciones privadas sin ánimo de lucro en la provincia de A Coruña y ofrece subvenciones de entre 2.000 y 20.000 euros.",
+  "paraQuien": "Asociaciones privadas sin ánimo de lucro de protección y defensa de animales domésticos en la provincia de A Coruña.",
+  "cuantia": "Entre 2.000,00 € y 20.000,00 € por beneficiario, dentro de un presupuesto total de 100.000,00 €.",
+  "plazo": "Del 20 de noviembre de 2026 al 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el Registro Gallego de Asociaciones para la Protección y Defensa de los Animales de Compañía.",
+   "Tener domicilio social o oficina permanente en la provincia de A Coruña.",
+   "Desarrollar el proyecto subvencionado en el ámbito territorial de la provincia de A Coruña.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "animales",
+   "protectoras",
+   "a coruña",
+   "subvencion",
+   "asociaciones",
+   "mascotas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:09:55.340Z"
+ },
  "iaIntentos": 0
 }

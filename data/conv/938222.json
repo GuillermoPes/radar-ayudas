@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:12.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios para el concurso de karaoke de Navidad organizada por el Ayuntamiento de Xove para incentivar la participación ciudadana en actos navideños. Va dirigida a personas físicas en diferentes categorías de edad y reparte un presupuesto total de 900 euros. Los premios varían según la categoría y la modalidad de mejor voz o caracterización.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "900 euros en total (premios individuales entre 60 y 150 euros según categoría).",
+  "plazo": "Hasta el 18 de diciembre de 2026 a las 14:30 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Presentar la ficha de inscripción en las dependencias del Concello de Xove.",
+   "Aportar copia del NIF del concursante o del tutor legal en caso de menores de edad.",
+   "Facilitar un número de cuenta bancaria.",
+   "Participar en una sola categoría."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "premios",
+   "navidad",
+   "xove",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:22:11.826Z"
+ },
  "iaIntentos": 0
 }

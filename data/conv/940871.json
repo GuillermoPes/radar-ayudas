@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:26.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa de la Diputación Provincial de A Coruña financia actividades de mejora de la calidad, competitividad, organización de eventos e iniciativas turísticas para el año 2027. Está dirigido a entes de gestión, asociaciones, mancomunidades y consorcios turísticos de la provincia. El importe máximo por subvención es de 150.000 euros, cubriendo hasta el 80% del presupuesto subvencionable.",
+  "paraQuien": "Entes de gestión, asociaciones, mancomunidades y consorcios turísticos de la provincia de A Coruña.",
+  "cuantia": "Importe total de la convocatoria de 2.365.000 euros, con un máximo de 150.000 euros por subvención y un porcentaje subvencionable de hasta el 80% del presupuesto.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar domiciliado fiscalmente en la provincia de A Coruña.",
+   "Contar con la debida inscripción registral según la tipología de entidad anterior a la fecha establecida en las bases.",
+   "Desarrollar actividades y proyectos en materia de calidad, competitividad, organización de eventos o iniciativas turísticas.",
+   "Presentar la solicitud de forma telemática a través de la plataforma SUBTEL."
+  ],
+  "tags": [
+   "turismo",
+   "a coruña",
+   "subvención",
+   "asociaciones",
+   "competitividad",
+   "eventos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:56:51.937Z"
+ },
  "iaIntentos": 0
 }

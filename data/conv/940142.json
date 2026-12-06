@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:17.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Rafelbunyol ofrece una subvención de 8.500 euros en total para la obtención de la tarjeta de transporte destinada a personas jubiladas, pensionistas y personas con discapacidad con un grado igual o superior al 65%. Las solicitudes pueden presentarse desde el 23 de noviembre de 2026 hasta el 9 de diciembre de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y colectivos específicos en Rafelbunyol.",
+  "cuantia": "8500 euros de presupuesto total",
+  "plazo": "Del 23 de noviembre de 2026 al 9 de diciembre de 2026",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Pertenecer a los colectivos beneficiarios especificados"
+  ],
+  "tags": [
+   "transporte",
+   "discapacidad",
+   "pensionistas",
+   "jubilados",
+   "ayuntamiento",
+   "valencia"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:02:01.740Z"
+ },
  "iaIntentos": 0
 }

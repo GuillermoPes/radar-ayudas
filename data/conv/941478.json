@@ -96,6 +96,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:59.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de digitalización para pymes y autónomos en Castilla-La Mancha mediante dos líneas: comercio electrónico e industria manufacturera. El presupuesto total es de 3.000.000 euros para fomentar la productividad y competitividad empresarial.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Castilla-La Mancha.",
+  "cuantia": "Hasta 15.000 euros para la Línea 1 (70% de los gastos) y hasta 120.000 euros para la Línea 2 (entre el 40% y 50% según tamaño de empresa).",
+  "plazo": "Del 19 de noviembre de 2026 al 20 de enero de 2027.",
+  "finSolicitud": "2027-01-20",
+  "requisitos": [
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y de reintegro de subvenciones.",
+   "Realizar la actividad económica y las inversiones dentro del territorio de Castilla-La Mancha.",
+   "No tener la consideración de empresa en crisis.",
+   "Presentar la solicitud de ayuda antes de haber iniciado las inversiones o gastos."
+  ],
+  "tags": [
+   "digitalizacion",
+   "pymes",
+   "castilla la mancha",
+   "comercio electronico",
+   "industria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:51:06.164Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:06.884Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de inversión en inmovilizado material para la creación y puesta en marcha de nuevas iniciativas empresariales en la comarca de la Sierra de Segura. Está dirigida a jóvenes autónomos y personas jurídicas de nueva creación en la zona. Ofrece una cuantía de hasta el 50% del coste total del proyecto con un límite máximo de 12.000 euros por empresa.",
+  "paraQuien": "Jóvenes emprendedores y empresas de nueva creación en la comarca de la Sierra de Segura.",
+  "cuantia": "Hasta el 50% del total del proyecto, con un límite máximo de 12.000 euros por empresa.",
+  "plazo": "Hasta el 31/12/2026 a contar desde el día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Haber iniciado la actividad económica a partir del 1 de abril de 2026 y antes de la solicitud, sin haber estado dado de alta como autónomo en los tres meses anteriores.",
+   "Tener menos de 35 años a fecha de la solicitud (para personas físicas).",
+   "Estar empadronado y tener el domicilio de la actividad en un municipio de la comarca de la Sierra de Segura.",
+   "Para personas jurídicas, contar con al menos el 75% del capital a nombre de personas físicas que cumplan los requisitos y haberse inscrito en el registro correspondiente a partir del 1 de abril de 2026."
+  ],
+  "tags": [
+   "emprendimiento juvenil",
+   "sierra de segura",
+   "autónomos",
+   "jaén",
+   "inversión",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:23:10.762Z"
+ },
  "iaIntentos": 0
 }

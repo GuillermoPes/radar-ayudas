@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:20.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Valencia convoca ayudas para apoyar el diseño, construcción e inversión en fallas grandes e infantiles para las Fallas de 2027. La subvención cubre el 30% de la base imponible del importe del monumento, con una cuantía inicial total de 2.694.438,49 euros dirigida a comisiones falleras.",
+  "paraQuien": "Comisiones falleras de la ciudad de Valencia.",
+  "cuantia": "El 30% de la base imponible del importe del monumento (con inversión mínima de 2.500 euros más IVA para infantiles y 3.500 euros más IVA para grandes).",
+  "plazo": "20 días naturales a contar desde el día siguiente a su publicación en el BOP de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser entidad sin ánimo de lucro integrada en la Junta Central Fallera con capacidad jurídica suficiente.",
+   "Estar inscrita en el Registro Municipal de Entidades Ciudadanas del Ayuntamiento de Valencia antes de que finalice el plazo de solicitud.",
+   "Presentar la solicitud por vía telemática utilizando los modelos normalizados de la Sede Electrónica.",
+   "Cumplir con la inversión mínima establecida para los monumentos falleros."
+  ],
+  "tags": [
+   "ayuntamiento de valencia",
+   "fallas 2027",
+   "subvencion",
+   "comisiones falleras",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:58:39.757Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:03.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de actividades en el ámbito de la ayuda al desarrollo durante el año 2027, como cooperación internacional o educación para el desarrollo. Está dirigida a entidades privadas sin ánimo de lucro en la provincia de A Coruña. Las ayudas oscilan entre los 5.000 y los 20.000 euros por proyecto.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro de la provincia de A Coruña.",
+  "cuantia": "Entre 5.000,00 € y 20.000,00 € por subvención, dentro de un presupuesto total de 200.000,00 €.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar válidamente constituida como entidad privada sin ánimo de lucro con una antigüedad mínima de tres años.",
+   "Estar inscrita en el Rexistro Galego de Axentes de Cooperación para o Desenvolvemento.",
+   "Tener sede social en la provincia de A Coruña o disponer de una delegación permanente con infraestructura mínima y realizar actividad en ella.",
+   "Presentar la solicitud por vía telemática a través de la plataforma SUBTeL de la sede electrónica de la Diputación Provincial de A Coruña."
+  ],
+  "tags": [
+   "cooperacion",
+   "desarrollo",
+   "a coruña",
+   "subvencion",
+   "ong",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:53:02.144Z"
+ },
  "iaIntentos": 0
 }

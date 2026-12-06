@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:15.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia a la Fundación Laboral de la Construcción para impartir formación en prevención de riesgos laborales al alumnado de Formación Profesional en La Rioja. Cuenta con un presupuesto de 40.000 euros para el año 2026.",
+  "paraQuien": "Fundación Laboral de la Construcción",
+  "cuantia": "40.000 euros",
+  "plazo": "Desde el 1 de enero de 2026 hasta el 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar inscrito como entidad beneficiaria en los Presupuestos Generales de la Comunidad Autónoma de La Rioja",
+   "Mantener la acreditación e inscripción como Entidad de Formación",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social"
+  ],
+  "tags": [
+   "la rioja",
+   "formación",
+   "prevención",
+   "construcción",
+   "empleo",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:23:47.111Z"
+ },
  "iaIntentos": 0
 }

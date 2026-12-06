@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:47.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar proyectos integrales de empleo, formación e inserción para mejorar la empleabilidad y facilitar la contratación en sectores con necesidades de personal en el País Vasco. La convocatoria cubre actuaciones de prospección, orientación, formación y contratación, incluyendo acciones vinculadas a procesos de regularización administrativa.",
+  "paraQuien": "Entidades y empresas que desarrollan actividad económica, pymes, personas jurídicas y físicas, y entidades colaboradoras en el ámbito del País Vasco.",
+  "cuantia": "7.950.380 euros en total, con importes variables según el tipo de proyecto, módulos de formación e incentivos a la contratación por perfil profesional.",
+  "plazo": "Desde el 29 de octubre de 2026 hasta el 15 de octubre de 2026 para proyectos integrales; plazos específicos de dos meses tras la contratación para contratos.",
+  "finSolicitud": "2027-10-30",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de capacidad técnica, de gestión y organizativa adecuada para desarrollar el proyecto.",
+   "No hallarse incurso en ninguna de las prohibiciones para obtener la condición de beneficiario según la normativa aplicable.",
+   "Garantizar la coherencia entre el perfil de los participantes, las necesidades del mercado de trabajo y los objetivos de inserción."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "inserción",
+   "subvención",
+   "lanbide",
+   "país vasco"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:15:43.328Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:52.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Beasain convoca un concurso de carteles de Navidad dirigido a fomentar la creación artística de los menores escolarizados en los centros del municipio. Se premiará un máximo de 30 trabajos con un importe total de 900 euros, otorgando un bono de 30 euros por cada obra seleccionada.",
+  "paraQuien": "Centros educativos de Beasain con alumnado de entre 6 y 11 años.",
+  "cuantia": "30 euros por cada cartel premiado, hasta un máximo de 30 trabajos (900 euros en total).",
+  "plazo": "Hasta el 9 de diciembre de 2026 a las 13:00.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Dirigido a centros educativos de Beasain con alumnado de 6 a 11 años.",
+   "Presentar un único trabajo por persona en formato horizontal y tamaño máximo A3.",
+   "La técnica es libre pero la composición debe ser en color.",
+   "Cada centro escolar participante debe aportar una copia de su Identificación Fiscal."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "beasain",
+   "arte",
+   "infantil",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:00:41.139Z"
+ },
  "iaIntentos": 0
 }

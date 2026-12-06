@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:30.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Valtierra fomenta el consumo local mediante bonos de 40 euros (20 aportados por el ciudadano y 20 por el ayuntamiento) para negocios locales. Está dirigida a autónomos y pequeñas empresas con menos de 50 trabajadores y local abierto al público en el municipio. El presupuesto total de la campaña asciende a 50.000 euros.",
+  "paraQuien": "Autónomos y PYMEs con menos de 50 trabajadores y local comercial abierto al público en Valtierra.",
+  "cuantia": "Bonos de 40 euros por valor unitario (subvención municipal de 20 euros por bono), dentro de un presupuesto total de 50.000 euros.",
+  "plazo": "Del 16 de noviembre de 2026 al 7 de diciembre de 2026.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Ser profesional autónomo o empresa con menos de 50 personas en plantilla y volumen de negocio o balance no superior a 3 millones de euros.",
+   "Tener el domicilio fiscal y el local comercial en el municipio de Valtierra, abierto al público.",
+   "Estar dado de alta en el Impuesto de Actividades Económicas (IAE) en el ámbito comercial.",
+   "Estar al corriente en el pago de obligaciones fiscales con el Ayuntamiento, Hacienda Foral y Seguridad Social."
+  ],
+  "tags": [
+   "comercio local",
+   "bonos consumo",
+   "valtierra",
+   "navarra",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:11:42.154Z"
+ },
  "iaIntentos": 0
 }

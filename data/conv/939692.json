@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:33.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación de A Coruña dirigido a asociaciones vecinales de municipios de menos de 50.000 habitantes y asociaciones de mujeres para financiar actividades en 2027. La cuantía total de la convocatoria es de 225.000 euros, otorgando ayudas de entre 1.200 y 10.000 euros por proyecto.",
+  "paraQuien": "Asociaciones vecinales de ayuntamientos de menos de 50.000 habitantes y asociaciones de mujeres de la provincia de A Coruña sin ánimo de lucro.",
+  "cuantia": "Mínimo 1.200 euros y máximo 10.000 euros por subvención, con un presupuesto total de 225.000 euros.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida antes de la presentación de la solicitud con domicilio fiscal en la provincia de A Coruña.",
+   "Presentar la solicitud de forma telemática a través de la plataforma SUBTEL.",
+   "Realizar actividades encuadradas en los ejes de participación ciudadana, cohesión social o lucha contra el despoblamiento rural durante el año 2027.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "a coruña",
+   "asociaciones",
+   "vecinos",
+   "mujeres",
+   "subvencion",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:10:10.565Z"
+ },
  "iaIntentos": 0
 }

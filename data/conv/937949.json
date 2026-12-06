@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:16.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de tres premios para Trabajos Fin de Máster (TFM) de la Universidad de Castilla-La Mancha relacionados con la seguridad y salud laboral. Va dirigida a personas físicas que hayan defendido su TFM en el curso académico 2026/2027 con una nota mínima de 7. Cada uno de los tres premios cuenta con una cuantía de 500 euros brutos.",
+  "paraQuien": "Personas físicas que hayan defendido un TFM en la Universidad de Castilla-La Mancha en el curso 2026/2027.",
+  "cuantia": "500,00 € brutos por premio (tres premios en total).",
+  "plazo": "Desde el 3 de noviembre de 2026 hasta el 30 de octubre de 2027.",
+  "finSolicitud": "2027-10-30",
+  "requisitos": [
+   "Haber defendido un TFM en un máster oficial de la UCLM durante el curso 2026/2027.",
+   "Tratar una temática relacionada con las líneas de actuación de seguridad y salud laboral establecidas.",
+   "Haber obtenido una puntuación igual o superior a 7 sobre 10 en el TFM.",
+   "Presentar un trabajo original e inédito."
+  ],
+  "tags": [
+   "uclm",
+   "premios",
+   "tfm",
+   "seguridad y salud",
+   "universidad",
+   "castilla-la mancha"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:23:51.315Z"
+ },
  "iaIntentos": 0
 }

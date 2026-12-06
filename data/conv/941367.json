@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:11.524Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia el esfuerzo de comercios y hostelería en Durango por adornar sus escaparates navideños. Financia premios económicos de hasta 1.500 euros para los establecimientos mejor valorados por el jurado o por votación popular.",
+  "paraQuien": "Titulares de establecimientos comerciales o de hostelería ubicados a pie de calle en Durango.",
+  "cuantia": "Primer premio: 1.500 € + Diploma. Segundo premio: 1.000 € + Diploma. Tercer premio: 500 € + Diploma. Votación popular: 300 € + Diploma.",
+  "plazo": "Desde el día siguiente a la publicación en el BOB hasta el 3 de diciembre de 2026.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Disponer de licencia de apertura, escaparate y estar situado a pie de calle en Durango.",
+   "Estar al corriente en obligaciones tributarias y con la Seguridad Social, sin deudas municipales.",
+   "Mantener el escaparate decorado y expuesto al público del 9 de diciembre de 2026 al 6 de enero de 2027.",
+   "Colocar en lugar visible el distintivo de participación facilitado por la organización."
+  ],
+  "tags": [
+   "comercio",
+   "hosteleria",
+   "navidad",
+   "premios",
+   "durango",
+   "escaparates"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:51:33.236Z"
+ },
  "iaIntentos": 0
 }

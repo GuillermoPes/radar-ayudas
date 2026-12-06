@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:05.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Castellbisbal dirigidas a jóvenes de hasta 29 años para financiar parcialmente el coste del transporte público en T-Mobilitat para estudios postobligatorios. El presupuesto total de la convocatoria es de 550 euros, cubriendo hasta el 50% del coste de los títulos de transporte oficiales.",
+  "paraQuien": "Personas físicas jóvenes de hasta 29 años residentes en Castellbisbal que cursan estudios postobligatorios.",
+  "cuantia": "El 50% del coste total de los títulos de transporte oficiales ATM en soporte T-Mobilitat, con un presupuesto total de 550 euros.",
+  "plazo": "Del 2 de noviembre de 2026 al 19 de marzo de 2027, dividido en plazos trimestrales.",
+  "finSolicitud": "2027-03-19",
+  "requisitos": [
+   "Estar empadronado/a en Castellbisbal.",
+   "Tener una edad comprendida entre los 16 y los 29 años.",
+   "Estar matriculado/a en un centro de formación postobligatoria presencial.",
+   "No superar los ingresos máximos anuales establecidos según la unidad de convivencia."
+  ],
+  "tags": [
+   "transporte",
+   "jvenes",
+   "educacin",
+   "castellbisbal",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:02:54.022Z"
+ },
  "iaIntentos": 0
 }

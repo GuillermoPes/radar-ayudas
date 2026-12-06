@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:06.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia estancias y tratamientos de termalismo social en instalaciones balnearias de la provincia de Ourense a través de varios programas específicos. Está dirigida a personas físicas que cumplan los requisitos de edad y situación social de cada modalidad. Cuenta con un presupuesto total de 38.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica que cumplan los requisitos de los programas de termalismo.",
+  "cuantia": "38.000 euros de presupuesto total para la convocatoria, aplicándose descuentos y subvenciones directas sobre los precios de los servicios balnearios.",
+  "plazo": "Desde el 6 de noviembre de 2026 hasta el 30 de diciembre de 2026, de forma continua hasta agotar el crédito presupuestario.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Cumplir la edad mínima requerida según el programa (por ejemplo, 45 o 50 años en determinados programas, o ser mayor de edad).",
+   "No padecer enfermedad o contraindicación médica que dificulte la convivencia en los balnearios.",
+   "Ser una persona válida para las actividades de la vida diaria.",
+   "Presentar la solicitud obligatoriamente por vía telemática o a través de los medios habilitados."
+  ],
+  "tags": [
+   "termalismo",
+   "ourense",
+   "balnearios",
+   "subvencion",
+   "social",
+   "salud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:11:06.339Z"
+ },
  "iaIntentos": 0
 }

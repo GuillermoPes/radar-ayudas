@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:01.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Irun convoca dos becas de investigación en tándem para desarrollar proyectos en el ámbito de las Ciencias Sociales y el Arte relacionados con el río Bidasoa, la memoria histórica y la frontera. Cada beca cuenta con una dotación de 11.250 euros e incluye la obligación de presentar resultados divulgativos y una memoria digital.",
+  "paraQuien": "Equipos de al menos dos personas en formato tándem que incluyan al menos un perfil artístico y un perfil investigador.",
+  "cuantia": "11.250 euros por cada una de las dos becas (presupuesto total de 22.500 euros).",
+  "plazo": "Hasta el 1 de febrero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Formar un equipo de trabajo en tándem que incluya obligatoriamente un perfil artístico y un perfil investigador.",
+   "Presentar una memoria breve o anteproyecto de investigación de un máximo de 20 folios sin los nombres de los solicitantes.",
+   "Aportar material visual anexo en soporte digital o accesible a través de la nube.",
+   "No haber formado parte de un tándem beneficiario de las becas Ribera en las dos últimas ediciones."
+  ],
+  "tags": [
+   "beca",
+   "investigacion",
+   "arte",
+   "irun",
+   "cultura",
+   "bidasoa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:00:59.423Z"
+ },
  "iaIntentos": 0
 }

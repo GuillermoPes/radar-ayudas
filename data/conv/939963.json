@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:15.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de A Coruña financia inversiones deportivas en infraestructuras y equipamiento para entidades sin ánimo de lucro. Está dirigida a clubes y asociaciones deportivas de la provincia inscritas en el registro autonómico. Las ayudas oscilan entre 1.000 € y 40.000 € por proyecto.",
+  "paraQuien": "Entidades deportivas sin ánimo de lucro con domicilio fiscal en la provincia de A Coruña.",
+  "cuantia": "De 1.000 € a 40.000 € por ayuda, dentro de un presupuesto total de 550.000 €.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar inscrito en el Registro de Entidades Deportivas de la Xunta de Galicia y tener domicilio fiscal en A Coruña.",
+   "Contar con un mínimo de 25 socios de pleno derecho, salvo fundaciones.",
+   "Presentar un presupuesto de gastos subvencionables de al menos 5.000 €.",
+   "Disponer de instalaciones propias en caso de solicitar ayudas para obras o reformas."
+  ],
+  "tags": [
+   "deportes",
+   "infraestructuras",
+   "a coruña",
+   "subvencion",
+   "equipamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:03:42.875Z"
+ },
  "iaIntentos": 0
 }

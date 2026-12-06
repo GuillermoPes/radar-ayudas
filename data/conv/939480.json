@@ -55,6 +55,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:22.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación de Girona financia la programación estable profesional de equipamientos escénicos y musicales multifuncionales. Va dirigida a entidades y profesionales del sector cultural con ayudas que van desde los 1.000 hasta los 30.000 euros.",
+  "paraQuien": "Titulares de equipamientos escénicos y musicales multifuncionales en las comarcas de Girona.",
+  "cuantia": "Entre 1.000 y 30.000 euros por solicitud, con un presupuesto total de 57.000 euros.",
+  "plazo": "Hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Presentar la solicitud mediante el modelo normalizado en la web de la Diputació de Girona.",
+   "Firmar electrónicamente la solicitud.",
+   "Incluir la documentación prevista en las bases reguladoras."
+  ],
+  "tags": [
+   "cultura",
+   "girona",
+   "artes escénicas",
+   "música",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:11:28.607Z"
+ },
  "iaIntentos": 0
 }

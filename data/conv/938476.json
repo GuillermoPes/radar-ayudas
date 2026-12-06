@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:55.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el coste de las pruebas de acreditación de nivel B1 o B2 en lenguas extranjeras en el Centro de Lenguas Modernas de la Universidad de Granada. Está dirigida a estudiantes de grado de dicha universidad para fomentar el plurilingüismo y la movilidad internacional. El presupuesto total máximo es de 80.000 euros.",
+  "paraQuien": "Estudiantes de la Universidad de Granada con matrícula vigente en una titulación oficial de grado.",
+  "cuantia": "Financiación del coste de la prueba de acreditación lingüística dentro del presupuesto total de 80.000 euros.",
+  "plazo": "Desde el 05 de noviembre de 2026 hasta el 15 de julio de 2027.",
+  "finSolicitud": "2027-07-15",
+  "requisitos": [
+   "Tener matrícula a tiempo completo en una titulación oficial de grado de la Universidad de Granada.",
+   "No haberse beneficiado anteriormente de una ayuda destinada a la acreditación del mismo idioma y mismo nivel.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "No hallarse incurso en ninguna de las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "universidad",
+   "idiomas",
+   "becas",
+   "granada",
+   "estudiantes",
+   "erasmus"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:21:15.207Z"
+ },
  "iaIntentos": 0
 }

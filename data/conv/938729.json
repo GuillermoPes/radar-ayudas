@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:43.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas para entidades sin ánimo de lucro destinadas a financiar parte de los costes de la Seguridad Social derivados de la contratación de personas desempleadas y en situación de exclusión social en la provincia de Ciudad Real. El presupuesto global asciende a 335.104,00 €.",
+  "paraQuien": "Entidades sin ánimo de lucro de la provincia de Ciudad Real.",
+  "cuantia": "Máximo de 1.852,00 euros por trabajador contratado por un periodo de 180 días naturales para la financiación de seguros sociales.",
+  "plazo": "Hasta el 20 de noviembre de 2026",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Acreditar la obtención de ayudas de la convocatoria de la Junta de Comunidades de Castilla-La Mancha de 30 de junio de 2026.",
+   "Plantear y ejecutar los proyectos exclusivamente en el ámbito territorial de la provincia de Ciudad Real.",
+   "No hallarse incurso en ninguna de las causas de prohibición del artículo 13 de la Ley General de Subvenciones.",
+   "Presentar la solicitud exclusivamente por medios electrónicos."
+  ],
+  "tags": [
+   "empleo",
+   "ciudad real",
+   "subvención",
+   "tercer sector",
+   "exclusión social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:19:49.282Z"
+ },
  "iaIntentos": 0
 }

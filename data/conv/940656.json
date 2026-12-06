@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:53.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia gastos imprevistos y de inversión urgente necesarios para reparar los daños y recuperar la actividad económica en establecimientos afectados por el episodio meteorológico de octubre de 2026. Está dirigida a autónomos y pymes de determinadas comarcas de Cataluña con una cuantía variable según el importe justificado.",
+  "paraQuien": "Autónomos dados de alta en el RETA y pequeñas y medianas empresas (PYME) con actividad en comarcas de Cataluña afectadas.",
+  "cuantia": "Desde hasta 5.000 euros para gastos de 2.001 a 10.000 euros, hasta 20.000 euros para gastos superiores a 50.000 euros.",
+  "plazo": "Del 16 de noviembre de 2026 al 16 de diciembre de 2026",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Estar dado de alta en el RETA o ser pyme.",
+   "Tener el establecimiento en alguna de las comarcas afectadas de Cataluña.",
+   "Incurrir en un importe mínimo de despeses subvencionables de 2.000 euros (IVA exclòs).",
+   "Disponer de facturas con fecha posterior al 2 de octubre de 2026."
+  ],
+  "tags": [
+   "autónomos",
+   "pymes",
+   "cataluña",
+   "ayudas",
+   "subvenciones",
+   "meteorología"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:58:03.361Z"
+ },
  "iaIntentos": 0
 }

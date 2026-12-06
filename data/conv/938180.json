@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:27.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia subvenciones para los establecimientos de Calafell derivadas de la utilización de los vales de descuento de la campaña \"Bons Calafell\". Está dirigida a pymes y personas físicas que desarrollan actividad económica en el sector del comercio, con un presupuesto total de 100.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en establecimientos de Calafell.",
+  "cuantia": "100000 euros de presupuesto total para la convocatoria.",
+  "plazo": "Del 2026-10-30 al 2026-12-15.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Desarrollar actividad económica en un establecimiento de Calafell.",
+   "Participar en la campaña \"Bons Calafell\" aceptando los vales de descuento.",
+   "Cumplir con los requisitos establecidos en las bases de la convocatoria."
+  ],
+  "tags": [
+   "comercio",
+   "subvencion",
+   "calafell",
+   "bonos",
+   "pymes",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:22:33.844Z"
+ },
  "iaIntentos": 0
 }

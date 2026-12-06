@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:18.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del Concurso de Artes Plásticas de la Universidad Rey Juan Carlos para fomentar la creación artística basada en relatos breves. Está dirigida a los miembros de la comunidad universitaria que presenten una obra original e inédita. El presupuesto total es de 1.000 euros repartidos en tres premios.",
+  "paraQuien": "Miembros de la comunidad universitaria de la URJC.",
+  "cuantia": "1.000,00 euros en total (primer premio de 500 €, segundo de 300 € y tercer premio de 200 €).",
+  "plazo": "20 días hábiles desde el día siguiente al de la publicación de la convocatoria en el BOCM.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Ser miembro de la comunidad universitaria de la URJC en el momento de la publicación.",
+   "Presentar una sola obra original e inédita que se ceña a la temática propuesta y no supere el formato DIN A3.",
+   "No haber utilizado inteligencia artificial, ni total ni parcialmente, en la creación de la obra.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y de pago por reintegro de subvenciones."
+  ],
+  "tags": [
+   "artes plásticas",
+   "universidad",
+   "cultura",
+   "concurso",
+   "madrid",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:58:30.981Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:35.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Rivas-Vaciamadrid convoca el 18º Concurso Local de Cortometrajes Creatrivas.net para financiar y premiar obras audiovisuales originales. Está dirigido a personas físicas y jurídicas, con premios que alcanzan una dotación de 1.500 euros y bonos culturales.",
+  "paraQuien": "Personas físicas o jurídicas que participen con cortometrajes en formato horizontal o vertical cumpliendo los requisitos locales.",
+  "cuantia": "1.500 euros (Premio al Mejor Cortometraje) y diversos premios en especie como bonos de cine, asesorías y sesiones fotográficas.",
+  "plazo": "Hasta el 15 de febrero de 2027.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "El director o directora del trabajo debe estar empadronado en Rivas-Vaciamadrid, o alternativamente realizar dos apartados técnicos y artísticos mediante personas empadronadas.",
+   "Los trabajos deben tener una antigüedad máxima de producción de 3 años (posteriores a enero de 2024).",
+   "Duración máxima de 5 minutos para la categoría horizontal y de 1 minuto para la categoría vertical.",
+   "Presentar la inscripción telemática junto con la ficha firmada, enlace de descarga del cortometraje y dos fotografías en formato panorámico."
+  ],
+  "tags": [
+   "cortometrajes",
+   "cultura",
+   "cine",
+   "concurso",
+   "rivas-vaciamadrid",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:58:47.474Z"
+ },
  "iaIntentos": 0
 }

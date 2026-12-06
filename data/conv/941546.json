@@ -84,6 +84,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:42.557Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de León financia proyectos de emprendedores y pymes en el sector de actividades artísticas, deportivas y de entretenimiento. Cuenta con un presupuesto total de 600.000 euros para apoyar la actividad económica en la región de León.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector de actividades artísticas, deportivas y de entretenimiento en León.",
+  "cuantia": "Presupuesto total de la convocatoria de 600.000 euros.",
+  "plazo": "Del 1 de enero de 2027 al 31 de marzo de 2027.",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Desarrollar actividad económica en el sector de actividades artísticas, deportivas y de entretenimiento",
+   "Estar ubicado en la región de León",
+   "Presentar la memoria de la actividad correspondiente",
+   "Cumplir con los plazos de solicitud establecidos"
+  ],
+  "tags": [
+   "emprendedores",
+   "leon",
+   "cultura",
+   "deporte",
+   "subvencion",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:50:37.089Z"
+ },
  "iaIntentos": 0
 }

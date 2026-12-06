@@ -47,6 +47,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:29.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención nominativa del Ayuntamiento de Puente Genil financia el programa de actuación asistencial del Club Baloncesto Puente Genil durante el año 2026. Está destinada específicamente a este club deportivo para cubrir gastos federativos, de desplazamiento, material y actividades formativas. La cuantía total asciende a 38.000 euros.",
+  "paraQuien": "Club Baloncesto Puente Genil",
+  "cuantia": "38.000,00 euros",
+  "plazo": "Del 2 de enero de 2026 al 30 de diciembre de 2026",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Realizar la actividad sujeta a convenio durante el ejercicio 2026.",
+   "Presentar la cuenta justificativa en el plazo máximo de tres meses tras finalizar las actividades o a más tardar el 31-03-2027.",
+   "Cumplir con las obligaciones establecidas en el artículo 14 de la Ley 38/2003 General de Subvenciones."
+  ],
+  "tags": [
+   "deporte",
+   "baloncesto",
+   "puente genil",
+   "subvención",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:02:19.648Z"
+ },
  "iaIntentos": 0
 }

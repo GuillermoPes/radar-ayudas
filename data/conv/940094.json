@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:37.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Benissa convoca ayudas mediante bonos de consumo para dinamizar el comercio local y estimular las compras en establecimientos del municipio. La subvención financia de forma indirecta a los negocios a través de bonos canjeables por los ciudadanos, contando con un presupuesto total de 214.416 euros.",
+  "paraQuien": "Pequeños negocios, microempresas y autónomos del sector comercio y servicios en Benissa.",
+  "cuantia": "214.416,00 euros (con bonos unitarios de 25 euros y un máximo de 150 euros por beneficiario consumidor).",
+  "plazo": "Del 5 al 10 de noviembre de 2026 para la inscripción de establecimientos colaboradores.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar dado de alta en los epígrafes del IAE subvencionables y ejercer en establecimiento permanente en Benissa.",
+   "Tener la consideración de microempresa o pequeña empresa con un máximo de 10 trabajadores equivalentes a jornada completa si el domicilio fiscal es externo.",
+   "Estar al corriente de las obligaciones tributarias con la Hacienda estatal, local y con la Seguridad Social.",
+   "Disponer de teléfono móvil u ordenador con webcam para la validación de los bonos a través de la aplicación web."
+  ],
+  "tags": [
+   "bono consumo",
+   "benissa",
+   "comercio local",
+   "autónomos",
+   "subvención",
+   "navidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:02:25.518Z"
+ },
  "iaIntentos": 0
 }

@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:00.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia los importes dejados de ingresar por los comercios locales de Cunit al aceptar cheques-descuento de la campaña COMPREM A CUNIT. Está dirigida a autónomos y microempresas del sector comercio y servicios con un máximo de 5 trabajadores. El presupuesto total de la convocatoria es de 55.000 euros.",
+  "paraQuien": "Pequeños establecimientos comerciales y de servicios en Cunit con un máximo de 5 trabajadores.",
+  "cuantia": "55.000 euros en total para la campaña, financiando el importe de los cheques-descuento aplicados.",
+  "plazo": "Del 23 de noviembre al 20 de diciembre de 2026.",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "Estar al corriente de pago de tasas e impuestos municipales, así como de obligaciones con la Seguridad Social y Hacienda.",
+   "Disponer de un máximo de 5 trabajadores en el establecimiento.",
+   "Pertenecer a los epígrafes del IAE especificados en las bases de la convocatoria.",
+   "Presentar la declaración responsable firmada junto con los certificados de estar al corriente de la Seguridad Social y Hacienda."
+  ],
+  "tags": [
+   "comercio",
+   "cunit",
+   "subvencion",
+   "autonomos",
+   "cheques",
+   "consumo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:21:40.296Z"
+ },
  "iaIntentos": 0
 }

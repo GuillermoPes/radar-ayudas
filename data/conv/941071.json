@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:09.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de El Bonillo convoca un concurso de dinamización del consumo local mediante un sorteo de 10 televisores SMART TV de 40 pulgadas. Está dirigido a personas físicas que realicen compras superiores a 20 euros en comercios y hostelería local adheridos. El presupuesto total estimado es de 3.000 euros.",
+  "paraQuien": "Personas físicas mayores de edad que realicen compras en establecimientos locales de El Bonillo.",
+  "cuantia": "10 televisores SMART TV de 40 pulgadas con un valor máximo de 300 euros cada uno.",
+  "plazo": "Del 18 de diciembre de 2026 al 4 de enero de 2027 hasta las 12:00 horas.",
+  "finSolicitud": "2027-01-04",
+  "requisitos": [
+   "Ser persona física mayor de edad.",
+   "Realizar una compra de importe igual o superior a 20 euros en establecimientos de hostelería o comercio al por menor en El Bonillo con licencia de actividad.",
+   "Presentar los tickets introduciéndolos en la urna habilitada en el Ayuntamiento con los datos del establecimiento y el nombre, DNI y teléfono en el reverso.",
+   "Realizar la compra y presentar el ticket dentro del plazo establecido entre el 18 de diciembre de 2026 y el 4 de enero de 2027."
+  ],
+  "tags": [
+   "comercio",
+   "hosteleria",
+   "sorteo",
+   "navidad",
+   "el bonillo",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:53:16.778Z"
+ },
  "iaIntentos": 0
 }

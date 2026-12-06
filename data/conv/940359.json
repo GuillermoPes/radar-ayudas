@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:18.719Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian la promoción de actividades feriales en Castilla-La Mancha durante el ejercicio 2026. Van dirigidas a entidades locales, instituciones feriales, asociaciones y fundaciones sin ánimo de lucro. La cuantía máxima puede alcanzar hasta 30.000 euros según la línea y la puntuación obtenida.",
+  "paraQuien": "Entidades locales, instituciones feriales, asociaciones y fundaciones sin ánimo de lucro en Castilla-La Mancha.",
+  "cuantia": "Hasta 15.000 euros para la Línea 1 y hasta 30.000 euros para la Línea 2, sin superar el 50% del gasto subvencionable.",
+  "plazo": "1 mes desde el día siguiente al de la publicación de la Resolución en el DOCM.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y de reintegro de subvenciones.",
+   "Realizar las actuaciones e inversiones dentro del territorio de Castilla-La Mancha.",
+   "Disponer de un plan de prevención de riesgos laborales cuando proceda legalmente.",
+   "Estar formalmente constituida e inscrita en el registro correspondiente antes de la solicitud."
+  ],
+  "tags": [
+   "ferias",
+   "comercio",
+   "castilla-la mancha",
+   "subvencion",
+   "empresas",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:59:39.034Z"
+ },
  "iaIntentos": 0
 }

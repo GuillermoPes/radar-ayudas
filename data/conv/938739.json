@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:38.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el sostenimiento agrupado del puesto de trabajo de Secretaría-Intervención en municipios y EATIM de la provincia de Ciudad Real. Está dirigida a entidades locales agrupadas con población limitada y cuenta con un presupuesto total de 60.000 euros.",
+  "paraQuien": "Ayuntamientos y EATIM de la provincia de Ciudad Real agrupados.",
+  "cuantia": "El 75% del sueldo base (12 meses) del puesto de trabajo, con límites según el subgrupo A1 o A2 y un presupuesto total de la convocatoria de 60.000 euros.",
+  "plazo": "A partir del día siguiente al de la publicación de la convocatoria en el BOP hasta el 11 de noviembre de 2026.",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "Estar agrupados en el momento de la convocatoria con un máximo de dos entidades.",
+   "Ningún municipio o EATIM agrupado puede superar los 1.500 habitantes ni la población conjunta los 2.000.",
+   "El puesto debe estar desempeñado por un funcionario con habilitación nacional o en régimen de interinidad.",
+   "Presentar la solicitud y la documentación preceptiva por vía telemática en la sede electrónica."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "secretaria",
+   "intervencion",
+   "ciudad real",
+   "empleo publico",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:19:44.040Z"
+ },
  "iaIntentos": 0
 }

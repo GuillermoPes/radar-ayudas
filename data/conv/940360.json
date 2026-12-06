@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:16.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Beasain convoca subvenciones destinadas a centros escolares, AMPAs y cooperativas de enseñanza para financiar actividades complementarias de educación y ocio organizadas entre septiembre de 2026 y julio de 2027. El presupuesto total asciende a 60.000 euros y la ayuda cubre hasta el 70 por ciento del coste del proyecto.",
+  "paraQuien": "Centros escolares, AMPAs y cooperativas de enseñanza de Beasain.",
+  "cuantia": "Hasta el 70% del coste del proyecto, con un presupuesto total de 60.000 euros.",
+  "plazo": "Del 18 de noviembre de 2026 al 1 de julio de 2027.",
+  "finSolicitud": "2027-07-01",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias con la Hacienda Foral y con la Seguridad Social.",
+   "Presentar un proyecto detallado por cada línea de ayuda solicitada.",
+   "Garantizar el uso del euskera en todas las actividades y comunicaciones.",
+   "Obtener una puntuación mínima de 50 puntos en los criterios de selección."
+  ],
+  "tags": [
+   "educación",
+   "beasain",
+   "ampas",
+   "ayudas",
+   "infantil",
+   "ocio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:59:33.580Z"
+ },
  "iaIntentos": 0
 }

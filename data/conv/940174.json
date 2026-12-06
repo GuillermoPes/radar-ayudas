@@ -60,6 +60,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:11.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "La campaña de Bono-Consumo 2026 del Ayuntamiento de Villajoyosa busca dinamizar el comercio local y la hostelería mediante la emisión de bonos descuento para residentes mayores de 18 años. Cuenta con un presupuesto total de 475.253 euros financiado por la Diputación Provincial de Alicante.",
+  "paraQuien": "Personas físicas mayores de 18 años empadronadas en Villajoyosa y establecimientos comerciales, de hostelería y servicios adheridos.",
+  "cuantia": "Hasta 50 euros subvencionados por persona en bonos con un valor nominal de 100 euros.",
+  "plazo": "Del 23 de noviembre al 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar empadronado en el municipio de Villajoyosa y ser mayor de 18 años.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de un DNI o NIE válido para el registro en la plataforma.",
+   "Ejercer la actividad comercial en un establecimiento con licencia en los epígrafes IAE autorizados."
+  ],
+  "tags": [
+   "bono consumo",
+   "villajoyosa",
+   "comercio local",
+   "ayudas",
+   "hostelería",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:01:50.089Z"
+ },
  "iaIntentos": 0
 }

@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:11.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica destinada a financiar la participación agrupada en la Feria ISM, organizada por el Instituto de Promoción Exterior de Castilla-La Mancha (IPEX). Está dirigida a autónomos, pymes y grandes empresas que desarrollan su actividad económica en Castilla-La Mancha. El presupuesto total de la convocatoria es de 11.250 euros.",
+  "paraQuien": "Autónomos, pymes y grandes empresas con actividad económica en Castilla-La Mancha.",
+  "cuantia": "11.250 euros de presupuesto total",
+  "plazo": "Del 11 de noviembre de 2026 al 11 de diciembre de 2026",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones tributarias con la Agencia Estatal y la Junta de Comunidades de Castilla-La Mancha, así como con la Seguridad Social.",
+   "Cumplir la normativa de prevención de riesgos laborales y disponer de un plan de prevención si procede.",
+   "No tener la consideración de empresa en crisis y cumplir los límites de ayudas de minimis."
+  ],
+  "tags": [
+   "feria ism",
+   "internacionalizacion",
+   "castilla-la mancha",
+   "ipex",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:03:16.043Z"
+ },
  "iaIntentos": 0
 }

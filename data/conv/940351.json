@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:21.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar la organización de competiciones deportivas federadas en el Territorio Histórico de Bizkaia durante el año 2027. Destinadas a clubes y entidades deportivas para apoyar iniciativas de ámbito internacional y estatal. El presupuesto total asciende a 450.000 euros.",
+  "paraQuien": "Clubes y entidades deportivas con domicilio social en Bizkaia.",
+  "cuantia": "Hasta el 40% del presupuesto depurado para competiciones internacionales (máximo 30.000 euros) y hasta el 30% para competiciones estatales (máximo 15.000 euros).",
+  "plazo": "Del 1 al 26 de febrero de 2027, ambos incluidos.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Tener fijado el domicilio social en Bizkaia.",
+   "Estar inscritas en el Registro de Entidades Deportivas del Gobierno Vasco.",
+   "Estar adscritas a una federación deportiva territorial vizcaína o vasca.",
+   "No encontrarse incursas en las prohibiciones de la normativa de subvenciones."
+  ],
+  "tags": [
+   "bizkaia",
+   "deportes",
+   "subvencion",
+   "federaciones",
+   "competiciones",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:59:52.616Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:13.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de concesión directa financia gastos de funcionamiento y gestión de la Comunidad de Regantes de Vallehermoso, como combustible, mantenimiento y administración. Está dirigida exclusivamente a la entidad beneficiaria para paliar dificultades económicas derivadas del envejecimiento de la población. La cuantía total asciende a 15.000 euros.",
+  "paraQuien": "Comunidad de Regantes de Vallehermoso",
+  "cuantia": "15.000,00 euros",
+  "plazo": "Del 1 de enero de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser la Comunidad de Regantes de Vallehermoso",
+   "Aceptar la subvención en el plazo de cinco días tras su notificación",
+   "Justificar la totalidad de los gastos realizados antes del 31 de diciembre de 2026",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social"
+  ],
+  "tags": [
+   "agricultura",
+   "riego",
+   "vallehermoso",
+   "ayuntamiento",
+   "subvencion",
+   "la gomera"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:51:37.246Z"
+ },
  "iaIntentos": 0
 }

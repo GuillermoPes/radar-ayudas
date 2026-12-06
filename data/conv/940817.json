@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:50.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Granada convoca ayudas de movilidad internacional para estudiantes de grado durante el curso académico 2027/2028 en el marco del programa Erasmus+ y su Plan Propio de Internacionalización. Financian estancias de estudios en universidades extranjeras asociadas y de intercambio. El presupuesto total máximo estimado es de 17.660.000 euros.",
+  "paraQuien": "Estudiantes de la Universidad de Granada con matrícula vigente en enseñanzas de grado.",
+  "cuantia": "Variable según el país de destino (entre 280 y 700 euros mensuales) y ayudas adicionales para viaje y menos oportunidades.",
+  "plazo": "Desde el 13 de noviembre hasta el 10 de diciembre de 2026.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Tener matrícula vigente en la Universidad de Granada en un título oficial de grado durante el curso 2026/2027.",
+   "Cumplir con los requisitos específicos de cada plaza solicitada establecidos por las universidades de destino.",
+   "Para la modalidad de intercambio, tener superados al menos 45 créditos ECTS en el momento de la solicitud.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "movilidad",
+   "erasmus",
+   "granada",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:08.114Z"
+ },
  "iaIntentos": 0
 }

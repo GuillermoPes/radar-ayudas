@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:37.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del IPEX financia la participación agrupada de empresas del sector dulce de Castilla-La Mancha como expositores en la feria ISM 2027 en Colonia. La ayuda cubre el 30% del coste de alquiler y acondicionamiento del espacio expositivo, con un importe máximo de 2.250 euros por beneficiario.",
+  "paraQuien": "Empresas y autónomos del sector dulce que desarrollen su actividad económica en Castilla-La Mancha.",
+  "cuantia": "Hasta el 30% del coste subvencionable, con un máximo de 2.250 euros por beneficiario.",
+  "plazo": "Desde el día siguiente de su publicación en el DOCM hasta el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y de pago de obligaciones por reintegro de subvenciones.",
+   "Disponer de un plan de prevención de riesgos laborales si estuviera obligado a ello.",
+   "Cumplir con las condiciones específicas de participación en la feria ISM 2027."
+  ],
+  "tags": [
+   "internacionalizacion",
+   "feria",
+   "castilla la mancha",
+   "autonomos",
+   "pymes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:06:01.563Z"
+ },
  "iaIntentos": 0
 }

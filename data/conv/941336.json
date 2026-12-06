@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:15.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso de belenes de Navidad 2026 organizada por el Ayuntamiento de Albal. Financia premios en régimen de concurrencia competitiva con una cuantía global máxima de 850 euros. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "850,00 euros (cuantía global máxima de los premios).",
+  "plazo": "Del 2026-12-01 al 2026-12-10.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Ser persona física"
+  ],
+  "tags": [
+   "ayuntamiento de albal",
+   "concurso",
+   "navidad",
+   "belenes",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:51:40.991Z"
+ },
  "iaIntentos": 0
 }

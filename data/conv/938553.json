@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:32.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Villaviciosa de Odón convoca ayudas para el nacimiento o adopción de menores de 12 años. Financia con un presupuesto total de 130.000 euros a personas físicas empadronadas en el municipio. El procedimiento de concesión se rige por concurrencia competitiva.",
+  "paraQuien": "Personas físicas empadronadas en el municipio de Villaviciosa de Odón con menores de 12 años a su cargo.",
+  "cuantia": "Presupuesto total máximo de 130.000 euros.",
+  "plazo": "Del 09/11/2026 al 08/12/2026",
+  "finSolicitud": "2026-12-08",
+  "requisitos": [
+   "Estar empadronado en el municipio de Villaviciosa de Odón",
+   "Haber tenido un nacimiento o adopción de menor de 12 años"
+  ],
+  "tags": [
+   "ayudas",
+   "nacimiento",
+   "adopcion",
+   "villaviciosa de odon",
+   "familia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:21:04.844Z"
+ },
  "iaIntentos": 0
 }

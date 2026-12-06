@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:29.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica en régimen de concurrencia competitiva convocada por el Ayuntamiento de L'Olleria dentro de la XVIII Campaña Compra a Casa 2026-2027. Cuenta con un presupuesto total de 7.200 euros dirigido a pymes y personas físicas con actividad económica en los sectores de comercio y hostelería.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en comercio y hostelería en Valencia.",
+  "cuantia": "7.200 euros de presupuesto total",
+  "plazo": "Del 2026-11-27 al 2027-01-05",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "Ser PYME o persona física que desarrolla actividad económica",
+   "Pertenecer a los sectores de comercio al por mayor y al por menor o hostelería",
+   "Desarrollar la actividad en la región subvencionada"
+  ],
+  "tags": [
+   "comercio",
+   "hosteleria",
+   "olleria",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:53:58.688Z"
+ },
  "iaIntentos": 0
 }

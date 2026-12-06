@@ -60,6 +60,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:04.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Torrent para la rehabilitacion integral, sustitucion y renovacion de inmuebles con valor patrimonial o situados en entornos patrimoniales. Financian el 30% del coste de las obras ejecutadas para personas propietarias o comunidades de propietarios. El presupuesto total es de 200.000 euros.",
+  "paraQuien": "Personas fisicas o juridicas propietarias de inmuebles o comunidades de propietarios en Torrent.",
+  "cuantia": "El 30 % del coste de las obras ejecutadas, con un importe maximo de 30.000 euros.",
+  "plazo": "15 dias habiles desde el dia siguiente a la publicacion del extracto de la convocatoria en el Butlleti Oficial de la Provincia de Valencia.",
+  "finSolicitud": "2027-10-20",
+  "requisitos": [
+   "Ser propietario de los edificios residenciales, viviendas, inmuebles o solares objeto de la ayuda, o comunidad de propietarios.",
+   "Estar al corriente de pago de obligaciones tributarias con la Agencia Estatal, la Seguridad Social y el Ayuntamiento de Torrent.",
+   "No hallarse incurso en ninguna de las prohibiciones previstas en el articulo 13 de la Ley General de Subvenciones.",
+   "Hacer constar la documentacion justificativa preceptiva y la memoria tecnica junto con la solicitud."
+  ],
+  "tags": [
+   "rehabilitacion",
+   "patrimonio",
+   "vivienda",
+   "obras",
+   "torrent",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:54:52.632Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:23.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Blanes financia los gastos corrientes de funcionamiento de las asociaciones de vecinos del municipio. Cuenta con un presupuesto total de 23.000 euros para apoyar su actividad ordinaria y de interés general.",
+  "paraQuien": "Asociaciones de vecinos del municipio de Blanes.",
+  "cuantia": "Máximo de 23.000 euros en total para la convocatoria, determinándose el importe individual según los criterios de las bases reguladoras.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Girona.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Ser asociación de vecinos del municipio de Blanes",
+   "Cumplir con los requisitos establecidos en las bases reguladoras",
+   "Presentar la solicitud mediante el modelo normalizado",
+   "Aportar la documentación requerida incluyendo memoria de actividades y relación de gastos"
+  ],
+  "tags": [
+   "blanes",
+   "asociaciones",
+   "vecinos",
+   "subvencion",
+   "girona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:05:44.858Z"
+ },
  "iaIntentos": 0
 }

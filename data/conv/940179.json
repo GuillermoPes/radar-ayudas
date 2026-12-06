@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:09.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades del programa \"Viu la cultura\" para centros educativos en Illes Balears. Cuenta con un presupuesto total de 150.000,00 euros dirigido a centros públicos, concertados y escuelas infantiles de titularidad local.",
+  "paraQuien": "Centros educativos públicos, concertados y escuelas infantiles de titularidad local de las Illes Balears.",
+  "cuantia": "Importe máximo de 150.000,00 euros con cantidades fijas por sesión según tipología de actividad.",
+  "plazo": "Del 3 de mayo al 18 de junio de 2027.",
+  "finSolicitud": "2027-06-18",
+  "requisitos": [
+   "Participar en el programa \"Viu la cultura\" para el curso 2026-2027.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social en los casos exigidos.",
+   "Presentar la solicitud de forma telemática en la Seu Electrònica de la CAIB.",
+   "Aportar la documentación justificativa requerida, incluyendo las facturas de las actividades."
+  ],
+  "tags": [
+   "cultura",
+   "educacion",
+   "illes balears",
+   "subvencion",
+   "escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:01:37.822Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:19.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar actividades de fomento de la actividad física y el deporte durante el año 2027. Está dirigido a entidades privadas sin ánimo de lucro y federaciones deportivas de la provincia. La cuantía concedida por proyecto oscila entre 1.000 € y 25.000 €, dentro de un presupuesto total de 550.000 €.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro y federaciones deportivas con domicilio fiscal en la provincia de A Coruña.",
+  "cuantia": "Importe de la subvención a conceder entre 1.000 € y 25.000 €, para presupuestos de gastos entre 5.000 € y 31.250 €.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida y tener domicilio fiscal en la provincia de A Coruña.",
+   "Contar con un mínimo de 25 personas socias de pleno derecho (excepto fundaciones y federaciones).",
+   "Tener entre sus objetivos el fomento de actividades físicas, deportivas o formativas en esta materia.",
+   "Disponer de los estatutos adaptados a la normativa vigente en materia de deporte."
+  ],
+  "tags": [
+   "deporte",
+   "a coruña",
+   "subvencion",
+   "actividad fisica",
+   "asociaciones",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:05:34.430Z"
+ },
  "iaIntentos": 0
 }

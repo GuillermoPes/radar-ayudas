@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:35.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda municipal destinada a financiar medicamentos excluidos de la seguridad social para personas jubiladas y pensionistas del municipio de Almussafes. El presupuesto total de la convocatoria asciende a 13.000 euros para cubrir el precio de mercado de los productos incluidos en el listado subvencionable.",
+  "paraQuien": "Personas jubiladas, pensionistas y mayores de 65 años empadronadas en Almussafes que cumplan los requisitos de renta.",
+  "cuantia": "Importe máximo total de la convocatoria de 13.000 euros, cubriendo el precio de venta al público de los medicamentos autorizados.",
+  "plazo": "Abierto durante todo el año 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Ser pensionista de la Seguridad Social o mayor de 65 años sin derecho a pensión ni en activo laboral.",
+   "Estar empadronado en Almussafes al menos 12 meses ininterrumpidos anteriores a la solicitud.",
+   "Que la renta anual del solicitante no supere 2 veces el valor del IPREM anual en 14 pagas.",
+   "Disponer de receta médica de atención primaria y de la tarjeta municipal de persona jubilada o pensionista en vigor."
+  ],
+  "tags": [
+   "ayuda farmacia",
+   "pensionistas",
+   "almussafes",
+   "salud",
+   "municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:00.583Z"
+ },
  "iaIntentos": 0
 }

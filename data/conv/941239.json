@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:39.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del CDTI financia proyectos de I+D en cooperación regional orientados a tecnologías estratégicas fundamentales (digitales, limpias y biotecnología). Está destinada a agrupaciones de empresas que incluyan al menos una PYME y cuenta con un presupuesto total de 150.000.000 euros en forma de subvenciones.",
+  "paraQuien": "Agrupaciones de entre 2 y 6 empresas (con al menos una PYME) que desarrollen actividades de I+D en cooperación.",
+  "cuantia": "Presupuesto elegible del proyecto entre 1.000.000 y 4.000.000 euros (mínimo de 175.000 euros por empresa). Intensidad de ayuda variable según tamaño de empresa y tipo de actividad (hasta el 80%).",
+  "plazo": "Del 17 de noviembre de 2026 al 23 de diciembre de 2026 a las 12:00 horas peninsulares.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Constituir una agrupación de entre 2 y 6 empresas (mínimo dos autónomas entre sí y al menos una PYME).",
+   "El proyecto debe tener un presupuesto elegible total mínimo de 1.000.000 euros y un mínimo de 175.000 euros por empresa.",
+   "Las actividades deben desarrollarse en al menos dos de las CCAA especificadas en la convocatoria.",
+   "Subcontratar al menos el 10% del presupuesto elegible a organismos de investigación."
+  ],
+  "tags": [
+   "cdti",
+   "i+d",
+   "subvencion",
+   "pyme",
+   "tecnologia",
+   "consorcio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:52:34.493Z"
+ },
  "iaIntentos": 0
 }

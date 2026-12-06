@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:55.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para financiar trabajos forestales y de repoblación en la Comunidad Foral de Navarra durante la campaña 2027-2028, dirigidas a entidades locales y agentes privados. Cuentan con un presupuesto total de 3.740.000 euros cofinanciados por el FEADER.",
+  "paraQuien": "Entidades Locales y agentes privados de Navarra.",
+  "cuantia": "3.740.000 euros en total, cofinanciadas al 45% del gasto público elegible por el FEADER.",
+  "plazo": "Del 2026-12-01 al 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Presentar una solicitud simultánea para las intervenciones correspondientes.",
+   "Cumplir con los requisitos establecidos en las bases reguladoras del PEPAC 2023-2027.",
+   "Realizar actuaciones de repoblación forestal, sistemas agroforestales o actuaciones selvícolas."
+  ],
+  "tags": [
+   "navarra",
+   "forestal",
+   "ayudas",
+   "subvencion",
+   "pepac",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:00:51.409Z"
+ },
  "iaIntentos": 0
 }

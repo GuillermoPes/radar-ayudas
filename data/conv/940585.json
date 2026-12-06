@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:12.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Ciempozuelos financia premios en metálico para las carrozas y pasacalles participantes en el concurso de la Cabalgata de Reyes de enero de 2027. Está dirigida a personas residentes en España y cuenta con un presupuesto total de 3.500 euros repartido entre las diferentes categorías. Su objetivo es fomentar la participación ciudadana y las tradiciones navideñas del municipio.",
+  "paraQuien": "Personas que residan en España interesadas en participar con carrozas o pasacalles en la Cabalgata de Reyes.",
+  "cuantia": "3.500 euros en total, con premios individuales de 1.500€ y 800€ para carrozas, y de 800€ y 400€ para pasacalles.",
+  "plazo": "Del 25 de noviembre de 2026 al 15 de diciembre de 2026",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Residir en España.",
+   "Presentar un máximo de dos obras inéditas y originales por categoría.",
+   "Las obras deben tener un contexto infantil y/o navideño.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas",
+   "navidad",
+   "ciempozuelos",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:58:26.094Z"
+ },
  "iaIntentos": 0
 }

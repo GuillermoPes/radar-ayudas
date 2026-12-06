@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:16.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Fuengirola dirigidas a personas pensionistas y de la tercera edad para aliviar situaciones de dificultad económica. El presupuesto total de la convocatoria es de 20.000 euros. No requiere justificación posterior de la aplicación de la subvención.",
+  "paraQuien": "Pensionistas y personas de la tercera edad residentes en Fuengirola.",
+  "cuantia": "20.000 euros",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP hasta el 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Ser titular de una única vivienda destinada a uso habitual junto con las personas que convivan.",
+   "Tener la condición de pensionista y que los ingresos anuales con la unidad de convivencia no superen el SMI/IPREM.",
+   "Estar empadronado en el municipio de Fuengirola.",
+   "Ser sujeto pasivo del Impuesto de Bienes Inmuebles y/o de la Tasa de gestión Medioambiental de Residuos y estar al corriente de pago."
+  ],
+  "tags": [
+   "pensionistas",
+   "tercera edad",
+   "ayuntamiento de fuengirola",
+   "ayudas sociales",
+   "malaga"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:51:45.095Z"
+ },
  "iaIntentos": 0
 }

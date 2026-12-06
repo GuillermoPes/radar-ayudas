@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:34.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad Rey Juan Carlos convoca la XX edición de su concurso de fotografía \"Ecos de un relato\", dirigido a miembros de su comunidad universitaria. Se conceden tres premios económicos que suman un total de 1.000 euros para fomentar la creación artística inspirada en los relatos breves premiados en la edición anterior.",
+  "paraQuien": "Miembros de la comunidad universitaria de la URJC.",
+  "cuantia": "1.000,00 € en total, repartidos en un primer premio de 500 €, un segundo de 300 € y un tercero de 200 €.",
+  "plazo": "20 días hábiles a partir del día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ser miembro de la comunidad universitaria de la URJC en el momento de la publicación de la convocatoria.",
+   "Presentar una única fotografía original, inédita y que no haya concurrido a otros certámenes.",
+   "Ceñirse escrupulosamente a la temática propuesta inspirada en los relatos de la edición anterior.",
+   "Enviar la imagen en formato JPG con resolución 1000x1300 píxeles y un tamaño no superior a 3 MB."
+  ],
+  "tags": [
+   "fotografia",
+   "universidad",
+   "cultura",
+   "premios",
+   "madrid",
+   "urjc"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:41.209Z"
+ },
  "iaIntentos": 0
 }

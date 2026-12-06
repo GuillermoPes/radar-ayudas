@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:47.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a paliar las consecuencias de la desigualdad económica en el municipio de Irura financiando los gastos de agua, basura y saneamiento. Esta ayuda está destinada a ciudadanos en situación de vulnerabilidad económica y cuenta con un presupuesto total de 2.000 euros.",
+  "paraQuien": "Ciudadanos de Irura en situación de vulnerabilidad económica.",
+  "cuantia": "2.000 euros (presupuesto total de la convocatoria).",
+  "plazo": "Desde el día siguiente a la publicación en el Boletín Oficial de Gipuzkoa hasta el 30 de diciembre de 2026.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Estar empadronado en el municipio de Irura y en situación de vulnerabilidad económica.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No tener deudas pendientes con el Ayuntamiento de Irura.",
+   "Presentar los recibos correspondientes y la documentación requerida en plazo."
+  ],
+  "tags": [
+   "irura",
+   "agua",
+   "basura",
+   "saneamiento",
+   "ayudas sociales",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:54:11.500Z"
+ },
  "iaIntentos": 0
 }

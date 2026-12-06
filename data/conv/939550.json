@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:01.890Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcalá de Henares convoca el IV Concurso del Cartel de la Semana Santa 2027 para seleccionar la obra anunciadora del evento. Está dirigido tanto a personas físicas como jurídicas, incluyendo autónomos y pymes, y otorga un premio único de 1.500 euros a la obra ganadora.",
+  "paraQuien": "Personas físicas y jurídicas, incluyendo autónomos y pymes.",
+  "cuantia": "1.500 euros para la obra ganadora.",
+  "plazo": "Hasta el 15 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Presentar una obra original, inédita y sin utilizar inteligencia artificial generativa.",
+   "Formato vertical de 50x70 cm sobre soporte de foam sin enmarcar.",
+   "Incluir los textos y logotipos obligatorios indicados en las bases.",
+   "Aportar la solicitud firmada y la documentación requerida en plazo."
+  ],
+  "tags": [
+   "cultura",
+   "cartel",
+   "concurso",
+   "semana santa",
+   "alcalá de henares",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:10:47.101Z"
+ },
  "iaIntentos": 0
 }

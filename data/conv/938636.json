@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:11.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de Termalismo Valenciano 2027 que financia estancias y tratamientos termales en balnearios de la Comunitat Valenciana para personas físicas que no desarrollan actividad económica. La Generalitat aporta una cuantía máxima de hasta 264,44 euros por plaza según la modalidad elegida.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Aportación máxima por plaza de hasta 264,44 euros para tratamientos termales y hasta 148,09 euros para estancias termales.",
+  "plazo": "6 meses a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Cumplir los requisitos y obligaciones establecidos en los artículos 5, 6 y 7 de la Orden 3/2016.",
+   "No ser beneficiario de otras subvenciones incompatibles convocadas para la misma finalidad.",
+   "Presentar la solicitud en el modelo oficial y dentro del plazo establecido.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social en caso de oponerse a su comprobación."
+  ],
+  "tags": [
+   "termalismo",
+   "valencia",
+   "balnearios",
+   "subvencion",
+   "mayores",
+   "salud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:20:19.703Z"
+ },
  "iaIntentos": 0
 }

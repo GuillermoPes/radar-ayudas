@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:30.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas individuales para estudiantes del municipio de El Morell para el curso 2026-2027, destinada a sufragar gastos de matrícula y adquisición de libros. Financia cantidades fijas o proporcionales según el nivel educativo (desde educación infantil hasta universidad y otros estudios). Cuenta con un presupuesto total de 85.000 euros.",
+  "paraQuien": "Alumnos empadronados en el municipio de El Morell que cursen estudios reglados.",
+  "cuantia": "Ayudas de importe variable según el nivel de estudios: 120 € (I3, I4, I5), 140 € (primaria), 240 € (secundaria y ciclos formativos), 450 € (universitarios al 100%), 150 € (idiomas) y 300 € (educación especial).",
+  "plazo": "30 días hábiles a contar desde el día siguiente a la publicación.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Estar empadronado en el municipio de El Morell antes del 1 de septiembre del año natural anterior al de la convocatoria.",
+   "Estar matriculado en un centro educativo para el curso 2026-2027.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y no tener deudas pendientes con el Ayuntamiento.",
+   "No haber recibido otras ayudas incompatibles para la misma finalidad."
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "el morell",
+   "estudiantes",
+   "ayudas escolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:20:50.470Z"
+ },
  "iaIntentos": 0
 }

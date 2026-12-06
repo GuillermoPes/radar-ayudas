@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:44.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia los gastos de transporte público colectivo mediante la adquisición de cuatro T-jóvenes para el alumnado residente en Sant Feliu de Codines que cursa estudios postobligatorios fuera del municipio. El presupuesto total de la convocatoria es de 2.736,24 euros. Está dirigida a jóvenes de entre 16 y 24 años.",
+  "paraQuien": "Jóvenes de 16 a 24 años empadronados en Sant Feliu de Codines que cursan estudios postobligatorios fuera del municipio.",
+  "cuantia": "El importe correspondiente al pago de cuatro T-jóvenes de la AMB, según la situación de la unidad familiar.",
+  "plazo": "Del 8 de septiembre de 2025 al 27 de septiembre de 2025.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar empadronado/a en Sant Feliu de Codines y tener entre 16 y 24 años.",
+   "Estar matriculado/a en estudios postobligatorios presenciales en un centro fuera del municipio.",
+   "Utilizar el transporte público para los desplazamientos al centro educativo.",
+   "No ser beneficiario/a de las becas del Ministerio de Educación del curso 2025-2026 ni de otra ayuda similar para el transporte."
+  ],
+  "tags": [
+   "becas transporte",
+   "estudios postobligatorios",
+   "sant feliu de codines",
+   "jóvenes",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:50:43.363Z"
+ },
  "iaIntentos": 0
 }

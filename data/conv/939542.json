@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:05.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona la participación y premia el desempeño en el Desfile de Comparsas Carnavalcázar 2026 de Alcázar de San Juan. Está dirigida a entidades con personalidad jurídica y personas físicas, con un presupuesto total de 18.100 euros repartido en diversos premios.",
+  "paraQuien": "Entidades con personalidad jurídica y personas físicas mayores de edad que formen un grupo homogéneo de más de 20 personas.",
+  "cuantia": "Premios de entre 1.000 y 2.300 euros brutos según categoría, con un presupuesto total de 18.100 euros.",
+  "plazo": "Del 9 de noviembre al 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Formar un grupo homogéneo de más de 20 personas.",
+   "Presentar la solicitud de inscripción dentro del plazo establecido.",
+   "Aportar la ficha de terceros y la documentación requerida según el tipo de participante.",
+   "Cumplir con las normas y el itinerario del desfile."
+  ],
+  "tags": [
+   "carnaval",
+   "alcázar de san juan",
+   "comparsas",
+   "cultura",
+   "subvención",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:10:57.885Z"
+ },
  "iaIntentos": 0
 }

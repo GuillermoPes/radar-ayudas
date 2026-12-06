@@ -100,6 +100,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:22.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Soria financia el traspaso o la compraventa de negocios rurales en municipios de menos de 20.000 habitantes. Está dirigida a autónomos y pymes que adquieran negocios por jubilación o cese del titular anterior. La cuantía máxima es de 25.000 euros o el 40% de la inversión subvencionable según el proyecto.",
+  "paraQuien": "Autónomos, pymes, comunidades de bienes y sociedades civiles que adquieran un negocio rural en Soria.",
+  "cuantia": "Hasta 25.000 euros para inversiones superiores a 62.500 euros, o el 40% de la inversión si es inferior.",
+  "plazo": "Hasta el 31 de mayo de 2027 desde el día siguiente de la publicación en el BOP de Soria.",
+  "finSolicitud": "2027-05-31",
+  "requisitos": [
+   "Adquirir un negocio ubicado en localidades de menos de 20.000 habitantes en la provincia de Soria.",
+   "Someterse a un proceso previo de asesoramiento y presentar un estudio de viabilidad.",
+   "Mantener el establecimiento abierto al público durante al menos 24 meses desde el traspaso.",
+   "Realizar el traspaso y los pagos correspondientes entre el 1 de enero de 2026 y el 31 de mayo de 2027."
+  ],
+  "tags": [
+   "relevo generacional",
+   "emprendimiento rural",
+   "autónomos",
+   "soria",
+   "traspaso de negocios",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:21:52.551Z"
+ },
  "iaIntentos": 0
 }

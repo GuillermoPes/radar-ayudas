@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:24.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Burjassot financia prestaciones económicas individualizadas en materia de servicios sociales para paliar situaciones de extrema necesidad. Está destinada a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 141.140,10 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y se hallan en situación de extrema necesidad.",
+  "cuantia": "141.140,10 euros",
+  "plazo": "Desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP hasta el 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar empadronado y residir de forma habitual en el municipio de Burjassot.",
+   "Disponer de una renta de la unidad de convivencia no superior a la establecida en el Anexo I.",
+   "Tener valorada la situación de necesidad e idoneidad social por los profesionales de Trabajo Social municipales.",
+   "No disponer de ningún otro tipo de ayuda o beneficio para el mismo fin concedido por organismo público o privado."
+  ],
+  "tags": [
+   "servicios sociales",
+   "ayuntamiento de burjassot",
+   "emergencia social",
+   "ayudas",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:19:21.041Z"
+ },
  "iaIntentos": 0
 }

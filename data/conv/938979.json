@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:34.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la adquisición de vivienda, suelo urbano o proyectos de rehabilitación para jóvenes en municipios de la provincia de Soria de menos de 20.000 habitantes. La ayuda cubre el 50% de los gastos subvencionables con un límite máximo de 5.000 euros por solicitud. Está dirigida a personas físicas menores de 40 años empadronadas en la provincia.",
+  "paraQuien": "Personas físicas mayores de edad y menores de 40 años empadronadas en la provincia de Soria.",
+  "cuantia": "50% de los gastos subvencionables con un máximo de 5.000 euros por solicitud y vivienda.",
+  "plazo": "Desde el 31 de octubre de 2026 hasta el 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Ser mayor de edad y menor de 40 años el día de la presentación de la solicitud.",
+   "Estar empadronado en cualquier municipio de la provincia de Soria en la fecha de la solicitud.",
+   "Realizar una actuación subvencionable en una localidad de menos de 20.000 habitantes de la provincia de Soria.",
+   "No ser propietario o usufructuario de otra vivienda en España, salvo excepciones justificadas."
+  ],
+  "tags": [
+   "vivienda joven",
+   "plan soria",
+   "diputación soria",
+   "ayudas rural",
+   "rehabilitación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:16:45.474Z"
+ },
  "iaIntentos": 0
 }

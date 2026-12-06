@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:12.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Monóvar financia y organiza el Concurso de Belenes de Monóvar y Pedanías para Navidad de 2026. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 1 euro. El plazo de solicitud finaliza el 18 de diciembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1 euro",
+  "plazo": "Hasta el 18 de diciembre de 2026",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar empadronado en Monóvar",
+   "Rellenar y presentar la hoja de inscripción de la actividad",
+   "Participar en una de las modalidades: popular o infantil"
+  ],
+  "tags": [
+   "belenes",
+   "navidad",
+   "monovar",
+   "cultura",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:14:28.053Z"
+ },
  "iaIntentos": 0
 }

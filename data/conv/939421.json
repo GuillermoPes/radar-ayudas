@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:39.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico y placas cerámicas para los mejores belenes instalados en el Distrito Triana durante la Navidad de 2026. Está dirigida a entidades y particulares que instalen nacimientos en dicho distrito. El presupuesto total destinado a premios asciende a 200 euros.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollan actividad económica y particulares que instalen belenes en el Distrito Triana.",
+  "cuantia": "100 euros para el primer premio de cada categoría y placa cerámica de 20x30 cm para el segundo premio.",
+  "plazo": "Del 1 de diciembre al 13 de diciembre de 2026.",
+  "finSolicitud": "2026-12-13",
+  "requisitos": [
+   "Instalar el nacimiento en el Distrito Triana.",
+   "Presentar la solicitud de inscripción dentro del plazo establecido.",
+   "Enviar copia de la solicitud al correo electrónico indicado o presentarla presencialmente en el registro.",
+   "Permitir la visita del jurado al belén presentado."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "sevilla",
+   "navidad",
+   "concurso",
+   "belenes",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:12:07.114Z"
+ },
  "iaIntentos": 0
 }

@@ -55,6 +55,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:57.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas al fomento de proyectos culturales en museos de las comarcas de Girona para financiar gastos realizados entre el 1 de noviembre de 2026 y el 31 de octubre de 2027. La cuantía por beneficiario se sitúa entre 1.000 y 35.000 euros en función de la valoración técnica de la propuesta.",
+  "paraQuien": "Museos de las comarcas de Girona inscritos en el Registro de Museos de Catalunya y adheridos a la Xarxa Territorial de Museus de les Comarques de Girona.",
+  "cuantia": "Entre 1.000 y 35.000 euros por beneficiario, con un presupuesto total estimado de 350.000 euros.",
+  "plazo": "Del 1 de enero de 2027 al 29 de enero de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar inscrito en el Registro de Museos de Catalunya y adherido a la Xarxa Territorial de Museus de les Comarques de Girona.",
+   "Obtener una puntuación mínima de 5 puntos en los criterios de valoración.",
+   "Presentar la solicitud mediante el modelo normalizado en la plataforma de la Diputació de Girona.",
+   "Justificar las acciones subvencionadas antes del 12 de noviembre de 2027."
+  ],
+  "tags": [
+   "museos",
+   "cultura",
+   "girona",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:50:59.946Z"
+ },
  "iaIntentos": 0
 }

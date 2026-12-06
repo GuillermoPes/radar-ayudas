@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:31.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Xixona convoca el 37º Concurso de Tarjetas de Navidad 2026 para premiar obras artísticas navideñas. Va dirigido a personas jóvenes residentes en la Comunidad Valenciana. El presupuesto total de los premios asciende a 650 euros.",
+  "paraQuien": "Personas jóvenes de 12 a 30 años residentes en la Comunidad Valenciana.",
+  "cuantia": "650,00 euros en total (500 euros para el primer premio y 150 euros para el accésit).",
+  "plazo": "Hasta el 11 de diciembre de 2026 a las 14:00 h (envíos por correo postal con matasellos hasta el 4 de diciembre).",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Tener entre 12 y 30 años y residir en la Comunidad Valenciana.",
+   "Presentar un máximo de dos tarjetas de 30x15 cm sobre cartulina negra.",
+   "Incluir de forma visible el escudo de Xixona y la inscripción oficial requerida.",
+   "No haber obtenido el primer premio en la edición del año 2025."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "juventud",
+   "cultura",
+   "xixona",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:54:07.898Z"
+ },
  "iaIntentos": 0
 }

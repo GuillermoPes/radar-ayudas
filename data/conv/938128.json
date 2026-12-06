@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:37.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tomiño convoca el III Concurso de Árboles de Navidad para fomentar la creatividad y el uso de materiales reciclados entre la ciudadanía. Está dirigido a grupos de personas físicas que presenten un árbol de Navidad ecológico de exterior y reparte tres premios económicos de 600, 300 y 150 euros.",
+  "paraQuien": "Vecindad de Tomiño organizada en grupos de dos o más personas físicas.",
+  "cuantia": "1.050 euros en total, divididos en tres premios: 600€ (1º), 300€ (2º) y 150€ (3º).",
+  "plazo": "Del 9 de noviembre al 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Inscribirse en el formulario online de www.tomino.gal dentro del plazo establecido.",
+   "Presentar un árbol elaborado con materiales reciclados o ecológicos, de entre 0,90 y 1,50 metros de altura.",
+   "Enviar fotografía, descripción del proyecto y datos de los integrantes al correo de la Concejalía de Medio Ambiente.",
+   "Estar al corriente en las obligaciones tributarias con el Ayuntamiento."
+  ],
+  "tags": [
+   "ayudas",
+   "concurso",
+   "medio ambiente",
+   "navidad",
+   "reciclaje",
+   "tomiño"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:22:41.045Z"
+ },
  "iaIntentos": 0
 }

@@ -72,6 +72,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:50.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian la reparación, rehabilitación y reconstrucción de viviendas habituales dañadas por los incendios forestales de julio de 2026 en la Sierra Oeste de Madrid. Está dirigida a personas físicas propietarias residentes en los municipios afectados. La cuantía cubre el 80% del coste subvencionable con un límite de 100.000 euros por vivienda.",
+  "paraQuien": "Personas físicas mayores de edad propietarias con residencia habitual en viviendas dañadas por los incendios en municipios de la Sierra Oeste de Madrid.",
+  "cuantia": "El 80% del coste subvencionable con un límite máximo de 100.000 euros por vivienda afectada, incluyendo un pago anticipado fijo de 6.000 euros.",
+  "plazo": "Dos meses desde el día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": "2027-01-11",
+  "requisitos": [
+   "Tener la nacionalidad española, de la UE, o residencia legal en España.",
+   "Tener fijada la residencia habitual y permanente en el momento de los incendios en una vivienda afectada de los municipios indicados de la Sierra Oeste.",
+   "Disponer de acta o informe técnico de análisis y valoración de daños suscrito por funcionario público.",
+   "Ser propietario de la vivienda afectada o contar con autorización expresa de los copropietarios."
+  ],
+  "tags": [
+   "vivienda",
+   "incendios",
+   "madrid",
+   "rehabilitación",
+   "subvención",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:00:36.403Z"
+ },
  "iaIntentos": 0
 }

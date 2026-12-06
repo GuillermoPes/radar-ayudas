@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:40.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas directas por hectárea destinadas a compensar las diferencias de renta y bajos rendimientos de las explotaciones agrarias ubicadas en zonas de montaña o con limitaciones naturales en la Región de Murcia. Van dirigidas a agricultores activos que cumplan los requisitos y el presupuesto total asciende a 4.789.166,67 euros.",
+  "paraQuien": "Agricultores no pluriactivos titulares de explotaciones agrarias en zonas de montaña o con limitaciones naturales en la Región de Murcia.",
+  "cuantia": "160 euros por hectárea para zonas de montaña y 140 euros por hectárea para zonas con limitaciones naturales, sujetas a coeficientes reductores según el tamaño de la explotación.",
+  "plazo": "Del 1 de febrero de 2027 al 30 de abril de 2027",
+  "finSolicitud": "2027-04-30",
+  "requisitos": [
+   "Ser titular de una explotación agraria inscrita o solicitada en el REA situada total o parcialmente en la Región de Murcia.",
+   "Tener la condición de agricultor activo.",
+   "Ser Agricultor a Título Principal (ATP) o estar inscrito como explotación agrícola prioritaria.",
+   "Ubicar los recintos de la explotación en los municipios o zonas de montaña y limitaciones naturales especificados."
+  ],
+  "tags": [
+   "agricultura",
+   "desarrollo rural",
+   "murcia",
+   "ayudas agrarias",
+   "zonas desfavorecidas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:12:38.774Z"
+ },
  "iaIntentos": 0
 }

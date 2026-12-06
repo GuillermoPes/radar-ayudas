@@ -84,6 +84,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:50.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación de León financia el 90% de las cuotas del RETA para nuevos autónomos y emprendedores que inicien su actividad en municipios de menos de 20.000 habitantes. El presupuesto total de la convocatoria asciende a 50.000 euros.",
+  "paraQuien": "Personas físicas y autónomos que inicien una actividad económica en municipios de la provincia de León con menos de 20.000 habitantes.",
+  "cuantia": "El 90% de la cuota pagada en el RETA entre el 1 de octubre de 2025 y el 31 de diciembre de 2026, calculada sobre una base máxima de cotización de 1.221 euros.",
+  "plazo": "Del 1 de enero de 2027 al 31 de marzo de 2027.",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Haber causado alta en el IAE y en el RETA entre el 1 de octubre de 2025 y el 31 de diciembre de 2026.",
+   "Tener el domicilio de la actividad y el fiscal en un municipio de menos de 20.000 habitantes de la provincia de León.",
+   "Contar con un plan de empresa viable con una proyección de al menos tres años.",
+   "No hallarse dentro de los tres años anteriores a la edad mínima de jubilación ni haber sido beneficiario en convocatorias anteriores."
+  ],
+  "tags": [
+   "autónomos",
+   "emprendedores",
+   "león",
+   "subvención",
+   "empleo",
+   "reta"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:52:43.248Z"
+ },
  "iaIntentos": 0
 }

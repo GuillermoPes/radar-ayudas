@@ -60,6 +60,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:00.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Torrent para financiar obras de mejora de la accesibilidad y restauración de fachadas en edificios residenciales. Van dirigidas a propietarios y comunidades, cubriendo hasta el 50% del coste total con un límite de 4.000 euros o 8.000 euros si incluye la instalación de un ascensor. El presupuesto total de la convocatoria es de 200.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas propietarias de edificios residenciales o viviendas, así como comunidades de propietarios.",
+  "cuantia": "Hasta el 50% del coste total de la obra, con un máximo de 4.000 euros o 8.000 euros si incluye la primera instalación de ascensor.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Butlletí Oficial de la Província de València.",
+  "finSolicitud": "2027-10-21",
+  "requisitos": [
+   "Hacer obras de accesibilidad o restauración de fachadas en edificios residenciales concluidas entre el 16 de noviembre de 2024 y la finalización del plazo.",
+   "Para fachadas, los edificios deben ser anteriores a 1998 según el catastro.",
+   "Disponer de licencia de obras o declaración responsable previa a la publicación de la convocatoria.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social, así como con el Ayuntamiento de Torrent."
+  ],
+  "tags": [
+   "accessibilitat",
+   "façanes",
+   "torrent",
+   "rehabilitació",
+   "subvenció",
+   "habitatge"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:54:34.917Z"
+ },
  "iaIntentos": 0
 }

@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:18.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Palencia convoca el XIX Certamen de Narración Deportiva Escolar para fomentar la escritura y la literatura vinculadas al deporte entre los alumnos de los centros escolares de la provincia. La cuantía total de los premios asciende a 3.100 euros repartidos en diferentes galardones para los ganadores por categorías.",
+  "paraQuien": "Alumnos de los centros escolares de la provincia de Palencia matriculados en educación primaria y E.S.O.",
+  "cuantia": "3.100 euros en total para los premios, con diferentes dotaciones según la categoría y clasificación (por ejemplo, premios valorados entre 135 y 600 euros).",
+  "plazo": "Desde el día siguiente al de la publicación en el BOP hasta el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Presentar una narración original que tenga por objeto el deporte, a través del centro escolar correspondiente.",
+   "Cumplir con la extensión y formato establecidos para cada categoría (folios tamaño A4, escritas a mano y firmadas).",
+   "Incluir título, datos personales del alumno y centro escolar.",
+   "Disponer de DNI en vigor para acceder a los premios."
+  ],
+  "tags": [
+   "deporte",
+   "narracion",
+   "escolar",
+   "palencia",
+   "premios",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:21:46.163Z"
+ },
  "iaIntentos": 0
 }

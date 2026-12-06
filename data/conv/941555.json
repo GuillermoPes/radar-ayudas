@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:36.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona proyectos de reutilización y reciclaje de textiles procedentes de la recogida municipal en Mallorca. Va dirigida a entidades y asociaciones sin ánimo de lucro que desarrollen actuaciones en este ámbito. El presupuesto total asciende a 11.000 euros.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro en Mallorca.",
+  "cuantia": "Máximo de 4.000 euros por proyecto para las tres solicitudes con mejor puntuación, y hasta 1.000 euros por proyecto para el resto del remanente.",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación del extracto en el BOIB.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente.",
+   "Desarrollar el proyecto o actuaciones en el ámbito territorial de Mallorca.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar una memoria descriptiva del proyecto con los contenidos mínimos exigidos."
+  ],
+  "tags": [
+   "textiles",
+   "reciclaje",
+   "mallorca",
+   "sostenibilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:50:34.820Z"
+ },
  "iaIntentos": 0
 }

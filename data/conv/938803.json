@@ -120,6 +120,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:13.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Línea de préstamos con condiciones preferentes dirigida a financiar inversiones productivas, reindustrialización y transición energética en municipios afectados por el cierre de centrales nucleares en Cataluña. El importe de los préstamos oscila entre los 35.000 y los 350.000 euros para autónomos y empresas.",
+  "paraQuien": "Autónomos, pymes y grandes empresas con actividad o previsión de ubicarla en el ámbito territorial del Fons de Transició Nuclear.",
+  "cuantia": "Desde 35.000 euros hasta 350.000 euros.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria inicial hasta el 31 de agosto de 2030 o agotar presupuesto.",
+  "finSolicitud": "2030-08-31",
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Tener sede social o operativa en Cataluña, o adquirir el compromiso de abrirla en el momento del desembolso.",
+   "No encontrarse en situación de crisis según la normativa comunitaria.",
+   "Disponer de los medios exigidos para prevenir el acoso y cumplir con la normativa de prevención de riesgos laborales."
+  ],
+  "tags": [
+   "préstamos",
+   "transición energética",
+   "inversión",
+   "cataluña",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:17:51.370Z"
+ },
  "iaIntentos": 0
 }

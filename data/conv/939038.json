@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:19.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sax financia la campaña de bonos al consumo para dinamizar la economía local, otorgando ayudas directas a personas empadronadas mediante bonos de 10 euros. Cuenta con un presupuesto total de 188.337 euros y un límite máximo de 100 euros por beneficiario.",
+  "paraQuien": "Personas mayores de 18 años empadronadas en Sax y comercios locales adheridos.",
+  "cuantia": "Hasta 100 euros por solicitante en bonos de 10 euros.",
+  "plazo": "Del 9 de noviembre de 2026 al 13 de diciembre de 2026.",
+  "finSolicitud": "2026-12-13",
+  "requisitos": [
+   "Estar empadronado en el municipio de Sax y ser mayor de 18 años.",
+   "Hallarse al corriente de pago de obligaciones tributarias y con la Seguridad Social.",
+   "Realizar una compra mínima del doble del valor del bono a utilizar.",
+   "Establecimientos con domicilio fiscal en Sax y dados de alta en el censo tributario y de la Seguridad Social."
+  ],
+  "tags": [
+   "bonos consumo",
+   "sax",
+   "comercio local",
+   "ayuda directa",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:16:30.489Z"
+ },
  "iaIntentos": 0
 }

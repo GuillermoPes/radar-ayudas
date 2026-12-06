@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:44.886Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Concurs de Pessebres 2026 organizada por el Ayuntamiento de Maçanet de la Selva para fomentar las tradiciones navideñas y la participación ciudadana. Está dirigida a personas físicas que no desarrollan actividad económica y otorga premios en especie por un importe máximo global de 500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, de forma individual o en grupo, así como entidades y colectivos.",
+  "cuantia": "500 euros destinados a premios en especie (lotes de productos de Navidad y de papelería).",
+  "plazo": "Del 7 al 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Presentar un único pesebre por participante.",
+   "El tamaño máximo del pesebre debe ser de 60 x 60 cm.",
+   "El pesebre debe ser fácilmente transportable y manipulable sin medios especiales.",
+   "Formalizar la inscripción en el momento de la entrega del pesebre."
+  ],
+  "tags": [
+   "concurso",
+   "pesebres",
+   "navidad",
+   "cultura",
+   "ayuntamiento",
+   "maçanet"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:15:29.947Z"
+ },
  "iaIntentos": 0
 }

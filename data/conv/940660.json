@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:49.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Mataró premia la participación en el desfile de Carnestoltes 2027 y reconoce aspectos como la creatividad, la sostenibilidad y la puesta en escena. Va dirigida a entidades y colectivos participantes en el concurso y cuenta con un presupuesto total de 4.700 euros repartido en varias categorías.",
+  "paraQuien": "Entidades, colectivos o grupos de personas participantes en el desfile de Carnaval.",
+  "cuantia": "Premios de 500 € a 1.500 € según categoría, dentro de un presupuesto total de 4.700 €.",
+  "plazo": "Desde el día siguiente de la publicación en el BOPB hasta el 31 de enero de 2027 a las 23:59 h.",
+  "finSolicitud": "2027-07-31",
+  "requisitos": [
+   "Designar una persona representante y un correo electrónico de contacto.",
+   "Las comparsas solo se podrán inscribir en una de las tres categorías.",
+   "Para la categoría Comparsa Revelació, no haber participado en las dos últimas ediciones.",
+   "Los vehículos motorizados deben cumplir la normativa vigente y disponer de ITV y seguro."
+  ],
+  "tags": [
+   "carnaval",
+   "mataró",
+   "cultura",
+   "premios",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:57.357Z"
+ },
  "iaIntentos": 0
 }

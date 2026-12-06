@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:03.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Manacor destinadas a fomentar la práctica deportiva, la participación en competiciones y la organización de esdevenimientos. Van dirigidas a entidades deportivas sin ánimo de lucro, pymes y personas físicas que desarrollan actividad económica o deportiva, con una cuantía máxima total de 100.000 euros.",
+  "paraQuien": "Entidades, clubes, asociaciones deportivas y personas físicas o pymes que realizan actividades deportivas en Manacor.",
+  "cuantia": "Variable según la línea: hasta 1.300 euros para escoletes, hasta 4.000 euros para esport federat y esdeveniments esportius, y hasta 600 euros para esportistes individuals, sin superar en ningún caso el 75% del coste.",
+  "plazo": "10 días hábiles a contar desde el día siguiente de la publicación del extracto de la convocatoria en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No incurrir en las prohibiciones previstas en el artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Cumplir los requisitos específicos de cada línea de subvención, como el domicilio social o empadronamiento en Manacor.",
+   "Desarrollar la actividad subvencionable dentro del periodo establecido."
+  ],
+  "tags": [
+   "deportes",
+   "subvenciones",
+   "manacor",
+   "autónomos",
+   "pymes",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:20:14.795Z"
+ },
  "iaIntentos": 0
 }

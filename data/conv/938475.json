@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:56.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Leioa para fomentar el alquiler asequible a través de dos líneas: cesión al programa Bizigune o alquiler en mercado libre con renta minorada. Destinado a personas físicas propietarias de viviendas en Leioa con un presupuesto total de 80.000 euros.",
+  "paraQuien": "Personas físicas propietarias de viviendas en el municipio de Leioa.",
+  "cuantia": "6.000 euros para la Línea 1 (Bizigune) y entre 2.500 y 3.000 euros para la Línea 2 (Mercado Libre).",
+  "plazo": "Desde el día siguiente a la publicación en el Boletín Oficial de Bizkaia hasta el 2 de diciembre de 2026.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Ser titular de una vivienda en Leioa adscrita al programa Bizigune o alquilada en mercado libre con renta minorada.",
+   "Formalizar el contrato o usufructo entre el 1 de enero de 2026 y la fecha de finalización del plazo de solicitudes."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "leioa",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:21:22.922Z"
+ },
  "iaIntentos": 0
 }

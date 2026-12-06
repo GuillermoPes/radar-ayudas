@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:37.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Villanueva del Pardillo convoca el XII Concurso de Belenes \"José Manuel Cabezas\" para premiar la creatividad en la instalación de belenes navideños. Está dirigido tanto a personas físicas como jurídicas, incluyendo comercios y empresas, con premios de hasta 250 euros.",
+  "paraQuien": "Particulares, entidades, asociaciones, fundaciones, comercios y empresas.",
+  "cuantia": "Premios de 250 euros para el primer puesto y 200 euros para el segundo, tanto en la modalidad de personas físicas como jurídicas.",
+  "plazo": "Hasta el 9 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "El Belén debe estar instalado en el municipio de Villanueva del Pardillo.",
+   "Presentar un único Belén por participante.",
+   "Formalizar la inscripción en el Centro Cultural Tamara Rojo o por correo electrónico antes del fin de plazo.",
+   "No pertenecer al jurado del concurso."
+  ],
+  "tags": [
+   "concurso",
+   "belenes",
+   "navidad",
+   "cultura",
+   "ayuntamiento",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:19:36.827Z"
+ },
  "iaIntentos": 0
 }

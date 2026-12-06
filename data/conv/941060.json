@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:13.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de El Bonillo organiza un sorteo para dinamizar el consumo local en la hostelería y comercios del municipio durante la Navidad. Se conceden 20 cestas de Navidad valoradas en un máximo de 164,53 euros cada una para personas físicas que realicen compras mínimas de 20 euros. El presupuesto total destinado a los premios es de 3.290,60 euros.",
+  "paraQuien": "Personas físicas mayores de edad que realicen compras en hostelería o comercio al por menor en El Bonillo.",
+  "cuantia": "20 cestas de Navidad con un valor máximo de 164,53 euros cada una, IVA incluido.",
+  "plazo": "Del 1 de diciembre de 2026 al 17 de diciembre de 2026 hasta las 14:00 horas.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Ser persona física mayor de edad.",
+   "Realizar una compra de importe igual o superior a 20 euros en establecimientos de hostelería o comercio al por menor de El Bonillo con licencia de actividad.",
+   "Presentar el ticket o factura original en el Ayuntamiento con los datos del establecimiento y el sello o firma, indicando en el reverso nombre, DNI y teléfono.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias con el Ayuntamiento."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "sorteo",
+   "el bonillo",
+   "hostelería",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:53:38.927Z"
+ },
  "iaIntentos": 0
 }

@@ -58,6 +58,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:09.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Toén convoca el VII Concurso de decoración de Navidad para premiar las mejores decoraciones navideñas en tres categorías: individual, entidades sin ánimo de lucro y escaparates comerciales. Los premios económicos varían entre 200 y 350 euros según la categoría.",
+  "paraQuien": "Titulares de establecimientos comerciales, personas físicas y entidades sin ánimo de lucro en Toén.",
+  "cuantia": "750,00 euros en total (premios de 200,00 € o 350,00 € según categoría).",
+  "plazo": "Desde el día siguiente al de la publicación en el BOP de Ourense hasta el 18/12/2026 a las 14:30 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "La decoración debe ser visible desde el espacio público.",
+   "La temática debe girar en torno al ambiente navideño.",
+   "Presentar la solicitud en modelo normalizado dentro del plazo establecido.",
+   "Exponer la decoración navideña presentada hasta el día 06/01/2027."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "comercio",
+   "ayuntamiento",
+   "toén"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:09:40.694Z"
+ },
  "iaIntentos": 0
 }

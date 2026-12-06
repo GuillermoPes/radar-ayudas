@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:23.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del Concurso de Relato Breve de la Universidad Rey Juan Carlos 2026-27, dirigidos a miembros de su comunidad universitaria. Se reparten tres premios con una cuantía total máxima de 1.000 euros para fomentar la creación literaria.",
+  "paraQuien": "Miembros de la comunidad universitaria de la URJC.",
+  "cuantia": "1.000,00 € en total (primer premio de 500,00 €, segundo premio de 300,00 € y tercer premio de 200,00 €).",
+  "plazo": "20 días hábiles a partir del día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ser miembro de la comunidad universitaria de la URJC en el momento de la publicación.",
+   "Presentar un único relato breve original, inédito y que no haya concurrido a otro certamen.",
+   "Ceiñirse escrupulosamente a la temática propuesta sobre 'La verdad y la máscara'.",
+   "Presentar el trabajo en formato PDF con una extensión máxima de 10 páginas en fuente Arial tamaño 12 y interlineado 1,5."
+  ],
+  "tags": [
+   "cultura",
+   "premios",
+   "literatura",
+   "universidad",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:27.285Z"
+ },
  "iaIntentos": 0
 }

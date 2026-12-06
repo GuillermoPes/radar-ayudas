@@ -59,6 +59,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:46.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia estancias en universidades y centros de investigación externos a la Universidad de Castilla-La Mancha (UCLM) para el personal docente e investigador. Cuenta con un presupuesto total de 430.000 euros distribuidos en dos plazos. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personal docente e investigador de la UCLM sin actividad económica mercantil",
+  "cuantia": "430000 euros en total",
+  "plazo": "Dos plazos: 1º: inicio tras publicación y 10 días hábiles; 2º: hasta el 2027-04-30",
+  "finSolicitud": "2027-04-30",
+  "requisitos": [
+   "No haber obtenido ninguna ayuda o beca para la estancia solicitada",
+   "Pertenecer al personal docente e investigador"
+  ],
+  "tags": [
+   "universidad",
+   "investigacion",
+   "uclm",
+   "castilla la mancha",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:02:32.359Z"
+ },
  "iaIntentos": 0
 }

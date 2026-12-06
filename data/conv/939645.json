@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:44.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios para carrozas y grupos participantes en la Cabalgata de Reyes 2027 organizada por el Ayuntamiento de Villaviciosa. Cuenta con un presupuesto total de 14.000 euros destinado a fomentar la participación en este evento cultural y festivo local.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "14000 euros",
+  "plazo": "No especificado",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Participar con carrozas o grupos en la Cabalgata de Reyes 2027",
+   "Estar sujeto a las Bases Generales Reguladoras del Régimen de Concesión de Subvenciones",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "villaviciosa",
+   "reyes",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:10:37.287Z"
+ },
  "iaIntentos": 0
 }

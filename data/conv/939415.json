@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:42.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia obras de rehabilitación de basses de riego para mejorar sus condiciones de seguridad en la Comunidad Valenciana. Va dirigida a comunidades de regantes y entidades de reg sin ánimo de lucro titulares de basses inscritas. La ayuda cubre el 50% de los gastos subvencionables aprobados.",
+  "paraQuien": "Comunidades de regantes y entidades de reg sin ánimo de lucro de la Comunidad Valenciana.",
+  "cuantia": "50% de los gastos subvencionables aprobados.",
+  "plazo": "Dos meses a contar desde el día siguiente de la publicación del extracto de la resolución en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser titular de basses de reg inscritas en el Registro de Basses para Riego de la Comunidad Valenciana.",
+   "Presentar la solicitud de forma telemática a través de la sede electrónica de la Generalitat.",
+   "Aportar acuerdo adoptado en junta o asamblea general reflejado en acta.",
+   "No haber iniciado la ejecución de las obras objeto de subvención antes de presentar la solicitud."
+  ],
+  "tags": [
+   "basses de riego",
+   "agricultura",
+   "seguridad",
+   "comunidad valenciana",
+   "subvención",
+   "agua"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:13:19.146Z"
+ },
  "iaIntentos": 0
 }

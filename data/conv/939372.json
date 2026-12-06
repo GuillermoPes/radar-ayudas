@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:01.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tomelloso convoca un concurso para seleccionar el cartel anunciador del Carnaval 2027. Se otorga un premio único de 500 euros al diseño ganador, el cual debe ser original, inédito y cumplir con los requisitos técnicos establecidos.",
+  "paraQuien": "Personas físicas que deseen participar en la creación artística del cartel.",
+  "cuantia": "500 euros",
+  "plazo": "Hasta el 30 de diciembre de 2026",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Presentar un trabajo original, inédito y sin uso de Inteligencia Artificial.",
+   "Diseño en formato vertical para reproducción en 70x50 cm, en soporte digital.",
+   "Incluir el texto obligatorio sobre el Carnaval 2027 en Tomelloso.",
+   "Aportar la plica correspondiente en sobre cerrado con los datos personales."
+  ],
+  "tags": [
+   "concurso",
+   "cartel",
+   "carnaval",
+   "tomelloso",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:14:16.477Z"
+ },
  "iaIntentos": 0
 }

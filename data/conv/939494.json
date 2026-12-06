@@ -69,6 +69,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:19.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona a las entidades privadas titulares de escuelas infantiles 0-3 años en Galicia para compensar los gastos del servicio de comedor durante el curso escolar 2026/2027. La ayuda cubre el importe equivalente a las tarifas públicas autonómicas más 25,95 euros al mes por cada niño usuario.",
+  "paraQuien": "Entidades privadas de iniciativa social titulares de escuelas infantiles 0-3 en funcionamiento en Galicia.",
+  "cuantia": "Equivalente al importe que dejan de abonar las familias en las escuelas públicas autonómicas más 25,95 euros mensuales por niño usuario, con un presupuesto total de 1.137.274,71 euros.",
+  "plazo": "Del 16 de noviembre de 2026 al 16 de diciembre de 2026.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Estar debidamente inscritas en el Registro Único de Entidades Prestadoras de Servicios Sociales (RUEPSS).",
+   "Disponer del permiso de inicio de actividades para la prestación del servicio de escuela infantil 0-3.",
+   "Acreditar que los niños asistentes cumplen con el calendario de vacunación infantil de Galicia y residen en la comunidad.",
+   "Aplicar un régimen de precios equivalente al previsto para las escuelas infantiles 0-3 públicas."
+  ],
+  "tags": [
+   "comedor",
+   "escuelas infantiles",
+   "galicia",
+   "conciliación",
+   "infancia",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:11:23.982Z"
+ },
  "iaIntentos": 0
 }

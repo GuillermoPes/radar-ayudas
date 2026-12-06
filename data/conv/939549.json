@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:02.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la participación en el Desfile Popular Máscara Callejera 2026 dentro de Carnavalcázar. Financia con premios monetarios y en especie a personas físicas y entidades que participen en el desfile. El presupuesto total es de 3430 euros.",
+  "paraQuien": "Personas físicas y entidades con personalidad jurídica.",
+  "cuantia": "Premios monetarios entre 110 y 400 euros, y premios en especie o lotes de productos típicos.",
+  "plazo": "Del 9 de noviembre al 18 de diciembre de 2026, y el 27 de diciembre de 2026 en el mismo día del desfile.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Cumplimentar la solicitud de inscripción correctamente dentro del plazo establecido.",
+   "Presentar la solicitud mediante registro telemático o presencial en los lugares indicados.",
+   "Adjuntar la ficha de terceros con los datos bancarios cuando sea necesario.",
+   "Llevar visible el dorsal asignado durante el desfile."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura",
+   "premio",
+   "desfile",
+   "alcazar de san juan"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:10:51.655Z"
+ },
  "iaIntentos": 0
 }

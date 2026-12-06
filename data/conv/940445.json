@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:39.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "La campaña Bono Consumo 2026 del Ayuntamiento de Elda financia bonos de descuento para incentivar las compras en el comercio local y la hostelería del municipio. Está destinada a personas consumidoras mayores de 18 años y cuenta con un presupuesto total de 716.815 euros. Los establecimientos adheridos actúan como entidades colaboradoras para canjear estos bonos.",
+  "paraQuien": "Comercios minoristas, autónomos y empresas de hostelería en Elda con menos de 50 trabajadores.",
+  "cuantia": "Subvención del 50% del importe de las compras realizadas con los bonos, con un máximo de 200 euros de ayuda por consumidor.",
+  "plazo": "Del 26 de octubre de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Disponer de un local comercial o de servicios abierto al público en Elda.",
+   "Cumplir con los requisitos de pequeña empresa o microempresa (menos de 50 trabajadores y volumen de negocio o balance que no supere los 10 millones de euros).",
+   "Estar al corriente de las obligaciones tributarias con la Agencia Estatal, la Hacienda municipal y la Seguridad Social.",
+   "Formalizar la solicitud y la adhesión en los plazos establecidos entre el 3 y el 8 de noviembre."
+  ],
+  "tags": [
+   "bonoconsumo",
+   "elda",
+   "comercio",
+   "hosteleria",
+   "ayudas",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:58:56.863Z"
+ },
  "iaIntentos": 0
 }

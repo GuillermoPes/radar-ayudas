@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:05.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Palafrugell dirigidas a entidades municipales para financiar actividades deportivas y extraescolares. El presupuesto total asciende a 84.000 euros distribuidos en dos líneas orientadas a apoyar el deporte base y facilitar el acceso a actividades extraescolares a menores en situación de vulnerabilidad.",
+  "paraQuien": "Entidades deportivas, AFA, AMPA y asociaciones sin ánimo de lucro de Palafrugell.",
+  "cuantia": "84.000 euros en total (64.000 euros para la Línia 1 y 20.000 euros para la Línia 2).",
+  "plazo": "Un mes a partir del día siguiente de la publicación de la convocatoria.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el Registro Municipal de Asociaciones o Entidades de Palafrugell.",
+   "Desarrollar la actividad en el municipio sin finalidad lucrativa.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de seguro de responsabilidad civil y cumplir la normativa aplicable."
+  ],
+  "tags": [
+   "deportes",
+   "extraescolares",
+   "palafrugell",
+   "subvenciones",
+   "municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:53:07.220Z"
+ },
  "iaIntentos": 0
 }

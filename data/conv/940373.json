@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:10.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia una campaña de bonos de consumo en el mercado municipal de Beasain para apoyar la actividad comercial y promocionar el consumo directo de productos locales. Está dirigida a personas físicas o jurídicas titulares de puestos en los mercados de los martes o sábados y cuenta con un presupuesto total de 10.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas titulares de puestos en los mercados municipales de Beasain.",
+  "cuantia": "10.000 euros en total para la convocatoria.",
+  "plazo": "Del 1 al 28 de enero de 2027.",
+  "finSolicitud": "2027-01-28",
+  "requisitos": [
+   "Tomar parte en el mercado del martes o del sábado.",
+   "Estar dado de alta en el Impuesto de Actividades Económicas.",
+   "No tener deudas con la Hacienda Municipal.",
+   "Estar al corriente de las obligaciones tributarias con la Hacienda Foral y con la Seguridad Social."
+  ],
+  "tags": [
+   "comercio",
+   "beasain",
+   "bonos",
+   "mercado",
+   "ayudas",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:59:23.866Z"
+ },
  "iaIntentos": 0
 }

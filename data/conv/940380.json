@@ -87,6 +87,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:06.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del IVACE destinadas a financiar actuaciones de rehabilitación energética en edificios existentes del sector terciario en la Comunitat Valenciana. Su objetivo es reducir el consumo de energía final y mejorar la eficiencia energética en al menos un 20%. El presupuesto total asciende a 22.319.310 euros.",
+  "paraQuien": "Autónomos, pymes y personas jurídicas propietarias, arrendatarias o explotadoras de edificios del sector terciario.",
+  "cuantia": "Hasta el 30% de los costes subvencionables, con incrementos adicionales según tipología de empresa y mejora energética.",
+  "plazo": "Desde el 12 de noviembre de 2026 hasta el 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Reducir el consumo de energía final en un mínimo del 20% respecto a la situación de partida.",
+   "Coste subvencionable superior a 10.000 euros.",
+   "Edificios construidos antes de 2014 ubicados en la Comunitat Valenciana.",
+   "No haber iniciado las actuaciones con anterioridad a la fecha de registro de la solicitud."
+  ],
+  "tags": [
+   "eficiencia energética",
+   "ivace",
+   "comunitat valenciana",
+   "subvención",
+   "rehabilitación",
+   "terciario"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:59:20.036Z"
+ },
  "iaIntentos": 0
 }

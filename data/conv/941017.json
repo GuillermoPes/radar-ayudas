@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:30.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del XV Concurso de Fotografía de Semana Santa 2027 del Ayuntamiento de El Bonillo para premiar obras fotográficas sobre las cofradías, imágenes, tronos y procesiones del municipio. Va dirigida a personas físicas y cuenta con un presupuesto total de 450 euros repartido en varios premios.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "450,00 euros en total (Primer premio de 200 euros, segundo de 100 euros y tres accésit de 50 euros cada uno).",
+  "plazo": "Desde la publicación del extracto en el BOP hasta el 8 de enero de 2027.",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Presentar un máximo de 10 trabajos por autor en soporte digital CD con formato JPG, resolución mínima de 300 ppp y tamaño DIN A3.",
+   "El tema debe centrarse en las cofradías, imágenes, tronos y procesiones de la Semana Santa de El Bonillo.",
+   "Las obras deben ser originales, inéditas y no haber sido premiadas con anterioridad en ningún otro concurso.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "fotografia",
+   "semana santa",
+   "cultura",
+   "concurso",
+   "el bonillo",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:54:03.710Z"
+ },
  "iaIntentos": 0
 }

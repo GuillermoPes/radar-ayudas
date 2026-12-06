@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:29.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia la creatividad en la decoración y escaparatismo navideño de comercios, hostelería y establecimientos de decoración o floristería en Elche. Cuenta con un presupuesto total de 10.000 euros repartidos en diferentes premios económicos por categorías.",
+  "paraQuien": "Pequeñas y medianas empresas, autónomos y personas jurídicas con establecimiento abierto al público a pie de calle en Elche.",
+  "cuantia": "Un total de 10.000 euros en premios con cuantías que van desde los 250 hasta los 2.000 euros según la categoría y el puesto obtenido.",
+  "plazo": "Del 4 de noviembre de 2026 al 7 de diciembre de 2026.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Tener tienda física y domicilio social en Elche y estar abierto regularmente al público a pie de calle.",
+   "No tener la consideración de gran superficie comercial.",
+   "Incluir motivos navideños en el escaparate, ambientación o decoración interior.",
+   "Presentar el formulario de inscripción junto con tres fotografías del establecimiento decorado."
+  ],
+  "tags": [
+   "escaparatismo",
+   "navidad",
+   "comercio",
+   "hostelería",
+   "elche",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:14:40.656Z"
+ },
  "iaIntentos": 0
 }

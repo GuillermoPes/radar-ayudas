@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:16.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de El Bonillo convoca el concurso de iluminación navideña para fomentar la participación ciudadana en la decoración de viviendas. Se premian las mejores decoraciones de fachadas, balcones o patios bajo dos temáticas posibles. El presupuesto total destinado a premios asciende a 1.200 euros.",
+  "paraQuien": "Personas físicas con poder sobre una vivienda ubicada en el casco urbano de El Bonillo.",
+  "cuantia": "1.200,00 euros en total, con premios de hasta 400 euros y lotes navideños.",
+  "plazo": "Del 8 al 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Tener poder bastante sobre una vivienda ubicada en el casco urbano de El Bonillo con fachada a la vía pública.",
+   "Elegir una de las temáticas establecidas: Navidad tradicional o Navidad fantástica.",
+   "Mantener la decoración expuesta e iluminada de 20:00 a 23:00 horas entre el 22 de diciembre de 2026 y el 6 de enero de 2027.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "ayuntamiento",
+   "el bonillo",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:53:44.998Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:22.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Villanueva de Algaidas para la recuperación y adecuación de viviendas antiguas. El presupuesto total asciende a 14.000 euros y está dirigido a personas físicas sin actividad económica. El plazo finaliza el 31 de diciembre de 2026 o hasta agotar la consignación presupuestaria.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "14.000 euros de presupuesto total.",
+  "plazo": "20 días desde su publicación en el BOPMA y hasta el fin de la consignación presupuestaria.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Aportar la documentación de la actuación a realizar y escrituras de propiedad del inmueble.",
+   "Justificar la antigüedad de la vivienda mediante certificado catastral, fin de obra o escrituras.",
+   "Presentar el certificado de cuenta corriente y la declaración responsable firmada.",
+   "No haber recibido ayudas en anteriores convocatorias de este tipo por parte del Ayuntamiento."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "vivienda",
+   "rehabilitacion",
+   "malaga",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:20:34.851Z"
+ },
  "iaIntentos": 0
 }

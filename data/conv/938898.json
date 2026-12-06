@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:51.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria concede becas para compensar el coste de asistencia y transporte a los alumnos participantes en el proyecto de formación profesional adaptada Itinerarios Formativos de Capacitación +21. Está dirigida a jóvenes desempleados con discapacidad intelectual en centros educativos públicos de Canarias. La cuantía es de 10 euros por día de asistencia efectiva.",
+  "paraQuien": "Alumnado participante en el proyecto Itinerarios Formativos de Capacitación +21 en Canarias.",
+  "cuantia": "10 euros por día de asistencia a la formación.",
+  "plazo": "10 días hábiles a contar desde el día siguiente de la publicación de la Orden.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de 21 años y menor de 30 años.",
+   "Estar desempleado y dado de alta como demandante de empleo.",
+   "Tener una discapacidad intelectual reconocida igual o superior al 33%.",
+   "Estar matriculado en el Itinerario Formativo de Capacitación +21 durante el curso 2025/2026."
+  ],
+  "tags": [
+   "becas",
+   "formación profesional",
+   "discapacidad",
+   "canarias",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:16:54.979Z"
+ },
  "iaIntentos": 0
 }

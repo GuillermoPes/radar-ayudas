@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:44.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del III Concurso de Ensayo de la Universidad Rey Juan Carlos sobre trabajo, tiempo e inteligencia artificial. Está dirigida a miembros de la comunidad universitaria y reparte un total de 1.000 euros divididos en tres premios.",
+  "paraQuien": "Miembros de la comunidad universitaria de la URJC.",
+  "cuantia": "1.000 euros en total (primer premio de 500 €, segundo de 300 € y tercer premio de 200 €).",
+  "plazo": "20 días hábiles a partir del día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Pertenecer a la comunidad universitaria de la URJC.",
+   "Presentar un ensayo original, inédito y escrito en castellano con una extensión de entre 10 y 20 páginas.",
+   "No haber utilizado inteligencia artificial, ni total ni parcialmente, en la obra presentada.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ensayo",
+   "inteligencia artificial",
+   "universidad",
+   "premios",
+   "madrid",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:46.014Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:46.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este convenio financia actividades de promoción y difusión de la raza del Toro de Lidia a través de la tauromaquia en la provincia de Córdoba. Está dirigido a personas jurídicas sin actividad económica y cuenta con una cuantía total de 15.000 euros aportados íntegramente por la Diputación Provincial.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "15.000 euros",
+  "plazo": "Un año natural desde la firma del convenio",
+  "finSolicitud": "2027-10-25",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación provincial",
+   "No estar incurso en las prohibiciones del artículo 13 de la Ley 38/2003 General de Subvenciones",
+   "Justificar los gastos realizados conforme al presupuesto establecido"
+  ],
+  "tags": [
+   "toro de lidia",
+   "diputación de córdoba",
+   "ganadería",
+   "subvención nominativa",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:21:11.052Z"
+ },
  "iaIntentos": 0
 }

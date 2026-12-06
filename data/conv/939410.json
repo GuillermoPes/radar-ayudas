@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:45.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Archidona convoca el XXVII Concurso de Relato Corto Ochavada 2027 para fomentar la creación literaria. Está dirigido a personas naturales o residentes en la provincia de Málaga. Los premios varían según la categoría, incluyendo cuantías en metálico de hasta 299 euros y lotes de material bibliográfico.",
+  "paraQuien": "Personas naturales o residentes en la provincia de Málaga.",
+  "cuantia": "Premios en metálico (299 euros para el primer premio adulto, 200 euros para el segundo y 150 euros para el tercero) y lotes de material bibliográfico y mochilas valorados en 80 euros para las categorías escolares.",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria en el BOPMA hasta el 19 de marzo de 2027.",
+  "finSolicitud": "2027-03-19",
+  "requisitos": [
+   "Presentar un relato inédito, de tema libre y escrito en lengua castellana.",
+   "Ser persona natural o residente en la provincia de Málaga.",
+   "Cumplir con la extensión establecida entre tres y diez hojas.",
+   "Estar al corriente con la hacienda municipal para recibir los premios."
+  ],
+  "tags": [
+   "cultura",
+   "premios",
+   "literatura",
+   "málaga",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:13:35.166Z"
+ },
  "iaIntentos": 0
 }

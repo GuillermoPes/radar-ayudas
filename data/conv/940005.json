@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:02.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas económicas a los municipios y Eatims de Ciudad Real para colaborar en la conservación, mantenimiento y vigilancia de los colegios públicos durante el curso escolar 2026/2027. El presupuesto total asciende a 1.693.185,00 euros con una cuantía base de 8.683,00 euros por centro educativo. Está destinada a entidades locales de la provincia.",
+  "paraQuien": "Municipios, organismos autónomos y entidades de ámbito territorial inferior al municipio (Eatims) de la provincia de Ciudad Real.",
+  "cuantia": "1.693.185,00 euros en total, con una asignación de 8.683,00 euros por cada CEIP o CRA.",
+  "plazo": "El plazo de presentación finaliza el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Pertenecer a un municipio, organismo autónomo o Eatim de la provincia de Ciudad Real.",
+   "Presentar la solicitud y la documentación por medios electrónicos utilizando certificado digital.",
+   "Aportar la solicitud-memoria descriptiva del programa y la certificación del acuerdo de aprobación.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas",
+   "colegios",
+   "mantenimiento",
+   "ciudad real",
+   "diputación",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:02:49.778Z"
+ },
  "iaIntentos": 0
 }

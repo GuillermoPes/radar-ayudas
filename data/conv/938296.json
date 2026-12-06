@@ -74,6 +74,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:56.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la recogida y transporte de residuos domésticos en municipios de menos de 2.500 habitantes de la Comunidad de Madrid. Cuenta con un presupuesto total de 1.300.000 euros destinado a personas jurídicas que no desarrollan actividad económica. La ayuda cubre los costes de prestación del servicio según criterios de población.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1.300.000 euros en total.",
+  "plazo": "Un mes desde el día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer al ámbito territorial de la Comunidad de Madrid.",
+   "Prestar el servicio en municipios de menos de 2.500 habitantes.",
+   "Cumplir con los criterios técnicos mínimos de calidad.",
+   "Presentar la cuenta justificativa simplificada."
+  ],
+  "tags": [
+   "residuos",
+   "medio ambiente",
+   "madrid",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:22:02.240Z"
+ },
  "iaIntentos": 0
 }

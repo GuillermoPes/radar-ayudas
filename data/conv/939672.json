@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:38.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Concurso de Coros y Campanilleros de la Navidad 2026 del Distrito Triana organizada por el Ayuntamiento de Sevilla. Financia premios económicos de hasta 150 euros y placas cerámicas para grupos musicales participantes. Va dirigida a grupos musicales de entidades, parroquias, colegios, hermandades y particulares.",
+  "paraQuien": "Grupos musicales pertenecientes a entidades, parroquias, colegios, hermandades y particulares.",
+  "cuantia": "200 euros en total distribuidos en tres premios (1º premio de 150 euros y placa, 2º premio de 50 euros y placa, y 3º premio con placa cerámica).",
+  "plazo": "Del 1 de diciembre de 2026 al 13 de diciembre de 2026.",
+  "finSolicitud": "2026-12-13",
+  "requisitos": [
+   "Pertenecer a grupos musicales de entidades, parroquias, colegios, hermandades o ser particulares.",
+   "Presentar la solicitud de inscripción a través de la Sede Electrónica del Ayuntamiento de Sevilla.",
+   "Enviar copia de la solicitud presentada electrónicamente al correo distrito.triana@sevilla.org.",
+   "Indicar en la solicitud los datos de contacto, NIF o CIF y la cuenta bancaria para el ingreso."
+  ],
+  "tags": [
+   "sevilla",
+   "cultura",
+   "concurso",
+   "navidad",
+   "coros",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:10:15.259Z"
+ },
  "iaIntentos": 0
 }

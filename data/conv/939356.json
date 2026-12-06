@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:05.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos de matriculación para jóvenes que realicen cursos de monitor/a o director/a de tiempo libre en Navarra. El importe subvencionado depende de la renta per cápita de la unidad familiar, con un límite máximo de 500 euros por solicitante.",
+  "paraQuien": "Jóvenes residentes en Navarra menores de 31 años que realicen cursos de tiempo libre.",
+  "cuantia": "Hasta el 100% del coste de la matrícula con un límite máximo de 500 euros por persona solicitante, según tramos de renta.",
+  "plazo": "Desde el día siguiente a la publicación en el Boletín Oficial de Navarra hasta el 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Residir en Navarra en el momento de presentar la solicitud.",
+   "No haber cumplido los 31 años en el momento de la solicitud.",
+   "Haber iniciado un curso de monitor/a o director/a de tiempo libre en escuelas oficialmente reconocidas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "juventud",
+   "navarra",
+   "formación",
+   "tiempo libre",
+   "subvención",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:14:19.714Z"
+ },
  "iaIntentos": 0
 }

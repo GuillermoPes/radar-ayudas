@@ -53,6 +53,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:48.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del XXIV Premio Josep Vivó de glosa escrita promovida por el Consell Insular de Menorca. Financia la creación literaria para fomentar y salvaguardar este elemento del patrimonio cultural immaterial de Menorca. El importe global máximo de la convocatoria es de 3.350 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3.350 €",
+  "plazo": "Del 18 de noviembre de 2026 al 15 de diciembre de 2026",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con las bases reguladoras publicadas en el BOIB núm. 150 de 13 de noviembre de 2025"
+  ],
+  "tags": [
+   "cultura",
+   "menorca",
+   "premio",
+   "literatura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:49.895Z"
+ },
  "iaIntentos": 0
 }

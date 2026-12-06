@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:41.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alginet convoca ayudas directas para paliar los daños causados por la DANA, divididas en dos líneas: una compensación de 300 euros por la pérdida de bienes de primera necesidad y otra para sufragar gastos de terapias acuáticas por el cierre de la piscina municipal. El presupuesto total asciende a 568.868,86 euros destinados a personas afectadas.",
+  "paraQuien": "Personas físicas residentes en Alginet afectadas por la DANA o con discapacidad que realizaban terapias acuáticas.",
+  "cuantia": "568.868,86 euros en total (300 euros fijos para la línea primera y el coste acreditado para la línea segunda).",
+  "plazo": "15 días hábiles a contar a partir del día siguiente de la publicación de la convocatoria en el BOP.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Tener residencia efectiva y habitual en el municipio de Alginet.",
+   "Haber sido beneficiario de las ayudas de la Generalitat Valenciana por la DANA (para la línea primera) o tener reconocida discapacidad (para la línea segunda).",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley 38/2003.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "dana",
+   "ayudas",
+   "alginet",
+   "servicios sociales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:02:29.892Z"
+ },
  "iaIntentos": 0
 }

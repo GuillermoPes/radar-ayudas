@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:52.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Jaén convoca el Premio de Medio Ambiente 2027 centrado en la infraestructura verde y biodiversidad. Está dirigido a centros educativos de la provincia para financiar proyectos de concienciación y sensibilización ambiental. El presupuesto total asciende a 24.000 euros distribuidos en varios premios.",
+  "paraQuien": "Centros educativos de la provincia de Jaén.",
+  "cuantia": "Primer premio de 3.000 euros, segundo premio de 2.000 euros y accésit de 1.000 euros.",
+  "plazo": "Desde el día siguiente de la publicación en el BOP hasta el 30 de abril de 2027.",
+  "finSolicitud": "2027-04-30",
+  "requisitos": [
+   "Pertenecer a un centro educativo de la provincia de Jaén.",
+   "Presentar un equipo de trabajo compuesto por alumnado de una misma categoría.",
+   "Realizar trabajos sobre infraestructura verde y biodiversidad.",
+   "Presentar la solicitud y los trabajos en formato digital en el Registro Electrónico General de la Diputación."
+  ],
+  "tags": [
+   "medio ambiente",
+   "jaén",
+   "premio",
+   "educación",
+   "biodiversidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:21:59.194Z"
+ },
  "iaIntentos": 0
 }

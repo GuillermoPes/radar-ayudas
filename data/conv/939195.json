@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:42.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar la ejecución de operaciones de formación en la Escuela de Hostelería de la Ciudad Autónoma de Melilla para el periodo 2026-27. Está dirigida a entidades e instituciones especializadas y cubre hasta el 100% de los costes elegibles con un presupuesto total de 396.000 euros.",
+  "paraQuien": "Entidades e instituciones con personalidad jurídica propia y especializadas en formación en hostelería y turismo.",
+  "cuantia": "Hasta el 100% del coste elegible de las operaciones formativas, con un presupuesto global de la convocatoria de 396.000 euros.",
+  "plazo": "30 días hábiles a contar desde el día siguiente a la publicación del extracto en el BOME.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Tener personalidad jurídica propia y estar especializada en el ámbito de la formación en Hostelería y Turismo.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Acreditar solvencia económica mediante informe emitido por la entidad financiera.",
+   "Disponer de los medios materiales y personales suficientes para desarrollar la actividad."
+  ],
+  "tags": [
+   "hosteleria",
+   "formacion",
+   "melilla",
+   "empleo",
+   "subvencion",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:15:23.735Z"
+ },
  "iaIntentos": 0
 }

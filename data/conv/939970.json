@@ -44,6 +44,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:14.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Navalmoral de la Mata financia la celebración del XXXI Certamen Relatos Breves 8 de Marzo del año 2027. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 1.700 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1.700 euros",
+  "plazo": "Hasta el 2 de febrero de 2027",
+  "finSolicitud": "2027-02-02",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Participar en el certamen de relatos breves"
+  ],
+  "tags": [
+   "cultura",
+   "relatos",
+   "navalmoral de la mata",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:03:36.097Z"
+ },
  "iaIntentos": 0
 }

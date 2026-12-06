@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:52.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para la selección de establecimientos comerciales de proximidad participantes en la campaña de bonos \"Consume Rural\" de la Diputación de Segovia. Financia la reactivación del comercio minorista mediante bonos descuento para clientes con un presupuesto total de 100.000 euros.",
+  "paraQuien": "Comercios minoristas ubicados en municipios de la provincia de Segovia con menos de 20.000 habitantes.",
+  "cuantia": "100.000,00 euros (hasta 100 establecimientos admitidos, con un cupo inicial de 100 bonos de 10 euros cada uno por comercio).",
+  "plazo": "Desde el día siguiente de la publicación del extracto en el BOP de Segovia hasta el 8 de enero de 2027.",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Tener local afecto a la actividad económica en una entidad local de la provincia de Segovia con población inferior a 20.000 habitantes.",
+   "Estar en situación de alta en la Agencia Tributaria y en la Seguridad Social.",
+   "Disponer de la documentación y permisos necesarios para ejercer la actividad.",
+   "No ser filial de grandes empresas de implantación nacional e internacional con más de 10 trabajadores."
+  ],
+  "tags": [
+   "comercio",
+   "segovia",
+   "bonos",
+   "consumo",
+   "ayudas",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:52:51.728Z"
+ },
  "iaIntentos": 0
 }

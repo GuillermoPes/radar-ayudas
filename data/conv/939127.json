@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:01.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia las obras del proyecto de apertura de la calle Es Cubells, apertura de la calle Font i Quer y adecuación de intersecciones en Ibiza. Está dirigida al Ayuntamiento de Ibiza y cuenta con un presupuesto máximo de 480.749,77 euros para mejorar las infraestructuras municipales.",
+  "paraQuien": "Ayuntamiento de Ibiza",
+  "cuantia": "480.749,77 euros",
+  "plazo": "Vigencia de tres años a partir de la firma del convenio",
+  "finSolicitud": "2030-10-29",
+  "requisitos": [
+   "Ser una entidad jurídica sin actividad económica",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social",
+   "Ejecutar y justificar las obras conforme a la normativa vigente",
+   "Garantizar la publicidad institucional de la financiación"
+  ],
+  "tags": [
+   "obras",
+   "infraestructura",
+   "ayuntamiento",
+   "ibiza",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:16:02.806Z"
+ },
  "iaIntentos": 0
 }

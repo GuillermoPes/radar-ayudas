@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:56.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de interés sociosanitario desarrollados por asociaciones en San Pedro del Pinatar. Va dirigida a entidades sin ánimo de lucro locales para mejorar la calidad de vida de enfermos y familiares. Cuenta con un presupuesto total de 35.000,00 euros.",
+  "paraQuien": "Asociaciones locales sin ánimo de lucro del municipio de San Pedro del Pinatar.",
+  "cuantia": "35.000,00 euros en total para la convocatoria.",
+  "plazo": "10 días naturales desde la publicación del anuncio en el BORM.",
+  "finSolicitud": "2027-01-03",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro pertinente.",
+   "Tener implantación en el municipio de San Pedro del Pinatar con domicilio o delegación social.",
+   "Ser entidades asociativas sin ánimo de lucro con objeto estatutario sociosanitario.",
+   "Estar al corriente en obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "sociosanitario",
+   "asociaciones",
+   "san pedro del pinatar",
+   "subvencion",
+   "bienestar social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:54:20.328Z"
+ },
  "iaIntentos": 0
 }

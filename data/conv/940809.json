@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:54.534Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el Concurso de Decoración Navideña 2026 del Ayuntamiento de Monistrol de Montserrat. Está dirigida a residentes y comercios locales para fomentar la creatividad y el comercio de proximidad mediante la ornamentación visible desde la vía pública. La cuantía global máxima es de 300,00 euros.",
+  "paraQuien": "Personas físicas residentes y titulares de establecimientos comerciales en Monistrol de Montserrat.",
+  "cuantia": "Cuantía global máxima de 300,00 euros, IVA incluido.",
+  "plazo": "Hasta el 18 de diciembre incluido.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ser mayor de edad y residir en el municipio o disponer legítimamente de una vivienda, o ser titular de un establecimiento comercial en Monistrol de Montserrat.",
+   "Realizar una decoración navideña visible desde la vía pública."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "navidad",
+   "concurso",
+   "comercio",
+   "monistrol"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:57:11.700Z"
+ },
  "iaIntentos": 0
 }

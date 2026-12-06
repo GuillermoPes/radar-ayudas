@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:19.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para fotógrafos profesionales y aficionados cuyas obras reflejen las Fiestas de Moros y Cristianos y Beneixama durante el año 2026. El presupuesto total asciende a 450 euros distribuidos en dos premios principales. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Fotógrafos profesionales y aficionados que sean personas físicas.",
+  "cuantia": "450 euros en total (primer premio de 300 euros y segundo premio de 150 euros)",
+  "plazo": "Desde el día siguiente a la publicación de las bases hasta el 1 de febrero de 2027 a las 13:30 horas",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Presentar fotografías originales, inéditas y realizadas durante todo el año 2026.",
+   "Tratar la temática de las Fiestas de Moros y Cristianos o Beneixama en todas sus facetas.",
+   "Aportar la documentación requerida incluyendo solicitud y declaración responsable (Anexo I) y mantenimiento de terceros (Anexo II) o certificado de titularidad bancaria.",
+   "Cumplir con las modalidades y formatos de presentación física y digital establecidos."
+  ],
+  "tags": [
+   "fotografia",
+   "cultura",
+   "concurso",
+   "beneixama",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:22:18.734Z"
+ },
  "iaIntentos": 0
 }

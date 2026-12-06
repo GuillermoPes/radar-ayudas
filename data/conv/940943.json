@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:58.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Murcia premia los mejores Trabajos de Fin de Grado (TFG) y de Fin de Máster (TFM) relacionados con la logística y el transporte sostenible. Va dirigida a estudiantes que hayan defendido su trabajo durante el curso 2026/2027. Cada uno de los dos premios cuenta con una dotación económica de 500 euros.",
+  "paraQuien": "Estudiantes que hayan defendido su TFG o TFM en la Universidad de Murcia durante el curso 2026/2027.",
+  "cuantia": "500 euros por cada modalidad (dos premios en total, con un presupuesto global de 1.000 euros).",
+  "plazo": "Hasta el 15 de septiembre de 2027.",
+  "finSolicitud": "2027-09-15",
+  "requisitos": [
+   "Haber defendido el TFG o TFM en la Universidad de Murcia durante el curso 2026/2027.",
+   "Presentar el trabajo en temática relacionada con la logística, transporte sostenible, digitalización o eficiencia energética.",
+   "Presentar la solicitud a través del Registro Electrónico de la Universidad de Murcia junto con el anexo I, anexo II y la versión ciega del trabajo."
+  ],
+  "tags": [
+   "universidad",
+   "premios",
+   "tfg",
+   "tfm",
+   "logistica",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:54:24.487Z"
+ },
  "iaIntentos": 0
 }

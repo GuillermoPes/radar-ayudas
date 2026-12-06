@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:08.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda destinada al pago parcial del alquiler de vivienda habitual para jóvenes de entre 18 y 35 años en Castellbisbal. El importe es de 200 euros mensuales durante un máximo de 24 meses, con una cuantía máxima por vivienda de 4.800 euros.",
+  "paraQuien": "Jóvenes entre 18 y 35 años empadronados en Castellbisbal que sean titulares de un contrato de alquiler.",
+  "cuantia": "200 euros mensuales durante un máximo de 24 meses (hasta 4.800 euros en total por vivienda).",
+  "plazo": "Hasta las 14:00 horas del 31/12/2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Tener entre 18 y 35 años en el momento de la solicitud.",
+   "Estar empadronado en Castellbisbal al menos un año antes de la solicitud y en la vivienda objeto de la ayuda.",
+   "Disponer de una fuente de ingresos (salario, autónomo o pensión) que garantice el pago del alquiler y no superar los límites de ingresos establecidos.",
+   "No ser propietario ni arrendador de otra vivienda y estar al corriente de pagos con el Ayuntamiento."
+  ],
+  "tags": [
+   "alquiler",
+   "jovenes",
+   "vivienda",
+   "ayuntamiento",
+   "castellbisbal",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:03:10.977Z"
+ },
  "iaIntentos": 0
 }

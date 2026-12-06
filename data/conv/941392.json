@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:06.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de minimis dirigidas a cubrir los gastos generales y de funcionamiento de los mataderos en Illes Balears por la prestación del servicio de interés económico general. La convocatoria cuenta con un presupuesto total de 300.000 euros financiado íntegramente por la comunidad autónoma.",
+  "paraQuien": "Titulares de escorxadores en las Illes Balears inscritos en el RGSEAA.",
+  "cuantia": "Importe máximo de 300.000,00 euros en total, con un límite de hasta 250.000,00 euros por persona beneficiaria y un mínimo de 10.000,00 euros según baremo de animales sacrificados.",
+  "plazo": "Del 18 de noviembre de 2026 al 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Ser titular de un matadero en Illes Balears inscrito en el RGSEAA para el sacrificio de especies autorizadas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber efectuado y pagado las gastos elegibles durante el año 2025 necesarios para prestar el servicio público.",
+   "Cumplir con la normativa de minimis y no incurrir en las prohibiciones de la ley de subvenciones."
+  ],
+  "tags": [
+   "mataderos",
+   "illes balears",
+   "ganadería",
+   "subvención",
+   "minimis",
+   "fogaiba"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:51:26.046Z"
+ },
  "iaIntentos": 0
 }

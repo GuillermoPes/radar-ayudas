@@ -53,6 +53,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:59.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Departament de Drets Socials i Inclusió en Cataluña financia el reembolso de la prestación de orfandad para 2026. Cuenta con un presupuesto total de 379.390,90 euros y se dirige a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "379.390,90 euros",
+  "plazo": "Del 2026-01-01 al 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Cumplir con los requisitos establecidos en la convocatoria oficial."
+  ],
+  "tags": [
+   "orfandad",
+   "prestación",
+   "social",
+   "cataluña",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:14:11.742Z"
+ },
  "iaIntentos": 0
 }

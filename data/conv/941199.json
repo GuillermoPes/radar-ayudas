@@ -84,6 +84,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:49.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de León convoca ayudas para emprendedores y pymes dentro de la Convocatoria Emprendedores 2026. El presupuesto total asciende a 300.000 euros para financiar proyectos económicos en la región de León.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en la provincia de León.",
+  "cuantia": "Presupuesto total de la convocatoria de 300.000 euros.",
+  "plazo": "Del 1 de enero de 2027 al 31 de marzo de 2027.",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Estar dado de alta como PYME o persona física con actividad económica.",
+   "Desarrollar la actividad en la provincia de León.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Completar la ficha bancaria de terceros aportada por la entidad financiera."
+  ],
+  "tags": [
+   "emprendedores",
+   "pyme",
+   "leon",
+   "subvencion",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:52:37.754Z"
+ },
  "iaIntentos": 0
 }

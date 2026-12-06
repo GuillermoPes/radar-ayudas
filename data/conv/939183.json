@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:46.911Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Cuenca subvenciona con un presupuesto total de 40.000 euros el desarrollo del proyecto de trabajo con apoyo para personas con síndrome de down. Está dirigida a entidades que no desarrollan actividad económica en el sector de actividades sanitarias y de servicios sociales. La concesión se realiza de forma directa.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en Cuenca.",
+  "cuantia": "Hasta agotar el presupuesto total de 40.000 euros.",
+  "plazo": "No especificado",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Desarrollar el proyecto de trabajo con apoyo para personas con síndrome de down",
+   "Pertenecer al sector de actividades sanitarias y de servicios sociales",
+   "Estar ubicado en la región de Cuenca"
+  ],
+  "tags": [
+   "cuenca",
+   "sindrome de down",
+   "servicios sociales",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:15:31.356Z"
+ },
  "iaIntentos": 0
 }

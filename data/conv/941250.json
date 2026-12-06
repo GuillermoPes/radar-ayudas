@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:37.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia a empresas y organismos equiparados del sector privado que hayan participado en la formación práctica del alumnado de ciclos formativos de Grados D y E de Formación Profesional en Canarias durante el curso 2025/2026. La cuantía se calcula a razón de 3,50 euros por cada hora de estancia efectiva del alumnado en la empresa. El presupuesto total de la convocatoria asciende a 1.994.225 euros.",
+  "paraQuien": "Empresas y organismos equiparados del sector privado con centro de trabajo en Canarias que hayan acogido alumnado de FP dual en el curso 2025/2026.",
+  "cuantia": "3,50 euros por cada hora de estancia efectiva del alumnado acogido en la empresa.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación de la Orden en el Boletín Oficial de Canarias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber participado en la formación del alumnado de ciclos formativos de grados D y E durante el curso 2025/2026 aportando el convenio y el plan de formación en vigor.",
+   "Que la actividad formativa se haya desarrollado en una empresa u organismo equiparado del sector privado con centro de trabajo radicado en Canarias.",
+   "Cumplir los requisitos generales para obtener la condición de beneficiario según el artículo 13 de la Ley 38/2003.",
+   "Presentar la solicitud y la documentación requerida a través de la sede electrónica de la Administración Pública de la Comunidad Autónoma de Canarias."
+  ],
+  "tags": [
+   "canarias",
+   "formacion profesional",
+   "empleo",
+   "subvencion",
+   "autonomos",
+   "empresas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:52:19.757Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:24.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Beasain convoca subvenciones dirigidas a familias en situación de vulnerabilidad económica para sufragar los gastos de participación de menores de 2 a 16 años en actividades culturales, deportivas y de ocio en euskera durante el curso 2026-2027. El presupuesto total de la convocatoria asciende a 15.000,00 euros.",
+  "paraQuien": "Personas progenitoras o tutoras legales de menores de entre 2 y 16 años en situación de vulnerabilidad económica en Beasain.",
+  "cuantia": "Hasta el 100% del gasto realizado según los tramos de ingresos de la unidad convivencial vinculados a las Ayudas de Emergencia Social, con un presupuesto total de 15.000,00 euros.",
+  "plazo": "Desde el día siguiente a la publicación de las bases en el BOG hasta el 30/09/2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Estar empadronado/a en Beasain y tener entre 2 y 16 años.",
+   "Estar matriculado/a en actividades organizadas por asociaciones o centros del municipio en euskera para el curso 2026-2027.",
+   "Cumplir con los límites de ingresos y patrimonio establecidos en la convocatoria.",
+   "Completar una asistencia mínima del 75% en la actividad subvencionada."
+  ],
+  "tags": [
+   "ayudas",
+   "beasain",
+   "infancia",
+   "cultura",
+   "deporte",
+   "euskera"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:00:12.870Z"
+ },
  "iaIntentos": 0
 }

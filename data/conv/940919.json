@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:09.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia trabajos de restauración y prevención de daños tras el incendio de la Bisbal d'Empordà. Está destinada a personas jurídicas que no desarrollan actividad económica en Girona. El presupuesto total de la convocatoria es de 59.053,87 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "59053.87 euros",
+  "plazo": "Del 2026-09-01 al 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Pertenecer al sector de agricultura, ganadería, silvicultura y pesca",
+   "Estar ubicado en la región de Girona",
+   "Cumplir con los requisitos establecidos en la convocatoria"
+  ],
+  "tags": [
+   "subvencion",
+   "girona",
+   "incendio",
+   "restauracion",
+   "prevencion",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:55:06.552Z"
+ },
  "iaIntentos": 0
 }

@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:15.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tomelloso convoca el Concurso Local de Máscara Espontánea del Carnaval 2027 para premiar la originalidad y caracterización en categorías individual, pareja y grupo. Se otorgan múltiples premios económicos por categoría para participantes locales mayores de 16 años.",
+  "paraQuien": "Personas de la localidad mayores de 16 años.",
+  "cuantia": "Premios económicos entre 50 y 450 euros según categoría (Individual, Pareja y Grupo).",
+  "plazo": "Hasta las 12:00 horas del viernes 5 de febrero de 2027.",
+  "finSolicitud": "2027-02-05",
+  "requisitos": [
+   "Ser mayor de 16 años y de la localidad.",
+   "Realizar la inscripción presencial en el Departamento de Servicios Culturales.",
+   "Presentar autorización paterna o de tutor legal en caso de tener entre 16 y 18 años.",
+   "Aportar relación de participantes con nombre, apellidos y DNI."
+  ],
+  "tags": [
+   "carnaval",
+   "concurso",
+   "premios",
+   "tomelloso",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:14:34.065Z"
+ },
  "iaIntentos": 0
 }

@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:29.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Beasain para financiar los gastos de matriculación en cursos de euskera impartidos por euskaltegis homologados durante el curso 2026-2027. Están dirigidas a personas físicas empadronadas y cubren desde el 50% hasta el 100% del importe según el nivel o la situación económica del solicitante. El presupuesto total asciende a 37.000 euros.",
+  "paraQuien": "Personas físicas mayores de 16 años y empadronadas en Beasain que cursen estudios de euskera.",
+  "cuantia": "37.000 euros en total, cubriendo el 100% de la matrícula para niveles A1 a C1 (50% para C2) o supuestos específicos de desempleo y vulnerabilidad.",
+  "plazo": "Desde el día siguiente a la publicación en el BOG hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar empadronado en Beasain durante el periodo de duración del curso.",
+   "Ser mayor de 16 años al finalizar el curso.",
+   "Acreditar una asistencia mínima del 85% (90% en el caso de desempleados).",
+   "Haber abonado el importe de la matrícula."
+  ],
+  "tags": [
+   "euskera",
+   "beasain",
+   "formación",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:00:31.373Z"
+ },
  "iaIntentos": 0
 }

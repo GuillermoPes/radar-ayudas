@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:17.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en especie destinada a financiar la adquisición de novedades editoriales en catalán o occitano para las bibliotecas del Sistema de Lectura Pública de Cataluña. Cuenta con un presupuesto total de 3.740.000 euros y va dirigida a entidades u organismos gestores de bibliotecas públicas. Las cuantías varían según la población del municipio donde se ubique la biblioteca.",
+  "paraQuien": "Entidades públicas titulares de bibliotecas del Sistema de Lectura Pública de Cataluña",
+  "cuantia": "Entre 2.500 y 464.500 euros según los habitantes del municipio, o importes fijos de 4.000 euros para servicios móviles y 8.000 euros para capitales de provincia con una sola biblioteca.",
+  "plazo": "Del 17 de noviembre al 17 de diciembre de 2026",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Presentar la solicitud de forma telemática a través de la extranet EACAT",
+   "Disponer del certificado digital T-CAT del representante legal",
+   "Destinar la ayuda a bibliotecas del Sistema de Lectura Pública de Cataluña",
+   "Cumplir con la normativa general de subvenciones"
+  ],
+  "tags": [
+   "bibliotecas",
+   "cataluña",
+   "cultura",
+   "editorial",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:56:42.332Z"
+ },
  "iaIntentos": 0
 }

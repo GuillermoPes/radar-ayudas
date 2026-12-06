@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:41.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvencion en regimen de concurrencia competitiva destinada a financiar la organizacion de festivales y ciclos de cultura popular y tradicional para el ano 2027. La dotacion maxima es de 1.557.500,00 euros distribuidos entre las anualidades de 2027 y 2028. Las solicitudes deben presentarse de forma electronica en el plazo establecido.",
+  "paraQuien": "Personas juridicas que no desarrollan actividad economica y entidades legitimadas segun las bases.",
+  "cuantia": "1.557.500,00 euros",
+  "plazo": "Del 26 de noviembre al 15 de diciembre de 2026",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Cumplir las bases generales y especificas reguladoras de la convocatoria.",
+   "Presentar la solicitud por via electronica utilizando los sistemas de firma admitidos.",
+   "Organizar festivales y ciclos de cultura popular y tradicional para el ano 2027.",
+   "Disponer de los mecanismos de identificacion y firma electronica requeridos."
+  ],
+  "tags": [
+   "cultura",
+   "festival",
+   "subvencion",
+   "cataluna",
+   "tradicional"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:14:58.303Z"
+ },
  "iaIntentos": 0
 }

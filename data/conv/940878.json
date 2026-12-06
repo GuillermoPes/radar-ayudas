@@ -69,6 +69,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:23.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia el pago del alquiler de un local comercial vacío situado en Irura para personas emprendedoras que deseen poner en marcha una nueva actividad económica. La cuantía total presupuestada es de 2.000 euros para apoyar la creación de negocios en el municipio.",
+  "paraQuien": "Personas emprendedoras y autónomos que quieran poner en marcha una nueva actividad económica en un local en Irura.",
+  "cuantia": "2.000 €",
+  "plazo": "Desde el día siguiente de la fecha de publicación hasta el 30 de diciembre de 2026",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Los señalados en el art. 3 de la Ordenanza municipal"
+  ],
+  "tags": [
+   "irura",
+   "alquiler",
+   "emprendedores",
+   "comercio",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:56:46.027Z"
+ },
  "iaIntentos": 0
 }

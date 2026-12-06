@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:25.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria regula el XV Circuito Provincial de Pádel Indoor 2027 en Segovia, financiando premios económicos, material deportivo e inscripciones para parejas participantes. Está dirigida a personas físicas mayores de 16 años y cuenta con un presupuesto total máximo de 10.600 euros.",
+  "paraQuien": "Personas físicas mayores de 16 años que formen parejas de juego.",
+  "cuantia": "Premios variables por jornada y categoría hasta un presupuesto máximo total de 10.600 €.",
+  "plazo": "Del 1 de enero de 2027 al 5 de abril de 2027 para las diferentes jornadas ordinarias.",
+  "finSolicitud": "2027-04-05",
+  "requisitos": [
+   "Formar una pareja de dos personas físicas mayores de 16 años.",
+   "Abonar la cuota de inscripción de 25 euros por jugador y jornada.",
+   "Estar disponible para jugar en las franjas horarias establecidas.",
+   "Aportar autorización de padres o tutores en caso de menores de edad."
+  ],
+  "tags": [
+   "pádel",
+   "deporte",
+   "segovia",
+   "competición",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:51:51.009Z"
+ },
  "iaIntentos": 0
 }

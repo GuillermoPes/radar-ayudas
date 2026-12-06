@@ -69,6 +69,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:54.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la estancia y asistencia a actividades formativas de larga duración en el sector sanitario para profesionales. El presupuesto total es de 40.000 euros, con ayudas máximas por solicitud de hasta 2.500 euros según la modalidad.",
+  "paraQuien": "Profesionales del sector sanitario y personal en formación.",
+  "cuantia": "Hasta 40.000 euros de presupuesto total, con un límite por solicitud de 2.500 euros para la modalidad A, 1.000 euros para la B y 500 euros para la C.",
+  "plazo": "15 días naturales a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Cumplir los requisitos de la base primera apartado tres de las bases reguladoras.",
+   "La actividad formativa debe haberse iniciado entre el 1 de enero y el 31 de diciembre de 2026.",
+   "No presentar más de una solicitud por persona a la misma actividad formativa.",
+   "Las solicitudes de las modalidades B y C deben ajustarse a las materias de interés definidas."
+  ],
+  "tags": [
+   "sanidad",
+   "formación",
+   "asturias",
+   "subvención",
+   "cursos",
+   "sanitario"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T14:54:15.488Z"
+ },
  "iaIntentos": 0
 }

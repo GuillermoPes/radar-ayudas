@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:00.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Consell Comarcal del Tarragonès financia los premios Fotorecicla con un presupuesto total de 9.000 euros. Está destinada a personas físicas que no desarrollan actividad económica en la región de Tarragona. El plazo de solicitud finaliza el 8 de diciembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica",
+  "cuantia": "9000 euros",
+  "plazo": "Del 2026-11-09 al 2026-12-08",
+  "finSolicitud": "2026-12-08",
+  "requisitos": [
+   "Ser persona física",
+   "No desarrollar actividad económica",
+   "Participar en el ámbito territorial de Tarragona"
+  ],
+  "tags": [
+   "fotorecicla",
+   "tarragones",
+   "premios",
+   "residuos",
+   "medio ambiente",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-06T15:20:07.614Z"
+ },
  "iaIntentos": 0
 }
