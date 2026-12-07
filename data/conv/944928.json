@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:55.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones directas del Ayuntamiento de Elgoibar destinadas a apoyar a deportistas individuales de alto nivel por los resultados obtenidos en 2026. Financia gastos relacionados con la actividad deportiva con una cuantía teórica máxima de 500 euros por beneficiario.",
+  "paraQuien": "Personas físicas empadronadas en Elgoibar en 2026 que compitan en modalidades individuales y cumplan los requisitos de alto nivel.",
+  "cuantia": "500 euros por deportista (importe máximo fijo), sujeto a prorrateo si se supera el presupuesto total de la convocatoria.",
+  "plazo": "10 días a partir de la publicación del extracto de la convocatoria en el BOG.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronadas en el municipio de Elgoibar en el año 2026.",
+   "Haber competido en modalidades deportivas de carácter individual durante el año 2026.",
+   "Disponer de licencia federativa en vigor.",
+   "Haber obtenido uno de los tres primeros puestos (Top 3) en Campeonatos de Euskadi, España, Europa o del Mundo en 2026."
+  ],
+  "tags": [
+   "deporte",
+   "elgoibar",
+   "subvencion",
+   "deportistas",
+   "alto rendimiento",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:28:04.328Z"
+ },
  "iaIntentos": 0
 }

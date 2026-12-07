@@ -61,6 +61,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:14.566Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Abegondo convoca becas de estudio para el curso 2026/2027 destinadas a sufragar gastos de desplazamiento escolar y adquisición de material educativo. Las ayudas están dirigidas a personas empadronadas en el municipio que cumplan con los requisitos académicos y de renta establecidos. La cuantía varía según la distancia o el tramo de renta familiar, con un presupuesto total de 55.000 euros.",
+  "paraQuien": "Estudiantes empadronados en Abegondo que cursen estudios reglados o educación infantil, primaria y secundaria.",
+  "cuantia": "Entre 70 € y 250 € según el tipo de ayuda (desplazamientos o material escolar) y la distancia o renta familiar.",
+  "plazo": "15 días hábiles desde el inicio del plazo de solicitud",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el Concello de Abegondo con una antigüedad mínima de seis meses.",
+   "Estar matriculado en los estudios correspondientes para el curso académico 2026/2027.",
+   "Cumplir con los requisitos de nota media o superación de asignaturas en el curso anterior, cuando proceda.",
+   "No ser deudor de la hacienda municipal y cumplir las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "becas",
+   "educación",
+   "abegondo",
+   "ayudas escolares",
+   "transporte escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:04:43.402Z"
+ },
  "iaIntentos": 0
 }

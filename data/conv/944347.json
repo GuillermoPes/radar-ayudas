@@ -42,17 +42,39 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944347",
  "documentos": [
   {
-   "id": "1562073",
-   "nombre": "Modelo Solicitud.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562073"
-  },
-  {
    "id": "1562067",
    "nombre": "Aprobación de convocatoria.pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562067"
+  },
+  {
+   "id": "1562073",
+   "nombre": "Modelo Solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1562073"
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:59.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Pedralba convoca ayudas de cheque escolar para el curso 2026-2027 destinadas a sufragar gastos en material escolar en establecimientos locales. Van dirigidas a personas físicas que no desarrollan actividad económica, con un importe máximo de 30 euros por alumno y un presupuesto total de 9.000 euros.",
+  "paraQuien": "Personas físicas padres, madres, tutores o acogedores de hijos empadronados en Pedralba y matriculados en Educación Infantil, Primaria o ESO.",
+  "cuantia": "Máximo 30,00 euros por alumno/a (presupuesto total de 9.000,00 euros).",
+  "plazo": "15 días hábiles desde la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber incurrido en gastos de material fungible o útiles escolares en establecimientos de Pedralba.",
+   "Estar al corriente en obligaciones tributarias con la AEAT, la Seguridad Social y sin deudas con el Ayuntamiento.",
+   "Haber justificado subvenciones anteriores concedidas por el Ayuntamiento de Pedralba.",
+   "Hijos empadronados en el municipio y matriculados en Educación Infantil, Primaria o ESO."
+  ],
+  "tags": [
+   "cheque escolar",
+   "educación",
+   "pedralba",
+   "ayuda municipal",
+   "material escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:41:19.419Z"
+ },
  "iaIntentos": 0
 }

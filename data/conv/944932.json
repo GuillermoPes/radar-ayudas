@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:52.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Castrillón convoca la subvención \"Cheque Bebé Castrillonízate 2026\" para apoyar a las familias con nacimientos o adopciones producidos entre el 1 de enero y el 31 de diciembre de 2025. La ayuda otorga una cuantía básica de 700 euros por menor y busca fomentar el arraigo en el municipio.",
+  "paraQuien": "Personas físicas residentes en el concejo de Castrillón con motivo de nacimiento o adopción de menores.",
+  "cuantia": "700 euros por cada menor nacido o adoptado, con un incremento de 300 euros en caso de familia numerosa.",
+  "plazo": "Diez días hábiles contados a partir de la publicación del extracto en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residir efectivamente en el concejo de Castrillón en la fecha del hecho causante, de la solicitud y hasta la finalización del plazo.",
+   "Que el menor causante esté empadronado en el concejo de Castrillón desde su nacimiento o adopción y conviva con la persona solicitante.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Haber justificado debidamente subvenciones anteriores concedidas por el Ayuntamiento de Castrillón."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "castrillon",
+   "cheque bebe",
+   "subvencion",
+   "nacimiento",
+   "familia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:27:14.595Z"
+ },
  "iaIntentos": 0
 }

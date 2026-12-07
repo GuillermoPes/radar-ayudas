@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:23.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Santander financia la promoción del talento para estudiantes en el municipio. Ofrece una ayuda directa de 500 euros por beneficiario en régimen de concurrencia competitiva.",
+  "paraQuien": "Estudiantes que cumplan los requisitos establecidos en las bases reguladoras.",
+  "cuantia": "500 euros por beneficiario.",
+  "plazo": "15 días hábiles desde el día siguiente a la fecha de publicación del extracto en el Boletín Oficial de Cantabria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser estudiante.",
+   "Cumplir con los requisitos indicados en la base 2ª de las bases reguladoras.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "santander",
+   "estudiantes",
+   "talento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:17:25.302Z"
+ },
  "iaIntentos": 0
 }

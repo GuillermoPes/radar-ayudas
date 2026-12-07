@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:46.588Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el Premio Matilde Salvador de Música dentro de los VII Premios a la Creación de las Universidades Públicas Valencianas (PRECREA). Está dirigido a personas físicas creadoras en el ámbito de la música y cuenta con una dotación total de 5.000 euros.",
+  "paraQuien": "Personas físicas o grupos creadores en el ámbito de la música.",
+  "cuantia": "5.000 euros",
+  "plazo": "Hasta el 16 de diciembre de 2026",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Tener la condición de creadores en el ámbito de la música.",
+   "Presentar la propuesta de candidatura mediante el formulario oficial.",
+   "Aportar los documentos necesarios para acreditar los méritos de la candidatura."
+  ],
+  "tags": [
+   "música",
+   "premios",
+   "universidad",
+   "valencia",
+   "cultura",
+   "creación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:58:09.077Z"
+ },
  "iaIntentos": 0
 }

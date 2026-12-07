@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:43.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica directa concedida por el Ayuntamiento de Aller dirigida a familias o unidades de convivencia con menores a cargo en situación de vulnerabilidad o riesgo de exclusión social. Financia gastos básicos como alimentación, suministros, material escolar o actividades culturales y deportivas. La cuantía individualizada es de 728,65 euros por familia beneficiaria.",
+  "paraQuien": "Familias o unidades de convivencia con hijos menores a cargo en situación de vulnerabilidad empadronadas en el municipio de Aller.",
+  "cuantia": "728,65 € en un pago único anticipado por familia beneficiaria.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Aller con al menos 6 meses de antelación.",
+   "Encontrarse en situación de riesgo de pobreza o exclusión social según el indicador AROPE.",
+   "Que la renta máxima anual de la unidad familiar no supere el umbral de riesgo de pobreza del INE.",
+   "Autorizar el seguimiento de los Servicios Sociales."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "familias",
+   "aller",
+   "vulnerabilidad",
+   "menores"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:39:53.136Z"
+ },
  "iaIntentos": 0
 }

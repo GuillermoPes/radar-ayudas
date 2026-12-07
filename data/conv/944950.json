@@ -47,6 +47,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:44.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Tías financia ayudas de emergencia social dirigidas a estudiantes empadronados en el municipio para el curso 2026-2027. El presupuesto total destinado es de 150.000 euros.",
+  "paraQuien": "Estudiantes empadronados en el municipio de Tías.",
+  "cuantia": "150.000,00 € en total para la convocatoria.",
+  "plazo": "Treinta días a contar desde el día siguiente de su publicación en el B.O.P.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Tías.",
+   "Ser estudiante para el curso 2026-2027.",
+   "Cumplir con las condiciones de emergencia social establecidas en la normativa."
+  ],
+  "tags": [
+   "ayudas",
+   "estudiantes",
+   "emergencia social",
+   "tías",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:26:01.109Z"
+ },
  "iaIntentos": 0
 }

@@ -47,6 +47,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:13.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Puente Genil convoca ayudas y premios para el Concurso de Belenes y la Muestra de Villancicos de Navidad 2026. La cuantía total máxima estimada es de 3.000 euros destinada a personas físicas que no desarrollan actividad económica. El plazo de inscripción se abrirá tras la publicación en el BOP.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3.000,00 euros como máximo total (800 euros para el Concurso de Belenes y 2.200 euros para la Muestra de Villancicos).",
+  "plazo": "Cinco días hábiles desde el día siguiente al de la publicación en el Boletín Oficial de la Provincia de Córdoba.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Presentar solicitud previa.",
+   "Participar en el Concurso de Belenes o en la Muestra de Villancicos."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "puente genil",
+   "navidad",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:11:08.093Z"
+ },
  "iaIntentos": 0
 }

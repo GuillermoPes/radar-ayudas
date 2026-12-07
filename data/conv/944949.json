@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:45.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas financieras destinadas al fomento de la recogida de desperdicios marinos con la participación del sector pesquero en Cataluña, en el marco del FEMPA. La subvención cubre hasta el 100% del presupuesto de la actividad con un límite máximo de 300.000 euros por beneficiario.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades del sector pesquero.",
+  "cuantia": "1.000.000,00 euros en total, con un máximo de 300.000,00 euros por beneficiario.",
+  "plazo": "Un mes a contar desde el día siguiente de la publicación de la convocatoria en el Diari Oficial de la Generalitat de Catalunya (DOGC).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de los requisitos para obtener la condición de persona beneficiaria según las bases reguladoras.",
+   "Presentar la solicitud de manera telemática en la Seu electrònica.",
+   "Ejecutar las actividades subvencionadas como máximo el 30 de septiembre de 2027.",
+   "Presentar la justificación de la subvención hasta el 15 de octubre de 2027."
+  ],
+  "tags": [
+   "fempa",
+   "pesca",
+   "cataluña",
+   "medio ambiente",
+   "residuos marinos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:26:06.376Z"
+ },
  "iaIntentos": 0
 }

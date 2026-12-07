@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:55.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades intersectoriales y sectoriales para la promoción de actividades en el ámbito de la prevención de riesgos laborales en la Región de Murcia. Financia acciones de difusión, asistencia técnica, formación y cumplimiento normativo. El presupuesto total de la convocatoria es de 487.491,96 euros.",
+  "paraQuien": "Entidades intersectoriales y sectoriales, organizaciones empresariales y sindicales, y fundaciones con domicilio fiscal en la Región de Murcia.",
+  "cuantia": "487.491,96 euros en total. Máximo de 180.000 euros para solicitudes intersectoriales y 15.000 euros para sectoriales.",
+  "plazo": "Quince días naturales a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Región de Murcia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio fiscal en la Región de Murcia y estar legalmente constituida e inscrita en el registro correspondiente.",
+   "Acreditar el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud obligatoriamente por vía electrónica a través de la sede electrónica de la CARM.",
+   "Aportar la documentación exigida, incluyendo la memoria descriptiva de la actividad y del equipo técnico."
+  ],
+  "tags": [
+   "prevencion riesgos",
+   "murcia",
+   "subvencion",
+   "empleo",
+   "seguridad laboral"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:01:18.855Z"
+ },
  "iaIntentos": 0
 }

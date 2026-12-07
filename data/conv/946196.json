@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:07.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a impulsar y revitalizar el cultivo de las variedades de uva Malvasía, Sabro y Gual en el municipio de Fuencaliente de La Palma. Financia la producción efectiva de estas variedades con importes por kilo específicos y un límite máximo de 2.000,00 euros por solicitante. Está dirigida a personas físicas titulares de suelo en zonas de cultivo de viña del municipio.",
+  "paraQuien": "Personas físicas titulares de suelo en zonas de cultivo de viña en el municipio de Fuencaliente de La Palma.",
+  "cuantia": "Hasta un máximo de 2.000,00 euros por solicitante (calculado a razón de 0,80 €/kg para Malvasía, 1,00 €/kg para Sabro y 2,00 €/kg para Gual), dentro de un presupuesto total máximo de 20.000,00 euros.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de parcelas ubicadas en el término municipal de Fuencaliente de La Palma e inscritas en el Consejo Regulador de la D.O. Vinos La Palma a nombre del solicitante.",
+   "Entregar la producción de uva de forma exclusiva en bodegas del municipio.",
+   "Aportar certificación de la producción anual de las variedades subvencionables.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "viñedo",
+   "malvasia",
+   "fuencaliente",
+   "subvencion",
+   "la palma"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:03:41.986Z"
+ },
  "iaIntentos": 0
 }

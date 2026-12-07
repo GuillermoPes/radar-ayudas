@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:42.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Córdoba para fomentar la participación ciudadana y financiar gastos de funcionamiento de asociaciones sin ánimo de lucro en el año 2027. La cuantía total asciende a 180.000 euros distribuidos en varias modalidades para proyectos o mantenimiento.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro inscritas en el Registro Municipal de Entidades Ciudadanas de Córdoba.",
+  "cuantia": "Importe máximo global de 180.000 euros. Por modalidad: Modalidad A hasta 72.000 €, Modalidad B hasta 58.000 €, Modalidad C hasta 18.000 €, Modalidad D hasta 32.000 €. Límite por solicitud de 2.000 € (modalidades A y C) o 3.500 € (modalidades B y D).",
+  "plazo": "20 días naturales a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Córdoba.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como entidad sin ánimo de lucro y figurar inscrita en el Registro Municipal de Entidades Ciudadanas de Córdoba.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias con el Estado, la Seguridad Social y el Ayuntamiento de Córdoba.",
+   "Presentar la solicitud obligatoriamente por vía telemática utilizando los formularios normalizados.",
+   "No encontrarse incurso en ninguna de las prohibiciones establecidas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayuntamiento de córdoba",
+   "participación ciudadana",
+   "asociaciones",
+   "subvenciones 2027",
+   "concurrencia competitiva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:18:45.949Z"
+ },
  "iaIntentos": 0
 }

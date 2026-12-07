@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:42.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades y programas de fomento del asociacionismo, promoción de la autonomía personal y prevención de la dependencia para entidades sin ánimo de lucro en el área de personas con discapacidad. Cuenta con un presupuesto total de 4.258.629 euros y va dirigida a asociaciones, fundaciones y federaciones de la Comunidad Foral de Navarra.",
+  "paraQuien": "Entidades sin ánimo de lucro, asociaciones, fundaciones y federaciones del sector de la discapacidad en Navarra.",
+  "cuantia": "4.258.629 euros en total, con límites según la modalidad elegida (por ejemplo, hasta 25.000 euros para Programa Global).",
+  "plazo": "20 días naturales para la modalidad de Fomento y 30 días naturales para las modalidades de Programas y Programa Global, a contar desde el día siguiente al de la publicación en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente.",
+   "Tener el domicilio social en la Comunidad Foral de Navarra o contar con delegación permanente de al menos 3 años de antigüedad.",
+   "Carecer de fines de lucro e intervenir exclusivamente en el área de personas con discapacidad.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "discapacidad",
+   "navarra",
+   "subvenciones",
+   "asociacionismo",
+   "autonomia",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:25:58.247Z"
+ },
  "iaIntentos": 0
 }

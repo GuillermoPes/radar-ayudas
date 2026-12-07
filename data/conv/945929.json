@@ -46,6 +46,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:45.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Montijo financia becas para deportistas y entrenadores locales durante el año 2026. Cuenta con un presupuesto total de 2.000 euros concedido en régimen de concurrencia competitiva.",
+  "paraQuien": "Deportistas y entrenadores montijanos.",
+  "cuantia": "2.000,00 euros en total.",
+  "plazo": "7 días naturales a partir del día siguiente de su publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser deportista o entrenador montijano.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "becas",
+   "deportes",
+   "montijo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:10:15.421Z"
+ },
  "iaIntentos": 0
 }

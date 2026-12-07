@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:56.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Almuñécar financia la gestión, planificación y desarrollo de las Escuelas Deportivas Municipales para la temporada 2025-2026. Está dirigida a clubes y asociaciones deportivas locales con un presupuesto total de 80.000 euros.",
+  "paraQuien": "Clubes o asociaciones deportivas inscritas en el Registro Andaluz de Entidades Deportivas y con domicilio social en Almuñécar.",
+  "cuantia": "Crédito máximo disponible de 80.000,00 euros.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia de Granada.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Andaluz de Entidades Deportivas.",
+   "Estar inscrito en el Registro Municipal de Asociaciones del Ayuntamiento de Almuñécar.",
+   "Estar adscrito a la Federación Deportiva del deporte de la Escuela Deportiva Municipal por la que se solicita la subvención.",
+   "Tener el domicilio social en el municipio de Almuñécar."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "almunecar",
+   "escuelas deportivas",
+   "asociaciones",
+   "granada"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:40:56.810Z"
+ },
  "iaIntentos": 0
 }

@@ -69,6 +69,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:31.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Benitachell están destinadas a pymes, micropymes y autónomos afectados por las obras en las calles Mayor y Pau. Financian gastos corrientes de mantenimiento de la actividad (alquiler, cuotas, suministros, seguros, entre otros) para compensar pérdidas por reducción de facturación. La cuantía máxima es de 3.000 euros por beneficiario.",
+  "paraQuien": "Autónomos, pymes y micropymes con actividad en las calles Mayor y Pau de Benitachell que hayan sufrido una reducción de facturación de al menos el 20%.",
+  "cuantia": "El 100% de los conceptos subvencionables justificados con un límite máximo de 3.000 euros por beneficiario.",
+  "plazo": "5 días hábiles a partir del día siguiente a la publicación en el BOP de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar de alta en el IAE y en RETA o Mutua a fecha 1 de marzo de 2026.",
+   "Haber experimentado una reducción mínima del 20% en la facturación entre el 1 de marzo de 2025 y el 28 de febrero de 2026 en comparación con 2024.",
+   "Tener el local físico en la calle Pau o Mayor y en funcionamiento antes de las obras.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "autónomos",
+   "comercio",
+   "ayuntamiento",
+   "obras",
+   "benitachell",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:18:18.762Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,75 @@
+{
+ "id": "947132",
+ "slug": "convocatoria-anticipada-peus-2027-prestaciones-economicas-de-urgencia-social-947132",
+ "titulo": "CONVOCATORIA ANTICIPADA PEUS 2027 PRESTACIONES ECONÓMICAS DE URGENCIA SOCIAL AYUNTAMIENTO DE FOIOS",
+ "organo": "AYUNTAMIENTO DE FOIOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-07",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "1 de enero 2027",
+ "textoFin": "31 de octubre de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 158000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dival.es/bop/downloads?anuncioNumReg=2025/02116&lang=va",
+ "urlSede": "https://foios.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947132",
+ "documentos": [
+  {
+   "id": "1571189",
+   "nombre": "20261202_Resolució_DECRET 2026-1015 [Resolució PR_2026_1436 - Actuación genérica con fiscalización].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571189"
+  },
+  {
+   "id": "1571188",
+   "nombre": "20261202_Resolució_DECRET 2026-1015 [Resolució PR_2026_1436 - Actuación genérica con fiscalización].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571188"
+  }
+ ],
+ "ingestadoEn": "2026-12-07T17:22:20.270Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Foios convoca prestaciones económicas de urgencia social para el ejercicio 2027 destinadas a cubrir necesidades vitales y de subsistencia, suministros energéticos y gastos de vivienda. Cuenta con un presupuesto total máximo de 158.000 euros para personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "158.000,00 euros con importes máximos variables según el concepto de necesidad (porcentaje del IPREM mensual o anual).",
+  "plazo": "Del 1 de enero de 2027 al 31 de octubre de 2027, pudiendo presentar solicitudes de carácter extraordinario hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Los recogidos en el artículo 2.1 de las bases reguladoras disponibles en la web del Ayuntamiento de Foios.",
+   "Cumplir con los umbrales económicos y de convivencia establecidos.",
+   "Acreditar la situación de urgencia o vulnerabilidad."
+  ],
+  "tags": [
+   "urgencia social",
+   "ayuntamiento de foios",
+   "valencia",
+   "servicios sociales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:54:28.975Z"
+ },
+ "iaIntentos": 0
+}

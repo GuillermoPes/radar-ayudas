@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:05.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa financia un itinerario formativo, mentoring individual y premios económicos para apoyar la creación y escalado de empresas innovadoras de base tecnológica en Cantabria. Está dirigido a personas emprendedoras y pymes de reciente creación con proyectos de alto valor añadido. Las cuantías varían desde la formación especializada hasta premios de hasta 30.000 euros.",
+  "paraQuien": "Personas emprendedoras y pymes de reciente creación con proyectos innovadores de base tecnológica en Cantabria.",
+  "cuantia": "Hasta 30.000 euros para el primer premio, 25.000 euros para el segundo, 20.000 euros para el tercer premio y 10.000 euros para cada uno de los 7 accésit.",
+  "plazo": "2 meses a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio social, fiscal y centro de trabajo en Cantabria.",
+   "Constitución de la empresa o inicio de actividad desde el 1 de enero de 2022.",
+   "Contar con menos de 10 trabajadores en el caso de empresas de reciente creación.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "innovacion",
+   "tecnologia",
+   "cantabria",
+   "emprendimiento",
+   "subvencion",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:43:18.679Z"
+ },
  "iaIntentos": 0
 }

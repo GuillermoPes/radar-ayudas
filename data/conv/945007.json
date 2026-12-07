@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:30.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de Orduña financia parcialmente los costes de ocupación de vía pública para autónomos y pymes del sector de venta ambulante no alimentaria en las fiestas patronales de Otxomaio 2026. La cuantía máxima a conceder por solicitud es de 200 euros.",
+  "paraQuien": "Titulares de puestos de venta ambulante no alimentaria en las fiestas patronales de Orduña.",
+  "cuantia": "Hasta 200 euros por solicitud, con un presupuesto total de la convocatoria de 2.000 euros.",
+  "plazo": "30 días naturales a contar desde el día siguiente a la publicación de la convocatoria en el BOB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber tenido autorización del Ayuntamiento de Orduña para la venta ambulante durante las fiestas patronales de Otxomaio 2026.",
+   "Habonar la Tasa para puestos de venta ambulante durante el ejercicio 2026.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Estar de alta en el Impuesto de Actividades Económicas (IAE) y en el régimen de la Seguridad Social correspondiente."
+  ],
+  "tags": [
+   "venta ambulante",
+   "ayuntamiento orduña",
+   "comercio",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:25:20.677Z"
+ },
  "iaIntentos": 0
 }

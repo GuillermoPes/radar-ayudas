@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:17.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Alginet financia el XIX Concurso de Escaparates Comerciales para premiar y promocionar el comercio local. Va dirigida a pymes y autónomos del sector comercio con establecimiento en el municipio, contando con un presupuesto total de 1.150 euros.",
+  "paraQuien": "Autónomos y pymes que desarrollan la actividad de comercio al por menor en Alginet.",
+  "cuantia": "1150 euros de presupuesto total para la convocatoria.",
+  "plazo": "Del 26/11/2026 al 16/12/2026.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Estar al corriente de las obligaciones fiscales y de la Seguridad Social.",
+   "No tener deudas con el Ayuntamiento de Alginet.",
+   "Tener concedida la licencia de la actividad.",
+   "Estar dado de alta en el régimen correspondiente (RETA o actividad económica)."
+  ],
+  "tags": [
+   "comercio",
+   "escaparates",
+   "alginet",
+   "valencia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:22:45.884Z"
+ },
  "iaIntentos": 0
 }

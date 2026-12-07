@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:37.589Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención en régimen de concurrencia competitiva financia la colaboración con centros educativos de ámbito universitario con modalidad a distancia para el curso 2026-2027 en Azuqueca de Henares. Destinada a entidades que reúnan los requisitos exigidos, cuenta con un presupuesto total de 35.000 euros para cubrir gastos corrientes asociados al desarrollo de las actividades educativas.",
+  "paraQuien": "Universidades con enseñanza a distancia que posean metodología semipresencial y personalidad jurídica propia.",
+  "cuantia": "35000 €",
+  "plazo": "10 días naturales desde el siguiente a la publicación de la convocatoria en BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber realizado en al menos los dos últimos años Cursos de Verano en Aulas universitarias con metodología semipresencial en Azuqueca de Henares.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente en el pago de obligaciones fiscales u otras con el Ayuntamiento de Azuqueca de Henares.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones públicas según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "educación",
+   "universidad",
+   "subvención",
+   "azuqueca",
+   "cursos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:18:24.640Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:21.699Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Villena convoca la I Edición del Fotomaratón Intergeneracional 'La voz de tus ojos' para visibilizar activos de salud mediante fotografía. Va dirigido a personas físicas sin actividad económica y cuenta con una dotación global de 1.000 euros repartida en varios premios.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, de forma individual (mayores de 18 años) o en grupo familiar con menores.",
+  "cuantia": "Dotación global de 1.000 euros. Premios absolutos de 300 €, 250 €, 200 € y 100 €, además de premios especiales de 50 €.",
+  "plazo": "Del 2 de noviembre de 2026 al 15 de noviembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "Participar en una de las dos modalidades (individual mayores de 18 años o grupo familiar con menores).",
+   "Enviar un máximo de 3 fotografías en formato jpg con un tamaño máximo de 2 megas cada una.",
+   "Las fotografías deben mostrar un activo de salud en Villena y ser originales sin edición digital externa.",
+   "Presentar la solicitud de participación (Anexo I) y declaración de requisitos por correo electrónico a fotosalud@villena.es."
+  ],
+  "tags": [
+   "fotografia",
+   "villena",
+   "salud",
+   "concurso",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:05:08.696Z"
+ },
  "iaIntentos": 0
 }

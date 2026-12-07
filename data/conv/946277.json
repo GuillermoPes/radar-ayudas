@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:50.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención nominativa del Instituto de la Cultura y las Artes de Sevilla financia la programación anual de actividades culturales de Juventudes Musicales de Sevilla. El importe total es de 20.000 euros destinado a cubrir los gastos del proyecto durante el año 2025.",
+  "paraQuien": "Entidad Juventudes Musicales de Sevilla.",
+  "cuantia": "20.000 euros.",
+  "plazo": "Del 1 de enero de 2025 al 31 de diciembre de 2025.",
+  "finSolicitud": "2025-12-31",
+  "requisitos": [
+   "Cumplir los objetivos y ejecutar el proyecto cultural en el plazo establecido.",
+   "Justificar ante el ICAS la realización de la actividad y los gastos subvencionables.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Dar adecuada publicidad al carácter público de la financiación incorporando el logotipo del ICAS."
+  ],
+  "tags": [
+   "cultura",
+   "sevilla",
+   "musica",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:59:10.520Z"
+ },
  "iaIntentos": 0
 }

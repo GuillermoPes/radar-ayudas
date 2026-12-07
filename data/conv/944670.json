@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:54.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto de la Cultura y las Artes de Sevilla concede subvenciones en concurrencia competitiva para proyectos de creación contemporánea, movilidad nacional e internacional, y festivales y ferias culturales en 2026. Va dirigida a personas físicas y jurídicas, incluyendo pymes y autónomos del sector artístico, que hayan reformulado sus importes según la resolución definitiva. El presupuesto total asciende a 657.123,88 euros.",
+  "paraQuien": "Autónomos, pymes y entidades del sector artístico y cultural en Sevilla.",
+  "cuantia": "Variable según el proyecto, con un presupuesto total de 657.123,88 euros.",
+  "plazo": "Del 06/02/2026 al 26/02/2026",
+  "finSolicitud": "2026-02-26",
+  "requisitos": [
+   "Desarrollar la actividad subvencionada entre el 1 de enero y el 31 de diciembre de 2026.",
+   "Justificar la subvención antes del 31 de marzo de 2027.",
+   "Incluir el logotipo oficial del ICAS en el material de difusión.",
+   "Haber presentado la reformulación del proyecto en los casos requeridos."
+  ],
+  "tags": [
+   "cultura",
+   "sevilla",
+   "subvencion",
+   "artes",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:34:51.020Z"
+ },
  "iaIntentos": 0
 }

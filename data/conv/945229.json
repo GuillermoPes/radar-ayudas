@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:44.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia proyectos de inversión en locales destinados a actividades de educación en el ocio para mejorar la seguridad, salubridad o accesibilidad. Está dirigida a entidades sin ánimo de lucro y cubre hasta el 85% del coste con importes entre 2.500 y 4.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro que desarrollan actividades de educación en el ocio.",
+  "cuantia": "Hasta el 85% del coste de la inversión, con un importe mínimo de 2.500 euros y un máximo de 4.000 euros por entidad.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos para obtener la condición de entidad beneficiaria según la base 6 de la Orden DSO/257/2023.",
+   "Presentar el formulario de solicitud de manera telemática junto con la memoria del proyecto, presupuesto y fotografías.",
+   "Acreditar la titularidad del inmueble o disponer de un título jurídico que habilite su uso por un plazo mínimo de cinco años.",
+   "Optar a un único tipo de inversión subvencionable entre seguridad, salubridad o accesibilidad sin acumularlas."
+  ],
+  "tags": [
+   "subvención",
+   "educación en el ocio",
+   "entidades sin ánimo de lucro",
+   "inversión",
+   "cataluña",
+   "locales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:18:53.913Z"
+ },
  "iaIntentos": 0
 }

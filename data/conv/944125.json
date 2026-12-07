@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:50.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica directa impulsada por el Ayuntamiento de Sedaví para colaborar en los gastos de vivienda habitual de personas jubiladas con escasos recursos económicos. La subvención consiste en un pago único destinado a personas físicas que cumplan los requisitos de renta y empadronamiento establecidos. No está dirigida a actividades económicas.",
+  "paraQuien": "Personas jubiladas de Sedaví con escasos recursos económicos.",
+  "cuantia": "200 euros por beneficiario.",
+  "plazo": "15 días hábiles desde la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de 65 años cumplidos a la fecha de inicio del plazo de solicitudes y ser propietario, usufructuario o arrendatario de la vivienda habitual.",
+   "Estar empadronado en Sedaví con una antelación mínima de dos años y en la vivienda habitual por la que se pide la ayuda.",
+   "Tener abonado el recibo del I.B.I. del ejercicio anterior y estar al corriente de obligaciones económicas con el Ayuntamiento.",
+   "No superar los límites de ingresos de la unidad familiar fijados en 20.160 euros anuales (IPREM 2025 de 14 pagas x 2,4)."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "sedaví",
+   "vivienda habitual",
+   "tercera edad",
+   "jubilados"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:46:35.838Z"
+ },
  "iaIntentos": 0
 }

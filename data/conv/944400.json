@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:50.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia inversiones en equipamientos de instalaciones culturales, espacios escénicos y centros culturales. Está dirigida a entidades locales de la provincia de Almería menores de 20.000 habitantes. Cuenta con un presupuesto total de 1.743.000 euros.",
+  "paraQuien": "Entidades locales de la provincia de Almería menores de 20.000 habitantes.",
+  "cuantia": "1.743.000 euros",
+  "plazo": "Hasta el 5 de enero de 2027",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "Ser entidad local de la provincia de Almería",
+   "Pertenecer a un municipio menor de 20.000 habitantes",
+   "Presentar la solicitud y documentación específica o de ratificación en plazo",
+   "Destinar la ayuda a inversiones en instalaciones culturales o espacios escénicos"
+  ],
+  "tags": [
+   "cultura",
+   "almería",
+   "ayuntamientos",
+   "inversión",
+   "instalaciones",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:40:35.706Z"
+ },
  "iaIntentos": 0
 }

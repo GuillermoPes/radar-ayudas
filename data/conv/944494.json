@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:35.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda dirigida a las comunidades de regantes para compensar los costos adicionales de gestión sostenible del agua y financiar actividades divulgativas en zonas de la red Natura 2000 en Cataluña. Cuenta con un presupuesto total de 750.000 euros en régimen de concurrència no competitiva.",
+  "paraQuien": "Comunidades de regantes en Cataluña con superficie en zonas de la red Natura 2000.",
+  "cuantia": "750.000 euros en total, calculada aplicando un módulo del 10% sobre el importe más elevado de las previsiones de ingresos de las campañas de reg 2024, 2025 o 2026.",
+  "plazo": "5 días hábiles a contar desde el día siguiente de la publicación en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener al menos el 20% de la superficie regable situada dentro de una zona integrada en la red Natura 2000.",
+   "Disponer de una red de regadiu desarrollada o en proceso de desarrollo integrada en la red Natura 2000.",
+   "Contar con la autorización, concesión de agua o derecho de agua correspondiente para usos agrícolas y ramaderos.",
+   "Presentar una memoria explicativa y la documentación acreditativa requerida por vía telemática."
+  ],
+  "tags": [
+   "agricultura",
+   "regantes",
+   "agua",
+   "natura 2000",
+   "cataluña",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:39:22.673Z"
+ },
  "iaIntentos": 0
 }

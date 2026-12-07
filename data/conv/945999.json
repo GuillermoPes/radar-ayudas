@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:29.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención directa destinada a asociaciones vecinales de Alfoz para sufragar los gastos de la decoración de Navidad de las parroquias. La ayuda máxima es de 300 euros por cada asociación beneficiaria dentro de una cuantía total de 2.400 euros.",
+  "paraQuien": "Asociaciones vecinales y culturales sin ánimo de lucro inscritas en el Registro municipal de Alfoz.",
+  "cuantia": "300 euros por cada Asociación (presupuesto total de 2.400 euros).",
+  "plazo": "15 días naturales desde la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Rexistro Municipal de Asociacións de Alfoz.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud mediante el registro electrónico de la corporación.",
+   "Mantener la decoración expuesta al menos del 22 de diciembre de 2026 al 6 de enero de 2027."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "alfoz",
+   "navidad",
+   "asociaciones",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:08:06.182Z"
+ },
  "iaIntentos": 0
 }

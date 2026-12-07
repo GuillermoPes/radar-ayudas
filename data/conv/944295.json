@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:09.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de San Juan de Aznalfarache financia la compra de material educativo para estudiantes matriculados en Bachillerato, FP o estudios universitarios. Está dirigida a personas físicas empadronadas en la localidad que cumplan requisitos de renta y carga lectiva. La cuantía fija es de 200 euros por beneficiario.",
+  "paraQuien": "Estudiantes empadronados en San Juan de Aznalfarache matriculados en Bachillerato, FP o universidad.",
+  "cuantia": "200 euros por estudiante",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en la localidad de San Juan de Aznalfarache.",
+   "No superar una renta per cápita anual en la unidad familiar de 1,5 veces el IPREM de 2025 (10.800 euros).",
+   "Estar matriculado/a en el curso 2026-2027 en modalidad presencial en Bachillerato, Ciclos Formativos o Grado Universitario.",
+   "Haber superado al menos el 50% de las asignaturas o créditos del curso anterior."
+  ],
+  "tags": [
+   "educación",
+   "becas",
+   "ayudas escolares",
+   "estudiantes",
+   "san juan de aznalfarache"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:44:06.666Z"
+ },
  "iaIntentos": 0
 }

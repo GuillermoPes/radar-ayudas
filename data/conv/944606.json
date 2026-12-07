@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:13.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la recuperación del cultivo de la viña en Fuencaliente de La Palma mediante la resiembra de parras nuevas y la realización de margullones. Está dirigida a titulares de suelo agrícola en el municipio y cuenta con un presupuesto total de 23.233 euros.",
+  "paraQuien": "Titulares de suelo en zonas de cultivo de viña en Fuencaliente de La Palma.",
+  "cuantia": "3,00 euros por parra nueva sembrada y 2,00 euros por margullón realizado, con un presupuesto total máximo de 23.233,00 euros.",
+  "plazo": "Veinte días hábiles desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de suelo en zonas de cultivo de viña en el municipio de Fuencaliente de La Palma.",
+   "Estar la parcela inscrita en el Consejo Regulador de la Denominación de Origen Vinos de La Palma.",
+   "Comprometerse a mantener la parcela en producción durante un mínimo de cinco años.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "viña",
+   "agricultura",
+   "fuencaliente",
+   "subvencion",
+   "la palma",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:35:49.398Z"
+ },
  "iaIntentos": 0
 }

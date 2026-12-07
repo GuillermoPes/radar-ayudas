@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:44.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Artés financia premios en metálico y material didáctico para composiciones poéticas en lengua catalana de temática libre. Está dirigida a personas físicas de diferentes grupos de edad divididos en categorías infantil, juvenil y adulto. La dotación económica total de la convocatoria asciende a 700 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, divididas en categorías infantil, juvenil y adulto.",
+  "cuantia": "Dotación económica total de 700,00 €, con premios que varían entre 50 € y 250 € según la categoría.",
+  "plazo": "30 días hábiles a contar desde el día siguiente de la publicación del anuncio en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Los poemas deben ser originales e inéditos, escritos en lengua catalana.",
+   "La extensión máxima de cada obra debe ser de 20 versos.",
+   "Cada participante puede presentar un máximo de tres poemas, cada uno por separado.",
+   "Las obras deben presentarse de forma presencial en la Biblioteca d'Artés o por correo electrónico."
+  ],
+  "tags": [
+   "poesia",
+   "concurso",
+   "artes",
+   "premios",
+   "cultura",
+   "cataluna"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:34:09.095Z"
+ },
  "iaIntentos": 0
 }

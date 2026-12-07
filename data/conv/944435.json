@@ -47,6 +47,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:45.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Benijófar convoca el programa Cheque-Bebé para subvencionar el nacimiento o adopción de hijos e hijas. La ayuda está destinada a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 12.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, con residencia legal y empadronamiento en Benijófar.",
+  "cuantia": "12000 euros de presupuesto total",
+  "plazo": "Quince días desde el siguiente a la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronados/as en el municipio de Benijófar con una antigüedad mínima de cuatro años ininterrumpidos.",
+   "Ser español o extranjero con residencia legal en España y titular de N.I.E.",
+   "Ser mayor de 18 años o menor legalmente emancipado.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas",
+   "nacimiento",
+   "benijófar",
+   "cheque-bebe",
+   "familia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:40:30.129Z"
+ },
  "iaIntentos": 0
 }

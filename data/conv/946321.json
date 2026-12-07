@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:44.565Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones de la Diputación de Girona destinadas al finançament de actuaciones en materia forestal y prevención de incendios forestales para las anualidades 2027-2028. El presupuesto total asciende a 1.388.600 euros y se dirige tanto a ayuntamientos y entidades locales como a agrupaciones de defensa forestal, asociaciones de propietarios forestales y pymes según cada línea.",
+  "paraQuien": "Ayuntamientos, agrupaciones de defensa forestal (ADF), asociaciones de propietarios forestales y pymes o personas físicas que desarrollen actividad económica.",
+  "cuantia": "1.388.600,00 euros distribuidos en varias líneas y anualidades (2027 y 2028).",
+  "plazo": "Hasta el 12 de febrero de 2027 para las líneas 1, 2, 3, 4, 6 y 7, y hasta el 30 de septiembre de 2027 para la línea 5.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Presentar la solicitud y la documentación requerida por vía electrónica en el Portal de subvenciones de la Diputación de Girona.",
+   "Cumplir con los requisitos específicos de cada línea de actuación detallados en las bases reguladoras.",
+   "Aportar la documentación justificativa de los gastos y trabajos realizados dentro de los plazos establecidos.",
+   "Firmar digitalmente la solicitud mediante los sistemas de firma electrónica aceptados."
+  ],
+  "tags": [
+   "girona",
+   "forestal",
+   "prevencion incendios",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:58:01.951Z"
+ },
  "iaIntentos": 0
 }

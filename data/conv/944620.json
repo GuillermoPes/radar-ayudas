@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:10.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos en materia de consumo responsable en Castilla-La Mancha para entidades sin ánimo de lucro. El presupuesto total es de 200.000 euros, con importes máximos por entidad que varían entre 2.000 y 10.000 euros según el ámbito territorial del proyecto.",
+  "paraQuien": "Entidades sin ánimo de lucro con personalidad jurídica en Castilla-La Mancha.",
+  "cuantia": "Hasta 2.000 euros para ámbito local, hasta 5.000 euros para agrupación de municipios y hasta 10.000 euros para ámbito regional.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Carecer de ánimo de lucro y tener personalidad jurídica.",
+   "Desarrollar el proyecto en el ámbito de Castilla-La Mancha.",
+   "Presentar la solicitud de forma telemática con firma electrónica en la sede electrónica de la Junta de Comunidades de Castilla-La Mancha."
+  ],
+  "tags": [
+   "consumo responsable",
+   "castilla la mancha",
+   "subvencion",
+   "sin animo de lucro",
+   "ayuda publica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:35:41.140Z"
+ },
  "iaIntentos": 0
 }

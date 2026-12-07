@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:06.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Mungia destinadas a financiar programas anuales de actividades deportivas escolares de iniciación (psicomotricidad, multikirola y Heziki) para alumnado nacido entre 2019 y 2022 durante la temporada 2026/2027. La cuantía total asciende a 27.000 euros y se reparte en función del número de personas activas por unidad horaria.",
+  "paraQuien": "Centros escolares que impartan enseñanza oficial en Mungia, sus AMPAs o entidades sin ánimo de lucro vinculadas.",
+  "cuantia": "27.000 euros en total, concediendo una cantidad porcentual en función del número de personas activas por unidad horaria.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Bizkaia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad o asociación sin ánimo de lucro inscrita en el Registro de Asociaciones del Gobierno Vasco y del Ayuntamiento de Mungia.",
+   "Haber tomado parte en las actividades deportivas escolares para alumnado nacido entre 2019 y 2022 realizadas en Mungia en la temporada 2026/2027.",
+   "Integrar los programas o actividades dentro de la programación deportiva anual del Ayuntamiento de Mungia.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deporte escolar",
+   "mungia",
+   "subvencion",
+   "infantil",
+   "iniciacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:29:14.098Z"
+ },
  "iaIntentos": 0
 }

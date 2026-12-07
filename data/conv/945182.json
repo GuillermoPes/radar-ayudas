@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:51.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Badajoz convoca subvenciones para deportistas de alto rendimiento de la provincia con el fin de financiar gastos corrientes derivados de su práctica deportiva y participación en competiciones oficiales. La cuantía total máxima destinada es de 200.000 euros, otorgando ayudas individualizadas que varían entre 1.500 y 3.500 euros según el nivel deportivo.",
+  "paraQuien": "Deportistas de alto rendimiento de la provincia de Badajoz con modalidades deportivas individuales.",
+  "cuantia": "Entre 1.500 y 3.500 euros según el nivel deportivo.",
+  "plazo": "1 mes contado a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser natural de la provincia de Badajoz o tener residencia legal en la misma al menos desde el 1 de enero de 2025.",
+   "Tener la consideración de deportista de alto rendimiento de la Comunidad Autónoma de Extremadura en vigor.",
+   "Haber obtenido un nivel deportivo igual o superior a 5 en la resolución de calificación de alto rendimiento.",
+   "No haber obtenido con anterioridad otra subvención por la misma resolución de calificación en convocatorias de la Diputación de Badajoz."
+  ],
+  "tags": [
+   "deporte",
+   "badajoz",
+   "alto rendimiento",
+   "subvencion",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:19:52.345Z"
+ },
  "iaIntentos": 0
 }

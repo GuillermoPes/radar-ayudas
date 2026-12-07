@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:01.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Huelva convoca plazas de movilidad internacional de estudiantes de Grado en el marco del programa Erasmus+ para el curso académico 2027/28. Va dirigida a estudiantes matriculados en la UHU para realizar estancias en instituciones extranjeras de educación superior con acuerdos interinstitucionales. La dotación económica está supeditada a la financiación externa disponible de organismos como el SEPIE y la Junta de Andalucía.",
+  "paraQuien": "Estudiantes de Grado de la Universidad de Huelva que cumplan los requisitos académicos y de idioma.",
+  "cuantia": "Financiación sujeta a fondos externos, con posibles ayudas adicionales para viaje ecológico y estudiantes con menos oportunidades (250 euros/mes).",
+  "plazo": "Desde el día siguiente de la publicación en el BOJA hasta el 20 de diciembre de 2026 inclusive.",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Huelva durante el curso académico 2026/27 en una titulación con oferta.",
+   "Estar matriculado en la UHU en la titulación de la plaza concedida en el curso 2027/28.",
+   "Tener acreditado el nivel de idioma requerido por la universidad de destino en la Secretaría del Centro.",
+   "Cumplir con los límites de meses de movilidad Erasmus disfrutados previamente en el mismo ciclo de estudios."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "becas",
+   "movilidad",
+   "huelva",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:42:04.301Z"
+ },
  "iaIntentos": 0
 }

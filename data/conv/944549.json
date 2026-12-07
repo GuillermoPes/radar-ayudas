@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:21.660Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda extraordinaria y directa destinada a compensar los costes fijos preparatorios y de contratación artística de casetas y establecimientos de comida con terraza afectados por la cancelación de las Fiestas Patronales de Ceuta 2026. Está dirigida a personas físicas o jurídicas titulares de estas instalaciones y cuenta con un presupuesto total de 328.350 euros.",
+  "paraQuien": "Titulares de una autorización municipal para la instalación y explotación de una caseta o establecimiento de comida con terraza en el recinto ferial de las Fiestas Patronales de Ceuta 2026.",
+  "cuantia": "Primer tramo de 7.600 euros fijos por caseta, segundo tramo de hasta 1.400 euros para costes artísticos y tercer tramo de 4.550 euros fijos para establecimientos de comida con terraza.",
+  "plazo": "Un mes desde el día siguiente al de la publicación en el BOCCE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de autorización municipal para la instalación y explotación de una caseta o establecimiento de comida con terraza en el recinto ferial de las Fiestas Patronales de Ceuta 2026.",
+   "Haber abonado la tasa correspondiente antes de la fecha oficial de suspensión de la Feria (31/07/2026).",
+   "No estar incurso en ninguna de las prohibiciones previstas en el artículo 13 de la Ley General de Subvenciones.",
+   "Hallarse al corriente de sus obligaciones tributarias a escala nacional y regional, y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "ceuta",
+   "feria",
+   "casetas",
+   "hostelería",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:36:56.391Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:17.576Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Distrito de Villaverde financia proyectos, gastos de alquiler y funcionamiento de sede social, así como la adquisición de equipamiento y equipos informáticos para instituciones sin fines de lucro. El presupuesto total asciende a 135.000 euros.",
+  "paraQuien": "Personas jurídicas e instituciones sin fines de lucro que no desarrollan actividad económica.",
+  "cuantia": "135.000 euros en total (125.000 euros para operaciones corrientes y sede social, y 10.000 euros para equipamiento y equipos informáticos).",
+  "plazo": "15 días hábiles contados desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica sin fines de lucro.",
+   "No desarrollar actividad económica.",
+   "Presentar solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "villaverde",
+   "asociacionismo",
+   "subvencion",
+   "madrid",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:44:38.223Z"
+ },
  "iaIntentos": 0
 }

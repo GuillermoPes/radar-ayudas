@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:57.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Valdoviño financia ayudas destinadas a compensar a familias con dificultades económicas para la adquisición de regalos de navidad. El presupuesto total máximo es de 4500 euros para el conjunto de la convocatoria.",
+  "paraQuien": "Padres, madres, tutores o familias con acogimiento de menores en Valdoviño con dificultades económicas.",
+  "cuantia": "Crédito máximo de 4500 euros.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residir en el Ayuntamiento de Valdoviño con hijos menores de edad o de 18 años.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No superar los ingresos establecidos en el baremo económico.",
+   "Cumplir los requisitos del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "valdoivño",
+   "ayudas",
+   "familia",
+   "navidad",
+   "regalos",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:28:38.303Z"
+ },
  "iaIntentos": 0
 }

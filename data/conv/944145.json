@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:45.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica destinada a personas físicas para el pago del Impuesto sobre Bienes Inmuebles (IBI) de la vivienda habitual en el municipio de Carreño. Financia el 100% o el 50% del recibo del ejercicio 2026 para familias vulnerables.",
+  "paraQuien": "Personas físicas y unidades de convivencia empadronadas y residentes en el municipio de Carreño.",
+  "cuantia": "El 100% o el 50% del recibo de IBI de 2026, con un presupuesto total de la convocatoria de 8.000 euros.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residir en el municipio de Carreño.",
+   "Destinar el inmueble a vivienda habitual.",
+   "Cumplir con los requisitos de vulnerabilidad establecidos en las bases reguladoras."
+  ],
+  "tags": [
+   "ayuntamiento de carreño",
+   "ibi",
+   "vivienda habitual",
+   "ayudas sociales",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:46:06.926Z"
+ },
  "iaIntentos": 0
 }

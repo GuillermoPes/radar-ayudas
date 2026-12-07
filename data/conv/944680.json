@@ -119,6 +119,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:50.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Huarte dirigidas a clubes deportivos locales para financiar parcialmente los costes derivados de la realización de actividades y proyectos deportivos. La convocatoria cuenta con un presupuesto total de 42.000 euros para apoyar la gestión de escuelas deportivas y la participación en competiciones.",
+  "paraQuien": "Clubes deportivos inscritos en el registro de asociaciones deportivas cuya actividad principal se realice en Huarte.",
+  "cuantia": "42.000 euros en total (distribuidos según los criterios de la convocatoria para gastos de personal, federativos, material y funcionamiento).",
+  "plazo": "15 días naturales desde la publicación del extracto de la convocatoria en el Boletín Oficial de Navarra (BON).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritos en el registro de asociaciones deportivas.",
+   "Tener la actividad principal en Huarte.",
+   "Realizar una actuación global y continuada en el ámbito deportivo.",
+   "Presentar la solicitud de forma telemática a través de la sede electrónica del Ayuntamiento de Huarte."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "huarte",
+   "clubes deportivos",
+   "navarra"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:34:45.316Z"
+ },
  "iaIntentos": 0
 }

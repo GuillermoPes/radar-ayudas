@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:49.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención nominativa del Instituto de la Cultura y las Artes de Sevilla (ICAS) financia la realización de la programación de actividades culturales del Hay Festival España en el año 2025 en Sevilla. Va dirigida específicamente a la entidad Hay Festival España. Su cuantía total es de 60.000 euros, abonados de forma anticipada y tras la justificación.",
+  "paraQuien": "Entidad Hay Festival España.",
+  "cuantia": "60000 euros",
+  "plazo": "Del 2025-01-01 al 2025-12-31",
+  "finSolicitud": "2025-12-31",
+  "requisitos": [
+   "Cumplir los objetivos y ejecutar el proyecto que fundamenta la concesión de la subvención en el plazo establecido.",
+   "Justificar ante el ICAS el cumplimiento de los requisitos, la realización de la actividad y la finalidad de la ayuda.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No hallarse incurso en ninguna de las causas de prohibición para ser beneficiario de subvenciones establecidas en el artículo 13 de la LGS."
+  ],
+  "tags": [
+   "cultura",
+   "sevilla",
+   "subvencion",
+   "festival",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:58:24.022Z"
+ },
  "iaIntentos": 0
 }

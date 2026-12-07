@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:21.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Donostia/San Sebastián subvenciona proyectos de actividades lúdicas y culturales para Navidad dentro del programa Gabonak Zuretzat 2026. Dirigido a asociaciones y entidades sin ánimo de lucro con sede en el municipio para financiar gastos directos de la programación navideña. El presupuesto total es de 5.200 euros.",
+  "paraQuien": "Asociaciones y fundaciones sin ánimo de lucro con sede y marco de actuación en San Sebastián.",
+  "cuantia": "5.200 euros en total; la cuantía por proyecto se determina mediante un sistema de valoración por puntos sobre el presupuesto presentado.",
+  "plazo": "20 días naturales a partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la sede y marco de actuación en el municipio de Donostia/San Sebastián y estar inscritas en el registro correspondiente.",
+   "Presentar un proyecto de actividades lúdicas o culturales para Navidad dirigidas a menores o jóvenes (0-30 años) a realizar entre el 12 de diciembre de 2026 y el 5 de enero de 2027.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Realizar la solicitud por vía telemática a través de la web municipal mediante firma electrónica."
+  ],
+  "tags": [
+   "donostia",
+   "navidad",
+   "cultura",
+   "ocio",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:17:22.398Z"
+ },
  "iaIntentos": 0
 }

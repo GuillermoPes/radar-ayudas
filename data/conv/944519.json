@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:32.559Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Jaén convoca subvenciones para el fomento y apoyo al sector agrícola y ganadero en 2027. Financian acciones como arrendamiento de fincas, generación de empleo agrario, apoyo a la ganadería trashumante e inversiones en explotaciones para autónomos y personas físicas o jurídicas de la provincia. El presupuesto total asciende a 600.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas que desarrollen actividad económica agrícola o ganadera en municipios de la provincia de Jaén.",
+  "cuantia": "Hasta 600.000 euros en total, con límites específicos por explotación según la línea (por ejemplo, hasta 4.000 euros para arrendamiento ecológico, y máximos de 20.000 euros en inversiones agrarias o ganaderas).",
+  "plazo": "20 días hábiles a partir de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar la actividad en municipios de la provincia de Jaén.",
+   "Estar legalmente constituido a la fecha de solicitud y disponer de las explotaciones requeridas según la línea.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "jaén",
+   "subvenciones",
+   "autónomos",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:38:34.967Z"
+ },
  "iaIntentos": 0
 }

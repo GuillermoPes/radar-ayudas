@@ -1,0 +1,75 @@
+{
+ "id": "947157",
+ "slug": "premios-al-uso-del-valenciano-en-las-fallas-de-xirivella-2027-947157",
+ "titulo": "Premios al Uso del Valenciano en las Fallas de Xirivella 2027",
+ "organo": "AYUNTAMIENTO DE XIRIVELLA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-07",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-01",
+ "textoInicio": "Desde la publicación de la convocatoria en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 3300,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.xirivella.es",
+ "urlSede": "https//sede.xirivella.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947157",
+ "documentos": [
+  {
+   "id": "1571250",
+   "nombre": "Anunci convocatòria premi falles 2027 val - SEFYCU 8747854.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571250"
+  },
+  {
+   "id": "1571248",
+   "nombre": "Anunci convocatòria premi falles 2027 cast - SEFYCU 8747838.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571248"
+  }
+ ],
+ "ingestadoEn": "2026-12-07T17:22:14.278Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Xirivella premia el uso del valenciano en el ámbito fallero durante las Fallas de 2027. Financia con diversas cuantías a las comisiones falleras que destaquen por sus leyendas, llibrets o el uso de este idioma en redes sociales. El presupuesto total asciende a 3.300 euros.",
+  "paraQuien": "Fallas y comisiones falleras del municipio de Xirivella.",
+  "cuantia": "Premios variables: 700 euros para el 1er premio de leyendas, 500 euros para el 2do, 300 euros para el 3ro, 200 euros para menciones, 100 euros para llibrets en valenciano y 100 euros por uso preferente en redes sociales.",
+  "plazo": "Desde la publicación en el BOP y BDNS hasta el 1 de febrero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Ser una comisión fallera del municipio de Xirivella.",
+   "Fomentar el uso del valenciano en el ámbito fallero.",
+   "Cumplir con las condiciones específicas para leyendas, edición de llibrets o uso en redes sociales."
+  ],
+  "tags": [
+   "fallas",
+   "valenciano",
+   "xirivella",
+   "premios",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:35:17.722Z"
+ },
+ "iaIntentos": 0
+}

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:30.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Enguera convoca becas al mérito deportivo para la temporada 2025-2026. Tienen como finalidad reconocer públicamente los logros de los deportistas locales y colaborar con los gastos derivados de su actividad física. El presupuesto global asciende a 4.000 euros.",
+  "paraQuien": "Deportistas físicos de Enguera que cumplan requisitos de representación, empadronamiento o nacimiento.",
+  "cuantia": "Máximo de 4.000 euros globales, repartidos según la categoría del deportista (con importes máximos por categoría de entre 200 y 600 euros).",
+  "plazo": "3 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Representar a un Club integrante del Consejo Deportivo de Enguera, estar empadronado/a o haber nacido en Enguera (con un mínimo de 3 años).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Presentar la memoria descriptiva, anexos cumplimentados y justificantes de los méritos deportivos."
+  ],
+  "tags": [
+   "deporte",
+   "becas",
+   "enguera",
+   "valencia",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:38:12.304Z"
+ },
  "iaIntentos": 0
 }

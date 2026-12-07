@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:00.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas económicas del Ayuntamiento de San Juan de Aznalfarache financian los gastos de transporte y el desplazamiento de estudiantes matricurados fuera de la localidad. Están dirigidas a personas físicas empadronadas que cursen Bachillerato, Formación Profesional o estudios universitarios no disponibles en el municipio. La cuantía individual es de 200 euros.",
+  "paraQuien": "Población estudiantil empadronada en San Juan de Aznalfarache que curse estudios fuera de la localidad.",
+  "cuantia": "200,00 euros por beneficiario.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en la localidad de San Juan de Aznalfarache.",
+   "No superar una renta per cápita anual familiar de 10.800 euros.",
+   "Estar matriculado/a en modalidad presencial en estudios no existentes en la localidad.",
+   "Haber superado al menos el 50% de las asignaturas o créditos del curso anterior."
+  ],
+  "tags": [
+   "educación",
+   "movilidad",
+   "becas",
+   "transporte",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:41:36.192Z"
+ },
  "iaIntentos": 0
 }

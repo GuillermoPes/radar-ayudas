@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:52.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Puerto Real convoca subvenciones destinadas a apoyar a deportistas individuales no profesionales destacados durante 2026. La ayuda financia gastos en licencias, desplazamientos, equipamiento y apoyo técnico, con un presupuesto total de 10.000 euros.",
+  "paraQuien": "Deportistas individuales no profesionales de Puerto Real con resultados destacados.",
+  "cuantia": "Entre 500 y 1.500 euros por beneficiario.",
+  "plazo": "5 días naturales desde la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Puerto Real con una antigüedad mínima de 3 años.",
+   "Estar en posesión de licencia federativa en vigor y no ser deportista profesional.",
+   "Haber participado en competiciones oficiales durante el periodo evaluable.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "puerto real",
+   "ayudas",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:40:45.346Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:18.565Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian los costes de inscripción, cuotas anuales y controles en regímenes de calidad para operadores agroalimentarios en Castilla-La Mancha. Van dirigidas a PYMEs y personas físicas del sector agrario que se incorporen por primera vez. La cuantía cubre el 70% de los gastos subvencionables con un límite de 3.000 euros por año y beneficiario.",
+  "paraQuien": "Operadores agroalimentarios titulares de explotaciones o industrias en Castilla-La Mancha que se incorporen por primera vez a un régimen de calidad.",
+  "cuantia": "70% de los gastos subvencionables, con un máximo de 3.000 euros por persona beneficiaria y año durante un período máximo de cinco años.",
+  "plazo": "Desde el 1 de diciembre de 2026 hasta el 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser titular de una explotación o industria agroalimentaria ubicada en Castilla-La Mancha.",
+   "Incorporarse por primera vez a un régimen de calidad de productos agrícolas y alimenticios.",
+   "Cumplir con los requisitos establecidos en el artículo 4 de la orden de bases.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "calidad",
+   "castilla la mancha",
+   "agroalimentaria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:30:36.247Z"
+ },
  "iaIntentos": 0
 }

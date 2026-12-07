@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:58.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de subvenciones en la Región de Murcia financia actividades para la promoción de la prevención de riesgos laborales en pequeñas empresas y autónomos. Se destina a entidades intersectoriales y sectoriales para acciones de difusión, asistencia técnica, formación y cumplimiento normativo. El presupuesto total es de 487.491,96 euros, con 24.374,60 euros específicos para acciones intersectoriales para autónomos.",
+  "paraQuien": "Entidades intersectoriales y sectoriales, organizaciones empresariales y sindicales, y fundaciones con domicilio fiscal en la Región de Murcia.",
+  "cuantia": "24.374,60 euros reservados para acciones intersectoriales para autónomos, dentro de un crédito total de 487.491,96 euros.",
+  "plazo": "Quince días naturales a partir del día siguiente a la publicación del extracto de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio fiscal en la Región de Murcia y estar legalmente constituida e inscrita en el registro correspondiente.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud electrónica con la documentación exigida (memorias, datos bancarios y declaraciones responsables).",
+   "Cumplir con la finalidad de promoción de la prevención de riesgos laborales en pequeñas empresas y autónomos."
+  ],
+  "tags": [
+   "prevención",
+   "riesgos laborales",
+   "murcia",
+   "autónomos",
+   "subvención",
+   "formación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:01:36.007Z"
+ },
  "iaIntentos": 0
 }

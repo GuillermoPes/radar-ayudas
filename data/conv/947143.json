@@ -1,0 +1,74 @@
+{
+ "id": "947143",
+ "slug": "resol-2026-1658-de-3-de-diciembre-del-concejal-delegado-de-comercio-del-947143",
+ "titulo": "Resol. 2026/1658, de 3 de diciembre del Concejal delegado de Comercio del Ayuntamiento de Jijona, por la que se aprueba la convocatoria del XX Concurso de Decoración Navideña 2026. Exp. 2026/1452",
+ "organo": "AYUNTAMIENTO DE JIJONA/XIXONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-07",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-14",
+ "textoInicio": "Desde el día siguiente a la publicación de las bases en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 1200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.xixona.es/es-es",
+ "urlSede": "https: sede.xixona.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947143",
+ "documentos": [
+  {
+   "id": "1571210",
+   "nombre": "RESOL. 2026 1658.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571210"
+  }
+ ],
+ "ingestadoEn": "2026-12-07T17:22:18.271Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Jijona convoca el XX Concurso de Decoración Navideña 2026 para fomentar las compras locales premiando la decoración de escaparates, balcones y fachadas. El presupuesto total asciende a 1.200 euros distribuidos en varios premios económicos y en bonos regalo para los participantes de las distintas categorías.",
+  "paraQuien": "Pequeño comercio, locales de profesionales, particulares y asociaciones de Jijona.",
+  "cuantia": "Premios de hasta 700 euros para escaparates, 400 euros, 300 euros y bonos de 100 euros.",
+  "plazo": "Hasta el 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar localizados en la ciudad de Xixona.",
+   "Mantener la decoración navideña hasta la festividad de Reyes.",
+   "Presentar la solicitud en modelo normalizado acompañada de al menos una fotografía de la decoración."
+  ],
+  "tags": [
+   "navidad",
+   "comercio",
+   "premios",
+   "jijona",
+   "escaparates"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:37:03.829Z"
+ },
+ "iaIntentos": 0
+}

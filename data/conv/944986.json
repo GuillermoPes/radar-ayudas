@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:35.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de A Pastoriza convoca subvenciones para la realización de actividades culturales, deportivas, educativas, de comercio, turismo, desarrollo rural y otras de interés general durante 2026. Están dirigidas a entidades sin ánimo de lucro y agrupaciones para financiar gastos corrientes vinculados a sus programas. El presupuesto total de la convocatoria asciende a 20.800 euros.",
+  "paraQuien": "Asociaciones, entidades jurídico-privadas sin ánimo de lucro y agrupaciones de personas con base o domicilio en A Pastoriza.",
+  "cuantia": "Máximo de 600 euros para la mayoría de áreas (cultura, deportes, educación, desarrollo rural, juventud, etc.) y hasta 1.000 euros para comercio y promoción turística.",
+  "plazo": "30 días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Lugo.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Carecer de fines de lucro y estar legalmente constituidas y domiciliadas en el municipio de A Pastoriza.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Tener debidamente justificados los gastos de subvenciones anteriores concedidas por el Ayuntamiento.",
+   "Estar inscritas en el registro público correspondiente en el caso de asociaciones o fundaciones."
+  ],
+  "tags": [
+   "a pastoriza",
+   "lugo",
+   "subvenciones municipales",
+   "asociaciones",
+   "actividades 2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:25:31.837Z"
+ },
  "iaIntentos": 0
 }

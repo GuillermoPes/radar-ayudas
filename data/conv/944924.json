@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:56.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de movilidad internacional Erasmus+ KA171 de la Universidad Miguel Hernández para estancias breves de docencia o formación en universidades de terceros países no asociados (Argentina y Uruguay). Financia gastos de subsistencia (190 €) y desplazamiento (1.735 €) con un presupuesto total estimado de 6.130 euros dirigido a personal docente e investigador.",
+  "paraQuien": "Personal docente e investigador en activo de la Universidad Miguel Hernández de Elche.",
+  "cuantia": "Máximo de 6.130 euros en total. Para cada ayuda se contemplan 190 € para gastos de subsistencia y 1.735 € para gastos de desplazamiento.",
+  "plazo": "10 días hábiles a contar desde el día siguiente de la publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser miembro de la plantilla de personal docente e investigador de la UMH (funcionarios o contratados) y estar en activo.",
+   "Estar impartiendo docencia en un plan de estudios oficial de grado o postgrado.",
+   "Poseer nacionalidad de la UE, de un tercer país asociado o de un tercer país no asociado con permiso válido de residencia en España.",
+   "Presentar la solicitud acompañada de la documentación requerida, incluyendo la carta de invitación y el acuerdo de movilidad."
+  ],
+  "tags": [
+   "erasmus",
+   "movilidad",
+   "universidad",
+   "docencia",
+   "internacional",
+   "investigacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:28:24.584Z"
+ },
  "iaIntentos": 0
 }

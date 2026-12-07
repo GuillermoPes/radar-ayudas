@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:06.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Mungia subvenciona los gastos de desplazamiento mediante el servicio Auzotaxi para vecinos empadronados fuera del casco urbano. La ayuda cubre parte del coste de cada trayecto a través de bonos, con un presupuesto total de 25.000 euros para el año 2027.",
+  "paraQuien": "Personas físicas empadronadas en Mungia fuera del casco urbano.",
+  "cuantia": "Subvención de hasta 10 euros por trayecto según tramos, con un límite máximo de 150 trayectos al año por persona.",
+  "plazo": "Hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado en Mungia fuera del ámbito geográfico del centro urbano.",
+   "Estar al corriente de las obligaciones municipales, fiscales y frente a la Seguridad Social.",
+   "En caso de menores de entre 15 y 18 años, contar con autorización expresa de padres, madres o tutores legales.",
+   "No incurrir en las prohibiciones establecidas en la normativa general de subvenciones."
+  ],
+  "tags": [
+   "transporte",
+   "mungia",
+   "ayudas",
+   "movilidad",
+   "taxi"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:35:24.745Z"
+ },
  "iaIntentos": 0
 }

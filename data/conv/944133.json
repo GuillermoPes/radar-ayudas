@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:47.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones de la Diputación Provincial de Jaén para apoyar a empresas agroalimentarias mediante dos líneas: comercialización y distribución, e inversiones para la transformación. El presupuesto total asciende a 225.000,00 euros y las cuantías varían según la línea elegida.",
+  "paraQuien": "PYMEs y personas físicas que desarrollen actividad económica en el sector agroalimentario con domicilio fiscal en municipios de la provincia de Jaén.",
+  "cuantia": "Línea 1: entre 300,00 y 4.000,00 euros (hasta el 75%). Línea 2: entre 300,00 y 15.000,00 euros (hasta el 40%).",
+  "plazo": "20 días hábiles a partir de la publicación del extracto de la convocatoria en el BOP de Jaén.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar la actividad y tener domicilio fiscal en la provincia de Jaén.",
+   "Tener la consideración de PYME a la fecha de finalización del plazo de solicitudes.",
+   "Estar dado de alta en los epígrafes del IAE correspondientes a la actividad.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agroalimentación",
+   "jaén",
+   "subvención",
+   "autónomos",
+   "pymes",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:46:17.974Z"
+ },
  "iaIntentos": 0
 }

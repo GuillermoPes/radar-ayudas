@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:38.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones y ayudas sociales en especie del Ayuntamiento de Torrejón de Ardoz destinada a paliar situaciones de especial necesidad o emergencia social. Cuenta con un presupuesto total de 550.000,00 euros para el año 2027. Va dirigida a personas físicas que carecen de recursos económicos suficientes.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y carecen de recursos económicos suficientes.",
+  "cuantia": "550.000,00 euros en total; el importe máximo por ayuda se regula según la tipología en la Ordenanza.",
+  "plazo": "Hasta el 26/11/2027 para solicitudes a instancia de parte (hasta el 17/12/2027 para alimentación e higiene de oficio, y hasta el 03/12/2027 para el resto de oficio).",
+  "finSolicitud": "2027-11-26",
+  "requisitos": [
+   "Carecer de recursos económicos suficientes propios para la atención de necesidades básicas.",
+   "Estar en situación de especial necesidad y/o emergencia social, riesgo o exclusión social.",
+   "Presentar la solicitud en el modelo normalizado exigido por el Ayuntamiento.",
+   "Cumplir con lo establecido en la Ordenanza Reguladora de prestaciones de servicios sociales."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "emergencia social",
+   "torrejón de ardoz",
+   "subvenciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:13:40.417Z"
+ },
  "iaIntentos": 0
 }

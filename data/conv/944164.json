@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:38.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación de Salamanca financia la instalación y el mantenimiento de cajeros automáticos en municipios de la zona de intervención del Plan Socioeconómico de la Raya. Está dirigida a determinados ayuntamientos sin sucursales bancarias para facilitar el acceso a servicios financieros básicos. El importe máximo es de 7.000 euros por beneficiario.",
+  "paraQuien": "Municipios de la provincia de Salamanca incluidos en el ámbito del Plan Socioeconómico de la Raya y sin servicios bancarios.",
+  "cuantia": "Hasta 7.000,00 euros por beneficiario (6.000 euros para instalación y mantenimiento por 12 meses y 1.000 euros para acondicionamiento del local).",
+  "plazo": "10 días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar incluido en el listado de municipios del Plan de la Raya sin sucursales bancarias ni cajeros automáticos.",
+   "Acondicionar un espacio o local de titularidad municipal que cumpla la normativa de accesibilidad.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No ser deudor de la Diputación Provincial de Salamanca."
+  ],
+  "tags": [
+   "cajeros automáticos",
+   "salamanca",
+   "ayuntamientos",
+   "servicios financieros",
+   "plan de la raya",
+   "diputación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:45:39.589Z"
+ },
  "iaIntentos": 0
 }

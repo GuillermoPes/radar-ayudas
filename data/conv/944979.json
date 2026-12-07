@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:38.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa directa concedida al Ayuntamiento de Garachico para financiar las obras de reparación y garantía de estabilidad del colector de aguas fecales de la Isla Baja. Cuenta con un presupuesto total de 340.000,00 euros aportado por el Cabildo Insular de Tenerife.",
+  "paraQuien": "Ayuntamiento de Garachico.",
+  "cuantia": "340.000,00 euros",
+  "plazo": "Del 13/08/2026 al 19/11/2026",
+  "finSolicitud": "2026-11-19",
+  "requisitos": [
+   "Presentar solicitud por parte del Ayuntamiento de Garachico.",
+   "Aportar memoria técnica y económica de las obras.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "aguas fecales",
+   "infraestructura",
+   "tenerife",
+   "subvencion directa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:25:40.187Z"
+ },
  "iaIntentos": 0
 }

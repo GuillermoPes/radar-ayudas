@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:38.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso del Ayuntamiento de Moraleja para la creación del logo del Programa de Prevención de Conductas Adictivas 2026. Está dirigido a niños y niñas para fomentar la prevención mediante el diseño manual de un personaje corporativo. Ofrece un premio único de 100 euros para gastar en material escolar o deportivo en comercios locales.",
+  "paraQuien": "Niños y niñas de Moraleja con edades comprendidas entre 6 y 11 años.",
+  "cuantia": "100 euros",
+  "plazo": "Hasta el día 14 de diciembre de 2026",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Tener entre 6 y 11 años de edad.",
+   "Estar empadronado o ser residente en el municipio de Moraleja.",
+   "Realizar el diseño de forma manual sobre medio folio o cartulina DIN A5 integrando la mítica M de Moraleja.",
+   "Presentar los trabajos bajo seudónimo en la Oficina de Registro del Ayuntamiento."
+  ],
+  "tags": [
+   "concurso",
+   "logo",
+   "moralexa",
+   "infancia",
+   "prevencion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:32:35.695Z"
+ },
  "iaIntentos": 0
 }

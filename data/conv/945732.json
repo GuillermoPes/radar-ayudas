@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:17.573Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este convenio nominativo financia al Club Deportivo Basket Guadalajara para el fomento de la práctica deportiva de base y de élite durante el año 2026. La ayuda asciende a 28.000 euros concedidos de forma directa por el Ayuntamiento de Guadalajara. Está destinada específicamente a esta entidad sin ánimo de lucro.",
+  "paraQuien": "Club Deportivo Basket Guadalajara.",
+  "cuantia": "28.000,00 euros.",
+  "plazo": "Sin plazo de solicitud por tratarse de una concesión directa nominativa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en ninguna de las prohibiciones para obtener la condición de beneficiario de subvenciones públicas.",
+   "Disponer de estructura técnica y organizativa suficiente para desarrollar las actividades.",
+   "Aportar la justificación de los gastos conforme a la normativa aplicable."
+  ],
+  "tags": [
+   "deporte",
+   "guadalajara",
+   "subvencion",
+   "baloncesto"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:11:51.040Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:01.575Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en concurrencia competitiva del Ayuntamiento de Arenys de Mar para cofinanciar proyectos y actividades de igualdad y no discriminación desarrollados entre el 1 de octubre de 2025 y el 30 de septiembre de 2026. El presupuesto total máximo es de 4.000 euros y la ayuda no puede superar el 50% del coste total del proyecto.",
+  "paraQuien": "Entidades jurídicas legalmente constituidas sin ánimo de lucre.",
+  "cuantia": "Máximo de 4.000 euros en total para la convocatoria, sin superar el 50% del coste total del proyecto.",
+  "plazo": "15 días hábiles siguientes a la publicación en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar domiciliadas en el municipio de Arenys de Mar.",
+   "No tener finalidad lucrativa y estar inscritas en el Registro Municipal d'Entitats.",
+   "Tener proyectos programados o actividades a realizar entre el 1 de octubre de 2025 y el 30 de septiembre de 2026.",
+   "Haber justificado debidamente las anteriores subvenciones."
+  ],
+  "tags": [
+   "igualdad",
+   "ayuntamiento",
+   "arenys de mar",
+   "subvencion",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:28:53.269Z"
+ },
  "iaIntentos": 0
 }

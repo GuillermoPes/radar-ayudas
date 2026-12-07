@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:01.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Meaño convoca el XVI Concurso de Novos Intérpretes 'Jorge Domínguez' para premiar el talento musical del alumnado de su Escuela Municipal de Música. Se conceden distintos premios por categoría que incluyen diplomas y lotes de material musical valorados entre 30 y 75 euros. El presupuesto total asciende a 555 euros.",
+  "paraQuien": "Alumnado matriculado en la Escuela Municipal de Música de Meaño en el curso 2026-2027.",
+  "cuantia": "Premios en lotes de material musical valorados entre 30€ y 75€ y diplomas acreditativos, con un importe total de 555 €.",
+  "plazo": "Diez días hábiles a partir del día siguiente de la publicación del extracto de la convocatoria en el BOPPO.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en la Escola Municipal de Música de Meaño en el curso 2026-2027.",
+   "Tener una edad máxima de 18 años (nacidos a partir del 01/01/2009).",
+   "No encontrarse en ninguna de las circunstancias del artículo 13.2 de la Ley 38/2003 General de Subvenciones.",
+   "Presentar la solicitud dentro de plazo junto con la documentación requerida y la partitura de la Fase I."
+  ],
+  "tags": [
+   "musica",
+   "concurso",
+   "meano",
+   "premios",
+   "cultura",
+   "alumnos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:21:18.107Z"
+ },
  "iaIntentos": 0
 }

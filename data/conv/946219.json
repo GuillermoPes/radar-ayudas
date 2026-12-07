@@ -114,6 +114,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:04.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la participación de empresas de la Región de Murcia en la Feria Anuga 2027 para impulsar la internacionalización del sector de la alimentación. Ofrece una subvención de hasta 10.500 euros, cubriendo el 70% de los costes elegibles para un máximo de 50 beneficiarios.",
+  "paraQuien": "PYMEs y autónomos de la Región de Murcia del sector de alimentación y afines con CNAE incluido en la convocatoria.",
+  "cuantia": "Hasta 10.500 euros de subvención bruta (intensidad del 70%).",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar domiciliado o tener establecimiento en la Región de Murcia.",
+   "Pertenecer a los sectores y CNAE especificados en la convocatoria (alimentación y afines).",
+   "Haber realizado la preinscripción en el espacio España a través de ICEX y haber sido seleccionado.",
+   "Abonar la cuota de participación de 4.700 euros más 21% de IVA."
+  ],
+  "tags": [
+   "murcia",
+   "internacionalizacion",
+   "feria",
+   "alimentacion",
+   "pyme",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:03:05.327Z"
+ },
  "iaIntentos": 0
 }

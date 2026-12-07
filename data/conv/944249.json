@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:19.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Guijuelo financia la participación de jóvenes deportistas en campeonatos nacionales durante el año 2025. Está dirigida a personas físicas empadronadas en el municipio y con residencia efectiva. Se otorga una ayuda individual de 600 euros por beneficiario.",
+  "paraQuien": "Jóvenes deportistas nacidos entre 1988 y 2017, con residencia efectiva en Guijuelo y participación en campeonatos nacionales durante 2025.",
+  "cuantia": "Ayuda individual de 600 euros por beneficiario.",
+  "plazo": "20 días hábiles contados a partir del día siguiente a la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber nacido entre los años 1988 y 2017.",
+   "Haber participado en campeonatos nacionales de un deporte federado durante el año natural de 2025.",
+   "Estar empadronado en el término municipal de Guijuelo con residencia efectiva.",
+   "No hallarse inhabilitado para percibir subvenciones públicas."
+  ],
+  "tags": [
+   "deporte",
+   "guijuelo",
+   "subvencion",
+   "jovenes",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:44:42.257Z"
+ },
  "iaIntentos": 0
 }

@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:34.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos generados por el desarrollo del Programa de Centres Ecoambientals en centros educativos no universitarios de las Illes Balears para el curso escolar 2026-2027. El presupuesto total asciende a 230.000,00 euros y las ayudas pueden alcanzar un máximo de 3.900,00 euros por proyecto.",
+  "paraQuien": "Centros educativos no universitaris de las Illes Balears, públicos o privados, que participen en el Programa de Centres Ecoambientals.",
+  "cuantia": "Un mínimo de 600,00 € y un máximo de 3.900,00 € por proyecto.",
+  "plazo": "Un mes a partir del día siguiente de la publicación del extracto de la convocatoria en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidos e inscritos en el Registro de Centros Docentes no Universitarios.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber sido sancionados o condenados en los últimos tres años por prácticas laborales discriminatorias.",
+   "Participar en el Programa de Centres Ecoambientals en el curso 2026-2027."
+  ],
+  "tags": [
+   "educacion ambiental",
+   "illes balears",
+   "centros educativos",
+   "sostenibilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:45:35.186Z"
+ },
  "iaIntentos": 0
 }

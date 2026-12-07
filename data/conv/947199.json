@@ -1,0 +1,89 @@
+{
+ "id": "947199",
+ "slug": "bases-reguladoras-y-convocatoria-de-concesion-de-ayudas-economicas-para-sufragar-947199",
+ "titulo": "BASES REGULADORAS Y CONVOCATORIA DE CONCESIÓN DE AYUDAS ECONÓMICAS PARA SUFRAGAR GASTOS DE ESTUDIOS A LOS ESTUDIANTES DEL MUNICIPIO DE BOLULLA PARA LOS CURSOS 2025/2026 Y 2026/2027",
+ "organo": "AYUNTAMIENTO DE BOLULLA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-07",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-30",
+ "textoInicio": "a partir del día: publicación en BOPA ",
+ "textoFin": "hasta el 30.12. 2026 (inclusive)",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 7000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/09_213/2026_008665.pdf",
+ "urlSede": "https://bolulla.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947199",
+ "documentos": [
+  {
+   "id": "1571346",
+   "nombre": "Bases_Bolulla_2025_2026_y_2026_2027.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571346"
+  },
+  {
+   "id": "1571349",
+   "nombre": "Anexo_III_Autorizacion_AEAT-TGSS.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571349"
+  },
+  {
+   "id": "1571348",
+   "nombre": "Anexo_II_Declaracion_responsable.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571348"
+  },
+  {
+   "id": "1571347",
+   "nombre": "Anexo_I_Solicitud.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571347"
+  }
+ ],
+ "ingestadoEn": "2026-12-07T17:22:05.279Z",
+ "ia": {
+  "resumen": "Ayudas económicas convocadas por el Ayuntamiento de Bolulla para sufragar gastos de estudios a los estudiantes del municipio para los cursos 2025/2026 y 2026/2027. La convocatoria cuenta con un presupuesto total de 7.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en el municipio de Bolulla.",
+  "cuantia": "7.000 euros de presupuesto total para la convocatoria.",
+  "plazo": "Desde la publicación en el BOPA hasta el 30 de diciembre de 2026 inclusive.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Ser estudiante del municipio de Bolulla",
+   "Estar cursando los estudios para los cursos 2025/2026 o 2026/2027",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "educacion",
+   "estudios",
+   "ayuntamiento de bolulla",
+   "ayudas",
+   "alicante"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:32:35.978Z"
+ },
+ "iaIntentos": 0
+}

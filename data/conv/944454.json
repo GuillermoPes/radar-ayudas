@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:41.570Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de El Sauzal convoca becas para estudiantes universitarios del curso académico 2026-2027. La ayuda financia gastos relacionados con la formación superior con una cuantía máxima de 500 euros por beneficiario, dentro de un presupuesto total de 25.000 euros.",
+  "paraQuien": "Estudiantes universitarios residentes en el municipio de El Sauzal.",
+  "cuantia": "Máximo 500 euros por beneficiario.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de El Sauzal con al menos 6 meses de antigüedad.",
+   "Estar cursando enseñanzas universitarias oficiales de Grado o Posgrado en la Universidad pública (o privada excepcional en Canarias).",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Acreditar la situación socioeconómica y académica exigida."
+  ],
+  "tags": [
+   "becas",
+   "universitarios",
+   "el sauzal",
+   "educacion",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:39:48.933Z"
+ },
  "iaIntentos": 0
 }

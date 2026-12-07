@@ -120,6 +120,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:18.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta línea de préstamos bonificados financia inversiones productivas en los municipios beneficiarios del Fons de Transició Nuclear. Está dirigida a empresas y personas físicas que desarrollen actividad económica para fomentar la competitividad y la creación de empleo. Los importes de los préstamos oscilan entre los 150.000 y los 1.500.000 euros.",
+  "paraQuien": "Autónomos, pymes y grandes empresas que realicen inversiones productivas en los municipios de la zona de transición nuclear.",
+  "cuantia": "Préstamos entre 150.000 y 1.500.000 euros con bonificación de tipos de interés.",
+  "plazo": "Desde el día siguiente de la publicación de la convocatoria inicial hasta el 31 de agosto de 2030.",
+  "finSolicitud": "2030-08-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en situación de crisis ni tener deudas pendientes.",
+   "Realizar la inversión en los municipios de la zona de planificación PENTA I y PENTA II.",
+   "Disponer de sucursal o sede operativa en Cataluña o adquirir el compromiso de abrirla."
+  ],
+  "tags": [
+   "préstamos",
+   "transición nuclear",
+   "inversión",
+   "cataluña",
+   "icf",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:46:30.976Z"
+ },
  "iaIntentos": 2
 }

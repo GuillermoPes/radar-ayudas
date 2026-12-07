@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:57.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a sufragar la adquisición de libros de texto y material escolar para el alumnado de segundo ciclo de educación infantil en centros de San Juan de Aznalfarache. Financian los costes de material educativo con un límite de hasta 150 euros por alumno. El presupuesto total de la convocatoria asciende a 57.000 euros.",
+  "paraQuien": "Familias con alumnado matriculado en el segundo ciclo de educación infantil en CEIP de San Juan de Aznalfarache.",
+  "cuantia": "Hasta un máximo de 150 euros por alumno, determinado por reparto proporcional y criterios de renta.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el curso 2026-2027 en 2º Ciclo de Educación Infantil en un CEIP de San Juan de Aznalfarache.",
+   "No superar por cada persona de la unidad familiar una renta per cápita anual de 18.000 euros (2,5 veces el IPREM de 2025).",
+   "Presentar la solicitud en modelo normalizado a través de la entidad colaboradora correspondiente."
+  ],
+  "tags": [
+   "educacion",
+   "infantil",
+   "material escolar",
+   "becas",
+   "ayuntamiento",
+   "sevilla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:41:05.516Z"
+ },
  "iaIntentos": 0
 }

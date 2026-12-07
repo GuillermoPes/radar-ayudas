@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:24.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de plazas de movilidad internacional Erasmus+ y MUNDE para realizar estudios en el curso académico 2027/2028 en la Universidad Rey Juan Carlos, incluyendo la asignación de ayudas económicas financiadas por la Unión Europea para compensar costes de vida, viajes y preparación lingüística. Está destinada a estudiantes universitarios de grado matriculados en la URJC que cumplan los requisitos específicos de la convocatoria. El presupuesto total máximo de la convocatoria asciende a 3.171.044 euros.",
+  "paraQuien": "Estudiantes universitarios matriculados en grados oficiales de la Universidad Rey Juan Carlos.",
+  "cuantia": "3.171.044,00 euros con ayudas mensuales base entre 250 y 350 euros según el país de destino, más complementos adicionales.",
+  "plazo": "10 días hábiles desde el día siguiente al de su publicación en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en la URJC en estudios oficiales de Grado en el momento de la solicitud y durante la movilidad.",
+   "Estar matriculado al menos en el segundo año de estudios superiores y cumplir con los créditos superados exigidos.",
+   "Poseer el nivel de idioma requerido por la universidad de destino (mínimo B2 en inglés y B1 en francés, alemán o italiano).",
+   "Disponer de certificado digital para la presentación de solicitudes y gestiones posteriores."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "universidad",
+   "movilidad",
+   "estudios",
+   "urjc"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:17:34.787Z"
+ },
  "iaIntentos": 0
 }

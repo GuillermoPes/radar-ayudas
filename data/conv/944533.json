@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:27.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Fuencaliente de La Palma financia gastos de desplazamiento, matrículas y estancias para estudiantes residentes en el municipio durante 2026. Está dirigida a estudiantes que cursen estudios oficiales, con un presupuesto total de 24.729,45 euros.",
+  "paraQuien": "Estudiantes residentes en el municipio de Fuencaliente de La Palma que cursen estudios oficiales.",
+  "cuantia": "Máximo de 300 euros para desplazamiento, hasta 300 euros para matrícula general, hasta 100 euros para másteres/doctorados, y hasta 300 euros para estancia.",
+  "plazo": "Veinte días naturales a contar desde el día siguiente al de la publicación del extracto en el BOP de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener residencia legal en el municipio de Fuencaliente de La Palma.",
+   "Haber realizado estudios oficiales durante el ejercicio económico 2026.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "educacion",
+   "ayudas",
+   "estudiantes",
+   "becas",
+   "fuencaliente",
+   "la palma"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:37:04.012Z"
+ },
  "iaIntentos": 0
 }

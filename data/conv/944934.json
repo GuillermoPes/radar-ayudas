@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:51.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Lupiñén-Ortilla financia programas y actividades culturales para el año 2026. Está dirigida a asociaciones locales del municipio para promover proyectos socioculturales, juveniles y medioambientales. El presupuesto máximo es de 4.000 euros.",
+  "paraQuien": "Asociaciones locales legalmente constituidas con sede social y actividad en el municipio de Lupiñén-Ortilla.",
+  "cuantia": "Hasta el 65% del presupuesto de la actividad, con un máximo de 1.000 euros.",
+  "plazo": "10 días naturales desde la publicación del extracto de la convocatoria en el Boletín Oficial.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida y tener sede social y actividad en Lupiñén-Ortilla.",
+   "Cumplir con los requisitos del artículo 13 de la Ley General de Subvenciones.",
+   "Presentar solicitud en modelo normalizado junto con la memoria detallada y presupuesto de la actividad."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "subvencion",
+   "asociaciones",
+   "huesca",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:27:06.186Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,71 @@
+{
+ "id": "947192",
+ "slug": "ayudas-a-entidades-locales-para-la-transicion-energetica-2027-947192",
+ "titulo": "Ayudas a entidades locales para la transición energética 2027",
+ "organo": "DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-07",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra",
+ "textoFin": "El mismo día en que se produjo la publicación en el mes de vencimiento",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 2500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://tramitespersonal.navarra.es/es/tramites/on/-/line/convocatoria-de-ayudas-a-entidades-locales-para-la-transicion-energetica",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947192",
+ "documentos": [
+  {
+   "id": "1571336",
+   "nombre": "Resolución BBRR 3362 2027_341E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571336"
+  }
+ ],
+ "ingestadoEn": "2026-12-07T17:22:07.285Z",
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona a entidades locales de Navarra para realizar proyectos de transición energética, incluyendo la renovación de alumbrado público y la instalación de energías renovables. El presupuesto total es de 2.500.000 euros y cubre un porcentaje del coste de los proyectos según la medida seleccionada.",
+  "paraQuien": "Entidades locales de Navarra y entes que gestionan sus servicios públicos.",
+  "cuantia": "Hasta el 60% del gasto subvencionable para alumbrado (con máximos de 20.000 o 30.000 euros según la medida) y hasta el 50% para energías renovables (máximo de 40.000 euros).",
+  "plazo": "Un mes a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener competencia en alumbrado exterior (para medidas de alumbrado).",
+   "Realizar las actuaciones en la Comunidad Foral de Navarra.",
+   "Cumplir con la reglamentación técnica aplicable (eficiencia energética y baja tensión).",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "transición energética",
+   "navarra",
+   "energías renovables",
+   "alumbrado público",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:51:51.325Z"
+ },
+ "iaIntentos": 0
+}

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:04.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ames convoca ayudas económicas destinadas a familias empadronadas para financiar la adquisición de libros de texto y material escolar del alumnado de segundo ciclo de educación infantil. La subvención cubre un máximo de hasta el 80% del gasto subvencionable, con un límite máximo de 120 euros por alumno/a.",
+  "paraQuien": "Familias empadronadas en el Ayuntamiento de Ames con alumnos matriculados en segundo ciclo de educación infantil en centros sostenidos con fondos públicos.",
+  "cuantia": "Máximo de 120,00 euros por neno/a, cubriendo hasta el 80% del gasto.",
+  "plazo": "15 días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residir de modo efectivo en el Ayuntamiento de Ames.",
+   "Estar matriculado en el curso 2026/2027 en el segundo ciclo de educación infantil en un centro sostenido con fondos públicos.",
+   "No superar el límite de renta per cápita familiar establecido en función del IPREM.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educacion",
+   "infantil",
+   "material escolar",
+   "ames",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:15:21.211Z"
+ },
  "iaIntentos": 0
 }

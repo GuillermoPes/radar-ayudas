@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:31.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Huelva convoca 5 becas de prácticas remuneradas para estudiantes universitarios con discapacidad. Cada beca cuenta con una cuantía de 2.000 euros brutos para facilitar el acceso a una primera experiencia laboral.",
+  "paraQuien": "Estudiantes universitarios matriculados en la Universidad de Huelva con discapacidad igual o superior al 33%.",
+  "cuantia": "2.000 euros brutos por beca (máximo 600 euros al mes durante 3 meses más 200 euros para Seguridad Social y gestión).",
+  "plazo": "10 días hábiles siguientes a la publicación de la convocatoria en el BOJA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener una discapacidad reconocida igual o superior al 33%.",
+   "Estar matriculado en un Grado o Máster de la Universidad de Huelva durante el curso 2026/2027.",
+   "Haber superado al menos el 50% de los créditos en el caso de estudios de Grado.",
+   "No mantener relación contractual de tipo laboral o de prestación de servicios."
+  ],
+  "tags": [
+   "becas",
+   "empleo",
+   "discapacidad",
+   "universidad",
+   "huelva",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:25:26.145Z"
+ },
  "iaIntentos": 0
 }

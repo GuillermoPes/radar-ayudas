@@ -42,6 +42,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:50.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la III edición del concurso Street Art La Vila Joiosa para seleccionar y ejecutar proyectos de intervención mural urbana. Va dirigida a artistas emergentes y colectivos para los lotes establecidos. Cuenta con un presupuesto total de 2.000 euros dividido en dos premios.",
+  "paraQuien": "Artistas o colectivos artísticos de entre 18 y 35 años.",
+  "cuantia": "2.000,00 euros en total, divididos en dos premios de 1.000,00 euros cada uno (uno por cada lote).",
+  "plazo": "15 días desde el siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener entre 18 y 35 años de edad.",
+   "Presentar un formulario de inscripción junto con un breve currículum artístico.",
+   "Aportar una propuesta de intervención artística inédita y original para uno o ambos lotes.",
+   "Indicar el coste económico estimado y la cantidad de material necesario."
+  ],
+  "tags": [
+   "arte urbano",
+   "subvencion",
+   "villajoyosa",
+   "cultura",
+   "artistas",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:26:16.678Z"
+ },
  "iaIntentos": 0
 }

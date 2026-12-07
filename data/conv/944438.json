@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:44.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sevilla financia el incremento de eurotaxis, su modernización y el transporte sostenible para titulares de licencias de taxi. Ofrece ayudas de cuantía variable según la línea para la adquisición de vehículos adaptados, mejoras técnicas y equipos. Va dirigida a PYMES y personas físicas que desarrollan actividad económica de transporte en Sevilla.",
+  "paraQuien": "Titulares de licencia municipal de taxi en el municipio de Sevilla que tengan adscrito un vehículo eurotaxi o realicen actuaciones subvencionables.",
+  "cuantia": "600.000,00 euros en total, repartidos entre las distintas líneas (Apoyo al Eurotaxi con 550.000 euros, Modernización y mejora del vehículo con 20.000 euros, y Transporte sostenible con 30.000 euros).",
+  "plazo": "Décimo día hábil siguiente al de la publicación de la convocatoria en el B.O.P. de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de licencia municipal de taxi del Ayuntamiento de Sevilla y tener adscrito un vehículo eurotaxi.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente en el pago y visado favorable de la licencia ante el Instituto del Taxi.",
+   "No haber sido sancionado en los últimos doce meses por infracciones graves o muy graves según la Ordenanza Municipal reguladora."
+  ],
+  "tags": [
+   "eurotaxi",
+   "taxi",
+   "sevilla",
+   "transporte",
+   "movilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:40:14.631Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:22.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian los gastos de participación y promoción de películas españolas terminadas en festivales y ceremonias de premios internacionales de reconocido prestigio celebrados entre octubre de 2026 y septiembre de 2027. Van destinadas a productoras y profesionales del sector cinematográfico. La cuantía total de la convocatoria asciende a 800.000 euros distribuidos en tres periodos.",
+  "paraQuien": "Productoras españolas y profesionales que desarrollen actividad económica en el sector cinematográfico.",
+  "cuantia": "800.000 euros en total, con importes individuales variables según el festival o premio y los gastos subvencionables justificados.",
+  "plazo": "Diez días hábiles según el periodo del festival: a partir del 1 de febrero de 2027 para el primer periodo, o diez días hábiles contados desde el día siguiente a la finalización de cada certamen para el segundo y tercer periodo.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener concedida la nacionalidad española de la película o estar en disposición de obtenerla.",
+   "Contar con invitación previa o haber sido seleccionado por el promotor del festival o entidad convocante.",
+   "Estar dado de alta en el Registro Administrativo de Empresas Cinematográficas y Audiovisuales.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "cine",
+   "festivales",
+   "cultura",
+   "subvencion",
+   "produccion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:31:34.295Z"
+ },
  "iaIntentos": 0
 }

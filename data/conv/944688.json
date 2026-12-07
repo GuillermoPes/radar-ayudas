@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:46.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para financiar la rehabilitación de viviendas de titularidad privada en el medio rural de Valsequillo de Gran Canaria, con el fin de mejorar la habitabilidad y accesibilidad. Dirigidas a personas físicas que no desarrollan actividad económica y cumplen requisitos de vulnerabilidad. Se financia el 100% de la actuación con un máximo de 8.000 euros por vivienda.",
+  "paraQuien": "Personas físicas propietarias o usufructuarias que no desarrollan actividad económica.",
+  "cuantia": "Hasta el 100% del coste subvencionable, con un importe máximo de 8.000 euros por vivienda.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener nacionalidad española, ser refugiado, apátrida o extranjero residente/transeúnte según la normativa de servicios sociales.",
+   "Estar empadronado y residir en el municipio, o comprometerse a hacerlo en el plazo de dos meses desde el fin de obras.",
+   "Ser propietario o copropietario de la vivienda y que esta constituya el domicilio habitual y permanente.",
+   "Cumplir con los umbrales de ingresos económicos y situación de vulnerabilidad establecidos en las bases."
+  ],
+  "tags": [
+   "rehabilitación",
+   "vivienda",
+   "valsequillo",
+   "canarias",
+   "ayudas",
+   "rural"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:34:32.445Z"
+ },
  "iaIntentos": 0
 }

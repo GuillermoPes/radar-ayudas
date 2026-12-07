@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:42.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Badajoz convoca subvenciones dirigidas a Federaciones Deportivas de Extremadura para financiar proyectos deportivos y circuitos deportivos provinciales durante el año 2027. El presupuesto total asciende a 670.000 euros, con una cuantía máxima individual de hasta 30.000 euros por línea.",
+  "paraQuien": "Federaciones Deportivas de Extremadura con ámbito de actuación en la provincia de Badajoz.",
+  "cuantia": "Hasta 30.000 euros por línea, dentro de una dotación total máxima de 670.000 euros.",
+  "plazo": "1 mes contado a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro General de Entidades Deportivas de Extremadura a fecha de publicación de la convocatoria.",
+   "Tener su ámbito de actuación en la Comunidad Autónoma de Extremadura y, concretamente, en la provincia de Badajoz.",
+   "No estar incursas en prohibición para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "No ser beneficiaria de ninguna otra subvención concedida por la Diputación de Badajoz para la misma actividad."
+  ],
+  "tags": [
+   "deporte",
+   "badajoz",
+   "subvencion",
+   "federaciones",
+   "proyectos deportivos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:33:45.065Z"
+ },
  "iaIntentos": 0
 }

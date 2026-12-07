@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:35.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia programas de actividades y servicios en materia de consumo desarrollados por entidades locales en Castilla-La Mancha para 2027. El presupuesto total asciende a 430.974,90 euros distribuidos en tres líneas de actuación.",
+  "paraQuien": "Ayuntamientos, mancomunidades y diputaciones provinciales de Castilla-La Mancha.",
+  "cuantia": "El importe máximo por entidad beneficiaria en cada línea de subvención es de 15.000 euros.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No haber sido condenadas mediante sentencia firme a la pena de pérdida de la posibilidad de obtener subvenciones o ayudas públicas.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Hallarse al corriente de pago de obligaciones por reintegro de subvenciones.",
+   "Disponer de un plan de prevención de riesgos laborales cuando proceda según la normativa."
+  ],
+  "tags": [
+   "consumo",
+   "ayuntamientos",
+   "castilla la mancha",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:13:33.707Z"
+ },
  "iaIntentos": 0
 }

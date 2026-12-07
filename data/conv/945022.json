@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:25.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de la Universidad Miguel Hernández de Elche dirigidas a estudiantado en riesgo de exclusión social matriculado en un grado durante el curso 2026-2027. Financia gastos de formación académica con una cuantía total de 18.000 euros repartida en 10 ayudas de 1.800 euros cada una.",
+  "paraQuien": "Estudiantado en riesgo de exclusión social matriculado en un grado oficial de la Universidad Miguel Hernández de Elche.",
+  "cuantia": "18.000 euros en total, distribuidos en 10 ayudas de 1.800 euros cada una.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado durante el curso académico 2026-2027 en un grado oficial de la UMH.",
+   "Estar en posesión de informe o certificado en vigor que acredite el riesgo de exclusión social.",
+   "No mantener relación laboral o administrativa con entidad pública o privada."
+  ],
+  "tags": [
+   "becas",
+   "universidad",
+   "exclusion social",
+   "educacion",
+   "umh"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:24:43.302Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:13.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estos premios reconocen y distinguen públicamente el trabajo y la dedicación de las personas trabajadoras autónomas y pymes en Andalucía. La convocatoria cuenta con una dotación total de 28.800 euros, ofreciendo 4.800 euros por modalidad premiada.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en Andalucía.",
+  "cuantia": "4.800 euros por cada modalidad premiada.",
+  "plazo": "Desde el 3 de diciembre de 2026 hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Cumplir con los requisitos exigidos en el artículo 5 de la Orden de 29 de octubre de 2025.",
+   "Optar a una única modalidad de premio.",
+   "Presentar la solicitud y la documentación acreditativa exclusivamente de forma electrónica.",
+   "Estar de alta en el Fichero Central de Personas Acreedoras de la Tesorería General de la Junta de Andalucía."
+  ],
+  "tags": [
+   "premios",
+   "autónomos",
+   "andalucía",
+   "pymes",
+   "reconocimiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:44:22.666Z"
+ },
  "iaIntentos": 0
 }

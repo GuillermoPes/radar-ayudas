@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:22.557Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la organización de eventos deportivos oficiales celebrados en Canarias en régimen de concurrencia competitiva. El presupuesto total asciende a 100.000 euros para el ejercicio 2027. Está destinada a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "100.000,00 € en total",
+  "plazo": "Del 26 de abril al 5 de mayo de 2027, ambos inclusive.",
+  "finSolicitud": "2027-05-05",
+  "requisitos": [
+   "Organizar eventos deportivos de carácter oficial en la Comunidad Autónoma de Canarias.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Cumplir con las bases reguladoras aprobadas mediante orden de 6 de julio de 2020."
+  ],
+  "tags": [
+   "deportes",
+   "canarias",
+   "eventos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:12:10.941Z"
+ },
  "iaIntentos": 0
 }

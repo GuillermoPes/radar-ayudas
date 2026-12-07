@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:59.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universitat Jaume I convoca una beca de iniciación a la investigación vinculada al proyecto de sostenibilidad y economía circular. Está dirigida a estudiantes que cumplan los requisitos académicos para realizar tareas tutorizadas a tiempo parcial. Ofrece una retribución bruta de 440 euros mensuales durante un periodo previsto de tres meses.",
+  "paraQuien": "Estudiantado del Máster Interuniversitario en Sostenibilidad y Responsabilidad Social Corporativa (UJI-UNED).",
+  "cuantia": "440 euros brutos mensuales (importe global de 1.364 euros)",
+  "plazo": "Diez días hábiles a contar desde el día siguiente de la publicación del extracto en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el Máster Interuniversitario en Sostenibilidad y Responsabilidad Social Corporativa (UJI-UNED) sin haber superado todos los créditos de la titulación.",
+   "Poseer la nacionalidad española, ser nacional de la UE o de otro país con permiso de residencia o de estudios en España y documentación en vigor.",
+   "No mantener relación laboral con la Universidad.",
+   "No ser beneficiario de otra beca o ayuda pública o privada, salvo las de grado y máster."
+  ],
+  "tags": [
+   "investigacion",
+   "sostenibilidad",
+   "universidad",
+   "beca",
+   "castellon"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:01:44.112Z"
+ },
  "iaIntentos": 0
 }

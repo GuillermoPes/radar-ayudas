@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:13.557Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convenio de colaboración entre el Ayuntamiento de Guadalajara y la Real Federación Española de Karate y Disciplinas Asociadas para financiar la organización del Campeonato de España Absoluto y Veteranos de Kenpo. La ayuda asciende a 15.000 euros y se destina a cubrir los gastos derivados de este evento deportivo celebrado en el municipio.",
+  "paraQuien": "Real Federación Española de Karate y Disciplinas Asociadas (RFEK)",
+  "cuantia": "15.000,00 euros",
+  "plazo": "Sin plazo de solicitud",
+  "finSolicitud": null,
+  "requisitos": [
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social",
+   "Organizar técnica y materialmente el Campeonato de España Absoluto y Veteranos de Kenpo",
+   "Difundir la imagen institucional del Ayuntamiento de Guadalajara"
+  ],
+  "tags": [
+   "deportes",
+   "kenpo",
+   "guadalajara",
+   "subvencion",
+   "federacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:16:04.933Z"
+ },
  "iaIntentos": 0
 }

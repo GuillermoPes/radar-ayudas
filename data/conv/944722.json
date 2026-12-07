@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:39.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Saucedilla convoca ayudas para sufragar los gastos de suministro eléctrico en viviendas habituales correspondientes a los últimos doce meses. Estan destinadas a personas físicas empadronadas en el municipio para combatir la pobreza energética. La cuantía máxima es de 500 euros por beneficiario con un presupuesto total de 140.000 euros.",
+  "paraQuien": "Personas físicas empadronadas en el municipio de Saucedilla.",
+  "cuantia": "Máximo 500,00 euros por solicitante, unidad de convivencia y vivienda.",
+  "plazo": "Diez días hábiles contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP de Cáceres.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Saucedilla con una antigüedad mínima de doce meses.",
+   "Ser titular de un contrato de suministro eléctrico doméstico o presentar la autorización correspondiente.",
+   "Estar al corriente de pago con las obligaciones fiscales y con la Seguridad Social.",
+   "No superar el límite de una solicitud por interesado y unidad de convivencia."
+  ],
+  "tags": [
+   "ayudas",
+   "electricidad",
+   "vivienda",
+   "saucedilla",
+   "cáceres",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:32:43.022Z"
+ },
  "iaIntentos": 0
 }

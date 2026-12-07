@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:12.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcorcón convoca el II Hackathon Tecnológico para financiar proyectos de base tecnológica que den solución a retos específicos municipales. La iniciativa otorga tres premios con un presupuesto total de 2.000 euros dirigidos a fomentar el emprendimiento juvenil e innovador en la localidad.",
+  "paraQuien": "Jóvenes de Alcorcón que residan o estudien en la ciudad y desarrollen proyectos de base tecnológica.",
+  "cuantia": "2.000 euros en total para la concesión de tres premios.",
+  "plazo": "Del 15 de enero de 2027 al 11 de febrero de 2027.",
+  "finSolicitud": "2027-02-11",
+  "requisitos": [
+   "Residir o estudiar en el municipio de Alcorcón.",
+   "Presentar un proyecto de base tecnológica.",
+   "Dar solución a los retos planteados por la Concejalía de Juventud y Diversidad."
+  ],
+  "tags": [
+   "hackathon",
+   "tecnología",
+   "alcorcón",
+   "emprendimiento",
+   "jóvenes",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:22:12.683Z"
+ },
  "iaIntentos": 0
 }

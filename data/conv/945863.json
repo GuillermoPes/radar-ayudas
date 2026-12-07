@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:00.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas al sector agrícola para financiar servicios en materia de sanidad vegetal, orientados a prevenir plagas y reducir el uso de productos fitosanitarios. La convocatoria cuenta con un presupuesto total de 2.600.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica en el sector agrícola en Cataluña.",
+  "cuantia": "2.600.000,00 euros",
+  "plazo": "Un mes a contar desde el día siguiente a la publicación de la resolución en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos generales para obtener la condición de persona beneficiaria establecidos en las bases reguladoras.",
+   "Realizar las actuaciones subvencionables en materia de sanidad vegetal y asesoramiento técnico.",
+   "Presentar la solicitud en el plazo establecido y mediante los canales habilitados.",
+   "Justificar la aplicación de los fondos y la realización de la actividad según la normativa aplicable."
+  ],
+  "tags": [
+   "agricultura",
+   "sanidad vegetal",
+   "subvencion",
+   "cataluña",
+   "plagas",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:10:31.026Z"
+ },
  "iaIntentos": 0
 }

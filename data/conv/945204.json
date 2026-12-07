@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:46.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la participación en la Cabalgata de Reyes Magos de Pozoblanco de enero de 2027. Va dirigida a AMPAS, asociaciones culturales, entidades deportivas y colectivos musicales locales, con cuantías variables según la categoría de participación.",
+  "paraQuien": "AMPAS, asociaciones culturales, entidades deportivas y colectivos musicales locales.",
+  "cuantia": "21.000 euros en total para la convocatoria, con importes específicos por participación y premios según la categoría.",
+  "plazo": "Desde el día siguiente de la publicación en el BOP de Córdoba hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Presentar instancia normalizada (Anexo I), DNI del representante legal y certificado de cuenta bancaria.",
+   "Declarar responsablemente estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Comunicar matrícula del vehículo, nombre y DNI del conductor, así como permisos en vigor.",
+   "Cumplir con las medidas de seguridad y características técnicas establecidas para las carrozas o colectivos a pie."
+  ],
+  "tags": [
+   "cabalgata",
+   "reyes magos",
+   "pozoblanco",
+   "cultura",
+   "fiestas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:19:22.840Z"
+ },
  "iaIntentos": 0
 }

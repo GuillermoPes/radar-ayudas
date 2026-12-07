@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:53.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones destinadas a financiar proyectos de mejora, equipamiento e infraestructuras en entidades locales adscritas a los Planes de Emergencia Nuclear. Va dirigido a municipios designados como zona I y sedes de ECD o ABRS. El importe máximo es de 60.000 euros por proyecto.",
+  "paraQuien": "Entidades locales y municipios adscritos a los Planes de Emergencia Nuclear.",
+  "cuantia": "La totalidad del presupuesto subvencionable con un límite de 60.000 euros por proyecto.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a la relación de municipios designados como zona I y sedes de ECD o ABRS en los Planes de Emergencia Nuclear.",
+   "Contar con un PAMEN aprobado y ratificado por el director del PEN.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario previstas en la Ley General de Subvenciones.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "emergencia nuclear",
+   "ayuntamientos",
+   "proteccion civil",
+   "infraestructuras",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:14:44.841Z"
+ },
  "iaIntentos": 0
 }

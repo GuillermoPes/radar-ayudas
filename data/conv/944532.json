@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:28.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Consejería de Inclusión Social, Juventud, Familias e Igualdad convoca los Premios Nacionales Pancho Cossio de 2026 para fomentar las expresiones artísticas juveniles en diferentes modalidades. Financia premios en metálico dirigidos a personas jóvenes artistas bajo un régimen de concurrencia competitiva. El presupuesto máximo global asciende a 12.000 euros.",
+  "paraQuien": "Personas jóvenes de nacionalidad española o extranjeras con residencia legal en España, con edades comprendidas entre los 16 y 35 años.",
+  "cuantia": "1.000,00 euros por modalidad y categoría, con un presupuesto máximo global de 12.000,00 euros.",
+  "plazo": "Veinte días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Cantabria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener entre 16 y 35 años cumplidos a 31 de diciembre de 2026.",
+   "Presentar una única obra por modalidad.",
+   "Las obras no deben haber sido premiadas con anterioridad a la resolución del certamen.",
+   "Ajustarse a los formatos y dimensiones técnicas establecidos en las bases."
+  ],
+  "tags": [
+   "premios",
+   "arte",
+   "juventud",
+   "cultura",
+   "cantabria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:37:30.688Z"
+ },
  "iaIntentos": 0
 }

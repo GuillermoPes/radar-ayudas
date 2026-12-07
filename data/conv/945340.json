@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:17.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ministerio de Cultura en régimen de concurrencia competitiva para financiar proyectos de promoción de la lectura y las letras españolas en 2027. Van dirigidas a autónomos, empresas privadas, entidades sin ánimo de lucro y ayuntamientos. La cuantía máxima varía según la puntuación obtenida, pudiendo alcanzar hasta 30.000 euros por proyecto.",
+  "paraQuien": "Autónomos, empresas privadas, instituciones sin fines de lucro y ayuntamientos con residencia fiscal en España.",
+  "cuantia": "Hasta 30.000 euros por proyecto según la puntuación obtenida, financiando como máximo el 80% del coste total para autónomos y empresas privadas.",
+  "plazo": "Quince días hábiles contados a partir del día siguiente al de la publicación del extracto en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Acreditar trayectoria cultural en la promoción de la lectura y las letras españolas.",
+   "Presentar un único proyecto por solicitante con proyección supraautonómica, nacional o internacional.",
+   "Disponer de residencia fiscal en España y estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud obligatoriamente por vía electrónica mediante certificado digital en la sede del Ministerio de Cultura."
+  ],
+  "tags": [
+   "cultura",
+   "lectura",
+   "subvencion",
+   "autonomos",
+   "pymes",
+   "ministerio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:16:22.488Z"
+ },
  "iaIntentos": 0
 }

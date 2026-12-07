@@ -57,6 +57,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:57.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Galera financia ayudas destinadas a apoyar la práctica deportiva y optimizar el rendimiento de los deportistas locales en competiciones. Se concederá un máximo de tres subvenciones por un importe unitario de 500 euros, en régimen de concurrencia competitiva.",
+  "paraQuien": "Deportistas locales de La Galera que estén federados y cumplan los requisitos de empadronamiento.",
+  "cuantia": "500 euros por subvención (hasta un máximo de tres subvenciones, con un presupuesto total de 1.500 euros).",
+  "plazo": "10 días hábiles desde la publicación de la convocatoria en el Boletín Oficial de la Provincia de Tarragona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en La Galera como mínimo un año antes de la presentación de la solicitud.",
+   "Pertener a un club deportivo federado y estar en posesión de la correspondiente licencia federativa.",
+   "Presentar el historial deportivo visado por el club y la federación territorial.",
+   "Aportar la documentación formal requerida, incluyendo la relación de gastos y declaraciones responsables."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "galera",
+   "atletismo",
+   "federados",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:20:51.847Z"
+ },
  "iaIntentos": 0
 }

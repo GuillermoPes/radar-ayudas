@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:14.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Mungia financia programas y actividades anuales de entidades deportivas sin ánimo de lucro para su actividad en el municipio durante la temporada 2025/2026. El presupuesto total asciende a 81.000 euros para apoyar la promoción y desarrollo del deporte local.",
+  "paraQuien": "Entidades y asociaciones deportivas sin ánimo de lucro inscritas en los registros correspondientes.",
+  "cuantia": "Presupuesto total de 81.000 euros, distribuido según bloques de criterios (50.000 euros para características de la entidad, 5.000 euros para actividades y 26.000 euros para gastos de licencias federativas).",
+  "plazo": "El 10º día hábil a contar desde el día siguiente a la publicación de la convocatoria en el BOB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una asociación o entidad sin ánimo de lucro inscrita en el Registro de Asociaciones del Gobierno Vasco y del Ayuntamiento de Mungia.",
+   "Desarrollar la actividad dentro del municipio de Mungia en la temporada 2025/2026 (del 1 de septiembre de 2025 al 31 de agosto de 2026).",
+   "Estar al corriente de las obligaciones tributarias con Hacienda y con la Seguridad Social.",
+   "Integrar los programas o actividades dentro de la programación deportiva anual del Ayuntamiento de Mungia mediante acuerdo previo."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "mungia",
+   "asociaciones",
+   "actividad anual"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:36:02.440Z"
+ },
  "iaIntentos": 0
 }

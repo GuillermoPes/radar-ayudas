@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:41.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas individuales destinadas a sufragar los gastos de desplazamiento para estudiantes de bachillerato y ciclos formativos en centros públicos de la Comarca de A Mariña. La cuantía máxima es de 40 euros mensuales por alumno, hasta un total de 400 euros por curso académico.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica (estudiantes de bachillerato y ciclos formativos o sus familias).",
+  "cuantia": "Máximo de 40 euros al mes por alumno, hasta 400 euros anuales por curso.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el Boletín Oficial de la Provincia de Lugo.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y tener residencia efectiva en el Concello de O Valadouro.",
+   "Estar matriculado en estudios de bachillerato o ciclos formativos en centros públicos de la Comarca de A Mariña y mantener la matrícula todo el curso.",
+   "Tener menos de 30 años en el momento de la convocatoria y durante el año natural.",
+   "Acreditar una asistencia mínima del 90% al centro educativo."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "valadouro",
+   "subvencion",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:33:09.911Z"
+ },
  "iaIntentos": 0
 }

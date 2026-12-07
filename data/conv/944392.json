@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:53.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Concello de Rianxo para promover actividades deportivas desarrolladas durante el año 2026 por clubs y asociaciones de la zona. El presupuesto total asciende a 45.000 euros para financiar gastos derivados de la práctica y competición deportiva.",
+  "paraQuien": "Clubs y asociaciones deportivas legalmente constituidas y con domicilio social en Rianxo.",
+  "cuantia": "45.000 euros en total, calculados mediante baremo de puntuación y consignación presupuestaria.",
+  "plazo": "15 días naturales a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP de A Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida y tener domicilio social en el término municipal de Rianxo.",
+   "Estar al corrente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener pendiente la justificación de subvenciones anteriores.",
+   "Desarrollar las actividades en el término municipal de Rianxo."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "rianxo",
+   "asociaciones",
+   "clubs"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:40:52.537Z"
+ },
  "iaIntentos": 0
 }

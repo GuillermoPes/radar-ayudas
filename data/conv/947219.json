@@ -1,0 +1,72 @@
+{
+ "id": "947219",
+ "slug": "resolucion-de-alcaldia-de-fecha-7-de-diciembre-de-2026-por-la-que-se-convocan-947219",
+ "titulo": "Resolución de Alcaldía de fecha 7 de diciembre de 2026, por la que se convocan ayudas económicas por nacimiento o adopción,\ndestinadas a unidades familiares domiciliadas en el municipio de Forcall. Ejercicio Económico 2026",
+ "organo": "AYUNTAMIENTO DE FORCALL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-07",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": "Hasta el 18 de diciembre de 2026, inclusive",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES522 - Castellón / Castelló"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 2400,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dipcas.es/PortalBOP/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947219",
+ "documentos": [
+  {
+   "id": "1571401",
+   "nombre": "20261206_Resolución_Decreto_DECRETO 2026-0568 [Resolucion de Alcaldia aprobación de la convocatoria].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571401"
+  }
+ ],
+ "ingestadoEn": "2026-12-07T17:22:04.630Z",
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Forcall destinadas a incentivar los nacimientos o adopciones en unidades familiares domiciliadas en el municipio. Colaboran en la atención de los gastos originados por el nacimiento o adopción para favorecer la conciliación y la estabilidad demográfica. El presupuesto total de la convocatoria asciende a 2.400 euros.",
+  "paraQuien": "Personas físicas progenitoras o adoptantes titulares del libro de familia domiciliadas en el municipio de Forcall.",
+  "cuantia": "2.400 euros importe total máximo de la convocatoria.",
+  "plazo": "Hasta el 18 de diciembre de 2026 inclusive.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar domiciliado y tener vecindad administrativa en el municipio de Forcall.",
+   "Ser progenitor, adoptante o titular del libro de familia del hijo nacido o adoptado entre el 19 de diciembre de 2025 y el 18 de diciembre de 2026.",
+   "Convivir con el hijo que motiva la prestación en la fecha de la solicitud.",
+   "Presentar la solicitud en modelo oficial junto a la documentación requerida dentro de plazo."
+  ],
+  "tags": [
+   "nacimiento",
+   "adopcion",
+   "ayudas familiares",
+   "forcall",
+   "castellon",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:51:37.272Z"
+ },
+ "iaIntentos": 0
+}

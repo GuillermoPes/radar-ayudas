@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:23.574Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian proyectos colectivos de información y promoción de productos agrícolas y alimenticios amparados por figuras de calidad en Castilla-La Mancha. Están dirigidas a grupos de cooperación de nueva creación o existentes que inicien nuevas actividades. La cuantía cubre el 70% de los costes subvencionables hasta un máximo de 150.000 o 850.000 euros según el tipo de producto.",
+  "paraQuien": "Grupos de cooperación, con o sin personalidad jurídica, que impulsen proyectos de información y promoción.",
+  "cuantia": "El 70% de los costes subvencionables, con un presupuesto máximo de 150.000 euros para productos de ámbito superior a Castilla-La Mancha y producción ecológica, y de 850.000 euros para el resto.",
+  "plazo": "Del 1 de diciembre de 2026 al 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Constituir un grupo de cooperación de nueva creación o existente que inicie una nueva actividad.",
+   "Presentar un proyecto de promoción e información con una duración máxima de 1 año.",
+   "Alcanzar una puntuación mínima de 10 puntos en el procedimiento de concurrencia competitiva.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "promocion",
+   "calidad",
+   "castilla-la mancha",
+   "cooperacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:31:44.939Z"
+ },
  "iaIntentos": 0
 }

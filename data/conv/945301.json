@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:27.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas subvenciones de la Junta de Andalucía financian la participación en desfiles y eventos de moda o la organización de los mismos, tanto a nivel nacional como internacional. Van dirigidas a pymes y personas físicas del sector de la moda andaluza con al menos tres años de antigüedad. El presupuesto total asciende a 500.000 euros.",
+  "paraQuien": "Pymes y personas físicas del sector de la moda andaluza con al menos tres años de antigüedad.",
+  "cuantia": "Hasta 12.000 euros para la Línea 1 y hasta 20.000 euros para la Línea 2, cubriendo hasta el 75% del presupuesto aceptado.",
+  "plazo": "15 días hábiles desde el día siguiente hábil a la publicación en el BOJA (desde las 12:00 horas hasta las 12:00 horas del último día).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener al menos tres años de antigüedad en el ejercicio de la actividad.",
+   "Disponer de un establecimiento o sucursal en Andalucía en el momento de la resolución de concesión.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Estar dado de alta en el IAE en los grupos correspondientes según la línea solicitada."
+  ],
+  "tags": [
+   "moda",
+   "andalucia",
+   "subvencion",
+   "autonomos",
+   "pymes",
+   "textil"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:18:13.125Z"
+ },
  "iaIntentos": 0
 }

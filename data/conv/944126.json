@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:49.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Pobla Sona Jove financia la selección de proyectos musicales juveniles para actuar en una jornada de conciertos organizada por el Ayuntamiento de La Pobla de Vallbona. Está dirigida a personas físicas que no desarrollan actividad económica y busca impulsar el talento musical local. La convocatoria cuenta con un presupuesto testimonial de 0,01 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "0,01 euros",
+  "plazo": "Desde el día siguiente a la publicación del BOP de Valencia hasta el 11 de enero de 2027.",
+  "finSolicitud": "2027-01-11",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Presentar un proyecto musical."
+  ],
+  "tags": [
+   "musica",
+   "juventud",
+   "valencia",
+   "conciertos",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:46:31.765Z"
+ },
  "iaIntentos": 0
 }

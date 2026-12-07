@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:45.562Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Langreo convoca subvenciones para financiar actividades culturales destinadas a entidades sin ánimo de lucro y personas jurídicas que no desarrollan actividad económica. El presupuesto total asciende a 12.000 euros para apoyar proyectos en el Principado de Asturias.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "12.000 euros de presupuesto total.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar el modelo de solicitud oficial junto con el proyecto y presupuesto desglosado.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Estar inscrito en el Registro Municipal de Asociaciones cuando corresponda."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "langreo",
+   "subvencion",
+   "actividades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:19:05.447Z"
+ },
  "iaIntentos": 0
 }

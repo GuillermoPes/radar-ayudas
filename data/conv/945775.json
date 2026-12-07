@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:11.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Getxo destinadas a financiar la organización de festejos y eventos de interés cultural en el municipio durante 2027. Las ayudas se conceden en régimen de concurrencia competitiva e incluyen tanto aportaciones económicas directas como ayudas en especie. El presupuesto total asciende a 334.780 euros.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro con domicilio social en Getxo e inscritas en el Registro Municipal de Entidades.",
+  "cuantia": "334.780 euros en total, con importes específicos asignados a cada festejo (hasta 65.881 euros para las Fiestas de San Ignacio).",
+  "plazo": "El plazo varía según el festejo, cerrándose generalmente 45 días naturales antes de la fecha de referencia de cada evento (20 días naturales para los Carnavales de Romo y Algorta).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Entidades de Getxo.",
+   "Presentar la solicitud por vía telemática a través de la sede electrónica de Getxo Kultura.",
+   "Aportar la documentación requerida, incluyendo memoria de actividades, presupuesto detallado y necesidades de infraestructuras.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "getxo",
+   "cultura",
+   "fiestas",
+   "subvenciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:11:04.294Z"
+ },
  "iaIntentos": 0
 }

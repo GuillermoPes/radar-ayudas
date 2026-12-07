@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:22.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Distrito de Vicálvaro financia proyectos para fomentar el asociacionismo y sufragar gastos de funcionamiento de sedes sociales. Está dirigida a asociaciones sin ánimo de lucro inscritas en el censo municipal y con sede en el distrito. El presupuesto total es de 75.500 euros divididos en dos modalidades.",
+  "paraQuien": "Asociaciones de base con sede social en el Distrito de Vicálvaro inscritas en el Censo Municipal.",
+  "cuantia": "Hasta 4.000 euros para la modalidad de proyectos y hasta 1.200 euros para gastos de funcionamiento.",
+  "plazo": "15 días hábiles desde el siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en la sección 1ª del Censo Municipal de Entidades y Colectivos Ciudadanos del Ayuntamiento de Madrid.",
+   "Tener la sede social en el Distrito de Vicálvaro.",
+   "Estar al corriente de pago en obligaciones tributarias y de Seguridad Social.",
+   "Haber presentado las cuentas justificativas de subvenciones anteriores otorgadas por el Ayuntamiento de Madrid."
+  ],
+  "tags": [
+   "asociacionismo",
+   "vicalvaro",
+   "madrid",
+   "subvencion",
+   "proyectos",
+   "sedes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:44:56.119Z"
+ },
  "iaIntentos": 0
 }

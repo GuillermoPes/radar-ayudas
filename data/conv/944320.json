@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:06.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Cornellà de Llobregat financia proyectos de carácter juvenil para el ejercicio 2027. Cuenta con un presupuesto total de 35.190 euros destinado a personas jurídicas que no desarrollan actividad económica. Las solicitudes deben presentarse en el plazo establecido tras la publicación en el DOGC.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "35.190 euros en total para la convocatoria.",
+  "plazo": "20 días hábiles a contar desde el siguiente al de la publicación del extracto de la convocatoria en el DOGC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos establecidos en las bases reguladoras aprobadas al efecto.",
+   "Presentar proyectos de carácter juvenil."
+  ],
+  "tags": [
+   "juventud",
+   "cornellà",
+   "subvención",
+   "ayuntamiento",
+   "proyectos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:43:30.210Z"
+ },
  "iaIntentos": 0
 }

@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:13.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de María de Huerva convoca subvenciones destinadas a financiar actividades culturales y sociales realizadas por asociaciones y entidades sin ánimo de lucro del municipio. El presupuesto total asciende a 23.500 euros para apoyar el desarrollo y la continuidad de iniciativas que dinamicen el acervo cultural y social local.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro radicadas en el municipio de María de Huerva.",
+  "cuantia": "23.500 euros en total, distribuidos de forma motivada según los puntos obtenidos por cada entidad solicitante.",
+  "plazo": "Siete días naturales a partir del día siguiente de su publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida, con sede en el Municipio de María de Huerva e inscrita en el Registro Municipal de Asociaciones.",
+   "Desarrollar actividades que redunden en beneficio de la totalidad de la población del municipio y se realicen dentro del año natural de 2026.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social, así como con las obligaciones fiscales del Ayuntamiento.",
+   "Disponer de seguro de responsabilidad civil en vigor y al corriente de pago."
+  ],
+  "tags": [
+   "cultura",
+   "acción social",
+   "ayuntamiento",
+   "maría de huerva",
+   "subvención",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:22:27.152Z"
+ },
  "iaIntentos": 0
 }

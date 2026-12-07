@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:59.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas de movilidad para estancias de investigación de estudiantes de doctorado de la Universidad de Alcalá en universidades de la Alianza EUGLOH. Cubre gastos de alojamiento, manutención y desplazamiento para facilitar la mención internacional o tesis en cotutela. El presupuesto máximo es de 35.000 euros.",
+  "paraQuien": "Estudiantes de doctorado de la Universidad de Alcalá.",
+  "cuantia": "Hasta 1.000 euros al mes para estancia y hasta 500 euros para viaje.",
+  "plazo": "Del 5 de diciembre de 2026 hasta el 15 de enero de 2027.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar matriculado en un programa de doctorado de la Universidad de Alcalá durante toda la estancia.",
+   "Comprometerse a obtener la mención internacional en el título de Doctor o realizar la tesis en cotutela.",
+   "Realizar una estancia con una duración mínima de un mes y máxima de tres meses para mención internacional o seis meses para cotutela."
+  ],
+  "tags": [
+   "doctorado",
+   "movilidad",
+   "investigación",
+   "universidad",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:28:43.523Z"
+ },
  "iaIntentos": 0
 }

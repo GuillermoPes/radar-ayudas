@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:18.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda municipal financia con una cuantía de 900 euros por cada hijo nacido, adoptado o acogido el apoyo a las familias en el municipio de Xermade. Está destinada a personas físicas que no desarrollan actividad económica y busca fomentar la natalidad y el arraigo local. El presupuesto total de la convocatoria asciende a 7.200 euros.",
+  "paraQuien": "Progenitores de niños nacidos, adoptados o acogidos entre el 1 de diciembre de 2025 y el 30 de noviembre de 2026 que cumplan los requisitos de empadronamiento.",
+  "cuantia": "900,00 euros por cada niño nacido, adoptado o acogido.",
+  "plazo": "Desde el día siguiente al de la publicación del anuncio en el Boletín Oficial de la Provincia hasta el 15 de diciembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar empadronado al menos uno de los progenitores en el Ayuntamiento de Xermade desde el 1 de enero de 2025.",
+   "Permanecer el menor inscrito en el padrón municipal por un plazo mínimo de tres años.",
+   "Matricular al menor en el CEIP de Xermade en el curso correspondiente.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuda natalidad",
+   "xermade",
+   "familias",
+   "subvencion municipal",
+   "hijos",
+   "adopcion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:23:01.664Z"
+ },
  "iaIntentos": 0
 }

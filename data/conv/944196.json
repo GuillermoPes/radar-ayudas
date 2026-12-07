@@ -48,6 +48,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:28.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Campaña de apoyo al comercio y hostelería local de Calañas mediante un sorteo navideño para incentivar el consumo. El ganador recibe vales de compra por valor total de 400 euros para gastar en establecimientos del municipio. Está dirigida a consumidores y clientes de los comercios participantes.",
+  "paraQuien": "Consumidores y clientes de los comercios y establecimientos de hostelería de Calañas.",
+  "cuantia": "400 euros en total, repartidos en 8 vales de 50 euros cada uno.",
+  "plazo": "Del 4 de diciembre de 2026 al 7 de enero de 2027.",
+  "finSolicitud": "2027-01-07",
+  "requisitos": [
+   "Participar como establecimiento comercial u de hostelería de forma voluntaria.",
+   "Entregar las papeletas de forma gratuita a los clientes.",
+   "Aceptar las condiciones de canjeo de los vales nominativos del sorteo."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "calañas",
+   "sorteo",
+   "hostelería"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:45:27.606Z"
+ },
  "iaIntentos": 0
 }

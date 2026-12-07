@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:46.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Jaén convoca subvenciones para financiar proyectos y actividades orientadas al fomento de productos agroalimentarios y a la sensibilización medioambiental. Está dirigida a asociaciones y entidades sin ánimo de lucro de la provincia. La cantidad máxima a conceder es de 2.995 euros por entidad beneficiaria.",
+  "paraQuien": "Confederaciones, federaciones, asociaciones y demás entidades sin ánimo de lucro y AMPAS de la provincia de Jaén.",
+  "cuantia": "Máximo 2.995,00 euros por entidad beneficiaria.",
+  "plazo": "20 días hábiles a partir de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el Registro de asociaciones de la Comunidad Autónoma de Andalucía o equivalente.",
+   "Desarrollar la actividad en municipios de la provincia de Jaén.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente en la justificación de otras subvenciones concedidas anteriormente por el Área de Agricultura, Ganadería, Medio Ambiente y Cambio Climático."
+  ],
+  "tags": [
+   "jaen",
+   "agroalimentario",
+   "medio ambiente",
+   "subvencion",
+   "asociaciones",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:46:12.929Z"
+ },
  "iaIntentos": 0
 }

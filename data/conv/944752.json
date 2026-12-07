@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:33.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Valdeolea convoca el II Concurso de Decoración Navideña para premiar las mejores decoraciones de fachadas, balcones, puertas y ventanas visibles desde la vía pública. Se establecen diez premios en metálico que van desde los 50 hasta los 260 euros para los clasificados. La participación está abierta a personas físicas mayores de edad propietarias o residentes en el municipio.",
+  "paraQuien": "Personas físicas mayores de 18 años, propietarias o residentes de una vivienda, local comercial o edificio en Valdeolea.",
+  "cuantia": "Premios en metálico de 50 € a 260 € para los diez primeros clasificados.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de 18 años y propietario o residente de un inmueble en Valdeolea.",
+   "Presentar la solicitud de forma presencial con el Anexo I cumplimentado.",
+   "Aportar un certificado bancario u hoja de terceros.",
+   "Garantizar que la decoración sea visible desde la vía pública y mantenga la iluminación instalada del 22/12/2026 al 6/1/2027."
+  ],
+  "tags": [
+   "navidad",
+   "valdeolea",
+   "concurso",
+   "premios",
+   "decoracion",
+   "cantabria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:32:15.980Z"
+ },
  "iaIntentos": 0
 }

@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:04.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda financiera concedida por el Ayuntamiento de Tordera para sufragar la asistencia de menores a actividades extraescolares durante el curso 2026-2027. Está dirigida a familias empadronadas y residentes en Tordera que cumplan determinados umbrales de ingresos. El importe máximo es de 300 euros por menor y para un máximo de dos actividades.",
+  "paraQuien": "Familias con menores entre 3 y 17 años a cargo, empadronados y residentes en Tordera.",
+  "cuantia": "Máximo de 300 euros por menor y hasta 2 actividades extraescolares, según el porcentaje aplicable por umbral de renta familiar.",
+  "plazo": "30 días naturales a partir del día siguiente de la publicación de la convocatoria en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "El menor debe tener entre 3 y 17 años de edad.",
+   "Estar empadronado y residir en el municipio de Tordera.",
+   "Estar inscrito y realizar una actividad extraescolar durante el curso 2026-2027.",
+   "Pertenecer a una unidad familiar con ingresos inferiores a los umbrales establecidos según el número de miembros."
+  ],
+  "tags": [
+   "extraescolares",
+   "educacion",
+   "ayudas",
+   "tordera",
+   "familias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:43:12.267Z"
+ },
  "iaIntentos": 0
 }

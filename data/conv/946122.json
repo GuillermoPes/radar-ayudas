@@ -83,6 +83,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:12.584Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Oiartzun convoca subvenciones para financiar proyectos que promuevan la igualdad real y efectiva entre mujeres y hombres, la sensibilización en materia de feminismo y los derechos LGTBIQ+. Está dirigido a asociaciones de mujeres, asociaciones mixtas y agentes locales con sede o actividad en el municipio. El presupuesto total asciende a 7.000 euros, con un máximo de 3.000 euros por solicitud.",
+  "paraQuien": "Asociaciones de mujeres, asociaciones mixtas y agentes locales con sede o actividad permanente en Oiartzun.",
+  "cuantia": "Máximo de 3.000 euros por solicitud, cubriendo hasta el 100% del coste del proyecto.",
+  "plazo": "Cinco días naturales a contar desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener su sede, delegación permanente o desarrollar actividades de forma permanente en Oiartzun.",
+   "Estar constituidas conforme a la legislación vigente e inscritas en los registros correspondientes (si son asociaciones).",
+   "Disponer de Código de Identificación Fiscal y estar al día en las obligaciones tributarias.",
+   "Obtener al menos 50 puntos en la valoración técnica de los proyectos."
+  ],
+  "tags": [
+   "igualdad",
+   "feminismo",
+   "oiartzun",
+   "subvenciones",
+   "asociaciones",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:03:59.735Z"
+ },
  "iaIntentos": 0
 }

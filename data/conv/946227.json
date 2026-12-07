@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:01.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención nominativa del Ayuntamiento de Alcobendas financia actividades de inclusión, atención a personas migrantes vulnerables y fomento de la convivencia intercultural desarrolladas por la Asociación Cobijo Cubano. Cuenta con un presupuesto total de 3.000 euros para el ejercicio 2026. Está destinada específicamente a entidades sin ánimo de lucro indicadas en el convenio.",
+  "paraQuien": "Asociación Cobijo Cubano",
+  "cuantia": "3.000 euros",
+  "plazo": "Del 01/01/2026 al 01/06/2026",
+  "finSolicitud": "2026-06-01",
+  "requisitos": [
+   "Estar legalmente constituida como entidad sin ánimo de lucro",
+   "Realizar actividades de acogida y atención a personas migrantes vulnerables en Alcobendas",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "Justificar los gastos realizados en el plazo establecido"
+  ],
+  "tags": [
+   "alcobendas",
+   "ayuda social",
+   "inclusión",
+   "migrantes",
+   "subvención nominativa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:02:34.937Z"
+ },
  "iaIntentos": 0
 }

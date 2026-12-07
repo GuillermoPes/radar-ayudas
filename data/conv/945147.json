@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:56.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas complementarias financian a agricultores y ganaderos en Canarias para apoyar la producción agraria local en el marco del programa POSEI. El presupuesto total asciende a 7.366.618,63 euros destinados a cubrir cantidades pendientes de la campaña 2025.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector agrario en Canarias.",
+  "cuantia": "7.366.618,63 euros con importes unitarios específicos por medida o subacción.",
+  "plazo": "No hay plazo de presentación de solicitudes, ya que se corresponden con las presentadas para la campaña 2025 financiadas por el FEAGA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser perceptor de las ayudas de la campaña 2025 financiadas por el Fondo Europeo de Garantía Agraria (FEAGA).",
+   "Desarrollar una actividad agraria o ganadera incluida en las medidas y subacciones convocadas del POSEI en Canarias.",
+   "Cumplir con las obligaciones de publicidad del carácter público de la ayuda exponiendo el cartel correspondiente en la explotación."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "canarias",
+   "posei",
+   "subvencion",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:20:47.068Z"
+ },
  "iaIntentos": 0
 }

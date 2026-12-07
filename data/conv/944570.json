@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:19.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Distrito de Tetuán convoca subvenciones por 100.000 euros para fomentar el asociacionismo y cubrir gastos de proyectos o de funcionamiento de sedes sociales. Está dirigida a asociaciones sin ánimo de lucro inscritas en el censo municipal y con sede en el distrito. Las ayudas pueden alcanzar hasta 3.000 euros por entidad.",
+  "paraQuien": "Asociaciones de base con sede social en el Distrito de Tetuán e inscritas en el Censo Municipal.",
+  "cuantia": "100.000,00 € en total, con un límite máximo de 3.000 euros por entidad solicitante.",
+  "plazo": "15 días hábiles desde el inicio del plazo",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en la sección 1ª del Censo Municipal de Entidades y Colectivos Ciudadanos del Ayuntamiento de Madrid y tener sede social en el Distrito de Tetuán.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social, así como con el Ayuntamiento de Madrid.",
+   "Hallarse al corriente de pago de obligaciones por reintegro de subvenciones.",
+   "Haber presentado en plazo las cuentas justificativas de subvenciones anteriores otorgadas por el Ayuntamiento de Madrid."
+  ],
+  "tags": [
+   "asociacionismo",
+   "tetuan",
+   "madrid",
+   "subvencion",
+   "participacion",
+   "sedes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:36:16.931Z"
+ },
  "iaIntentos": 0
 }

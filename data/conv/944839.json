@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:16.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Artés busca seleccionar el cartel oficial para la 66a Fira d'Artés 2027 a través de un concurso de carteles. Está abierto a la participación general e infantil y ofrece premios económicos y en material didáctico por un total de 825 euros. Las obras deben presentarse de forma presencial siguiendo los requisitos técnicos establecidos en las bases.",
+  "paraQuien": "Personas físicas sin actividad económica y público en general interesado en el diseño y las artes gráficas.",
+  "cuantia": "Dotación total de 825 euros dividida en premios económicos de hasta 300 euros para la categoría general y lotes de material de hasta 100 euros para la infantil.",
+  "plazo": "30 días hábiles a contar desde el día siguiente de la publicación en el BOP de Barcelona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Crear un cartel original e inédito en tamaño DIN A3 vertical.",
+   "Incluir de forma obligatoria el texto '66a Fira d'Artés 3 i 4 d'abril de 2027'.",
+   "Presentar la obra sin firmar y acompañada de un sobre cerrado con la tarjeta de identificación y el lema.",
+   "Entregar la solicitud y la obra de forma presencial en el registro general del Ayuntamiento de Artés."
+  ],
+  "tags": [
+   "concurso",
+   "carteles",
+   "arte",
+   "cultura",
+   "ayuntamiento",
+   "artés"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:30:19.785Z"
+ },
  "iaIntentos": 0
 }

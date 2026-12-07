@@ -1,0 +1,78 @@
+{
+ "id": "946895",
+ "slug": "ajut-extra-obra-castell-de-vilamaniscle-946895",
+ "titulo": "Ajut extra obra castell de Vilamaniscle",
+ "organo": "DIPUTACIÓN PROVINCIAL DE GIRONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-04",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "41",
+   "nombre": "Construcción de edificios"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 8300,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ddgi.cat/basescast/2023/ordenanza_general_subvenciones_SL_16_1scc.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946895",
+ "documentos": [
+  {
+   "id": "1570493",
+   "nombre": "Ordenança.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570493"
+  },
+  {
+   "id": "1570492",
+   "nombre": "Ordenança.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570492"
+  }
+ ],
+ "ingestadoEn": "2026-12-07T17:22:25.274Z",
+ "ia": {
+  "resumen": "Ayuda directa de la Diputación Provincial de Girona destinada a financiar obras en el castillo de Vilamaniscle. El presupuesto total asignado a la convocatoria es de 8.300 euros.",
+  "paraQuien": "Personas físicas o jurídicas, incluyendo pymes, del sector de la construcción de edificios en Cataluña.",
+  "cuantia": "8.300 euros",
+  "plazo": "No especificado",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con la normativa general de subvenciones aplicable",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social"
+  ],
+  "tags": [
+   "obra",
+   "castillo",
+   "vilamaniscle",
+   "girona",
+   "construccion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:37:18.921Z"
+ },
+ "iaIntentos": 0
+}

@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:16.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la decoración navideña de escaparates e interiores en establecimientos comerciales y de servicios de Fuente del Maestre. La iniciativa busca dinamizar el sector comercial local durante las fiestas navideñas. Los premios económicos oscilan entre los 100 y los 500 euros según la categoría.",
+  "paraQuien": "Establecimientos comerciales y negocios abiertos al público en Fuente del Maestre.",
+  "cuantia": "Premios de 500€, 300€, 250€, 150€ y 100€ según la categoría.",
+  "plazo": "Hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar en posesión de la Licencia Municipal de Actividad correspondiente.",
+   "Estar abierto al público en el municipio de Fuente del Maestre.",
+   "Presentar la inscripción en el Registro General del Ayuntamiento (presencial o electrónico).",
+   "Mantener expuesta la decoración desde el 9 hasta el 23 de diciembre de 2026."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "premios",
+   "badajoz",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:11:42.049Z"
+ },
  "iaIntentos": 1
 }

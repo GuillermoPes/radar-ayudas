@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:18.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Iurreta convoca ayudas para la instalación y reforma de pozos sépticos en viviendas del término municipal que no puedan conectarse a la red general de saneamiento. La subvención financia hasta el 50% del coste con un límite máximo de 3.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas propietarias o arrendatarias de viviendas en Iurreta sin acceso a la red de saneamiento.",
+  "cuantia": "Hasta el 50% del coste de la instalación, con un máximo de 3.000 euros.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación en el Boletín Oficial de Bizkaia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Las instalaciones existentes no pueden conectarse a la red general de saneamiento por no ser técnicamente o económicamente viable.",
+   "El rendimiento de eliminación de materia orgánica (DB05) en la nueva instalación debe ser mayor o igual al 95%.",
+   "Las actuaciones subvencionables deben haberse ejecutado en el año 2025 y contar con licencia municipal y certificado de obra.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "pozos sépticos",
+   "saneamiento",
+   "iurreta",
+   "ayudas",
+   "vivienda",
+   "reforma"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:16:47.896Z"
+ },
  "iaIntentos": 0
 }

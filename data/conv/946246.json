@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:56.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Oviedo convoca un contrato predoctoral temporal para la realización de proyectos de investigación científica y técnica. Va dirigido a personas físicas que cumplan los requisitos académicos y de titulación, financiando la contratación con un presupuesto total de 35.521,38 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y cumplen los requisitos académicos.",
+  "cuantia": "35.521,38 euros",
+  "plazo": "7 días hábiles a partir del día siguiente al de la publicación en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener nacionalidad española o equivalente según la normativa.",
+   "Estar matriculado o admitido en un programa oficial de Doctorado de la Universidad de Oviedo en el momento de la formalización.",
+   "Cumplir las condiciones académicas y de titulación requeridas."
+  ],
+  "tags": [
+   "investigación",
+   "universidad",
+   "predoctoral",
+   "contrrato",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:01:27.775Z"
+ },
  "iaIntentos": 0
 }

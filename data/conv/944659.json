@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:58.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Jaca convoca el concurso de decoración navideña dirigido a comercios locales, autónomos y empresas para fomentar el ambiente festivo y dinamizar el comercio de proximidad. Se premian las mejores decoraciones de escaparates, con cuantías que van desde los 150 hasta los 650 euros según la categoría.",
+  "paraQuien": "Autónomos, pymes y empresas con establecimiento o escaparate en Jaca.",
+  "cuantia": "Premios entre 100 y 650 euros según la modalidad y el puesto obtenido.",
+  "plazo": "Hasta el día 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Ejercer la actividad en el término municipal de Jaca y contar con escaparate.",
+   "Disponer de licencia municipal de funcionamiento, actividad o equivalente.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Mantener la decoración montada desde el 4 de diciembre de 2026 hasta el 8 de enero de 2027."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "jaca",
+   "escaparates",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:35:01.651Z"
+ },
  "iaIntentos": 0
 }

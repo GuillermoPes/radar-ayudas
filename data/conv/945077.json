@@ -40,6 +40,11 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945077",
  "documentos": [
   {
+   "id": "1565666",
+   "nombre": "Modelo de Solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565666"
+  },
+  {
    "id": "1565665",
    "nombre": "Texto Convocatoria BDNS  Orden Declaración Crédito anonimizada.pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565665"
@@ -48,14 +53,32 @@
    "id": "1565667",
    "nombre": "Otros documentos  Publicacion extracto convocatoria.pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565667"
-  },
-  {
-   "id": "1565666",
-   "nombre": "Modelo de Solicitud.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565666"
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:11.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas extraordinarias de la Comunidad de Madrid financian la compensación de pérdidas y daños sufridos en explotaciones agrarias, ganaderas y bodegas a causa de los incendios forestales. Van dirigidas a grandes empresas, pymes y personas físicas que desarrollan actividad económica en el sector. El presupuesto total asignado es de 3.000.000 euros.",
+  "paraQuien": "Ganaderos, agricultores y bodegas que hayan sufrido daños por incendios forestales en la Comunidad de Madrid.",
+  "cuantia": "3.000.000 euros de presupuesto total para la convocatoria.",
+  "plazo": "10 días hábiles desde el inicio de presentación de solicitudes.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber sufrido daños en explotaciones agrarias, ganaderas o bodegas debido a incendios forestales en la Comunidad de Madrid.",
+   "Estar dado de alta en el Sistema de Notificaciones Electrónicas de la Comunidad de Madrid.",
+   "Estar al corriente de pago con la Agencia Tributaria y la Seguridad Social cuando sea exigible.",
+   "Aportar la documentación acreditativa de los daños y de la titularidad de la superficie afectada cuando proceda."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "incendios",
+   "ayudas",
+   "madrid",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:21:51.997Z"
+ },
  "iaIntentos": 0
 }

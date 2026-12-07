@@ -46,6 +46,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:26.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto Municipal de Deportes de Córdoba (IMDECO) financia premios para los participantes mejor clasificados en la 40ª Media Maratón de Córdoba del año 2026. Cuenta con un presupuesto total de 18.420 euros destinado a reconocer el rendimiento deportivo en las diferentes modalidades de clasificación.",
+  "paraQuien": "Participantes mejor clasificados en la 40ª Media Maratón de Córdoba 2026.",
+  "cuantia": "18.420,00 euros en total",
+  "plazo": "Inicio periodo de inscripción hasta el día de celebración",
+  "finSolicitud": null,
+  "requisitos": [
+   "Participar en la 40ª Media Maratón de Córdoba año 2026",
+   "Obtener una de las mejores clasificaciones en las modalidades establecidas"
+  ],
+  "tags": [
+   "deportes",
+   "córdoba",
+   "premios",
+   "subvención",
+   "media maratón"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:45:14.112Z"
+ },
  "iaIntentos": 0
 }

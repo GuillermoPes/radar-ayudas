@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:43.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta resolución publica los créditos disponibles para atender las solicitudes anuales de pago de primas compensatorias por compromisos de reforestación y creación de superficies forestales en Castilla-La Mancha. Va dirigida a personas físicas y pymes con actividad económica que dispongan de compromisos vigentes de reforestación. El presupuesto total asciende a 2.500.000 euros.",
+  "paraQuien": "Personas físicas y pymes con actividad económica en Castilla-La Mancha con compromisos previos de reforestación.",
+  "cuantia": "2.500.000 euros en total para la convocatoria.",
+  "plazo": "No especificado",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de compromisos previos de reforestación y creación de superficies forestales incluidos en la disposición transitoria primera de la Orden 178/2018.",
+   "Presentar la solicitud anual de pago correspondiente en el marco de la PAC."
+  ],
+  "tags": [
+   "reforestación",
+   "silvicultura",
+   "castilla-la mancha",
+   "ayudas agrarias",
+   "pac"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:14:06.186Z"
+ },
  "iaIntentos": 0
 }

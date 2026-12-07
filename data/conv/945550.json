@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:42.557Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Torrejón de Ardoz convoca prestaciones y ayudas sociales dinerarias para el año 2027 destinadas a paliar situaciones de especial necesidad y emergencia social. El presupuesto total asciende a 75.000,00 euros con cargo al presupuesto municipal.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y se encuentran en situación de vulnerabilidad o exclusión social.",
+  "cuantia": "75.000,00 euros en total, con importes máximos variables según la tipología de la ayuda establecida en la ordenanza reguladora.",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM hasta el 26/11/2027 para solicitudes a instancia de parte.",
+  "finSolicitud": "2027-11-26",
+  "requisitos": [
+   "Carecer de recursos económicos suficientes propios para la atención de necesidades básicas",
+   "Estar en situación de especial necesidad y/o emergencia social",
+   "Presentar la solicitud en el modelo normalizado exigido por el Ayuntamiento"
+  ],
+  "tags": [
+   "ayudas sociales",
+   "torrejón de ardoz",
+   "emergencia social",
+   "exclusión social",
+   "prestaciones económicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:13:56.858Z"
+ },
  "iaIntentos": 0
 }

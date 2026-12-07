@@ -46,6 +46,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:14.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Cornellà de Llobregat financia proyectos de carácter cultural para el ejercicio 2027 en régimen de concurrencia competitiva. El presupuesto total asciende a 201.127 euros destinados a proyectos de creación artística y fomento de la cultura. Está dirigida a entidades y personas que cumplan con las bases reguladoras establecidas.",
+  "paraQuien": "Personas físicas y jurídicas sin actividad económica o entidades que desarrollen proyectos culturales según las bases reguladoras.",
+  "cuantia": "Presupuesto total de 201.127,00 euros repartido entre proyectos de creación artística (25.967,00 euros) y de fomento de la cultura (175.160,00 euros).",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el DOGC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con los requisitos establecidos en las bases reguladoras aprobadas el 15 de diciembre de 2023.",
+   "Presentar el proyecto de carácter cultural dentro del plazo establecido."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "cornellà",
+   "subvencion",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:44:32.017Z"
+ },
  "iaIntentos": 0
 }

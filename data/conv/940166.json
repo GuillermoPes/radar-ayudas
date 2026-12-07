@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:13.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Badia del Vallès financia actividades socioeducativas y de ocio de carácter deportivo para familias en situación de vulnerabilidad. El importe máximo total del presupuesto es de 8.015,25 euros y las ayudas están destinadas a cubrir los costes de dichas actividades.",
+  "paraQuien": "Familias empadronadas en Badía del Vallés con hijos de 3 a 18 años en situación de dificultad socioeconómica.",
+  "cuantia": "Hasta un máximo de 600 euros por persona, pudiendo cubrirse la totalidad en casos de riesgo social.",
+  "plazo": "Desde el día siguiente de la publicación hasta el 31 de diciembre de 2026 o hasta agotar presupuesto.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar empadronadas en Badía del Vallés con una antigüedad mínima de 6 meses.",
+   "Tener hijos de 3 a 18 años y encontrarse en situación de dificultad socioeconómica o vulnerabilidad.",
+   "Renta disponible familiar igual o inferior a los umbrales establecidos.",
+   "Aportar el presupuesto de la actividad y la documentación económica y familiar requerida."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "deporte",
+   "badia del valles",
+   "infancia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:40:52.010Z"
+ },
  "iaIntentos": 2
 }

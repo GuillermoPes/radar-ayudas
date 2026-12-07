@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:14.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria convoca los Premios Nacionales eTwinning 2027 dirigidos a proyectos de colaboración escolar en el ámbito nacional. Financia mediante ayudas en especie (invitaciones a conferencias y eventos en el extranjero) a docentes en activo de enseñanzas no universitarias con un presupuesto total de 49.740 euros.",
+  "paraQuien": "Docentes en activo de enseñanzas oficiales no universitarias en España.",
+  "cuantia": "Importe máximo de 4.974 euros por cada uno de los diez premios, concedidos en forma de ayudas en especie.",
+  "plazo": "15 días naturales contados a partir del primer día hábil siguiente a la publicación del extracto en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser docentes en activo en centros de enseñanza sostenidos con fondos públicos o privados de enseñanzas regladas no universitarias.",
+   "Haber recibido un Sello de Calidad Nacional eTwinning en 2026 por el proyecto presentado.",
+   "No haber obtenido el Premio Nacional eTwinning en las convocatorias de 2024, 2025 o 2026.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educación",
+   "premios",
+   "etwinning",
+   "docentes",
+   "innovación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:11:30.859Z"
+ },
  "iaIntentos": 0
 }

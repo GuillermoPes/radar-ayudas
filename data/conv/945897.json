@@ -61,6 +61,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:52.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Rois convoca subvenciones destinadas a asociaciones sin ánimo de lucro para financiar el desarrollo de actividades culturales, deportivas, vecinales, educativas y de reinserción social durante el año 2026. La ayuda cubre como máximo hasta el 70 por ciento del presupuesto de las actividades subvencionadas, con un presupuesto total de 59000 euros repartido entre las diferentes áreas.",
+  "paraQuien": "Asociaciones sin ánimo de lucro que reúnan los requisitos específicos de la convocatoria.",
+  "cuantia": "Hasta el 70 por ciento del presupuesto de la actividad, con límites máximos según la partida presupuestaria (hasta 17000 euros para actividades deportivas, 15000 euros para educativas y de participación ciudadana, 10000 euros para culturales y 2000 euros para reinserción social).",
+  "plazo": "15 días naturales desde el día siguiente a la publicación del extracto en el BOP Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Rois.",
+   "Estar inscritas en el Registro Municipal de Asociacións.",
+   "No encontrarse en ninguna de las circunstancias del artículo 13.2 de la Ley General de Subvenciones.",
+   "Haber justificado debidamente los gastos de subvenciones concedidas por el ayuntamiento en años anteriores."
+  ],
+  "tags": [
+   "ayuntamiento de rois",
+   "asociaciones",
+   "subvenciones",
+   "cultura",
+   "deporte",
+   "servicios sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:10:23.816Z"
+ },
  "iaIntentos": 0
 }

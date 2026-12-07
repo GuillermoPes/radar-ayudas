@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:55.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Narón destinadas a deportistas de élite para el ejercicio 2026. Cuenta con un presupuesto total de 10.000 euros para apoyar la actividad deportiva individual en el municipio. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Deportistas de élite que sean personas físicas sin actividad económica.",
+  "cuantia": "Hasta un máximo de 10.000,00 euros en total para la convocatoria.",
+  "plazo": "15 días naturales contados desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser deportista de élite",
+   "Ser persona física que no desarrolla actividad económica",
+   "Cumplir con lo establecido en las bases de la convocatoria del Ayuntamiento de Narón"
+  ],
+  "tags": [
+   "deportistas",
+   "elite",
+   "ayudas",
+   "narón",
+   "galicia",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:20:09.287Z"
+ },
  "iaIntentos": 0
 }

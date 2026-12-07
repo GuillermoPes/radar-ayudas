@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:07.575Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia planes de formación en Cataluña dirigidos a la capacitación para el diálogo social y la negociación colectiva. Está destinada a organizaciones empresariales y sindicales sin actividad económica. La cuantía total máxima de la convocatoria es de 1.817.944 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, concretamente organizaciones empresariales y sindicales.",
+  "cuantia": "1.817.944,00 euros en total, aplicando módulos económicos máximos según la actividad y modalidad formativa.",
+  "plazo": "Del 2 de diciembre de 2026 y finaliza a las 14 h del quinto día hábil.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos de las bases reguladoras aplicables.",
+   "Cumplir con la cuota de reserva para la integración social de personas con discapacidad.",
+   "Presentar el proyecto del plan de formación detallado.",
+   "Aportar un presupuesto completo y detallado del proyecto."
+  ],
+  "tags": [
+   "formación",
+   "diálogo social",
+   "cataluña",
+   "subvención",
+   "empleo",
+   "negociación colectiva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:15:27.014Z"
+ },
  "iaIntentos": 0
 }

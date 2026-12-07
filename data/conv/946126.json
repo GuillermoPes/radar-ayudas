@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:11.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos específicos de atención a menores afectados por medidas de protección, judiciales o en situación de conflicto social, así como estudios de relevancia sobre familias y menores. Está dirigida a entidades privadas sin ánimo de lucro en Castilla-La Mancha. El presupuesto total asciende a 4.049.580 euros con un límite máximo de 1.000.000 euros por proyecto.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro.",
+  "cuantia": "Máximo de 1.000.000 euros por proyecto, dentro de un presupuesto total de 4.049.580 euros.",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas formalmente en los registros que corresponda, y en todo caso, en el Registro de Servicios Sociales de Castilla-La Mancha.",
+   "Carecer de fin de lucro.",
+   "Hallarse al corriente de sus obligaciones tributarias y frente a la Seguridad Social.",
+   "Disponer de un plan de prevención de riesgos laborales y estructura técnica y financiera suficiente."
+  ],
+  "tags": [
+   "menores",
+   "servicios sociales",
+   "castilla-la mancha",
+   "subvenciones",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:03:54.058Z"
+ },
  "iaIntentos": 0
 }

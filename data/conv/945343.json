@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:16.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención convocada por el Ayuntamiento de Pozoblanco para la participación en la L Muestra de Belenes Tradicionales Navidad 2026. Está dirigida a entidades y particulares participantes en el concurso y cuenta con un presupuesto total de 10.000 euros.",
+  "paraQuien": "Asociaciones, establecimientos o particulares que participen en la muestra de belenes.",
+  "cuantia": "10000 euros de presupuesto total para la convocatoria.",
+  "plazo": "Desde el día siguiente de su publicación en el BOP hasta el 10/12/2026.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar al corriente de las obligaciones fiscales, tributarias y con la Seguridad Social.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Cumplir con las condiciones específicas de participación en alguna de las categorías del belén.",
+   "Presentar la solicitud de participación debidamente cumplimentada."
+  ],
+  "tags": [
+   "belenes",
+   "navidad",
+   "pozoblanco",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:16:14.474Z"
+ },
  "iaIntentos": 0
 }

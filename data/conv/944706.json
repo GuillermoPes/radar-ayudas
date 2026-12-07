@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:43.563Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Distrito de Moncloa-Aravaca para fomentar el asociacionismo y la participación ciudadana en 2027. Financia proyectos específicos de entidades o sus gastos de funcionamiento y sedes sociales. El presupuesto total es de 42.000 euros.",
+  "paraQuien": "Asociaciones de base con sede social en el Distrito de Moncloa-Aravaca inscritas en el Censo Municipal.",
+  "cuantia": "Hasta 2.000 euros para la modalidad de Proyectos y hasta 1.000 euros para la de Gastos de funcionamiento, con un presupuesto total de 42.000 euros.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOCAM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en la sección 1ª del Censo Municipal de Entidades y Colectivos Ciudadanos del Ayuntamiento de Madrid y tener su sede en el distrito.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y de Seguridad Social.",
+   "Hallarse al corriente de pago de obligaciones por reintegro de subvenciones.",
+   "Haber presentado en plazo las cuentas justificativas de subvenciones anteriores otorgadas por el Ayuntamiento de Madrid."
+  ],
+  "tags": [
+   "asociacionismo",
+   "madrid",
+   "subvenciones",
+   "participacion",
+   "distritos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:33:56.132Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:40.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas en régimen de concurrencia competitiva para apoyar a deportistas por los resultados deportivos obtenidos en el año 2026. El presupuesto total destinado es de 400.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y cuentan con resultados deportivos en 2026.",
+  "cuantia": "400.000,00 € en total",
+  "plazo": "Desde el 8 hasta el 18 de enero de 2027, ambos inclusive.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Haber obtenido resultados deportivos en el año 2026.",
+   "Cumplir con las bases reguladoras aprobadas por orden departamental de 27 de enero de 2025.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "deportistas",
+   "deporte",
+   "canarias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:45:43.458Z"
+ },
  "iaIntentos": 0
 }

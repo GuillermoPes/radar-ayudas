@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:18.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades asociativas sin ánimo de lucro en zonas desfavorecidas de Andalucía para la dinamización de centros de competencias digitales durante el ejercicio 2027. Financia acciones de sensibilización y capacitación digital en zonas específicas con una cuantía mínima de 34.785,96 euros.",
+  "paraQuien": "Entidades asociativas sin ánimo de lucro en zonas desfavorecidas de Andalucía",
+  "cuantia": "34.785,96 euros",
+  "plazo": "10 días hábiles",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como entidad asociativa sin ánimo de lucro e inscrita en el registro público correspondiente",
+   "Haber resultado beneficiaria al amparo de la convocatoria inmediatamente anterior en la misma zona desfavorecida",
+   "Desarrollar la actividad en alguna de las zonas desfavorecidas especificadas en la convocatoria"
+  ],
+  "tags": [
+   "andalucia",
+   "brecha digital",
+   "asociaciones",
+   "subvencion",
+   "competencias digitales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:11:58.683Z"
+ },
  "iaIntentos": 0
 }

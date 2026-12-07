@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:27.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Córdoba convoca subvenciones para financiar proyectos de transformación social en el municipio durante el año 2027. Va dirigida a entidades sin ánimo de lucro para mejorar la cohesión social y la calidad de vida de colectivos vulnerables. La cuantía máxima por proyecto es de 20.000 euros.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro inscritas en el Registro Municipal de Entidades Ciudadanas de Córdoba.",
+  "cuantia": "Máximo 20.000,00 euros por proyecto, sin superar el coste total de la actividad.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto de la Convocatoria en el Boletín Oficial de la Provincia de Córdoba.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener personalidad jurídica y carecer de ánimo de lucro.",
+   "Estar inscrita en el Registro Municipal de Entidades Ciudadanas de Córdoba.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No tener pendiente de justificación ninguna subvención del Ayuntamiento de Córdoba por causa imputable a la entidad."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "córdoba",
+   "social",
+   "subvención",
+   "vulnerabilidad",
+   "proyectos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:24:57.454Z"
+ },
  "iaIntentos": 0
 }

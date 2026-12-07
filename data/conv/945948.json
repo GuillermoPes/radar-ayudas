@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:41.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos ordinarios necesarios para el mantenimiento de bibliotecas públicas y espacios de lectura en la Comarca del Aranda. Está dirigida a municipios de la comarca y cuenta con un presupuesto total de 14.000,00 euros. La cuantía a conceder no podrá superar el 80% de la actividad subvencionable.",
+  "paraQuien": "Municipios de la Comarca del Aranda con bibliotecas públicas o espacios de lectura.",
+  "cuantia": "14.000,00 euros en total, sin superar el 80% de la actividad subvencionable por beneficiario.",
+  "plazo": "Veinte días naturales a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un municipio de la Comarca del Aranda que cuente con biblioteca pública o espacio de lectura.",
+   "Reunir los requisitos generales establecidos en el artículo 13 de la Ley 38/2003, General de Subvenciones.",
+   "Presentar la instancia de solicitud firmada y la documentación requerida por vía telemática o en registros habilitados."
+  ],
+  "tags": [
+   "bibliotecas",
+   "cultura",
+   "comarca del aranda",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:09:25.681Z"
+ },
  "iaIntentos": 0
 }

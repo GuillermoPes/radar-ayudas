@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:21.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a apoyar y fomentar las actividades deportivas de asociaciones y entidades sin ánimo de lucro en el municipio de María de Huerva. El presupuesto total asciende a 30.000 euros para financiar gastos directos de la temporada deportiva.",
+  "paraQuien": "Asociaciones y entidades deportivas sin ánimo de lucro radicadas en María de Huerva.",
+  "cuantia": "30.000 euros en total para la convocatoria.",
+  "plazo": "Siete días naturales a partir del día siguiente de su publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida, sin ánimo de lucro y con sede en el municipio de María de Huerva.",
+   "Estar inscrita en el Registro Municipal de Asociaciones con la documentación actualizada.",
+   "Que al menos el 75% de las fichas federativas correspondan a personas empadronadas en María de Huerva.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "asociaciones",
+   "maria de huerva",
+   "zaragoza"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:23:55.522Z"
+ },
  "iaIntentos": 0
 }

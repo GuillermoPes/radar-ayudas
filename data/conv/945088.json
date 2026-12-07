@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:10.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Iurreta convoca subvenciones para la rehabilitación de fachadas, cubiertas y supresión de barreras arquitectónicas en edificios residenciales colectivos. La ayuda financia hasta el 20% de los gastos justificados de ejecución material, con un presupuesto total de 25.000 euros.",
+  "paraQuien": "Comunidades de personas propietarias de edificios residenciales colectivos en Iurreta.",
+  "cuantia": "Hasta el 20% de los gastos justificados para la ejecución material de la obra.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de Bizkaia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Edificios de uso residencial colectivo con una antigüedad superior a 20 años y ubicados en Iurreta.",
+   "Obras finalizadas entre el 1 de octubre de 2025 y el 30 de septiembre de 2026 con la preceptiva licencia.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "No estar incurso en ninguna de las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "rehabilitación",
+   "fachadas",
+   "cubiertas",
+   "accesibilidad",
+   "iurreta",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:21:40.569Z"
+ },
  "iaIntentos": 0
 }

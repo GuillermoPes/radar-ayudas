@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:40.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a federaciones deportivas de la Región de Murcia para financiar sus gastos de funcionamiento ordinario durante el ejercicio 2026. El presupuesto total asciende a un máximo de 300.000 euros.",
+  "paraQuien": "Federaciones deportivas de la Región de Murcia.",
+  "cuantia": "Un máximo global de 300.000,00 euros distribuidos de forma proporcional según baremos de valoración.",
+  "plazo": "5 días, contados a partir del día siguiente al de la publicación del extracto en el B.O.R.M.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No tener deudas tributarias en periodo ejecutivo con la Administración de la Comunidad Autónoma.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias con el Estado.",
+   "Hallarse al corriente en el cumplimiento de obligaciones frente a la Seguridad Social.",
+   "No estar incurso en las circunstancias previstas en el artículo 13.2 de la Ley 38/2003."
+  ],
+  "tags": [
+   "deportes",
+   "murcia",
+   "subvencion",
+   "federacion",
+   "funcionamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:09:18.073Z"
+ },
  "iaIntentos": 0
 }

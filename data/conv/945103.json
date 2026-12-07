@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:08.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la adquisición y adaptación de vehículos para destinarlos al servicio de autotaxi accesible para personas con movilidad reducida (euro taxis). Está dirigida a titulares de licencias de autotaxi en Los Alcázares y cuenta con un presupuesto total de 3.000 euros.",
+  "paraQuien": "Titulares en activo de una licencia de autotaxi del Ayuntamiento de Los Alcázares.",
+  "cuantia": "3.000,00 €",
+  "plazo": "Quince días hábiles a contar desde el día siguiente al de la publicación del extracto en el B.O.R.M.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular en activo de una licencia de autotaxi del Ayuntamiento de Los Alcázares a la fecha de publicación de la convocatoria.",
+   "Haber adquirido o adaptado el vehículo entre el 1 de enero de 2017 y la fecha de publicación de la convocatoria.",
+   "Destinar el vehículo al servicio de taxi adaptado conforme a la normativa vigente."
+  ],
+  "tags": [
+   "taxi",
+   "movilidad reducida",
+   "transporte",
+   "los alcázares",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:21:27.056Z"
+ },
  "iaIntentos": 0
 }

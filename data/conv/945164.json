@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:53.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian la distribución en salas de exhibición de películas de largometraje y cortometrajes comunitarios e iberoamericanos. Van dirigidas a empresas distribuidoras independientes y cubren hasta el 50 por ciento de los gastos subvencionables con un límite máximo por película de 150.000 euros.",
+  "paraQuien": "Empresas distribuidoras independientes y personas físicas que desarrollan actividad económica en el sector cinematográfico.",
+  "cuantia": "Hasta el 50 por ciento de los gastos subvencionables, con un máximo de 150.000 euros por película.",
+  "plazo": "Quince días hábiles a partir del día 1 de febrero de 2027",
+  "finSolicitud": "2027-02-22",
+  "requisitos": [
+   "Estar dado de alta en el Registro Administrativo de Empresas Cinematográficas y Audiovisuales.",
+   "Cumplir con los requisitos de distribución territorial exigidos según el tipo de obra.",
+   "Incorporar medidas de accesibilidad universal como audiodescripción y subtitulado especial.",
+   "Hacer constar la colaboración del ICAA en los materiales de distribución y difusión."
+  ],
+  "tags": [
+   "cine",
+   "distribución",
+   "subvención",
+   "cultura",
+   "autónomos",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:20:05.502Z"
+ },
  "iaIntentos": 0
 }

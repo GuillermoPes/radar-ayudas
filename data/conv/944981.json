@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:36.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención nominativa financia la estrategia para la conexión al alcantarillado en los municipios de La Laguna y Tacoronte. Está destinada a la empresa mixta TEIDAGUA, S.A. para eliminar vertidos al subsuelo y mejorar la red de saneamiento. Cuenta con un presupuesto total de un millón de euros.",
+  "paraQuien": "Empresa mixta TEIDAGUA, S.A.",
+  "cuantia": "1.000.000,00 euros",
+  "plazo": "Del 07/10/2026 al 24/11/2026",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Reunir los requisitos exigibles para obtener la condición de beneficiaria conforme al artículo 13.1 de la Ley General de Subvenciones.",
+   "No encontrarse incursa en las prohibiciones para obtener la condición de beneficiaria.",
+   "Estar al corriente con las obligaciones tributarias estatales y autonómicas.",
+   "Estar al corriente con las obligaciones de la Seguridad Social."
+  ],
+  "tags": [
+   "alcantarillado",
+   "saneamiento",
+   "tenerife",
+   "aguas residuales",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:25:36.505Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:05.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Yecla convoca subvenciones para financiar gastos corrientes, proyectos deportivos y ayudas a deportistas en el ámbito de la educación física y los deportes. El presupuesto total asciende a 225.000 euros distribuidos en varias líneas y programas de promoción y apoyo al deporte local.",
+  "paraQuien": "Asociaciones, clubes deportivos sin ánimo de lucro y deportistas no profesionales empadronados en Yecla.",
+  "cuantia": "Importe máximo de 225.000,00 euros.",
+  "plazo": "5 días naturales a contar desde el siguiente al de la publicación de la convocatoria en el B.O.R.M.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente con al menos un año de anterioridad.",
+   "Disponer de sede o delegación permanente en el municipio de Yecla.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social, así como con el Ayuntamiento de Yecla.",
+   "Disponer y aplicar un protocolo de prevención y actuación ante situaciones de acoso, violencia y discriminación."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "yecla",
+   "ayuntamiento",
+   "clubes deportivos",
+   "promocion deportiva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:29:09.367Z"
+ },
  "iaIntentos": 0
 }

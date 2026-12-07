@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:44.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Calaf convoca ayudas destinadas a financiar un porcentaje del coste de actividades deportivas para niños y adolescentes con necesidades socioeconómicas. La cuantía varía entre el 25% y el 65% del coste de la actividad según una baremación económica y social, hasta un presupuesto máximo de 3.000 euros. Va dirigido a personas físicas empadronadas en el municipio.",
+  "paraQuien": "Familias con niños y adolescentes empadronados en Calaf que realicen una actividad deportiva y tengan necesidades socioeconómicas.",
+  "cuantia": "Entre el 25% y el 65% del coste de la actividad deportiva, con un presupuesto total de 3.000 euros.",
+  "plazo": "Del 4 de noviembre de 2026 al 16 de noviembre de 2026.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Estar empadronado y residir en el municipio de Calaf.",
+   "No recibir otra ayuda para el mismo concepto de otro ente público o entidad.",
+   "Tener una renda neta per cápita de la unidad familiar igual o inferior al IRSC.",
+   "No tener deudas con el club o entidad deportiva de temporadas anteriores."
+  ],
+  "tags": [
+   "deportes",
+   "ayuntamiento",
+   "calaf",
+   "becas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:14:09.925Z"
+ },
  "iaIntentos": 0
 }

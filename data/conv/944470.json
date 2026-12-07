@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:39.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de El Sauzal convoca ayudas educativas para el curso escolar 2026-2027 destinadas a sufragar gastos de transporte y material escolar. La cuantía total máxima de la convocatoria es de 35.000 euros.",
+  "paraQuien": "Alumnos residentes en El Sauzal con escasos recursos que cursen estudios reglados en distintos niveles formativos.",
+  "cuantia": "Hasta 300 euros para transporte y hasta 900 euros para material escolar según los umbrales y la distancia.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de El Sauzal con una antelación mínima de 6 meses.",
+   "Estar matriculado en estudios oficiales durante el curso académico 2026-2027.",
+   "Pertenecer a unidades familiares cuyos ingresos no superen los umbrales establecidos según el número de miembros.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educación",
+   "ayudas",
+   "transporte",
+   "material escolar",
+   "el sauzal",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:39:41.452Z"
+ },
  "iaIntentos": 0
 }

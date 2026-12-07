@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:54.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Guadalajara financia los gastos de mantenimiento de puntos de videovigilancia instalados en accesos rodados. Está dirigida a municipios y EATIMs de menos de 5.000 habitantes para sufragar dicha actividad durante el ejercicio 2026. El importe máximo se calcula multiplicando 1.233,30 euros por cada punto incluido en el plan.",
+  "paraQuien": "Municipios y EATIMs de menos de 5.000 habitantes de la provincia de Guadalajara.",
+  "cuantia": "1.233,30 euros por cada punto de videovigilancia incluido, con un presupuesto total de 611.719,08 euros.",
+  "plazo": "10 días hábiles desde la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Contar con una población inferior a 5.000 habitantes a fecha 1 de enero de 2026.",
+   "Tener instalados puntos de videovigilancia incluidos en el Plan de Videovigilancia y Seguridad de la Diputación.",
+   "Haber acordado encomendar el mantenimiento de dichos puntos a la Diputación mediante acuerdo plenario.",
+   "Estar al corriente en las obligaciones tributarias, con la Seguridad Social y con la Diputación."
+  ],
+  "tags": [
+   "videovigilancia",
+   "guadalajara",
+   "ayuntamientos",
+   "mantenimiento",
+   "seguridad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:27:25.070Z"
+ },
  "iaIntentos": 0
 }

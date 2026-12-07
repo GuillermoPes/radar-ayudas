@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:45.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Instituto Municipal de Deportes de Sevilla financia la organización de actividades deportivas para 2027. Cuenta con un presupuesto total de 260.000 euros dirigido a personas jurídicas que no desarrollan actividad económica. La convocatoria establece nuevos requisitos específicos sobre la justificación y prohibición de pagos en efectivo.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "260.000 euros en total para la convocatoria.",
+  "plazo": "Quince días naturales desde el día siguiente a la publicación de las bases en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No se admiten pagos en efectivo o metálico para la justificación de gastos.",
+   "Las facturas deben incluir número, datos de identificación del emisor y descripción de la operación.",
+   "Los pagos deben realizarse mediante transferencia bancaria, tarjeta de crédito o débito, o mediante el sistema monedero debidamente justificado.",
+   "Aportar los justificantes bancarios correspondientes a la forma de pago utilizada."
+  ],
+  "tags": [
+   "deportes",
+   "sevilla",
+   "subvencion",
+   "actividades",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:14:17.807Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:37.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia los mejores trabajos académicos de fin de grado, fin de máster o tesis doctoral centrados en la historia del diseño. Está dirigida a estudiantes y graduados de la Comunitat Valenciana, con una cuantía total de 4.500 euros distribuida en diferentes categorías.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, concretamente estudiantes o graduados universitarios.",
+  "cuantia": "4.500 euros en total, con un premio único de 1.000 € para TFG, 1.500 € para TFM y 2.000 € para tesis doctoral.",
+  "plazo": "10 días desde la publicación del extracto en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber realizado un TFG, TFM o tesis doctoral sobre historia del diseño entre los cursos 2021-2022 y 2025-2026.",
+   "Estar o haber estado matriculado en una universidad o centro de estudios superiores de la Comunitat Valenciana en los últimos cinco años.",
+   "Presentar la solicitud mediante el formulario oficial en la sede electrónica de la Universitat de València.",
+   "Adjuntar la copia electrónica del trabajo en formato PDF y la certificación académica oficial cuando corresponda."
+  ],
+  "tags": [
+   "premios",
+   "investigacion",
+   "diseno",
+   "universidad",
+   "estudiantes",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:08:57.897Z"
+ },
  "iaIntentos": 0
 }

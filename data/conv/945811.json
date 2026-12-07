@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:05.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la realización de proyectos de Esplai o Cau de sábados para el curso 2026-2027 en Terrassa. Está dirigida a entidades sin actividad económica y cuenta con un presupuesto total de 22.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica que organicen proyectos de Esplai o Cau semanal.",
+  "cuantia": "22.000,00 euros de presupuesto máximo total para la convocatoria.",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación en el Boletín Oficial de la Provincia de Barcelona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar proyectos de Esplai o Cau semanal.",
+   "Presentar la solicitud telemáticamente con certificado digital en la Sede Electrónica.",
+   "Aportar memoria descriptiva del proyecto y anexo de participantes.",
+   "Cumplir las bases reguladoras específicas del Ayuntamiento de Terrassa."
+  ],
+  "tags": [
+   "subvencion",
+   "terrassa",
+   "esplai",
+   "juventud",
+   "ocio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:10:41.447Z"
+ },
  "iaIntentos": 0
 }

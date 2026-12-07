@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:18.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Corbera financia gastos en desplazamientos, alojamientos y material deportivo para deportistas individuales locales. Está dirigida a personas físicas empadronadas o nacidas en Corbera con licencia federativa en vigor. La ayuda cubre hasta el 50% del presupuesto de la actividad con un límite máximo de 800 euros.",
+  "paraQuien": "Deportistas individuales de Corbera con licencia federativa oficial en vigor.",
+  "cuantia": "Hasta el 50% del presupuesto de la actividad con un máximo de 800 euros (presupuesto total de la convocatoria de 5.000,00 €).",
+  "plazo": "20 días desde la publicación del extracto de la convocatoria en el BOP de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber nacido en Corbera o estar empadronado en el municipio durante los últimos dos años.",
+   "Tener vigente la condición de deportista de la Comunitat Valenciana y licencia federativa oficial en vigor.",
+   "No formar parte de un club o asociación deportiva local que ya reciba subvención municipal.",
+   "Estar al corriente de las obligaciones fiscales con el Ayuntamiento de Corbera."
+  ],
+  "tags": [
+   "deportistas",
+   "corbera",
+   "subvencion",
+   "deporte",
+   "ayudas",
+   "comunitat valenciana"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:36:08.410Z"
+ },
  "iaIntentos": 0
 }

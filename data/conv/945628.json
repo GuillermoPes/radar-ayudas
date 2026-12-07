@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:29.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de una beca de colaboración universitaria para la gestión de redes sociales, difusión y digitalización en la Facultad de Relaciones Laborales y Recursos Humanos de la UCLM en Albacete. Ofrece una ayuda de carácter formativo dirigida a estudiantes matriculados en dicho centro durante el curso 2026/2027. La dotación económica consiste en un importe bruto mensual de 320 euros.",
+  "paraQuien": "Estudiantes matriculados en el Grado en Relaciones Laborales y Desarrollo de Recursos Humanos de la UCLM en Albacete.",
+  "cuantia": "320 euros brutos mensuales.",
+  "plazo": "Desde la fecha de la firma de la convocatoria hasta las 14:00 horas del 3 de diciembre de 2026.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Estar matriculado/a en enseñanza oficial de Grado en Relaciones Laborales y Desarrollo de Recursos Humanos de la UCLM en Albacete durante el curso 2026/2027.",
+   "No estar en posesión o en disposición legal de obtener un título universitario oficial, salvo excepciones académicas.",
+   "No haber disfrutado en cursos anteriores de becas de colaboración de la UCLM que sumen una duración igual o superior a 22 meses.",
+   "Estar al corriente de las obligaciones tributarias."
+  ],
+  "tags": [
+   "beca",
+   "universidad",
+   "uclm",
+   "redes sociales",
+   "albacete",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:13:29.374Z"
+ },
  "iaIntentos": 0
 }

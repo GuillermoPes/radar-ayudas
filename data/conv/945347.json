@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:14.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia los gastos de transporte de material deportivo específico y de animales a competiciones oficiales de ámbito interinsular, estatal e internacional. Está dirigida a personas jurídicas que no desarrollan actividad económica en Canarias. El presupuesto total de la convocatoria es de 50.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en Canarias",
+  "cuantia": "50.000,00 euros",
+  "plazo": "Del 8 al 18 de enero de 2027, ambos inclusive",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Cumplir con las bases reguladoras de la convocatoria",
+   "Transportar material deportivo específico o animales a competiciones oficiales",
+   "Pertenecer al ámbito interinsular, estatal e internacional"
+  ],
+  "tags": [
+   "deportes",
+   "transporte",
+   "canarias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:16:08.609Z"
+ },
  "iaIntentos": 0
 }

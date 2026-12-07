@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:29.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Badajoz convoca ayudas en especie para el Programa de Turismo Termal 2027 en establecimientos de la provincia. Financia estancias de 7 días con tratamientos termales para personas físicas, subvencionando parte del coste total por usuario.",
+  "paraQuien": "Personas físicas mayores de 16 años que cumplan los requisitos específicos de la convocatoria.",
+  "cuantia": "Ayuda en especie de 248 euros por plaza sobre un coste total de 628 euros, aportando el beneficiario 380 euros.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No padecer alteraciones del comportamiento ni enfermedades infectocontagiosas.",
+   "Poder valerse por sí mismo para las actividades básicas de la vida diaria.",
+   "Ser mayor de 16 años.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "turismo termal",
+   "badajoz",
+   "ayudas",
+   "balneario",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:37:52.158Z"
+ },
  "iaIntentos": 0
 }

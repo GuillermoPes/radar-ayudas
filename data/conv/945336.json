@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:19.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a deportistas de élite de Castilla-La Mancha para financiar gastos derivados de su actividad deportiva, formativa y personal entre el 1 de enero y el 31 de diciembre de 2025. El presupuesto total es de 380.000 euros y las cuantías se determinan según baremo de méritos, con un límite máximo de 7.000 euros por beneficiario.",
+  "paraQuien": "Deportistas de élite de Castilla-La Mancha.",
+  "cuantia": "Hasta un máximo de 7.000 euros por beneficiario, en función de la puntuación obtenida por méritos deportivos.",
+  "plazo": "Quince días hábiles contados desde el día siguiente al de la publicación de la convocatoria en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio fiscal en Castilla-La Mancha a 1 de enero de 2025.",
+   "Estar al corriente de obligaciones tributarias, con la Seguridad Social y de reintegro de subvenciones.",
+   "Competir con licencia en vigor expedida por una federación deportiva de Castilla-La Mancha o cumplir los requisitos específicos de selección.",
+   "No estar sujeto a sanción firme en vía administrativa por infracción en materia de dopaje."
+  ],
+  "tags": [
+   "deportes",
+   "deportistas",
+   "castilla la mancha",
+   "subvencion",
+   "elite"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:16:55.256Z"
+ },
  "iaIntentos": 0
 }

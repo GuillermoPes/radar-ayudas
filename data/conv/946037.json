@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:23.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Calañas promueve la vigésima edición del Concurso de Belenes Particulares para fomentar la tradición navideña y la creatividad ciudadana. Se otorgan premios en forma de cheques regalo para canjear en el comercio local. La cuantía varía desde los 30 euros hasta los 75 euros según el puesto obtenido.",
+  "paraQuien": "Personas físicas con residencia habitual en el término municipal de Calañas.",
+  "cuantia": "Premios de 75, 50 y 30 euros en cheques regalo, con opción a cuartos o quintos premios de 20 euros.",
+  "plazo": "Del 9 de diciembre al 22 de diciembre de 2026 hasta las 14:00 horas.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Tener la residencia habitual dentro del término municipal de Calañas.",
+   "Presentar la solicitud de inscripción dentro del plazo establecido.",
+   "Incluir nombre, apellidos, DNI, domicilio del Belén y teléfono de contacto en la solicitud.",
+   "Instalar un Belén cuya representación se centre en la Natividad."
+  ],
+  "tags": [
+   "navidad",
+   "belenes",
+   "concurso",
+   "calañas",
+   "comercio local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:05:28.698Z"
+ },
  "iaIntentos": 0
 }

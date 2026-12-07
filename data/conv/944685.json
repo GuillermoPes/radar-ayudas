@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:48.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a la ejecución de programas sanitarios a través de las Agrupaciones de Defensa Sanitaria Ganadera (ADSG) en Andalucía. Financia costes de prevención, control y erradicación de enfermedades animales sin financiación comunitaria. El presupuesto total asciende a 7.850.000,00 euros.",
+  "paraQuien": "Agrupaciones de Defensa Sanitaria Ganadera (ADSG) en Andalucía.",
+  "cuantia": "7.850.000,00 euros",
+  "plazo": "15 días hábiles",
+  "finSolicitud": "2027-02-08",
+  "requisitos": [
+   "Formar parte de una Agrupación de Defensa Sanitaria Ganadera (ADSG).",
+   "Realizar actuaciones sanitarias en explotaciones ganaderas integradas en programas específicos sin financiación comunitaria.",
+   "Presentar la solicitud de forma exclusivamente telemática en la Sede electrónica de la Junta de Andalucía.",
+   "Cumplir con los requisitos y obligaciones establecidos en las bases reguladoras."
+  ],
+  "tags": [
+   "ganadería",
+   "sanidad animal",
+   "subvención",
+   "andalucía",
+   "adsg",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:34:40.000Z"
+ },
  "iaIntentos": 0
 }

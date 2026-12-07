@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:26.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Calp convoca el IX Concurso Nacional de Carteles de Semana Santa 2027 para seleccionar la imagen anunciadora de la Cuaresma y Semana Santa del municipio. Está dirigido a artistas y personas físicas con permiso de residencia en España y ofrece un premio único de 1.000 euros.",
+  "paraQuien": "Artistas y personas físicas con permiso de residencia en España.",
+  "cuantia": "1.000 euros",
+  "plazo": "Hasta las 14:00 horas del día 11 de enero de 2027",
+  "finSolicitud": "2027-01-11",
+  "requisitos": [
+   "Disponer de permiso de residencia en España vigente.",
+   "Presentar un máximo de tres obras originales, inéditas y en formato digital PDF.",
+   "Cumplir con la temática oficial sobre la Semana Santa de Calp.",
+   "Disponer de certificado de firma digital para la tramitación en la Sede Electrónica."
+  ],
+  "tags": [
+   "cultura",
+   "arte",
+   "premio",
+   "cartel",
+   "semana santa",
+   "calp"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:06:10.832Z"
+ },
  "iaIntentos": 0
 }

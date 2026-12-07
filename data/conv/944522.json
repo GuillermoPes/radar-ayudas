@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:31.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la adquisición de vehículos nuevos adaptados para el transporte de personas con movilidad reducida por parte de entidades sin ánimo de lucro en la provincia de Badajoz. La ayuda máxima por adquisición es de 40.000 euros dentro de un presupuesto total de 300.000 euros. El procedimiento de concesión se realiza en régimen de concurrencia competitiva abierta.",
+  "paraQuien": "Entidades sin ánimo de lucro con sede o delegación en la provincia de Badajoz.",
+  "cuantia": "Máximo de 40.000 euros por vehículo adquirido.",
+  "plazo": "Fase 1 hasta el 28 de febrero de 2027; Fase 2 desde el 1 de marzo de 2027 hasta el 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro oficial correspondiente.",
+   "Tener sede o delegación permanente en la provincia de Badajoz.",
+   "Contemplar en sus estatutos como finalidad prioritaria la atención social de personas con movilidad reducida.",
+   "Carecer de ánimo de lucro."
+  ],
+  "tags": [
+   "vehiculos",
+   "movilidad",
+   "badajoz",
+   "social",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:38:26.370Z"
+ },
  "iaIntentos": 0
 }

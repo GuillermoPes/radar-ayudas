@@ -1,0 +1,72 @@
+{
+ "id": "947117",
+ "slug": "convocatoria-de-subvenciones-destinadas-a-la-adquisicion-de-vehiculos-de-bajas-947117",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES DESTINADAS A LA ADQUISICIÓN DE VEHÍCULOS DE BAJAS EMISIONES (CERO Y ECO) PARA EL SECTOR DEL AUTOTAXI.",
+ "organo": "AYUNTAMIENTO DE SANTIAGO DEL TEIDE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-06",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación en el BOP",
+ "textoFin": "QUINCE días hábiles desde el siguiente a la publicación en BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES709 - Tenerife"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bopsantacruzdetenerife.es/boletines/2026/19-10-26/19-10-26.pdf",
+ "urlSede": "https://sede.santiagodelteide.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947117",
+ "documentos": [
+  {
+   "id": "1571153",
+   "nombre": "Resolucion aprobacion convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571153"
+  }
+ ],
+ "ingestadoEn": "2026-12-07T17:22:23.270Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Santiago del Teide financia la adquisición de vehículos de bajas emisiones (CERO y ECO) para el sector del autotaxi. Está dirigida a personas físicas titulares de licencias municipales de autotaxi en el municipio. El importe total destinado a las ayudas es de 50.000,00 euros.",
+  "paraQuien": "Personas físicas titulares de licencias municipales de autotaxi en vigor en Santiago del Teide.",
+  "cuantia": "El 25 % del coste subvencionable del vehículo (excluidos impuestos), con un límite máximo según el tipo de vehículo (de 1.250 € a 6.000 €) y un incremento de 1.000 € para vehículos adaptados PMR.",
+  "plazo": "Quince días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de licencia municipal de autotaxi en vigor en Santiago del Teide.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y con la Hacienda Municipal.",
+   "Adquirir un vehículo nuevo, Km 0 o de segunda mano que cumpla los requisitos técnicos y ambientales de distintivo CERO o ECO.",
+   "Presentar la solicitud acompañada de la factura de adquisición y el justificante bancario de pago."
+  ],
+  "tags": [
+   "autotaxi",
+   "vehiculos",
+   "sostenible",
+   "movilidad",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:55:58.918Z"
+ },
+ "iaIntentos": 0
+}

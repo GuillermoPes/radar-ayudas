@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:25.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a pymes turísticas en Navarra para financiar proyectos de modernización, sostenibilidad, accesibilidad y transformación digital. El presupuesto total es de 1.600.000 euros para las convocatorias de 2027 y 2028. La ayuda cubre un porcentaje de la inversión aceptada según los límites establecidos.",
+  "paraQuien": "Pequeñas y medianas empresas turísticas y personas físicas que desarrollen actividad económica en Navarra.",
+  "cuantia": "El presupuesto de la convocatoria es de 1.600.000 euros. El porcentaje de subvención es del 35% para inversiones hasta 100.000 euros, y del 35% para los primeros 100.000 euros y 40% para el resto en inversiones superiores.",
+  "plazo": "Para la convocatoria de 2027, el plazo es de un mes a contar desde el día siguiente al de la publicación en el Boletín Oficial de Navarra. Para 2028, las solicitudes se presentarán entre el 15 de enero y el 15 de febrero de 2028.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la consideración de pyme conforme a la normativa de la UE.",
+   "Figurar inscrita en el Registro de Turismo de Navarra.",
+   "Disponer de página web propia actualizada, operativa y correo electrónico operativo.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "turismo",
+   "navarra",
+   "pymes",
+   "sostenibilidad",
+   "digitalizacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:05:54.418Z"
+ },
  "iaIntentos": 0
 }

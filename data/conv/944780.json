@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:28.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia el esfuerzo de los establecimientos comerciales y hosteleros en la decoración navideña de sus escaparates para fomentar el consumo local. Va dirigido a pymes y personas físicas con actividad en Villanueva de la Serena. Cuenta con premios económicos de entre 150 y 600 euros.",
+  "paraQuien": "Establecimientos comerciales y hosteleros de Villanueva de la Serena con local abierto al público.",
+  "cuantia": "600 euros para el ganador, 250 euros para el primer finalista y 150 euros para el segundo finalista.",
+  "plazo": "Cinco días hábiles desde la publicación de las bases en el tablón de anuncios del Ayuntamiento.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de un local comercial específico, permanente y abierto al público en Villanueva de la Serena.",
+   "Contar con espacio suficiente de escaparate.",
+   "Tener preparado el escaparate con temática navideña en el plazo establecido y mantenerlo hasta el 8 de enero de 2027.",
+   "Presentar la solicitud de participación con los datos requeridos por los medios habilitados."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "concurso",
+   "escaparates",
+   "villanueva de la serena",
+   "hostelería"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:31:49.026Z"
+ },
  "iaIntentos": 0
 }

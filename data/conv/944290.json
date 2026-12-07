@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:10.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Cornellà de Llobregat financia proyectos de cooperación a la solidaridad para el ejercicio 2027. Cuenta con un presupuesto total de 66.300 euros y se dirige a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica",
+  "cuantia": "66.300,00 euros en total para la convocatoria",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el DOGC",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos establecidos en las bases reguladoras",
+   "Ser persona jurídica que no desarrolla actividad económica"
+  ],
+  "tags": [
+   "cooperacion",
+   "solidaridad",
+   "ayuntamiento",
+   "cornellade- llobregat",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:44:13.157Z"
+ },
  "iaIntentos": 0
 }

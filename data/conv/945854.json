@@ -52,6 +52,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:04.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención directa concedida por el Ayuntamiento de Guadalajara a la Asociación Provincial de Auto-Taxis de Guadalajara. Financia parcialmente los costes de personal y funcionamiento de la oficina de radiotaxi por un importe total de 15.000 euros.",
+  "paraQuien": "Asociación Provincial de Auto-Taxis de Guadalajara.",
+  "cuantia": "15.000 euros",
+  "plazo": "Del 23/11/2026 al 01/12/2026",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Estar representado por la entidad beneficiaria especificada",
+   "Destinar la ayuda a cubrir costes de personal y funcionamiento de la oficina de radiotaxi",
+   "Presentar la solicitud y documentación en el plazo establecido"
+  ],
+  "tags": [
+   "taxi",
+   "guadalajara",
+   "ayuntamiento",
+   "transporte",
+   "personal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:10:34.073Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:41.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la rehabilitación del depósito regulador y la impulsión desde el pozo de Barranco Hondo y el Canal de Araya al Canal Río Portezuelo. Está destinada al Ayuntamiento de El Rosario para mejorar la gestión del agua. Cuenta con una cuantía de 518.137,20 euros.",
+  "paraQuien": "Ayuntamiento de El Rosario",
+  "cuantia": "518.137,20 euros",
+  "plazo": "16 meses",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser el Ayuntamiento de El Rosario",
+   "Destinar la infraestructura al fin previsto por un plazo mínimo de 10 años",
+   "Presentar la justificación mediante cuenta justificativa en el plazo máximo de 6 meses tras finalizar la actuación"
+  ],
+  "tags": [
+   "agua",
+   "rehabilitacion",
+   "tenerife",
+   "subvencion",
+   "infraestructura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:25:49.694Z"
+ },
  "iaIntentos": 0
 }

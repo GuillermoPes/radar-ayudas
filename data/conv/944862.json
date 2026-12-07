@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:08.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones plurianuales destinadas a la participación en la Red Canaria de Centros de Innovación y Desarrollo Empresarial (Red CIDE), cofinanciadas por el programa FEDER Canarias 2021-2027. Financia costes directos de personal hasta 3.500 euros mensuales por persona y costes indirectos a tipo fijo del 40%, con un presupuesto total de 5.174.400 euros.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica según las bases reguladoras.",
+  "cuantia": "5.174.400,00 euros distribuidos en varias anualidades, financiando hasta 3.500 euros al mes por persona en costes de personal más un 40% adicional a tipo fijo para otros costes.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Canarias, finalizando a las 14:00 horas del último día.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con las bases reguladoras de la Red CIDE aprobadas por la Orden nº 18/2024.",
+   "Presentar la solicitud de forma obligatoria a través del aplicativo informático en la sede electrónica del Gobierno de Canarias.",
+   "Aportar los contratos firmados y el alta en la Seguridad Social de la persona técnica CIDE en caso de solicitar abono anticipado."
+  ],
+  "tags": [
+   "canarias",
+   "red cide",
+   "innovacion",
+   "feder",
+   "empleo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:29:53.167Z"
+ },
  "iaIntentos": 0
 }

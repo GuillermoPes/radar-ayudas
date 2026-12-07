@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:42.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bueu financia actividades culturales y el funcionamiento de escuelas de música y baile para los años 2024 y 2025. Está dirigida a asociaciones y entidades sin ánimo de lucro del municipio con un presupuesto total de 36.000 euros. Las ayudas se otorgan en régimen de concurrencia competitiva mediante solicitudes electrónicas.",
+  "paraQuien": "Asociaciones o entidades sin ánimo de lucro radicadas en el Ayuntamiento de Bueu con actividades culturales o musicales en sus estatutos.",
+  "cuantia": "Importe máximo global de 36.000 euros, con un límite máximo por beneficiario de 5.000 euros por entidad, línea y año de ejecución.",
+  "plazo": "Quince días naturales contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOPPO.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el Registro Municipal de Asociaciones o haber solicitado su inscripción.",
+   "Tener domicilio social y desarrollar la actividad principal en el ámbito territorial del Ayuntamiento de Bueu.",
+   "Incluir en los estatutos la realización de actividades culturales o de formación musical y de baile.",
+   "Estar al corriente en las obligaciones tributarias con la AEAT, la Seguridad Social, la hacienda autonómica y el ayuntamiento."
+  ],
+  "tags": [
+   "cultura",
+   "musica",
+   "bueu",
+   "asociaciones",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:09:48.271Z"
+ },
  "iaIntentos": 0
 }

@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:56.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda que ofrece residencia y manutención gratuitas en la Residencia de Estudiantes y Centro de Estudios Ramón Pignatelli para el curso 2026-2027. Va dirigida a personas físicas que no desarrollan actividad económica y se adjudica mediante concurrencia competitiva. El presupuesto total de la convocatoria es de 21.280 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "21.280 euros en total (residencia y manutención gratuitas).",
+  "plazo": "15 días naturales a partir del siguiente al de la publicación del extracto de la Convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Cursar enseñanzas regladas que requieran plaza en la residencia.",
+   "Aportar la documentación relativa al expediente académico.",
+   "Aportar los datos de renta y patrimonio de la unidad familiar."
+  ],
+  "tags": [
+   "becas",
+   "residencia",
+   "estudios",
+   "zaragoza",
+   "diputacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:14:48.611Z"
+ },
  "iaIntentos": 0
 }

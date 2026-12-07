@@ -120,6 +120,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:19.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Línea de préstamos bonificados dirigida a financiar inversiones productivas en municipios afectados por el cierre de centrales nucleares en Cataluña. Ofrece financiación de entre 150.000 y 1.500.000 euros para autónomos y empresas que realicen proyectos en ámbitos como la reindustrialización o la transición energética. Cuenta con una bonificación de 2 puntos porcentuales en el tipo de interés.",
+  "paraQuien": "Personas físicas (autónomos) y jurídicas ubicadas o en proceso de ubicarse en los municipios beneficiarios del Fons de Transició Nuclear.",
+  "cuantia": "Entre 150.000 € y 1.500.000 € por préstamo.",
+  "plazo": "Hasta agotar el importe de la línea, con fecha límite el 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener fondos propios negativos ni incidencias en RAI o ASNEF.",
+   "Realizar inversiones productivas en los municipios de las zonas de planificación PENTA I y PENTA II.",
+   "Tener domicilio social o sede operativa en Cataluña o comprometerse a abrirla en el momento del desembolso."
+  ],
+  "tags": [
+   "préstamos",
+   "transición nuclear",
+   "inversión productiva",
+   "autónomos",
+   "pymes",
+   "cataluña"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:46:38.254Z"
+ },
  "iaIntentos": 2
 }

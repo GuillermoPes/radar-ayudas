@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:25.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia obras fotográficas sobre la tauromaquia y la dehesa en Badajoz, dirigidas a fotógrafos profesionales y aficionados. Cuenta con un presupuesto total de 13.500 euros repartido en tres categorías.",
+  "paraQuien": "Personas físicas mayores de edad, fotógrafos profesionales o aficionados.",
+  "cuantia": "13.500,00 € en total, con premios de hasta 2.000 € por categoría.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de edad.",
+   "Presentar fotografías originales e inéditas especificando el enclave de Badajoz.",
+   "Entregar un mínimo de dos y un máximo de cuatro fotografías por modalidad en formato JPG.",
+   "Aportar la autorización de derechos de imagen si aparecen personas identificables."
+  ],
+  "tags": [
+   "fotografia",
+   "tauromaquia",
+   "badajoz",
+   "premios",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:37:01.031Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:02.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Posadas convoca el VIII Concurso de Pintura Rápida Rincones Malenos 2026 para fomentar la cultura y la creación artística. Está dirigido a artistas residentes en España y reparte un total de 2.350 euros en premios económicos. Las inscripciones son gratuitas y se pueden realizar hasta el 5 de diciembre de 2026.",
+  "paraQuien": "Artistas de cualquier edad, nacionales o extranjeros, con residencia en España.",
+  "cuantia": "2.350 euros en total (Primer premio: 1.200 euros, Segundo premio: 800 euros, Premio local: 300 euros y Premio infantil/juvenil: cheque de 50 euros).",
+  "plazo": "Hasta las 12:00 horas del día 5 de diciembre de 2026.",
+  "finSolicitud": "2026-12-05",
+  "requisitos": [
+   "Tener residencia en España.",
+   "Presentar la solicitud de inscripción conforme al modelo oficial Anexo I.",
+   "Llevar el propio soporte rígido, blanco y de dimensiones entre 50 y 120 cm.",
+   "Aportar los materiales necesarios para la ejecución de la obra."
+  ],
+  "tags": [
+   "pintura",
+   "arte",
+   "concurso",
+   "cultura",
+   "posadas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:35:17.989Z"
+ },
  "iaIntentos": 0
 }

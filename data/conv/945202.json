@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:47.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones de la Diputación Provincial de Badajoz destinadas a financiar actividades culturales, fiestas populares y el funcionamiento de escuelas municipales de música y universidades populares. Va dirigida a personas jurídicas que no desarrollan actividad económica en la provincia de Badajoz. Cuenta con un presupuesto total de 2.400.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "2.400.000 euros de presupuesto total",
+  "plazo": "1 mes contado a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser entidad local menor o municipio de la provincia de Badajoz",
+   "No desarrollar actividad económica",
+   "Destinar la ayuda a actividades culturales, fiestas populares o funcionamiento de escuelas municipales de música y universidades populares"
+  ],
+  "tags": [
+   "cultura",
+   "badajoz",
+   "ayuntamientos",
+   "fiestas",
+   "musica"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:19:40.411Z"
+ },
  "iaIntentos": 0
 }

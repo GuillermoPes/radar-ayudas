@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:57.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia trabajos de conservación, restauración, rehabilitación y puesta en valor de bienes inmuebles del Patrimonio Histórico Español. Está dirigida a personas jurídicas que no desarrollan actividad económica y cuenta con un presupuesto total de 45.000.000,00 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "Importe máximo total de 45.000.000,00 euros, con un límite máximo por actuación de cinco millones de euros.",
+  "plazo": "60 días naturales a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial del Estado.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar la solicitud obligatoriamente por medios electrónicos en la sede del Ministerio de Vivienda y Agenda Urbana.",
+   "Aportar plano elaborado sobre cartografía catastral con la identificación de los inmuebles y su referencia catastral.",
+   "Respetar los límites máximos de extensión establecidos para la documentación técnica y de valoración.",
+   "Cumplir con las condiciones de la Orden VAU/403/2026 y de la presente convocatoria."
+  ],
+  "tags": [
+   "patrimonio historico",
+   "conservacion",
+   "restauracion",
+   "subvencion",
+   "arquitectura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:34:56.214Z"
+ },
  "iaIntentos": 0
 }

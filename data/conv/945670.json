@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:23.582Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia estancias de movilidad internacional Erasmus+ (acción KA171) con terceros países no asociados para estudiantes de doctorado de la Universidad Miguel Hernández de Elche. El presupuesto total es de 19.846 euros destinados a sufragar gastos de subsistencia y de viaje en destinos como Argentina, Australia, EE. UU. e India.",
+  "paraQuien": "Estudiantes de doctorado de la Universidad Miguel Hernández de Elche.",
+  "cuantia": "Importe total de 19.846 euros. Incluye un apoyo individual de 700 euros al mes y una ayuda adicional para gastos de viaje según el país (de 1.188 a 1.735 euros).",
+  "plazo": "10 días hábiles a contar desde el día siguiente de la publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser nacional o residente permanente en algún estado miembro de la UE, o acreditar permiso válido de residencia en España.",
+   "Ser estudiante de la UMH durante el curso académico de la solicitud y el del disfrute de la ayuda.",
+   "Estar matriculado en un programa de doctorado de la UMH.",
+   "No haber disfrutado previamente de una plaza Erasmus por un periodo superior a 12 meses."
+  ],
+  "tags": [
+   "erasmus",
+   "doctorado",
+   "movilidad",
+   "beca",
+   "universidad",
+   "internacional"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:13:01.058Z"
+ },
  "iaIntentos": 0
 }

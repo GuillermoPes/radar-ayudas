@@ -128,6 +128,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:19.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sant Joan de Labritja financia la reutilización de libros y material didáctico para el curso 2026-2027 y los viajes de fin de curso de centros docentes. La cuantía total máxima es de 12.500 euros y las ayudas se calculan en base a un importe fijo por alumno participante o empadronado.",
+  "paraQuien": "Centros docentes públicos y entidades titulares de centros concertados de Sant Joan de Labritja.",
+  "cuantia": "12.500 euros en total (25 euros por alumno para la línea de libros y 30 euros por alumno para viajes de fin de curso).",
+  "plazo": "10 días hábiles desde la publicación del extracto de la convocatoria en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Para la línea 1, contar con alumnado matriculado, adscrito al programa de reutilización y empadronado en Sant Joan de Labritja.",
+   "Para la línea 2, haber organizado el viaje de fin de curso en centros docentes públicos del municipio entre el 1 de septiembre de 2025 y el 30 de junio de 2026.",
+   "Presentar la solicitud obligatoriamente por medios electrónicos en la sede del Ayuntamiento."
+  ],
+  "tags": [
+   "educacion",
+   "libros",
+   "viajes",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:23:47.951Z"
+ },
  "iaIntentos": 0
 }

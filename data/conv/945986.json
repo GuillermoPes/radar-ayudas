@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:32.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Bueu financia la participación de deportistas individuales en competiciones federadas de ámbito superior al autonómico correspondientes a los años 2024 y 2025. Se dirige a personas físicas federadas en modalidades individuales y cuenta con un presupuesto global de 3.500 euros.",
+  "paraQuien": "Deportistas individuales federados empadronados en el Ayuntamiento de Bueu.",
+  "cuantia": "Máximo de 1.750 euros por deportista y año de ejecución, hasta un total acumulado de 3.500 euros.",
+  "plazo": "Quince días naturales a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOPPO.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el Concello de Bueu en la anualidad de la competición.",
+   "Estar en posesión de una licencia federativa de deporte individual.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber participado en una competición federada de ámbito superior al autonómico."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "bueu",
+   "pontevedra",
+   "competicion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:08:11.631Z"
+ },
  "iaIntentos": 0
 }

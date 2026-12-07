@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:20.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en concurrencia competitiva destinada a financiar proyectos deportivos de entidades sin ánimo de lucro en Torrent para la temporada 2025-2026. El importe total máximo del presupuesto es de 60.000 euros.",
+  "paraQuien": "Entidades deportivas sin finalidad lucrativa de la ciudad de Torrent.",
+  "cuantia": "Máximo el 70% del proyecto subvencionable aprobado.",
+  "plazo": "7 días naturales desde la publicación del extracto de la convocatoria en el BOP Valencia",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio, sede social y desarrollar su actividad en la localidad de Torrent.",
+   "Estar inscrita en el registro de entidades deportivas de la Comunidad Valenciana y en la Federación deportiva correspondiente.",
+   "Estar inscrito en el Registro Municipal de Asociaciones de Torrent.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social, así como con el Ayuntamiento y la FDM Torrent."
+  ],
+  "tags": [
+   "deportes",
+   "torrent",
+   "subvencion",
+   "entidades",
+   "base"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:30:46.718Z"
+ },
  "iaIntentos": 0
 }

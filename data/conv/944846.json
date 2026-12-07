@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:14.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Redován financia parcialmente los gastos de desplazamiento para el alumnado universitario residente en el municipio durante el curso 2025/2026. Está dirigida a estudiantes matriculados en estudios universitarios o enseñanzas artísticas superiores y cuenta con un presupuesto total de 7.000,00 euros.",
+  "paraQuien": "Alumnado universitario y de enseñanzas artísticas superiores empadronado en Redován.",
+  "cuantia": "Importe máximo total de 7.000,00 euros, determinado de forma individual mediante concurrencia competitiva y prorrateo según puntuación.",
+  "plazo": "10 días naturales tras la publicación de la convocatoria en el BOP Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Redován al menos durante los veinticuatro meses anteriores a la convocatoria.",
+   "No cumplir más de veintinueve años durante el ejercicio 2026 (haber nacido a partir del 1 de enero de 1997).",
+   "Estar matriculado en el curso 2025/2026 en una universidad pública o centro público de enseñanzas artísticas superiores.",
+   "La distancia entre el domicilio habitual en Redován y el centro universitario no podrá ser inferior a 4 kilómetros."
+  ],
+  "tags": [
+   "transporte",
+   "universidad",
+   "becas",
+   "redovan",
+   "estudiantes",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:30:01.385Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:25.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Iurreta financia hasta el 50% del coste de la limpieza de pozos sépticos o instalaciones depuradoras análogas en viviendas del municipio. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 1.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, titulares en propiedad o arrendamiento de viviendas en Iurreta.",
+  "cuantia": "Hasta el 50% del coste de la limpieza del pozo séptico o instalación depuradora.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Bizkaia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber ejecutado y abonado el gasto en el año natural anterior al de la convocatoria.",
+   "La actuación debe realizarse en una vivienda que no haya sido subvencionada por el mismo concepto en la convocatoria de 2025.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No estar incurso en ninguna de las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "iurreta",
+   "pozos sépticos",
+   "saneamiento",
+   "aguas residuales",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:18:04.039Z"
+ },
  "iaIntentos": 0
 }

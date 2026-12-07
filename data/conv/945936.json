@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:44.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Griñón convoca el concurso de escaparates navideños 2026 para premiar la creatividad y el esfuerzo de los comercios locales. Se reparten tres premios económicos de 500, 300 y 200 euros para los mejores escaparates.",
+  "paraQuien": "Pequeño comercio y empresas de servicios de Griñón con escaparate visible.",
+  "cuantia": "Primer premio 500 euros, segundo premio 300 euros y tercer premio 200 euros.",
+  "plazo": "Del 1 al 18 de diciembre de 2026 hasta las 00:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Disponer de establecimiento comercial o de servicios en Griñón con escaparate visible.",
+   "Presentar la solicitud y los anexos correspondientes dentro de plazo.",
+   "Mantener el escaparate decorado del 21 al 31 de diciembre de 2026 con el distintivo visible.",
+   "No hallarse incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "premios",
+   "griñón",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:10:11.409Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:49:58.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de San Juan de Aznalfarache dirigidas a familias para sufragar la adquisición de libros y material escolar del alumnado de 2º ciclo de educación infantil matriculado en centros ubicados fuera de la localidad. La cuantía total máxima del presupuesto es de 3.000 euros.",
+  "paraQuien": "Unidades familiares con alumnado matriculado en el 2º ciclo de educación infantil en centros ubicados fuera de San Juan de Aznalfarache.",
+  "cuantia": "Importe resultante del reparto proporcional con un límite máximo de 150 euros por ayuda.",
+  "plazo": "20 días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No superar una renta per cápita anual de 18.000 euros (2,5 veces el IPREM de 2025) por cada persona de la unidad familiar.",
+   "Que el menor a cargo esté empadronado en San Juan de Aznalfarache.",
+   "Estar matriculado en el curso 2026/27 en 2º ciclo de educación infantil en un centro ubicado fuera de la localidad."
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "material escolar",
+   "infantil",
+   "ayuntamiento",
+   "sevilla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:41:12.921Z"
+ },
  "iaIntentos": 0
 }

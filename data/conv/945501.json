@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:47.559Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del concurso de maquetas de Falla y escenas de falla para el ejercicio 2027. Va dirigida a las comisiones falleras de Valencia integradas en la Junta Central Fallera. El presupuesto total destinado a los premios asciende a 1.430,00 euros.",
+  "paraQuien": "Comisiones falleras debidamente censadas e inscritas en la Junta Central Fallera de Valencia.",
+  "cuantia": "Un total de 1.430,00 euros distribuidos en premios que van desde los 110,00 hasta los 450,00 euros según categoría y clasificación, acompañados de estandartes bordados.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia, permaneciendo abierto en todo caso hasta el 18 de enero de 2027.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Estar constituida legalmente e inscrita en el censo de la Junta Central Fallera de Valencia.",
+   "No incurrir en ninguna de las prohibiciones para ser beneficiario establecidas en la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y sin deudas en periodo ejecutivo con el Ayuntamiento de Valencia.",
+   "No tener pendiente de justificar subvenciones anteriores concedidas por el Ayuntamiento de Valencia fuera de plazo."
+  ],
+  "tags": [
+   "fallas",
+   "maquetas",
+   "valencia",
+   "cultura",
+   "premios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:14:37.059Z"
+ },
  "iaIntentos": 0
 }

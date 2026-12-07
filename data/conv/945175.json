@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:52.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el desarrollo de programas destinados al desempeño de medidas judiciales de apoyo a personas con discapacidad para el ejercicio de su capacidad jurídica en Castilla-La Mancha. Está dirigida a entidades privadas de iniciativa social sin ánimo de lucro. El presupuesto máximo asciende a 3.479.650 euros para los ejercicios 2027 y 2028.",
+  "paraQuien": "Entidades privadas de iniciativa social sin ánimo de lucro en Castilla-La Mancha.",
+  "cuantia": "Máximo de 1.000.000,00 euros por solicitud, con un presupuesto total de 3.479.650,00 euros.",
+  "plazo": "20 días a partir del día siguiente al de su publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro de Servicios Sociales de Castilla-La Mancha.",
+   "Carecer de fin de lucro y hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de la estructura, capacidad y solvencia técnica y económica suficientes.",
+   "Contar con centros debidamente autorizados y acreditados para la atención a personas con discapacidad."
+  ],
+  "tags": [
+   "discapacidad",
+   "castilla la mancha",
+   "social",
+   "ayuda",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:19:56.672Z"
+ },
  "iaIntentos": 0
 }

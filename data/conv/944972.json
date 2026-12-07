@@ -51,6 +51,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:40.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Deltebre financia los premios de deporte y bienestar para el año 2026. Está dirigida a personas físicas y jurídicas que no desarrollan actividad económica en Tarragona. Cuenta con un presupuesto total de 8500 euros.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollan actividad económica.",
+  "cuantia": "8500 euros",
+  "plazo": "Hasta el último día del mes siguiente a la publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con las bases específicas de los premios deporte y bienestar 2026"
+  ],
+  "tags": [
+   "deporte",
+   "bienestar",
+   "deltebre",
+   "premios",
+   "ayuntamiento"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:25:42.562Z"
+ },
  "iaIntentos": 0
 }

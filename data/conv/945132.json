@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:00.557Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Jaén convoca subvenciones destinadas a financiar proyectos y actividades para la puesta en marcha del Plan Provincial de Lucha Contra el Cambio Climático 2027. La ayuda cubre hasta el 95% del presupuesto, con un importe máximo de 5.000 euros para la línea 1 y 15.000 euros para la línea 2, dirigida a los ayuntamientos de la provincia.",
+  "paraQuien": "Ayuntamientos de la provincia de Jaén.",
+  "cuantia": "Hasta un 95% del coste de la actuación, con un máximo de 5.000,00 euros para la Línea 1 y 15.000,00 euros para la Línea 2.",
+  "plazo": "20 días hábiles a partir de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un ayuntamiento de la provincia de Jaén.",
+   "Acreditar que no concurre ninguna prohibición del art. 13.2 de la LGS (exceptuando estar al corriente de obligaciones tributarias o Seguridad Social).",
+   "Estar al corriente en el cumplimiento de condiciones de anteriores subvenciones del Área de Agricultura, Ganadería, Medio Ambiente y Cambio Climático.",
+   "Presentar la solicitud mediante el modelo oficial acompañado de la memoria y el plan financiero correspondientes."
+  ],
+  "tags": [
+   "cambio climatico",
+   "ayuntamientos",
+   "jaen",
+   "medio ambiente",
+   "transicion energetica",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:21:13.762Z"
+ },
  "iaIntentos": 0
 }

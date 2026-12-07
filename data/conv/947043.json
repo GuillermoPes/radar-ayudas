@@ -1,0 +1,101 @@
+{
+ "id": "947043",
+ "slug": "subvencion-convocatoria-ampas-2026-947043",
+ "titulo": "Subvención Convocatoria AMPAS 2026",
+ "organo": "AYUNTAMIENTO DE SUECA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-04",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "AL DIA SIGUIENTE PUBLICACION BOP",
+ "textoFin": "5 DIAS HÁBILES A CONTAR DESDE EL SIGUIENTE A LA PUBLICACION EN EL BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 8000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "Convocatoria Subvención AMPAS 2026",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947043",
+ "documentos": [
+  {
+   "id": "1570829",
+   "nombre": "Notifi 3528  castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570829"
+  },
+  {
+   "id": "1570831",
+   "nombre": "Resol 3528 aprovació convocatoria AMPES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570831"
+  },
+  {
+   "id": "1570859",
+   "nombre": "ANEXO I.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570859"
+  },
+  {
+   "id": "1570866",
+   "nombre": "ANEXO V.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570866"
+  },
+  {
+   "id": "1570863",
+   "nombre": "ANEXO III.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570863"
+  },
+  {
+   "id": "1570865",
+   "nombre": "ANEXO IV.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570865"
+  },
+  {
+   "id": "1570861",
+   "nombre": "ANEXO II.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1570861"
+  }
+ ],
+ "ingestadoEn": "2026-12-07T17:22:24.279Z",
+ "ia": {
+  "resumen": "Subvencionan proyectos de actividades complementarias y extraescolares realizados por asociaciones de madres y padres de alumnos (AMPAS) en Sueca. El presupuesto total de la convocatoria es de 8.000 euros.",
+  "paraQuien": "Asociaciones de madres y padres de alumnos (AMPAS) de centros educativos de Sueca.",
+  "cuantia": "Máximo de 3.000 euros por entidad beneficiaria, dentro de un presupuesto total de 8.000 euros.",
+  "plazo": "5 días hábiles a contar desde el siguiente a la publicación del extracto de la convocatoria en el BOP de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el censo de asociaciones de padres y madres de alumnas de centros docentes no universitarios de la Comunidad Valenciana.",
+   "Desarrollar actividades complementarias y extraescolares en centros situados en Sueca.",
+   "Estar al corriente en obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud por vía telemática a través del Registro electrónico del Ayuntamiento de Sueca."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "sueca",
+   "subvencion",
+   "extraescolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T17:56:56.231Z"
+ },
+ "iaIntentos": 0
+}

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:27.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria ofrece subvenciones mediante disposiciones dinerarias del Consorcio para contribuyentes que hayan aportado biorresiduos separados a los sistemas de recogida locales en 2025. Está dirigida a pymes y personas físicas que desarrollan actividad económica en Castellón. El presupuesto total es de 76.111,98 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en la zona de Castellón.",
+  "cuantia": "76.111,98 euros en total",
+  "plazo": "Del 01/01/2026 al 31 diciembre 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Haber aportado biorresiduos separados a los sistemas de recogida locales en 2025",
+   "Desarrollar actividad económica en el ámbito territorial correspondiente",
+   "Ser contribuyente en la zona de gestión C1"
+  ],
+  "tags": [
+   "residuos",
+   "biorresiduos",
+   "medio ambiente",
+   "castellon",
+   "pymes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:13:06.191Z"
+ },
  "iaIntentos": 0
 }

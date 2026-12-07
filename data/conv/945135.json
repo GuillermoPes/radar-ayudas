@@ -56,6 +56,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:58.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Santa Comba convoca el XX Concurso de Decoración Navideña 2026 para premiar la decoración festiva de establecimientos comerciales y viviendas. Se reparten premios en vales de compra de hasta 300 euros para la categoría de establecimientos. El plazo de inscripción finaliza el 12 de diciembre de 2026.",
+  "paraQuien": "Establecimientos comerciales y empresas ubicadas en el municipio de Santa Comba.",
+  "cuantia": "Hasta 300 euros en vales de compra para el primer premio de la categoría de establecimientos.",
+  "plazo": "Desde el día siguiente a la publicación de las bases hasta las 13:00 horas del 12 de diciembre de 2026.",
+  "finSolicitud": "2026-12-12",
+  "requisitos": [
+   "Estar ubicado en el municipio de Santa Comba.",
+   "Completar el formulario de inscripción en la sede de la Asociación de Empresarios o en el Registro General del Ayuntamiento.",
+   "Mantener la decoración expuesta del 12 de diciembre de 2026 al 7 de enero de 2027."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "comercio",
+   "santa comba",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:21:03.693Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:15.575Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Castelló d'Empúries convoca subvenciones para apoyar actividades culturales de interés general realizadas por entidades ciudadanas y grupos estables sin ánimo de lucre durante 2026. El presupuesto total máximo destinado a esta convocatoria es de 15.000 euros.",
+  "paraQuien": "Entidades ciudadanas y grupos estables sin ánimo de lucre que promueven actividades culturales.",
+  "cuantia": "Máximo de 15.000,00 € en total para la convocatoria.",
+  "plazo": "10 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el BOP de Girona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad ciudadana o grupo estable sin ánimo de lucre.",
+   "Promover actividades culturales con finalidad de interés general.",
+   "Reunir los requisitos establecidos en el punto 3 de las bases específicas.",
+   "Presentar la solicitud a través de la sede electrónica."
+  ],
+  "tags": [
+   "cultura",
+   "subvencion",
+   "ayuntamiento",
+   "castello d empuries",
+   "asociaciones",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:30:09.926Z"
+ },
  "iaIntentos": 0
 }

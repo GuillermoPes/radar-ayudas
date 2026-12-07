@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:02.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento d'Alfarb destina subvenciones para financiar gastos relacionados con la práctica deportiva y la participación en competiciones oficiales. Está dirigida a personas físicas que cumplan los requisitos de residencia y méritos deportivos. El presupuesto total de la convocatoria asciende a 2.000 euros.",
+  "paraQuien": "Personas físicas deportistas de Alfarb que participan en competiciones oficiales.",
+  "cuantia": "Importe total de 2.000 euros, con un mínimo de 100 euros por beneficiario y reparto del resto según clasificación.",
+  "plazo": "10 días hábiles a contar a partir del día siguiente a la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Participar en competiciones oficiales de categoría autonómica, nacional o internacional.",
+   "Acreditar residencia ininterrumpida en Alfarb desde el 1 de septiembre de 2025 hasta la presentación.",
+   "No estar incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Aportar la documentación justificativa requerida junto con la solicitud."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "alfarb",
+   "ayudas",
+   "esportistes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:14:53.500Z"
+ },
  "iaIntentos": 0
 }

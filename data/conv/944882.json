@@ -5,9 +5,9 @@
  "organo": "INSTITUTO INSULAR DE ATENCIÓN SOCIAL Y SOCIO-SANITARIA",
  "nivel": "LOCAL",
  "fechaPublicacion": "2026-11-26",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-08",
  "finSolicitud": "2027-06-30",
- "textoInicio": "Día siguiente a publicación extracto Convocatoria en el BOP",
+ "textoInicio": "Día siguiente a publicación extracto Convocatoria en el BOP 148 (07/12/2026)",
  "textoFin": "Terminación del crédito o en su caso hasta el 30 de junio de 2027",
  "abierto": false,
  "beneficiarios": [
@@ -38,6 +38,11 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944882",
  "documentos": [
   {
+   "id": "1571211",
+   "nombre": "BOP_148_ExtractoConvocatoriaMayores2026_07_12_2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571211"
+  },
+  {
    "id": "1568544",
    "nombre": "ANUNCIO_ExtractoConvocatoriaMayores_2026-27.pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568544"
@@ -60,26 +65,26 @@
  ],
  "ingestadoEn": "2026-12-04T14:48:04.554Z",
  "ia": {
-  "resumen": "Esta subvención financia actividades y programas destinados a la promoción de la salud y a paliar el aislamiento social de las personas mayores. Está dirigida a clubes y asociaciones de personas mayores de Tenerife. La cuantía máxima es de 6.000 euros por entidad.",
-  "paraQuien": "Clubes y Asociaciones de personas mayores de la isla de Tenerife.",
-  "cuantia": "Máximo de 6.000 euros por club o asociación.",
-  "plazo": "Desde el día siguiente al de la publicación en el BOP hasta que se termine el crédito o el 30 de junio de 2027.",
+  "resumen": "Esta subvención financia actividades y programas destinados a la promoción de la salud y a paliar el aislamiento social de las personas mayores. Está dirigida a clubes y asociaciones de personas mayores de la isla de Tenerife. El presupuesto total asciende a 500.000 euros.",
+  "paraQuien": "Clubes y asociaciones de personas mayores de la isla de Tenerife.",
+  "cuantia": "Cuantía máxima de 6.000 euros por club o asociación.",
+  "plazo": "Desde el 8 de diciembre de 2026 hasta el 30 de junio de 2027.",
   "finSolicitud": "2027-06-30",
   "requisitos": [
-   "Ser Club o Asociación de personas mayores de la isla de Tenerife.",
-   "Cumplir los requisitos establecidos en la Base 2 de las reguladoras.",
-   "Realizar actividades y/o programas de prevención y promoción de la salud y para paliar el aislamiento social."
+   "Ser club o asociación de personas mayores de la isla de Tenerife.",
+   "Cumplir los requisitos establecidos en las bases reguladoras.",
+   "Realizar actividades y/o programas de promoción de la salud y prevención del aislamiento social."
   ],
   "tags": [
    "mayores",
    "salud",
+   "bienestar",
    "tenerife",
-   "asociaciones",
    "subvencion"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T16:28:30.542Z"
+  "generadoEn": "2026-12-07T17:39:31.238Z"
  },
  "iaIntentos": 0
 }

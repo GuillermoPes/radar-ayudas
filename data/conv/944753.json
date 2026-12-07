@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:48:32.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Consorcio Plan Zonal de Residuos 1 de Castellón otorga subvenciones económicas mediante disposiciones dinerarias a contribuyentes que aporten residuos a la red de ecoparques durante el ejercicio 2026, basándose en los puntos ecológicos obtenidos en 2025. El presupuesto total asciende a 842.570,16 euros para fomentar la recogida selectiva.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en los municipios consorciados de la Zona I de Castellón.",
+  "cuantia": "842.570,16 euros (con una cuantía adicional máxima prevista de 450.000 €). El importe individual se calcula en función de los puntos ecológicos y la posición jerárquica por municipio.",
+  "plazo": "Del 01/01/2026 al 31/12/2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Figurar en los padrones de valorización y eliminación de residuos urbanos del Consorcio del ejercicio 2026.",
+   "Haber utilizado el servicio de gestión de ecoparques consorciado durante el ejercicio 2025 obteniendo puntos ecológicos.",
+   "Estar al corriente de las obligaciones tributarias a nivel municipal, provincial, autonómico o estatal.",
+   "No estar incurso en ninguna de las prohibiciones de los apartados 2 y 3 del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "residuos",
+   "ecoparques",
+   "castellón",
+   "reciclaje",
+   "autónomos",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-07T18:32:08.671Z"
+ },
  "iaIntentos": 0
 }
