@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:12.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Guadalajara convoca ayudas del Fondo de Inversiones Municipales 2027 para financiar obras de infraestructura municipal o la adquisición de vehículos y maquinaria de servicio público. Está dirigida a municipios de menos de 1.000 habitantes, EATIMs y pedanías de la provincia, con un presupuesto global de 6.840.000 euros. Las cuantías individuales varían según tramos de población, desde 7.000 hasta 35.000 euros.",
+  "paraQuien": "Municipios de menos de 1.000 habitantes, EATIMs y pedanías de la provincia de Guadalajara.",
+  "cuantia": "Entre 7.000 euros y 35.000 euros por beneficiario según tramos de población.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a la provincia de Guadalajara y contar con población censada inferior a 1.000 habitantes, EATIMs o pedanías.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social mediante declaración responsable.",
+   "Optar exclusivamente por una de las dos actuaciones financiables: obras en infraestructuras o adquisición de vehículos y maquinaria.",
+   "Cumplir con las especificaciones de la Ley de Contratos del Sector Público cuando proceda."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "guadalajara",
+   "inversiones",
+   "infraestructuras",
+   "maquinaria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:38:19.467Z"
+ },
  "iaIntentos": 0
 }

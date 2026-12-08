@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:26.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad Miguel Hernández de Elche convoca ayudas del programa de movilidad internacional Erasmus+ para prácticas de corta y larga duración dirigidas a estudiantes de grado, máster y doctorado del curso académico 2026/2027. Financia estancias formativas en el extranjero con un presupuesto total estimado de 4.278 euros.",
+  "paraQuien": "Estudiantes de grado, máster y doctorado de la Universidad Miguel Hernández de Elche.",
+  "cuantia": "4.278 euros de presupuesto total estimado, con importes mensuales variables según el país de destino y cuantías adicionales para viajes y apoyo individual.",
+  "plazo": "Se abrirá el día siguiente de la fecha de publicación del extracto de la convocatoria en el DOGV y se cerrará a los 10 días hábiles.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser nacional o residente permanenten en un estado miembro de la UE o contar con un permiso válido en España.",
+   "Ser estudiante de la UMH durante el curso de la solicitud y el disfrute, salvo estudiantes de último año.",
+   "Haber superado un mínimo de 60 créditos en el momento de la solicitud para estudiantes de grado.",
+   "Presentar el certificado de aceptación de la institución de acogida."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "movilidad",
+   "prácticas",
+   "universidad",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:39:29.503Z"
+ },
  "iaIntentos": 0
 }

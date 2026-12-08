@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:21.570Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Carreño concede ayudas económicas para abonar los gastos de suministro de energía en la vivienda habitual. Está dirigida a unidades de convivencia empadronadas en el municipio que carezcan de recursos suficientes. El importe máximo por beneficiario es de 500 euros y el presupuesto total asciende a 12.000 euros.",
+  "paraQuien": "Personas o unidades de convivencia empadranadas en el municipio de Carreño que carezcan de recursos suficientes.",
+  "cuantia": "Máximo de 500 euros por beneficiario.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Carreño a fecha de publicación de la convocatoria.",
+   "Carecer de recursos suficientes para satisfacer servicios energéticos mínimos.",
+   "Justificar los gastos de suministros de energía de la vivienda habitual correspondientes al periodo valorado."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "energia",
+   "carreño",
+   "suministros",
+   "vivienda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:38:32.937Z"
+ },
  "iaIntentos": 0
 }

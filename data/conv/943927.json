@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:44.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Es Mercadal convoca el concurso de escaparates de Navidad 2026 para dinamizar comercialmente los pueblos de Es Mercadal y Fornells. Está dirigido a establecimientos comerciales que decoren sus escaparates con temática navideña y criterios de sostenibilidad. El presupuesto total de la convocatoria es de 3.000 euros repartidos en varios premios.",
+  "paraQuien": "Establecimientos comerciales de los pueblos de Es Mercadal y Fornells.",
+  "cuantia": "Importe máximo conjunto de 3.000,00 euros, con premios de 600€, 300€ y 100€ según categoría.",
+  "plazo": "Desde el día siguiente de la publicación en el BOIB hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Decorar el establecimiento para la campaña de Navidad teniendo el escaparate listo antes del 11 de diciembre de 2026 y mantenerlo hasta el 6 de enero de 2027.",
+   "No incurrir en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT y con la Seguridad Social.",
+   "Presentar la solicitud junto con la documentación requerida por el registro o medios telemáticos."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "menorca",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:40:47.741Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:51.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Medina del Campo convoca subvenciones destinadas a entidades deportivas sin ánimo de lucro para financiar programas de deporte de representación durante el año 2026. La cuantía total estimada del presupuesto es de 6.000 euros para cubrir gastos corrientes de la actividad deportiva.",
+  "paraQuien": "Clubes deportivos sin ánimo de lucro e inscritos en el Registro Municipal de Asociaciones con al menos un año de antigüedad.",
+  "cuantia": "6.000 €",
+  "plazo": "15 días naturales a partir del día siguiente de la publicación de la convocatoria en el BOP de Valladolid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido y sin ánimo de lucro con al menos un año de antigüedad en el Registro Municipal de Asociaciones.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Medina del Campo.",
+   "No haber recibido otra subvención para la misma actividad por parte del Ayuntamiento de Medina del Campo.",
+   "Haber justificado debidamente las subvenciones anteriormente concedidas."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "medina del campo",
+   "asociaciones",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:41:26.649Z"
+ },
  "iaIntentos": 0
 }

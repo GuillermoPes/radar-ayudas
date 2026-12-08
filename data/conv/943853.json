@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:03.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Canet de Mar convoca subvenciones en régimen de concurrencia competitiva para financiar proyectos de interés social, cultural y deportivo realizados durante el año 2026. La ayuda cubre como máximo el 50% del coste total de la actividad, destinando un presupuesto total de 16.000 euros para el área de cultura.",
+  "paraQuien": "Personas físicas o jurídicas, públicas o privadas, sin ánimo de lucro, que realicen actividades de utilidad pública o interés social.",
+  "cuantia": "La subvención podrá cubrir como máximo el 50% del coste total de la actividad, con un presupuesto total para cultura de 16.000,00 €.",
+  "plazo": "Comienza al día siguiente de la publicación en el BOPB (2026-07-22) y finaliza el 1 de septiembre de 2026.",
+  "finSolicitud": "2026-09-01",
+  "requisitos": [
+   "Llevar a cabo actividades de utilidad pública o de interés social sin ánimo de lucro.",
+   "Realizar los proyectos y actuaciones entre el 1 de enero y el 31 de diciembre de 2026.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y ante la Seguridad Social.",
+   "Presentar la instancia de solicitud y la memoria descriptiva de forma telemática."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "subvencion",
+   "canet de mar",
+   "concurrencia competitiva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:44:46.322Z"
+ },
  "iaIntentos": 0
 }

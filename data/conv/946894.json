@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-07T17:22:26.280Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda extraordinaria dirigida a personas físicas y jurídicas, así como pymes, convocada por la Diputación Provincial de Girona. Cuenta con un presupuesto total de 3.900 euros y se enmarca dentro de la normativa de subvenciones de la provincia.",
+  "paraQuien": "Personas físicas, jurídicas y pymes, tanto con actividad económica como sin ella.",
+  "cuantia": "3.900 euros",
+  "plazo": "Del 2026-01-01 al 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Cumplir con los requisitos establecidos en la normativa general de subvenciones.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "subvencion",
+   "girona",
+   "pymes",
+   "autonomos",
+   "ayudas",
+   "cataluna"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:31:11.713Z"
+ },
  "iaIntentos": 0
 }

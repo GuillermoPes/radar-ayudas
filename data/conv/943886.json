@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:55.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Calzadilla convoca el concurso de decoración navideña para fomentar la participación vecinal y el comercio local. Otorga premios económicos destinados a la adquisición de bienes y servicios en establecimientos del municipio. La cuantía total máxima de la convocatoria es de 300 euros.",
+  "paraQuien": "Personas físicas, familias, asociaciones y establecimientos ubicados en Calzadilla.",
+  "cuantia": "300 euros en total, divididos en un primer premio de 150 euros, un segundo de 100 euros y un tercero de 50 euros.",
+  "plazo": "10 días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Cáceres.",
+  "finSolicitud": null,
+  "requisitos": [
+   "La temática de la decoración deberá ser navideña y mantenerse instalada y en buen estado del 24 de diciembre de 2026 al 6 de enero de 2027.",
+   "La decoración debe estar instalada en el municipio y ser visible, total o parcialmente, desde la vía pública.",
+   "Cada participante podrá presentar una única decoración y contar con la autorización del titular si el inmueble es ajeno.",
+   "El importe del premio debe destinarse a compras o servicios en establecimientos con domicilio fiscal en Calzadilla."
+  ],
+  "tags": [
+   "navidad",
+   "calzadilla",
+   "concurso",
+   "decoracion",
+   "comercio local",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:41:53.008Z"
+ },
  "iaIntentos": 0
 }

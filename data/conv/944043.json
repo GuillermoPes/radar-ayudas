@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:11.569Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso de belenes de la Junta Municipal de Ruzafa para fomentar la tradición navideña. Financia premios en metálico para entidades y colectivos inscritos en el registro municipal ubicados en el distrito de Ruzafa. La cuantía total asciende a 1.000 euros repartidos en varias modalidades.",
+  "paraQuien": "Entidades, asociaciones culturales, fallas y colectivos inscritos en el Registro Municipal de Entidades Ciudadanas ubicados en Ruzafa.",
+  "cuantia": "1.000 euros en total, con un premio extraordinario de 400 euros y varios premios de 200 euros por modalidad.",
+  "plazo": "20 días naturales a contar desde el día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Entidades Ciudadanas del Ayuntamiento de València.",
+   "Estar ubicado físicamente en la demarcación de la Junta de Ruzafa.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Incluir en el belén las tres escenas imprescindibles: Anunciación a los Pastores, Nacimiento y Adoración de los Reyes."
+  ],
+  "tags": [
+   "valencia",
+   "concurso",
+   "belenes",
+   "cultura",
+   "navidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:37:52.898Z"
+ },
  "iaIntentos": 0
 }

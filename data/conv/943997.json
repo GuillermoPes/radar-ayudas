@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:24.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de ayudas para la movilidad internacional de estudiantes con fines de prácticas en empresas de la Unión Europea y otros países. Financia estancias de entre 2 y 12 meses con cuantías según el país de destino y complementos por viaje y necesidades especiales. Dirigido a estudiantes y recién titulados de la Universidad de Huelva.",
+  "paraQuien": "Estudiantes y recién titulados de Grado, Máster Oficial y Doctorado de la Universidad de Huelva.",
+  "cuantia": "Entre 400 y 500 euros mensuales según el grupo de país de destino, más complementos de viaje y 250 euros adicionales mensuales para colectivos con menos oportunidades.",
+  "plazo": "A partir del día siguiente a su publicación en BOJA y hasta agotar las plazas concedidas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el curso académico de la solicitud o en el inmediatamente posterior en una titulación oficial de la Universidad de Huelva.",
+   "Realizar la movilidad en un país diferente de España y de residencia, con una duración mínima de 2 meses.",
+   "Presentar la solicitud a través de la plataforma electrónica UMove.",
+   "Disponer de una empresa o centro de acogida para la realización de las prácticas (en Modalidad A)."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "prácticas",
+   "universidad",
+   "movilidad",
+   "huelva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:39:16.221Z"
+ },
  "iaIntentos": 0
 }

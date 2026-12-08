@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:56.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la selección de 4 participantes y 1 acompañante del Club de Lectura \"Enlazando palabras\" de la Biblioteca Municipal Ana María Matute de Caudete para una movilidad en Toulouse (Francia) dentro del proyecto Erasmus+. El importe total de las becas asciende a 4.705 euros para financiar gastos de viaje y apoyo individual durante 5 días.",
+  "paraQuien": "Participantes adultos inscritos en el Club de Lectura Enlazando palabras de ACALUCA y personal de la biblioteca de Caudete.",
+  "cuantia": "Importe total de becas a conceder de 4.705 euros (944 euros por participante y 929 euros para el acompañante).",
+  "plazo": "5 días naturales siguientes a la publicación del extracto en el Boletín Oficial de la Provincia de Albacete.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Club de Lectura Enlazando palabras de ACALUCA en la Biblioteca Ana María Matute de Caudete.",
+   "Presentar la instancia de solicitud firmada junto con la fotocopia del DNI/NIE.",
+   "Aportar el Curriculum Vitae Europass.",
+   "Presentar la documentación acreditativa del perfil de participante y tarjeta sanitaria europea en su caso."
+  ],
+  "tags": [
+   "erasmus",
+   "educacion",
+   "movilidad",
+   "caudete",
+   "albacete",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:42:31.403Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:55.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia proyectos deportivos y de deportes tradicionales de Canarias para entidades deportivas en Santa Úrsula durante el ejercicio 2026. Cuenta con un presupuesto total de 192.000 euros para fomentar la actividad física en el municipio.",
+  "paraQuien": "Entidades deportivas con sede en el municipio de Santa Úrsula.",
+  "cuantia": "192.000,00 euros totales para la convocatoria.",
+  "plazo": "20 días naturales a partir del día siguiente al de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser Entidad Deportiva con sede en el municipio de Santa Úrsula.",
+   "Hallarse al corriente con las obligaciones tributarias y con la Seguridad Social o regímenes alternativos.",
+   "Haber justificado al Ayuntamiento subvenciones anteriores en caso de haberlas percibido."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "santa ursula",
+   "canarias",
+   "proyectos deportivos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:36:22.567Z"
+ },
  "iaIntentos": 0
 }

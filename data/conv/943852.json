@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:04.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Canet de Mar financia proyectos y actividades en el ámbito social, cultural y deportivo para entidades y personas que cumplan los requisitos. El presupuesto total es de 74.000 euros, cubriendo como máximo el 50 por ciento del coste total de la actividad.",
+  "paraQuien": "Personas físicas o jurídicas, públicas o privadas, sin ánimo de lucro, que realicen actividades de utilidad pública o interés social.",
+  "cuantia": "Hasta un máximo del 50 por ciento del coste total de la actividad, con un presupuesto total de la convocatoria de 74.000 euros y límites específicos según la modalidad deportiva.",
+  "plazo": "Desde el 22 de julio de 2026 hasta el 1 de septiembre de 2026.",
+  "finSolicitud": "2026-09-01",
+  "requisitos": [
+   "Llevar a cabo actividades de utilidad pública o de interés social.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario.",
+   "Presentar la solicitud y la memoria descriptiva del proyecto a través de la sede electrónica."
+  ],
+  "tags": [
+   "ayudas",
+   "subvenciones",
+   "canet de mar",
+   "cultura",
+   "deporte",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:44:49.120Z"
+ },
  "iaIntentos": 0
 }

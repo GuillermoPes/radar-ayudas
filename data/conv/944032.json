@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:15.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Mérida convoca ayudas para deportistas y entidades deportivas locales con el fin de promover el deporte base y la actividad física. La cuantía total máxima de la convocatoria asciende a 70.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Deportistas y entidades deportivas de Mérida.",
+  "cuantia": "70.000,00 euros en total para la convocatoria.",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente a la publicación en el B.O.P. de Badajoz.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser deportista o entidad deportiva emeritense.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Cumplir con la normativa específica reflejada en las bases reguladoras."
+  ],
+  "tags": [
+   "deportes",
+   "mérida",
+   "ayudas",
+   "subvención",
+   "deporte base"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:38:23.195Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:32.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Concurso de Belenismo 2026 de la Junta Municipal de Distrito de San Nicasio, organizada por el Ayuntamiento de Leganés. Financia con un premio de 4.000 euros a la entidad ganadora seleccionada por su propuesta de diseño y ejecución de un belén navideño.",
+  "paraQuien": "Entidades y asociaciones inscritas en el Registro Municipal de Asociaciones de Leganés.",
+  "cuantia": "4.000,00 euros para la entidad ganadora.",
+  "plazo": "Seis días hábiles desde el día siguiente a la publicación de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Asociaciones de Leganés.",
+   "Presentar una solicitud de participación junto con el diseño del belén y la memoria descriptiva.",
+   "Aportar declaración responsable de estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Asumir el compromiso de ejecutar y montar el belén en el espacio habilitado de la JMD San Nicasio."
+  ],
+  "tags": [
+   "concurso",
+   "belenismo",
+   "leganés",
+   "cultura",
+   "navidad",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:39:40.024Z"
+ },
  "iaIntentos": 0
 }

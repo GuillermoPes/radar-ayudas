@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:54.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones destinadas a entidades deportivas del municipio sin ánimo de lucro para financiar la realización de actividades de rendimiento deportivo durante 2026. El presupuesto total asciende a 50.000 euros. La gestión se realiza mediante concurrencia competitiva por el Ayuntamiento de Medina del Campo.",
+  "paraQuien": "Entidades deportivas sin ánimo de lucro del municipio.",
+  "cuantia": "50.000 euros en total",
+  "plazo": "Quince días naturales contados a partir del día siguiente de la publicación en el BOP de Valladolid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser entidad deportiva sin ánimo de lucro del municipio",
+   "Realizar actividades de rendimiento deportivo durante 2026"
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "medina del campo",
+   "entidades sin animo de lucro",
+   "rendimiento deportivo"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:41:33.453Z"
+ },
  "iaIntentos": 0
 }

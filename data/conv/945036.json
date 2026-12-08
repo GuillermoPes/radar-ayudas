@@ -51,6 +51,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:22.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a centros privados concertados de Cataluña con un índice de complejidad igual o superior a 2. Tienen como objetivo financiar la escolarización de alumnado vulnerable y actuaciones para reforzar la equidad y reducir el abandono escolar. El presupuesto total de la convocatoria asciende a 280.000 euros.",
+  "paraQuien": "Centros privados concertados en Cataluña con índice de complejidad igual o superior a 2.",
+  "cuantia": "280.000,00 euros distribuidos de forma proporcional según el número de alumnos y el índice de complejidad del centro.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos generales para obtener la condición de persona beneficiaria establecidos en las bases reguladoras.",
+   "Presentar el formulario de solicitud de subvención junto con el formulario de justificació correspondiente de forma telemática.",
+   "Aportar la documentación anexa requerida, como la escritura de constitución, estatutos y poderes de representación si procede."
+  ],
+  "tags": [
+   "educación",
+   "subvención",
+   "cataluña",
+   "centros concertados",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:35:55.950Z"
+ },
  "iaIntentos": 0
 }

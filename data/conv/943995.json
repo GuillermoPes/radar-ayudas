@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:25.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Valle de Valdelucio convoca ayudas escolares para el curso 2026/2027 destinadas a estudiantes matriculados en diversos niveles educativos. Financia gastos de material, matrícula, transporte, actividades o residencia según el nivel, con cuantías de entre 300 y 400 euros.",
+  "paraQuien": "Alumnos matriculados en centros educativos y empadronados en el municipio de Valle de Valdelucio.",
+  "cuantia": "De 300 a 400 euros según el nivel educativo (guardería, infantil, primaria, secundaria, bachillerato, formación profesional o universidad).",
+  "plazo": "Desde el día siguiente al de la publicación en el Boletín Oficial de la Provincia hasta el 31 de julio de 2027 inclusive.",
+  "finSolicitud": "2027-07-31",
+  "requisitos": [
+   "Estar matriculado en el nivel educativo correspondiente para el curso 2026/2027.",
+   "Estar empadronado en el municipio de Valle de Valdelucio junto con al menos uno de los padres o tutores.",
+   "Tener un máximo de 25 años a fecha 31 de julio de 2027.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayudas escolares",
+   "educación",
+   "valle de valdelucio",
+   "becas",
+   "curso 2026-2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:39:19.694Z"
+ },
  "iaIntentos": 0
 }

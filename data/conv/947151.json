@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-07T17:22:16.279Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este convenio de colaboración financia el desarrollo del proyecto de cogestión del equipamiento juvenil Espai Jove l'Escorxador y las actividades asociadas. Va dirigido a personas jurídicas sin actividad económica que representan a entidades juveniles. La cuantía total asignada es de 8.000 euros en un pago único.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y representan a entidades juveniles.",
+  "cuantia": "8.000 euros",
+  "plazo": "Del 1 de enero de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Formar parte de la representación de entidades juveniles",
+   "Destinar la aportación al objeto social de la entidad y mantenimiento del espacio",
+   "Justificar los gastos antes del 31 de enero de 2027"
+  ],
+  "tags": [
+   "subvención",
+   "juventud",
+   "cogestión",
+   "palau-solità i plegamans",
+   "barcelona",
+   "ocio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:30:16.910Z"
+ },
  "iaIntentos": 1
 }

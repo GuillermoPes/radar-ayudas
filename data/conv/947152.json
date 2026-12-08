@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-07T17:22:15.273Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia el proyecto educativo 'Antirracismo y educación sexual' impulsado por la Asociación de Familias de Alumnos de la Escola J.M. Folch i Torres. Se dirige a entidades sin ánimo de lucro y otorga un importe total de 2.160,00 euros para el ejercicio 2026.",
+  "paraQuien": "Asociación de Familias de Alumnos de la Escola J.M. Folch i Torres.",
+  "cuantia": "2.160,00 euros.",
+  "plazo": "Del 1 de enero de 2026 al 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social.",
+   "No tener deudas pendientes de cualquier naturaleza con el Ayuntamiento de Palau-solità i Plegamans.",
+   "Disponer de los libros contables y registros exigidos por la legislación aplicable.",
+   "Presentar la justificación mediante memoria justificativa en el plazo máximo de 3 meses desde la finalización del proyecto."
+  ],
+  "tags": [
+   "educación",
+   "subvención",
+   "barcelona",
+   "infancia",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:29:32.963Z"
+ },
  "iaIntentos": 1
 }

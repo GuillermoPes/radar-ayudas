@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:37.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas del Ayuntamiento de Abegondo dirigida a deportistas para apoyar la práctica y el rendimiento deportivo en competicións oficiales de la anualidad 2025. El presupuesto total asciende a 8.000 euros y se concede mediante concurrencia competitiva.",
+  "paraQuien": "Personas físicas que sean deportistas empadronadas en Abegondo.",
+  "cuantia": "Máximo de 3.000 euros por deportista individual dentro de un presupuesto total de 8.000 euros.",
+  "plazo": "5 días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Padrón municipal de Abegondo con una antigüedad mínima ininterrumpida de dos años.",
+   "Disponer de licencia federativa correspondiente a la anualidad objeto de subvención.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No tener condición de profesional ni contrato laboral como deportista con un club."
+  ],
+  "tags": [
+   "deportistas",
+   "abegondo",
+   "subvencion",
+   "deporte",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:39:54.563Z"
+ },
  "iaIntentos": 0
 }

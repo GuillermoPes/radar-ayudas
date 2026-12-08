@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:54.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención excepcional en especie del ICAS financia la organización y celebración de la Feria del Libro de Sevilla 2025 y el Festival Literario Hispalit. Está destinada específicamente a la Asociación Feria del Libro de Sevilla. El importe asciende a 210.000,00 euros para cubrir conceptos como instalaciones, equipos técnicos y seguridad.",
+  "paraQuien": "Asociación Feria del Libro de Sevilla.",
+  "cuantia": "210.000,00 euros en modalidad de ayuda en especie.",
+  "plazo": "Del 1 de enero al 31 de diciembre de 2025.",
+  "finSolicitud": "2025-12-31",
+  "requisitos": [
+   "Cumplir los objetivos y ejecutar el proyecto cultural en el plazo establecido.",
+   "Justificar adecuadamente los gastos mediante cuenta justificativa y justificantes.",
+   "Hallarse al corriente en obligaciones tributarias y con la Seguridad Social.",
+   "Dar publicidad al carácter público de la financiación incluyendo el logotipo del ICAS."
+  ],
+  "tags": [
+   "cultura",
+   "sevilla",
+   "feria del libro",
+   "subvención",
+   "ayuda en especie",
+   "literatura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:34:02.403Z"
+ },
  "iaIntentos": 0
 }

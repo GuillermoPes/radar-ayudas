@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:43.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Cabana de Bergantiños para financiar actividades culturales, deportivas y vecinales realizadas durante el año 2026. Está dirigida a entidades y personas que cumplan los requisitos establecidos, con un presupuesto total de 14.200 euros.",
+  "paraQuien": "Personas físicas y entidades públicas o privadas sin actividad económica, o agrupaciones sin personalidad jurídica en Cabana de Bergantiños.",
+  "cuantia": "Máximo de 1.000 euros para actividades culturales y 4.000 euros para actividades deportivas.",
+  "plazo": "Diez días naturales a partir del día siguiente al de la publicación del anuncio en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar las actividades en el término municipal de Cabana de Bergantiños.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Estar inscritas en el Rexistro Municipal de Asociacións o solicitar la inscripción.",
+   "No tener pendiente de justificar ninguna subvención concedida por el ayuntamiento."
+  ],
+  "tags": [
+   "cultura",
+   "deporte",
+   "ayudas",
+   "cabana",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:36:18.591Z"
+ },
  "iaIntentos": 1
 }

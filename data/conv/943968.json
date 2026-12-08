@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:35.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Calzadilla para incentivar nacimientos, adopciones y acogimientos preadoptivos. Está destinada a personas físicas residentes para contribuir a los gastos de incorporación de nuevos miembros. La cuantía es de 500 euros por menor.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, progenitores, parejas de hecho, familias monoparentales o adoptantes residentes en Calzadilla.",
+  "cuantia": "500,00 euros por cada niño nacido, adoptado o en acogimiento preadoptivo (al menos 250 euros deben gastarse en comercios locales de Calzadilla).",
+  "plazo": "Diez días hábiles contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Cáceres.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Residencia efectiva y empadronamiento en el municipio de Calzadilla con una antigüedad mínima de 24 meses (en familias monoparentales o adoptante único, se aplica a la persona solicitante).",
+   "El recién nacido debe estar empadronado por primera vez en el mismo municipio y domicilio que los beneficiarios.",
+   "Estar al corriente de las obligaciones fiscales municipales, con la Agencia Estatal de Administración Tributaria y con la Seguridad Social."
+  ],
+  "tags": [
+   "natalidad",
+   "ayuntamiento",
+   "calzadilla",
+   "cáceres",
+   "subvención",
+   "familia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:39:47.698Z"
+ },
  "iaIntentos": 0
 }

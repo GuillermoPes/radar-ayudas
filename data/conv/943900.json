@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:52.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Loeches destinadas a establecimientos comerciales que participen en la campaña de navidad de 2026. El presupuesto total máximo de la convocatoria asciende a 1.500 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollen actividad económica y participen en la campaña.",
+  "cuantia": "Importe máximo total de la convocatoria de 1.500 euros.",
+  "plazo": "7 días naturales desde el día siguiente a la publicación de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser establecimiento comercial participante en la campaña de navidad 2026",
+   "Desarrollar actividad económica como PYME o persona física",
+   "Cumplir con lo establecido en las bases de la convocatoria"
+  ],
+  "tags": [
+   "ayuntamiento de loeches",
+   "comercio",
+   "navidad",
+   "subvencion",
+   "madrid",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:41:30.313Z"
+ },
  "iaIntentos": 0
 }

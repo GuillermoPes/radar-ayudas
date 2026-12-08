@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:01.574Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Canet de Mar convoca ayudas para financiar actividades extraescolares y complementarias del curso 2026-2027 destinadas a familias en situación de vulnerabilidad económica o con menores con discapacidad. El presupuesto total asciende a 17.000 euros para cubrir cuotas de matrícula y actividad con un máximo de 600 euros por menor.",
+  "paraQuien": "Familias empadronadas en Canet de Mar o con menores matriculados en actividades extraescolares en el municipio que cumplan los requisitos económicos.",
+  "cuantia": "Hasta 600 euros por infant y curso escolar, con un importe mínimo de 75 euros y un máximo de dos actividades subvencionables por menor.",
+  "plazo": "A partir del día siguiente de la publicación de la convocatoria en el BOPB y hasta el 30 de octubre de 2026.",
+  "finSolicitud": "2026-10-30",
+  "requisitos": [
+   "Estar empadronado en Canet de Mar o realizar actividades extraescolares en el municipio.",
+   "No superar los llindares máximos de renta familiar anual establecidos según el número de miembros.",
+   "Presentar la solicitud y la documentación obligatoria dentro del plazo establecido.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "extraescolares",
+   "canet de mar",
+   "ayudas",
+   "vulnerabilidad",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:43:57.961Z"
+ },
  "iaIntentos": 0
 }

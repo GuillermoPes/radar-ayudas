@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:38.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Elorrio financia intervenciones de rehabilitación en bienes del patrimonio cultural mueble e inmueble situados en el municipio. Está dirigida a personas propietarias de dichos bienes y cuenta con un presupuesto total de 10.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas propietarias de bienes muebles o inmuebles del patrimonio cultural de Elorrio.",
+  "cuantia": "Hasta el 80% del gasto total para bienes inmuebles y hasta el 50% para bienes muebles, con una dotación presupuestaria total de 10.000 euros.",
+  "plazo": "Hasta el 30 de diciembre de 2026.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Ser propietario de los bienes muebles e inmuebles objeto de la intervención en Elorrio.",
+   "Presentar el proyecto de zaharberritze (rehabilitación) con la aprobación de la entidad correspondiente.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en ninguna de las situaciones de prohibición establecidas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "patrimonio",
+   "cultura",
+   "rehabilitacion",
+   "ayuntamiento",
+   "elorrio",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:33:54.854Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:16.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Guadalajara convoca subvenciones destinadas a financiar obras de construcción, rehabilitación y mejora en infraestructuras municipales, así como la adquisición de vehículos y maquinaria. La ayuda está dirigida a ayuntamientos de la provincia con una población entre 1.000 y 20.000 habitantes. El importe global máximo de la convocatoria es de 2.560.000 euros.",
+  "paraQuien": "Ayuntamientos de la provincia de Guadalajara con población entre 1.000 y 20.000 habitantes.",
+  "cuantia": "Cuantía individual máxima de 80.000 euros por beneficiario, dentro de un presupuesto global de 2.560.000,00 euros.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el BOP de Guadalajara.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Población censada entre 1.000 y 20.000 habitantes según el Padrón municipal a 1 de enero de 2025.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social mediante declaración responsable.",
+   "Cumplir con los procedimientos de contratación pública establecidos en la Ley 9/2017 cuando proceda.",
+   "Destinar los bienes subvencionados al fin concreto por un periodo no inferior a cinco años."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "guadalajara",
+   "infraestructuras",
+   "inversiones",
+   "maquinaria",
+   "vehículos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:38:29.531Z"
+ },
  "iaIntentos": 0
 }

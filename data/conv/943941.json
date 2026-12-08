@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:40.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Vila-real convoca subvenciones dirigidas a AMPA, AFA y APA para colaborar en los gastos de actividades extraescolares, escuelas vacacionales y eventos del curso 2026-2027. El presupuesto total asciende a 60.000 euros a distribuir en pago único entre las entidades beneficiarias.",
+  "paraQuien": "Asociaciones de madres, padres y familias de alumnado (AMPA, AFA y APA) de centros educativos de Vila-real.",
+  "cuantia": "60.000 euros en total, con pago único a partes iguales entre las beneficiarias.",
+  "plazo": "Quince días hábiles a partir del día siguiente de la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro municipal d'associacions de l'Ajuntament de Vila-real.",
+   "No ser beneficiarias de otra ayuda o aportación económica de otra área del Ayuntamiento para los mismos programas.",
+   "Cumplir los requisitos establecidos en las bases reguladoras.",
+   "Presentar la solicitud obligatoriamente por medios electrónicos para personas jurídicas."
+  ],
+  "tags": [
+   "educacion",
+   "ampas",
+   "subvencion",
+   "vila-real",
+   "extraescolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:40:28.460Z"
+ },
  "iaIntentos": 0
 }

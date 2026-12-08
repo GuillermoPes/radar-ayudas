@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:02.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Canet de Mar convoca subvenciones de concurrencia competitiva destinadas a financiar proyectos y actividades en las áreas de bienestar social, cultura y deportes. La ayuda cubre como máximo el 50% del coste total de la actividad, con un presupuesto total de 46.000 euros para el sector deportivo y límites específicos según el tipo de proyecto.",
+  "paraQuien": "Personas físicas y jurídicas, públicas o privadas, sin ánimo de lucro, que realicen actividades de utilidad pública o interés social.",
+  "cuantia": "Máximo el 50% del coste total. En deportes: hasta 10.500 euros para actividades continuadas, 1.500 euros para eventos puntuales y 1.000 euros por deportista individual.",
+  "plazo": "Del 22 de julio de 2026 al 1 de septiembre de 2026.",
+  "finSolicitud": "2026-09-01",
+  "requisitos": [
+   "Desarrollar actividades de utilidad pública o interés social.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en prohibiciones para obtener la condición de beneficiario.",
+   "Presentar la documentación e instancia por vía telemática."
+  ],
+  "tags": [
+   "subvencion",
+   "deportes",
+   "cultura",
+   "canet de mar",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:44:41.353Z"
+ },
  "iaIntentos": 0
 }

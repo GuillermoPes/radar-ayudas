@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:00.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Agencia Navarra de Autonomía y Desarrollo de las Personas convoca subvenciones para financiar programas globales y de voluntariado dirigidos a personas mayores en 2027. La cuantía total asciende a 1.567.247 euros, destinados a entidades sin ánimo de lucro en Navarra para fomentar el envejecimiento activo y la autonomía personal.",
+  "paraQuien": "Entidades sin ánimo de lucro y de iniciativa social domiciliadas en Navarra que intervienen en el área de personas mayores o realizan programas de voluntariado.",
+  "cuantia": "1.567.247,00 euros (1.501.616 euros para Programa Global y 65.631 euros para Programa de Voluntariado), con un límite máximo individual de 60.064,64 euros en la modalidad global.",
+  "plazo": "30 días naturales a contar desde el día siguiente de su publicación en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica legalmente constituida e inscrita en el registro correspondiente.",
+   "Tener domicilio social o delegación territorial en la Comunidad Foral de Navarra.",
+   "Carecer de fines de lucro y contar con financiación de fondos propios u otras subvenciones.",
+   "Estar al corriente en obligaciones tributarias y de reintegro de subvenciones."
+  ],
+  "tags": [
+   "mayores",
+   "navarra",
+   "voluntariado",
+   "social",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:37:08.698Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:33.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de concesión directa financia la realización del XI Encuentro de Bolilleras organizado por el Ayuntamiento de Mislata y la Asociación de Mujeres de Mislata. El presupuesto total asciende a 500 euros destinados a fomentar la participación ciudadana y el asociacionismo local.",
+  "paraQuien": "Asociación de Mujeres de Mislata",
+  "cuantia": "500 euros",
+  "plazo": "Del 02/10/2026 al 11/10/2026",
+  "finSolicitud": "2026-10-11",
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias y de la Seguridad Social",
+   "Disponer de certificado de la Agencia Tributaria",
+   "Presentar declaración responsable y seguro de Responsabilidad Civil"
+  ],
+  "tags": [
+   "mislata",
+   "valencia",
+   "ayudas",
+   "asociaciones",
+   "igualdad",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:39:43.762Z"
+ },
  "iaIntentos": 0
 }

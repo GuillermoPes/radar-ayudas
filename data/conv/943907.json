@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:49.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Badajoz convoca subvenciones para financiar inversiones en equipamiento, reformas o vehículos comerciales ligeros destinados a asociaciones y entidades sin ánimo de lucro de la provincia. El presupuesto total asciende a 500.000 euros y las ayudas varían según la línea solicitada.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro con sede o delegación permanente en la provincia de Badajoz.",
+  "cuantia": "Hasta 3.000 euros para línea A, 5.000 euros para línea B, 10.000 euros para línea C, 30.000 euros para línea D y 15.000 euros para línea E.",
+  "plazo": "Convocatoria abierta en dos fases: primera fase hasta el 28 de febrero de 2027 y segunda fase desde el 1 de marzo de 2027 hasta el 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Estar legalmente constituidas y formalmente inscritas en el registro correspondiente.",
+   "Tener su sede o delegación permanente en la provincia de Badajoz.",
+   "Estar destinadas estatutariamente a la atención social de personas y grupos vulnerables o desfavorecidos.",
+   "Carecer de ánimo de lucro."
+  ],
+  "tags": [
+   "badajoz",
+   "subvencion",
+   "social",
+   "asociaciones",
+   "inversion",
+   "equipamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:41:16.518Z"
+ },
  "iaIntentos": 0
 }

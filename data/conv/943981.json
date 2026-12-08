@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:29.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria extraordinaria de subvenciones de la Diputación Provincial de Albacete para mejorar la situación económica y financiera de entidades socio-sanitarias sin ánimo de lucro. Financia compromisos de gastos pendientes, nóminas y seguridad social para garantizar la continuidad de la entidad y sus proyectos. El presupuesto total asciende a 150.000 euros.",
+  "paraQuien": "Entidades privadas socio-sanitarias sin ánimo de lucro de la provincia de Albacete con problemas financieros.",
+  "cuantia": "Máximo de 20.000 euros por entidad, condicionado al déficit del balance económico y a la puntuación obtenida.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente en la provincia de Albacete.",
+   "Presentar graves problemas financieros que comprometan la realización de proyectos o la continuidad de la entidad.",
+   "Disponer de personal permanente (contratado o voluntario) y estar orientada a la atención de personas con discapacidad.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con la propia Diputación."
+  ],
+  "tags": [
+   "albacete",
+   "subvencion",
+   "sociosanitario",
+   "social",
+   "ayudas",
+   "diputacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:39:36.053Z"
+ },
  "iaIntentos": 0
 }

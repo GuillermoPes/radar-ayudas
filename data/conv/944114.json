@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:50:56.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sedaví ofrece ayudas económicas directas para colaborar en los gastos de vivienda habitual de personas con discapacidad o unidades familiares con personas con discapacidad a su cargo y escasos recursos. La cuantía individual es de 200 euros por beneficiario.",
+  "paraQuien": "Personas físicas con certificado de discapacidad igual o superior al 65% o unidades familiares con personas en esta situación a su cargo y con escasos recursos en Sedaví.",
+  "cuantia": "200 euros por beneficiario",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Sedaví con una antelación mínima de dos años y en la vivienda habitual.",
+   "Tener abonado el recibo del IBI del ejercicio anterior y estar al corriente de obligaciones con el Ayuntamiento.",
+   "No superar los límites de ingresos de la unidad familiar fijados en 20.160 euros anuales.",
+   "Ser titular, usufructuario o arrendatario de la vivienda habitual."
+  ],
+  "tags": [
+   "discapacidad",
+   "vivienda",
+   "ayudas sociales",
+   "sedaví",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:37:01.924Z"
+ },
  "iaIntentos": 0
 }

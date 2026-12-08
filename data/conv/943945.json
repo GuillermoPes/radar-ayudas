@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:39.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Getafe financia actuaciones de mejora de la eficiencia energética en viviendas, concretamente la sustitución de ventanas y el aislamiento interior. Está dirigida a personas físicas que no desarrollen actividad económica y que no resultaron beneficiarias en la primera convocatoria de 2026. La cuantía máxima varía según el porcentaje de ayuda aplicable, alcanzando hasta 2.500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en el término municipal de Getafe.",
+  "cuantia": "Hasta un máximo de 2.500,00 € según el porcentaje de ayuda aplicable (entre el 75% y el 100%).",
+  "plazo": "20 días hábiles a partir del siguiente al de la publicación en el Boletín de la Comunidad de Madrid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber ejecutado la actuación de la Línea 1 o Línea 2 entre el 16 de julio de 2025 y el último día del plazo de presentación.",
+   "Estar empadronado/a en la vivienda en la fecha de presentación de la solicitud.",
+   "No haber resultado beneficiario/a de la primera convocatoria de 2026 en la misma línea de actuación.",
+   "La obra debe estar finalizada, facturada y pagada al presentar la solicitud."
+  ],
+  "tags": [
+   "eficiencia energética",
+   "vivienda",
+   "getafe",
+   "subvención",
+   "ayuntamiento",
+   "reforma"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:40:23.726Z"
+ },
  "iaIntentos": 0
 }

@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:05.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Canet de Mar concede ayudas económicas dirigidas a familias para sufragar el coste de actividades de ocio y casales de verano. El presupuesto total de la convocatoria es de 12.530,42 euros y el importe máximo por menor es de hasta 600 euros o 700 euros según el grado de discapacidad.",
+  "paraQuien": "Familias en situación de vulnerabilidad económica con hijos y/o adolescentes matriculados en casales y actividades de ocio.",
+  "cuantia": "Hasta un máximo de 600 euros por menor y año (o 700 euros en caso de discapacidad igual o superior al 65%), cuantificada según baremos de renta.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el BOPB hasta el 19 de junio de 2026.",
+  "finSolicitud": "2026-06-19",
+  "requisitos": [
+   "Estar empadronado en Canet de Mar o inscrito en las actividades de ocio y casales del municipio.",
+   "No superar los llindares máximos de renta familiar anual establecidos según el número de miembros.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud en modelo normalizado junto con la documentación económica y de identidad requerida dentro del plazo."
+  ],
+  "tags": [
+   "ayudas",
+   "casales",
+   "verano",
+   "familia",
+   "canet de mar",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:44:54.875Z"
+ },
  "iaIntentos": 0
 }

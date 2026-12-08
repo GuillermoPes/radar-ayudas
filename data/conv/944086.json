@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:04.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Zaragoza convoca ayudas para participar en el programa LaYouth Dance Project 2026-2027, un proyecto estable de formación y creación escénica en torno a la danza. La iniciativa está dirigida a personas jóvenes y concede una subvención individual de 750 euros para los participantes seleccionados.",
+  "paraQuien": "Personas físicas jóvenes de entre 17 y 28 años empadronadas o matriculadas en Zaragoza.",
+  "cuantia": "750 euros por persona seleccionada, con un presupuesto total de 15.000 euros.",
+  "plazo": "15 días naturales desde el día siguiente a la publicación de la convocatoria en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener entre 17 y 28 años cumplidos a 31 de diciembre de 2026.",
+   "Estar empadronadas en Zaragoza o matriculadas en un centro de la ciudad durante el curso 2026/2027.",
+   "No desarrollar profesionalmente una actividad como bailarín/a o intérprete profesional de danza.",
+   "Participar en las sesiones prácticas de selección."
+  ],
+  "tags": [
+   "danza",
+   "juventud",
+   "ayuntamiento",
+   "zaragoza",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:37:26.408Z"
+ },
  "iaIntentos": 0
 }

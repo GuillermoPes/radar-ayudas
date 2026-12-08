@@ -86,6 +86,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:51:57.893Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Ejea de los Caballeros financia becas de movilidad y estudio para jóvenes con domicilio en el municipio para el curso académico 2026-2027. Cuenta con un presupuesto total estimado de 20.000 euros destinado a facilitar el acceso a estudios fuera o dentro de la localidad según las modalidades previstas.",
+  "paraQuien": "Jóvenes nacidos entre 1996 y 2014 con domicilio habitual en Ejea de los Caballeros que cursen estudios.",
+  "cuantia": "20.000,00 euros con carácter estimatorio, con importes variables según la modalidad (por ejemplo, hasta 700 euros para movilidad general o cantidades fijas de 150 y 250 euros para supuestos específicos).",
+  "plazo": "Veinte días hábiles a partir del día siguiente al de la publicación del extracto en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en el municipio de Ejea de los Caballeros.",
+   "Estar matriculado/a en un centro educativo conforme a los supuestos de la convocatoria.",
+   "Presentar la solicitud en tiempo y forma en el Servicio de Juventud.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y sin deudas con el Ayuntamiento."
+  ],
+  "tags": [
+   "becas",
+   "estudios",
+   "movilidad",
+   "juventud",
+   "ayuntamiento",
+   "ejea"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T02:42:43.634Z"
+ },
  "iaIntentos": 0
 }
