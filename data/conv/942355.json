@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:53.380Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia premios para el concurso de disfraces de la Cabalgata de Reyes 2027 del Ayuntamiento de Godella. Está dirigida a comisiones falleras, penyes, confraries, clavaries y otras entidades locales. Se conceden dos premios de 600 y 400 euros.",
+  "paraQuien": "Comisiones falleras, penyes, confraries, clavaries y entidades de Godella.",
+  "cuantia": "Primer premio de 600 euros y segundo premio de 400 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituido formalmente e inscrito en el registro municipal de asociaciones o en proceso de tramitación.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Godella.",
+   "No tener pendiente el reintegro de subvenciones o la justificación de ayudas anteriores.",
+   "Adaptar la temática de los disfraces a \"Seguim l'estrella: Planetes, Estels i viatgers del cel il·luminen la cavalcada\"."
+  ],
+  "tags": [
+   "godella",
+   "ayudas",
+   "cultura",
+   "fiestas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:35:21.267Z"
+ },
  "iaIntentos": 0
 }

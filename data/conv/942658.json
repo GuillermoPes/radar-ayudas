@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:35.649Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Huelva convoca la XIII edición de premios al mejor aceite de oliva virgen extra de la provincia para la campaña 2026/2027. Está dirigido a titulares de almazaras autorizadas para reconocer la calidad en distintas categorías de producción y su packaging. No conlleva dotación económica directa en efectivo, sino galardones y menciones especiales en etiquetado.",
+  "paraQuien": "Titulares de almazaras autorizadas con domicilio fiscal o social y actividad principal en la provincia de Huelva.",
+  "cuantia": "Premio honorífico y distinción de etiquetado; la Diputación podrá adquirir un máximo de 100 litros de los aceites galardonados para fines institucionales.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación del extracto en el BOP de Huelva.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio social o fiscal en la provincia de Huelva y desarrollar la actividad principal en ella.",
+   "Tener la almazara inscrita en el Registro de Industrias Agroalimentarias de la Junta de Andalucía.",
+   "Cumplir con los volúmenes mínimos de producción homogénea según la categoría correspondiente para la campaña 2026/2027.",
+   "Estar al corriente en las obligaciones fiscales y tributarias con la Seguridad Social, la Hacienda Estatal y la Diputación de Huelva."
+  ],
+  "tags": [
+   "aceite",
+   "huelva",
+   "premio",
+   "almazara",
+   "agricultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:24:24.739Z"
+ },
  "iaIntentos": 0
 }

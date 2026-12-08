@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:01.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Ciudad Autónoma de Melilla convoca el concurso de dioramas de Playmobil y Legos 2026 para fomentar la participación en la festividad navideña. Otorga premios económicos a los mejores montajes presentados por personas o entidades. El presupuesto global destinado a premios es de 1.500 euros.",
+  "paraQuien": "Personas físicas y entidades que deseen participar en el concurso de dioramas.",
+  "cuantia": "Primer premio de 600 euros, segundo de 500 euros, tercer premio de 400 euros y hasta tres accésits de 150 euros.",
+  "plazo": "Desde el día siguiente de la publicación en el BOME hasta las 23:59 horas del 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "La longitud de cada diorama no podrá exceder de 170 cm.",
+   "El tema del diorama es libre pero debe tener como principal protagonista a Playmobil o Legos.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud presencialmente (para personas físicas) o por sede electrónica (obligatorio para entidades)."
+  ],
+  "tags": [
+   "melilla",
+   "cultura",
+   "concurso",
+   "navidad",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:48:10.922Z"
+ },
  "iaIntentos": 0
 }

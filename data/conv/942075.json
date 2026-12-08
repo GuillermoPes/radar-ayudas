@@ -48,6 +48,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:12.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para el Concurso de Villancicos 2026 organizado en Melilla. Está dirigida a agrupaciones musicales y coros participantes divididos en tres modalidades según edades. La cuantía global destinada a premios asciende a 7.800 euros.",
+  "paraQuien": "Agrupaciones musicales y coros de Melilla con un mínimo de doce personas.",
+  "cuantia": "Premios de 800 €, 700 €, 600 € y 500 € por modalidad (cantidad global de 7.800 €).",
+  "plazo": "Hasta las 23:59 horas del 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Estar integrado por un mínimo de doce personas.",
+   "Inscribirse previamente en el plazo establecido.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "melilla",
+   "villancicos",
+   "cultura",
+   "navidad",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:50:07.458Z"
+ },
  "iaIntentos": 0
 }

@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:49.035Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos de tasas de la OEPM y honorarios de agentes para la extensión internacional de patentes por el procedimiento PCT. Está destinada al personal docente e investigador de la Universidad de Alcalá. El presupuesto total asciende a 30.000 euros.",
+  "paraQuien": "Personal docente e investigador de la Universidad de Alcalá.",
+  "cuantia": "Hasta el 100% de las tasas de la OEPM y de los honorarios de los agentes de la propiedad industrial.",
+  "plazo": "Desde el 25 de noviembre de 2026 hasta el 15 de octubre de 2027.",
+  "finSolicitud": "2027-10-15",
+  "requisitos": [
+   "Aparecer como inventor en una solicitud de patente nacional o europea directa presentada entre el 1 de enero y el 31 de diciembre de 2026 ante la OEPM.",
+   "Titularidad o cotitularidad correspondiente a la UAH y gestionada por la OTC.",
+   "Tener actualizado el currículum vitae en el Portal del Investigador desde 2024 hasta 2027."
+  ],
+  "tags": [
+   "patentes",
+   "internacionalización",
+   "universidad",
+   "investigación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:26:25.412Z"
+ },
  "iaIntentos": 0
 }

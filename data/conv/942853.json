@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:59.646Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar actuaciones de renaturalización de espacios urbanos y periurbanos en la provincia de Burgos. Está dirigida a Entidades Locales de la región. El presupuesto total de la convocatoria es de 350.000 euros.",
+  "paraQuien": "Entidades Locales de la provincia de Burgos.",
+  "cuantia": "350.000 euros de presupuesto total para la convocatoria.",
+  "plazo": "Veinte días hábiles desde el día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No tener impagada deuda vencida con la Diputación Provincial de Burgos.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Hallarse al corriente de pago de obligaciones por reintegro de subvenciones."
+  ],
+  "tags": [
+   "burgos",
+   "renaturalización",
+   "ayuntamiento",
+   "medio ambiente",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:18:19.002Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:54.077Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Servicio Público de Empleo Estatal financia programas de ámbito estatal dirigidos a pymes y autónomos con un presupuesto total de 250.000.000 euros. Otorga subvenciones y entregas dinerarias sin contraprestación para apoyar el desarrollo de actividad económica en España.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica.",
+  "cuantia": "250.000.000 euros",
+  "plazo": "20 días hábiles desde el día siguiente a su publicación en el BOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser PYME o persona física que desarrolla actividad económica",
+   "Pertenecer a los sectores de otros servicios",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "empleo",
+   "estatal",
+   "subvencion",
+   "pyme",
+   "autonomos"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:27:28.390Z"
+ },
  "iaIntentos": 0
 }

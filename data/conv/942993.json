@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:24.654Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica en régimen de pago único destinada a familias con menores recursos del Ayuntamiento de Mugardos para la compra de regalos de Navidad. La cuantía varía desde los 50 euros para un menor hasta los 300 euros para seis o más menores.",
+  "paraQuien": "Personas físicas empadronadas en Mugardos con hijos menores de 13 años a su cargo y cuya renta per cápita familiar no supere el 80% del IPREM.",
+  "cuantia": "Entre 50 euros y 300 euros por familia, según el número de menores de 13 años que la compongan.",
+  "plazo": "5 días hábiles a partir del día siguiente al de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en el Concello de Mugardos y tener a su custodia hijos/as menores de 13 años (no haber cumplido 13 años el 6 de enero de 2027).",
+   "Que la renta per cápita familiar no supere el 80% del IPREM.",
+   "Cumplir los requisitos establecidos en el artículo 10 de la Ley 9/2007 de Subvenciones de Galicia.",
+   "Presentar la solicitud en modelo normalizado junto con la documentación requerida (DNI, libro de familia, padrón y declaración de la renta 2025)."
+  ],
+  "tags": [
+   "ayudas navidad",
+   "mugardos",
+   "familias",
+   "vales compra",
+   "servicios sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:09:41.951Z"
+ },
  "iaIntentos": 0
 }

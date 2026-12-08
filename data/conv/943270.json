@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:02.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Albal financia premios para el concurso de escaparates navideños de 2026 con un presupuesto total de 3.000 euros. Está dirigida a establecimientos comerciales locales para promover la creatividad en la presentación de sus productos durante las Navidades.",
+  "paraQuien": "Establecimientos comerciales de Albal que dispongan de escaparates.",
+  "cuantia": "Máximo de 3.000,00 euros en total para la dotación presupuestaria.",
+  "plazo": "Cinco días hábiles desde el día siguiente hábil a la publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un establecimiento comercial ubicado en Albal.",
+   "Disponer de escaparates.",
+   "Formalizar la inscripción en tiempo y forma.",
+   "Cumplir con los requisitos de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "ayuntamiento",
+   "albal",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:50:09.764Z"
+ },
  "iaIntentos": 0
 }

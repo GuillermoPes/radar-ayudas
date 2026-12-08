@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:10.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para el concurso de decoración navideña en colegios de Melilla. Está dirigida a centros escolares y reparte un total de 1.200 euros divididos en tres premios.",
+  "paraQuien": "Centros escolares de Melilla.",
+  "cuantia": "1.200 euros en total, divididos en un primer premio de 500 euros, un segundo de 400 euros y un tercero de 300 euros.",
+  "plazo": "Hasta las 23:59 horas del 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Pertenecer a un centro escolar de Melilla.",
+   "Decorar una única dependencia del centro con motivos navideños.",
+   "Mantener la decoración desde el 9 hasta al menos el 31 de diciembre de 2026.",
+   "Inscribirse obligatoriamente a través de la Sede Electrónica de Melilla con certificado digital o cl@ve firma."
+  ],
+  "tags": [
+   "navidad",
+   "colegios",
+   "melilla",
+   "concurso",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:53:47.776Z"
+ },
  "iaIntentos": 0
 }

@@ -69,6 +69,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:13.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de León financia la contratación de servicios de transporte escolar para los ayuntamientos de menos de 20.000 habitantes en las zonas de Tierras de León y Valencia de Don Juan. Está dirigida a entidades locales para facilitar el desplazamiento de escolares participantes en los Juegos Escolares durante el curso 2026/2027. El presupuesto total asciende a 153.000 euros.",
+  "paraQuien": "Ayuntamientos de la provincia de León de menos de 20.000 habitantes de las zonas Tierras de León y Valencia de Don Juan.",
+  "cuantia": "Financiación de la totalidad de los costes de transporte hasta un máximo de 750,00 euros por servicio, con un presupuesto total de 153.000,00 euros.",
+  "plazo": "20 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a los ayuntamientos de la provincia de León de menos de 20.000 habitantes de las zonas de Tierras de León y Valencia de Don Juan.",
+   "No tener deudas en periodo ejecutivo con la hacienda provincial ni por reintegro de subvenciones.",
+   "Desplazar a un mínimo de seis escolares inscritos en la aplicación informática DEBA para cada servicio subvencionado.",
+   "Contratar los servicios de transporte en el periodo comprendido entre el 1 de octubre de 2026 y el 30 de junio de 2027."
+  ],
+  "tags": [
+   "transporte escolar",
+   "ayuntamientos",
+   "deporte escolar",
+   "subvencion",
+   "leon"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:36:18.332Z"
+ },
  "iaIntentos": 0
 }

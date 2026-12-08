@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:10.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso literario infantil y juvenil de cartas a los Reyes de Oriente 2026 en Cullera. Fomenta la expresión escrita y la creatividad premiando las mejores cartas del alumnado de primaria. El presupuesto total de la convocatoria es de 2.201,82 euros.",
+  "paraQuien": "Alumnado matriculado en los centros educativos de Cullera que cursa de 1º a 6º de Primaria.",
+  "cuantia": "Una bicicleta y un casco para los premiados por categoría.",
+  "plazo": "Del 10 al 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar matriculado en un centro educativo de Cullera cursando de 1º a 6º de Primaria durante el curso 2026-2027.",
+   "Presentar una carta original dirigida a los Reyes de Oriente redactada según el modelo facilitado.",
+   "Entregar la solicitud en el propio centro educativo dentro del plazo establecido."
+  ],
+  "tags": [
+   "concurso",
+   "educación",
+   "infantil",
+   "juvenil",
+   "cullera",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:35:31.959Z"
+ },
  "iaIntentos": 0
 }

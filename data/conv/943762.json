@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:21.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones de la Diputación Provincial de Badajoz destinadas a financiar proyectos de entidades sin ánimo de lucro orientados a la promoción de la igualdad de oportunidades entre mujeres y hombres, sensibilización, prevención y lucha contra la violencia de género. El presupuesto total de la convocatoria es de 400.000 euros para el ejercicio 2027.",
+  "paraQuien": "Asociaciones, federaciones de asociaciones y fundaciones sin ánimo de lucro con sede o delegación en la provincia de Badajoz.",
+  "cuantia": "Entre 5.000 y 20.000 euros por proyecto.",
+  "plazo": "30 días naturales a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente de la Junta de Extremadura o Nacional de Asociaciones.",
+   "Tener capacidad jurídica y sede o delegación permanente en la provincia de Badajoz.",
+   "Incluir en los estatutos fines relacionados con la promoción de la igualdad o la lucha contra la violencia de género.",
+   "Desarrollar el proyecto en un mínimo de tres localidades de la provincia de Badajoz."
+  ],
+  "tags": [
+   "igualdad",
+   "violencia de género",
+   "badajoz",
+   "subvención",
+   "asociaciones",
+   "proyectos sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:25:32.968Z"
+ },
  "iaIntentos": 0
 }

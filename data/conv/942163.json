@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:51.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso para la elaboración de los carteles anunciadores de Carnaval, Romería y Feria 2027 convocado por el Ayuntamiento de Alameda. Su objetivo es fomentar las actividades culturales municipales mediante la creación artística de estos carteles. Cuenta con un presupuesto total de 450 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "450 euros",
+  "plazo": "Del 01-01-2027 al 31-12-20207",
+  "finSolicitud": "2020-12-31",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Participar en el concurso para la elaboración de los carteles de Carnaval, Romería y Feria 2027"
+  ],
+  "tags": [
+   "cultura",
+   "carteles",
+   "ayuntamiento",
+   "alameda",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:47:03.958Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:01.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Benimodo destinadas a estudiantes matriculados en centros de enseñanza oficial para cubrir gastos de material escolar o transporte. La cuantía varía entre 50 y 150 euros según la modalidad de estudios y el presupuesto total de la convocatoria asciende a 9.000 euros.",
+  "paraQuien": "Estudiantes matriculados en centros de enseñanza oficial que no desarrollen actividad económica.",
+  "cuantia": "Entre 50 y 150 euros por beneficiario según la modalidad de estudios.",
+  "plazo": "7 días desde la publicación del extracto de la convocatoria en el BOP de València.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en un centro de enseñanza oficial durante el curso 2025/2026 en alguna de las modalidades subvencionadas.",
+   "Estar empadronado en Benimodo junto con el resto de la unidad familiar durante todo el curso escolar y a la finalización del plazo de solicitudes.",
+   "No tener trabajo remunerado.",
+   "Cumplir los requisitos establecidos en el artículo 13 de la Ley 38/2003, General de Subvenciones."
+  ],
+  "tags": [
+   "ayudas",
+   "estudiantes",
+   "educacion",
+   "benimodo",
+   "material escolar",
+   "transporte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:03:22.749Z"
+ },
  "iaIntentos": 0
 }

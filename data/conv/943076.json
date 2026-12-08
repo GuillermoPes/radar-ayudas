@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:03.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de dos becas de formación práctica para proyectos de investigación e innovación en el Centro Tecnológico Nacional de la Conserva en Murcia. Financian estancias de investigación con una dotación bruta anual de 17.170 euros por beca.",
+  "paraQuien": "Personas físicas tituladas universitarias que no desarrollan actividad económica.",
+  "cuantia": "17.170 euros brutos anuales por cada beca, dentro de un presupuesto global máximo de 34.340 euros.",
+  "plazo": "15 días naturales a contar desde el día siguiente a la publicación de la convocatoria en la BDNS, concluyendo a las 14 horas del decimoquinto día.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Estar en posesión de la titulación universitaria y formación específica requerida para cada proyecto.",
+   "Presentar la solicitud y la documentación telemáticamente a través de la sede electrónica de la Fundación Séneca.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "becas",
+   "investigación",
+   "murcia",
+   "innovación",
+   "alimentación",
+   "universitarios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:03:56.558Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:32.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Medina del Campo para financiar gastos corrientes de actividades culturales desarrolladas en 2026. Está dirigida a asociaciones culturales locales sin ánimo de lucro y cubre hasta el 90% del coste del proyecto.",
+  "paraQuien": "Asociaciones culturales sin ánimo de lucro domiciliadas en Medina del Campo.",
+  "cuantia": "4.850,00 euros en total, con un máximo de financiación del 90% del coste del proyecto por beneficiario.",
+  "plazo": "10 días naturales a partir del día siguiente al de la publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas y con datos actualizados en el Registro Municipal de Asociaciones de Medina del Campo.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de CIF y estatutos actualizados.",
+   "No disponer de un convenio de colaboración vigente para 2026 con el Ayuntamiento."
+  ],
+  "tags": [
+   "cultura",
+   "asociaciones",
+   "medina del campo",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:28:54.330Z"
+ },
  "iaIntentos": 0
 }

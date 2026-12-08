@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:07.036Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso para el desfile del Entierro de la Sardina del Carnaval de Badajoz 2027, organizada por el Ayuntamiento de Badajoz. Ofrece una subvención total de 2.000 euros destinada a personas jurídicas que no desarrollan actividad económica en el ámbito de las actividades artísticas y de entretenimiento.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "2000 euros",
+  "plazo": "Del 20 de noviembre de 2026 al 27 de noviembre de 2026",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Pertenecer al sector de actividades artísticas, deportivas y de entretenimiento",
+   "Cumplir con las bases de la convocatoria del Ayuntamiento de Badajoz"
+  ],
+  "tags": [
+   "carnaval",
+   "badajoz",
+   "cultura",
+   "subvencion",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:29:25.862Z"
+ },
  "iaIntentos": 0
 }

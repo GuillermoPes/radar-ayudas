@@ -65,6 +65,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:57.674Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta línea de ayudas del Ayuntamiento de Santa Margarida de Montbui financia la ocupación, reapertura y dinamización de locales comerciales. Está dirigida a autónomos, pymes y entidades de la economía social que desarrollen actividad económica en un local del municipio. El presupuesto total de la convocatoria es de 9.500 euros.",
+  "paraQuien": "Personas trabajadoras autónomas, pequeñas empresas y entidades de la economía social con actividad económica en un local comercial.",
+  "cuantia": "9.500 euros en total para la convocatoria.",
+  "plazo": "Desde el día siguiente de la publicación en el BOPB hasta el 31 de enero de 2027.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Desarrollar actividad económica en un local objeto del programa.",
+   "Actividades económicas iniciadas a partir del 1 de enero de 2026 o con anterioridad si cumplen las bases.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir los requisitos establecidos en las Bases Reguladoras."
+  ],
+  "tags": [
+   "comercio",
+   "reapertura",
+   "autónomos",
+   "pymes",
+   "santa margarida de montbui",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:18:07.542Z"
+ },
  "iaIntentos": 0
 }

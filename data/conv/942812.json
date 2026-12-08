@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:04.648Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones para financiar actuaciones en el área de influencia socioeconómica del Parque Nacional Maritimoterrestre de Cabrera durante los años 2026, 2027 y 2028. Está dirigida a entidades locales, autónomos y pymes dedicados a la pesca artesanal, y fundaciones o asociaciones sin ánimo de lucre. El presupuesto total asciende a 245.362,34 euros.",
+  "paraQuien": "Autónomos y pymes de pesca artesanal, ayuntamientos y entidades sin ánimo de lucre en el área de influencia del parque.",
+  "cuantia": "Máximo de 10.000 euros para entidades empresariales, y hasta 30.000 euros para entidades locales e instituciones sin ánimo de lucre.",
+  "plazo": "Un mes a partir del día siguiente de la publicación en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Dedicarse a la pesca artesanal y tradicional en aguas del Parque Nacional de Cabrera en el caso de autónomos y pymes.",
+   "Tener la sede o delegación en el área de influencia socioeconómica del parque para instituciones sin ánimo de lucre.",
+   "Presentar el proyecto o memoria técnica con un presupuesto mínimo de 3.000 euros para empresas y 10.000 euros para entidades y asociaciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cabrera",
+   "pesca artesanal",
+   "parque nacional",
+   "islas baleares",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:18:50.762Z"
+ },
  "iaIntentos": 0
 }

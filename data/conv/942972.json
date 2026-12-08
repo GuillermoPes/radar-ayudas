@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:27.656Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas convocadas por el Ayuntamiento de La Rinconada destinadas a sufragar gastos de transporte y adquisición de material de estudio para estudiantes universitarios empadronados en el municipio. La cuantía es de hasta 400 euros para estudios presenciales y hasta 200 euros para estudios no presenciales.",
+  "paraQuien": "Estudiantes universitarios afincados en La Rinconada que cursen estudios oficiales.",
+  "cuantia": "Hasta 400 euros para estudios presenciales y hasta 200 euros para estudios no presenciales.",
+  "plazo": "30 días naturales desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado de forma ininterrumpida en La Rinconada con al menos 1 año de antigüedad.",
+   "Estar matriculado en estudios de grado universitario con una duración mínima de nueve meses y cursar al menos 4 asignaturas anuales o 30 créditos.",
+   "Estar al corriente de obligaciones tributarias con la Hacienda Estatal y Local."
+  ],
+  "tags": [
+   "educación",
+   "universidad",
+   "transporte",
+   "material",
+   "ayudas",
+   "sevilla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:10:07.324Z"
+ },
  "iaIntentos": 0
 }

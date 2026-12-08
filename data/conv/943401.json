@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:32.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva destinadas al fomento y apoyo a las Cooperativas Agrarias con sede en el término municipal de Alcañiz. El presupuesto total de la convocatoria es de 13.000 euros.",
+  "paraQuien": "Cooperativas agrarias con sede en el término municipal de Alcañiz",
+  "cuantia": "13.000 euros (presupuesto total)",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto en el BOPTE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social",
+   "No encontrarse en ningún supuesto de exclusión para la obtención de ayudas públicas de la Ley General de Subvenciones",
+   "Estar al corriente en el pago de obligaciones por reintegro de subvenciones",
+   "Cumplir con los requisitos específicos exigidos en la convocatoria y aportar la documentación normalizada"
+  ],
+  "tags": [
+   "cooperativas agrarias",
+   "alcañiz",
+   "agricultura",
+   "ayudas locales",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:42:26.756Z"
+ },
  "iaIntentos": 0
 }

@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:34.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios y vales de compra para establecimientos comerciales y de servicios situados en Sant Andreu de la Barca que participen en el concurso de escaparates y paradas de mercado de Navidad. Está dirigida a autónomos y pymes del sector comercial y hostelero local, con un presupuesto total de 475 euros.",
+  "paraQuien": "Establecimientos comerciales y de servicios con domicilio de actividad en Sant Andreu de la Barca.",
+  "cuantia": "Premios en vales de compra de hasta 200 euros, cenas para dos personas valoradas en 75 euros y entradas para espectáculos.",
+  "plazo": "Del 1 de noviembre de 2026 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Tener el domicilio de actividad en el municipio de Sant Andreu de la Barca.",
+   "Inscribirse en el concurso durante el mes de noviembre de 2026.",
+   "Tener guarnido el establecimiento o parada de mercado desde el 5 de diciembre de 2026 hasta el 7 de enero de 2027.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "comercio",
+   "hosteleria",
+   "navidad",
+   "premios",
+   "sant andreu de la barca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:43:59.906Z"
+ },
  "iaIntentos": 0
 }

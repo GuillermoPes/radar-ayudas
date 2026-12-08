@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:13.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Benicarló destinadas a clubes deportivos para financiar la organización de actividades con repercusión local y la participación en competiciones oficiales durante el año 2026. La cuantía total asciende a 150.000,00 euros y se distribuye en régimen de concurrencia competitiva según diversos criterios de actuación.",
+  "paraQuien": "Clubes deportivos inscritos en su federación y en el Registro Municipal de Asociaciones de Benicarló.",
+  "cuantia": "150.000,00 euros",
+  "plazo": "15 días hábiles contados a partir del día siguiente a la publicación del anuncio en el BOP de Castellón",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituido legalmente como asociación y domiciliado en Benicarló.",
+   "Estar inscrito en el Registro Municipal de Asociaciones con al menos un año de antigüedad.",
+   "Estar inscrito en el Registro de entidades deportivas de la Comunidad Valenciana.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "benicarlo",
+   "clubes",
+   "competicion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:50:18.107Z"
+ },
  "iaIntentos": 0
 }

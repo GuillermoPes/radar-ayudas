@@ -69,6 +69,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:31.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a autónomos y pymes con establecimientos en Castelló d'Empúries para financiar actuaciones de mejora y reducción del consumo energético realizadas durante el año 2026. El presupuesto total destinado a esta convocatoria es de 45.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas titulares de un establecimiento con actividad económica en Castelló d'Empúries y Empuriabrava.",
+  "cuantia": "Máximo de 45.000,00 euros para el conjunto de la convocatoria.",
+  "plazo": "Desde el día siguiente de la publicación de la convocatoria en el BOP hasta el 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Estar legalmente constituido como persona física o jurídica.",
+   "Ser titular de un establecimiento con actividad económica en Castelló d'Empúries.",
+   "Haber realizado las actuaciones de ahorro energético entre el 1 de enero de 2026 y el 31 de diciembre de 2026.",
+   "Presentar la solicitud acompañada de la documentación requerida dentro del plazo establecido."
+  ],
+  "tags": [
+   "ahorro energetico",
+   "eficiencia energetica",
+   "castello d'empuries",
+   "pymes",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:58:00.318Z"
+ },
  "iaIntentos": 0
 }

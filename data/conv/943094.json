@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:53.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Consejo Social de la Universidad de Castilla-La Mancha financia una beca de colaboración en comunicación institucional para estudiantes. Ofrece un importe mensual bruto de 480 euros durante el año 2027 con una dedicación de 22,5 horas semanales. Está destinada a alumnos de Grado en Comunicación Audiovisual de la propia universidad.",
+  "paraQuien": "Estudiantes matriculados en el Grado en Comunicación Audiovisual de la UCLM en el curso 2026/2027.",
+  "cuantia": "480,00 euros mensuales brutos, con un presupuesto máximo total de 5.399,24 euros.",
+  "plazo": "Del 10 al 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Estar matriculado/a en enseñanza oficial de Grado en Comunicación Audiovisual de la UCLM durante el curso 2026/2027.",
+   "No estar en posesión o en disposición legal de obtener un título universitario oficial previo, salvo excepciones.",
+   "Estar al corriente de las obligaciones tributarias y no estar incurso en prohibiciones de la Ley General de Subvenciones.",
+   "No haber disfrutado de becas de colaboración de la UCLM por un periodo acumulado igual o superior a 22 meses."
+  ],
+  "tags": [
+   "uclm",
+   "beca",
+   "comunicacion",
+   "estudiantes",
+   "castilla la mancha",
+   "universidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:01:01.882Z"
+ },
  "iaIntentos": 0
 }

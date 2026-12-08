@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:24.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del programa de movilidad «Luisa de Medrano» financia parcialmente los gastos de estancias académicas en universidades españolas distintas a la de origen para estudiantes universitarios. La cuantía ordinaria es de 900 euros mensuales con un límite de nueve meses, pudiendo incluir un complemento de 500 euros por desplazamiento en determinados territorios. El presupuesto total máximo asciende a 19.780.000 euros.",
+  "paraQuien": "Estudiantes universitarios matriculados en títulos oficiales de Grado que realicen una estancia de movilidad SICUE.",
+  "cuantia": "900 euros mensuales por beneficiario (hasta 9 meses) y un complemento adicional de 500 euros para territorios insulares, Ceuta o Melilla.",
+  "plazo": "Un mes desde la publicación del extracto de la convocatoria en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en una universidad española en estudios de Grado en modalidad presencial.",
+   "Haber obtenido una plaza en la convocatoria del programa SICUE para el curso académico 2026-2027.",
+   "Haber superado en la universidad de origen un mínimo de 60 créditos y estar matriculado en al menos 30 créditos.",
+   "Acreditar una nota media mínima de 5,00 puntos en el expediente académico."
+  ],
+  "tags": [
+   "movilidad",
+   "estudiantes",
+   "universidad",
+   "becas",
+   "sicue"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:41:43.831Z"
+ },
  "iaIntentos": 0
 }

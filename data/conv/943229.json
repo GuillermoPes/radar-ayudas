@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:12.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico y estandartes para las Comisiones Falleras participantes en el concurso de calles iluminadas. La cuantía total asciende a 12.000 euros distribuidos en dos categorías según el presupuesto de iluminación.",
+  "paraQuien": "Comisiones Falleras de Valencia debidamente censadas e inscritas.",
+  "cuantia": "12.000,00 euros en total, con premios individuales desde 450 hasta 2.800 euros según categoría.",
+  "plazo": "Hasta el 31 de enero de 2027 o 20 días hábiles desde la publicación en el BOP si es posterior.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Estar censada y registrada en la Junta Central Fallera y en el registro municipal.",
+   "No incurrir en prohibiciones de la Ley General de Subvenciones.",
+   "Estar al corriente de obligaciones tributarias, Seguridad Social y con el Ayuntamiento de València.",
+   "Destinar un presupuesto mínimo de iluminación de 5.000 euros IVA incluido."
+  ],
+  "tags": [
+   "fallas",
+   "valencia",
+   "iluminacion",
+   "premios",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:54:31.203Z"
+ },
  "iaIntentos": 0
 }

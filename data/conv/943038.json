@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:13.327Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Fraga financia actividades de carácter cultural realizadas en la ciudad durante el año 2025. Está dirigida a pymes, personas físicas y jurídicas que desarrollen actividad económica o entidades sin ánimo de lucro. Cuenta con un presupuesto total de 14.000 euros.",
+  "paraQuien": "PYMEs, autónomos y entidades que realicen actividades culturales en Fraga.",
+  "cuantia": "14.000,00 €",
+  "plazo": "Un mes desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Realizar actividades de carácter cultural en la ciudad de Fraga.",
+   "Presentar la solicitud mediante modelo normalizado.",
+   "Cumplir con los requisitos generales de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "cultura",
+   "fraga",
+   "ayudas",
+   "subvenciones",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:06:55.963Z"
+ },
  "iaIntentos": 0
 }

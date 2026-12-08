@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:32.646Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas de la Diputación Provincial de Alicante destinadas a sufragar los gastos de preparación y participación de deportistas de élite de la provincia. El presupuesto total asciende a 400.000 euros.",
+  "paraQuien": "Deportistas de élite de la provincia de Alicante.",
+  "cuantia": "Hasta 750,00 euros para alta competición y hasta 200,00 euros para promoción.",
+  "plazo": "Veinte días naturales a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser natural de la provincia de Alicante o residir en ella durante el año 2026.",
+   "Estar considerado/a como deportista de élite de la Comunidad Valenciana o figurar en listados de los últimos tres años.",
+   "Estar en posesión de licencia deportiva en vigor.",
+   "Estar al corriente con obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportistas",
+   "élite",
+   "alicante",
+   "subvención",
+   "deporte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:24:10.189Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:19.560Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades y proyectos en el ámbito de la prevención de riesgos laborales en la Comunidad de Madrid. Está dirigida a organizaciones empresariales, sindicales y fundaciones para promover la seguridad y salud en el trabajo, especialmente en pequeñas empresas. El presupuesto total asciende a 864.016,93 euros destinados a acciones intersectoriales y sectoriales.",
+  "paraQuien": "Organizaciones empresariales, sindicales y fundaciones sin fines de lucro en la Comunidad de Madrid.",
+  "cuantia": "Hasta 100.000 euros para acciones intersectoriales y cuantías variables según sector para acciones sectoriales.",
+  "plazo": "1 mes desde el inicio",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede en España, estar legalmente constituida e inscrita en el registro correspondiente.",
+   "Contar con un ámbito de representatividad funcional y territorial acorde con las acciones a realizar.",
+   "Disponer de un Plan de Prevención de riesgos laborales implantado y actualizado.",
+   "Estar al corriente de las obligaciones fiscales y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "prevención",
+   "riesgos laborales",
+   "madrid",
+   "subvención",
+   "seguridad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:54:58.988Z"
+ },
  "iaIntentos": 0
 }

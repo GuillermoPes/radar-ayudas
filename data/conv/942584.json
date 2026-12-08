@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:52.033Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Valencia de Don Juan financia la adquisición de material escolar para el curso 2026-2027. Está dirigida a familias con alumnos en enseñanzas obligatorias y ofrece una cuantía de entre 50 y 100 euros por beneficiario.",
+  "paraQuien": "Progenitores, adoptantes o tutores legales de alumnos escolarizados en enseñanzas obligatorias.",
+  "cuantia": "100,00 euros o 50,00 euros según nivel de renta.",
+  "plazo": "15 días hábiles contados desde el día siguiente al de la publicación de la convocatoria en el BOP de León.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el Ayuntamiento de Valencia de Don Juan al igual que el escolar y la unidad familiar.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con la Hacienda municipal.",
+   "Efectuar el gasto en material escolar en establecimientos situados en el municipio de Valencia de Don Juan.",
+   "Estar matriculado en los centros educativos especificados en las bases."
+  ],
+  "tags": [
+   "educación",
+   "material escolar",
+   "valencia de don juan",
+   "ayudas",
+   "familias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:26:33.197Z"
+ },
  "iaIntentos": 0
 }

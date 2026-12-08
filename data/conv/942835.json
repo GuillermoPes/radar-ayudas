@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:03.647Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Mairena del Alcor convoca subvenciones para financiar gastos federativos y deportivos de deportistas individuales y clubes locales en 2026. El presupuesto total asciende a 11.000 euros distribuidos entre ambas modalidades.",
+  "paraQuien": "Deportistas individuales y clubes deportivos locales sin ánimo de lucro de Mairena del Alcor.",
+  "cuantia": "11.000 euros en total (9.000 euros para clubes deportivos y 2.000 euros para deportistas individuales).",
+  "plazo": "8 días naturales desde el día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Mairena del Alcor al menos dos años antes de la convocatoria (para deportistas) o tener sede social en el municipio (para clubes).",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Poseer licencia federativa en vigor para la temporada 2026.",
+   "Haber obtenido títulos oficiales autonómicos, nacionales o internacionales (para deportistas) o participar en competiciones federadas (para clubes)."
+  ],
+  "tags": [
+   "deportes",
+   "subvenciones",
+   "mairena del alcor",
+   "clubes deportivos",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:18:34.652Z"
+ },
  "iaIntentos": 0
 }

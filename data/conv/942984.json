@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:25.661Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de concesión directa financia las actividades tradicionales, culturales y los gastos de gestión de la Asociación de Vecinos de El Berro. Cuenta con un presupuesto total de 450 euros aportado por el Ayuntamiento de Alhama de Murcia para el ejercicio 2026.",
+  "paraQuien": "Asociación de Vecinos de El Berro.",
+  "cuantia": "450,00 euros",
+  "plazo": "Desde la firma del convenio hasta el 31 de diciembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Ser la Asociación de Vecinos de El Berro",
+   "Destinar la ayuda a actividades tradicionales, culturales y gastos de gestión"
+  ],
+  "tags": [
+   "cultura",
+   "asociacion",
+   "murcia",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:09:47.911Z"
+ },
  "iaIntentos": 0
 }

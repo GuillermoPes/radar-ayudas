@@ -69,6 +69,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:08.648Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Errenteria financia la realización de ITEs, obras de rehabilitación de edificios y trabajos de adecuación del programa Bizigune. Va dirigida a personas jurídicas que no desarrollan actividad económica y cuenta con un presupuesto total de 147.552,51 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "147.552,51 euros",
+  "plazo": "A partir del día siguiente a la publicación en el BOG hasta el 30 de diciembre de 2026 o fin de presupuesto.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Cumplir con lo establecido en las Bases Generales para la concesión de subvenciones del Ayuntamiento de Errenteria.",
+   "Realizar las actuaciones subvencionables en el municipio de Errenteria.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "rehabilitacion",
+   "edificios",
+   "errenteria",
+   "subvencion",
+   "urbanismo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:19:47.861Z"
+ },
  "iaIntentos": 0
 }

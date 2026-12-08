@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:06.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Logroño financia premios para el concurso de tarjetas de navidad infantiles. Está dirigida a menores escolarizados en centros de la localidad y cuenta con un presupuesto total de 1.400 euros en vales de material de librería.",
+  "paraQuien": "Niñas y niños matriculados en colegios y centros de educación especial de Logroño.",
+  "cuantia": "1.400 euros en total, con un premio de 200 euros y ocho premios de 150 euros cada uno.",
+  "plazo": "Desde el 24 de noviembre de 2026 hasta el 1 de diciembre de 2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Estar matriculado en colegios de Logroño cursando entre 3º de Infantil y 6º de Primaria o en centros de educación especial.",
+   "Presentar un dibujo de felicitación navideña.",
+   "Entregar los trabajos a través del centro escolar correspondiente."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "logroño",
+   "premios",
+   "infantil",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:51:41.515Z"
+ },
  "iaIntentos": 0
 }

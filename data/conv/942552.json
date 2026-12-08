@@ -59,6 +59,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:57.034Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas destinadas a deportistas estudiantes de Aran para el curso académico 2026/2027. La convocatoria cuenta con un presupuesto total de 24.500 euros y se gestiona mediante concurrencia competitiva por el Consell Comarcal de Val d'Aran.",
+  "paraQuien": "Deportistas estudiantes de Aran.",
+  "cuantia": "24500 euros de presupuesto total.",
+  "plazo": "Hasta el 31/12/2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser deportista estudiante en Aran",
+   "Cumplir con los requisitos establecidos en las bases específicas"
+  ],
+  "tags": [
+   "deportistas",
+   "estudiantes",
+   "aran",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:27:52.793Z"
+ },
  "iaIntentos": 0
 }

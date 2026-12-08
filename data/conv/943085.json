@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:58.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Badajoz convoca subvenciones dirigidas a asociaciones y entidades sin ánimo de lucro para financiar proyectos de salud mental durante el ejercicio 2027. La cuantía total máxima asciende a 1.000.000 euros dividida en dos programas específicos.",
+  "paraQuien": "Asociaciones, fundaciones y otras entidades sin ánimo de lucro con sede o delegación permanente en la provincia de Badajoz.",
+  "cuantia": "Hasta 100.000 euros para proyectos del Programa I y hasta 65.000 euros por entidad para el Programa II.",
+  "plazo": "1 mes contado a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en un registro oficial de entidades sin ánimo de lucro de la Junta de Extremadura o del Estado.",
+   "Tener capacidad jurídica y de obrar, con sede o delegación permanente en la provincia de Badajoz.",
+   "Figura en los estatutos como objeto social o finalidad principal la atención a personas con trastorno o enfermedad mental y su entorno.",
+   "Estar al corriente en las obligaciones tributarias con la Hacienda del Estado, la Diputación Provincial y con la Seguridad Social."
+  ],
+  "tags": [
+   "salud mental",
+   "badajoz",
+   "subvenciones",
+   "asociaciones",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:02:14.031Z"
+ },
  "iaIntentos": 0
 }

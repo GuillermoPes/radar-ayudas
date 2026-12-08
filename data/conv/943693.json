@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:42.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Arroyomolinos convoca subvenciones destinadas a entidades deportivas sin ánimo de lucro y deportistas locales para financiar actividades y proyectos deportivos. El presupuesto total asciende a 135.000 euros distribuidos en régimen de concurrencia competitiva. Las ayudas están dirigidas a personas físicas y jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Entidades deportivas sin ánimo de lucro y deportistas locales que no desarrollan actividad económica.",
+  "cuantia": "135000 euros en total",
+  "plazo": "Diez días hábiles desde su publicación en el Boletín Oficial de la Comunidad de Madrid",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar la actividad principal del club, entidad o asociación en Arroyomolinos.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario establecidas en la normativa.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de certificación negativa del Registro Central de delincuentes sexuales para el personal con contacto habitual con menores."
+  ],
+  "tags": [
+   "deportes",
+   "subvenciones",
+   "arroyomolinos",
+   "madrid",
+   "ayuntamiento",
+   "entidades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:31:52.432Z"
+ },
  "iaIntentos": 0
 }

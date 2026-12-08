@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:45.652Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Arucas convoca un concurso de belenes para fomentar la participación ciudadana y las tradiciones navideñas durante las fiestas 2026/2027. Financia premios económicos divididos en dos categorías según las dimensiones del belén instalado en el municipio. Va dirigido a personas mayores de 16 años.",
+  "paraQuien": "Personas mayores de dieciséis años que instalen un belén en el municipio de Arucas.",
+  "cuantia": "2.450,00 € en total, con premios que van desde los 200 € hasta los 700 € según la categoría.",
+  "plazo": "Desde la publicación de la convocatoria en el BOP de Las Palmas hasta el 8 de diciembre de 2026.",
+  "finSolicitud": "2026-12-08",
+  "requisitos": [
+   "Ser mayor de 16 años (con autorización si es menor).",
+   "Tener el belén instalado dentro del término municipal de Arucas.",
+   "Presentar la solicitud de inscripción mediante el Anexo I.",
+   "No incurrir en las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "belenes",
+   "navidad",
+   "arucas",
+   "concurso",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:16:38.619Z"
+ },
  "iaIntentos": 0
 }

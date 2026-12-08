@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:30.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Segorbe convoca el VII Concurso de Decoración de Fachadas Navideñas para dinamizar la participación ciudadana mediante la ornamentación navideña de viviendas. Está dirigido a particulares mayores de edad empadronados y ofrece premios de 100 euros por modalidad.",
+  "paraQuien": "Personas físicas mayores de edad empadronadas en Segorbe, propietarios o arrendatarios de viviendas particulares.",
+  "cuantia": "300 euros en total (3 premios de 100 euros por modalidad).",
+  "plazo": "Desde el 20 de noviembre de 2026 hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Ser mayor de edad y estar empadronado en Segorbe.",
+   "Adornar la vivienda con motivos navideños en la parte principal visible desde la calle.",
+   "Aportar solicitud, declaración responsable (Anexo I) y memoria descriptiva.",
+   "Mantener la iluminación decorativa al menos hasta las 22:00 horas hasta el 6 de enero de 2027."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "segorbe",
+   "navidad",
+   "concurso",
+   "decoracion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:57:55.988Z"
+ },
  "iaIntentos": 0
 }

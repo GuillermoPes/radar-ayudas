@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:56.649Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones para financiar actuaciones en el ámbito de la salud orientadas a la prevención de la infección por el virus del VIH/Sida en Cataluña. Destinadas a entidades privadas sin ánimo de lucro que no desarrollan actividad económica. La cuantía total máxima de la convocatoria es de 1.785.000 euros.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro que no desarrollan actividad económica.",
+  "cuantia": "1.785.000 euros",
+  "plazo": "15 Dies Hàbils",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad privada sin ánimo de lucro.",
+   "Desarrollar actuaciones en el ámbito de la salud para la prevención de la infección por el VIH/sida.",
+   "Presentar la declaración responsable prevista en el artículo correspondiente y justificar el cumplimiento de la cuota de reserva para personas con discapacidad.",
+   "Obtener una puntuación mínima de 61 puntos en la valoración."
+  ],
+  "tags": [
+   "salud",
+   "vih",
+   "sida",
+   "catalunya",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:17:55.078Z"
+ },
  "iaIntentos": 0
 }

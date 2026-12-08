@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:17.037Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a centros docentes españoles para participar en el programa nacional de recuperación y utilización educativa de pueblos abandonados durante el año 2027. Financian los gastos de desarrollo y logística de la actividad, así como los seguros correspondientes. El presupuesto máximo asciende a 507.006,89 euros.",
+  "paraQuien": "Centros docentes españoles sostenidos con fondos públicos y su alumnado.",
+  "cuantia": "Importe máximo total de 507.006,89 euros.",
+  "plazo": "Hasta el día 4 de diciembre de 2026, a las 12:00 del mediodía, hora peninsular.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Formar grupos de 20 a 25 estudiantes acompañados por dos docentes.",
+   "Presentar un proyecto original y específico adaptado a la temática de la convocatoria.",
+   "Disponer de la conformidad del Consejo Escolar u órgano equivalente del centro.",
+   "Realizar el registro de la solicitud por vía telemática mediante certificado electrónico."
+  ],
+  "tags": [
+   "educación",
+   "pueblos abandonados",
+   "ayudas",
+   "ministerio",
+   "estudiantes",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:31:10.351Z"
+ },
  "iaIntentos": 0
 }

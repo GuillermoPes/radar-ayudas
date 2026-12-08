@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:38.034Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el 55º Certamen Provincial de Bandas de Música de Alicante para fomentar y difundir el patrimonio musical valenciano. Está dirigida a sociedades musicales federadas y ofrece cantidades variables en concepto de participación y premios según la sección.",
+  "paraQuien": "Bandas de música dependientes de Sociedades Musicales Federadas de la provincia de Alicante.",
+  "cuantia": "Entre 4.000 y 7.000 euros por participación según la sección, más premios adicionales por Mención de Honor de hasta 3.500 euros.",
+  "plazo": "Del 18 de noviembre de 2026 al 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Pertenecer a una Sociedad Musical Federada de la provincia de Alicante.",
+   "Cumplir con el número de músicos integrantes establecidos por secciones.",
+   "Presentar la solicitud exclusivamente por medios electrónicos en la sede de la Diputación.",
+   "Incluir las partituras y obras requeridas para el certamen."
+  ],
+  "tags": [
+   "música",
+   "bandas",
+   "alicante",
+   "cultura",
+   "subvención",
+   "certamen"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:34:20.264Z"
+ },
  "iaIntentos": 0
 }

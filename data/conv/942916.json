@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:44.659Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia estancias breves de movilidad Erasmus+ para docencia y formación del personal docente e investigador de la Universidad Miguel Hernández de Elche. El presupuesto total estimado es de 15.114 euros destinado a cubrir gastos de subsistencia y viaje según destino.",
+  "paraQuien": "Personal docente e investigador (PDI) de la Universidad Miguel Hernández de Elche.",
+  "cuantia": "Importe estimado total de 15.114 euros, con ayudas de cuantía fija diaria para subsistencia (90 a 120 euros según país) y aportación para viajes según distancia.",
+  "plazo": "10 días hábiles a partir del día siguiente de la fecha de publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser miembro de la plantilla de personal docente e investigador de la UMH, tanto funcionario como contratado, en activo.",
+   "Estar impartiendo docencia en un plan de estudios oficial de grado o postgrado en el momento de la estancia.",
+   "Poseer la nacionalidad de un Estado miembro de la UE, país asociado, o permiso válido de residencia en España.",
+   "Acreditar al menos un nivel B1 del idioma del país de destino o del idioma en que se impartirá la docencia o formación."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "movilidad",
+   "docencia",
+   "formacion",
+   "elche"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:16:31.827Z"
+ },
  "iaIntentos": 0
 }

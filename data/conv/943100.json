@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:49.557Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de 5 ayudas de movilidad internacional Erasmus+ KA131 de la Universidad de Castilla-La Mancha para realizar prácticas en Consejerías de Educación en el exterior. Está dirigida a estudiantes y recientes titulados para el curso académico 2026/27. El presupuesto total de la convocatoria es de 20.000 euros.",
+  "paraQuien": "Estudiantes y recientes titulados de la Universidad de Castilla-La Mancha.",
+  "cuantia": "20.000 euros en total para la convocatoria de 5 ayudas.",
+  "plazo": "Del 10 de noviembre de 2026 al 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Ser estudiante o recién titulado de la Universidad de Castilla-La Mancha.",
+   "Cumplir con el nivel de estudios mínimo exigido de Grado según el destino.",
+   "Acreditar el nivel de idioma requerido para cada plaza ofertada.",
+   "Completar y enviar el formulario de participación en el plazo establecido."
+  ],
+  "tags": [
+   "erasmus",
+   "movilidad",
+   "becas",
+   "uclm",
+   "educacion",
+   "internacional"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:00:35.226Z"
+ },
  "iaIntentos": 0
 }

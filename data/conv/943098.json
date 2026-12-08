@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:50.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Algete convoca los premios de la Semana Gastronómica 'La Mejor Tapa' 2026 para promocionar la hostelería local. Se otorgan galardones económicos a los dos mejores establecimientos valorados por votación popular, con un presupuesto total de 450 euros.",
+  "paraQuien": "Bares, restaurantes, cafeterías y hoteles con restauración de Algete.",
+  "cuantia": "200 euros para el primer premio y 130 euros para el segundo premio.",
+  "plazo": "Hasta el 6 de noviembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Estar en posesión de la Licencia de Apertura y Funcionamiento.",
+   "Estar al corriente de las obligaciones tributarias con Hacienda, Seguridad Social y Ayuntamiento de Algete.",
+   "Adecuación de las instalaciones a condiciones de seguridad, limpieza e higiene.",
+   "Mantener el establecimiento abierto en el horario establecido y ofrecer la tapa a concurso junto a una bebida por 4 euros."
+  ],
+  "tags": [
+   "hosteleria",
+   "algete",
+   "gastronomia",
+   "premios",
+   "autonomos",
+   "comercio local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:00:42.941Z"
+ },
  "iaIntentos": 0
 }

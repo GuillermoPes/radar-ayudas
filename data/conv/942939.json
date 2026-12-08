@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:38.684Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvencion dirigida a entidades y asociaciones sin animo de lucro que gestionan y dinamizan los espacios y casales de personas mayores en Sant Cugat del Valles. Financia proyectos de interes publico y social que fomenten el envejecimiento activo y la vida asociativa. El presupuesto total asciende a 66.350 euros.",
+  "paraQuien": "Entidades y asociaciones sin animo de lucro gestoras de casales de personas mayores",
+  "cuantia": "66.350,00 euros en total (maximo 15.559,08 euros por entidad)",
+  "plazo": "Del 1 de septiembre de 2026 al 21 de septiembre de 2026",
+  "finSolicitud": "2026-09-21",
+  "requisitos": [
+   "Ser entidad o asociacion sin animo de lucro",
+   "Gestionar y dinamizar espacios o casales de personas mayores en Sant Cugat del Valles",
+   "Realizar actividades de interes publico y social alineadas con la Agenda 2030"
+  ],
+  "tags": [
+   "subvencion",
+   "personas mayores",
+   "sant cugat",
+   "social",
+   "asociacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:14:18.276Z"
+ },
  "iaIntentos": 0
 }

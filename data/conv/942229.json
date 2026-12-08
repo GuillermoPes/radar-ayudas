@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:37.557Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la asistencia de profesorado a eventos de formación presenciales dentro del marco de la acción eTwinning para el año 2027. Cuenta con un presupuesto total máximo de 106.200,00 euros y cubre gastos de inscripción, alojamiento, manutención y desplazamiento según modalidad.",
+  "paraQuien": "Profesorado en activo de centros docentes sostenidos con fondos públicos o privados de enseñanzas oficiales no universitarias.",
+  "cuantia": "Hasta 1.600,00 euros para eventos internacionales y hasta 1.300,00 euros para eventos nacionales, sujeto a los límites específicos de cada modalidad y gastos justificados.",
+  "plazo": "15 días naturales a partir del primer día hábil siguiente a la publicación en el BOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener un registro validado en eTwinning a fecha de publicación de la resolución en el BOE.",
+   "Ser docente en activo impartiendo docencia directa en enseñanzas regladas no universitarias.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber asistido a eventos presenciales subvencionados en las tres últimas convocatorias."
+  ],
+  "tags": [
+   "educacion",
+   "etwinning",
+   "profesorado",
+   "formacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:43:23.772Z"
+ },
  "iaIntentos": 0
 }

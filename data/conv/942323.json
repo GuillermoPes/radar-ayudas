@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:03.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de introducción a la investigación «Pablo Artal» convocadas por la Universidad de Murcia para financiar proyectos formativos vinculados al TFG en determinadas titulaciones. Va dirigida a estudiantes matriculados en el último curso de grado o en la totalidad de los créditos pendientes. La cuantía es de 4.000 euros por beneficiario.",
+  "paraQuien": "Estudiantes matriculados en el último curso de grado o créditos pendientes en titulaciones específicas de la Universidad de Murcia.",
+  "cuantia": "4.000 euros por cada aspirante seleccionado.",
+  "plazo": "Desde el día siguiente al de la publicación hasta el 2 de diciembre de 2026.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Estar matriculado en el último curso o en la totalidad de los créditos pendientes en titulaciones oficiales específicas de la Universidad de Murcia en el curso 2026-2027.",
+   "No estar en posesión de ningún título universitario oficial y con validez en todo el territorio nacional o extranjero.",
+   "Presentar la solicitud y la documentación a través del Registro Electrónico de la Universidad de Murcia.",
+   "Aportar certificación académica y declaración responsable."
+  ],
+  "tags": [
+   "investigacion",
+   "universidad",
+   "becas",
+   "murcia",
+   "estudiantes",
+   "tfg"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:37:09.883Z"
+ },
  "iaIntentos": 0
 }

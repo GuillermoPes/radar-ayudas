@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:06.565Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Canet de Mar fomenta la investigación científica entre los jóvenes mediante la concesión de un premio para trabajos de recerca. Va dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 1.040,74 euros. El plazo de presentación de solicitudes finaliza el 25 de abril de 2026.",
+  "paraQuien": "Jóvenes de 16 a 19 años que presenten treballs de recerca relacionados con Canet de Mar.",
+  "cuantia": "740,74 euros para el premio principal y un accèssit opcional de 300 euros.",
+  "plazo": "Del 20 de marzo de 2026 al 25 de abril de 2026.",
+  "finSolicitud": "2026-04-25",
+  "requisitos": [
+   "Tener entre 16 y 19 años de edad.",
+   "Presentar un trabajo de recerca inédito relacionado con Canet de Mar y redactado en catalán.",
+   "Estar al corriente en las obligaciones tributarias y no estar incurso en prohibiciones para recibir ayudas públicas.",
+   "Presentar la solicitud en el impreso normalizado y aportar la documentación requerida."
+  ],
+  "tags": [
+   "premio",
+   "investigacion",
+   "canet de mar",
+   "jovenes",
+   "recerca",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:22:02.816Z"
+ },
  "iaIntentos": 0
 }

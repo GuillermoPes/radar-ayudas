@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:59.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Teguise convoca el concurso anual de belenes para la navidad 2026-2027. Está dirigido a residentes y asociaciones locales para premiar la construcción de belenes artísticos. La cuantía total presupuestada es de 900 euros repartidos en diferentes premios según la modalidad.",
+  "paraQuien": "Personas residentes en Teguise y asociaciones o colectivos con sede en el municipio.",
+  "cuantia": "Premios de 150 a 300 euros según la categoría (viviendas particulares o asociaciones y centros socio culturales).",
+  "plazo": "10 días hábiles a partir de la publicación en el BOP de Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar residiendo en el Municipio de Teguise o contar con domicilio y sede social en este término municipal.",
+   "Presentar la solicitud correspondiente en el Registro General del Ayuntamiento.",
+   "Cumplir con las bases específicas del concurso de belenes."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "teguise",
+   "belenes",
+   "concurso",
+   "navidad",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:36:20.437Z"
+ },
  "iaIntentos": 0
 }

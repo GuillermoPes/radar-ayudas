@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:41.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Medina del Campo financia la campaña de dinamización comercial 'Black Friday 2026' con un presupuesto de 10.838,32 euros en premios para incentivar el consumo local. Está dirigida a comercios de proximidad adheridos y clientes que realicen compras en el municipio. Los participantes pueden optar a diversos premios mediante un sorteo digital.",
+  "paraQuien": "Comercios de proximidad y pequeños negocios de Medina del Campo adheridos al proyecto Cesta.",
+  "cuantia": "10.838,32 euros en total para el conjunto de premios.",
+  "plazo": "Del 23 de noviembre al 29 de noviembre de 2026.",
+  "finSolicitud": "2026-11-29",
+  "requisitos": [
+   "Formar parte del proyecto Cesta en colaboración con la Cátedra de Comercio de la Universidad de Valladolid.",
+   "Disponer de ofertas o promociones exclusivas de Black Friday para los clientes.",
+   "Disponer de una tablet operativa para facilitar el acceso de los usuarios al sorteo.",
+   "Colocar el cartel identificativo de la campaña de manera visible en el escaparate."
+  ],
+  "tags": [
+   "comercio local",
+   "black friday",
+   "medina del campo",
+   "ayudas",
+   "subvenciones",
+   "consumo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:46:10.012Z"
+ },
  "iaIntentos": 0
 }

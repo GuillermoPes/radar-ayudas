@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:59.049Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios de la Universidad de Alcalá dirigida a reconocer las mejores patentes nacionales de su personal docente e investigador. Financia con un primer premio de 1.000 euros y un accésit de 500 euros los avances científico-tecnológicos más relevantes patentados ante la OEPM.",
+  "paraQuien": "Personal Docente e Investigador de la Universidad de Alcalá.",
+  "cuantia": "Primer premio de 1.000 euros y un accésit de 500 euros.",
+  "plazo": "Hasta el 15 de septiembre de 2027.",
+  "finSolicitud": "2027-09-15",
+  "requisitos": [
+   "Ser Personal Docente e Investigador de la Universidad de Alcalá.",
+   "Aparecer como inventor en una solicitud de patente nacional concedida entre el 1 de septiembre de 2026 y el 31 de agosto de 2027 ante la OEPM.",
+   "Titularidad o cotitularidad de la patente correspondiente a la UAH y gestionada por la OTC.",
+   "Tener actualizado el currículum vitae en el Portal del Investigador desde 2024 hasta 2027."
+  ],
+  "tags": [
+   "universidad",
+   "investigacion",
+   "patentes",
+   "premios",
+   "alcala"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:27:57.218Z"
+ },
  "iaIntentos": 0
 }

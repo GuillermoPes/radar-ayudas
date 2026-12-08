@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:27.672Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades locales de la provincia de Burgos para financiar la organización de ferias, concursos y exposiciones de carácter agropecuario. La ayuda cubre hasta el 75% del presupuesto de gastos de la actividad con límites según su carácter territorial.",
+  "paraQuien": "Entidades Locales de la provincia de Burgos de población inferior a 20.000 habitantes.",
+  "cuantia": "Hasta el 75% del presupuesto de gastos, con un máximo de 8.000 € (internacional), 6.000 € (nacional), 4.000 € (regional) y 2.000 € (provincial y local).",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto de las Bases en el BOP de Burgos.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a una Entidad Local de la provincia de Burgos con población inferior a 20.000 habitantes.",
+   "Organizar ferias, concursos o exposiciones de carácter agropecuario.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud exclusivamente a través de la Sede Electrónica de la Diputación Provincial de Burgos."
+  ],
+  "tags": [
+   "burgos",
+   "agropecuario",
+   "ferias",
+   "subvencion",
+   "entidades locales",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:22:42.172Z"
+ },
  "iaIntentos": 0
 }

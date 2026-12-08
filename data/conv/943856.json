@@ -52,6 +52,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:00.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso de decoración navideña de escaparates y establecimientos convocado por el Ayuntamiento de Massanassa para dinamizar el comercio local. Va dirigido a empresas comerciales y de servicios de la localidad y reparte un total de 1.900 euros en premios económicos.",
+  "paraQuien": "Empresas comerciales o de servicios con establecimiento en el término urbano de Massanassa.",
+  "cuantia": "Premios de 700 €, 500 €, 350 € y 350 € para el escaparate o establecimiento más innovador.",
+  "plazo": "Desde el día siguiente de la publicación del extracto hasta el 6 de diciembre de 2026.",
+  "finSolicitud": "2026-12-06",
+  "requisitos": [
+   "Tener el establecimiento ubicado en el término urbano de Massanassa.",
+   "Presentar la solicitud mediante el modelo normalizado.",
+   "Mantener la decoración navideña expuesta desde el 5 de diciembre de 2026 al 6 de enero de 2027.",
+   "Cumplir con la temática navideña en escaparates y establecimientos."
+  ],
+  "tags": [
+   "navidad",
+   "comercio",
+   "massanassa",
+   "concurso",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:21:56.185Z"
+ },
  "iaIntentos": 0
 }

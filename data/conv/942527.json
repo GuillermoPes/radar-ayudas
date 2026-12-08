@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:05.033Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas al estudio de la Universidad de Sevilla destinada a estudiantes matriculados en dobles másteres universitarios. Financia gastos como material informático, conectividad, transporte o matrícula con un importe máximo de 3.000 euros según umbrales de renta.",
+  "paraQuien": "Estudiantes de la Universidad de Sevilla matriculados en un doble máster universitario.",
+  "cuantia": "Importe máximo de 3.000,00 euros con cuantía variable según la renta familiar y disponibilidad presupuestaria.",
+  "plazo": "10 días hábiles, del 18/11/2026 al 01/12/2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Estar matriculado en el curso 2025-2026 en primer o segundo año de un doble máster universitario de la Universidad de Sevilla según los requisitos específicos.",
+   "Tener la beca general del Ministerio denegada o concedida únicamente para matrícula o cuantía variable mínima debido a las características del doble máster.",
+   "No superar los umbrales de renta y patrimonio establecidos en la convocatoria general de becas del Ministerio.",
+   "Haber matriculado el total de créditos requeridos en el plan de estudios o superado los del primer año."
+  ],
+  "tags": [
+   "universidad",
+   "sevilla",
+   "master",
+   "estudio",
+   "beca",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:29:15.417Z"
+ },
  "iaIntentos": 0
 }

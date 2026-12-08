@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:17.575Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de La Robla financia la dotación de un árbol de navidad en especie para las Juntas Vecinales del municipio. El crédito global máximo es de 18.077,40 euros para fomentar la cultura y la decoración navideña.",
+  "paraQuien": "Juntas Vecinales del municipio de La Robla.",
+  "cuantia": "18.077,40 euros en total (ayuda en especie consistente en un árbol de navidad por Junta Vecinal).",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación de las Bases en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "La junta vecinal deberá pertenecer al municipio de La Robla.",
+   "Acreditar estar en disposición de la infraestructura necesaria para el correcto almacenamiento del árbol.",
+   "No estar incurso en ninguna de las prohibiciones de contratar establecidas en el artículo 13.2 de la LGS mediante declaración responsable."
+  ],
+  "tags": [
+   "navidad",
+   "juntas vecinales",
+   "ayudas en especie",
+   "cultura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:08:05.918Z"
+ },
  "iaIntentos": 0
 }

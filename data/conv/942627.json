@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:41.659Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Olmedilla de Alarcón financian gastos de matrícula, libros y material escolar para alumnos cursando enseñanzas oficiales. La cuantía varía entre 600 y 1.200 euros por alumno según la etapa educativa.",
+  "paraQuien": "Personas empadronadas en el municipio de Olmedilla de Alarcón que cursen estudios oficiales.",
+  "cuantia": "600,00 € para Educación Infantil, Primaria, Secundaria, Bachillerato, Superior, FP, artísticas, deportivas e idiomas; 1.200,00 € para enseñanzas universitarias de Grado, Máster y Postgrado.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación en el BOP de Cuenca.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Olmedilla de Alarcón desde al menos el 1 de septiembre de 2026.",
+   "Estar matriculado en un centro de enseñanza oficial.",
+   "Cumplir con los requisitos académicos mínimos del curso anterior.",
+   "Estar al corriente de las obligaciones tributarias con la Hacienda Municipal."
+  ],
+  "tags": [
+   "educación",
+   "ayudas sociales",
+   "material escolar",
+   "cuenca",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:25:23.000Z"
+ },
  "iaIntentos": 0
 }

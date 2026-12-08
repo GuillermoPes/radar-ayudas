@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:28.055Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia una beca de colaboración en el Museo Pedagógico de la Universidad de Huelva dirigida a estudiantes universitarios para realizar tareas de investigación y apoyo educativo. La ayuda ofrece una dotación total de 2466,42 euros repartida en seis meses con una dedicación de 15 horas semanales.",
+  "paraQuien": "Estudiantes universitarios de Grado (últimos cursos), Máster o Doctorado de la Universidad de Huelva.",
+  "cuantia": "2466,42 euros en total (400 euros mensuales incluidos costes de seguridad social).",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación en BOJA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en titulaciones específicas de Grado, Máster o Doctorado de la Universidad de Huelva.",
+   "No haber sido beneficiario de esta misma beca en convocatorias anteriores.",
+   "No disfrutar de otra beca o ayuda incompatible de la UHU u otras administraciones.",
+   "Presentar la solicitud y la documentación requerida en plazo y forma."
+  ],
+  "tags": [
+   "beca",
+   "universidad",
+   "huelva",
+   "educación",
+   "investigación",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:33:27.917Z"
+ },
  "iaIntentos": 0
 }

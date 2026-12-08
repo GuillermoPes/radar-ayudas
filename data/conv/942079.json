@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:09.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia a fondo perdido la instalación de ascensores en edificios residenciales colectivos de los entornos Plaza Azahín y Plaza Encina del Rey en Sevilla. Las ayudas van destinadas a comunidades de propietarios para mejorar la accesibilidad vertical y la habitabilidad de los inmuebles. La cuantía varía entre 85.000 y 150.000 euros según la tipología arquitectónica del edificio.",
+  "paraQuien": "Comunidades de propietarios de edificios residenciales colectivos en los entornos Plaza Azahín y Plaza Encina del Rey en Sevilla.",
+  "cuantia": "Entre 85.000 y 150.000 euros por actuación según el grupo del edificio.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Edificios ubicados en los entornos Plaza Azahín y Plaza Encina del Rey de Sevilla que carezcan de ascensor.",
+   "Acreditar residentes mayores de 70 años, con discapacidad superior al 50% y movilidad reducida, o dependencia de grado 2 o 3.",
+   "Tener presentada la Inspección Técnica del Edificio (ITE) con resultado favorable.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ascensores",
+   "accesibilidad",
+   "sevilla",
+   "vivienda",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:49:28.421Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:07.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención en especie financia la implantación de cámaras inteligentes de gestión de la movilidad y medioambiental en municipios y entidades locales menores de Badajoz de menos de 20.000 habitantes. La cuantía total máxima asciende a 1.500.000 euros para la Diputación de Badajoz.",
+  "paraQuien": "Municipios de menos de 20.000 habitantes y entidades locales menores de la provincia de Badajoz.",
+  "cuantia": "1.500.000,00 € en especie (presupuesto total máximo de la convocatoria).",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser municipio menor de 20.000 habitantes o entidad local menor de la provincia de Badajoz.",
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Alcanzar una puntuación mínima de 50 puntos en la valoración."
+  ],
+  "tags": [
+   "badajoz",
+   "movilidad",
+   "smart city",
+   "subvencion",
+   "ayuda en especie",
+   "municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:49:07.936Z"
+ },
  "iaIntentos": 0
 }

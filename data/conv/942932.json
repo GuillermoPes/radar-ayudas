@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:39.651Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones destinadas a financiar la renovación y mejora de alojamientos turísticos reglados en la Región de Murcia. Financia costes de proyectos técnicos, obras, instalaciones, maquinaria, equipamiento y mobiliario. Cuenta con un presupuesto total de 2.000.000 euros.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica en el sector de servicios de alojamiento en la Región de Murcia.",
+  "cuantia": "Presupuesto total de la convocatoria de 2.000.000 euros.",
+  "plazo": "Del 20 de noviembre de 2026 al 2 de diciembre de 2026.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Ser pyme o persona física que desarrolla actividad económica en el sector de servicios de alojamiento.",
+   "Desarrollar la actividad en la Región de Murcia.",
+   "Disponer de un alojamiento turístico reglado.",
+   "Presentar la solicitud y la documentación requerida dentro del plazo establecido."
+  ],
+  "tags": [
+   "turismo",
+   "alojamiento",
+   "murcia",
+   "renovacion",
+   "pyme",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:15:00.003Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:59.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Torrox convoca becas para sufragar parcialmente los gastos de transporte de estudiantes universitarios, de ciclos formativos y de formación profesional durante el curso 2026/2027. El presupuesto total de la convocatoria asciende a 20.000 euros. Está destinada a personas físicas empadronadas en el municipio que cursan estudios fuera del término municipal.",
+  "paraQuien": "Estudiantes empadronados en Torrox que cursan estudios fuera del municipio.",
+  "cuantia": "20.000,00 euros en total para la convocatoria.",
+  "plazo": "15 días naturales a contar desde el día siguiente a la publicación del extracto en el BOP Málaga.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronadas en el municipio de Torrox.",
+   "Cursar estudios fuera del término municipal.",
+   "Cumplir los requisitos académicos y económicos establecidos."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "becas",
+   "torrox",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:49:01.829Z"
+ },
  "iaIntentos": 0
 }

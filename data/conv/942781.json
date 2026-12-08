@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:09.652Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas municipales financian parcialmente los estudios musicales en escuelas de música ubicadas en El Puig de Santa María o fuera de él. Están dirigidas a personas físicas que no desarrollan actividad económica, con una cuantía variable según el nivel de renta y los miembros de la unidad familiar. El presupuesto total de la convocatoria es de 4.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Variable según el intervalo de renta y el número de miembros de la unidad familiar.",
+  "plazo": "15 días naturales a partir de la publicación de la convocatoria en el BOP Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el Puig de Santa María y residir en el municipio.",
+   "Estar matriculado en la Escuela de Música o aportar informe positivo de aprovechamiento escolar.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No superar los umbrales de renta establecidos en la convocatoria."
+  ],
+  "tags": [
+   "educacion",
+   "musica",
+   "ayudas municipales",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:19:52.358Z"
+ },
  "iaIntentos": 0
 }

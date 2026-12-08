@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:42.655Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para la realización de dos proyectos de Doctorado Industrial en la Universidad de La Rioja financiando costes laborales del doctorando y movilidad empresarial. Dirigidas a entidades del entorno empresarial con domicilio social o centro de trabajo en La Rioja. La ayuda asciende a 79.536,47 euros por proyecto.",
+  "paraQuien": "Entidades públicas o privadas, fundaciones y centros tecnológicos con domicilio social o centro de trabajo en La Rioja que contraten a un investigador para un doctorado industrial.",
+  "cuantia": "79.536,47 euros por ayuda, distribuidos en un máximo de 76.536,47 euros para costes laborales en tres anualidades y hasta 3.000 euros para gastos de movilidad.",
+  "plazo": "Un mes a contar desde el día siguiente de la publicación del extracto en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio social o centro de trabajo en la Comunidad Autónoma de La Rioja.",
+   "Formalizar un contrato laboral a tiempo completo con el doctorando.",
+   "Tener suscrito un convenio marco de colaboración para el desarrollo de la tesis doctoral con la Universidad de La Rioja.",
+   "El investigador debe estar matriculado o admitido en un Programa de Doctorado de la Universidad de La Rioja para el curso 2026-2027."
+  ],
+  "tags": [
+   "doctorado industrial",
+   "la rioja",
+   "universidad",
+   "i+d+i",
+   "empleo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:15:34.522Z"
+ },
  "iaIntentos": 0
 }

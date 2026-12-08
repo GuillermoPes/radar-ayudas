@@ -188,6 +188,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:05.674Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Guardamar del Segura están destinadas a fomentar el impulso empresarial y la creación de empleo en el municipio. Financia gastos corrientes del inicio y consolidación de proyectos de personas desempleadas que se constituyan como autónomas. El presupuesto total de la convocatoria es de 20.000 euros.",
+  "paraQuien": "Personas desempleadas inscritas en LABORA que se constituyan como autónomas a partir del 1 de julio de 2025 en Guardamar del Segura.",
+  "cuantia": "20.000 euros de presupuesto total para la convocatoria.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Haberse dado de alta como autónomo o en mutualidad a partir del 1 de julio de 2025.",
+   "Haber permanecido en situación de desempleo e inscrito en LABORA hasta el inicio de la actividad.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social y el Ayuntamiento.",
+   "Mantener la actividad por cuenta propia y el alta de autónomo durante al menos 6 meses."
+  ],
+  "tags": [
+   "autónomos",
+   "emprendimiento",
+   "empleo",
+   "guardamar",
+   "subvención",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:19:17.690Z"
+ },
  "iaIntentos": 0
 }

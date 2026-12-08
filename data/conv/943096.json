@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:52.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Algete financia la campaña de dinamización del comercio local mediante la entrega de 16 premios directos en tarjetas regalo por un importe total de 3.000 euros. Está dirigida a los establecimientos comerciales del municipio que se adhieran formalmente a la iniciativa para impulsar las compras locales durante la Navidad.",
+  "paraQuien": "Establecimientos comerciales y pymes de Algete, exceptuando cadenas de supermercados y gasolineras.",
+  "cuantia": "3.000 euros en total, divididos en 16 premios directos en tarjetas regalo (de 100 a 500 euros).",
+  "plazo": "Hasta el 20 de noviembre de 2026 para la adhesión de los comercios.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Ser un establecimiento comercial en Algete (excluyendo cadenas de supermercados y gasolineras).",
+   "Formalizar la adhesión rellenando el formulario en la web municipal antes del plazo.",
+   "Instalar el cartel distintivo de la campaña en un lugar visible del establecimiento."
+  ],
+  "tags": [
+   "comercio local",
+   "algete",
+   "navidad",
+   "ayudas",
+   "sorteo",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:00:49.548Z"
+ },
  "iaIntentos": 0
 }

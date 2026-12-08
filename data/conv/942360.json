@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:44.034Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a deportistas individuales de Busot para sufragar gastos derivados de su participación en competiciones oficiales federativas de la temporada 2025/2026. El presupuesto total asciende a 3.000 euros y busca fomentar la práctica deportiva y promocionar la localidad.",
+  "paraQuien": "Deportistas individuales de Busot adscritos a cualquier federación deportiva.",
+  "cuantia": "Máximo de 600 euros, variable según puntuación y dotación presupuestaria.",
+  "plazo": "10 días naturales desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Busot al menos en los dos últimos años.",
+   "Participar en competiciones oficiales federadas de ámbito provincial, autonómico, nacional o internacional.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones y estar al corriente con la Hacienda municipal.",
+   "Presentar la cuenta justificativa simplificada (Anexo I) junto con la solicitud."
+  ],
+  "tags": [
+   "deportes",
+   "busot",
+   "subvencion",
+   "federacion",
+   "competicion",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:35:13.746Z"
+ },
  "iaIntentos": 0
 }

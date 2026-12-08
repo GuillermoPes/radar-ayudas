@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:27.557Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica en especie mediante cheque bebé para familias por nacimiento, adopción o acogida de menores. El objetivo es sufragar los gastos de la nueva situación familiar y fomentar el comercio local del municipio. La cuantía máxima es de 300 euros por solicitante.",
+  "paraQuien": "Familias, adoptantes o acogedores de menores titulares del libro de familia o acogimiento superior a 6 meses.",
+  "cuantia": "Máximo de 300 euros por solicitante dentro de un presupuesto total de 3.500 euros.",
+  "plazo": "20 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "La fecha de nacimiento, adopción o acogida debe estar comprendida entre el 1 de diciembre y el 30 de noviembre.",
+   "El menor debe estar empadronado en Bonrepòs i Mirambell y convivir con el solicitante.",
+   "El progenitor o adoptante solicitante debe tener una antigüedad mínima de 6 meses de empadronamiento en el municipio.",
+   "Tener nacionalidad española o residencia legal en España."
+  ],
+  "tags": [
+   "cheque bebe",
+   "ayudas familiares",
+   "nacimiento",
+   "adopcion",
+   "bonrepos i mirambell",
+   "comercio local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:17:24.218Z"
+ },
  "iaIntentos": 2
 }

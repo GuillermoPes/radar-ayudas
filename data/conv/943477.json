@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:17.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en concurrencia competitiva destinadas a financiar proyectos para la realización de actividades de prevención de riesgos laborales en Asturias. Va dirigida a organizaciones empresariales, sindicales y entidades constituidas por estas. Cuenta con un presupuesto total de 403.467,01 euros y una cuantía máxima por proyecto de 100.000 euros.",
+  "paraQuien": "Organizaciones empresariales y sindicales más representativas o sectoriales en Asturias, así como sus fundaciones u otras entidades constituidas por ellas.",
+  "cuantia": "Máximo 100.000,00 euros por proyecto, dentro de un presupuesto total de 403.467,01 euros.",
+  "plazo": "20 días hábiles a contar desde el día siguiente al de la publicación del extracto de la resolución en el Boletín Oficial del Principado de Asturias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente en la fecha de publicación de la convocatoria.",
+   "Desarrollar las actividades objeto de la subvención en la Comunidad Autónoma del Principado de Asturias.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario previstas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "prevencion",
+   "riesgos laborales",
+   "asturias",
+   "subvencion",
+   "seguridad",
+   "salud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:37:17.214Z"
+ },
  "iaIntentos": 0
 }

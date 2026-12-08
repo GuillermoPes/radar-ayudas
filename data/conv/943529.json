@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:08.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de entidades privadas sin ánimo de lucro destinados al fomento de la salud y al apoyo a pacientes y familias en Cataluña para el año 2027. Cuenta con un presupuesto total máximo de 4.000.000 euros distribuidos entre los años 2027 y 2028.",
+  "paraQuien": "Entidades privadas sin afán de lucro que realicen actuaciones en el ámbito de la salud.",
+  "cuantia": "4.000.000,00 euros",
+  "plazo": "15 días hábiles contados a partir del día siguiente de la publicación en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser entidad privada sin afán de lucro.",
+   "Presentar una solicitud y un formulario específico para cada proyecto de forma telemática.",
+   "Aportar la memoria del proyecto y la previsión de presupuesto de la entidad para el año de ejecución.",
+   "Presentar la declaración responsable de cumplimiento de la cuota de reserva para personas con discapacidad."
+  ],
+  "tags": [
+   "salud",
+   "cataluña",
+   "subvencion",
+   "pacientes",
+   "sanidad",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:35:12.733Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:44.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para el Concurso de Belenes de la Junta Municipal de Abastos 2026 en Valencia. Está dirigida a entidades inscritas en el Registro Municipal de Entidades Ciudadanas situadas en dicha demarcación. El presupuesto total es de 5.740 euros repartidos en modalidades tradicional, diseño libre y accésits.",
+  "paraQuien": "Entidades inscritas en el Registro Municipal de Entidades Ciudadanas de Valencia y ubicadas en la demarcación de la JM de Abastos.",
+  "cuantia": "5.740,00 € en total, con premios de hasta 700 € y accésits de 120 €.",
+  "plazo": "Del 23 de noviembre al 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Entidades Ciudadanas del Ayuntamiento de València.",
+   "Estar situadas físicamente en la demarcación de la JM de Abastos.",
+   "Estar al corriente en obligaciones tributarias y con la Seguridad Social.",
+   "Incluir las cuatro escenas imprescindibles en el Belén (Anunciación de la Virgen María, Anunciación a los Pastores, Nacimiento y Adoración de los Reyes)."
+  ],
+  "tags": [
+   "ayuntamiento valencia",
+   "belenes",
+   "concurso",
+   "subvencion",
+   "cultura",
+   "navidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:44:52.537Z"
+ },
  "iaIntentos": 0
 }

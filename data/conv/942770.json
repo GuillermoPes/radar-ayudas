@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:11.689Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad Jaume I convoca una beca de iniciación a la investigación vinculada al proyecto de polímeros y nanopartículas. Financia tareas de colaboración formativa a tiempo parcial para estudiantes. La cuantía es de 500 euros mensuales brutos.",
+  "paraQuien": "Estudiantes de la Universitat Jaume I del Grado en Ingeniería Química.",
+  "cuantia": "500 euros brutos mensuales.",
+  "plazo": "Diez días a contar desde el día siguiente de la publicación en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el Grado en Ingeniería Química de la UJI.",
+   "Haber superado al menos el 50% de los créditos de la titulación sin haberla completado totalmente.",
+   "Poseer nacionalidad española, de la UE o permiso de residencia o estudios en vigor en España.",
+   "No mantener relación laboral con la universidad ni ser beneficiario de otra beca incompatible."
+  ],
+  "tags": [
+   "beca",
+   "investigacion",
+   "universidad",
+   "quimica",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:20:23.121Z"
+ },
  "iaIntentos": 0
 }

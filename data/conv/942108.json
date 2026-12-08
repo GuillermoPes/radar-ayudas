@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:58.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta campaña promocional del Ayuntamiento de Puertollano busca dinamizar el comercio local mediante la emisión de vales de descuento para compras. Está dirigida a establecimientos comerciales del Centro Comercial Abierto de Puertollano y cuenta con un presupuesto total de 3.000 euros para la entrega de vales a clientes.",
+  "paraQuien": "Establecimientos comerciales del Centro Comercial Abierto de Puertollano.",
+  "cuantia": "Presupuesto total de 3.000 euros (100 vales promocionales de 30 euros).",
+  "plazo": "Inscripción abierta hasta el 23 de noviembre de 2026.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Pertenecer al Centro Comercial Abierto de Puertollano",
+   "Formalizar la inscripción mediante el formulario web antes del 23 de noviembre de 2026",
+   "Remitir la Tarjeta de Identificación Fiscal (CIF/NIF) al correo electrónico indicado",
+   "Firmar un convenio de aceptación de las bases con el Ayuntamiento"
+  ],
+  "tags": [
+   "comercio",
+   "puertollano",
+   "subvencion",
+   "vales",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:47:32.094Z"
+ },
  "iaIntentos": 0
 }

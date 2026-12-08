@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:04.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Badajoz convoca subvenciones para financiar proyectos de cooperación internacional al desarrollo durante 2027. Va dirigida a ONGD y entidades sin ánimo de lucro con sede o delegación en Badajoz. El presupuesto total es de 700.000 euros.",
+  "paraQuien": "ONGD y otras entidades sin ánimo de lucro con sede o delegación permanente en la provincia de Badajoz.",
+  "cuantia": "Hasta 20.000 euros para gastos corrientes y hasta 30.000 euros para gastos de capital o inversión por proyecto.",
+  "plazo": "1 mes contado a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia (BOP).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener capacidad jurídica y obrar en España, con sede o delegación permanente en la provincia de Badajoz.",
+   "Estar legalmente constituidas e inscritas en el Registro de ONGD de la Junta de Extremadura o de la AECID.",
+   "Carecer de fines de lucro y tener entre sus fines estatutarios la cooperación internacional al desarrollo.",
+   "Presentar un único proyecto por entidad solicitante."
+  ],
+  "tags": [
+   "cooperación internacional",
+   "badajoz",
+   "ongd",
+   "subvención",
+   "desarrollo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:04:51.794Z"
+ },
  "iaIntentos": 0
 }

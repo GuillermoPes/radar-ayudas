@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:42.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión de actividades y el desarrollo de programas y proyectos de asociaciones de personas consumidoras en Castilla-La Mancha. Cuenta con un presupuesto total de 150.000 euros para el ejercicio 2027.",
+  "paraQuien": "Asociaciones de personas consumidoras en Castilla-La Mancha.",
+  "cuantia": "150.000,00 euros en total para la convocatoria.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrita en el Registro de Organizaciones de Consumidores y Usuarios de Castilla-La Mancha antes de finalizar el plazo.",
+   "Presentar la solicitud de forma telemática con firma electrónica.",
+   "Estar dado de alta en la Plataforma de Notificaciones Telemáticas de la Junta de Comunidades de Castilla-La Mancha."
+  ],
+  "tags": [
+   "consumo",
+   "asociaciones",
+   "castilla la mancha",
+   "ayudas",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:44:28.556Z"
+ },
  "iaIntentos": 0
 }

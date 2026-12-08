@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:39.532Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona los gastos de participación de jóvenes en campamentos y campos de voluntariado dentro y fuera de Cantabria. Está dirigida a familias o representantes legales de jóvenes empadronados de 12 a 17 años. La cuantía máxima es de 200 euros por beneficiario.",
+  "paraQuien": "Padres, madres, representantes legales o menores emancipados a partir de 16 años de jóvenes de 12 a 17 años empadronados en Cantabria.",
+  "cuantia": "Máximo de 200 euros por persona beneficiaria, sin superar el 50% del coste total de la actividad.",
+  "plazo": "Veinte días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Cantabria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Cantabria al menos con doce meses de anterioridad a la fecha de publicación del extracto.",
+   "Que el participante tenga de 12 a 17 años, ambos inclusive, en el momento de la actividad.",
+   "Que la actividad tenga una duración mínima de 7 días consecutivos con pernocta (o 5 días sin pernocta para jóvenes con dependencia o discapacidad).",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cantabria",
+   "juventud",
+   "campamentos",
+   "voluntariado",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:44:20.726Z"
+ },
  "iaIntentos": 0
 }

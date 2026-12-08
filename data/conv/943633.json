@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:51.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Castalla financia actividades y proyectos de entidades y clubes deportivos locales en régimen de concurrencia competitiva. El presupuesto total asciende a 41.508,35 euros destinados a apoyar el deporte base, eventos y equipos federados de la localidad.",
+  "paraQuien": "Entidades deportivas, clubes y asociaciones sin ánimo de lucro domiciliadas en Castalla.",
+  "cuantia": "Presupuesto total de la convocatoria de 41.508,35 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Municipal de Asociaciones Vecinales de Castalla.",
+   "Tener el domicilio fiscal en Castalla y contar con al menos el 50% de deportistas empadronados.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber justificado debidamente las subvenciones concedidas en el ejercicio anterior."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "castalla",
+   "clubes deportivos",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:32:42.168Z"
+ },
  "iaIntentos": 0
 }

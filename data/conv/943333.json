@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:47.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Generalitat Valenciana financia becas destinadas a reconocer la excelencia en el rendimiento académico del estudiantado universitario y de enseñanzas artísticas superiores. Otorga una ayuda directa a los estudiantes con mejores notas que cumplan los requisitos económicos y de matriculación establecidos. La cuantía es de 1.000 euros por persona beneficiaria.",
+  "paraQuien": "Estudiantado matriculado en estudios universitarios oficiales de grado o enseñanzas artísticas superiores en la Comunidad Valenciana.",
+  "cuantia": "1.000,00 euros por persona beneficiaria.",
+  "plazo": "15 días hábiles contados a partir del día siguiente de la publicación de la resolución en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el curso 2023-2024 de un mínimo de 60 créditos y haberlos superado en su totalidad en primera convocatoria ordinaria.",
+   "Acreditar la residencia administrativa en algún municipio de la Comunidad Valenciana.",
+   "Cumplir con los umbrales de renta familiar establecidos según el número de miembros.",
+   "Obtener la nota media mínima requerida según la rama de conocimiento."
+  ],
+  "tags": [
+   "becas",
+   "universidad",
+   "comunidad valenciana",
+   "estudiantes",
+   "excelencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:47:15.047Z"
+ },
  "iaIntentos": 0
 }

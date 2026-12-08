@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:16.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Pilar de la Horadada concede premios extraordinarios al rendimiento académico para ayudar a paliar los gastos escolares de las familias. Los premios consisten en ayudas en especie de entre 200 y 300 euros para material escolar a canjear en establecimientos locales adheridos, dirigidos a alumnos con los mejores expedientes en Primaria, Secundaria y Bachillerato.",
+  "paraQuien": "Alumnado propuesto por el equipo directivo de su centro escolar por sus mejores expedientes académicos.",
+  "cuantia": "200,00 € para Educación Primaria y 300,00 € para Educación Secundaria Obligatoria y Bachillerato.",
+  "plazo": "Del 25 de noviembre al 1 de diciembre de 2026, ambos inclusive.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Haber estado empadronado en el municipio de Pilar de la Horadada antes del 1 de octubre de 2024 hasta final del curso 2025.",
+   "Haber finalizado la etapa de Educación Primaria, Secundaria o Bachillerato en centros docentes del municipio.",
+   "Ser propuesto por el equipo directivo del centro escolar por expediente académico.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educacion",
+   "premios",
+   "rendimiento academico",
+   "ayuntamiento",
+   "pilar de la horadada",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:36:47.480Z"
+ },
  "iaIntentos": 0
 }

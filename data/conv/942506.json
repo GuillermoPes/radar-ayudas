@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:10.036Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento d'Olesa de Montserrat destinadas a fomentar el emprendimiento, la creación de nuevas actividades económicas y la mejora de establecimientos de comercio, servicios personales y restauración. Financian actuaciones y gastos elegibles realizados entre el 27 de junio de 2025 y la fecha de publicación de la convocatoria. Las cuantías oscilan entre un mínimo de 500 euros y un máximo de 2.000 euros según la línea.",
+  "paraQuien": "Personas físicas o jurídicas que hayan iniciado una nueva actividad económica o desarrollen comercio, servicios personales o restauración en Olesa de Montserrat.",
+  "cuantia": "Importe mínimo de 500 euros y máximo de 2.000 euros (Línea 1) o 1.500 euros (Líneas 2.1 y 2.2).",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria en el BOPB hasta el 14 de septiembre de 2026.",
+  "finSolicitud": "2026-09-14",
+  "requisitos": [
+   "Haber iniciado una nueva actividad económica o desarrollar una actividad de comercio, servicios personales o restauración en el municipio d'Olesa de Montserrat.",
+   "Cumplir con los requisitos establecidos en las Bases reguladoras de la convocatoria.",
+   "Ejecutar y pagar las actuaciones subvencionables dentro del periodo elegible establecido.",
+   "Presentar la solicitud mediante los modelos normalizados por vía electrónica."
+  ],
+  "tags": [
+   "autónomos",
+   "comercio",
+   "emprendimiento",
+   "olesa de montserrat",
+   "subvención",
+   "restauración"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:29:52.035Z"
+ },
  "iaIntentos": 0
 }

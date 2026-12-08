@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:33.708Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la prestación del servicio de comedor escolar para alumnos en situación socioeconómica desfavorecida en colegios públicos durante los periodos no lectivos del curso 2026-2027. Va dirigida a los Ayuntamientos de la Comunidad de Madrid y cuenta con un presupuesto total de 200.000 euros.",
+  "paraQuien": "Ayuntamientos de la Comunidad de Madrid.",
+  "cuantia": "200.000 euros.",
+  "plazo": "Tres plazos diferenciados según periodo: Navidad (hasta el 13 de enero de 2027), Semana Santa (del 15 de marzo al 1 de abril de 2027) y verano (del 1 de junio al 8 de septiembre de 2027).",
+  "finSolicitud": "2027-09-08",
+  "requisitos": [
+   "Ser un Ayuntamiento de la Comunidad de Madrid.",
+   "Prestar el servicio de comedor a alumnos en situación socioeconómica desfavorecida en colegios públicos durante periodos no lectivos.",
+   "Presentar la solicitud en los modelos normalizados establecidos en la sede electrónica.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "comedor escolar",
+   "ayuntamientos",
+   "educación",
+   "madrid",
+   "servicios sociales",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:42:55.677Z"
+ },
  "iaIntentos": 0
 }

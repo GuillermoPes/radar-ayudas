@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:16.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para los mejores escaparates navideños de establecimientos comerciales en Trujillo. Está dirigida a negocios locales y autónomos con actividad en el municipio para impulsar las ventas durante las fiestas navideñas. La cuantía total máxima es de 1.500 euros dividida en varios premios.",
+  "paraQuien": "Establecimientos comerciales ubicados en Trujillo.",
+  "cuantia": "1.500 euros en total (Primer premio de 500 euros, segundo de 300 euros, tercero de 200 euros y 5 menciones especiales de 100 euros cada una).",
+  "plazo": "Hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar ubicado en la localidad de Trujillo.",
+   "No estar incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Participar con un único escaparate."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "trujillo",
+   "premios",
+   "escaparates",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:07:59.521Z"
+ },
  "iaIntentos": 0
 }

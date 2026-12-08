@@ -52,6 +52,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:07.647Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Consejería de Ciencia, Empresas, Formación y Empleo del Principado de Asturias financia actividades relacionadas con el concurso de entibadores mineros y otras actividades afines. Cuenta con un presupuesto total de 9.000 euros en régimen de concurrencia competitiva. Está dirigida a entidades que no desarrollan actividad económica en sectores específicos.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en Asturias.",
+  "cuantia": "9.000 euros de presupuesto total",
+  "plazo": "10 días hábiles tras la publicación en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Pertenecer a los sectores subvencionados como actividades deportivas, recreativas o de prestación de servicios a la comunidad",
+   "Desarrollar la actividad en el Principado de Asturias"
+  ],
+  "tags": [
+   "asturias",
+   "minería",
+   "subvención",
+   "cultura",
+   "autónomos"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:19:38.636Z"
+ },
  "iaIntentos": 0
 }

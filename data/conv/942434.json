@@ -48,6 +48,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:25.049Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Benicàssim financia becas escolares de comedor para el curso 2026-2027 en los CEIP Santa Águeda y Palmerar. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 15.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica con hijos escolarizados en los centros indicados.",
+  "cuantia": "15.000 euros en total para la convocatoria.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Castellón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Estar matriculado en los CEIP Santa Águeda o Palmerar para el curso 2026-2027.",
+   "Cumplir con los requisitos de necesidad social establecidos en las bases."
+  ],
+  "tags": [
+   "comedor escolar",
+   "becas",
+   "benicàssim",
+   "ayudas sociales",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:33:08.951Z"
+ },
  "iaIntentos": 0
 }

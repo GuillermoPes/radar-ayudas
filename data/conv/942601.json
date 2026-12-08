@@ -114,6 +114,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:46.343Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Pego destinadas a apoyar actividades deportivas locales. Cuenta con un presupuesto total de 8.000 euros para financiar proyectos en este ámbito. El plazo de presentación es de 15 días naturales desde el día siguiente de la publicación en el BOP.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector de actividades deportivas.",
+  "cuantia": "8.000 euros de presupuesto total.",
+  "plazo": "15 días naturales a contar desde el día siguiente de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividad económica en el sector de actividades deportivas.",
+   "Cumplir con los requisitos de beneficiario establecidos por el Ayuntamiento de Pego."
+  ],
+  "tags": [
+   "deportes",
+   "ayuntamiento de pego",
+   "alicante",
+   "subvención",
+   "pyme",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:26:09.116Z"
+ },
  "iaIntentos": 0
 }

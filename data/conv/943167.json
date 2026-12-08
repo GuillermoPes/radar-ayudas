@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:29.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Casasimarro convoca subvenciones destinadas a financiar proyectos y actividades de índole cultural, recreativa o deportiva de interés público y local. La ayuda está dirigida a asociaciones y entidades sin ánimo de lucro del municipio que no dispongan de financiación nominativa. La cuantía máxima global de la convocatoria es de 6.000,00 euros.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro con domicilio social en Casasimarro.",
+  "cuantia": "Importe global máximo de la convocatoria de 6.000,00 euros.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto en el BOP de Cuenca.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el Registro de Asociaciones y tener domicilio social en Casasimarro.",
+   "No hallarse incursa en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Presentar proyecto detallado, presupuesto ordinario, certificado del número de socios y declaración jurada.",
+   "Tramitar la solicitud obligatoriamente a través de la Sede Electrónica del Ayuntamiento de Casasimarro."
+  ],
+  "tags": [
+   "cultura",
+   "deporte",
+   "subvencion",
+   "casasimarro",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:57:41.455Z"
+ },
  "iaIntentos": 0
 }

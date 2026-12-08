@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:17.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de San Lorenzo de El Escorial financia con un presupuesto total de 2000 euros los premios Juventud Innova para proyectos de jóvenes emprendedores. Está dirigida a jóvenes innovadores en el ámbito creativo, tecnológico y cultural para generar oportunidades de negocio. El plazo de presentación finaliza el 4 de diciembre de 2026.",
+  "paraQuien": "Jóvenes empadronados en San Lorenzo de El Escorial de entre 16 y 35 años.",
+  "cuantia": "2000 euros de presupuesto total",
+  "plazo": "Hasta el 4 de diciembre de 2026",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar empadronado en el municipio de San Lorenzo de El Escorial",
+   "Tener entre 16 y 35 años de edad",
+   "Presentar un proyecto innovador en el ámbito creativo, tecnológico o cultural"
+  ],
+  "tags": [
+   "premios",
+   "juventud",
+   "innovacion",
+   "madrid",
+   "cultura",
+   "tecnologia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:40:13.625Z"
+ },
  "iaIntentos": 0
 }

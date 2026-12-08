@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:18.648Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria establece becas para participantes en proyectos experienciales de empleo y formación en La Rioja. Financia becas de asistencia durante la etapa formativa inicial para personas desempleadas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "25000 euros",
+  "plazo": "Un mes desde el día en que el alumno inicie su participación en la etapa formativa",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Ser participante en proyectos experienciales de empleo y formación.",
+   "Estar matriculado o participando en la etapa formativa inicial.",
+   "No ser perceptor de prestaciones o subsidios por desempleo incompatibles."
+  ],
+  "tags": [
+   "becas",
+   "empleo",
+   "formación",
+   "la rioja",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:21:55.133Z"
+ },
  "iaIntentos": 0
 }

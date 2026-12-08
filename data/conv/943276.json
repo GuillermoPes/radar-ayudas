@@ -42,6 +42,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:00.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Fregenal de la Sierra financia proyectos y actividades de interés cultural, deportivo, educativo, social y medioambiental desarrollados en el municipio. Está dirigida a asociaciones y entidades sin ánimo de lucro, con un importe máximo de 1.000 euros por beneficiario.",
+  "paraQuien": "Asociaciones y entidades que desarrollen actividades de interés público en Fregenal de la Sierra.",
+  "cuantia": "Máximo de 1.000 euros por asociación, dentro del presupuesto total de 25.000 euros.",
+  "plazo": "15 días hábiles a contar desde la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Badajoz.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y registradas con ámbito de actuación en Fregenal de la Sierra.",
+   "Estar al corriente en las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento.",
+   "Tener los fines sociales coincidentes con la finalidad de la convocatoria.",
+   "Estar al corriente en la justificación de subvenciones anteriores concedidas por el Ayuntamiento."
+  ],
+  "tags": [
+   "subvencion",
+   "asociaciones",
+   "fregenal de la sierra",
+   "ayuntamiento",
+   "cultura",
+   "deporte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:50:05.168Z"
+ },
  "iaIntentos": 0
 }

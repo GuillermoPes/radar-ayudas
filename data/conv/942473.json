@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:19.045Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a centros docentes españoles para participar en el programa nacional Centros de Educación Ambiental durante el año 2027. Financia los gastos de desarrollo y logística de la actividad, así como seguros, para grupos de estudiantes acompañados de docentes. El importe máximo de la convocatoria es de 247.315,50 euros.",
+  "paraQuien": "Centros docentes españoles sostenidos con fondos públicos.",
+  "cuantia": "Importe máximo total de 247.315,50 euros, cubriendo gastos de desarrollo, logística y seguros de la actividad.",
+  "plazo": "Hasta el 3 de diciembre de 2026, a las 12:00 del mediodía, hora peninsular.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Formar grupos de 20 a 23 estudiantes acompañados por dos docentes (con excepciones para centros rurales o de educación especial).",
+   "Presentar un proyecto original y específico sobre la educación para la prevención, cuidado del territorio y respuesta ante emergencias.",
+   "Aportar documento acreditativo de conformidad del Consejo Escolar u órgano equivalente.",
+   "Realizar la solicitud por vía telemática en la sede electrónica del Ministerio mediante certificado electrónico."
+  ],
+  "tags": [
+   "educacion",
+   "medio ambiente",
+   "subvencion",
+   "estudiantes",
+   "ministerio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:31:24.079Z"
+ },
  "iaIntentos": 0
 }

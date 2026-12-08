@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:24.657Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia parcialmente los gastos de mantenimiento y funcionamiento de los clubes y asociaciones deportivas sin ánimo de lucro de Los Corrales de Buelna. Está dirigida a entidades con sede en el municipio que desarrollen actividad deportiva federada durante 2026. La cuantía máxima global asciende a 18.290 euros y se calcula mediante módulos por equipos y deportistas.",
+  "paraQuien": "Clubes y asociaciones deportivas sin ánimo de lucro del municipio de Los Corrales de Buelna.",
+  "cuantia": "18.290,00 euros en total, calculada mediante módulos (300 euros por equipo inferior, 500 euros por equipo adulto y 10 euros por deportista empadronado con licencia).",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidos, inscritos en el Registro de Asociaciones de Cantabria y con sede social en Los Corrales de Buelna.",
+   "Carecer de ánimo de lucro y participar en competiciones oficiales federadas.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Haber justificado subvenciones anteriores concedidas por el Ayuntamiento."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "asociaciones",
+   "cantabria",
+   "mantenimiento",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:22:31.673Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:46.687Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Humanes de Madrid convoca el Concurso de Escaparates Navideños 2026-2027 para fomentar la actividad comercial y embellecer los establecimientos locales. Ofrece premios económicos por un total de 5.000 euros para los mejores escaparates valorados por un jurado.",
+  "paraQuien": "Comercios locales, autónomos y pymes con actividad económica en Humanes de Madrid.",
+  "cuantia": "Hasta 2.000 euros para el primer premio, 1.000 euros para el segundo, 500 euros para el tercero y accésits de 150 euros.",
+  "plazo": "Del 16 de noviembre al 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Desarrollar la actividad comercial en el término municipal de Humanes de Madrid.",
+   "Mantener la decoración navideña expuesta del 11 de diciembre de 2026 al 6 de enero de 2027.",
+   "Presentar la solicitud en plazo a través de la sede electrónica o el registro general.",
+   "Cumplimentar la declaración responsable de no incurrir en prohibiciones para ser beneficiario."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "premios",
+   "madrid",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:17:01.322Z"
+ },
  "iaIntentos": 0
 }

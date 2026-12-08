@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:13.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria concede ayudas en especie para facilitar el transporte público del alumnado de Bachillerato y Ciclos Formativos. Está dirigida a estudiantes residentes en pedanías de Lorca que cursen estudios en el núcleo urbano. Consiste en bonos de transporte mensuales para el periodo de enero a junio de 2027.",
+  "paraQuien": "Alumnado de Bachillerato o Ciclos Formativos residente en pedanías del municipio de Lorca.",
+  "cuantia": "El importe de la subvención en especie será el precio establecido mensualmente por las empresas de transporte, descontando 1,00 euro por día lectivo que abonará el estudiante.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cursar estudios de Bachillerato o Ciclos Formativos en un centro del núcleo urbano de Lorca durante el curso 2026-2027.",
+   "Residir en una pedanía de Lorca con línea regular de transporte interurbano hasta el centro educativo.",
+   "Realizar el desplazamiento en autobús de línea regular en los días lectivos.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social cuando corresponda."
+  ],
+  "tags": [
+   "transporte",
+   "educacion",
+   "ayuntamiento",
+   "becas",
+   "lorca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:07:53.445Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:58.646Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Departament de Salut financia proyectos de prevención, atención integral, reducción de danys y formación en drogodependencias y adicciones comportamentales. Está dirigida a entidades privadas sin ánimo de lucro en Cataluña. El presupuesto total asciende a 2.520.000 euros distribuidos en varias anualidades.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro que desarrollen actuaciones en el ámbito de la salud.",
+  "cuantia": "2.520.000,00 euros",
+  "plazo": "15 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con los requisitos y prohibiciones establecidos en el texto refós de la Llei de finances públiques de Catalunya.",
+   "Presentar la declaración responsable específica y justificar el cumplimiento de la cuota de reserva para personas con discapacidad.",
+   "Obtener una puntuación mínima de 61 puntos en los criterios de valoración.",
+   "Presentar la solicitud de forma telemática utilizando los formularios específicos obligatorios."
+  ],
+  "tags": [
+   "salud",
+   "drogodependencias",
+   "subvencion",
+   "cataluña",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:18:16.195Z"
+ },
  "iaIntentos": 0
 }

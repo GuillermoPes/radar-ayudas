@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:09.048Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de subvenciones en la Región de Murcia financia el mantenimiento de la actividad de trabajadores autónomos del comercio al por menor. Otorga una cuantía fija de 3.000 euros para apoyar gastos habituales del negocio y de la cotización en el RETA.",
+  "paraQuien": "Trabajadores autónomos dados de alta en el RETA que ejerzan en el sector del comercio al por menor en la Región de Murcia.",
+  "cuantia": "Cuantía fija de 3.000,00 euros por trabajador autónomo.",
+  "plazo": "A los 7 días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el RETA en el sector del comercio al por menor con los códigos CNAE subvencionables.",
+   "Haber mantenido la actividad profesional y el alta en el RETA durante al menos seis meses antes de la solicitud.",
+   "Tener el domicilio fiscal en la Región de Murcia y el centro de trabajo ubicado en la misma.",
+   "No haber resultado beneficiario de las ayudas equivalentes convocadas en las órdenes de 2025 para el comercio al por menor de Murcia."
+  ],
+  "tags": [
+   "autónomos",
+   "comercio",
+   "murcia",
+   "subvención",
+   "mantenimiento",
+   "retail"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:29:36.791Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:06.561Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Calders para financiar la tala de árboles en fincas particulares situadas en suelo urbano. La subvención cubre hasta el 50% del presupuesto de ejecución material, con un máximo de 200 euros por árbol y un límite de 2.000 euros por actuación.",
+  "paraQuien": "Personas físicas o jurídicas propietarias o titulares de un derecho real sobre un inmueble en suelo urbano de Calders.",
+  "cuantia": "Hasta el 50% del presupuesto de ejecución material, con un máximo de 200 € por árbol y un límite de 2.000 € por actuación, sobre un presupuesto total de 30.000 €.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser propietario o titular de un derecho real sobre el inmueble situado en suelo urbano de Calders donde se ubican los árboles.",
+   "Que los árboles presenten un peligro objetivo de caída o trencamiento por daños estructurados o enfermedades graves.",
+   "Realizar los trabajos de tala obligatoriamente por profesionales o empresas especializadas del sector.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "tala",
+   "arboles",
+   "ayuntamiento de calders",
+   "suelo urbano",
+   "prevencion incendios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:05:26.489Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:33.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Mataró financia cuotas y gastos de inclusión deportiva para niños y jóvenes en riesgo de exclusión residencial. Está dirigida a entidades deportivas sin ánimo de lucro de la localidad. Cuenta con un presupuesto total de 15.000 euros.",
+  "paraQuien": "Entidades esportivas sin ánimo de lucro de Mataró.",
+  "cuantia": "Hasta un máximo del 100% del coste de cada plaza, con un presupuesto total de la convocatoria de 15.000,00 euros.",
+  "plazo": "Desde el día siguiente de la publicación del extracto en el BOPB hasta el 26 de noviembre de 2026.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Estar inscritas en los registros públicos correspondientes y domiciliadas en el municipio de Mataró.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Contratar una póliza de responsabilidad civil y de accidentes para los deportistas.",
+   "No tener pendientes de justificar subvenciones municipales anteriores."
+  ],
+  "tags": [
+   "deporte",
+   "inclusión",
+   "mataró",
+   "subvención",
+   "social",
+   "jòvenes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:58:08.181Z"
+ },
  "iaIntentos": 0
 }

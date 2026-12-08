@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:52.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Museo Nacional Centro de Arte Reina Sofía convoca dos becas de formación para 2027: una en proyectos editoriales y otra en proyectos transversales en la Dirección de Estudios. Se dirigen a personas físicas que no desarrollan actividad económica y cuentan con una dotación total de 40.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "40.000 euros en total (20.000 euros cada beca)",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación del extracto de la resolución en el BOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de los títulos académicos oficiales que se indiquen en los requisitos específicos de cada beca.",
+   "Los nacionales de Estados cuya lengua oficial no sea el español deben acreditar un perfecto dominio de este idioma.",
+   "En el caso de ser extranjero, estar en situación de legalidad en España.",
+   "No haber obtenido en al menos tres ocasiones anteriores becas del museo ni haber tenido vínculo laboral superior a seis meses en los últimos tres años."
+  ],
+  "tags": [
+   "becas",
+   "cultura",
+   "museo reina sofia",
+   "formacion",
+   "editorial",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:48:10.170Z"
+ },
  "iaIntentos": 0
 }

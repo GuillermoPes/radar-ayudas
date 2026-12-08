@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:30.045Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la instalación de ascensores y la supresión de barreras arquitectónicas para mejorar la accesibilidad en edificios residenciales de Xirivella. Cuenta con un presupuesto total de 30.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Edificaciones de carácter residencial existentes en el municipio de Xirivella.",
+  "cuantia": "30.000,00 euros en total para la convocatoria.",
+  "plazo": "Hasta el día 3 de diciembre de 2026, a partir del día siguiente a su publicación.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Edificación de carácter residencial existente en el municipio que carezca de ascensor.",
+   "Procedencia de su implantación en cumplimiento de normativas legales posteriores.",
+   "Cumplir con lo establecido en la base 3ª de la convocatoria.",
+   "Aportar la documentación requerida en la base 5ª y modelo de solicitud normalizado."
+  ],
+  "tags": [
+   "accesibilidad",
+   "ascensores",
+   "xirivella",
+   "subvencion",
+   "obras",
+   "vivienda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:33:44.039Z"
+ },
  "iaIntentos": 0
 }

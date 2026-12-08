@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:22.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Cuenca financia la participación de asociaciones de carnaval en desfiles regionales y nacionales celebrados fuera de la provincia. Cuenta con un presupuesto total de 20.000 euros para apoyar actividades desarrolladas entre enero y abril de 2026.",
+  "paraQuien": "Asociaciones de carnaval legalmente constituidas y domiciliadas en la provincia de Cuenca.",
+  "cuantia": "20.000 euros (importe máximo total de la convocatoria).",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar domiciliadas en la provincia de Cuenca e inscritas en el Registro de Asociaciones de Castilla-La Mancha.",
+   "Participar en desfiles regionales y nacionales fuera de la provincia de Cuenca entre el 1 de enero y el 30 de abril de 2026.",
+   "No tener pendiente de justificación, fuera de plazo, subvenciones otorgadas por la Diputación de Cuenca."
+  ],
+  "tags": [
+   "carnaval",
+   "subvencion",
+   "cuenca",
+   "asociaciones",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:56:17.930Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:49.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia una beca de formación técnica para personal especializado en el uso sostenible de fertilizantes y fitosanitarios en La Rioja. Está dirigida a titulados universitarios en ramas agrarias o ambientales y cuenta con una cuantía total de 19.258,28 euros distribuida en compensaciones económicas mensuales.",
+  "paraQuien": "Personas físicas con titulaciones universitarias específicas en agricultura, biología o ciencias ambientales.",
+  "cuantia": "1.122,00 euros brutos mensuales.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de la titulación requerida de Ingeniería Técnica Agrícola, Graduado en Ingeniería Agrícola o en Ingeniería Agrónoma, Licenciados o Graduados en Biología, Ciencias Ambientales o similares.",
+   "Presentar el impreso normalizado disponible en la sede electrónica del Gobierno de La Rioja.",
+   "Aportar copia del currículum y el expediente académico.",
+   "Acreditar los méritos alegados para la baremación."
+  ],
+  "tags": [
+   "beca",
+   "agricultura",
+   "fitosanitarios",
+   "la rioja",
+   "formación",
+   "empleo público"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:46:55.893Z"
+ },
  "iaIntentos": 0
 }

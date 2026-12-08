@@ -58,6 +58,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:40.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Llerena convoca ayudas para la adquisición de material escolar correspondientes al curso 2026-2027. Financia la compra de material didáctico con un presupuesto total de 5.000,00 euros mediante un procedimiento de concurrencia competitiva.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "5.000,00 euros en total.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto en el BOP de Badajoz.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con lo establecido en las bases reguladoras y la convocatoria.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "material escolar",
+   "educacion",
+   "ayuntamiento de llerena",
+   "badajoz",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:59:16.137Z"
+ },
  "iaIntentos": 0
 }

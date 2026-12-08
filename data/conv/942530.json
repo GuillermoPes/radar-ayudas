@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:04.050Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la realización de un Trabajo de Final de Grado (TFG) en el Grado en Química en colaboración con la empresa Porcelanosa Grupo. Va dirigida a estudiantes matriculados en dicha asignatura en la Universitat Jaume I para el curso 2026-2027. La cuantía total de la ayuda es de 1.350 euros.",
+  "paraQuien": "Estudiantes del Grado en Química de la Universitat Jaume I matriculados en la asignatura Trabajo de Final de Grado.",
+  "cuantia": "1.350 euros",
+  "plazo": "10 días hábiles desde el día siguiente de la publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en la asignatura Trabajo de Final de Grado del Grado en Química en el curso 2026-2027.",
+   "Obtener una nota mínima de 30 puntos en el baremo de valoración.",
+   "Aportar la documentación requerida como el expediente académico y el justificante de matrícula."
+  ],
+  "tags": [
+   "química",
+   "universidad",
+   "beca",
+   "castellón",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:29:02.273Z"
+ },
  "iaIntentos": 0
 }

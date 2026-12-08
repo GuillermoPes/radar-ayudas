@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:11.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "La convocatoria \"Plantamos cara al calor\" del Ayuntamiento de Zaragoza financia proyectos de acción climática orientados a prevenir y mitigar las altas temperaturas. Está destinada a entidades sin ánimo de lucro y públicas que actúan como receptoras, para respaldar iniciativas ideadas y lideradas por jóvenes de 15 a 24 años. Se concederán un total de 8 microayudas por un importe fijo de 4.300 euros cada una.",
+  "paraQuien": "Organizaciones sin ánimo de lucro y entidades públicas que gestionan proyectos liderados por jóvenes de 15 a 24 años.",
+  "cuantia": "4.300 euros por proyecto (importe fijo).",
+  "plazo": "20 días naturales desde el día siguiente al de la publicación en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar válidamente constituidas como entidades sin ánimo de lucro o entidades públicas con personalidad jurídica propia y disponer de cuenta bancaria a su nombre.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "El proyecto debe estar ideado, diseñado y liderado por un equipo de al menos dos personas jóvenes de entre 15 y 24 años.",
+   "Desarrollar el proyecto principalmente en el término municipal de Zaragoza y cumplir con los objetivos de adaptación climática."
+  ],
+  "tags": [
+   "ayuntamiento de zaragoza",
+   "cambio climatico",
+   "calor extremo",
+   "juventud",
+   "subvenciones",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:24:03.645Z"
+ },
  "iaIntentos": 0
 }

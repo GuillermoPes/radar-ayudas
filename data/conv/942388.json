@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:35.040Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tres Cantos convoca subvenciones destinadas a financiar actividades organizadas por asociaciones sin ánimo de lucro locales. La cuantía total de la convocatoria asciende a 72.500 euros, con un límite máximo de 8.400 euros por solicitante.",
+  "paraQuien": "Asociaciones sin ánimo de lucro de Tres Cantos.",
+  "cuantia": "Máximo 8.400 euros por solicitante y hasta el 80% del proyecto presentado (presupuesto total de 72.500 euros).",
+  "plazo": "15 días naturales desde el día siguiente a la publicación.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Municipal de Asociaciones.",
+   "Tener su domicilio social en Tres Cantos.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente de pago de obligaciones por reintegro de subvenciones."
+  ],
+  "tags": [
+   "asociaciones",
+   "tres cantos",
+   "subvencion",
+   "cultura",
+   "social",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:34:12.982Z"
+ },
  "iaIntentos": 0
 }

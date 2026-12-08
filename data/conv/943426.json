@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:26.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Pedrola financia obras de reforma, mejora de accesibilidad, eficiencia energética y consolidación estructural en edificaciones de titularidad privada. Está dirigida a propietarios o personas autorizadas y cubre el 50% del coste de la actuación con un límite máximo de 3.000 euros por vivienda.",
+  "paraQuien": "Propietarios o personas autorizadas de edificaciones de vivienda unifamiliar o colectiva en suelo urbano de Pedrola.",
+  "cuantia": "El 50% del coste de las obras, con un máximo de 3.000 euros por vivienda y un coste mínimo de actuación de 5.000 euros.",
+  "plazo": "35 días hábiles a partir del día siguiente a la publicación de la convocatoria en el BOPZ, sin exceder el 15 de diciembre de 2026.",
+  "finSolicitud": null,
+  "requisitos": [
+   "La edificación debe tener una antigüedad mínima de 40 años y estar situada en suelo urbano de Pedrola.",
+   "Mantener la titularidad o uso de la vivienda durante al menos los 5 años siguientes a la obtención de la ayuda.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y no tener deudas con el Ayuntamiento.",
+   "No haber sido beneficiario en la primera convocatoria de este ejercicio 2026."
+  ],
+  "tags": [
+   "vivienda",
+   "reforma",
+   "pedrola",
+   "subvencion",
+   "accesibilidad",
+   "eficiencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:41:51.205Z"
+ },
  "iaIntentos": 0
 }

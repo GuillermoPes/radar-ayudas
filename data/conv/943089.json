@@ -60,6 +60,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:56.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Utiel convoca subvenciones dirigidas a asociaciones locales para financiar actividades culturales, deportivas, educativas y sociales durante 2026. El presupuesto total asciende a 23.740 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones locales y entidades sin ánimo de lucro de Utiel debidamente inscritas.",
+  "cuantia": "23.740 euros en total",
+  "plazo": "15 días hábiles contados desde la publicación en el Boletín Oficial de la Provincia de Valencia",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar debidamente inscritas en el Registro Municipal de Asociaciones Vecinales de Utiel.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No encontrarse incursas en ninguna de las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Justificar la actividad subvencionada junto con la presentación de la solicitud."
+  ],
+  "tags": [
+   "asociaciones",
+   "cultura",
+   "deportes",
+   "utiel",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:01:48.634Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:11.045Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian parcialmente los gastos para impartir programas formativos de cualificación básica en la Comunitat Valenciana durante el curso 2026-2027. Están destinadas a entidades locales y asociaciones sin ánimo de lucro autorizadas. La cuantía mínima es de 38.500 euros y la máxima de 50.000 euros por programa.",
+  "paraQuien": "Entidades locales territoriales y asociaciones sin ánimo de lucro autorizadas.",
+  "cuantia": "Entre 38.500 euros y 50.000 euros por programa formativo.",
+  "plazo": "Diez días hábiles contados desde el día siguiente al de la publicación en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Ser entidad local o asociación sin ánimo de lucro con personalidad jurídica propia.",
+   "Tener autorizados los programas formativos de cualificación básica para los que se solicita subvención.",
+   "No estar incursa en las causas de prohibición del artículo 13 de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "comunitat valenciana",
+   "subvención",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:30:49.472Z"
+ },
  "iaIntentos": 0
 }

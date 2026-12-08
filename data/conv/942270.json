@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:23.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda del Ayuntamiento de Loiu destinada a sufragar el 100% de los gastos de limpieza de fosas sépticas o instalaciones depuradoras análogas generados en el ejercicio 2026. Está dirigida a personas físicas vecinas del municipio que no pueden conectarse a la red general de saneamiento. El presupuesto total de la convocatoria es de 5.000,00 euros.",
+  "paraQuien": "Personas físicas vecinas del municipio de Loiu con pozos sépticos que no pueden conectarse a la red general de saneamiento.",
+  "cuantia": "El 100% del coste de la limpieza, con un presupuesto total de 5.000,00 euros y posibilidad de prórroga si se supera el límite.",
+  "plazo": "Desde el día siguiente a la publicación en el BOB hasta el 13 de diciembre de 2026.",
+  "finSolicitud": "2026-12-13",
+  "requisitos": [
+   "Ser mayor de edad y estar empadronado en el municipio de Loiu.",
+   "Ser titular o arrendatario de la edificación que disponga de pozo séptico o instalación depuradora análoga no conectada a la red general.",
+   "Haber abonado los gastos de limpieza a una empresa homologada durante el ejercicio 2026.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento de loiu",
+   "pozos sépticos",
+   "saneamiento",
+   "limpieza",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:41:13.641Z"
+ },
  "iaIntentos": 0
 }

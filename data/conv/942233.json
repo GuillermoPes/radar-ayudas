@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:36.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Nava convoca el III Concurso de Escaparates con Motivos Navideños 2026 para premiar la creatividad y originalidad en el comercio local. Va dirigido a establecimientos comerciales no hosteleros ubicados en Nava con escaparate a la calle. Se reparten tres premios económicos de 500, 300 y 200 euros.",
+  "paraQuien": "Establecimientos comerciales (no hosteleros) ubicados en Nava con escaparate a la calle.",
+  "cuantia": "1.000 euros en total, divididos en tres premios: 1º de 500€, 2º de 300€ y 3º de 200€.",
+  "plazo": "Diez días naturales contados a partir del día siguiente al de su publicación en el Boletín Oficial del Principado de Asturias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar ubicado en el pueblo de Nava y abierto al público con escaparate expuesto a la calle.",
+   "No pertenecer al sector de la hostelería.",
+   "Presentar la ficha de inscripción en modelo normalizado y la autorización de tratamiento de imagen.",
+   "Exhibir el escaparate decorado al menos desde el 19 de diciembre de 2026 hasta el 9 de enero de 2027."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "nava",
+   "escaparates",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:43:13.350Z"
+ },
  "iaIntentos": 0
 }

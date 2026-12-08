@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:49.650Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda subvenciona los costos derivados de las actividades de control de rendimiento lechero en explotaciones ganaderas de Cataluña. Está dirigida a pymes y personas físicas que desarrollan actividad económica en el sector agrario. La cuantía máxima prevista es de 1.000 euros y se otorga en régimen de concurrencia competitiva.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector agrario en Cataluña.",
+  "cuantia": "Importe máximo por lactancia: 10 euros para bovino y 5 euros para ovino y caprino. La ayuda cubre hasta el 70% de las despeses subvencionables.",
+  "plazo": "15 días hábiles a contar desde el día siguiente de la publicación en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Reunir los requisitos para obtener la condición de persona beneficiaria según las bases reguladoras.",
+   "Realizar las actividades de control de rendimiento lechero en explotaciones dentro del ámbito territorial de Cataluña.",
+   "Presentar la solicitud de manera telemática en los modelos fijados en la Seu electrònica."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "leche",
+   "subvención",
+   "cataluña",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:17:19.215Z"
+ },
  "iaIntentos": 0
 }

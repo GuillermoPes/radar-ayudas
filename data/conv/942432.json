@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:27.043Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar los gastos de formación de monitores y monitoras de tiempo libre en asociaciones culturales y juveniles de Etxebarri durante 2026. La cuantía global máxima asciende a 2.000 euros y se otorga en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones culturales y juveniles inscritas en el registro del Ayuntamiento de Etxebarri sin ánimo de lucro.",
+  "cuantia": "2.000,00 euros en total (el importe concedido no superará el 60% del gasto total aceptado).",
+  "plazo": "Hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar inscrito en el registro de asociaciones del Ayuntamiento de Etxebarri.",
+   "No perseguir ánimo de lucro con el fin de la actividad.",
+   "Estar al corriente de pagos con Hacienda, Seguridad Social y Ayuntamiento.",
+   "Que las personas que reciban la formación sean socios o participen en asociaciones dadas de alta en el registro municipal."
+  ],
+  "tags": [
+   "etxebarri",
+   "juventud",
+   "cultura",
+   "monitores",
+   "formación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:33:21.316Z"
+ },
  "iaIntentos": 0
 }

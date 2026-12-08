@@ -52,6 +52,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:49.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta campaña promocional del Ayuntamiento de Burriana financia premios mediante sorteo para fomentar las compras en el comercio local durante las fiestas navideñas. Se sortean un total de 6 premios de 1.250 euros cada uno para gastar en establecimientos del municipio. Está dirigida a personas físicas que realicen compras mínimas de 10 euros en los comercios adheridos.",
+  "paraQuien": "Personas físicas mayores de edad que realicen compras en los comercios locales adheridos.",
+  "cuantia": "6 premios de 1.250 euros cada uno.",
+  "plazo": "Del 4 de diciembre de 2026 al 5 de enero de 2027.",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "Realizar compras por importe mínimo de 10 euros en comercios adheridos de Burriana.",
+   "Cumplimentar y depositar el boleto sellado en las urnas habilitadas en el Ayuntamiento o Mercado Municipal.",
+   "Ser mayor de edad.",
+   "No ser propietario ni empleado del establecimiento donde se emitió la papeleta con la que se participa."
+  ],
+  "tags": [
+   "comercio local",
+   "burriana",
+   "navidad",
+   "sorteo",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:47:46.071Z"
+ },
  "iaIntentos": 0
 }

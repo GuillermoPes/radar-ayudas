@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:08.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona los costes generados por las actividades del control de rendimiento lechero en Cantabria para el año 2027. Está dirigida a asociaciones de criadores y entidades de control lechero autorizadas. Cuenta con un presupuesto total máximo estimado de 810.000 euros.",
+  "paraQuien": "Asociaciones de criadores y entidades de control lechero autorizadas en Cantabria.",
+  "cuantia": "Hasta 32 euros por lactación para bovino y hasta 1,85 euros por lactación para otras especies según la partida presupuestaria, con un presupuesto total máximo de 810.000 euros.",
+  "plazo": "1 mes a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Cantabria (BOC).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser entidad de control lechero o asociación de criadores autorizada en Cantabria.",
+   "Tener la condición de PYME.",
+   "No tener la consideración de empresa en crisis ni estar sujeto a una orden de recuperación pendiente.",
+   "Cumplir los requisitos de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ganadería",
+   "control lechero",
+   "cantabria",
+   "subvención",
+   "bovino"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:52:52.558Z"
+ },
  "iaIntentos": 0
 }

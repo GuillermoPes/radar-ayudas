@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:20.038Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Cabildo de Lanzarote convoca subvenciones para la organización de eventos deportivos de interés insular en Lanzarote y La Graciosa durante 2026. Están dirigidas a entidades y personas físicas organizadoras para sufragar los gastos de los eventos. El presupuesto total asciende a 1.414.000 euros.",
+  "paraQuien": "Entidades jurídicas públicas o privadas y personas físicas organizadoras de eventos deportivos.",
+  "cuantia": "1.414.000,00 euros en total (700.000 euros para la Línea 1 y 714.000 euros para la Línea 2).",
+  "plazo": "10 días hábiles después de su publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituidas legalmente y tener por objeto la realización de eventos deportivos.",
+   "Estar inscritas en el registro correspondiente o de alta en el IAE según el tipo de solicitante.",
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incursas en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deportes",
+   "lanzarote",
+   "subvencion",
+   "eventos",
+   "cabildo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:32:28.490Z"
+ },
  "iaIntentos": 0
 }

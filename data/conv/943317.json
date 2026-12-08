@@ -60,6 +60,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:51.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar actividades de difusión, promoción y fomento del patrimonio de la Comunitat Valenciana declarado por la UNESCO. Van dirigidas a ayuntamientos, fundaciones, asociaciones y entidades sin ánimo de lucro titulares de los bienes o de su gestión. El presupuesto total de la convocatoria es de 100.000 euros.",
+  "paraQuien": "Ayuntamientos y entidades sin ánimo de lucro de la Comunitat Valenciana titulares de patrimonio UNESCO.",
+  "cuantia": "100.000,00 euros de presupuesto total para la convocatoria.",
+  "plazo": "Diez días hábiles a partir de la fecha siguiente a la publicación en el DOGV.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Ser un ayuntamiento de la Comunitat Valenciana o una fundación, asociación o entidad sin ánimo de lucro.",
+   "Realizar actividades de difusión, promoción y fomento del patrimonio UNESCO o inmaterial.",
+   "Ser titular del bien o del órgano de su gestión.",
+   "Presentar la solicitud de forma telemática con firma electrónica admitida."
+  ],
+  "tags": [
+   "patrimonio",
+   "unesco",
+   "cultura",
+   "valencia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:48:00.235Z"
+ },
  "iaIntentos": 0
 }

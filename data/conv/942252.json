@@ -52,6 +52,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:29.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de dos becas de formación para personas graduadas en Derecho con destino en la Secretaría General Técnica del Departamento de Derechos Sociales, Economía Social y Empleo de Navarra. El objetivo es promover la formación práctica y directa en la gestión de expedientes y análisis jurídico. Cada beca está dotada con una cuantía bruta de 1.500 euros mensuales.",
+  "paraQuien": "Personas físicas graduadas en Derecho que cumplan los requisitos de empadronamiento y titulación.",
+  "cuantia": "1.500 euros brutos mensuales por cada beca.",
+  "plazo": "15 días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de edad.",
+   "Estar empadronada en Navarra al menos desde un año antes de la fecha de publicación de la convocatoria.",
+   "Estar en posesión del título universitario de Grado en Derecho obtenido dentro de los tres años inmediatamente anteriores a la fecha de publicación.",
+   "No ser o haber sido beneficiaria con anterioridad de una beca de similares características concedida por la Administración de la Comunidad Foral de Navarra."
+  ],
+  "tags": [
+   "becas",
+   "derecho",
+   "navarra",
+   "empleo",
+   "formacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:42:02.680Z"
+ },
  "iaIntentos": 0
 }

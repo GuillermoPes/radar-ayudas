@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:42.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a asociaciones culturales para financiar gastos de organización y desarrollo de actividades de interés general y cultural en el municipio. El presupuesto total de la convocatoria es de 10.000 euros, con un límite máximo por solicitud de 1.400 euros.",
+  "paraQuien": "Asociaciones culturales inscritas en el registro municipal de asociaciones del Ayuntamiento de Barbadás.",
+  "cuantia": "Importe máximo de 1.400 euros por solicitud, dentro de un presupuesto total de 10.000 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia de Ourense.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como asociación de carácter cultural.",
+   "Figurar inscrita en el Registro Municipal de Asociaciones del Ayuntamiento de Barbadás antes de la publicación de la convocatoria.",
+   "Carecer de fines de lucro y tener su domicilio social y actividad en el municipio.",
+   "Estar al corrente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cultura",
+   "barbadás",
+   "asociaciones",
+   "ayudas",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:59:38.668Z"
+ },
  "iaIntentos": 0
 }

@@ -55,6 +55,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:25.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia las indemnizaciones para compensar los daños y costes derivados de la aplicación de medidas fitosanitarias de erradicación contra plagas de cuarentena como Fusarium circinatum y Grapevine flavescence dorée phytoplasma. Está dirigida a titulares de explotaciones y viveros afectados en Galicia con un presupuesto total de 40.000 euros. Las cuantías varían según el tipo de cultivo y planta destruida, con un límite máximo de 10.000 euros por beneficiario.",
+  "paraQuien": "Titulares de plantas y productos vegetales afectados por medidas oficiales de erradicación de plagas en Galicia, incluyendo pymes y autónomos del sector agrícola y forestal.",
+  "cuantia": "Importe máximo de 10.000 euros por beneficiario, aplicando baremos específicos por planta destruida o superficie afectada.",
+  "plazo": "Un mes a contar desde el día siguiente al transcurso de cinco días hábiles desde la publicación de la orden en el Diario Oficial de Galicia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No haber sido sancionado por infracciones graves o muy graves en materia de sanidad vegetal en los dos años anteriores.",
+   "Cumplir la normativa vigente en materia de sanidad vegetal y estar inscrito en los registros oficiales correspondientes si procede.",
+   "Que las actuaciones de erradicación se hayan realizado bajo el control oficial de la autoridad competente."
+  ],
+  "tags": [
+   "agricultura",
+   "sanidad vegetal",
+   "subvencion",
+   "galicia",
+   "autonomos",
+   "plagas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:41:35.938Z"
+ },
  "iaIntentos": 0
 }

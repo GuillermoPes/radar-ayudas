@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:13.659Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Alicante financia gastos de preparación, entrenamientos y participación en competiciones oficiales para pilotos de motociclismo y automovilismo. Va dirigida a deportistas naturales de la provincia o residentes en ella que cumplan con los requisitos de edad, palmarés y resultados deportivos. El importe máximo por beneficiario puede alcanzar hasta los 6.000 euros según la categoría y nivel.",
+  "paraQuien": "Pilotos y copilotos de motociclismo y automovilismo de la provincia de Alicante.",
+  "cuantia": "Máximo de 6.000,00 euros por beneficiario según la categoría y modalidad.",
+  "plazo": "Veinte días naturales, contados a partir del día siguiente al de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser natural de la provincia de Alicante o residir en ella durante el año 2026.",
+   "Estar en posesión de la licencia deportiva en vigor de una federación de la Comunitat Valenciana o española.",
+   "Disponer de un palmarés reconocido y un programa deportivo aprobado por la comisión técnica de la federación correspondiente.",
+   "Haber obtenido resultados deportivos positivos previos o contar con el informe favorable de la comisión técnica en el primer año."
+  ],
+  "tags": [
+   "deportes",
+   "alicante",
+   "motociclismo",
+   "automovilismo",
+   "subvencion",
+   "pilotos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:20:55.137Z"
+ },
  "iaIntentos": 0
 }

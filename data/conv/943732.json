@@ -72,6 +72,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:28.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este plan de la Diputación Provincial de Almería financia actuaciones de bienestar animal en entidades locales, incluyendo el censo RAIA, recogida de animales y el método CER para gatos comunitarios. Cuenta con un presupuesto total de 802.000 euros distribuido entre los años 2026 y 2027.",
+  "paraQuien": "Entidades Locales de la provincia de Almería con población igual o inferior a 20.000 habitantes.",
+  "cuantia": "802.000 euros en total, con asignaciones básicas variables según tramos de población y anualidades.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una Entidad Local de la provincia de Almería con población igual o inferior a 20.000 habitantes.",
+   "Estar relacionada en el Anexo I de las bases reguladoras del plan.",
+   "Presentar la solicitud por medios electrónicos a través de la sede electrónica de la Diputación Provincial de Almería."
+  ],
+  "tags": [
+   "bienestar animal",
+   "almeria",
+   "diputacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:28:13.869Z"
+ },
  "iaIntentos": 0
 }

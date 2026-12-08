@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:02.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alfauir convoca el Cheque Bebé 2025 para sufragar gastos de manutención derivados del nacimiento o adopción de un hijo. La ayuda ofrece una cuantía fija de 200 euros por cada menor nacido o adoptado durante el año 2025.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, concretamente padres, madres o tutores residentes en Alfauir.",
+  "cuantia": "200,00 euros por cada hijo o hija nacido o adoptado.",
+  "plazo": "10 días hábiles desde el día siguiente de la publicación del extracto en el Boletín Oficial de la Provincia de València.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Que el nacimiento o adopción tuviera lugar entre el 01/01/2025 y el 31/12/2025.",
+   "Estar empadronado en el municipio de Alfauir según los requisitos de los progenitores.",
+   "Que el niño o niña esté empadronado en el domicilio de la persona solicitante.",
+   "Solo podrá presentarse una solicitud por niño o niña."
+  ],
+  "tags": [
+   "cheque bebé",
+   "ayuntamiento de alfauir",
+   "nacimiento",
+   "adopción",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:36:45.316Z"
+ },
  "iaIntentos": 0
 }

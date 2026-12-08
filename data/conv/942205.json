@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:43.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Benavente convoca subvenciones dirigidas a Asociaciones de Madres y Padres del Alumnado (AMPAS) para financiar actividades educativas, formativas, culturales y lúdicas realizadas durante el ejercicio 2026. El presupuesto total asciende a 9.000 euros, distribuyéndose mediante prorrateo con un límite máximo de 1.800 euros por beneficiario.",
+  "paraQuien": "Asociaciones de Madres y Padres del Alumnado (AMPAS) legalmente constituidas e inscritas en el Registro de Asociaciones del Ayuntamiento de Benavente.",
+  "cuantia": "9.000,00 euros en total, con un límite máximo de 1.800,00 euros por asociación.",
+  "plazo": "10 días hábiles contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP de Zamora.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida y disponer de personalidad jurídica propia.",
+   "Estar vinculada a un centro docente público o concertado de Benavente que imparta segundo ciclo de Educación Infantil y/o Educación Primaria.",
+   "Estar inscrita en el Registro de Asociaciones del Ayuntamiento de Benavente.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "benavente",
+   "subvencion",
+   "actividades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:44:39.254Z"
+ },
  "iaIntentos": 0
 }

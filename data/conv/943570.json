@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:01.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Frigiliana convoca premios económicos destinados a deportistas locales destacados por sus éxitos en competiciones oficiales. El presupuesto total asciende a 5.000 euros, los cuales se reparten entre los solicitantes que obtengan una puntuación mínima de 4 puntos según sus méritos deportivos.",
+  "paraQuien": "Deportistas locales de Frigiliana que hayan participado en competiciones oficiales.",
+  "cuantia": "5.000 euros de presupuesto total a repartir según baremación.",
+  "plazo": "15 días naturales, a contar desde el día siguiente de la publicación del BOPMA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Frigiliana con al menos dos años de residencia anteriores a la convocatoria.",
+   "Haber participado en alguna competición deportiva de carácter oficial durante la temporada fijada.",
+   "No estar incurso en prohibiciones de la Ley General de Subvenciones.",
+   "Obtener una puntuación mínima de 4 puntos en la baremación de méritos."
+  ],
+  "tags": [
+   "deporte",
+   "premios",
+   "frigiliana",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:34:08.144Z"
+ },
  "iaIntentos": 0
 }

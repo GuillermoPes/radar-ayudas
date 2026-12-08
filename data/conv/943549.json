@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:05.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Castelló d'Empúries dirigidas a entidades deportivas sin ánimo de lucro para promocionar categorías inferiores y competiciones federadas en 2026. Cuenta con un presupuesto máximo de 40.000 euros para apoyar las actividades de la Regidoria d'Esports.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro legalmente constituidas.",
+  "cuantia": "Máximo de 40.000,00 € para el conjunto de la convocatoria.",
+  "plazo": "20 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el BOP de Girona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como entidad o asociación sin ánimo de lucro.",
+   "Promover actividades deportivas con finalidad de interés general que fomenten el deporte federado y categorías inferiores.",
+   "Reunir los requisitos establecidos en el punto 3 de las bases específicas.",
+   "Presentar la solicitud a través de la sede electrónica."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "castello d'empuries",
+   "federado",
+   "asociacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:35:03.999Z"
+ },
  "iaIntentos": 0
 }

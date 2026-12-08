@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:45.888Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Peralta financia el acogimiento estival de menores procedentes de países empobrecidos o en situación de conflicto armado. Está dirigida a personas físicas vecinas del municipio y ofrece una cantidad fija de 200 euros por cada menor acogido.",
+  "paraQuien": "Personas físicas empadronadas en el municipio de Peralta.",
+  "cuantia": "200 euros por cada menor acogido, sujeto a disponibilidad presupuestaria total de 1.000 euros.",
+  "plazo": "Del 23 al 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Estar empadronados en el municipio de Peralta con anterioridad al 1 de enero de 2026.",
+   "No estar pendiente de justificar documentalmente prestaciones concedidas con anterioridad.",
+   "Declaración responsable de no estar incurso en causas de prohibición para percibir subvenciones según la Ley General de Subvenciones.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento de peralta",
+   "acogida estival",
+   "menores",
+   "subvencion",
+   "navarra"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:25:54.385Z"
+ },
  "iaIntentos": 0
 }

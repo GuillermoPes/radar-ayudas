@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:26.661Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Hernani para financiar las actividades y programas festivos de 2027 (Inauteriak, Sanjoan Jaiak, San Inazio Jaiak y Euskal Jaiak). Dirigido a personas jurídicas y físicas que organicen dichos eventos, con un presupuesto total de 62.527,50 euros.",
+  "paraQuien": "Personas físicas y jurídicas que organicen actividades para los programas festivos de Hernani en 2027.",
+  "cuantia": "Variable según la actividad y el programa festivo, con un presupuesto total máximo de 62.527,50 euros.",
+  "plazo": "Varía según la festividad: Inauteriak hasta el 14 de diciembre de 2026; Sanjoanak hasta el 19 de marzo de 2027; San Inazioak hasta el 7 de junio de 2027; Euskal Jaiak hasta el 9 de julio de 2027.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de edad en la fecha de solicitud.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en ninguna de las prohibiciones de la Ley General de Subvenciones.",
+   "Cumplir con los criterios lingüísticos en euskera e igualdad establecidos por el Ayuntamiento."
+  ],
+  "tags": [
+   "hernani",
+   "fiestas",
+   "subvencion",
+   "cultura",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:09:59.965Z"
+ },
  "iaIntentos": 0
 }

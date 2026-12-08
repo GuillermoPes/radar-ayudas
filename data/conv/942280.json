@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:18.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia estancias de movilidad internacional Erasmus+ para formación (modalidad STT) destinadas al personal técnico, de gestión y de administración y servicios de la Universidad Miguel Hernández de Elche. El presupuesto total asciende a 10.433 euros para cubrir gastos de subsistencia y desplazamiento según destino.",
+  "paraQuien": "Personal técnico, de gestión y de administración y servicios (PTGAS) de la Universidad Miguel Hernández de Elche.",
+  "cuantia": "Importe estimado total de 10.433 euros, con ayudas de subsistencia entre 90 y 120 euros diarios (máximo 5 días) y dietas de viaje según kilometraje.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser miembro de la plantilla de personal técnico, de gestión y de administración y servicios (PTGAS) de la UMH en activo.",
+   "Poseer la nacionalidad de un Estado miembro de la UE, de un tercer país asociado o aportar permiso de residencia en España.",
+   "Acreditar al menos un nivel B1 del idioma de destino, o de inglés/idioma de impartición si procede.",
+   "Presentar la solicitud acompañada de carta de invitación, acuerdo de movilidad del anexo III y certificado de idiomas."
+  ],
+  "tags": [
+   "erasmus",
+   "movilidad",
+   "formación",
+   "universidad",
+   "empleados"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:40:44.221Z"
+ },
  "iaIntentos": 0
 }

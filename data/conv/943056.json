@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:07.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso de engalanamiento de fachadas navideñas convocado por el Ayuntamiento de Arucas para fomentar la participación ciudadana y la creatividad en las fiestas. Otorga tres premios económicos de 500 euros cada uno a las mejores fachadas en las categorías de motivo navideño, iluminación y originalidad. Está dirigido a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas mayores de 16 años con fachadas ubicadas en el municipio de Arucas que no desarrollan actividad económica.",
+  "cuantia": "1.500,00 euros en total, distribuidos en tres premios de 500,00 euros cada uno.",
+  "plazo": "Desde la publicación de la convocatoria hasta el 8 de diciembre de 2026.",
+  "finSolicitud": "2026-12-08",
+  "requisitos": [
+   "Ser mayor de dieciséis años (con autorización de tutores legales en caso de menores de edad).",
+   "Tener la fachada ubicada dentro del término municipal de Arucas.",
+   "Mantener la fachada instalada desde el comienzo de la visita del jurado hasta la finalización de las Fiestas de Navidad y Reyes.",
+   "Presentar la solicitud de inscripción mediante el Anexo I en plazo."
+  ],
+  "tags": [
+   "ayuntamiento de arucas",
+   "navidad",
+   "concurso",
+   "fachadas",
+   "subvencion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:05:56.564Z"
+ },
  "iaIntentos": 0
 }

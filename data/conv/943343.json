@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:44.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en especie canjeables por material escolar para fomentar la creatividad y la expresión escrita infantil. Está dirigida a niños y niñas que cursen Educación Primaria en Benalmádena. El importe total destinado a los premios es de 1.185,00 euros.",
+  "paraQuien": "Niños y niñas escolarizados en Educación Primaria en Benalmádena.",
+  "cuantia": "Premios en especie canjeables por material escolar con un importe total de 1.185,00 €.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el BOP Málaga hasta el 04 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Cursar Educación Primaria y residir o estudiar en Benalmádena.",
+   "Presentar un cuento original e inédito sobre la Navidad.",
+   "El trabajo debe presentarse escrito a mano en papel tamaño A-4 con los mínimos de extensión establecidos.",
+   "Incluir las ilustraciones requeridas elaboradas por los propios autores."
+  ],
+  "tags": [
+   "educación",
+   "premios",
+   "navidad",
+   "infantil",
+   "benalmádena"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:46:43.000Z"
+ },
  "iaIntentos": 0
 }

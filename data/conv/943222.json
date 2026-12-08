@@ -50,6 +50,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:16.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la celebración del XXIII Open de Ajedrez Rápido de Vegadeo para fomentar la práctica deportiva y juvenil en el municipio. Cuenta con un presupuesto total de 900 euros destinado a subvencionar actividades de carácter deportivo y educativo. Va dirigida tanto a personas físicas como a pymes y autónomos.",
+  "paraQuien": "Autónomos, pymes y personas físicas del sector deportivo o educativo.",
+  "cuantia": "900 euros en total para la convocatoria.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOPA hasta el 27 de diciembre de 2026.",
+  "finSolicitud": "2026-12-27",
+  "requisitos": [
+   "Cumplir con la normativa general de subvenciones.",
+   "Desarrollar actividades en los sectores deportivos, recreativos o educativos.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "ajedrez",
+   "vegadeo",
+   "deporte",
+   "juventud",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:54:47.403Z"
+ },
  "iaIntentos": 0
 }

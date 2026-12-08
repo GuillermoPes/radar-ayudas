@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:13.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Badajoz financia premios y participación en el Concurso del Desfile de Grupos de Animación del Carnaval de Badajoz 2027. Cuenta con un presupuesto total de 6.000 euros destinado a personas jurídicas que no desarrollan actividad económica. El plazo de presentación de solicitudes finaliza el 27 de noviembre de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "6.000 euros (presupuesto total de la convocatoria).",
+  "plazo": "Del 19 de noviembre de 2026 al 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica.",
+   "Participar en el Concurso Desfile de Grupos de Animación del Carnaval de Badajoz 2027.",
+   "Presentar la solicitud y ficha de inscripción dentro del plazo establecido."
+  ],
+  "tags": [
+   "carnaval",
+   "badajoz",
+   "subvencion",
+   "animacion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:39:48.478Z"
+ },
  "iaIntentos": 0
 }

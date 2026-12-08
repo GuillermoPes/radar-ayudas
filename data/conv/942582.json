@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:53.046Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Pego destinadas a financiar parcialmente el coste de inscripción o matrícula en escuelas y actividades deportivas municipales para niños y jóvenes. La dotación presupuestaria total asciende a 20.000 euros y la cuantía individual se determina en función de criterios sociales y económicos, cubriendo hasta el 100% del coste subvencionable.",
+  "paraQuien": "Niños y jóvenes de 3 a 18 años (nacidos entre 2009 y 2023) inscritos en escuelas deportivas de Pego.",
+  "cuantia": "Hasta el 100% del coste de inscripción, con un presupuesto total de 20.000 euros.",
+  "plazo": "15 días naturales a contar desde el día siguiente de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Pego durante al menos los doce meses anteriores a la finalización del plazo de solicitudes.",
+   "Tener entre 3 y 18 años de edad (nacidos entre 2009 y 2023).",
+   "Estar inscrito en una actividad subvencionable y haber satisfecho la cuota de inscripción.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deporte",
+   "ayuntamiento de pego",
+   "escuelas deportivas",
+   "subvencion",
+   "infancia",
+   "juventud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:26:57.332Z"
+ },
  "iaIntentos": 0
 }

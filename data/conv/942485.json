@@ -52,6 +52,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:13.045Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de dos becas de formación en técnicas documentales e información en el Área de Documentación del Instituto Andaluz de la Mujer. Van dirigidas a personas físicas con titulaciones universitarias específicas y una duración plurianual para los ejercicios 2027 y 2028. El presupuesto total máximo destinado es de 36.513,60 euros más cuotas patronales.",
+  "paraQuien": "Personas físicas tituladas universitarias en Información y Documentación o ramas afines que cumplan los requisitos de empadronamiento y fecha de finalización de estudios.",
+  "cuantia": "36.513,60 euros en total para la convocatoria plurianual, distribuidos en 33.470,80 euros para 2027 y 3.042,80 euros para 2028, más las cuotas patronales correspondientes.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto de la Resolución en el Boletín Oficial de la Junta de Andalucía.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Poseer la nacionalidad española o de algún Estado miembro de la UE y estar empadronado en cualquier municipio de Andalucía.",
+   "Estar en posesión del título de Grado en Información y Documentación, Diplomatura de Biblioteconomía y Documentación, Licenciatura de Documentación o equivalentes.",
+   "No haber transcurrido más de diez años desde la fecha de finalización de los estudios universitarios.",
+   "No haber disfrutado anteriormente de esta beca en su integridad ni haber renunciado a ella una vez iniciada."
+  ],
+  "tags": [
+   "becas",
+   "documentacion",
+   "instituto andaluz de la mujer",
+   "andalucia",
+   "formacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:30:58.106Z"
+ },
  "iaIntentos": 0
 }

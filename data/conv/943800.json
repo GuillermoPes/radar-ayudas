@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:12.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Zaragoza convoca ayudas para financiar parcialmente la adquisición o transformación de vehículos auto-taxi accesibles para personas con movilidad reducida. Está dirigida a titulares de licencias de auto-taxi en Zaragoza que incorporen o renueven vehículos adaptados. La cuantía total asciende a 112.000 euros.",
+  "paraQuien": "Titulares de licencias de auto-taxi en Zaragoza o personas en trámite de obtener la titularidad.",
+  "cuantia": "Hasta 24.000 euros para vehículos 100% eléctricos en licencias no adaptadas; hasta 20.000 euros para eléctricos en licencias adaptadas con más de 7 años; hasta 14.000 euros para vehículos no eléctricos.",
+  "plazo": "Diez días naturales a contar desde el día siguiente a la publicación de la convocatoria en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de una licencia de auto-taxi en Zaragoza o estar en trámite.",
+   "Adquirir o transformar un vehículo adaptado entre el 1 de enero de 2025 y la finalización del plazo.",
+   "Tener instalada y operativa la aplicación MoZa.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "taxi",
+   "zaragoza",
+   "movilidad",
+   "transporte",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:24:28.885Z"
+ },
  "iaIntentos": 0
 }

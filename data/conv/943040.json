@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:11.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Palma convoca un concurso para premiar el mejor cartell publicitario destinado a promocionar la Cabalgata de los Reyes Magos 2027. Se otorga un premio único dotado con 600 euros.",
+  "paraQuien": "Personas físicas o jurídicas, incluyendo menores de edad con autorización y colectivos.",
+  "cuantia": "600 euros",
+  "plazo": "7 días hábiles desde el día siguiente a la publicación en la web municipal",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar un máximo de dos carteles originales e inéditos en formato vertical DIN A3.",
+   "Incluir obligatoriamente el texto CAVALCADA DELS REIS D'ORIENT A PALMA 2027.",
+   "Aportar la documentación requerida en sobre cerrado con un lema identificativo.",
+   "No hallarse en los supuestos que prohíben obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "concurso",
+   "carteles",
+   "reyes magos",
+   "palma",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:06:37.689Z"
+ },
  "iaIntentos": 0
 }

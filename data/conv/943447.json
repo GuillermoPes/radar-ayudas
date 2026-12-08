@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:21.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda del Ayuntamiento de Peligros para financiar la sustitución de una bañera por un plato de ducha en viviendas habituales. Está dirigida a personas mayores de 70 años o con discapacidad. Consiste en una cantidad fija de 700 euros por vivienda.",
+  "paraQuien": "Personas físicas empadronadas en Peligros que sean mayores de 70 años o tengan discapacidad reconocida.",
+  "cuantia": "700 euros por vivienda en concepto de cantidad fija.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Peligros y cumplir con los requisitos de edad (70 años o más) o discapacidad (grado igual o superior al 33%).",
+   "La vivienda debe constituir la residencia habitual y permanente, acreditada con al menos dos años de empadronamiento previo.",
+   "Ser propietario, usufructuario o contar con título habilitante de uso de la vivienda con autorización escrita de la propiedad.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias con la Agencia Estatal de Administración Tributaria, la Seguridad Social y la Hacienda municipal."
+  ],
+  "tags": [
+   "ayuntamiento de peligros",
+   "reforma baño",
+   "adaptación vivienda",
+   "personas mayores",
+   "discapacidad",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:39:51.476Z"
+ },
  "iaIntentos": 0
 }

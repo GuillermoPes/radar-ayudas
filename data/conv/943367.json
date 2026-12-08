@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:39.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia 20 plazas de movilidad internacional para formación de personal docente e investigador (PDI) y personal técnico, de gestión y de administración y servicios (PTGAS) de la Universidad de Huelva. Las ayudas están destinadas a cubrir gastos de viaje y manutención en universidades de la Alianza Pioneer por un presupuesto total de 35.000 euros.",
+  "paraQuien": "Personal docente e investigador (PDI) y personal técnico, de gestión y administración y servicios (PTGAS) de la Universidad de Huelva.",
+  "cuantia": "Ayudas para gastos de manutención (entre 90 y 120 euros por día según el país de destino, máximo 5 días) y gastos de viaje (importe variable según distancia y tipo de viaje, de 28 a 1.735 euros).",
+  "plazo": "10 días hábiles siguientes a la publicación de la convocatoria en BOJA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en servicio activo en la Universidad de Huelva y percibir retribuciones con cargo a los capítulos 1 ó 6 del presupuesto de la UHU.",
+   "Mantener la vinculación contractual en el momento de solicitar, durante y hasta el final de la movilidad.",
+   "Realizar la movilidad en un país diferente de España y del país de residencia.",
+   "Presentar la solicitud de forma electrónica a través de la aplicación UMove."
+  ],
+  "tags": [
+   "universidad de huelva",
+   "erasmus",
+   "movilidad",
+   "formación",
+   "pdi",
+   "ptgas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:44:47.611Z"
+ },
  "iaIntentos": 0
 }

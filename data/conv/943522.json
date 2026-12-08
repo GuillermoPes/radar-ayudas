@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:12.549Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso de escaparates navideños convocado por el Ayuntamiento de Palencia para fomentar la creatividad comercial y dinamizar las calles. Otorga premios económicos distribuidos en varias categorías, siendo el primer premio de 800 euros y un total de 1.850 euros en subvenciones.",
+  "paraQuien": "Establecimientos de comercio minorista y de servicios abiertos al público ubicados en Palencia.",
+  "cuantia": "1.850 euros en total, con premios individuales entre 150 y 800 euros.",
+  "plazo": "Hasta las 14:00 horas del 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Desarrollar la actividad de forma regular en un local abierto al público en el municipio de Palencia.",
+   "Disponer de un escaparate o espacio de exhibición comercial visible desde el exterior.",
+   "Mantener la decoración navideña desde el 5 de diciembre de 2026 hasta el 5 de enero de 2027.",
+   "Presentar la solicitud en plazo y remitir entre una y tres fotografías del escaparate."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "palencia",
+   "premios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:35:47.723Z"
+ },
  "iaIntentos": 0
 }

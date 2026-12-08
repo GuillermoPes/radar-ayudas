@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:29.646Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de ayudas de la Diputación Provincial de Alicante destinado a deportistas para compensar los costes de desplazamientos a centros de alto rendimiento o tecnificación y la participación en competiciones internacionales. El importe total máximo de la convocatoria es de 260.000,00 euros con ayudas de hasta 600 euros para la Línea 1 y hasta 3.000 euros para la Línea 2.",
+  "paraQuien": "Deportistas naturales de la provincia de Alicante o residentes en ella durante 2026.",
+  "cuantia": "Hasta 600,00 euros por beneficiario en la Línea 1 y hasta 3.000,00 euros en la Línea 2.",
+  "plazo": "Veinte días naturales contados a partir del día siguiente al de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser natural de la provincia de Alicante o residir en ella al menos durante el año 2026.",
+   "Estar considerado/a deportista de élite de la Comunidad Valenciana o cumplir los requisitos equivalentes indicados en la convocatoria.",
+   "Estar en posesión de licencia deportiva en vigor.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportistas",
+   "alicante",
+   "subvencion",
+   "competicion",
+   "deporte",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:22:52.241Z"
+ },
  "iaIntentos": 0
 }

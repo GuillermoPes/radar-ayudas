@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:35.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la decoración navideña de calles, fachadas y balcones en Almendralejo para fomentar la participación ciudadana y dinamizar el municipio. Otorga premios en especie como iluminación especial, vales de compra local, diplomas y cestas de productos locales, con un presupuesto total de 800 euros.",
+  "paraQuien": "Personas físicas o jurídicas residentes o empadronadas en el término municipal de Almendralejo que no desarrollen actividad económica.",
+  "cuantia": "Premios en especie que incluyen iluminación especial 2027, vales para compra local, diplomas y cestas de productos locales, con un presupuesto total de 800,00 euros.",
+  "plazo": "10 días hábiles a partir de la publicación de las bases en el Boletín Oficial de la Provincia de Badajoz hasta el 1 de diciembre de 2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Residir, estar empadronado o contar con segunda residencia en el término municipal de Almendralejo.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Mantener la decoración visible desde el exterior con temática navideña o invernal.",
+   "Cumplir con las medidas básicas de seguridad e instalación eléctrica."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "almendralejo",
+   "decoracion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:58:48.024Z"
+ },
  "iaIntentos": 0
 }

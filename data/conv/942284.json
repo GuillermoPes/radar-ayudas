@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:15.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el Concurso del Desfile de Artefactos del Carnaval de Badajoz 2027. Está dirigida a entidades y personas jurídicas para su participación en el desfile artístico. El presupuesto total de la ayuda asciende a 24000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "24000 euros",
+  "plazo": "Del 19 de noviembre de 2026 al 27 de noviembre de 2026 a las 13:00 horas.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Cumplir con las bases específicas del Concurso del Desfile de Artefactos del Carnaval de Badajoz 2027."
+  ],
+  "tags": [
+   "carnaval",
+   "badajoz",
+   "concurso",
+   "subvencion",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:39:57.117Z"
+ },
  "iaIntentos": 0
 }

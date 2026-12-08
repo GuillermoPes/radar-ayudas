@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:02.035Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica destinada a la adquisición de libros de texto y material escolar para el curso 2026-2027. Está dirigida a padres, madres o tutores legales de alumnos matriculados en centros públicos o concertados. La cuantía es de 100 euros por alumno.",
+  "paraQuien": "Padres, madres o tutores legales de alumnos entre 3 y 18 años matriculados en centros públicos o concertados.",
+  "cuantia": "100,00 euros por alumno.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto en el BOP de León hasta el 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Ser padre, madre o tutor legal de alumnos de entre 3 y 18 años.",
+   "Estar matriculado en centros públicos o concertados.",
+   "Cumplir los requisitos de la Ordenanza municipal reguladora, incluidos los de empadronamiento."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "ayuntamiento",
+   "pozuelo del páramo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:28:42.577Z"
+ },
  "iaIntentos": 0
 }

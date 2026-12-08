@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:05.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Mogán subvenciona parcialmente gastos de transporte, alquiler y material académico para estudiantes. Está destinada a personas físicas empadronadas que cursan estudios postobligatorios o universitarios. El presupuesto total asciende a 100.000 euros.",
+  "paraQuien": "Estudiantes del municipio de Mogán que cursen enseñanzas postobligatorias o universitarias.",
+  "cuantia": "Entre 250,00 € y 450,00 € para transporte y material, y entre 800,00 € y 1.400,00 € para alquiler o residencia y material según tramos.",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Mogán junto con los miembros de la unidad familiar con un periodo mínimo de seis meses previos a la convocatoria.",
+   "Estar matriculado en alguna de las enseñanzas postobligatorias o universitarias especificadas del sistema educativo español.",
+   "No superar los umbrales de renta familiar establecidos según el número de miembros de la unidad de convivencia.",
+   "No haber justificado incorrectamente o incumplido subvenciones concedidas con anterioridad por el Ayuntamiento de Mogán."
+  ],
+  "tags": [
+   "educación",
+   "estudiantes",
+   "ayudas",
+   "transporte",
+   "alquiler",
+   "mogán"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:51:30.950Z"
+ },
  "iaIntentos": 0
 }

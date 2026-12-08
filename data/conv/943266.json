@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:04.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones para financiar planes de formación de ámbito estatal dirigidos a la capacitación para el diálogo social y la negociación colectiva. Cuenta con un presupuesto total de 23.290.000 euros para el periodo 2027-2028. Está destinada a organizaciones sindicales, empresariales y entidades vinculadas.",
+  "paraQuien": "Organizaciones sindicales y asociaciones empresariales de ámbito estatal, así como sus fundaciones u otras entidades vinculadas.",
+  "cuantia": "23.290.000 euros en total, con un primer plazo que asigna 11.645.000 euros según los tipos de planes formativos.",
+  "plazo": "Se articula en dos plazos de presentación de 20 días hábiles cada uno.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legitimado para la negociación colectiva en el ámbito estatal o autonómico correspondiente.",
+   "Presentar una única solicitud por cada plazo de presentación conteniendo un único plan de formación.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Acreditar el cumplimiento de los plazos de pago previstos en la Ley 3/2004 de lucha contra la morosidad cuando proceda."
+  ],
+  "tags": [
+   "formación",
+   "diálogo social",
+   "negociación colectiva",
+   "sepe",
+   "subvención estatal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:51:00.474Z"
+ },
  "iaIntentos": 0
 }

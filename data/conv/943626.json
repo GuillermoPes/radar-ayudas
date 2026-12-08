@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:53.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Orduña para financiar el estudio de euskera (euskaldunización y alfabetización) en cursos homologados durante el curso 2025-2026 o verano de 2026. Está dirigida a personas físicas empadronadas en el municipio y cubre un porcentaje de la matrícula con un límite general de 800 euros.",
+  "paraQuien": "Personas físicas mayores de 16 años empadronadas en Orduña que cursen estudios homologados de euskera.",
+  "cuantia": "50% del gasto de matrícula con carácter general, con un máximo de 800 euros por solicitante (ampliable excepcionalmente hasta el 75% o 100% en supuestos específicos de desempleo).",
+  "plazo": "30 días naturales a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Bizkaia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener cumplidos 16 años o cumplirlos durante el año 2026.",
+   "Estar empadronado en el municipio de Orduña con al menos un año de antigüedad a la fecha de la solicitud.",
+   "Haber realizado uno o más cursos homologados de euskaldunización y/o alfabetización de adultos en euskaltegis o barnetegis durante el curso 2025-2026 o en el verano de 2026.",
+   "Haber asistido como mínimo al 80% de las horas lectivas del curso."
+  ],
+  "tags": [
+   "euskera",
+   "ayudas",
+   "formación",
+   "urduña",
+   "bizkaia",
+   "euskaltegi"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:32:50.749Z"
+ },
  "iaIntentos": 0
 }

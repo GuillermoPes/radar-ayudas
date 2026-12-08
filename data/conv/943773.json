@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:18.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Santa María de Guía de Gran Canaria dirigidas a estudiantes para sufragar gastos de estudios universitarios, posgrados o ciclos formativos. El presupuesto total asciende a 60.000 euros con importes máximos por beneficiario que varían según la línea y el lugar de realización.",
+  "paraQuien": "Alumnado afincado en Santa María de Guía que curse estudios universitarios, de posgrado o ciclos formativos en centros oficiales y públicos.",
+  "cuantia": "Hasta 700 euros según la línea de estudios y la ubicación del centro.",
+  "plazo": "Veinte días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Santa María de Guía de Gran Canaria con una antelación mínima de veinticuatro meses.",
+   "Estar matriculado durante el curso académico 2026/2027 en centros de enseñanzas públicas.",
+   "No estar en posesión de un título del mismo nivel que el cursado o superior.",
+   "Estar al corriente en las obligaciones tributarias y con la seguridad social."
+  ],
+  "tags": [
+   "ayudas",
+   "estudio",
+   "educacion",
+   "becas",
+   "universidad",
+   "canarias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:24:53.182Z"
+ },
  "iaIntentos": 0
 }

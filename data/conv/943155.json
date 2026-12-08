@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:34.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Castelló d'Empúries concede subvenciones para impulsar la mejora y el crecimiento de los establecimientos comerciales del municipio. Va dirigida a personas físicas o jurídicas titulares de un negocio, con un presupuesto total de 40.000,00 euros.",
+  "paraQuien": "Personas físicas o jurídicas titulares de un establecimiento comercial en Castelló d'Empúries.",
+  "cuantia": "Importe máximo total de la convocatoria de 40.000,00 euros.",
+  "plazo": "Desde el día siguiente de la publicación de la convocatoria hasta el 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Estar legalmente constituido y ser titular de un establecimiento comercial en Castelló d'Empúries.",
+   "Mantener el establecimiento comercial abierto un mínimo de 9 meses al año.",
+   "Cumplir los requisitos establecidos en el punto 3 de las bases específicas y la normativa aplicable."
+  ],
+  "tags": [
+   "comercio",
+   "ayudas",
+   "castelló d'empúries",
+   "autónomos",
+   "pymes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:58:26.371Z"
+ },
  "iaIntentos": 0
 }

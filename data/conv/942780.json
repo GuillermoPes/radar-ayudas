@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:10.655Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de El Puig de Santa María convoca subvenciones dirigidas a personas físicas sin actividad económica para la adquisición de libros de texto y cuadernos complementarios en centros públicos. La cuantía cubre la totalidad del gasto justificado, sujeto a disponibilidad presupuestaria, con un presupuesto total de 18.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica con alumnos escolarizados en centros públicos.",
+  "cuantia": "La totalidad del gasto solicitado justificado, prorrateable si no hay suficiente presupuesto (presupuesto total de 18.000 €).",
+  "plazo": "15 días naturales a partir del día siguiente a la publicación de la convocatoria en el BOP Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Que el alumnado beneficiario no haya repetido el curso anterior (salvo NEE/ACIS).",
+   "Estar escolarizado en un centro público de El Puig de Santa María."
+  ],
+  "tags": [
+   "educación",
+   "libros de texto",
+   "ayudas escolares",
+   "el puig",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:20:09.674Z"
+ },
  "iaIntentos": 0
 }

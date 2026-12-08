@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:43.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Agüimes convoca becas económicas para deportistas no profesionales residentes en el municipio para la temporada 2026. Su objetivo es apoyar la mejora deportiva y fomentar la participación en competiciones oficiales, con un presupuesto total de 9.000 euros.",
+  "paraQuien": "Deportistas no profesionales destacados, residentes en Agüimes y con licencia federativa en vigor.",
+  "cuantia": "Importe máximo total de 9.000 euros, con ayudas individuales que oscilan entre 250 y 600 euros según baremo de puntos.",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Agüimes con al menos tres años de antelación.",
+   "Disponer de ficha federativa en vigor y no ser profesional.",
+   "Estar entre los tres primeros puestos autonómicos o entre los 10 primeros nacionales, europeos o mundiales.",
+   "Obtener un mínimo de 8 puntos según los criterios de valoración."
+  ],
+  "tags": [
+   "deportes",
+   "becas",
+   "agüimes",
+   "subvención",
+   "gran canaria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:46:18.052Z"
+ },
  "iaIntentos": 0
 }

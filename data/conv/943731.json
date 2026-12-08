@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:29.565Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Ciudad Autónoma de Melilla convoca el Concurso de Migas 2026 para incentivar la participación en la festividad navideña mediante premios económicos. Se dirige a personas físicas o entidades que participen de forma individual o en grupo. El presupuesto total destinado a los premios asciende a 1.200 euros.",
+  "paraQuien": "Personas físicas o entidades, de manera individual o en grupo.",
+  "cuantia": "Primer premio de 500 euros, segundo premio de 400 euros y tercer premio de 300 euros.",
+  "plazo": "Desde el día siguiente de la publicación en el BOME hasta el 25 de noviembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Aportar los ingredientes necesarios y el material de cocina sin elaborar previamente.",
+   "Cumplir las condiciones técnicas, higiénico-sanitarias y de seguridad establecidas.",
+   "Firmar y entregar la declaración responsable antes de iniciar la actividad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social en caso de resultar premiado."
+  ],
+  "tags": [
+   "concurso",
+   "migas",
+   "navidad",
+   "melilla",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:28:45.657Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:22.654Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Alhama de Murcia financia la organización, gestión, información y difusión de la Asociación de Mujeres El Abedul para el año 2026. Está dirigida específicamente a esta asociación sin ánimo de lucro y cuenta con una cuantía económica de 450 euros destinada a gastos de gestión.",
+  "paraQuien": "Asociación de Mujeres El Abedul de El Berro.",
+  "cuantia": "450,00 euros",
+  "plazo": "Desde su firma hasta el 31 de diciembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Ser la Asociación de Mujeres El Abedul.",
+   "Destinar la ayuda a gastos de gestión, información y difusión.",
+   "Suscripción del convenio de colaboración."
+  ],
+  "tags": [
+   "subvención",
+   "asociación",
+   "alhama de murcia",
+   "cultura",
+   "mujeres"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:08:56.431Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:34.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Pinto convoca subvenciones dirigidas a Asociaciones de Madres y Padres de Alumnos (AMPAs) para financiar proyectos y actividades educativas y sociales durante el curso escolar 2026-2027. El presupuesto total destinado a esta convocatoria asciende a 40.000 euros.",
+  "paraQuien": "Asociaciones de Madres y Padres de Alumnos (AMPAs) de centros educativos sostenidos con fondos públicos en Pinto.",
+  "cuantia": "40.000 euros en total, calculada mediante baremo y puntos según proyecto.",
+  "plazo": "Diez días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOCAM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas, domiciliadas en Pinto e inscritas en el Registro de Entidades Asociaciones del Ayuntamiento de Pinto con al menos un año de antigüedad.",
+   "Carecer de fines y ánimo de lucro.",
+   "Estar al corriente de obligaciones fiscales y tributarias con el Ayuntamiento de Pinto y la Seguridad Social.",
+   "Tener debidamente justificadas subvenciones anteriores concedidas por el Ayuntamiento de Pinto."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "pinto",
+   "subvenciones",
+   "escolaridad",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:42:47.015Z"
+ },
  "iaIntentos": 0
 }

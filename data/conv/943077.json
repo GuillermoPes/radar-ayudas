@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:02.559Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a entidades sin ánimo de lucro para financiar gastos relacionados con la protección de los animales de compañía en la Comunidad de Madrid. El presupuesto total asciende a 900.000 euros para cubrir gastos de mantenimiento, sanitarios, alimentación o obra civil en centros de acogida.",
+  "paraQuien": "Entidades sin ánimo de lucro que no desarrollan actividad económica en la Comunidad de Madrid.",
+  "cuantia": "900.000 euros en total",
+  "plazo": "15 días naturales a partir del día siguiente de la publicación del extracto de la convocatoria en el BOCM",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el Sistema de Notificaciones Electrónicas de la Comunidad de Madrid.",
+   "Estar inscrito en el registro de Asociaciones o Fundaciones.",
+   "Disponer de certificado de núcleo zoológico en caso de ser titular de un centro de acogida.",
+   "Estar al corriente de pago con la Agencia Estatal de Administración Tributaria y con la Seguridad Social."
+  ],
+  "tags": [
+   "proteccion animal",
+   "subvencion",
+   "comunidad de madrid",
+   "entidades sin animo de lucro",
+   "mascotas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:03:28.917Z"
+ },
  "iaIntentos": 0
 }

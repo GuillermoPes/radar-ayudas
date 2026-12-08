@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:12.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia estancias académicas internacionales para estudiantes de máster y doctorado de la UMH en universidades de fuera de Europa. Cuenta con un presupuesto total de 9.070 euros destinado a cubrir ayudas de movilidad Erasmus+.",
+  "paraQuien": "Estudiantes matriculados en máster o doctorado en la Universidad Miguel Hernández de Elche (UMH).",
+  "cuantia": "700 euros al mes (máximo 5 meses) más una ayuda de viaje de entre 28 y 1.735 euros según la distancia.",
+  "plazo": "10 días hábiles a contar a partir del día siguiente de la publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en un máster o programa de doctorado de la UMH en el curso 2026/2027.",
+   "Ser nacional o residente permanente en la UE, o disponer de permiso válido para residir en España.",
+   "Disponer de una carta de admisión por parte de la institución de acogida.",
+   "No haber sido beneficiario de una plaza Erasmus por un periodo superior a 12 meses en el mismo ciclo académico."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "movilidad",
+   "universidad",
+   "internacional",
+   "doctorado"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:39:03.746Z"
+ },
  "iaIntentos": 0
 }

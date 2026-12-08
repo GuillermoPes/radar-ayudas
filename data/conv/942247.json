@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:33.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios municipales destinada a reconocer los mejores expedientes académicos del curso 2025-26 en Calañas. Va dirigida a estudiantes que hayan completado sus estudios en centros del municipio. Las cuantías varían entre 100 y 300 euros según la etapa educativa.",
+  "paraQuien": "Estudiantes empadronados en Calañas que hayan completado sus estudios en centros del municipio.",
+  "cuantia": "Entre 100 € y 300 € según la modalidad educativa (900 € importe global).",
+  "plazo": "Del 16/11/2026 al 30/11/2026",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Haber completado los estudios en centros del municipio de Calañas.",
+   "Estar empadronado en Calañas.",
+   "Haber finalizado el ciclo educativo en las modalidades convocadas."
+  ],
+  "tags": [
+   "educacion",
+   "premios",
+   "calañas",
+   "estudiantes",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:42:10.933Z"
+ },
  "iaIntentos": 0
 }

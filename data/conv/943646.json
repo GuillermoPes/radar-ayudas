@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:49.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Torre Pacheco dirigidas a deportistas individuales de alto rendimiento o alto nivel para fomentar su labor deportiva y su promoción. Se conceden mediante concurrencia competitiva con un presupuesto total de 5.000 euros.",
+  "paraQuien": "Deportistas individuales de alto rendimiento o nivel empadronados en Torre Pacheco.",
+  "cuantia": "5.000 euros en total, con importes variables según baremo de puntos.",
+  "plazo": "10 días naturales desde el día siguiente a la publicación en el BORM.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Estar empadronado en Torre Pacheco con una antigüedad mínima de 2 años.",
+   "Tener licencia federativa y certificado de deportista de alto rendimiento.",
+   "No participar en competiciones de carácter profesional o semiprofesional.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "torre pacheco",
+   "alto rendimiento",
+   "ayudas",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:32:15.598Z"
+ },
  "iaIntentos": 0
 }

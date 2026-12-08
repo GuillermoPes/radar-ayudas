@@ -55,6 +55,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:09.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto Vasco Etxepare financia la impartición de cursos de euskera en euskal etxeak (centros vascos) y sus federaciones entre octubre de 2026 y septiembre de 2027. El presupuesto total asciende a 320.000 euros.",
+  "paraQuien": "Euskal etxeak (centros vascos) y sus federaciones y confederaciones fuera de la Comunidad Autónoma del País Vasco.",
+  "cuantia": "15,00 euros por hora y grupo, con un presupuesto total de 320.000 euros.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial del País Vasco.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Estar inscriptas en el Registro de Euskal Etxeak del Gobierno Vasco con los datos al día.",
+   "No hallarse incursas en prohibiciones para obtener la condición de beneficiario de subvenciones públicas.",
+   "Los cursos deberán tener como referente el Currículo Básico de Euskaldunización de Adultos.",
+   "Los cursos contarán con un mínimo de tres horas lectivas semanales y una media de al menos seis u ocho alumnos por grupo según proceda."
+  ],
+  "tags": [
+   "euskera",
+   "centros vascos",
+   "etxepare",
+   "formación",
+   "subvención",
+   "país vasco"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:23:14.088Z"
+ },
  "iaIntentos": 0
 }

@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:10.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Santa Comba convoca un concurso de dibujo navideño dirigido a niños y niñas para seleccionar la imagen de la felicitación institucional de 2026. Los premios consisten en vales de compra para canjear en el comercio local por un valor total de 200 euros.",
+  "paraQuien": "Niños y niñas residentes en Santa Comba de entre 3 y 12 años.",
+  "cuantia": "90 euros para el primer premio, 65 euros para el segundo y 45 euros para el tercero, canjeables en vales de compra para el comercio local.",
+  "plazo": "Del 16 de noviembre de 2026 al 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Tener entre 3 y 12 años de edad.",
+   "Residir en el municipio de Santa Comba.",
+   "Presentar un dibujo original e inédito en formato A4 y por una sola cara.",
+   "Identificar la obra en el reverso con un seudónimo y la edad, acompañada de un sobre cerrado con los datos personales."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "dibujo",
+   "comercio local",
+   "santa comba",
+   "infantil"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:38:08.239Z"
+ },
  "iaIntentos": 0
 }

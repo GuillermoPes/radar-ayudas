@@ -58,6 +58,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:59.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Portugalete convoca subvenciones destinadas a entidades sin ánimo de lucro colaboradoras con los servicios sociales municipales para el ejercicio 2026. Financia proyectos dirigidos a la prevención, atención e integración social de personas en situación de vulnerabilidad con un presupuesto total de 50.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro colaboradoras con los servicios sociales municipales.",
+  "cuantia": "50.000 euros de presupuesto total",
+  "plazo": "Un mes desde el día siguiente de la publicación de la convocatoria en el Boletín Oficial de Bizkaia",
+  "finSolicitud": null,
+  "requisitos": [
+   "Carecer de ánimo de lucro.",
+   "Estar legalmente constituida e inscrita formalmente en el registro correspondiente con al menos un año de antigüedad.",
+   "Tener sede social o delegación en Portugalete o presencia activa en el municipio.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y de la seguridad social."
+  ],
+  "tags": [
+   "servicios sociales",
+   "portugalete",
+   "vulnerabilidad",
+   "subvencion",
+   "bizkaia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:47:55.738Z"
+ },
  "iaIntentos": 0
 }

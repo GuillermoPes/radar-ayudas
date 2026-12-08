@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:20.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el Concurso de Murgas del Carnaval de Badajoz 2027 organizado por el Ayuntamiento de Badajoz. Va dirigida a personas jurídicas que no desarrollan actividad económica dentro del sector de actividades artísticas y de entretenimiento. El presupuesto total asciende a 30.900 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "30900 euros",
+  "plazo": "Desde el 19 de noviembre de 2026 hasta el 27 de noviembre de 2026 a las 13:00 horas.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica.",
+   "Pertenecer al sector de actividades artísticas, deportivas y de entretenimiento.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "badajoz",
+   "carnaval",
+   "murgas",
+   "subvencion",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:41:00.250Z"
+ },
  "iaIntentos": 0
 }

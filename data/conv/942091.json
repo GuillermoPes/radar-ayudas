@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:03.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso de decoración navideña dirigido a vecinos de Melilla para incentivar la participación ciudadana mediante la ornamentación de ventanas, balcones o fachadas. Se reparten premios económicos entre 150 y 700 euros para las mejores decoraciones visibles desde la vía pública.",
+  "paraQuien": "Personas físicas residentes en Melilla a título particular (quedan excluidos establecimientos empresariales y comerciales).",
+  "cuantia": "1.500 euros en total, distribuidos en un primer premio de 700 €, segundo de 600 €, tercero de 500 € y un accésit de 200 € (según bases originales).",
+  "plazo": "Desde el día siguiente a la publicación en el BOME hasta las 23:59 horas del 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Ser vecino de la Ciudad Autónoma de Melilla.",
+   "Disponer de una vivienda con fachada, balcón o ventana visible desde la vía pública.",
+   "No utilizar materiales o elementos peligrosos como pirotecnia o velas encendidas.",
+   "Mantener la decoración expuesta desde el 5 de diciembre de 2026 hasta el 6 de enero de 2027."
+  ],
+  "tags": [
+   "navidad",
+   "melilla",
+   "concurso",
+   "fachadas",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:48:26.019Z"
+ },
  "iaIntentos": 0
 }

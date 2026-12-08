@@ -48,6 +48,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:08.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sobrescobio financia prestaciones vitales y ayudas de emergencia social, como apoyo a la vivienda, garantía energética y familias con menores. Cuenta con un presupuesto total de 5.550 euros. Va dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "5.550 euros en total",
+  "plazo": "Del 21 de noviembre al 22 de diciembre",
+  "finSolicitud": "2025-12-22",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con los criterios de emergencia social establecidos"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "emergencia social",
+   "vivienda",
+   "ayudas",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:06:01.398Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:05.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia los gastos de notaría y registro para jóvenes que adquieren su primera vivienda en el municipio de Isuerre. Está destinada a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 1.000 euros. Se trata de la segunda convocatoria del ejercicio 2026 tras quedar desierta la anterior.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y que adquieren su primera vivienda.",
+  "cuantia": "1000 euros",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto oficial en el BOPZ",
+  "finSolicitud": null,
+  "requisitos": [
+   "Adquirir la primera vivienda",
+   "Ser joven",
+   "No desarrollar actividad económica",
+   "Presentar la solicitud en el plazo establecido"
+  ],
+  "tags": [
+   "vivienda",
+   "jovenes",
+   "isuerre",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:04:57.218Z"
+ },
  "iaIntentos": 0
 }

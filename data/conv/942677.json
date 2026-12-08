@@ -48,6 +48,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:31.650Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Borriana/Burriana convoca un concurso para premiar el escaparatismo y la decoración navideña de los comercios locales. Está dirigido a pymes y personas físicas con actividad comercial en el municipio y cuenta con premios en metálico que van desde los 275 hasta los 500 euros según la modalidad.",
+  "paraQuien": "Comercios y autónomos con actividad en Burriana.",
+  "cuantia": "Premios de 500 €, 350 € y 275 € por modalidad, con un presupuesto total de 4.500 €.",
+  "plazo": "Del 23 de noviembre de 2026 al 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar en posesión de la licencia municipal de actividad al finalizar el plazo.",
+   "No ser deudor del Ayuntamiento de Borriana.",
+   "Presentar una decoración navideña original y no premiada en los últimos 3 años en el municipio."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "burriana",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:23:07.874Z"
+ },
  "iaIntentos": 0
 }

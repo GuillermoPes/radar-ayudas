@@ -99,6 +99,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:09.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de cooperación al desarrollo humano y sostenible en países en desarrollo impulsados por ONGD y agrupaciones en Cantabria. El presupuesto total es de 1.060.000 euros y las ayudas cubren hasta 120.000 euros por proyecto.",
+  "paraQuien": "Organizaciones No Gubernamentales de Desarrollo (ONGD) y agrupaciones con sede o delegación permanente en Cantabria.",
+  "cuantia": "Hasta 120.000,00 euros por proyecto, sin superar el coste total del mismo.",
+  "plazo": "Veinte días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el B.O.C.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrita y con datos actualizados en el Registro de ONGD de la Comunidad Autónoma de Cantabria.",
+   "Presentar un proyecto con un coste total no superior a 150.000 euros y un plazo máximo de ejecución de 24 meses.",
+   "Obtener una puntuación igual o superior a 50 puntos en los criterios de valoración de la convocatoria.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cooperacion internacional",
+   "desarrollo sostenible",
+   "cantabria",
+   "ongd",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:53:39.063Z"
+ },
  "iaIntentos": 0
 }

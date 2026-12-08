@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:47.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de El Cuervo de Sevilla financia el Concurso de Belenes 2026. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 350 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "350 euros",
+  "plazo": "Desde el día siguiente a la publicación hasta el 09/12/2026",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Presentar la solicitud de participación",
+   "No desarrollar actividad económica",
+   "Disponer de una dirección de belén en El Cuervo de Sevilla"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "sevilla",
+   "concurso",
+   "belenes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:45:57.123Z"
+ },
  "iaIntentos": 0
 }

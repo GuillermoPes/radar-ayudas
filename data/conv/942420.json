@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:32.034Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Fuenlabrada subvenciona los gastos de transporte para actividades escolares fuera del centro educativo, como excursiones y visitas. Va dirigida a centros educativos de Fuenlabrada para reducir el coste que asumen las familias. El presupuesto total asciende a 170.000 euros.",
+  "paraQuien": "Centros educativos públicos y concertados de Fuenlabrada.",
+  "cuantia": "Importe calculado de forma equitativa en función de la tipología del centro y el número de alumnos, fijándose una base de 5,91 euros por alumno sobre un presupuesto total de 170.000 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto de las Bases en el Boletín Oficial de la Comunidad de Madrid.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Ser un centro educativo elegible ubicado en Fuenlabrada.",
+   "Presentar la solicitud y la documentación obligatoria a través de la Sede Electrónica.",
+   "Estar al corriente de las obligaciones fiscales, tributarias y con la Seguridad Social.",
+   "No hallarse incurso en procedimiento de reintegro de subvenciones."
+  ],
+  "tags": [
+   "transporte escolar",
+   "educación",
+   "fuenlabrada",
+   "subvención",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:33:58.565Z"
+ },
  "iaIntentos": 0
 }

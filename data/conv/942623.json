@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:42.660Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Ribera Baja subvenciona gastos en materia de cultura y deporte para el año 2026. Está dirigida a asociaciones y clubes sin ánimo de lucro del municipio. El presupuesto total asciende a 8.600 euros.",
+  "paraQuien": "Asociaciones y clubs deportivos sin ánimo de lucro del municipio de Ribera Baja.",
+  "cuantia": "8.600 euros en total para la convocatoria.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el BOTHA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el Registro de Asociaciones.",
+   "Carecer de ánimo de lucro.",
+   "Desarrollar la actividad en el municipio de Ribera Baja.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cultura",
+   "deporte",
+   "subvencion",
+   "ribera baja",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:25:50.111Z"
+ },
  "iaIntentos": 0
 }

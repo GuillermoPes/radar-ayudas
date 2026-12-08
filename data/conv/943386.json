@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:35.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del XLVIII Certamen Provincial de Bandas de Castellón para fomentar la música de banda y el patrimonio inmaterial. Va dirigida a bandas de música dependientes de sociedades musicales federadas de la provincia. El importe total de la convocatoria asciende a 73.900 euros.",
+  "paraQuien": "Bandas de música dependientes de sociedades musicales federadas de la provincia de Castellón.",
+  "cuantia": "73.900,00 euros en total para los premios de las diferentes secciones.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Castelló.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una banda de música dependiente de una sociedad musical federada de la provincia de Castellón.",
+   "Participar en el XLVIII Certamen Provincial de Bandas.",
+   "Presentar la solicitud por vía telemática a través de la sede electrónica de la Diputació de Castelló."
+  ],
+  "tags": [
+   "cultura",
+   "bandas",
+   "musica",
+   "castellon",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:44:06.234Z"
+ },
  "iaIntentos": 0
 }

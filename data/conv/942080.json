@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:08.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Ciudad Autónoma de Melilla convoca el Concurso de Belenes 2026 para fomentar la tradición navideña. Está dirigido a particulares, entidades, colegios y asociaciones que instalen un belén según las categorías establecidas. Los premios económicos varían entre 400 y 600 euros, además de un accésit de 200 euros por categoría.",
+  "paraQuien": "Personas físicas, acuartelamientos, colegios, asociaciones culturales y de vecinos, y entidades religiosas de Melilla.",
+  "cuantia": "Primeros premios de 600 euros, segundos de 500 euros, terceros de 400 euros y un accésit por categoría de 200 euros.",
+  "plazo": "Desde el día siguiente de la publicación en el BOME hasta las 23:59 horas del 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Instalar el belén en el lugar correspondiente a la categoría elegida (domicilio para particulares y sede para entidades).",
+   "Presentar una única solicitud por inscripción dentro del plazo establecido.",
+   "Mostrar el belén al público desde el 5 de diciembre de 2026 hasta el 5 de enero de 2027.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "melilla",
+   "navidad",
+   "belenes",
+   "concurso",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:49:17.280Z"
+ },
  "iaIntentos": 0
 }

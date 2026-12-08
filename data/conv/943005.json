@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:21.065Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian los gastos de inscripción y ocupación de alquiler de stand para la asistencia a la feria agroalimentaria World Olive Oil Exhibition (WOOE) para el año 2027. Van dirigidas a pymes y personas físicas productoras de aceite de oliva ubicadas en Castilla-La Mancha. La cuantía máxima es de hasta el 35 por ciento de los gastos subvencionables por empresa, con un presupuesto total de 20.000 euros.",
+  "paraQuien": "Empresas productoras de aceite de oliva (PYME y autónomos) ubicadas en Castilla-La Mancha.",
+  "cuantia": "Hasta el 35% de los gastos subvencionables por empresa (presupuesto total de la convocatoria de 20.000 euros).",
+  "plazo": "1 mes desde el día siguiente al de la publicación del extracto de la convocatoria en la Base de Datos Nacional de Subvenciones.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar ubicadas en Castilla-La Mancha.",
+   "Ser empresas productoras de aceite de oliva (PYME o personas físicas con actividad económica).",
+   "Disponer de un plan de prevención de riesgos laborales y no haber sido sancionadas por falta muy grave en esta materia (si procede).",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas",
+   "feria",
+   "aceite",
+   "castilla la mancha",
+   "agroalimentario",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:08:16.660Z"
+ },
  "iaIntentos": 0
 }

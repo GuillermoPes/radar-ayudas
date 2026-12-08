@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:47.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de una beca de colaboración destinada a estudiantes de la Facultad de Derecho de Albacete de la UCLM para apoyar en la Oficina de Relaciones Internacionales y Movilidad Nacional. La ayuda cuenta con un presupuesto total de 3.639,24 euros y un importe mensual bruto de 320 euros durante el año 2027.",
+  "paraQuien": "Estudiantes matriculados en enseñanza oficial de cualquiera de los Grados de la Facultad de Derecho de Albacete de la UCLM en el curso 2026/2027.",
+  "cuantia": "320 euros mensuales brutos, con un presupuesto total máximo de la convocatoria de 3.639,24 euros.",
+  "plazo": "Del 23 de noviembre de 2026 hasta las 14:00 horas del 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar matriculado/a en enseñanza oficial de cualquiera de los Grados de la Facultad de Derecho de Albacete de la UCLM durante el curso 2026/2027.",
+   "No estar en posesión o en disposición legal de obtener un título universitario de carácter oficial y validez en todo el territorio nacional.",
+   "No estar incurso en las prohibiciones para la obtención de la condición de beneficiario de la Ley General de Subvenciones.",
+   "No haber disfrutado en cursos anteriores de becas de colaboración de la UCLM que en su conjunto hayan supuesto una duración igual a 22 meses."
+  ],
+  "tags": [
+   "beca",
+   "uclm",
+   "derecho",
+   "albacete",
+   "erasmus",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:59:57.414Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:48.557Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Badajoz convoca subvenciones para financiar proyectos de educación para la ciudadanía global desarrollados por ONGD y entidades sin ánimo de lucro. El presupuesto total asciende a 100.000 euros, con una cuantía máxima de 6.000 euros por proyecto.",
+  "paraQuien": "Organizaciones No Gubernamentales de Desarrollo (ONGD) y entidades sin ánimo de lucro.",
+  "cuantia": "Máximo de 6.000,00 euros por proyecto, con un presupuesto total de la convocatoria de 100.000,00 euros.",
+  "plazo": "1 mes, a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener capacidad jurídica y de obrar en España con sede o delegación permanente en la provincia de Badajoz.",
+   "Estar legalmente constituidas e inscritas en el Registro de ONGD de la Junta de Extremadura o de la AECID.",
+   "Carecer de fines de lucro.",
+   "Tener entre sus fines estatutarios la cooperación internacional al desarrollo y la solidaridad entre los pueblos."
+  ],
+  "tags": [
+   "badajoz",
+   "cooperacion",
+   "educacion",
+   "ongd",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:47:39.073Z"
+ },
  "iaIntentos": 0
 }

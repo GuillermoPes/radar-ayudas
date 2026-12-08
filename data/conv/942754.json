@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:16.650Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Riba-roja de Túria convoca subvenciones para financiar gastos de asociaciones vecinales sin ánimo de lucro. El presupuesto total de la convocatoria asciende a 10.000 euros para fomentar el asociacionismo vecinal.",
+  "paraQuien": "Asociaciones de vecinos de las urbanizaciones de Riba-roja de Túria legalmente constituidas.",
+  "cuantia": "Importe total de 10.000,00 euros con subvención prepagable al 100%.",
+  "plazo": "Del 18 de noviembre de 2026 al 1 de diciembre de 2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Estar ubicadas en el término municipal de Riba-roja de Túria",
+   "Estar legalmente constituidas y disponer de NIF y estatutos",
+   "Estar dadas de alta en el Registro Municipal de Asociaciones del Ayuntamiento"
+  ],
+  "tags": [
+   "subvencion",
+   "vecinos",
+   "riba-roja",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:21:49.158Z"
+ },
  "iaIntentos": 0
 }

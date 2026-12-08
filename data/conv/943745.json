@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:24.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de una beca de colaboración formativa en el Centro de Estudios Europeos de la Universidad de Castilla-La Mancha (UCLM) durante el curso 2026/2027. Financia tareas de apoyo en comunicación, difusión y organización con una dedicación de 20 horas semanales. La cuantía bruta mensual es de 426,67 euros.",
+  "paraQuien": "Estudiantes matriculados en enseñanzas oficiales de Grado de la UCLM.",
+  "cuantia": "426,67 euros brutos mensuales.",
+  "plazo": "Hasta las 14:00 horas del 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar matriculado/a en enseñanzas oficiales de Grado de la UCLM durante el curso 2026/2027.",
+   "No estar en posesión o disposición legal de obtener un título universitario oficial previo, salvo excepciones.",
+   "No superar el límite de 22 meses de disfrute previo de becas de colaboración en la UCLM.",
+   "No mantener relación laboral o administrativa ni trabajar por cuenta propia."
+  ],
+  "tags": [
+   "beca",
+   "uclm",
+   "estudiantes",
+   "universidad",
+   "castilla la mancha",
+   "formación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:27:09.586Z"
+ },
  "iaIntentos": 0
 }

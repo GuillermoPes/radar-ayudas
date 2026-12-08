@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:21.675Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Burgos convoca subvenciones dirigidas a entidades sin fines de lucro para financiar la organización de ferias, concursos y exposiciones de carácter agropecuario durante el año 2027. La ayuda cubre hasta el 50% del presupuesto de gastos de la actividad con un límite máximo de 3.000 euros por beneficiario.",
+  "paraQuien": "Organizaciones, asociaciones o entidades sin fines de lucro con domicilio social en la provincia de Burgos.",
+  "cuantia": "El 50% del presupuesto de gastos con un límite máximo de 3.000 euros.",
+  "plazo": "20 días hábiles desde el siguiente a la publicación del extracto de las Bases en el BOP de Burgos.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de Asociaciones de Castilla y León o en el Registro Municipal de Asociaciones.",
+   "Estar constituida sin ánimo de lucro y tener domicilio social en la provincia de Burgos.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social.",
+   "No tener deudas en ejecutiva por reintegro de subvenciones con la Diputación de Burgos."
+  ],
+  "tags": [
+   "burgos",
+   "agropecuario",
+   "subvencion",
+   "ferias",
+   "diputacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:22:22.046Z"
+ },
  "iaIntentos": 0
 }

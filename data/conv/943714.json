@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:38.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de La Orotava convoca subvenciones en régimen de concurrencia competitiva dirigidas a deportistas individuales del municipio. Estas ayudas financian la actividad deportiva de personas físicas sin actividad económica, contando con un presupuesto total de 20.000 euros.",
+  "paraQuien": "Deportistas individuales del municipio de La Orotava que no desarrollen actividad económica.",
+  "cuantia": "20.000 euros",
+  "plazo": "10 días naturales desde el día siguiente de la publicación de la convocatoria",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona física que no desarrolle actividad económica.",
+   "Estar empadronado o residir en el municipio de La Orotava.",
+   "Tener la condición de deportista individual.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "deportes",
+   "subvenciones",
+   "la orotava",
+   "ayudas",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:31:19.838Z"
+ },
  "iaIntentos": 0
 }

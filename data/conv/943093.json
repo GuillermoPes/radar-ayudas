@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:54.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Figueres para sufragar los gastos de mantenimiento de plazas de aparcamiento individualizadas para personas con discapacidad y movilidad reducida. Se financia hasta el 95% del coste con un límite máximo de 244,63 euros por beneficiario.",
+  "paraQuien": "Personas físicas y autónomos con discapacidad y movilidad reducida que dispongan de reserva de aparcamiento en Figueres.",
+  "cuantia": "Máximo de 244,63 euros por concesión individual, cubriendo hasta el 95% del coste acreditado.",
+  "plazo": "20 días hábiles a contar desde el día siguiente de la publicación del extracto de la convocatoria en el BOPG.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Acreditar un grado de discapacidad igual o superior al 65% con barem positivo de movilidad reducida.",
+   "Disponer de tarjeta de aparcamiento vigente vinculada a una plaza individualizada en Figueres.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social o el Ayuntamiento.",
+   "Haber pagado la tasa anual de la plaza de aparcamiento reservada para 2026."
+  ],
+  "tags": [
+   "ayudas",
+   "figueres",
+   "movilidad reducida",
+   "autónomos",
+   "discapacidad",
+   "aparcamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:01:15.541Z"
+ },
  "iaIntentos": 0
 }

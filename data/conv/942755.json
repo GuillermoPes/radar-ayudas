@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:15.658Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en concurrencia competitiva del Ayuntamiento de Alfoz para financiar proyectos y actividades educativas y formativas, incluyendo mejoras en el sector primario. Estan dirigidas a entidades sin fines de lucro y centros educativos del municipio. El presupuesto total de la convocatoria es de 1.400 euros.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro y centros educativos del Concello de Alfoz.",
+  "cuantia": "Importe total máximo de la convocatoria de 1.400 euros, calculado en función de la puntuación obtenida mediante baremo.",
+  "plazo": "15 días naturales desde la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Asociaciones del Ayuntamiento de Alfoz.",
+   "Estar al corriente en las obligaciones tributarias con la AEAT, Hacienda y con la Seguridad Social.",
+   "No tener pendiente de justificación ninguna ayuda anterior del Ayuntamiento, salvo prórroga.",
+   "Cumplir con los artículos 13.2 y 13.3 de la Ley 38/2003 General de Subvenciones."
+  ],
+  "tags": [
+   "educacion",
+   "formacion",
+   "sector primario",
+   "ayuntamiento de alfoz",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:21:32.684Z"
+ },
  "iaIntentos": 0
 }

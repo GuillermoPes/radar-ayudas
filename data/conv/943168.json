@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:28.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Badajoz convoca subvenciones destinadas a financiar el Concurso del Desfile de Comparsas Infantiles del Carnaval de Badajoz 2027. El presupuesto total asciende a 23.500 euros y va dirigido a personas jurídicas que no desarrollan actividad económica. El plazo de presentación de solicitudes finaliza el 4 de diciembre de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "23.500 euros en total.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP de Badajoz hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Tener la condición de persona jurídica sin actividad económica.",
+   "Cumplir con lo establecido en las bases de la convocatoria del Concurso del Desfile de Comparsas Infantiles del Carnaval de Badajoz 2027."
+  ],
+  "tags": [
+   "carnaval",
+   "badajoz",
+   "comparsas",
+   "subvencion",
+   "infantil",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:57:18.190Z"
+ },
  "iaIntentos": 0
 }

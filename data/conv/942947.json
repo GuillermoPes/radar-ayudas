@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:33.650Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar la participación en la Feria de Vinos ProWein 2027 en Düsseldorf para pymes y personas físicas con actividad económica. El presupuesto total de la convocatoria asciende a 146.586 euros y se adjudica mediante concurrencia competitiva.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector agrícola, ganadero, forestal o pesquero en Mallorca.",
+  "cuantia": "146.586 euros de presupuesto total para la convocatoria.",
+  "plazo": "15 días hábiles a contar desde el día siguiente de la publicación en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividad económica como PYME o persona física",
+   "Pertenecer al sector de agricultura, ganadería, silvicultura y pesca",
+   "Estar ubicado en la región de Mallorca"
+  ],
+  "tags": [
+   "prowein",
+   "feria",
+   "vinos",
+   "mallorca",
+   "ayuda",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:13:33.679Z"
+ },
  "iaIntentos": 0
 }

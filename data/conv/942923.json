@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:41.658Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Guadix concede becas de promoción a deportistas locales para la temporada 2025/2026. El presupuesto total es de 4.000 euros destinados a apoyar la trayectoria y los resultados deportivos de personas físicas sin actividad económica. No está dirigido a autónomos ni empresas.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y practican deportes a nivel local.",
+  "cuantia": "4.000 euros en total para la convocatoria.",
+  "plazo": "15 días después de su publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Presentar el currículum deportivo de la temporada 2025/26.",
+   "Acreditar resultados en competiciones oficiales mediante actas o certificados federativos."
+  ],
+  "tags": [
+   "deportistas",
+   "becas",
+   "guadix",
+   "granada",
+   "deporte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:15:24.738Z"
+ },
  "iaIntentos": 0
 }

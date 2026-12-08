@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:27.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Calañas para la entrega de un detalle simbólico a los jóvenes locales con motivo del Día de la Constitución Española. El presupuesto global asciende a 400 euros para premiar a los nacidos en 2008 empadronados en el municipio.",
+  "paraQuien": "Jóvenes nacidos en el año 2008 y empadronados en Calañas.",
+  "cuantia": "400 euros en total (importe de la convocatoria para detalles simbólicos).",
+  "plazo": "Hasta el 4 de diciembre de 2026 para confirmar la asistencia.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Haber nacido en el año 2008.",
+   "Estar empadronado en el municipio de Calañas.",
+   "Ser invitado nominalmente por el Ayuntamiento.",
+   "Confirmar la asistencia y deseo de participar antes del 4 de diciembre."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "premios",
+   "juventud",
+   "calañas",
+   "constitucion",
+   "huelva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:41:49.210Z"
+ },
  "iaIntentos": 0
 }

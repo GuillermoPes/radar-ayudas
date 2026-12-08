@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:35.654Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar la puesta en funcionamiento de alojamientos turísticos en la Región de Murcia. Cubre gastos como proyectos técnicos, obras, equipamiento, mobiliario, tecnología e instalaciones energéticas. El presupuesto total de la convocatoria es de 500.000 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollen una actividad económica en el sector de servicios de alojamiento.",
+  "cuantia": "Presupuesto total de la convocatoria de 500.000 euros.",
+  "plazo": "Del 20 de noviembre de 2026 al 2 de diciembre de 2026.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Desarrollar la actividad económica en el sector de servicios de alojamiento.",
+   "Estar ubicado en la Región de Murcia.",
+   "Destinar la ayuda a gastos subvencionables permitidos como obras, equipamiento o proyectos técnicos.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "turismo",
+   "alojamiento",
+   "murcia",
+   "subvencion",
+   "pymes",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:13:48.999Z"
+ },
  "iaIntentos": 0
 }

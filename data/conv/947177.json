@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-07T17:22:08.282Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Llanes convoca subvenciones para la organización, promoción y difusión de actividades deportivas en el concejo durante el año 2026. Está dirigida a entidades y actividades deportivas con un presupuesto total de 149.250,00 euros.",
+  "paraQuien": "Entidades, asociaciones, clubes, fundaciones deportivas y deportistas individuales en el Concejo de Llanes.",
+  "cuantia": "Presupuesto total de 149.250,00 €, con límites específicos según la línea (ej. hasta 45.000 € para rallys o fútbol, y hasta 1.000 € para deportistas individuales).",
+  "plazo": "Desde el día siguiente a la publicación en el BOPA hasta el 31 de enero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Municipal de Asociaciones (o solicitar su inscripción).",
+   "Los deportistas individuales deben estar empadronados en Llanes con una antigüedad mínima de un año.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Haber justificado en su totalidad las subvenciones anteriormente percibidas."
+  ],
+  "tags": [
+   "deportes",
+   "subvenciones",
+   "llanes",
+   "ayuntamiento",
+   "asociaciones",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:11:48.677Z"
+ },
  "iaIntentos": 0
 }

@@ -192,6 +192,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:08.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a empresas y autónomos en Extremadura para financiar proyectos de innovación avanzada orientados al desarrollo y lanzamiento al mercado de nuevos productos, servicios o procesos. La subvención cubre hasta el 80% de la inversión para pymes con un límite de 120.000 euros, y el 50% hasta 200.000 euros para grandes empresas.",
+  "paraQuien": "Empresas con centro productivo en Extremadura, incluidas personas trabajadoras autónomas, que cumplan los requisitos de plantilla o innovación.",
+  "cuantia": "Inversión máxima de 120.000 euros (subvención del 80%) para pymes, y hasta 200.000 euros (subvención del 50%) para grandes empresas.",
+  "plazo": "Un mes a contar a partir del día siguiente a la fecha de publicación de la convocatoria en el Diario Oficial de Extremadura.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de centro productivo en la Comunidad Autónoma de Extremadura.",
+   "Contar con una plantilla media de al menos 5 trabajadores, o bien ser empresa emergente certificada por ENISA, pyme innovadora o contar con un proyecto previo de I+D+i con financiación pública.",
+   "Desarrollar un proyecto en niveles avanzados de madurez tecnológica (TRL 7, TRL 8 o TRL 9).",
+   "No encontrarse en ninguna de las circunstancias de exclusión establecidas en la Ley de Subvenciones de Extremadura."
+  ],
+  "tags": [
+   "extremadura",
+   "innovacion",
+   "pymes",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:38:02.238Z"
+ },
  "iaIntentos": 0
 }

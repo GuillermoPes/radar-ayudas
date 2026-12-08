@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:57:57.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Badajoz financia el Concurso del Desfile de Comparsas de Adultos del Carnaval de Badajoz 2027. Está dirigida a personas jurídicas que no desarrollan actividad económica y cuenta con un presupuesto total de 56.050 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "56050 euros",
+  "plazo": "Desde el día siguiente a la publicación en el B.O.P. hasta el 27 de noviembre de 2026 a las 13:00 horas.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Cumplir con los requisitos establecidos en las bases del concurso.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Formar parte de las entidades sin actividad económica elegibles."
+  ],
+  "tags": [
+   "carnaval",
+   "badajoz",
+   "comparsas",
+   "ayuntamiento",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:35:26.713Z"
+ },
  "iaIntentos": 0
 }

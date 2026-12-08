@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:00.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Badajoz convoca subvenciones destinadas a asociaciones y entidades sin ánimo de lucro para financiar proyectos de acción social durante el ejercicio 2027. El presupuesto total asciende a 2.000.000 euros, con una cuantía máxima individual por proyecto de hasta 30.000 euros.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro con sede o delegación permanente en la provincia de Badajoz.",
+  "cuantia": "Hasta un máximo de 30.000,00 euros por proyecto, dentro de un presupuesto total de 2.000.000 euros.",
+  "plazo": "1 mes contado a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia (BOP).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y formalmente inscritas en el registro oficial correspondiente.",
+   "Tener su sede o delegación permanente en la provincia de Badajoz.",
+   "Que sus estatutos contemplen como finalidad prioritaria la atención social a colectivos vulnerables.",
+   "Carecer de ánimo de lucro y hallarse al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "acción social",
+   "badajoz",
+   "subvenciones",
+   "tercer sector",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:03:07.067Z"
+ },
  "iaIntentos": 0
 }

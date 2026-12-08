@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:14.662Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso financia premios en especie mediante lotes de libros, material escolar y juegos educativos para tarjetas navideñas con refranes. Va dirigido al alumnado de infantil, primaria y centro ocupacional de La Pobla de Vallbona. El presupuesto total de la convocatoria asciende a 1.410,00 euros.",
+  "paraQuien": "Alumnado de Educación Infantil, Primaria y Centro Ocupacional Trencadís de La Pobla de Vallbona.",
+  "cuantia": "Hasta 120 euros para la tarjeta ganadora y 80 euros para las tarjetas premiadas.",
+  "plazo": "Del 2 al 4 de diciembre de 2026, ambos inclusive.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar cursando estudios en centros educativos del municipio o estar empadronado en La Pobla de Vallbona.",
+   "Presentar el diseño en la lámina facilitada por el centro educativo o la biblioteca.",
+   "Incluir un refrán o dicho relacionado con el motivo navideño representado.",
+   "Firmar la tarjeta en el reverso con los datos personales requeridos."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "premios",
+   "cultura",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:21:01.702Z"
+ },
  "iaIntentos": 0
 }

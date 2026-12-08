@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:06.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso destinado a incentivar la decoración navideña de los establecimientos comerciales de Melilla. Otorga premios económicos a los mejores escaparates en función de su originalidad y atractivo comercial. El presupuesto total de la convocatoria es de 1.700 euros.",
+  "paraQuien": "Establecimientos comerciales de la Ciudad Autónoma de Melilla abiertos al público que dispongan de escaparate.",
+  "cuantia": "Primer premio de 600 euros, segundo de 500 euros, tercer premio de 400 euros y un accésit de 200 euros.",
+  "plazo": "Hasta las 23:59 horas del 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Estar situado en la Ciudad Autónoma de Melilla.",
+   "Disponer de escaparate abierto al público.",
+   "Mantener la decoración navideña desde el 5 de diciembre de 2026 hasta el 6 de enero de 2027.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "melilla",
+   "escaparates",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:48:42.528Z"
+ },
  "iaIntentos": 0
 }

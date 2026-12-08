@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:14.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Betanzos financia programas de servicios sociales comunitarios desarrollados por entidades sin ánimo de lucro en el municipio. Se destinan 19.100 euros para cubrir gastos corrientes relacionados con la actividad, sin superar el 80% del presupuesto presentado.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro legalmente constituidas e inscritas en el registro municipal.",
+  "cuantia": "19.100 euros en total, cubriendo como máximo el 80% del presupuesto de gastos del proyecto.",
+  "plazo": "Diez días naturales a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de A Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas, carecer de fines de lucro y tener al menos dos años de implantación en Betanzos.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Estar inscritas en el registro de asociaciones del Ayuntamiento de Betanzos.",
+   "Desarrollar actividades en el ámbito de los servicios sociales comunitarios."
+  ],
+  "tags": [
+   "betanzos",
+   "servicios sociales",
+   "subvencion",
+   "tercer sector",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:54:39.056Z"
+ },
  "iaIntentos": 0
 }

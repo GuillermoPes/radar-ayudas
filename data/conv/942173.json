@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:48.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda destinada a pymes y personas físicas que desarrollan actividad económica en El Viso del Alcor para fomentar el comercio local durante la campaña de Navidad 2026. Financia la participación en el programa de dinamización comercial del municipio con un presupuesto total de 3.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en El Viso del Alcor (Sevilla).",
+  "cuantia": "3000 euros",
+  "plazo": "Desde las 10:00 horas del día 27 de noviembre de 2026 hasta las 22:00 horas del 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Desarrollar actividad económica como pyme o persona física.",
+   "Pertenecer a los sectores de comercio al por mayor, al por menor u otros servicios.",
+   "Estar ubicado en El Viso del Alcor (Sevilla)."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "sevilla",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:46:50.067Z"
+ },
  "iaIntentos": 0
 }

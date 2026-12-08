@@ -1,0 +1,83 @@
+{
+ "id": "947247",
+ "slug": "convocatoria-de-ayudas-de-formacion-de-profesorado-universitario-para-areas-con-947247",
+ "titulo": "Convocatoria de ayudas de formación de profesorado universitario para áreas con déficit estructural de personal acreditado de medicina y enfermería (FPU-MEIN-CAIB 2027), así como las correspondientes subvenciones para tasas académicas",
+ "organo": "DIRECCIÓN GENERAL DE UNIVERSIDADES, INVESTIGACIÓN Y ENSEÑANZAS ARTÍSTICAS SUPERIORES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-08",
+ "inicioSolicitud": "2027-01-27",
+ "finSolicitud": "2027-02-26",
+ "textoInicio": null,
+ "textoFin": "finalitza a les 13:00:00 hores del 26 de febrer de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  },
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 554301.36,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.caib.es/eboibfront/eli/es-ib/o/2025/07/12/20/dof/spa/html",
+ "urlSede": "http://dguni.caib.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947247",
+ "documentos": [
+  {
+   "id": "1571486",
+   "nombre": "Convocatòria FPU-MEIN.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571486"
+  },
+  {
+   "id": "1571485",
+   "nombre": "Convocatòria FPU-MEIN.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571485"
+  }
+ ],
+ "ingestadoEn": "2026-12-08T16:58:12.949Z",
+ "ia": {
+  "resumen": "Convocatoria de ayudas para la formación de profesorado universitario en áreas con déficit estructural de medicina y enfermería en la Universidad de las Illes Balears. Financia contratos predoctorales o de perfil clínico y las tasas académicas asociadas a los estudios de doctorado. Cuenta con un presupuesto total máximo de 554.301,36 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica que deseen cursar un doctorado en medicina o enfermería en la UIB.",
+  "cuantia": "554.301,36 euros en total, incluyendo sueldos, cuotas de Seguridad Social y hasta 1.845 euros en tasas académicas por investigador.",
+  "plazo": "Del 27 de enero de 2027 hasta las 13:00 horas del 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Poseer la nacionalidad española, de un estado de la UE o ser extranjero residente.",
+   "Estar en posesión del título de grado, licenciatura o diplomatura en medicina o enfermería según la modalidad.",
+   "No poseer previamente el título de doctor.",
+   "Estar matriculado o en disposición de estarlo en un programa oficial de doctorado de la UIB para el curso 2027-2028."
+  ],
+  "tags": [
+   "universidad",
+   "doctorado",
+   "medicina",
+   "enfermeria",
+   "illes balears",
+   "investigacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:09:02.865Z"
+ },
+ "iaIntentos": 0
+}

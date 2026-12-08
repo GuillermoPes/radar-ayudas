@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:24.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de inserción laboral a través de obras y servicios de interés general y social en Ceuta y Melilla. Está dirigida a órganos de la Administración General del Estado que contraten a personas desempleadas para mejorar su empleabilidad. Cuenta con un presupuesto máximo de 25.000.000 euros.",
+  "paraQuien": "Órganos de la Administración General del Estado en Ceuta y Melilla que contraten personas desempleadas.",
+  "cuantia": "Máximo de 25.000.000,00 euros para financiar costes salariales y de Seguridad Social.",
+  "plazo": "5 días naturales a partir del día siguiente al de la publicación del extracto de la resolución en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con los requisitos establecidos en el Real Decreto 818/2021 y la Orden TES/1077/2023.",
+   "Presentar una memoria del proyecto que detalle obras, servicios y contratos previstos.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Iniciar las obras o servicios a partir de su aprobación y con una duración máxima de doce meses."
+  ],
+  "tags": [
+   "empleo",
+   "insercion",
+   "ceuta",
+   "melilla",
+   "subvencion",
+   "sepe"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:40:15.501Z"
+ },
  "iaIntentos": 0
 }

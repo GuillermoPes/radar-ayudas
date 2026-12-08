@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:18.556Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a sociedades anónimas deportivas aragonesas para subvencionar parcialmente los gastos derivados de su participación en competiciones oficiales nacionales e internacionales durante la temporada deportiva 2025/2026. El presupuesto total asciende a 3.000.000 euros.",
+  "paraQuien": "Sociedades anónimas deportivas aragonesas que compiten en la liga profesional o en la categoría inmediatamente inferior.",
+  "cuantia": "Hasta un máximo del 60% del coste total del proyecto subvencionable aprobado y de la subvención solicitada, con un presupuesto total de 3.000.000,00 €.",
+  "plazo": "10 días hábiles, contados a partir del día siguiente de la publicación en BOA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro de Entidades Deportivas de Aragón.",
+   "Contar con equipos o escuelas de iniciación deportiva integradas en su estructura.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir con la legislación medioambiental, de transparencia y no haber sido sancionado en materia laboral o de igualdad."
+  ],
+  "tags": [
+   "deporte",
+   "aragón",
+   "subvención",
+   "sociedades anónimas deportivas",
+   "competición",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:37:48.436Z"
+ },
  "iaIntentos": 0
 }

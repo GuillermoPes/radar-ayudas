@@ -55,6 +55,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:23.660Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para el concurso de decoración navideña de comercios y escaparates de la zona norte de Alicante. Está dirigida a titulares de establecimientos comerciales, de servicios personales y de hostelería ubicados en dicha zona. Los premios varían entre los 500 y los 1000 euros, además de un sorteo adicional.",
+  "paraQuien": "Titulares de establecimientos comerciales, de servicios personales y de hostelería en la Zona Norte de Alicante.",
+  "cuantia": "Cuatro primeros premios de 1000 euros, cuatro segundos premios de 500 euros y sorteos adicionales de 200 euros para no ganadores.",
+  "plazo": "Desde el día siguiente al de la publicación en el BOP hasta el 11 de diciembre de 2026.",
+  "finSolicitud": "2026-12-11",
+  "requisitos": [
+   "Ser titular de un establecimiento comercial, de servicios personales o de hostelería.",
+   "Desarrollar la actividad económica en alguno de los barrios de la Zona Norte de Alicante.",
+   "Disponer de firma electrónica o certificado digital para la presentación telemática."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "alicante",
+   "premios",
+   "escaparates",
+   "hosteleria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:09:14.861Z"
+ },
  "iaIntentos": 0
 }

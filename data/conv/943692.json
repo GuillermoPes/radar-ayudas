@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:43.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcaudete convoca un concurso escolar para premiar trabajos relacionados con la Constitución Española. La ayuda consiste en un único premio de un viaje de un día para toda la clase ganadora. El presupuesto total de la convocatoria es de 1000 euros.",
+  "paraQuien": "Centros educativos del municipio de Alcaudete en niveles de Primaria, Secundaria, Bachillerato y Ciclos Formativos.",
+  "cuantia": "Importe máximo de 1000 euros destinado a un único premio consistente en un viaje de un día.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP hasta el 1 de diciembre de 2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Pertenecer a un centro educativo del municipio de Alcaudete.",
+   "Participar en grupos de trabajo de un mínimo de 3 alumnos dirigidos por máximo dos profesores.",
+   "Presentar un solo trabajo por clase ajustado a las limitaciones de formato establecidas.",
+   "Presentar la solicitud y el trabajo en el Registro del Ayuntamiento o medios legales previstos."
+  ],
+  "tags": [
+   "educacion",
+   "concurso",
+   "ayuntamiento",
+   "alcaudete",
+   "constitucion",
+   "premio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:32:03.695Z"
+ },
  "iaIntentos": 0
 }

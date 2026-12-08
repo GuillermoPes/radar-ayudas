@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:56.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian la creación o mejora de centros de trabajo colaborativo (coworking) en entidades locales de Extremadura. Van dirigidas a municipios, entidades locales menores y mancomunidades de menos de 20.000 habitantes. La cuantía cubre diferentes porcentajes según el tipo de gasto, hasta un máximo de 30.000 euros por entidad local.",
+  "paraQuien": "Entidades locales de menos de 20.000 habitantes de la Comunidad Autónoma de Extremadura.",
+  "cuantia": "Hasta un máximo de 30.000 € por entidad local, con porcentajes de subvención del 50% o del 100% según el tipo de gasto.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener una población de menos de 20.000 habitantes.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en ninguna de las prohibiciones de la Ley de Subvenciones de Extremadura.",
+   "Presentar la solicitud acompañada de una memoria técnica y cumplir las condiciones de ubicación y apertura del centro."
+  ],
+  "tags": [
+   "coworking",
+   "extremadura",
+   "ayuntamientos",
+   "empleo rural",
+   "digitalizacion",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:48:53.523Z"
+ },
  "iaIntentos": 0
 }

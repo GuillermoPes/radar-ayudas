@@ -61,6 +61,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:16.566Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alicante convoca el concurso fotográfico 'Retratos de Solidaridad 2026' para premiar las mejores fotografías relacionadas con el voluntariado. Cuenta con un presupuesto total de 3.500 euros distribuidos en tres premios de 2.000, 1.000 y 500 euros. Está dirigido a personas físicas y jurídicas que no desarrollen actividad económica.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollen actividad económica.",
+  "cuantia": "3.500 euros en total (primer premio de 2.000 euros, segundo premio de 1.000 euros y tercer premio de 500 euros)",
+  "plazo": "Del 16 de noviembre de 2026 al 27 de noviembre de 2026",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Hallarse al corriente en el cumplimiento de obligaciones fiscales con la Hacienda Pública",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias con el Ayuntamiento de Alicante",
+   "Hallarse al corriente en el cumplimiento de obligaciones con la Seguridad Social"
+  ],
+  "tags": [
+   "fotografia",
+   "voluntariado",
+   "alicante",
+   "concurso",
+   "premios",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:40:02.099Z"
+ },
  "iaIntentos": 0
 }

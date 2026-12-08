@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:56.048Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención económica destinada a financiar las actividades y proyectos de los clubes deportivos locales en Paterna para la temporada 2026/2027. Cuenta con un presupuesto total de 46.200 euros y se distribuye en régimen de concurrencia competitiva basándose en el número de licencias. Está dirigida a entidades sin ánimo de lucro o clubes con convenio vigente en el municipio.",
+  "paraQuien": "Clubes deportivos locales de Paterna con convenio de colaboración vigente.",
+  "cuantia": "46.200 euros en total, calculada de forma proporcional según las licencias acreditadas de cada club.",
+  "plazo": "10 días naturales a partir del siguiente día hábil a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar domiciliado en Paterna.",
+   "Mantener un convenio de colaboración vigente en materia deportiva con el Ayuntamiento con una antigüedad mínima de una temporada deportiva.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Tramitar la solicitud a través de la sede electrónica del Ayuntamiento."
+  ],
+  "tags": [
+   "deportes",
+   "clubes",
+   "paterna",
+   "subvención",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:27:43.287Z"
+ },
  "iaIntentos": 0
 }

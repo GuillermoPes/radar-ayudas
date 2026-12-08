@@ -42,6 +42,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:58:54.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Principado de Asturias financia 25 becas para estancias de cooperación al desarrollo en distintos países dentro del Programa Juventud Asturiana Cooperante 2027. El importe global máximo de la ayuda es de 144.200 euros y está destinado a personas físicas que cumplan los requisitos de participación.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Importe global máximo de 144.200 euros (cuantías variables por destino entre 4.000 y 7.200 euros por plaza).",
+  "plazo": "Hasta el 4 de enero de 2027.",
+  "finSolicitud": "2027-01-04",
+  "requisitos": [
+   "Estar empadronado en alguno de los municipios de la Comunidad Autónoma del Principado de Asturias.",
+   "Acreditar la identidad y cumplir los requisitos de los artículos 13 y 14 de la Ley General de Subvenciones.",
+   "Aportar la documentación académica, currículum vitae y certificaciones de formación o experiencia exigidas.",
+   "Comprometerse a afrontar la diferencia entre el gasto total de la estancia y la beca concedida, así como disponer de los seguros obligatorios."
+  ],
+  "tags": [
+   "cooperación",
+   "becas",
+   "juventud",
+   "asturias",
+   "internacional",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T18:47:20.265Z"
+ },
  "iaIntentos": 0
 }

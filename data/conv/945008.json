@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:47:29.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Valencia premia el carácter sostenible de las fallas grandes e infantiles para las fallas de 2027. Financia iniciativas de descarbonización, economía circular y eficiencia energética mediante premios económicos de entre 400 y 6.000 euros.",
+  "paraQuien": "Comisiones falleras de la ciudad de Valencia integradas en la Junta Central Fallera.",
+  "cuantia": "Entre 400 euros y 6.000 euros según la categoría y el premio obtenido.",
+  "plazo": "20 días naturales a contar desde el siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una comisión fallera de la ciudad de Valencia sin ánimo de lucro e integrada en la Junta Central Fallera.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "Presentar proyectos inéditos construidos en material combustible que incluyan criterios de sostenibilidad.",
+   "Realizar la presentación telemática de la solicitud y la documentación requerida mediante firma electrónica."
+  ],
+  "tags": [
+   "fallas",
+   "sostenibilidad",
+   "valencia",
+   "premios",
+   "medio ambiente",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T17:20:20.804Z"
+ },
  "iaIntentos": 2
 }
