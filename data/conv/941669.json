@@ -77,6 +77,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:55.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Almatret financian gastos de autoempleo, inicio de actividad económica o creación de nuevos puestos de trabajo. Van dirigidas a personas físicas y jurídicas o autónomos que inicien actividad o contraten personal. La cuantía máxima es de hasta 5.000 euros por proyecto.",
+  "paraQuien": "Autónomos, personas físicas y jurídicas que inicien actividad económica o creen empleo en Almatret.",
+  "cuantia": "Máximo de 5.000 euros por proyecto emprenedor y ejercicio.",
+  "plazo": "A partir del día siguiente de la publicación en el BOP de Lleida hasta agotar existencias o el presupuesto.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber iniciado la actividad profesional o empresarial o creado un nuevo puesto de trabajo a partir del 1 de diciembre de 2024.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT, la TGSS y el Ayuntamiento de Almatret.",
+   "Disponer de domicilio fiscal o centro de trabajo en Almatret.",
+   "Presentar la solicitud normalizada junto con la documentación requerida y facturas justificativas."
+  ],
+  "tags": [
+   "autoempleo",
+   "emprendimiento",
+   "almatret",
+   "autónomos",
+   "empleo",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:57:10.021Z"
+ },
  "iaIntentos": 0
 }

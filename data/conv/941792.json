@@ -83,6 +83,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:14.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en régimen de concurrencia competitiva convocada por el Ayuntamiento de Boltaña para apoyar iniciativas culturales en el ejercicio 2026. Financia actividades de creación artística, artes escénicas y gestión cultural para pymes y autónomos en Huesca, con un presupuesto total de 1.000 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector cultural en Huesca.",
+  "cuantia": "1.000 euros de presupuesto total para la convocatoria.",
+  "plazo": "20 días naturales desde el día siguiente a la publicación de la convocatoria en el B.O.P.HU.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividad económica en sectores culturales como bibliotecas, archivos, museos, creación artística o artes escénicas.",
+   "Presentar la solicitud dentro del plazo establecido tras la publicación en el B.O.P.HU.",
+   "Justificar los gastos directamente relacionados con la actividad subvencionada."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "boltaña",
+   "huesca",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:54:07.715Z"
+ },
  "iaIntentos": 0
 }

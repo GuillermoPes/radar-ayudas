@@ -63,6 +63,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:25.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de San Fernando para fomentar la creación de nacimientos y belenes navideños por parte de particulares, entidades, comercios y centros educativos. Se premian la calidad artística y originalidad de las obras con cuantías de hasta 550 euros en la modalidad de entidades y comercios.",
+  "paraQuien": "Autónomos, pymes, entidades y particulares que desarrollen su actividad o instalen belenes en San Fernando.",
+  "cuantia": "Premios económicos de hasta 550 euros para la modalidad de entidades y comercios, además de premios especiales de colaboradores.",
+  "plazo": "Diez días hábiles contados desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia de Cádiz.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser de nueva creación para la edición convocada con El Portal como tema central.",
+   "Estar instalado en el lugar declarado en la solicitud.",
+   "Mantenerse expuesto y abierto al público en los periodos y horarios establecidos.",
+   "Formular la solicitud mediante el modelo oficial acompañado de declaración responsable."
+  ],
+  "tags": [
+   "navidad",
+   "belenes",
+   "cultura",
+   "comercio",
+   "san fernando",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:54:34.302Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:39.558Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a pymes y personas físicas para impulsar proyectos de ciclologística y reparto sostenible de última milla con tricicles en Sant Cugat del Vallès. Financia inversiones y gastos de funcionamiento relacionados con una cuantía total de 25.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollen actividad económica.",
+  "cuantia": "Máximo 25.000 euros (hasta el 50% del coste del proyecto mediante prorrateo).",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar relacionado con la ciclologística o distribución urbana de mercancías con bicicletas o tricicles de carga.",
+   "Incorporar una memoria técnica y un presupuesto que acrediten la viabilidad.",
+   "Prever la ejecución dentro del plazo establecido y disponer de recursos.",
+   "Cumplir la normativa vigente fiscal, laboral, ambiental y de seguridad."
+  ],
+  "tags": [
+   "ciclologistica",
+   "ultima milla",
+   "movilidad sostenible",
+   "sant cugat",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:51:09.510Z"
+ },
  "iaIntentos": 0
 }

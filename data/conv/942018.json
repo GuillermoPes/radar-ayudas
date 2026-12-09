@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:30.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia actuaciones dirigidas a incrementar la ecoeficiencia en la gestión de los residuos de competencia municipal en Galicia. Está destinada a entidades locales y personas jurídicas que no desarrollan actividad económica. Cuenta con un presupuesto total de 4.166.666,67 euros.",
+  "paraQuien": "Entidades locales de Galicia y personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "4.166.666,67 euros en total.",
+  "plazo": "Un (1) mes a contar desde el día siguiente a la publicación de la convocatoria en el DOG.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer al ámbito territorial de Galicia",
+   "Ser entidad local o persona jurídica que no desarrolla actividad económica",
+   "Realizar actuaciones para incrementar la ecoeficiencia en la gestión de residuos"
+  ],
+  "tags": [
+   "residuos",
+   "ecoeficiencia",
+   "galicia",
+   "medio ambiente",
+   "ayudas"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:50:08.795Z"
+ },
  "iaIntentos": 0
 }

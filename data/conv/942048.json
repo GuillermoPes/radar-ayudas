@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:24.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas económicas del Ayuntamiento de Portugalete para hacer frente a gastos de consumo de agua y aseguramiento de la vivienda habitual. Destinada a personas empadronadas con escasos recursos económicos. La cuantía máxima es de 250 euros por beneficiario.",
+  "paraQuien": "Vecinas y vecinos del municipio de Portugalete con escasos recursos económicos.",
+  "cuantia": "Máximo de 250 euros por ayuda concedida.",
+  "plazo": "Un mes desde el día siguiente de la publicación de la convocatoria en el Boletín Oficial de Bizkaia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Portugalete con una antigüedad mínima de un año.",
+   "Mantener residencia efectiva en la vivienda habitual durante el periodo cuyos gastos son subvencionables.",
+   "No superar los límites establecidos de ingresos familiares netos y de patrimonio según el número de miembros.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "portugalete",
+   "ayudas sociales",
+   "vivienda",
+   "agua"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:49:15.569Z"
+ },
  "iaIntentos": 0
 }

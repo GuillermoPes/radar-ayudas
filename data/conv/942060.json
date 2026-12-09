@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:18.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actuaciones de innovación digital, tecnológica y social para apoyar la cooperación al desarrollo y la educación global. Va dirigida a agrupaciones de entidades que cumplan los requisitos de experiencia y adhesión al código ético. La cuantía por actuación oscila entre 100.000 y 500.000 euros.",
+  "paraQuien": "Entidades agrupadas sin personalidad jurídica que incluyan empresas o instituciones.",
+  "cuantia": "Entre 100.000,00 y 500.000,00 euros por actuación, sin superar el 80% del coste total.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el DOGC, ampliado hasta el 23 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Presentar la solicitud de forma telemática adjuntando proyecto narrativo, presupuesto y matriz de planificación.",
+   "Las empresas de la agrupación no pueden constar en la base de datos de empresas cómplices de asentamientos en territorio ocupado de Palestina y deben estar adheridas al Decálogo de conducta ética de ACCIÓ.",
+   "La entidad líder de la línea 1 debe acreditar un mínimo de dos años de experiencia en soluciones tecnológicas para el desarrollo sostenible o soberanía y justicia digital.",
+   "Las actuaciones deben tener una duración mínima de 3 meses y máxima de 36 meses."
+  ],
+  "tags": [
+   "innovación digital",
+   "cooperación",
+   "subvención",
+   "tecnología",
+   "cataluña",
+   "desarrollo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:48:51.249Z"
+ },
  "iaIntentos": 0
 }

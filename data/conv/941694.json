@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:46.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Laguna de Duero financia actividades culturales, deportivas, docentes, juveniles, sanitarias, de ocio y servicios sociales realizadas en 2026. Está dirigida a entidades ciudadanas y asociaciones locales sin ánimo de lucro para fomentar el asociacionismo. La cuantía máxima por beneficiario es de 2.000 euros.",
+  "paraQuien": "Entidades y asociaciones sin finalidad de lucro domiciliadas en Laguna de Duero e inscritas en el Registro Municipal de Asociaciones.",
+  "cuantia": "Máximo 2.000 euros por beneficiario, dentro de un presupuesto global de 25.000 euros.",
+  "plazo": "10 días naturales a partir del día siguiente al de la publicación en el BOP de Valladolid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar domiciliado en el municipio de Laguna de Duero.",
+   "Estar inscrito en el Registro Municipal de Entidades Ciudadanas.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud telemáticamente a través de la sede electrónica del Ayuntamiento."
+  ],
+  "tags": [
+   "ayudas",
+   "subvenciones",
+   "laguna de duero",
+   "asociaciones",
+   "participacion ciudadana",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:56:36.144Z"
+ },
  "iaIntentos": 0
 }

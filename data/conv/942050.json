@@ -128,6 +128,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:23.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar parte de la renta del alquiler de la vivienda habitual y permanente en el municipio de Sant Joan de Labritja para los meses de agosto, septiembre y octubre de 2026. La cuantía total máxima de la convocatoria es de 127.550 euros.",
+  "paraQuien": "Personas físicas mayores de edad titulares de un contrato de alquiler de vivienda en Sant Joan de Labritja que cumplan los requisitos de ingresos y empadronamiento.",
+  "cuantia": "Hasta 2,5 veces la renta de referencia con un límite de 1.800 euros para menores de 35 años o mayores de 65, y hasta 2 veces con un límite de 1.600 euros para personas de 36 a 64 años.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Sant Joan de Labritja con una antigüedad de al menos 4 años ininterrumpidos o 5 años dentro de los 8 anteriores.",
+   "Que la renta mensual pactada sea igual o inferior a 1.600 euros.",
+   "Que los ingresos de la unidad de convivencia sean inferiores a 33.600 euros anuales para un solo miembro o a 58.800 euros para dos o más.",
+   "Estar al corriente en el pago de las rentas y de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "ayudas",
+   "sant joan de labritja",
+   "baleares",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:49:01.978Z"
+ },
  "iaIntentos": 0
 }

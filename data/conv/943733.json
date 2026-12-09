@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:27.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas municipales del Ayuntamiento de Bocairent para estimular la actividad emprendedora cubriendo diversos gastos de puesta en marcha y funcionamiento. Van dirigidas a pymes y personas físicas que hayan iniciado una actividad económica recientemente. El presupuesto total de la convocatoria es de 10.000 euros.",
+  "paraQuien": "Personas físicas y pymes que hayan dado de alta una actividad económica entre el 1 de noviembre de 2025 y el 30 de octubre de 2026.",
+  "cuantia": "Importe máximo global de la convocatoria de 10.000,00 euros.",
+  "plazo": "Del 25/11/2026 al 03/12/2026",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Haber dado de alta una actividad económica entre el 1 de noviembre de 2025 y el 30 de octubre de 2026.",
+   "Destinar la ayuda a gastos subvencionables como cuotas a la seguridad social, puesta en funcionamiento, asesoría, alquileres o equipamiento."
+  ],
+  "tags": [
+   "bocairent",
+   "emprendedores",
+   "autónomos",
+   "valencia",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:44:09.152Z"
+ },
  "iaIntentos": 0
 }

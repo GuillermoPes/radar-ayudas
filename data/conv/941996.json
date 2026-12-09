@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:37.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa financia los costes de funcionamiento, gestión y dinamización de los espacios de trabajo de la Rede Provincial de Coworking de la Diputación de A Coruña. Está dirigido a ayuntamientos y entidades sin ánimo de lucro titulares de estos espacios para el año 2027. La cuantía cubre hasta el 50% del presupuesto de gastos con un límite de 27.000 euros por espacio.",
+  "paraQuien": "Ayuntamientos y entidades sin ánimo de lucro titulares de espacios de trabajo adheridos a la Rede Provincial de Coworking de A Coruña.",
+  "cuantia": "Máximo 27.000,00 € por espacio de trabajo (hasta el 50% del presupuesto subvencionable).",
+  "plazo": "Desde las 09:00 horas del 20 de noviembre de 2026 hasta las 14:00 horas del 18 de diciembre de 2026.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ser titular de un centro de trabajo adherido a la Rede Provincial de Coworking de la Diputación de A Coruña en el momento de la publicación.",
+   "Presentar la solicitud por vía telemática a través de la plataforma SUBTEL.",
+   "Destinar la ayuda a gastos corrientes estrictamente necesarios para la gestión, funcionamiento y dinamización del espacio.",
+   "Cumplir con las obligaciones de publicidad e identidad visual de la Rede Provincial y del Plan de Emprego Local."
+  ],
+  "tags": [
+   "coworking",
+   "a coruña",
+   "empleo local",
+   "subvención",
+   "dinamización"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:51:00.454Z"
+ },
  "iaIntentos": 0
 }

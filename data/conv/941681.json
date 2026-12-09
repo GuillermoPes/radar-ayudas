@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:52.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a colegios de educación infantil y primaria sostenidos con fondos públicos en Laguna de Duero para financiar actividades extraescolares, material higiénico-sanitario, libros y material educativo durante el curso 2026-2027. El presupuesto total asciende a 30.000 euros y se reparte de forma proporcional al número de alumnos matriculados en cada centro solicitante.",
+  "paraQuien": "Colegios sostenidos con fondos públicos de Educación Infantil y Primaria de Laguna de Duero.",
+  "cuantia": "30.000,00 euros en total, repartidos proporcionalmente según el número de alumnos matriculados.",
+  "plazo": "10 días naturales a partir del día siguiente al de la publicación de esta convocatoria en el Boletín Oficial de la Provincia de Valladolid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un colegio sostenido con fondos públicos de Infantil y Primaria en el municipio de Laguna de Duero.",
+   "Desarrollar actividades extraescolares, adquisición de material higiénico-sanitario, libros o material educativo contemplados en los Proyectos Educativos de Centro para el curso 2026-2027.",
+   "Presentar la solicitud y la documentación requerida de forma telemática a través de la sede electrónica del Ayuntamiento.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educación",
+   "colegios",
+   "subvención",
+   "laguna de duero",
+   "ayuntamiento",
+   "extraescolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:56:54.927Z"
+ },
  "iaIntentos": 0
 }

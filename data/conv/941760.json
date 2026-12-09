@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:28.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia obras de mejora del ornato en fachadas, restauración de elementos ornamentales y proyectos de iluminación eficiente en edificios residenciales de Zaragoza. Está dirigida a comunidades de propietarios, agrupaciones y propietarios únicos. Las ayudas cubren hasta el 45% del presupuesto subvencionable con límites máximos según el tipo de actuación.",
+  "paraQuien": "Comunidades de propietarios, agrupaciones de comunidades y propietarios únicos de edificios residenciales en Zaragoza.",
+  "cuantia": "Hasta el 45% del coste subvencionable, con límites máximos de 40.000 € para limpieza y tratamientos en muros o carpinterías, 10.000 € para restauración de elementos ornamentales y 10.000 € para iluminación ornamental eficiente.",
+  "plazo": "90 días naturales a contar desde la publicación de las bases en el Boletín Oficial de la Provincia de Zaragoza (BOPZ).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Edificios situados en los ámbitos de actuación delimitados en Zaragoza.",
+   "Contar con ITE favorable (en su caso) y Libro del Edificio Existente (LEEX) o informe que verifique ausencia de deficiencias en conservación y eficiencia energética.",
+   "Acuerdo de la comunidad de propietarios adoptado por la mayoría requerida por la Ley de Propiedad Horizontal.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social y sin deudas pendientes con el Ayuntamiento de Zaragoza."
+  ],
+  "tags": [
+   "fachadas",
+   "zaragoza",
+   "rehabilitacion",
+   "comunidad propietarios",
+   "ayudas",
+   "ornato"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:54:48.631Z"
+ },
  "iaIntentos": 0
 }

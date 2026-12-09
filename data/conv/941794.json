@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:13.532Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso \"Cuidamos nuestro barrio\" en Utrera para premiar el esfuerzo y civismo vecinal en la conservación de zonas verdes. Va dirigida a asociaciones de vecinos y reparte un total de 15.000 euros en cinco premios para destinar a actividades de convivencia.",
+  "paraQuien": "Asociaciones de vecinos de Utrera y sus pedanías.",
+  "cuantia": "15.000,00 € en total (1º Premio: 4.500 €, 2º Premio: 3.000 €, 3º, 4º y 5º Premio: 2.500 € cada uno).",
+  "plazo": "Plazo de 7 días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Entidades Ciudadanas con los datos actualizados y tener justificadas las subvenciones anteriores del Ayuntamiento.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y con la Hacienda municipal.",
+   "No estar incursa en las circunstancias que impiden obtener la condición de beneficiaria según la Ley General de Subvenciones.",
+   "Disponer de certificados negativos del Registro Central de Delincuentes Sexuales para personal y voluntarios que trabajen con menores."
+  ],
+  "tags": [
+   "ayudas",
+   "vecinos",
+   "medio ambiente",
+   "utrera",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:53:59.985Z"
+ },
  "iaIntentos": 0
 }

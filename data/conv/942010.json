@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:32.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia una campaña de apoyo al comercio local en Fuente Álamo mediante la entrega de rascas con premios directos a los clientes. Va dirigida a los establecimientos comerciales del municipio con una dotación presupuestaria total de 3.340 euros.",
+  "paraQuien": "Comercios y empresas con establecimiento en el término municipal de Fuente Álamo de Murcia.",
+  "cuantia": "Dotación total de 3.340 euros. Incluye 300 rascas de 5 puntos (1.500 €), 109 rascas de 10 puntos (1.090 €) y 50 rascas de 15 puntos (750 €). Cada punto equivale a 1 euro.",
+  "plazo": "Hasta el 19 de noviembre de 2026.",
+  "finSolicitud": "2026-11-19",
+  "requisitos": [
+   "Tener el establecimiento afecto a la actividad económica en el término municipal de Fuente Álamo de Murcia.",
+   "Estar al corriente en el cumplimiento de obligaciones con la Seguridad Social, la Agencia Tributaria y el Ayuntamiento.",
+   "Estar en posesión de la correspondiente licencia de apertura o haber presentado declaración responsable o comunicación previa.",
+   "Presentar el formulario de inscripción y la documentación requerida a través de la Sede Electrónica del Ayuntamiento."
+  ],
+  "tags": [
+   "comercio local",
+   "ayudas",
+   "fuente álamo",
+   "subvención",
+   "black friday"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:50:37.343Z"
+ },
  "iaIntentos": 0
 }

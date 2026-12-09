@@ -86,6 +86,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:05.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la participación de empresas murcianas del sector hortofrutícola en la feria Fruit Logistica 2027 en Alemania. Está dirigida a pymes y autónomos del sector con una cuantía máxima de hasta 7.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica del sector hortofrutícola en Murcia.",
+  "cuantia": "Hasta 7.000 euros de subvención bruta, con una intensidad del 70%.",
+  "plazo": "Hasta 8 días hábiles a partir del siguiente a la publicación de extracto de la convocatoria en el BORM.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Pertenecer al sector hortofrutícola y actividades conexas con CNAE elegible.",
+   "Desarrollar la actividad económica en la Región de Murcia.",
+   "Presentar la solicitud telemáticamente con certificado electrónico.",
+   "Abonar la cuota de participación inicial de 3.000 euros más 21% IVA."
+  ],
+  "tags": [
+   "murcia",
+   "internacionalizacion",
+   "hortofruticola",
+   "feria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:58:34.253Z"
+ },
  "iaIntentos": 0
 }

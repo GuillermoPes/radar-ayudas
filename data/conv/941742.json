@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:32.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar gastos de inversión en políticas de género en 2027. Va dirigido a entidades privadas sin ánimo de lucro en la provincia y concede un máximo de 28.000 euros por beneficiaria.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro con sede en la provincia de A Coruña o que realicen las actividades en su ámbito territorial.",
+  "cuantia": "Máximo de 28.000 euros por ayuda, dentro de un presupuesto total de la convocatoria de 60.000 euros.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida como entidad sin ánimo de lucro e inscrita en el registro público correspondiente.",
+   "No estar incursa en prohibiciones para obtener subvenciones ni haber sido sancionada por discriminación.",
+   "Disponer de las autorizaciones administrativas necesarias para las actividades.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "igualdad",
+   "genero",
+   "a coruña",
+   "subvencion",
+   "inversion",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:55:11.892Z"
+ },
  "iaIntentos": 0
 }

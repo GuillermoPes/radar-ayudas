@@ -68,6 +68,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:37.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica y técnica destinada a entidades sin actividad económica en la provincia de Almería para el bienestar animal durante el periodo 2026-2027. Cuenta con un presupuesto total de 802.000 euros en régimen de concurrencia competitiva. Las solicitudes deben presentarse entre el 16 de noviembre y el 30 de noviembre de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en Almería.",
+  "cuantia": "802.000 euros",
+  "plazo": "Del 16 de noviembre de 2026 al 30 de noviembre de 2026",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Desarrollar la actuación en la provincia de Almería",
+   "Cumplir con los requisitos del sector de actividades sanitarias, servicios sociales o agricultura, ganadería, silvicultura y pesca"
+  ],
+  "tags": [
+   "bienestar animal",
+   "almería",
+   "diputación",
+   "subvención",
+   "ganadería"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:55:48.236Z"
+ },
  "iaIntentos": 0
 }

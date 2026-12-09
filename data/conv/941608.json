@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:11.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona rutas de transporte universitario en la Comunitat Valenciana para el curso académico 2025-2026. Está dirigida a ayuntamientos, asociaciones, cooperativas y empresas de transporte, contando con un presupuesto global máximo de 200.000 euros.",
+  "paraQuien": "Ayuntamientos, asociaciones de estudiantes, cooperativas y empresas de transporte público regular en la Comunitat Valenciana.",
+  "cuantia": "Importe global máximo de 200.000,00 euros distribuido de forma proporcional según distancia, ponderación y número de estudiantes.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de su publicación en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Distancia entre la población de origen y el campus de destino entre 20 km y 90 km.",
+   "Duración del trayecto no superior a 90 minutos.",
+   "Prestar el servicio durante la totalidad de los períodos lectivos del curso académico 2025-2026.",
+   "Aplicar un descompte mínimo del 25% a los estudiantes universitarios en el caso de empresas de transportes."
+  ],
+  "tags": [
+   "transporte",
+   "universidad",
+   "valencia",
+   "ayudas",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T00:00:29.838Z"
+ },
  "iaIntentos": 0
 }

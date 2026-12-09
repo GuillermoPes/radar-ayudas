@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:14.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas directas dirigidas a personas empadronadas en Portugalete que constituyan una familia numerosa. Su objetivo es apoyar a estas unidades familiares con una cuantía máxima de 200 euros por beneficiario. La gestión corresponde al Ayuntamiento de Portugalete.",
+  "paraQuien": "Personas empadronadas en Portugalete que formen parte de una familia numerosa.",
+  "cuantia": "Máximo de 200 € por ayuda.",
+  "plazo": "Un mes desde el día siguiente de la publicación de la convocatoria en el Boletín Oficial de Bizkaia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Portugalete con una antigüedad mínima de un año.",
+   "Ser miembro titular del Título Oficial de Familia Numerosa actualizado.",
+   "No superar el límite de ingresos familiares netos establecido en las bases reguladoras.",
+   "Estar al corriente en el pago de impuestos y tasas municipales."
+  ],
+  "tags": [
+   "familia numerosa",
+   "portugalete",
+   "ayuntamiento",
+   "ayuda social",
+   "bizkaia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:48:18.428Z"
+ },
  "iaIntentos": 0
 }

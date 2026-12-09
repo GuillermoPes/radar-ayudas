@@ -50,6 +50,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:44.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ibias convoca ayudas económicas para financiar la organización, promoción y difusión de fiestas y eventos populares realizados durante el año 2026. Está dirigida a personas físicas empadronadas y asociaciones sin ánimo de lucro o comisiones de festejos. El presupuesto total es de 1.500 euros, con un límite máximo de 300 euros por beneficiario.",
+  "paraQuien": "Personas físicas empadronadas en Ibias y asociaciones o comisiones de festejos inscritas.",
+  "cuantia": "Máximo 300,00 euros por beneficiario, dentro de un presupuesto total de 1.500,00 euros.",
+  "plazo": "Diez (10) días hábiles a contar desde el día siguiente a la publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el Concejo de Ibias con una antigüedad mínima de dos años y ser mayor de 16 años (personas físicas).",
+   "Estar inscritas en el Registro Municipal de Asociaciones (asociaciones y comisiones de festejos).",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la documentación específica incluyendo memoria y presupuesto de las actividades."
+  ],
+  "tags": [
+   "ayuntamiento de ibias",
+   "fiestas populares",
+   "subvencion",
+   "asturias",
+   "eventos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:56:24.582Z"
+ },
  "iaIntentos": 0
 }

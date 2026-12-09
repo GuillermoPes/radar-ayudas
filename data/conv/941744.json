@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:31.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria ofrece una prestación económica de pago único para apoyar a las unidades familiares y fomentar la natalidad y el empadronamiento en el municipio. Está dirigida a progenitores o adoptantes con residencia en la localidad y otorga 150 euros por cada hijo nacido o adoptado a partir del 1 de enero de 2026.",
+  "paraQuien": "Progenitores o adoptantes empadronados en el Ayuntamiento de Puente de Domingo Flórez.",
+  "cuantia": "150,00 euros por hijo nacido o adoptado.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP de León hasta el 12 de enero de 2027.",
+  "finSolicitud": "2027-01-12",
+  "requisitos": [
+   "Estar empadronado en el Ayuntamiento de Puente de Domingo Flórez en el momento de la solicitud con una antigüedad mínima de un año al menos en uno de los progenitores.",
+   "Inscribir al recién nacido o adoptado en el padrón municipal de habitantes del municipio.",
+   "Comprometerse a mantener el empadronamiento y la residencia efectiva en el municipio durante un periodo mínimo de dos años.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias, de Seguridad Social y con la Hacienda Local."
+  ],
+  "tags": [
+   "natalidad",
+   "ayuntamiento",
+   "fomento",
+   "familia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:55:05.712Z"
+ },
  "iaIntentos": 0
 }

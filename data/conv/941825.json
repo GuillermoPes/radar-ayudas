@@ -42,6 +42,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:07.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Castillo de Locubín convoca el VII Concurso internacional de escultura Pablo Rueda para premiar la mejor propuesta artística en homenaje a Manuel Peñalver. La persona ganadora ejecutará la obra a tamaño real para su instalación permanente en el Parque Municipal. Se concede un premio único de 8.000 euros.",
+  "paraQuien": "Personas físicas mayores de edad, españolas o extranjeras, que acrediten solvencia técnica o profesional.",
+  "cuantia": "8.000 euros",
+  "plazo": "10 días hábiles desde su publicación",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de edad con plena capacidad de obrar y acreditar solvencia técnica o profesional mediante currículum.",
+   "Presentar una propuesta original e inédita que evoque la figura o legado del homenajeado.",
+   "Aportar solicitud, declaración responsable, DNI o pasaporte y currículum artístico en el sobre A, y memoria, documentación gráfica, presupuesto y maqueta en el sobre B.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones."
+  ],
+  "tags": [
+   "escultura",
+   "arte",
+   "cultura",
+   "concurso",
+   "premio",
+   "artistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:53:27.847Z"
+ },
  "iaIntentos": 0
 }

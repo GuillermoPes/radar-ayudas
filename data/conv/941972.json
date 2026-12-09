@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:44.533Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas destinadas a asociaciones taurinas para financiar proyectos de apoyo y fomento de la tauromaquia en la Región de Murcia. El presupuesto total asciende a 75.000 euros con un límite máximo de 8.000 euros por beneficiario. Las actividades subvencionables incluyen conferencias, coloquios y jornadas de divulgación cultural.",
+  "paraQuien": "Asociaciones taurinas de la Región de Murcia.",
+  "cuantia": "Importe máximo de 75.000 euros en total, con un límite de hasta 8.000 euros por beneficiario y sin superar el 75 por ciento del presupuesto del proyecto.",
+  "plazo": "20 días hábiles desde el día siguiente al de la publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro de Asociaciones de la Región de Murcia.",
+   "Haber desarrollado actividades relacionadas con el objeto de la subvención en el plazo de un año anterior al plazo de finalización de solicitudes.",
+   "Estar al corriente de las obligaciones tributarias y sociales.",
+   "No tener pendientes obligaciones de reintegro de subvenciones anteriores de la Comunidad Autónoma."
+  ],
+  "tags": [
+   "tauromaquia",
+   "murcia",
+   "asociaciones",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:51:43.498Z"
+ },
  "iaIntentos": 0
 }

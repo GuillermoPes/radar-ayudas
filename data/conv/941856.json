@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:06.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Santa María de Cayón convoca subvenciones destinadas a actividades de promoción y fomento del deporte y la actividad física durante el año 2026. La ayuda cuenta con un presupuesto total de 37.905 euros dirigido a personas físicas y asociaciones deportivas sin actividad económica. El plazo de presentación de solicitudes está abierto desde el 13 de noviembre hasta el 26 de noviembre de 2026.",
+  "paraQuien": "Personas físicas y asociaciones deportivas que no desarrollan actividad económica en Santa María de Cayón.",
+  "cuantia": "37905 euros de presupuesto total para la convocatoria.",
+  "plazo": "Del 13 de noviembre de 2026 al 26 de noviembre de 2026.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y fiscales con el Ayuntamiento.",
+   "Presentar un programa detallado o calendario de competiciones con presupuesto desglosado.",
+   "Aportar declaración responsable de otras subvenciones solicitadas o percibidas para el mismo fin.",
+   "Disponer de licencias federativas en caso de concurrir a competiciones oficiales."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "cantabria",
+   "ayuntamiento",
+   "2026",
+   "actividad fisica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:53:21.392Z"
+ },
  "iaIntentos": 0
 }

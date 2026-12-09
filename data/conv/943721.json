@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:36.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención directa excepcional otorgada por el Ayuntamiento de Alcobendas a favor de UNICEF para financiar el proyecto de respuesta de emergencia en Venezuela. El importe asciende a 45.000 euros con cargo al presupuesto de 2026.",
+  "paraQuien": "UNICEF",
+  "cuantia": "45.000,00 euros",
+  "plazo": "Del 2026-01-01 al 2026-10-31",
+  "finSolicitud": "2026-10-31",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Formar parte de la entidad beneficiaria designada nominativamente"
+  ],
+  "tags": [
+   "alcobendas",
+   "unicef",
+   "emergencia",
+   "subvención",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:44:29.889Z"
+ },
  "iaIntentos": 0
 }

@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:43.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para la preparación y aplicación de los Planes de Producción y Comercialización de las organizaciones de productores pesqueros y sus asociaciones, con un presupuesto total de 22.452.000 euros. Financia costes derivados de dichos planes e incluye la posibilidad de solicitar anticipos de entre un 25 y un 34,1% del importe aprobado. Va dirigida a las entidades del sector pesquero que cumplan los requisitos de admisibilidad establecidos.",
+  "paraQuien": "Organizaciones de productores pesqueros y sus asociaciones de ámbito nacional y trasnacional.",
+  "cuantia": "22.452.000 euros de presupuesto total, con anticipos de entre un 25 y un 34,1% del importe aprobado.",
+  "plazo": "Siete días hábiles para anticipos y quince días hábiles para la concesión tras su justificación a partir del día siguiente a la publicación del extracto en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Reunir los requisitos de admisibilidad del artículo 11 del Reglamento (UE) 2021/1139 (FEMPA).",
+   "Estar al corriente de las obligaciones tributarias con la AEAT y de pago con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley 38/2003 General de Subvenciones.",
+   "Disponer de los recursos financieros necesarios para cubrir los costes de funcionamiento y mantenimiento de las operaciones."
+  ],
+  "tags": [
+   "pesca",
+   "acuicultura",
+   "fempa",
+   "comercializacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:51:36.553Z"
+ },
  "iaIntentos": 0
 }

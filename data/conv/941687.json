@@ -55,6 +55,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:49.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de obras hidráulicas de iniciativa privada, incluyendo construcción, ampliación, mejora, reparación o mantenimiento de infraestructuras de agua. Está destinada a personas físicas, jurídicas y autónomos en la isla de La Palma. El presupuesto total de la convocatoria asciende a 600.000 euros.",
+  "paraQuien": "Personas físicas y jurídicas, autónomos y grandes empresas que justifiquen interés en ejecutar obras hidráulicas en La Palma.",
+  "cuantia": "Presupuesto total de 600.000,00 euros, con un presupuesto máximo admisible por solicitud de 120.000,00 euros.",
+  "plazo": "Dos meses a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Canarias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias, fiscales y con la Seguridad Social, sin deudas con el Cabildo ni con el Consejo Insular de Aguas de La Palma.",
+   "No estar inhabilitado para recibir ayudas o subvenciones de la Administración Pública.",
+   "No haber dado comienzo a las obras o haber ejecutado menos del treinta por ciento de su presupuesto en el momento de la solicitud.",
+   "Presentar una única solicitud de auxilio económico por peticionario."
+  ],
+  "tags": [
+   "aguas",
+   "la palma",
+   "obras hidráulicas",
+   "autónomos",
+   "pymes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:56:46.988Z"
+ },
  "iaIntentos": 0
 }

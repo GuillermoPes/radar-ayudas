@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:39.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Badajoz financia el diseño del cartel anunciador del Carnaval de Badajoz 2027. Otorga un premio único de 1.500 euros a personas físicas orientadas a actividades artísticas. El plazo de presentación finaliza el 4 de diciembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1500 euros",
+  "plazo": "Desde el 17 de noviembre de 2026 hasta el 4 de diciembre de 2026 a las 13:00 horas",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Presentar el cartel anunciador conforme a las bases",
+   "Ser persona física que no desarrolla actividad económica"
+  ],
+  "tags": [
+   "carnaval",
+   "badajoz",
+   "cartel",
+   "arte",
+   "premio",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:55:53.028Z"
+ },
  "iaIntentos": 0
 }

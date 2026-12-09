@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:58.560Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Jumilla subvenciona los gastos de transporte a universidades y centros de enseñanza situados fuera de la localidad. Está dirigida a estudiantes que deben desplazarse para cursar sus estudios. El presupuesto total asciende a 50.100 euros.",
+  "paraQuien": "Estudiantes que se desplazan fuera de Jumilla para cursar estudios universitarios o en otros centros de enseñanza.",
+  "cuantia": "50.100 euros de presupuesto total.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en un centro de enseñanza situado fuera del municipio de Jumilla.",
+   "Presentar el DNI del solicitante o tutor legal.",
+   "Aportar certificado del número IBAN de la cuenta bancaria.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "universidad",
+   "jumilla",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:53:02.565Z"
+ },
  "iaIntentos": 0
 }

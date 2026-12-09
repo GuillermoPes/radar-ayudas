@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:56.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Departamento de Educación subvenciona actividades culturales en euskera (teatro, canto, musical, bertsolarismo o poesía) realizadas fuera del horario escolar por alumnado no universitario en Navarra. Financia hasta el 70 % del gasto presupuestado aceptado con un límite máximo de 5.000 euros por entidad, dentro de un presupuesto total de 20.000 euros.",
+  "paraQuien": "APYMAS, Fundaciones, Federaciones y Sociedades Cooperativas de Iniciativa Social del ámbito educativo en Navarra.",
+  "cuantia": "Máximo del 70 % del gasto presupuestado aceptado, con un límite de hasta 5.000 euros por entidad.",
+  "plazo": "1 mes desde el día siguiente a la publicación de esta convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el registro de asociaciones y fundaciones del Gobierno de Navarra.",
+   "Estar al corriente de las obligaciones fiscales y de Seguridad Social.",
+   "No tener suscrito un convenio de colaboración o contratación con el Departamento de Educación para el mismo proyecto.",
+   "Disponer de certificaciones negativas del Registro Central de delincuentes sexuales para el personal en contacto habitual con menores."
+  ],
+  "tags": [
+   "euskera",
+   "cultura",
+   "navarra",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:57:18.478Z"
+ },
  "iaIntentos": 0
 }

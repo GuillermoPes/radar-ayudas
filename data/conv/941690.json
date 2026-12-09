@@ -59,6 +59,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:47.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Ourense destinadas a asociaciones vecinales para financiar su funcionamiento y la ejecución de programas o actividades de apoyo al asociacionismo. El presupuesto total de la convocatoria es de 100.000 euros.",
+  "paraQuien": "Asociaciones de vecinos con personalidad jurídica propia en Ourense.",
+  "cuantia": "Máximo del 75% del presupuesto del proyecto y hasta 4.000 euros por solicitante.",
+  "plazo": "Diez días hábiles desde el día siguiente de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Tener personalidad jurídica propia como asociación de vecinos.",
+   "Cumplir los requisitos del artículo 3 de la Ordenanza General de Subvenciones.",
+   "Presentar la solicitud mediante sede electrónica."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "ourense",
+   "asociaciones",
+   "vecinos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:56:39.763Z"
+ },
  "iaIntentos": 0
 }

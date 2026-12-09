@@ -91,6 +91,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:17.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en concurrencia competitiva del Ayuntamiento de Boltaña destinada a financiar programas y actividades de asociaciones locales. El presupuesto total de la convocatoria es de 2.000 euros.",
+  "paraQuien": "Asociaciones y personas jurídicas sin actividad económica del municipio de Boltaña.",
+  "cuantia": "2.000 euros en total para la convocatoria.",
+  "plazo": "20 días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el B.O.P.HU.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y de seguridad social.",
+   "Estar al corriente con la Hacienda municipal.",
+   "Ser persona jurídica que no desarrolla actividad económica."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "boltaña",
+   "asociaciones",
+   "cultura",
+   "deportes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:54:14.337Z"
+ },
  "iaIntentos": 0
 }

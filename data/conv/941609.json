@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:10.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Laguna de Duero financia actuaciones para la mejora de la movilidad en la vivienda habitual de personas en situación de dependencia. Va dirigida a personas físicas que no desarrollan actividad económica, con un presupuesto total de 20.000 euros.",
+  "paraQuien": "Personas físicas en situación de dependencia que no desarrollan actividad económica.",
+  "cuantia": "20.000 euros en total para la convocatoria.",
+  "plazo": "15 días naturales a contar desde el día siguiente de la fecha de publicación en el BOPVA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en situación de dependencia.",
+   "Cumplir las condiciones previstas en la base quinta de la convocatoria.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones.",
+   "Solicitar ayuda para conceptos de mejora de movilidad en la vivienda."
+  ],
+  "tags": [
+   "dependencia",
+   "movilidad",
+   "vivienda",
+   "ayuntamiento",
+   "valladolid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T00:00:22.462Z"
+ },
  "iaIntentos": 0
 }

@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:06.560Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del XIX Concurso de Belenes de Navidad 2026 organizada por el Ayuntamiento de Aguilar de la Frontera para premiar las mejores construcciones belenísticas. Dirigida a personas físicas y jurídicas que no desarrollan actividad económica, otorga premios económicos de hasta 290 euros.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica (asociaciones, colectivos, etc.).",
+  "cuantia": "Primer premio: 290 euros. Segundo premio: 250 euros. Tercer premio: 200 euros. Accésits de 100 euros (máximo 12).",
+  "plazo": "20 días naturales a contar desde el día siguiente a la publicación de las bases en el Boletín Oficial de la Provincia (BOP).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar la solicitud de inscripción mediante Registro General o telemático en la sede electrónica del Ayuntamiento.",
+   "Las asociaciones participantes deben estar legalmente constituidas e inscritas en el Registro Municipal de Asociaciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Permitir la visita del jurado calificador entre los días 9 y 10 de diciembre de 2026."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "belenes",
+   "cultura",
+   "aguilar de la frontera",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:58:41.003Z"
+ },
  "iaIntentos": 0
 }

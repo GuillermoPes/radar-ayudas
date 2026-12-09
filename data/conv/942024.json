@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:27.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Cáceres convoca incentivos económicos para premiar la excelencia académica y las mejores soluciones a retos empresariales dentro del proyecto 100Kairós. Está dirigido a participantes desempleados que hayan completado con éxito la formación y práctica del programa. El presupuesto total asciende a 10.000 euros distribuidos en dos modalidades.",
+  "paraQuien": "Personas participantes en el proyecto 100Kairós que hayan completado el itinerario formativo y práctico.",
+  "cuantia": "10.000,00 € en total, con premios de hasta 2.500,00 € según la posición y modalidad.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Cáceres.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Haber alcanzado una asistencia mínima del 70% del total de horas lectivas.",
+   "Haber obtenido evaluación positiva en todos los módulos formativos y en el reto empresarial.",
+   "Haber completado el Itinerario de Acompañamiento Personalizado y realizado el Plan de Acción para la Empleabilidad (PAE).",
+   "Figurar entre los tres mejores expedientes académicos o haber desarrollado una de las tres soluciones de mayor impacto."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "emprendimiento",
+   "cáceres",
+   "subvención",
+   "digitalización"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:49:51.791Z"
+ },
  "iaIntentos": 0
 }

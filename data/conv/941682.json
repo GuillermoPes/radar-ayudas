@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:51.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de San Esteban de Gormaz convoca subvenciones destinadas a financiar obras de mejora de infraestructuras y equipamientos en sus 18 pedanías. El presupuesto total es de 25.000 euros para asociaciones vecinales de la zona.",
+  "paraQuien": "Asociaciones de Vecinos de las 18 pedanías de San Esteban de Gormaz.",
+  "cuantia": "25.000,00 euros en total, repartidos en función del número de habitantes de cada localidad.",
+  "plazo": "15 días naturales desde la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de Asociaciones del Ayuntamiento de San Esteban de Gormaz.",
+   "Estar al corriente de pago con el Ayuntamiento, Seguridad Social y Hacienda Pública.",
+   "No tener pendientes de justificación subvenciones municipales de ejercicios anteriores."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "san esteban de gormaz",
+   "asociaciones vecinales",
+   "infraestructuras",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:56:50.870Z"
+ },
  "iaIntentos": 0
 }

@@ -56,6 +56,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:20.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones en régimen de concurrencia competitiva para los concursos navideños de belenes, fachadas y balcones en Alcalá la Real. El objetivo es incentivar la participación ciudadana, la conservación de las tradiciones locales y el embellecimiento urbano. Cuenta con un presupuesto global máximo de 5.900 euros.",
+  "paraQuien": "Personas físicas, asociaciones, entidades y establecimientos comerciales con residencia o sede en Alcalá la Real.",
+  "cuantia": "Importe global máximo de 5.900 euros.",
+  "plazo": "Hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Tener residencia o sede en el término municipal de Alcalá la Real.",
+   "Presentar solicitud mediante modelo normalizado dirigido al Área de Festejos.",
+   "Mantener expuestos los belenes desde el 9 de diciembre de 2026 hasta el 6 de enero de 2027."
+  ],
+  "tags": [
+   "navidad",
+   "alcalá la real",
+   "concurso",
+   "belenes",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:44:40.834Z"
+ },
  "iaIntentos": 0
 }

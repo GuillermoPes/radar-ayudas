@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:56.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de un concurso público para la contratación laboral temporal de personal predoctoral destinado a la realización de proyectos de investigación científica y técnica en la Universidad de Oviedo. Financia un contrato con un presupuesto total de 27.581,62 euros cofinanciado por el Fondo Social Europeo Plus.",
+  "paraQuien": "Personal investigador en formación que cumpla los requisitos académicos y de matriculación en doctorado.",
+  "cuantia": "27581.62 euros",
+  "plazo": "7 días hábiles a partir del día siguiente de la publicación en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener nacionalidad española o de Estados miembros de la UE con derechos laborales equivalentes.",
+   "Cumplir las condiciones académicas y de titulación exigidas para la plaza.",
+   "Estar matriculado o admitido en un programa oficial de Doctorado de la Universidad de Oviedo en el momento de la formalización del contrato.",
+   "Disponer de la documentación específica y titulación requerida en formato PDF."
+  ],
+  "tags": [
+   "investigación",
+   "predoctoral",
+   "universidad",
+   "asturias",
+   "empleo público"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:52:52.619Z"
+ },
  "iaIntentos": 0
 }

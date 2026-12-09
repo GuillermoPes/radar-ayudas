@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:45.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Se convoca una beca de formación de personal técnico superior para impulsar la planificación y control de los volúmenes de agua potable en La Rioja. Está dirigida a titulados universitarios en ingeniería que cumplan los requisitos de titulación y expediente. Cuenta con una dotación bruta mensual de 1.122 euros durante un periodo inicial.",
+  "paraQuien": "Personas físicas con titulaciones de ingeniería específicas obtenidas en 2021 o fecha posterior.",
+  "cuantia": "Importe bruto mensual de 1.122 euros, con un presupuesto total de la convocatoria de 20.391,12 euros.",
+  "plazo": "Quince días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión del título de Grado en ingeniería requerido obtenido en 2021 o fecha posterior.",
+   "Cumplir los requisitos generales del artículo 2 de la Orden reguladora ATP/48/2020.",
+   "Presentar la solicitud en el impreso normalizado acompañado del currículum y expediente académico.",
+   "Acreditar méritos académicos, formación y conocimientos de idioma inglés para la baremación."
+  ],
+  "tags": [
+   "beca",
+   "ingeniería",
+   "recursos hídricos",
+   "la rioja",
+   "formación",
+   "empleo público"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:51:48.985Z"
+ },
  "iaIntentos": 0
 }

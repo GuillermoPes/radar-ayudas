@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:29.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica destinada a financiar parte de los costes salariales del personal funcionario de habilitación nacional en municipios de la provincia de Valladolid con menos de 20.000 habitantes. El presupuesto total de la convocatoria es de 25.000 euros para cubrir sustituciones por baja o supuestos excepcionales.",
+  "paraQuien": "Municipios de la provincia de Valladolid con población inferior a 20.000 habitantes.",
+  "cuantia": "Hasta el 30% de las retribuciones brutas del funcionario sustituto, con un límite máximo mensual de 1.200 euros o 2.800 euros en supuestos excepcionales.",
+  "plazo": "Cinco días hábiles desde la publicación.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Pertenecer a un municipio de la provincia de Valladolid con población inferior a 20.000 habitantes.",
+   "Tener creado y debidamente clasificado el puesto de trabajo de habilitación nacional.",
+   "Asumir los costes laborales de los funcionarios en los supuestos establecidos en la convocatoria.",
+   "Presentar la solicitud electrónicamente en el modelo oficial junto con la documentación requerida."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "valladolid",
+   "empleo público",
+   "subvención",
+   "costes salariales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:50:07.057Z"
+ },
  "iaIntentos": 0
 }

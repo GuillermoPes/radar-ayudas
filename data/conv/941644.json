@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:03.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Castillo de Locubín financia proyectos y actividades educativas y complementarias desarrolladas en el municipio durante 2026. Está dirigida a asociaciones, entidades educativas sin ánimo de lucro e iniciativas ciudadanas. Cuenta con un presupuesto total máximo de 2.000 euros.",
+  "paraQuien": "Asociaciones, entidades educativas sin ánimo de lucro e iniciativas ciudadanas en Castillo de Locubín.",
+  "cuantia": "Cuantía total máxima de 2.000 euros.",
+  "plazo": "15 días hábiles desde la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Jaén.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Carecer de ánimo de lucro.",
+   "Estar al corriente en obligaciones tributarias con el Ayuntamiento y la AEAT, así como frente a la Seguridad Social.",
+   "No tener pendiente de justificación fuera de plazo ni de reintegro otras subvenciones del Ayuntamiento.",
+   "Presentar un único proyecto viable económica y socialmente que se realice entre el 1 de enero y el 31 de diciembre de 2026."
+  ],
+  "tags": [
+   "educación",
+   "subvención",
+   "castillo de locubín",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:57:58.172Z"
+ },
  "iaIntentos": 0
 }

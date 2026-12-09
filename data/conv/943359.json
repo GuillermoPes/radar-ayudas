@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:53:40.562Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios destinados a las Comisiones Falleras participantes en el concurso de la Cabalgata del Ninot 2026-2027. El presupuesto total asciende a 30.400 euros distribuidos en diversas categorías como comparsa, crítica, figura, vestuario y colofón.",
+  "paraQuien": "Comisiones Falleras debidamente censadas y registradas en la Junta Central Fallera de Valencia.",
+  "cuantia": "30.400,00 euros en total para el conjunto de premios.",
+  "plazo": "Hasta el 31 de enero de 2027 o 20 días hábiles desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Estar inscritas en el Registro de entidades municipales del Ayuntamiento de Valencia.",
+   "No incurrir en las prohibiciones para ser beneficiaria establecidas en la Ley General de Subvenciones.",
+   "Estar al corriente de obligaciones tributarias, con la Seguridad Social y sin deudas en período ejecutivo con el Ayuntamiento de Valencia.",
+   "No tener pendiente de justificación subvenciones anteriores concedidas por el Ayuntamiento de Valencia cuyo plazo haya finalizado."
+  ],
+  "tags": [
+   "fallas",
+   "valencia",
+   "cultura",
+   "subvencion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:44:49.913Z"
+ },
  "iaIntentos": 1
 }

@@ -79,6 +79,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:26.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Boltaña convoca subvenciones destinadas a promover y fomentar iniciativas deportivas, con especial atención a jóvenes deportistas del municipio. La ayuda financia la adquisición de pequeño material y gastos de alojamiento o transporte, repartiendo un presupuesto total de 1.600,00 euros a partes iguales entre los beneficiarios que cumplan los requisitos.",
+  "paraQuien": "Personas físicas deportistas empadronadas en Boltaña con una antigüedad mínima de un año y licencia federativa en vigor.",
+  "cuantia": "1.600,00 euros en total, distribuidos a partes iguales entre todos los aspirantes que cumplan los requisitos.",
+  "plazo": "20 días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el B.O.P.HU.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser deportista con residencia y empadronamiento en Boltaña de al menos 1 año, sin contrato deportivo profesional remunerado.",
+   "Disponer de licencia en vigor por alguna Federación Deportiva Autonómica con una antigüedad de al menos 1 año, reconocida por el CSD.",
+   "No estar cumpliendo sanción firme por infracción disciplinaria o administrativa grave o muy grave en materia deportiva.",
+   "No encontrarse incurso en las prohibiciones previstas en el artículo 13.2 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deportes",
+   "ayudas",
+   "boltaña",
+   "subvención",
+   "jóvenes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:54:39.680Z"
+ },
  "iaIntentos": 0
 }

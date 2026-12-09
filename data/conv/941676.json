@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:53.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Caudete convoca el XXVIII Certamen de Belenes 2026 para fomentar la tradición navideña y la participación ciudadana. Está dirigido a vecinos, colectivos y centros docentes que instalen un belén en la localidad. El presupuesto total es de 500 euros distribuidos en premios en metálico y diplomas.",
+  "paraQuien": "Vecinos, colectivos y centros docentes de Caudete.",
+  "cuantia": "Premios entre 50 € y 150 € en la categoría general y de centros educativos, con un presupuesto total de 500 €.",
+  "plazo": "Hasta el 10 de diciembre de 2026, inclusive.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Estar inscrito en el Padrón Municipal de Habitantes de Caudete (para vecinos).",
+   "Presentar una única solicitud por participante indicando la ubicación del belén.",
+   "El belén debe estar montado y accesible el 14 de diciembre de 2026 para la visita del jurado.",
+   "Mantener el belén expuesto hasta el 7 de enero de 2027."
+  ],
+  "tags": [
+   "belenes",
+   "navidad",
+   "ayuntamiento de caudete",
+   "concurso",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:56:59.379Z"
+ },
  "iaIntentos": 0
 }

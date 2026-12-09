@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:17.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Deltebre convoca el 29.º concurso de decoración navideña para fomentar la participación ciudadana y la promoción del comercio local. Se premian las mejores decoraciones en las modalidades de aparadores, casas y jardines, y pessebres con cuantías de entre 100 y 500 euros.",
+  "paraQuien": "Comerciantes con establecimientos abiertos en Deltebre y habitantes del municipio.",
+  "cuantia": "Premios variables según categoría: hasta 500 euros para aparadores, hasta 200 euros para casas y jardines, y 100 euros para el mejor pessebre. Presupuesto total de 2.000 euros.",
+  "plazo": "10 días naturales a partir del día siguiente a la publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Formalizar la inscripción gratuita por correo electrónico a accio.comercial@deltebre.cat aportando los datos requeridos.",
+   "En el caso de aparadores, disponer de un establecimiento abierto en el municipio.",
+   "Para casas y jardines, la decoración debe encontrarse en el exterior y ser visible desde la calle.",
+   "Mantener la decoración expuesta al menos hasta el 8 de enero de 2027."
+  ],
+  "tags": [
+   "navidad",
+   "comercio local",
+   "concurso",
+   "deltebre",
+   "decoracion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:48:39.153Z"
+ },
  "iaIntentos": 0
 }

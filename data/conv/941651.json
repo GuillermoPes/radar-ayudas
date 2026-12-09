@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:01.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas para el programa de movilidad Erasmus+ de estudios y doble título internacional (KA131) para estudiantes de grado de la Universitat Jaume I durante el curso 2027/2028. El presupuesto total asciende a 1.075.000 euros para cubrir estancias en universidades europeas asociadas. Las ayudas incluyen soporte de viaje, soporte individual mensual y posibles complementos adicionales.",
+  "paraQuien": "Estudiantado de grado de la Universitat Jaume I matriculado en el curso 2026/2027.",
+  "cuantia": "Presupuesto total de 1.075.000 euros desglosado en fondos Erasmus, Fons UJI y ayudas complementarias como las de Banco Santander y Generalitat Valenciana.",
+  "plazo": "10 días hábiles desde el día siguiente de la publicación del extracto de la convocatoria en el Diari Oficial de la Generalitat Valenciana (DOGV).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado/ada en el curso 2026/2027 en un grado en la UJI.",
+   "Tener superados 42 créditos de primer curso a la finalización del curso académico 2025/2026.",
+   "Acreditar el nivel de competencia lingüística mínimo exigido para el destino solicitado.",
+   "Disponer de al menos 18 ECTS para cursar en el plan de estudios del grado."
+  ],
+  "tags": [
+   "erasmus",
+   "movilidad",
+   "universidad",
+   "becas",
+   "estudios",
+   "internacional"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:57:38.353Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:21.532Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas económicas de la Comarca de Monegros para sufragar gastos de transporte social de personas en situación de dependencia. El presupuesto total es de 7.000 euros destinados a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas en situación de dependencia.",
+  "cuantia": "7000 euros",
+  "plazo": "15 días hábiles a partir de la fecha de inicio.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar reconocido en situación de dependencia.",
+   "Acreditar gastos de transporte social o desplazamiento a un centro asistencial.",
+   "Presentar la solicitud junto con la documentación requerida como DNI y certificados de empadronamiento."
+  ],
+  "tags": [
+   "transporte social",
+   "dependencia",
+   "monegros",
+   "ayudas sociales",
+   "aragón"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:54:30.643Z"
+ },
  "iaIntentos": 0
 }

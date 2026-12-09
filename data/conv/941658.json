@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:00.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia estancias de movilidad internacional de un semestre en universidades de Estados Unidos, Canadá y Asia para estudiantes de grado de la Universitat Jaume I durante el curso 2027/28. Se convocan hasta 22 ayudas por un importe de 3.100 euros cada una para cubrir parcialmente los gastos adicionales.",
+  "paraQuien": "Estudiantes de grado de la Universitat Jaume I matriculados en los títulos participantes.",
+  "cuantia": "3.100 euros por beneficiario para una estancia de un semestre.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser nacional o residente legal en España con DNI/NIE.",
+   "Estar matriculado en un grado de la Universitat Jaume I que participe en la convocatoria.",
+   "Haber superado 42 créditos del primer curso del grado y disponer de al menos 18 ECTS pendientes.",
+   "Tener registrado en la base de datos de la UJI (IGLU) el nivel B2 de inglés o superior."
+  ],
+  "tags": [
+   "becas",
+   "movilidad",
+   "internacional",
+   "universidad",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:57:30.384Z"
+ },
  "iaIntentos": 0
 }

@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:45.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sevilla convoca el concurso de decoración navideña en el Distrito Norte para premiar la estética y la iluminación de los comercios y locales participantes. El presupuesto total es de 2.000 euros distribuidos en premios de hasta 500 euros para los mejores establecimientos.",
+  "paraQuien": "Comercios del Distrito Norte de Sevilla que desarrollen actividad económica.",
+  "cuantia": "Premios de 500 euros (1º premio), 350 euros (2º premio) y 150 euros (3º premio).",
+  "plazo": "Del 24 de noviembre al 2 de diciembre de 2026.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Ser comercio ubicado en el ámbito territorial del Distrito Norte.",
+   "Presentar la solicitud en plazo a través de la sede electrónica del Ayuntamiento de Sevilla.",
+   "Aportar la acreditación de la cuenta bancaria y la documentación identificativa requerida.",
+   "Permitir la visita del jurado en horario comercial durante las fechas establecidas."
+  ],
+  "tags": [
+   "sevilla",
+   "comercio",
+   "navidad",
+   "concurso",
+   "premios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:56:31.038Z"
+ },
  "iaIntentos": 0
 }

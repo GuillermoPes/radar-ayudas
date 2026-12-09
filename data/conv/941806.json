@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:12.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Cabildo Insular de Gran Canaria financia los costes laborales de hasta tres trabajadores y las inversiones necesarias para la puesta en marcha de empresas de inserción. Está dirigida a sociedades mercantiles, laborales o cooperativas constituidas entre el 1 de abril de 2026 y la solicitud, con un presupuesto total de 379.392,11 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica, así como sociedades mercantiles, laborales o cooperativas.",
+  "cuantia": "Entre 40.000,00 euros y 85.000,00 euros por proyecto (máximo 50.000,00 euros para costes de personal y 35.000,00 euros para inversiones).",
+  "plazo": "Diez días hábiles a contar desde el día siguiente a la publicación de la convocatoria.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Tener su sede social en la isla de Gran Canaria.",
+   "Estar válidamente constituida en el registro mercantil o de cooperativas con anterioridad a la solicitud.",
+   "No haber solicitado la calificación provisional como empresa de inserción antes de la formulación de la solicitud.",
+   "Estar promovida y participada por entidades promotoras sin ánimo de lucro."
+  ],
+  "tags": [
+   "empleo",
+   "insercion",
+   "gran canaria",
+   "subvencion",
+   "empresas",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:53:50.105Z"
+ },
  "iaIntentos": 0
 }

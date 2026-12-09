@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:34.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Pozoblanco convoca el V Concurso de Nuestros Balcones, Ventanas y Espacios Comunitarios Navideños para fomentar la decoración navideña y embellecer las calles del municipio. Está dirigido a residentes, comunidades de vecinos y colectivos locales que decoren sus fachadas o espacios visibles desde la calle. Los premios económicos varían entre 50 y 300 euros según la categoría.",
+  "paraQuien": "Personas físicas del municipio propietarias o arrendatarias, AMPAS, colectivos y comunidades de vecinos.",
+  "cuantia": "Premios desde 50€ hasta 300€ según categoría (total presupuestado 1.350€).",
+  "plazo": "Hasta el 15 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Ser mayor de 18 años y realizar el montaje en un balcón, ventana, fachada, comunidad o cochera con vistas a la calle en Pozoblanco.",
+   "La decoración debe estar relacionada con motivos navideños, prohibiendo el uso de fuego o pirotecnia.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud junto al Anexo I y la documentación requerida dentro de plazo."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "balcones",
+   "pozoblanco",
+   "ayuntamiento",
+   "decoracion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:55:16.506Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:28.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcaudete convoca el Concurso Municipal de Belenes 2026 para fomentar la tradición belenística en el municipio. Está dirigido a entidades públicas, asociaciones, centros, parroquias y particulares que instalen un belén. Se reparten premios económicos por categoría de entre 50 y 175 euros.",
+  "paraQuien": "Personas físicas, entidades públicas, centros de enseñanza, parroquias y asociaciones que instalen un belén en Alcaudete.",
+  "cuantia": "Importe máximo total de 1.000 euros. Premios por categoría de 175, 100, 75 y 50 euros.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP hasta el 10 de diciembre de 2026.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Instalar el belén dentro del Municipio de Alcaudete.",
+   "Incluir como mínimo las tres escenas fundamentales: Anunciación de los Pastores, Nacimiento y Adoración de los Reyes.",
+   "Presentar la solicitud en el Registro del Ayuntamiento o por los medios previstos por la Ley 39/2015 antes de que finalice el plazo."
+  ],
+  "tags": [
+   "concurso",
+   "belenes",
+   "navidad",
+   "cultura",
+   "alcaudete",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:49:55.985Z"
+ },
  "iaIntentos": 0
 }

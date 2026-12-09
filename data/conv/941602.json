@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:13.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Villamuriel de Cerrato destinadas a familias con hijos cursando estudios desde el segundo ciclo de educación infantil hasta ciclos formativos. Financia gastos escolares con importes que van de 110 € a 130 € por cada hijo según el nivel educativo. El presupuesto total asciende a 7.500 euros.",
+  "paraQuien": "Familias con hijos en edad escolar que no desarrollan actividad económica.",
+  "cuantia": "Máximo de 110 € por hijo en Infantil y Primaria, 120 € en Secundaria y 130 € en Bachillerato y Ciclos Formativos.",
+  "plazo": "20 días naturales contados a partir del día siguiente al de la publicación del extracto en el BOP de Palencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Villamuriel de Cerrato.",
+   "No tener recibos pendientes en vía ejecutiva con el Ayuntamiento ni con Aquona S.A.",
+   "No tener libros u otro material prestado de la Casa de Cultura pendientes de devolver y fuera de plazo.",
+   "No superar el umbral de renta familiar de 34.250,00 € (casilla 505 menos casilla 513 de la Renta 2025)."
+  ],
+  "tags": [
+   "educacion",
+   "ayudas escolares",
+   "villamuriel de cerrato",
+   "infantil",
+   "primaria",
+   "secundaria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T00:01:03.538Z"
+ },
  "iaIntentos": 0
 }

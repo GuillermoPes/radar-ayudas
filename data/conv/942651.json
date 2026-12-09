@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:56:38.647Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ribamontán al Mar convoca el concurso de decoración navideña \"Ilumina Ribamontán al Mar\" 2026 para dinamizar el municipio y premiar la estética de los establecimientos y viviendas. Se reparten diez premios de 100 euros cada uno entre las mejores decoraciones visibles desde la vía pública.",
+  "paraQuien": "Personas físicas y jurídicas titulares de establecimientos, comercios, viviendas o espacios en Ribamontán al Mar.",
+  "cuantia": "10 premios de 100 euros cada uno (importe total máximo de 1.000 euros).",
+  "plazo": "Desde el día siguiente a la publicación en el BOC hasta el 2 de diciembre de 2026 a las 23:59.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Ubicar la decoración navideña en un lugar accesible al público y claramente visible desde el vial público dentro del municipio.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social, así como no tener deudas pendientes con el Ayuntamiento.",
+   "Presentar la solicitud conforme al modelo oficial (Anexo 1) junto con el certificado de titularidad de la cuenta bancaria.",
+   "Mantener la decoración instalada y visible al menos hasta la finalización de las visitas del jurado."
+  ],
+  "tags": [
+   "navidad",
+   "comercio",
+   "cantabria",
+   "concurso",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:47:22.186Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:38.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Pozoblanco convoca subvenciones en concurrencia competitiva para las Becas de Promoción de la Marca Turística 100% Pozoblanco 2026. El presupuesto total destinado a esta convocatoria asciende a 5.000 euros. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "5.000 euros en total para la convocatoria.",
+  "plazo": "15 días naturales desde el día siguiente de su publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con las bases de la convocatoria",
+   "Presentar la solicitud en el plazo establecido"
+  ],
+  "tags": [
+   "pozoblanco",
+   "turismo",
+   "becas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:51:03.394Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:35.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universitat Jaume I convoca dos becas de iniciación a la investigación vinculadas a proyectos de inteligencia artificial. Financian la formación supervisada y colaboración investigadora a tiempo parcial para estudiantes. La retribución bruta es de 440 euros mensuales durante cuatro meses.",
+  "paraQuien": "Estudiantado de la Universitat Jaume I del Máster en Sistemas Inteligentes.",
+  "cuantia": "440 euros mensuales con un importe global de 3.635 euros para las dos becas.",
+  "plazo": "Diez días a contar desde el día siguiente de la publicación del extracto de la convocatoria en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el Máster en Sistemas Inteligentes de la Universitat Jaume I y no haber superado todos los créditos de la titulación o los créditos extra.",
+   "Poseer la nacionalidad española, ser nacional de un Estado miembro de la UE o de un país extranjero con permiso de residencia o estudios en España.",
+   "No mantener relación laboral con la Universidad y estar libre de incompatibilidades.",
+   "Estar en disposición del DNI electrónico o certificado digital y cuenta corporativa de la UJI para la tramitación telemática."
+  ],
+  "tags": [
+   "universidad",
+   "investigación",
+   "beca",
+   "inteligencia artificial",
+   "castellón"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:44:14.108Z"
+ },
  "iaIntentos": 0
 }

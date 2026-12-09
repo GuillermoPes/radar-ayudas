@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:35.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Cabezón de la Sal convoca subvenciones en régimen de concurrencia competitiva para fomentar el asociacionismo y la participación ciudadana en el ámbito cultural durante el año 2026. Financia actividades socioculturales, de ocio y proyectos culturales realizados por asociaciones del municipio. La cuantía total máxima asciende a 13.000 euros, con un límite máximo de 3.500 euros por beneficiario.",
+  "paraQuien": "Asociaciones culturales legalmente constituidas en el municipio de Cabezón de la Sal.",
+  "cuantia": "Máximo 13.000 euros en total, con un límite de hasta 3.500 euros por asociación.",
+  "plazo": "Diez días naturales contados a partir de la publicación de este extracto en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar debidamente inscritas en el Registro Municipal de Asociaciones del Ayuntamiento de Cabezón de la Sal antes del 1 de julio de 2025.",
+   "Estar al corriente de sus obligaciones fiscales con la Agencia Estatal de la Administración Tributaria, la Administración de Cantabria, la Seguridad Social y el Ayuntamiento.",
+   "Haber justificado correctamente las subvenciones concedidas en años anteriores por el Ayuntamiento.",
+   "No haber sido beneficiarios de una subvención nominativa en el presupuesto Municipal del 2026."
+  ],
+  "tags": [
+   "cultura",
+   "asociacionismo",
+   "cantabria",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:55:20.443Z"
+ },
  "iaIntentos": 0
 }

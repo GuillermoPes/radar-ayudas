@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:55.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas subvenciones apoyan la creación, producción, distribución y difusión de proyectos culturales en las Illes Balears para el año 2026. Van dirigidas a autónomos y pymes del sector, financiando actividades en áreas como artes escénicas, música, artes visuals, edición, podcasts y programación cultural con una cuantía máxima de hasta 50.000 euros según la modalidad.",
+  "paraQuien": "Autónomos y pymes con domicilio fiscal o establecimiento operativo en las Illes Balears que desarrollen actividades culturales.",
+  "cuantia": "Hasta 475.000 euros de presupuesto total de la convocatoria, con límites máximos por proyecto y beneficiario según la modalidad (hasta 25.000 euros por proyecto y hasta 50.000 euros por beneficiario en general).",
+  "plazo": "El plazo de presentación de solicitudes es de quince días hábiles desde el día siguiente al de la publicación de la convocatoria en el BOIB.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Estar dado de alta en el régimen especial de trabajadores autónomos o ser persona jurídica con personalidad jurídica propia.",
+   "Disponer de domicilio fiscal o establecimiento operativo permanente en las Illes Balears, o comprometerse a realizar en las islas la actividad principal del proyecto.",
+   "Estar dado de alta en un epígrafe del Impuesto de Actividades Económicas (IAE) vinculado a los sectores culturales correspondientes.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cultura",
+   "illes balears",
+   "subvencion",
+   "autonomos",
+   "pymes",
+   "artes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:52:48.218Z"
+ },
  "iaIntentos": 0
 }

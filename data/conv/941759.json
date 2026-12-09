@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:29.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar los gastos derivados de la celebración de aniversarios de asociaciones culturales en Getxo durante el ejercicio 2026. Van dirigidas a entidades culturales locales y las cuantías máximas varían entre 7.500 y 15.000 euros según los años de creación.",
+  "paraQuien": "Asociaciones culturales inscritas en Getxo que celebren aniversarios en 2026.",
+  "cuantia": "Entre 7.500 euros y 15.000 euros por entidad según el hito del aniversario.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el Boletín Oficial de Bizkaia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro de Asociaciones del Gobierno Vasco y en el Registro Municipal de Entidades de Getxo.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Tener domicilio social o establecimiento permanente en Getxo.",
+   "Ejecutar las acciones durante 2026 y realizarlas de forma presencial y abierta al público en el municipio."
+  ],
+  "tags": [
+   "cultura",
+   "getxo",
+   "aniversarios",
+   "asociaciones",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:54:59.441Z"
+ },
  "iaIntentos": 0
 }

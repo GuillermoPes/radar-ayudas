@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:16.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Mislata convoca subvenciones dirigidas a asociaciones juveniles y entidades prestadoras de servicios a la juventud para el desarrollo de programas y actividades durante el año 2026. La ayuda financia hasta el 70% del coste del proyecto con un límite máximo de 1.700 euros por proyecto, dentro de un presupuesto total de 10.000 euros.",
+  "paraQuien": "Asociaciones juveniles y entidades prestadoras de servicios a la juventud con sede social y ámbito de actuación en Mislata.",
+  "cuantia": "Hasta el 70% del coste del proyecto, con un máximo de 1.700 euros por proyecto.",
+  "plazo": "10 días naturales a partir del día siguiente de la publicación del extracto de la convocatoria en el BOP de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro del Ayuntamiento de Mislata y en el Registro de Asociaciones de la Generalitat Valenciana.",
+   "No hallarse incursos en las circunstancias de prohibición establecidas en los artículos 13.2 y 13.3 de la Ley General de Subvenciones.",
+   "Presentar un proyecto cuya valoración en el apartado técnico sea de al menos 10 puntos.",
+   "Formalizar la solicitud por vía telemática en la sede electrónica del Ayuntamiento de Mislata."
+  ],
+  "tags": [
+   "mislata",
+   "juventud",
+   "subvencion",
+   "asociaciones",
+   "2026",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:48:28.205Z"
+ },
  "iaIntentos": 0
 }

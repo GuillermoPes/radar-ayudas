@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:02.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Aguilar de la Frontera convoca el concurso de carrozas para la Cabalgata de Reyes 2027. Financia premios económicos para las mejores carrozas participantes que cumplan los requisitos estéticos y técnicos.",
+  "paraQuien": "Personas físicas y jurídicas legalmente constituidas que participen en el desfile.",
+  "cuantia": "Primer premio de 1.200 euros, segundo de 1.000 euros, tercero de 800 euros y 10 accésits de 290 euros cada uno.",
+  "plazo": "Hasta el 27 de noviembre de 2026",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Carrozas con tracción mecánica y medidas mínimas de 2x3 metros.",
+   "Concurrir con adornos, vestuario y complementos propios de la temática navideña.",
+   "Realizar el recorrido oficial de la Cabalgata.",
+   "Aportar documentación técnica en vigor de los vehículos participantes."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "cabalgata",
+   "reyes magos",
+   "concurso",
+   "carrozas",
+   "premio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:57:43.789Z"
+ },
  "iaIntentos": 0
 }

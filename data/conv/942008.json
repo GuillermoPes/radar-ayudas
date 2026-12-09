@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:33.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar acciones de organizaciones profesionales agrarias y labradoras durante 2027. Las ayudas apoyan el asesoramiento, la vertebración social y la mejora de las condiciones de trabajo en el sector agrario. El importe total de la convocatoria es de 200.000 euros, con ayudas por beneficiario que oscilan entre los 6.000 y los 100.000 euros.",
+  "paraQuien": "Organizaciones profesionales agrarias y de labradores (OPAs) con implantación en la provincia de A Coruña.",
+  "cuantia": "Entre un mínimo de 6.000,00 € y un máximo de 100.000,00 € por ayuda, dentro de un presupuesto total de 200.000,00 €.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas al 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida en Galicia y con implantación en la provincia de A Coruña.",
+   "Haber concurrido a las últimas elecciones a las cámaras agrarias en la provincia de A Coruña.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de estatutos adaptados a la legislación vigente y objeto social adecuado a la convocatoria."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "a coruña",
+   "subvención",
+   "opas",
+   "sector agrario"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:50:43.908Z"
+ },
  "iaIntentos": 0
 }

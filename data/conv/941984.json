@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:41.533Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Guadalajara financia a los ayuntamientos para compensar los daños causados por el turismo masivo en los campos de lavanda y lavandín. Los ayuntamientos beneficiarios deben destinar estos fondos a su vez a los agricultores titulares de dichas explotaciones agrarias afectadas. El presupuesto total de la convocatoria asciende a 150.000 euros.",
+  "paraQuien": "Ayuntamientos y EATIMS de la provincia de Guadalajara que trasladarán la ayuda a agricultores afectados.",
+  "cuantia": "150.000,00 euros en total, con un reparto proporcional basado en el número de hectáreas.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Contar con campos de lavanda y/o lavandín con una extensión mínima de 50 hectáreas y 3 años de antigüedad.",
+   "Acreditar la afluencia habitual de turistas durante la época de floración en el año 2026.",
+   "Para los beneficiarios finales (agricultores): ser agricultor activo titular de la explotación agraria.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "lavanda",
+   "guadalajara",
+   "turismo",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:51:28.242Z"
+ },
  "iaIntentos": 0
 }

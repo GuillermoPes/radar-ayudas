@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:07.555Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian los gastos de desplazamiento a Valladolid para estudiantes de la Universidad de Burgos que cursan el Máster Interuniversitario de Cooperación Internacional al Desarrollo. El importe total de la convocatoria es de 4.000 euros, ofreciendo bolsas de viaje individuales de hasta 1.500 euros.",
+  "paraQuien": "Estudiantes matriculados en el Máster Interuniversitario de Cooperación Internacional al Desarrollo en la Universidad de Burgos.",
+  "cuantia": "Bolsa de viaje por importe máximo de 1.500 euros.",
+  "plazo": "Hasta el 1 de diciembre de 2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Estar matriculado en el curso académico 2026/2027 en la Universidad de Burgos en el Máster Interuniversitario de Cooperación Internacional al Desarrollo.",
+   "No haber disfrutado de estas ayudas en cursos anteriores.",
+   "Estar empadronado en el municipio de Burgos y residir en la ciudad durante los meses lectivos.",
+   "Superar al menos el 70 % de los créditos matriculados en el máster."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "movilidad",
+   "burgos",
+   "master",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:45:04.433Z"
+ },
  "iaIntentos": 0
 }

@@ -52,6 +52,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:15.546Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Premio Nacional de Estadística 2026 reconoce la aportación y labor científica en el campo de la estadística a través de la trayectoria profesional o una obra singular. Está dirigido a expertos de nacionalidad española en activo con una labor reconocida internacionalmente. Cuenta con una dotación económica única de 30.000 euros y un diploma acreditativo.",
+  "paraQuien": "Expertos de nacionalidad española en activo con destacada labor en estadística.",
+  "cuantia": "30.000 euros",
+  "plazo": "Tres meses a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener nacionalidad española.",
+   "Estar en activo y desarrollando una labor altamente significativa dentro de la estadística y reconocida internacionalmente.",
+   "Presentar la candidatura a través de una institución, organismo o fundación pública o privada vinculada con la estadística."
+  ],
+  "tags": [
+   "premio",
+   "estadística",
+   "investigación",
+   "ciencia",
+   "ine"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:54:11.036Z"
+ },
  "iaIntentos": 0
 }

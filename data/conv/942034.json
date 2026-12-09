@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:25.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcaudete convoca el Concurso Municipal de Postales Navideñas 2026 para estimular la creación artística. Está dirigido a estudiantes y público general de la localidad y ofrece un premio por categoría consistente en un regalo que estimule la creación técnico-artística, con un presupuesto máximo de 400 euros.",
+  "paraQuien": "Alumnado matriculado en centros de Alcaudete y público general participante.",
+  "cuantia": "Importe máximo de 400 euros para esta convocatoria, distribuido en un premio por categoría (regalos para estimular la creación artística).",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Diseño del trabajo en tamaño cuartilla (salvo guardería e infantil que admiten folio).",
+   "Indicar en la parte posterior el nombre completo, colegio, curso, edad y categoría.",
+   "Presentar la solicitud y la postal en el Registro del Ayuntamiento o por los medios previstos en la Ley 39/2015."
+  ],
+  "tags": [
+   "navidad",
+   "cultura",
+   "alcaudete",
+   "concurso",
+   "postales",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:49:28.173Z"
+ },
  "iaIntentos": 0
 }

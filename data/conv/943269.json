@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:03.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas individuales de comedor escolar para el alumnado de enseñanzas obligatorias y de educación infantil en centros educativos sufragados con fondos públicos. El presupuesto total máximo es de 5.322.136,25 euros y va dirigida a particulares, no a actividades económicas.",
+  "paraQuien": "Alumnado de enseñanzas obligatorias y de educación infantil en centros educativos sufragados con fondos públicos.",
+  "cuantia": "5.322.136,25 euros como cuantía total máxima de las subvenciones convocadas.",
+  "plazo": "Del 20 de mayo de 2026 al 16 de junio de 2026.",
+  "finSolicitud": "2026-11-19",
+  "requisitos": [
+   "Estar cursando enseñanzas obligatorias o educación infantil.",
+   "Estar escolarizado en un centro educativo sufragado con fondos públicos.",
+   "Cumplir con las bases reguladoras específicas aprobadas por el Consell Comarcal de l'Alt Empordà."
+  ],
+  "tags": [
+   "comedor escolar",
+   "educacion",
+   "alt emporda",
+   "ayudas",
+   "infantil",
+   "obligatoria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:44:59.750Z"
+ },
  "iaIntentos": 1
 }

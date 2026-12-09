@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:00.533Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Málaga convoca la 10ª edición de los itinerarios de formación incentivada del proyecto EnRuta, financiados por el FSE+. Su objetivo es mejorar la empleabilidad y ofrecer becas de compensación económica a personas desempleadas de la provincia.",
+  "paraQuien": "Personas desempleadas inscritas como demandantes de empleo en la provincia de Málaga (excepto Málaga capital y Vélez-Málaga).",
+  "cuantia": "Becas de compensación económica de 13,45 euros por día de asistencia a la formación.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación de la Convocatoria en el BOPMA.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar empadronado en un municipio de la provincia de Málaga (excepto Málaga y Vélez-Málaga).",
+   "Estar desempleado e inscrito como demandante de empleo en los servicios públicos de empleo.",
+   "No percibir rentas o ingresos mensuales iguales o superiores al 75% del IPREM mensual vigente al inicio del itinerario para optar a la beca.",
+   "Cumplir con el compromiso de participación activa en las acciones formativas."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "fse+",
+   "málaga",
+   "subvención",
+   "desempleados"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:53:13.061Z"
+ },
  "iaIntentos": 0
 }

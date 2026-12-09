@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:31.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Almendralejo regula la selección de participantes en itinerarios de inserción laboral y la concesión de becas de formación cofinanciadas por el Fondo Social Europeo Plus (FSE+). Está dirigida a personas desempleadas para mejorar su empleabilidad mediante formación específica y prácticas profesionales, ofreciendo una ayuda económica de 13,45 euros por día de asistencia bajo determinados requisitos de renta y aprovechamiento.",
+  "paraQuien": "Personas físicas desempleadas inscritas en el Servicio Extremeño Público de Empleo (SEXPE).",
+  "cuantia": "13,45 euros por día de asistencia con una dedicación mínima de 5 horas diarias, hasta un presupuesto total de 182.382 euros.",
+  "plazo": "El plazo de presentación de solicitudes será el establecido en la convocatoria, contados a partir del siguiente a su publicación en la página web y sede electrónica del Ayuntamiento de Almendralejo.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito/a como demandante de empleo no ocupado en el SEXPE.",
+   "Estar empadronado/a en la ciudad de Almendralejo.",
+   "Cumplir con la edad mínima requerida (mayor de 16 o 18 años según el itinerario).",
+   "Estar en posesión de la titulación o formación acreditada exigida para el acceso al itinerario correspondiente."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "almendralejo",
+   "becas",
+   "fse+",
+   "desempleados"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:50:21.949Z"
+ },
  "iaIntentos": 0
 }

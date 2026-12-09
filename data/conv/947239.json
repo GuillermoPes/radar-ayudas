@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-08T16:58:14.941Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas de movilidad Erasmus+ para que el alumnado de la Universidad de Alicante participe en programas intensivos combinados (BIPs) en universidades europeas durante 2027. Incluye una aportación para gastos de viaje y una cantidad diaria para manutención y estancia.",
+  "paraQuien": "Alumnado matriculado en grados, másteres o doctorados de la Universidad de Alicante.",
+  "cuantia": "Máximo de 55.000 euros en total para la convocatoria. Ayuda de viaje de 309 a 395 euros según distancia, 79 euros diarios de ayuda individual, y 100 euros adicionales para estudiantes con menos oportunidades.",
+  "plazo": "Del 14 al 23 de diciembre de 2026.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Alicante en una titulación oficial de Grado, Máster o Doctorado.",
+   "Haber superado 60 créditos en estudios de Grado hasta la convocatoria C1 del curso 2026-27.",
+   "Acreditar el nivel de idioma requerido en el expediente de la UA para el alumnado de Grado o aportar la documentación en Máster y Doctorado.",
+   "Poseer la nacionalidad de un país de la Unión Europea o de terceros países con permiso válido de residencia en España y disponer de NIF o NIE."
+  ],
+  "tags": [
+   "universidad de alicante",
+   "erasmus+",
+   "becas",
+   "movilidad",
+   "estudiantes",
+   "europa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:43:00.506Z"
+ },
  "iaIntentos": 0
 }

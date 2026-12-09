@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:07.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios literarios en régimen de concurrencia competitiva para dinamizar la biblioteca y fomentar la lectura pública. Está dirigida a personas físicas que no desarrollan actividad económica y ofrece diversas cuantías económicas o lotes de material escolar y libros según la categoría. El plazo de presentación finaliza el 25 de marzo de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, incluyendo residentes, estudiantes y personas vinculadas a Canet de Mar según los grupos de edad.",
+  "cuantia": "Variable según la categoría, desde lotes de material escolar y libro de Sant Jordi hasta 200 euros y libro.",
+  "plazo": "Desde el día siguiente a la publicación al BOPB y hasta el 25 de marzo de 2026.",
+  "finSolicitud": "2026-03-25",
+  "requisitos": [
+   "Presentar una obra individual, escrita en catalán, totalmente inédita y no publicada.",
+   "Cumplir con la extensión y formato establecidos según la categoría.",
+   "Estar al corriente en las obligaciones tributarias y no estar incurso en prohibiciones para percibir ayudas públicas.",
+   "Presentar la solicitud y la documentación en los plazos y lugares indicados, incluyendo la Biblioteca P. Gual i Pujadas."
+  ],
+  "tags": [
+   "premios literarios",
+   "cultura",
+   "canet de mar",
+   "narrativa",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:43:57.009Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:35.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso municipal para estimular la creación artística y los valores navideños mediante cartas dirigidas a los Reyes Magos. Está dirigido al alumnado de Educación Primaria de Alcaudete y cuenta con un presupuesto total de 400 euros para premios en regalos.",
+  "paraQuien": "Alumnado matriculado en los Centros de Enseñanza del Municipio de Alcaudete en los niveles de Educación Primaria.",
+  "cuantia": "Importe máximo de 400 euros para la convocatoria en regalos que estimulen la creación técnico-artística.",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria en el B.O.P. de Jaén hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar matriculado en Centros de Enseñanza del Municipio de Alcaudete en Educación Primaria.",
+   "Presentar un diseño de trabajo en tamaño único Folio A4 dirigido a los Reyes Magos.",
+   "Indicar en la parte posterior nombre completo, colegio, curso, edad y categoría.",
+   "Presentar la solicitud y la carta en el Registro del Ayuntamiento o por los medios previstos."
+  ],
+  "tags": [
+   "concurso",
+   "cultura",
+   "navidad",
+   "alcaudete",
+   "primaria",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:50:50.210Z"
+ },
  "iaIntentos": 0
 }

@@ -55,6 +55,29 @@
   }
  ],
  "ingestadoEn": "2026-12-08T16:58:12.318Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia cinco contratos predoctorales y sus tasas académicas para la formación de profesorado universitario en áreas con déficit estructural en la Universidad de las Illes Balears. Está dirigida a titulados universitarios que realicen su tesis enmarcada en proyectos de R+D competitivos. El presupuesto total asciende a 728.581 euros.",
+  "paraQuien": "Personas físicas con titulación universitaria oficial que cumplan los requisitos para acceder a un programa de doctorado.",
+  "cuantia": "728.581,00 euros en total, incluyendo sueldo, cuota patronal, indemnización e importe para tasas académicas.",
+  "plazo": "Del 27 de enero de 2027 hasta las 13:00 horas del 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Tener nacionalidad española, de la UE o ser extranjero residente.",
+   "Estar en posesión de una titulación universitaria oficial requerida según la línea y que permita el acceso al doctorado.",
+   "No poseer previamente el título de doctor ni haber sido beneficiario de ayudas similares previas de la CAIB.",
+   "Estar en disposición de formalizar un contrato predoctoral de cuatro años."
+  ],
+  "tags": [
+   "universidad",
+   "doctorado",
+   "investigación",
+   "illes balears",
+   "subvención",
+   "fpu"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:43:17.277Z"
+ },
  "iaIntentos": 0
 }

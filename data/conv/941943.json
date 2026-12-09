@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:51.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar actividades extraescolares, saídas didácticas y proyectos de conciliación organizados por las ANPAS de los centros educativos públicos del Ayuntamiento de Ames. La cuantía máxima varía entre 750 y 3.000 euros según el número de alumnos del centro, cubriendo hasta el 80% del presupuesto.",
+  "paraQuien": "Asociaciones de madres y padres (ANPAS) de centros educativos públicos del Ayuntamiento de Ames.",
+  "cuantia": "Máximo de 3.000,00 € para centros con más de 500 alumnos, 2.000,00 € para centros entre 150 y 500 alumnos, y 750,00 € para centros con menos de 150 alumnos (hasta el 80% del coste).",
+  "plazo": "15 días hábiles desde la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a centros educativos de titularidad pública del Ayuntamiento de Ames.",
+   "Estar legalmente constituidas e inscritas en el registro municipal de asociaciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener pendiente la justificación de subvenciones anteriores."
+  ],
+  "tags": [
+   "anpas",
+   "educacion",
+   "ames",
+   "subvencion",
+   "actividades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:52:12.187Z"
+ },
  "iaIntentos": 0
 }

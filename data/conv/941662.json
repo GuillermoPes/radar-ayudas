@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:58.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia premios para el Concurso de Belenes 2026 del Ayuntamiento de Benalmádena, fomentando las tradiciones navideñas. Va dirigida a residentes, asociaciones y particulares del municipio con importes entre 100 y 250 euros por premio.",
+  "paraQuien": "Personas residentes en Benalmádena, particulares, asociaciones e infantiles.",
+  "cuantia": "Premios de 100 €, 150 €, 250 € según modalidad, con un presupuesto total de 750,00 €.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP de Málaga hasta el 2 de diciembre de 2026.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Estar residente en Benalmádena.",
+   "Presentar impreso de solicitud y documento acreditativo.",
+   "Participar en alguna de las modalidades establecidas.",
+   "Tener una persona localizable en el domicilio durante la visita del jurado."
+  ],
+  "tags": [
+   "benalmádena",
+   "cultura",
+   "navidad",
+   "concurso",
+   "belenes",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:57:24.418Z"
+ },
  "iaIntentos": 0
 }

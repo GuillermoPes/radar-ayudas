@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:31.653Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad Jaume I financia 18 ayudas para la realización de prácticas académicas externas o de investigación en el extranjero en el marco del programa Erasmus+ 2026-2028. Va dirigida a estudiantes de grado, máster y doctorado con una cuantía variable según el país de destino y la duración de la movilidad.",
+  "paraQuien": "Estudiantes de grado, máster y doctorado de la Universitat Jaume I.",
+  "cuantia": "Importe global máximo de 83.826 euros. Ayuda mensual de 450 a 550 euros para larga duración o diaria de 56 a 79 euros para curta duración, con complementos adicionales.",
+  "plazo": "10 días hábiles desde el día siguiente de la publicación del extracto en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en la Universitat Jaume I en un estudio oficial durante el curso 2026-27.",
+   "No haber superado el 100% de los créditos de la titulación.",
+   "Tener validado al menos el nivel B1 de la lengua principal de la movilidad.",
+   "Haber realizado al menos 10 horas de formación del plan específico de prácticas internacionals de la UJI."
+  ],
+  "tags": [
+   "erasmus",
+   "prácticas",
+   "becas",
+   "universidad",
+   "movilidad",
+   "internacional"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:46:09.578Z"
+ },
  "iaIntentos": 1
 }

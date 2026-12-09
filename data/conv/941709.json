@@ -56,6 +56,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:41.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar gastos correntes de entidades deportivas locales para la organización y participación en actividades y competiciones de la temporada 2025/2026. El presupuesto total asciende a 88.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Entidades deportivas locales sin ánimo de lucro de Sada.",
+  "cuantia": "88.000,00 euros en total; la cuantía individual se calcula mediante baremo de puntos.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida, inscrita y de alta en el Rexistro Municipal de Asociacións de Sada y en el de Entidades Deportivas de Galicia.",
+   "Tener el domicilio social en el término municipal de Sada y carecer de ánimo de lucro.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber realizado un programa de acciones y actividades de promoción deportiva durante la temporada 2025/2026."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "sada",
+   "entidades deportivas",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:56:19.074Z"
+ },
  "iaIntentos": 0
 }

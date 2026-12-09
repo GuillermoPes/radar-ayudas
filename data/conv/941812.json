@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:09.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Ávila financia la adquisición en especie de trajes de intervención para agrupaiones de colaboradores en extinción de incendios. Va dirigida a ayuntamientos de municipios menores de 20.000 habitantes en la provincia de Ávila. El presupuesto total es de 100.000 euros con ayudas máximas por agrupación de hasta 12.000 euros.",
+  "paraQuien": "Ayuntamientos de la provincia de Ávila de menos de 20.000 habitantes con agrupaciones de colaboradores en extinción de incendios.",
+  "cuantia": "Hasta 12.000 euros por agrupación según baremo de puntos, cubriendo el 100% del gasto.",
+  "plazo": "15 días naturales desde la fecha de publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener aprobado el Reglamento de la agrupación y publicado en el Boletín Oficial de la Provincia de Ávila.",
+   "Contar con una Agrupación de Protección Civil con más de 10 años de antigüedad.",
+   "Disponer de un mínimo de 9 miembros, de los cuales al menos dos tercios deben contar con formación específica.",
+   "Contar al menos con un vehículo camión autobomba debidamente carrozado y equipado."
+  ],
+  "tags": [
+   "incendios",
+   "avila",
+   "ayuntamientos",
+   "emergencias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:53:32.804Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:54:36.552Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos y actividades de acción socioeducativa o de soporte para la infancia y juventud con discapacidad y familias en situación de riesgo en Terrassa. Va dirigida a entidades de la ciudad de Terrassa especializadas en el ámbito social y educativo. El presupuesto total destinado a esta línea es de 30.000 euros.",
+  "paraQuien": "Entidades de Terrassa de lleure infantil y juvenil o dedicadas a la acción social y educativa con colectivos vulnerables.",
+  "cuantia": "30.000 euros de presupuesto máximo total para la convocatoria.",
+  "plazo": "10 días hábiles desde el día siguiente de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social.",
+   "Estar inscrito correctamente en el Registro Municipal de Entidades y Asociaciones Ciudadanas (RMEAC).",
+   "Disponer de una póliza de seguro de responsabilidad civil y de un plan de emergencia.",
+   "Comprometerse con la igualdad entre mujeres y hombres e incorporar la perspectiva de género."
+  ],
+  "tags": [
+   "terrassa",
+   "subvencion",
+   "social",
+   "infancia",
+   "discapacidad",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:45:30.206Z"
+ },
  "iaIntentos": 1
 }

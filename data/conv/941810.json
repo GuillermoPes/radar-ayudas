@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:10.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Cabezón de la Sal convoca subvenciones destinadas a financiar los gastos de organización y funcionamiento de entidades deportivas en el año 2026. La cuantía total máxima del presupuesto es de 6.000 euros, distribuyéndose de forma proporcional según la puntuación obtenida en concurrencia competitiva.",
+  "paraQuien": "Asociaciones, clubes y escuelas deportivas legalmente constituidas en Cabezón de la Sal.",
+  "cuantia": "6.000 euros de presupuesto total máximo a repartir proporcionalmente.",
+  "plazo": "Diez días naturales contados a partir del día siguiente de la publicación del extracto en el Boletín Oficial de Cantabria (BOC).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar debidamente inscritas en el Registro Municipal de Asociaciones del Ayuntamiento de Cabezón de la Sal antes del 1 de julio de 2025.",
+   "Estar al corriente de sus obligaciones fiscales con la Agencia Estatal de la Administración Tributaria, la Administración de Cantabria, la Seguridad Social y el Ayuntamiento.",
+   "Haber justificado correctamente las subvenciones concedidas en años anteriores por el Ayuntamiento.",
+   "No haber sido beneficiarios de una subvención nominativa en el presupuesto municipal de 2026."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "cantabria",
+   "cabezon de la sal",
+   "asociaciones deportivas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:53:37.183Z"
+ },
  "iaIntentos": 0
 }

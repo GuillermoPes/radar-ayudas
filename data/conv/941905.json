@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:01.566Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia las actividades realizadas durante el año 2025 por federaciones y confederaciones de asociaciones de familias de alumnado en Cataluña. Está dirigida a personas jurídicas que no desarrollan actividad económica para potenciar su vida asociativa. La cuantía máxima total de la convocatoria es de 50.000 euros, con un límite de hasta 12.500 euros por beneficiario.",
+  "paraQuien": "Federaciones y confederaciones de asociaciones de madres, padres o familias de alumnado de centros educativos no universitaris de Cataluña.",
+  "cuantia": "Máximo de 12.500,00 euros por beneficiario y hasta un 60% del coste total de las actividades justificadas, dentro de un presupuesto total de 50.000,00 euros.",
+  "plazo": "10 días hábiles desde el día siguiente de la publicación en el DOGC.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Estar en posesión de los requisitos establecidos en la base 5 de la Orden EDF/126/2026.",
+   "Presentar el formulario de solicitud junto con el formulario de justificació dentro del plazo establecido.",
+   "Aportar la relación de ámbito geográfico y detalle de asociaciones, escritura digitalizada de constitución y estatutos, y poderes de representación si procede."
+  ],
+  "tags": [
+   "educacion",
+   "asociaciones",
+   "cataluña",
+   "familias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:53:18.514Z"
+ },
  "iaIntentos": 0
 }

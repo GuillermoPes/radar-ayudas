@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:26.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Oliva financia parcialmente los gastos derivados de las actividades habituales y ordinarias de entidades culturales y musicales. Va dirigida a asociaciones legalmente constituidas e inscritas en el Registro Municipal de Asociaciones de Oliva. El importe máximo destinado a esta convocatoria es de 9.000 euros.",
+  "paraQuien": "Asociaciones de naturaleza cultural y/o musical inscritas en el Registro Municipal de Asociaciones de Oliva.",
+  "cuantia": "Importe máximo total de la convocatoria de 9.000 euros.",
+  "plazo": "Diez días hábiles contados a partir del día siguiente de la publicación del extracto en el Boletín Oficial de la Provincia de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como asociación.",
+   "Estar inscritas en el Registro Municipal de Asociaciones de Oliva como asociación de carácter cultural y/o musical.",
+   "No incurrir en las causas de prohibición del artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Estar al corriente en las obligaciones tributarias, de la Seguridad Social y fiscales con el Ayuntamiento de Oliva."
+  ],
+  "tags": [
+   "cultura",
+   "musica",
+   "ayuntamiento",
+   "oliva",
+   "asociaciones",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:49:37.053Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:00:54.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Laguna de Duero financia la adquisición de material escolar, libros de texto y material informático para familias con alumnos matriculados en educación infantil (2º ciclo) y primaria. La cuantía total máxima del presupuesto es de 50.000 euros y las ayudas individuales son de 150 euros o 100 euros por alumno según nivel de renta.",
+  "paraQuien": "Familias con alumnos empadronados en Laguna de Duero cursando 2º ciclo de Educación Infantil o Educación Primaria en centros públicos.",
+  "cuantia": "150 euros o 100 euros por alumno según los umbrales de renta familiar.",
+  "plazo": "10 días naturales contados a partir del día siguiente de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronados en Laguna de Duero tanto el menor como el solicitante.",
+   "Estar matriculado en centros educativos sostenidos con fondos públicos de Laguna de Duero para el curso 2026-2027.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y sin deudas con el Ayuntamiento.",
+   "Presentar facturas justificativas válidas comprendidas entre el 25 de junio de 2026 y la finalización del plazo de solicitudes."
+  ],
+  "tags": [
+   "ayudas",
+   "material escolar",
+   "educacion",
+   "laguna de duero",
+   "infantil",
+   "primaria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:57:04.292Z"
+ },
  "iaIntentos": 0
 }

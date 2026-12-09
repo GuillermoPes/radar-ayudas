@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:55:30.682Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la iluminación y ornamentación navideña de escaparates en establecimientos comerciales y empresariales de Cartes. La cuantía total de la convocatoria asciende a 600 euros repartidos en varios premios por categoría. Está dirigido a comerciantes y empresarios del municipio.",
+  "paraQuien": "Comerciantes, hosteleros y empresarios del municipio de Cartes.",
+  "cuantia": "Hasta 200 euros para el primer premio de la categoría de escaparates.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar una única solicitud de participación por local.",
+   "Compromiso de mantener la iluminación y decoración instalada desde el 20 de diciembre hasta el 6 de enero.",
+   "Autorización de tratamiento de datos de carácter personal.",
+   "Certificado de titularidad bancaria."
+  ],
+  "tags": [
+   "navidad",
+   "comercio",
+   "cartes",
+   "subvencion",
+   "escaparates"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:45:49.739Z"
+ },
  "iaIntentos": 0
 }

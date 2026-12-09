@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:52:22.548Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica destinada a financiar estudios en diferentes niveles educativos, desde infantil hasta universidad. Está dirigida a estudiantes o tutores legales de Polaciones. Las cuantías varían entre 50 y 150 euros por alumno.",
+  "paraQuien": "Estudiantes mayores de edad, legalmente emancipados o tutores legales en Polaciones.",
+  "cuantia": "De 50 a 150 euros por alumno según el nivel educativo.",
+  "plazo": "Hasta el 31/12/2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar matriculado en el centro educativo correspondiente.",
+   "Aportar copia del DNI, tarjeta de residencia o Libro de Familia.",
+   "Presentar certificado de cuenta bancaria.",
+   "Hallarse al corriente en obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educación",
+   "estudios",
+   "ayuda escolar",
+   "polaciones",
+   "cantabria",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-08T23:44:00.768Z"
+ },
  "iaIntentos": 0
 }
