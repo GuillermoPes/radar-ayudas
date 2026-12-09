@@ -5,8 +5,8 @@
  "organo": "UNIVERSIDAD REY JUAN CARLOS",
  "nivel": "OTROS",
  "fechaPublicacion": "2026-11-27",
- "inicioSolicitud": null,
- "finSolicitud": null,
+ "inicioSolicitud": "2026-12-09",
+ "finSolicitud": "2026-12-22",
  "textoInicio": "Al día siguiente de su publicación en el BOCM",
  "textoFin": "10 días hábiles desde el día siguiente al de su publicación en el BOCM",
  "abierto": false,
@@ -45,28 +45,28 @@
  ],
  "ingestadoEn": "2026-12-04T14:46:24.540Z",
  "ia": {
-  "resumen": "Convocatoria de plazas de movilidad internacional Erasmus+ y MUNDE para realizar estudios en el curso académico 2027/2028 en la Universidad Rey Juan Carlos, incluyendo la asignación de ayudas económicas financiadas por la Unión Europea para compensar costes de vida, viajes y preparación lingüística. Está destinada a estudiantes universitarios de grado matriculados en la URJC que cumplan los requisitos específicos de la convocatoria. El presupuesto total máximo de la convocatoria asciende a 3.171.044 euros.",
-  "paraQuien": "Estudiantes universitarios matriculados en grados oficiales de la Universidad Rey Juan Carlos.",
-  "cuantia": "3.171.044,00 euros con ayudas mensuales base entre 250 y 350 euros según el país de destino, más complementos adicionales.",
-  "plazo": "10 días hábiles desde el día siguiente al de su publicación en el BOCM.",
-  "finSolicitud": null,
+  "resumen": "Convocatoria de ayudas de movilidad internacional Erasmus+ y MUNDE de la Universidad Rey Juan Carlos para realizar estudios en el curso 2027/2028. Financia los costes adicionales de vida en el extranjero, viajes o preparación lingüística para estudiantes de grado. El presupuesto total asciende a 3.171.044,00 €.",
+  "paraQuien": "Estudiantes universitarios de Grado matriculados en la Universidad Rey Juan Carlos.",
+  "cuantia": "Entre 250 € y 350 € mensuales según el país de destino, más posibles ayudas adicionales por viaje y menos oportunidades.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOCM.",
+  "finSolicitud": "2026-12-22",
   "requisitos": [
-   "Estar matriculado en la URJC en estudios oficiales de Grado en el momento de la solicitud y durante la movilidad.",
-   "Estar matriculado al menos en el segundo año de estudios superiores y cumplir con los créditos superados exigidos.",
-   "Poseer el nivel de idioma requerido por la universidad de destino (mínimo B2 en inglés y B1 en francés, alemán o italiano).",
-   "Disponer de certificado digital para la presentación de solicitudes y gestiones posteriores."
+   "Estar matriculado en la URJC en un título oficial de Grado en el momento de la solicitud y durante la movilidad.",
+   "Estar matriculado al menos en el segundo año de estudios y cumplir con los créditos superados requeridos según el grado.",
+   "Poseer el nivel de idioma exigido por la universidad de destino (mínimo B2 para inglés y B1 para francés, alemán o italiano).",
+   "Disponer de Certificado Digital para la presentación de solicitudes y gestiones."
   ],
   "tags": [
    "erasmus",
    "becas",
    "universidad",
    "movilidad",
-   "estudios",
-   "urjc"
+   "estudiantes",
+   "madrid"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-07T18:17:34.787Z"
+  "generadoEn": "2026-12-09T19:34:16.219Z"
  },
  "iaIntentos": 0
 }

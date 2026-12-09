@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:47.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para el desarrollo rural en la isla de Mallorca destinadas a proyectos en los ámbitos agrario y ambiental, enmarcados en la EDLP 2023-2027. Financia inversiones materiales o inmateriales tanto productivas como no productivas para autónomos, pymes y entidades. La cuantía máxima es de 50.000 euros por beneficiario.",
+  "paraQuien": "Autónomos, pymes, personas físicas y jurídicas, cooperativas y entidades que realicen actividades económicas o proyectos en la zona rural elegible de Mallorca.",
+  "cuantia": "Máximo de 50.000,00 euros por persona beneficiaria y convocatoria. Intensidad del 90% para proyectos no productivos y 50% para productivos (hasta el 60% para explotaciones agrarias prioritarias). Importe mínimo de inversión de 5.000 euros.",
+  "plazo": "Desde el día siguiente a la publicación en el BOIB hasta el 15 de diciembre de 2026 para la primera convocatoria.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Localizar el proyecto en la zona elegible de la EDLP 2023-2027 de Mallorca (excluyendo zonas costeras determinadas).",
+   "Obtener una puntuación mínima de 39 puntos en proyectos productivos o 36 puntos en proyectos no productivos en el autobaremo.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No ser una empresa en crisis (para personas jurídicas)."
+  ],
+  "tags": [
+   "desarrollo rural",
+   "mallorca",
+   "agricultura",
+   "ayudas autónomos",
+   "medio ambiente",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:13:21.579Z"
+ },
  "iaIntentos": 0
 }

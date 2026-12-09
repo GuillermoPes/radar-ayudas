@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:24.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el Concurso del Cartel del Carnaval de Mairena del Aljarafe 2027. Está dirigida a personas físicas que no desarrollan actividad económica. El presupuesto total asciende a 1.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1000 euros",
+  "plazo": "Desde el 14 de noviembre de 2026 hasta el 28 de noviembre de 2026",
+  "finSolicitud": "2026-11-28",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Presentar la solicitud dentro del plazo establecido",
+   "Aceptar las bases correspondientes del concurso"
+  ],
+  "tags": [
+   "carnaval",
+   "concurso",
+   "cartel",
+   "cultura",
+   "sevilla",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:53:11.688Z"
+ },
  "iaIntentos": 0
 }

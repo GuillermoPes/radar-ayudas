@@ -5,7 +5,7 @@
  "organo": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-02",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-10",
  "finSolicitud": "2027-01-25",
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": null,
@@ -42,40 +42,40 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946400",
  "documentos": [
   {
-   "id": "1568519",
+   "id": "1572262",
    "nombre": "5162C26_Convocatoria_ACA_2026_CAT_signada (1)_CA.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568519"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572262"
   },
   {
-   "id": "1568518",
+   "id": "1572261",
    "nombre": "5162C26_Convocatoria_ACA_2026_ES.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1568518"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572261"
   }
  ],
  "ingestadoEn": "2026-12-04T14:43:25.553Z",
  "ia": {
-  "resumen": "Ayudas destinadas a compensar parcialmente los costes de matrícula universitaria oficial de grado en centros adscritos participantes de Cataluña. Va dirigida a estudiantes que cumplan los requisitos económicos de renta y patrimonio fijados en la convocatoria. El presupuesto total máximo es de 98.000 euros.",
-  "paraQuien": "Estudiantes universitarios de centros adscritos en Cataluña.",
-  "cuantia": "A tanto alzado para compensar parcialmente los costes de matrícula, con un presupuesto total de 98.000,00 euros.",
-  "plazo": "Del día siguiente de la publicación en el DOGC hasta el 25 de enero de 2027 a las 14:00 horas.",
+  "resumen": "Ayudas dirigidas al estudiantado universitario que curse estudios oficiales de grado en centros adscritos con participación local en Cataluña. Su finalidad es compensar parcialmente los costes de matrícula y cuenta con un presupuesto total de 98.000,00 euros.",
+  "paraQuien": "Estudiantes universitarios de centros docentes adscritos en Cataluña que cursen grados oficiales.",
+  "cuantia": "Importe a tant alçat para compensar parcialmente los costes de matrícula según los precios del curso 2026-2027.",
+  "plazo": "Del 10 de diciembre de 2026 al 25 de enero de 2027.",
   "finSolicitud": "2027-01-25",
   "requisitos": [
-   "Estar matriculado en estudios universitarios oficiales de grado en los centros adscritos especificados.",
-   "No superar los llindares de renta familiar correspondientes al ejercicio fiscal de 2025.",
-   "No superar los límites patrimoniales y de actividad económica establecidos en la convocatoria.",
-   "Presentar la solicitud y la documentación anexa de forma telemática a través de la Seu electrònica de la Generalitat de Catalunya."
+   "Estar matriculado en un estudio oficial de grado en uno de los centros adscritos especificados para el curso académico 2026-2027.",
+   "No superar los llindares de renta y patrimonio familiar establecidos para la convocatoria.",
+   "Presentar la solicitud de forma telemática junto con la documentación anexa requerida dentro del plazo establecido.",
+   "Cumplir con los requisitos económicos referidos al ejercicio fiscal de 2025."
   ],
   "tags": [
    "universidad",
    "becas",
    "cataluña",
    "estudiantes",
-   "matrícula",
-   "grado"
+   "grados",
+   "matricula"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-05T20:49:12.639Z"
+  "generadoEn": "2026-12-09T19:32:40.990Z"
  },
- "iaIntentos": 1
+ "iaIntentos": 0
 }

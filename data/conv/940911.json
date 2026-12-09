@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:12.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Utrera convoca subvenciones destinadas a la rehabilitación y reforma de elementos comunes en edificios residenciales colectivos ubicados en zonas vulnerables. La ayuda financia hasta el 50% del coste del proyecto para fomentar la conservación de edificaciones, con un presupuesto total de 50.000 euros.",
+  "paraQuien": "Comunidades de propietarios en zonas vulnerables de Utrera.",
+  "cuantia": "Hasta el 50% del coste del proyecto, con un presupuesto total de 50.000,00 €.",
+  "plazo": "5 días hábiles a partir de la fecha de publicación del extracto de las bases en el Boletín Oficial de la Provincia de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar el inmueble ubicado en las zonas vulnerables especificadas en la convocatoria.",
+   "Edificios finalizados antes del año 2010 (salvo excepciones por discapacidad o mayores de 65 años).",
+   "Al menos el 70% de la superficie construida sobre rasante debe tener uso residencial vivienda.",
+   "Al menos el 50% de las viviendas deben constituir el domicilio habitual y permanente de los residentes."
+  ],
+  "tags": [
+   "rehabilitación",
+   "vivienda",
+   "utrera",
+   "subvención",
+   "comunidad de propietarios",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:07:44.347Z"
+ },
  "iaIntentos": 0
 }

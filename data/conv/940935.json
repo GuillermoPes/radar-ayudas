@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:03.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Villafranca de los Barros convoca subvenciones destinadas a entidades deportivas locales para financiar gastos derivados de competiciones regionales, nacionales e internacionales en la temporada 2026/2027. El presupuesto total de la convocatoria asciende a 25.000 euros, con un límite máximo de 5.000 euros por beneficiario en la primera valoración.",
+  "paraQuien": "Clubes deportivos sin ánimo de lucro y legalmente constituidos en Villafranca de los Barros.",
+  "cuantia": "25.000,00 euros en total, con un máximo de 5.000,00 euros por beneficiario.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el Registro de entidades deportivas de la Dirección General de Deportes de la Junta de Extremadura.",
+   "Estar dado de alta en el Registro Municipal de Asociaciones del Ayuntamiento de Villafranca de los Barros.",
+   "Estar federado en la correspondiente federación y contar con al menos 5 deportistas federados absolutos.",
+   "Tener firmado el convenio de colaboración para la promoción deportiva con el Ayuntamiento de Villafranca de los Barros."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "clubes",
+   "villafranca de los barros",
+   "competicion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:06:11.553Z"
+ },
  "iaIntentos": 0
 }

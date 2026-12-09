@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:40.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de El Casar financia proyectos culturales y la participación en la Cabalgata de Reyes para asociaciones sin ánimo de lucro. El presupuesto total asciende a 8.000,00 euros distribuidos en dos líneas de ayuda.",
+  "paraQuien": "Asociaciones de carácter cultural sin ánimo de lucro inscritas en el Registro Municipal de El Casar.",
+  "cuantia": "8.000,00 euros en total (con límites específicos de hasta 500 euros por proyecto en la primera línea y cantidades fijas o máximas de 250 a 1.000 euros en la segunda línea).",
+  "plazo": "Diez días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar debidamente constituida e inscrita en el Registro Municipal de Asociaciones de El Casar.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber justificado debidamente subvenciones anteriores concedidas.",
+   "Disponer de los medios y capacidad suficientes para la realización del proyecto."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "subvencion",
+   "asociaciones",
+   "guadalajara",
+   "reyes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:54:19.352Z"
+ },
  "iaIntentos": 0
 }

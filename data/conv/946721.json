@@ -5,7 +5,7 @@
  "organo": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-03",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-10",
  "finSolicitud": "2027-01-28",
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": null,
@@ -38,37 +38,39 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946721",
  "documentos": [
   {
-   "id": "1569939",
+   "id": "1572260",
    "nombre": "5161C26_Convocatoria_ARMIF_2026_CAT.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1569939"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572260"
   },
   {
-   "id": "1569938",
+   "id": "1572259",
    "nombre": "5161C26_Convocatoria_ARMIF_2026_ES.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1569938"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572259"
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:11.158Z",
  "ia": {
-  "resumen": "Ayudas destinadas a financiar proyectos de recerca para la mejora de la formación inicial de maestros y profesorado de secundaria (ARMIF 2026). La convocatoria cuenta con un presupuesto total de 425.000 euros, siendo el importe máximo de 25.000 euros por entidad beneficiaria. Va dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "resumen": "Esta ayuda financia proyectos de recerca para la mejora de la formación inicial de maestros y profesorado de secundaria en Cataluña. Está dirigida a entidades que cumplan los requisitos específicos de la convocatoria bajo un régimen de concurrencia competitiva. El importe máximo por entidad beneficiaria es de 25.000 euros.",
   "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
-  "cuantia": "Máximo de 25.000 euros por entidad beneficiaria.",
-  "plazo": "Hasta el 28 de enero de 2027 a las 14.00 h.",
+  "cuantia": "Importe máximo de 25.000 € por entidad beneficiaria, dentro de un presupuesto total de la convocatoria de 425.000,00 €.",
+  "plazo": "Desde el 10 de diciembre de 2026 hasta el 28 de enero de 2027 a las 14:00 h.",
   "finSolicitud": "2027-01-28",
   "requisitos": [
    "Estar en posesión de los requisitos para obtener la condición de entidad beneficiaria según las bases reguladoras.",
-   "Presentar el formulario normalizado junto con los documentos anexos imprescindibles para la evaluación.",
-   "Ejecutar las actividades en el plazo máximo de 24 meses desde la notificación de la concesión."
+   "Presentar el formulario de solicitud normalizado junto con los documentos anexos imprescindibles.",
+   "Ejecutar las actividades en el plazo de veinticuatro meses desde la notificación de la resolución de concesión.",
+   "Cumplir con las obligaciones de justificación establecidas en las bases."
   ],
   "tags": [
    "investigación",
    "educación",
    "cataluña",
-   "subvención"
+   "subvención",
+   "universitats"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T15:27:32.685Z"
+  "generadoEn": "2026-12-09T19:31:32.026Z"
  },
  "iaIntentos": 0
 }

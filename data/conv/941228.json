@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:42.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda del Ayuntamiento de Gibraleón para financiar gastos corrientes de la actividad económica de autónomos y pymes que inicien su actividad. Se conceden hasta 10 subvenciones directas para apoyar el primer establecimiento.",
+  "paraQuien": "Autónomos, micropymes y pymes que inicien actividad en Gibraleón.",
+  "cuantia": "Máximo de 10 subvenciones de 1.000 euros cada una.",
+  "plazo": "Diez días naturales contados a partir del día siguiente a la publicación de las bases en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Iniciar una actividad en el periodo comprendido entre el 1 de diciembre de 2025 y el 30 de noviembre de 2026.",
+   "Tener el domicilio social de la actividad en el término municipal de Gibraleón.",
+   "Obtener o estar en trámite de obtener la correspondiente Licencia de actividad (o declaración jurada de innecesariedad).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "emprendimiento",
+   "autónomos",
+   "gibraleón",
+   "ayudas",
+   "pymes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:54:33.763Z"
+ },
  "iaIntentos": 0
 }

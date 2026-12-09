@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:41.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Burgos convoca ayudas de matrícula, becas de manutención y alojamiento dirigidas a estudiantes universitarios admitidos al programa UBU-REFUGIO para el curso 2026/2027. El presupuesto total de la convocatoria asciende a 48.558,81 euros para un máximo de 19 beneficiarios.",
+  "paraQuien": "Estudiantes universitarios admitidos al programa UBU-Refugio en la Universidad de Burgos.",
+  "cuantia": "Importe máximo total de 48.558,81 euros, incluyendo exención de matrícula, 120 euros mensuales para alojamiento y hasta 300 euros mensuales para manutención.",
+  "plazo": "Hasta el 19 de noviembre de 2026.",
+  "finSolicitud": "2026-11-19",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Burgos en el curso 2026-2027 en grado, máster oficial o doctorado.",
+   "Haber sido admitido en el programa UBU-Refugio para el curso 2026-2027.",
+   "Tener superados más de 12 créditos (grado) o matriculados más de 30 créditos (máster).",
+   "No tener informe desfavorable del Centro de Cooperación y Acción Solidaria."
+  ],
+  "tags": [
+   "becas",
+   "universidad",
+   "burgos",
+   "estudiantes",
+   "refugiados",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:47:46.186Z"
+ },
  "iaIntentos": 0
 }

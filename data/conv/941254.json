@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:36.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Güímar convoca el 5º Concurso de Fotografía 'Naturalmente Güímar' bajo la temática 'Paisajes de temporada'. Está dirigido a personas físicas no profesionales para premiar imágenes originales del municipio, con premios económicos de entre 150 y 350 euros.",
+  "paraQuien": "Personas físicas que no desarrollen la actividad fotográfica de forma profesional.",
+  "cuantia": "750 euros en total (350 € para el primer premio, 250 € para el segundo y 150 € para el tercero).",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 15 de diciembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "No desarrollar la fotografía de forma profesional.",
+   "Presentar una única fotografía original, inédita y sin personas.",
+   "Tomar la imagen dentro del término municipal de Güímar bajo la temática 'Paisajes de temporada'.",
+   "Presentar la solicitud mediante Instancia General en la Sede Electrónica del Ayuntamiento."
+  ],
+  "tags": [
+   "fotografia",
+   "concurso",
+   "medio ambiente",
+   "ayuntamiento",
+   "tenerife",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:54:07.656Z"
+ },
  "iaIntentos": 0
 }

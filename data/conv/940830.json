@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:42.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa de IPRODECO financia actividades de promoción del patrimonio cultural y empresarial en municipios de Córdoba mediante visitas guiadas y acciones locales. Está dirigido a ayuntamientos y entidades locales autónomas de la provincia para fomentar el turismo y el desarrollo socioeconómico. La ayuda asigna una cantidad fija de 500 euros por entidad beneficiaria.",
+  "paraQuien": "Ayuntamientos y Entidades Locales Autónomas de la provincia de Córdoba.",
+  "cuantia": "500 euros por entidad beneficiaria.",
+  "plazo": "Del 1 de septiembre de 2026 al 31 de marzo de 2027.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a un municipio de la provincia de Córdoba.",
+   "Presentar la solicitud de adhesión y aceptación de la financiación en el plazo establecido.",
+   "Realizar al menos una actividad de promoción del patrimonio cultural y empresarial.",
+   "Cumplir con las obligaciones de justificación y difusión de la ayuda."
+  ],
+  "tags": [
+   "patrimonio",
+   "cultura",
+   "cordoba",
+   "turismo",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:12:11.842Z"
+ },
  "iaIntentos": 0
 }

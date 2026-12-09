@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:55.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia los costes directos de auditorías para la obtención o renovación del certificado de conformidad con la marca Parque Natural de Andalucía. Está dirigida a personas físicas y jurídicas que realizan su actividad en espacios naturales protegidos andaluces. La cuantía máxima es de hasta 600 euros por beneficiario.",
+  "paraQuien": "Personas físicas o jurídicas que desarrollan su actividad en espacios naturales protegidos de Andalucía.",
+  "cuantia": "Hasta 600 euros.",
+  "plazo": "Desde el día siguiente a la publicación del extracto hasta el 3 de noviembre de 2027.",
+  "finSolicitud": "2027-11-03",
+  "requisitos": [
+   "Desarrollar la actividad en el ámbito territorial de los espacios naturales protegidos de Andalucía.",
+   "Cumplir los requisitos de origen, elaboración o calidad recogidos en la Orden de 15 de diciembre de 2004.",
+   "Cumplir la condición de PYME según la normativa europea aplicable.",
+   "Disponer o solicitar la licencia de uso de la marca Parque Natural de Andalucía."
+  ],
+  "tags": [
+   "parque natural",
+   "andalucia",
+   "certificacion",
+   "turismo",
+   "artesania",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:56:36.944Z"
+ },
  "iaIntentos": 0
 }

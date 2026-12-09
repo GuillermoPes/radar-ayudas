@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:07.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Salamanca convoca 7 becas destinadas a estudiantes de titulaciones de Grado y Máster para la realización de prácticas académicas externas en empresas de Béjar. El programa financia una ayuda económica mensual para fomentar la empleabilidad y retención del talento.",
+  "paraQuien": "Estudiantes de la Universidad de Salamanca en titulaciones de Grado y Máster de la Escuela Técnica Superior de Ingeniería Industrial de Béjar.",
+  "cuantia": "550 euros brutos al mes por beca.",
+  "plazo": "Del 12 de noviembre de 2026 hasta el 17 de noviembre de 2026 a las 13:00 horas.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Estar matriculado activamente en el curso 2026-2027 en la titulación solicitada.",
+   "Haber superado el 50% de los créditos ECTS en el caso de estudiantes de grado o doble grado.",
+   "No mantener relación contractual de tipo laboral o de prestación de servicios con ninguna entidad.",
+   "Contar con la autorización expresa del coordinador de prácticas del título."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "practicas",
+   "empleo",
+   "salamanca",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:44:01.258Z"
+ },
  "iaIntentos": 0
 }

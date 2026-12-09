@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:04.532Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la participación de estudiantes de la Universidad Rey Juan Carlos en el Programa Intensivo Combinado (BIP) Erasmus+ 'From Structure to Story'. Ofrece ayudas económicas para cubrir costes de estancia, manutención y desplazamiento de hasta 7 beneficiarios. El presupuesto total máximo es de 6.384 euros.",
+  "paraQuien": "Estudiantes de grados específicos de la Universidad Rey Juan Carlos.",
+  "cuantia": "Hasta 79 euros/día para estancia (5 días financiables) más ayuda de desplazamiento y complementos opcionales.",
+  "plazo": "5 días hábiles a partir del día siguiente a la publicación en el BOCM.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Estar matriculado en las titulaciones especificadas de la URJC.",
+   "Contar con nivel de inglés B2.",
+   "Cumplir con la nacionalidad requerida para el programa Erasmus+.",
+   "Presentar carta de motivación en inglés y certificado oficial de idioma."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "urjc",
+   "movilidad",
+   "estudiantes",
+   "internacional"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:51:05.432Z"
+ },
  "iaIntentos": 0
 }

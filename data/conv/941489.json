@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:55.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios a los mejores trabajos académicos sobre deslegitimación del terrorismo dirigidos a personas físicas que hayan cursado estudios en Castilla y León. El importe global es de 7.000 euros divididos en distintas modalidades según el nivel educativo.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y han presentado trabajos académicos en Castilla y León.",
+  "cuantia": "7.000 euros en total, con premios individuales de 500 euros, 1.000 euros, 2.000 euros o 3.500 euros según la modalidad.",
+  "plazo": "15 días contados a partir del día siguiente al de la publicación del extracto en el Boletín Oficial de Castilla y León.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Haber elaborado un trabajo académico sobre deslegitimación del terrorismo y protección de sus víctimas.",
+   "Haber estado matriculado en una titulación oficial en Castilla y León.",
+   "Haber defendido el trabajo y obtenido una calificación mínima de 7 puntos sobre 10.",
+   "Estar redactado en español."
+  ],
+  "tags": [
+   "premios",
+   "terrorismo",
+   "castilla y león",
+   "educación",
+   "investigación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:49:37.864Z"
+ },
  "iaIntentos": 0
 }

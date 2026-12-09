@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:58.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Lezo subvenciona las tasas de suministro de agua, alcantarillado y recogida de basuras para personas residentes en régimen de alquiler. Destinado a unidades de convivencia sin vivienda en propiedad que cumplan los requisitos de ingresos y patrimonio. El presupuesto total asciende a 20.000 euros.",
+  "paraQuien": "Personas residentes en Lezo en régimen de alquiler sin vivienda en propiedad.",
+  "cuantia": "Porcentaje aplicable sobre las tasas de agua, alcantarillado y basuras según los ingresos y el patrimonio de la unidad de convivencia, con un presupuesto máximo de 20.000 euros.",
+  "plazo": "Del 1 de diciembre de 2026 hasta el 24 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-24",
+  "requisitos": [
+   "Estar empadronados y residir en la vivienda de Lezo objeto de las tasas en régimen de alquiler.",
+   "No poseer ninguna vivienda en propiedad (ningún miembro de la unidad de convivencia).",
+   "No superar los límites de ingresos y patrimonio establecidos en las bases.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Lezo."
+  ],
+  "tags": [
+   "alquiler",
+   "tasas municipales",
+   "lezo",
+   "ayudas sociales",
+   "agua y basuras"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:57:11.836Z"
+ },
  "iaIntentos": 0
 }

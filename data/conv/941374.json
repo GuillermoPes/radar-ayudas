@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:09.550Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la decoración navideña de escaparates para impulsar el comercio local en Aguilar de la Frontera. Está dirigido a establecimientos comerciales del municipio y ofrece premios económicos de hasta 175 euros.",
+  "paraQuien": "Establecimientos comerciales abiertos al público en el municipio de Aguilar de la Frontera.",
+  "cuantia": "Primer premio: 175 euros; Segundo premio: 150 euros; Tercer premio: 100 euros; Accésits: 50 euros cada uno.",
+  "plazo": "20 días naturales a contar a partir del día siguiente a la publicación de las bases en el Boletín Oficial de la Provincia (BOP).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar situado en el municipio de Aguilar de la Frontera y abierto al público.",
+   "Presentar la solicitud de inscripción por Registro de Entrada General o telemático.",
+   "Mantener el escaparate decorado y expuesto del 9 de diciembre de 2026 al 6 de enero de 2027.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "escaparates",
+   "concurso",
+   "córdoba",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:51:47.352Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,70 @@
+{
+ "id": "947535",
+ "slug": "plan-provincial-de-cooperacion-de-obras-y-servicios-2027-servicios-947535",
+ "titulo": "PLAN PROVINCIAL DE COOPERACIÓN DE OBRAS Y SERVICIOS 2027 (SERVICIOS)",
+ "organo": "DIPUTACIÓN PROVINCIAL DE JAÉN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de la publicación del extracto en el BOP",
+ "textoFin": "30 días hábiles a partir publicación del extracto en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES616 - Jaén"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 15000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipujaen.es/export/files/transparencia/presupuesto2026/presupuestos2026.html",
+ "urlSede": "https://sede.dipujaen.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947535",
+ "documentos": [
+  {
+   "id": "1572900",
+   "nombre": "CERTIFICADO_ACUERDO_DE_PLENO_N__9__REFERENTE_A_LA_CONVOCATORIA_PPOS27.._ac._nº_9._propuesta_aprobac._plan_prov._2027..pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572900"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:12:54.802Z",
+ "ia": {
+  "resumen": "El Plan Provincial de Cooperación de Obras y Servicios 2027 financia inversiones, mantenimiento de servicios municipales y amortizaciones de préstamos en los municipios de Jaén. Está dirigido a los ayuntamientos de la provincia y cuenta con un presupuesto total de 18.616.830,15 euros distribuido mediante asignaciones fijas y criterios de población.",
+  "paraQuien": "Ayuntamientos de la provincia de Jaén.",
+  "cuantia": "18.616.830,15 euros en total, con asignaciones fijas y variables según el municipio.",
+  "plazo": "30 días hábiles a partir de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Acuerdo del Pleno del Ayuntamiento manifestando la voluntad de participación.",
+   "Presentación de la solicitud y documentación a través de la Sede Electrónica de la Diputación de Jaén.",
+   "Aportación de la memoria descriptiva y valorada de la obra o servicio o proyecto correspondiente."
+  ],
+  "tags": [
+   "diputacion de jaen",
+   "obras y servicios",
+   "ayuntamientos",
+   "cooperacion municipal",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:35:14.373Z"
+ },
+ "iaIntentos": 0
+}

@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:30.532Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia actividades y proyectos de prevención de la LGBTI-fobia, atención a personas LGBTI+ y empoderamiento de entidades sin ánimo de lucro en Cataluña. Va dirigida a entidades jurídicas sin actividad económica con un presupuesto total de 1.240.000 euros. Las ayudas cubren hasta el 80% del presupuesto de la actividad con un límite de 50.000 euros por proyecto.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades sin ánimo de lucro en Cataluña.",
+  "cuantia": "Hasta el 80% del presupuesto de la actividad, con un máximo de 50.000 euros por proyecto.",
+  "plazo": "30 días naturales",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar constituidas legalmente sin ánimo de lucro y desarrollar su actividad en Cataluña.",
+   "Presentar el proyecto de manera telemática a través del portal Tràmits Gencat dentro del plazo establecido.",
+   "El proyecto debe estar relacionado con la prevención de la LGBTI-fobia, la atención a personas LGBTI+ o el empoderamiento de entidades.",
+   "Obtener una puntuación mínima de 60 puntos sobre 100 en los criterios de valoración."
+  ],
+  "tags": [
+   "lgbti",
+   "subvencion",
+   "cataluna",
+   "igualtat",
+   "social",
+   "entidades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:10:42.772Z"
+ },
  "iaIntentos": 0
 }

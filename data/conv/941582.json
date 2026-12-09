@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:26.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a autónomos y microempresas de Santiago del Teide afectados por obras de larga duración en vías públicas. Financia gastos estructurales como cuotas de la Seguridad Social, asesoría o alquiler con hasta 300 euros al mes.",
+  "paraQuien": "Autónomos, microempresas y entidades de economía social y sin personalidad jurídica del municipio afectados por las obras.",
+  "cuantia": "Hasta 300 euros por mes subvencionable, con un máximo de ocho meses y 2.400 euros por beneficiario.",
+  "plazo": "Quince días hábiles desde el día siguiente a la publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en funcionamiento con anterioridad al 27 de octubre de 2025 y permanecer activo durante las obras.",
+   "Tener el establecimiento ubicado en el ámbito territorial afectado por las obras.",
+   "Disponer de las licencias y autorizaciones necesarias para el funcionamiento.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "autónomos",
+   "comercio",
+   "hostelería",
+   "subvención",
+   "obras",
+   "tenerife"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:45:44.482Z"
+ },
  "iaIntentos": 0
 }

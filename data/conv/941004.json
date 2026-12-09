@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:35.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión ética de colonias felinas mediante el método CER en el municipio de Pedro Abad. Está dirigida a entidades que no desarrollan actividad económica y cuenta con un presupuesto total de 1.905 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y ayuntamientos.",
+  "cuantia": "1.905 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Cumplir con las obligaciones tributarias y con la corporación provincial.",
+   "Destinar la ayuda exclusivamente a la finalidad del convenio CER."
+  ],
+  "tags": [
+   "colonias felinas",
+   "córdoba",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:01:52.838Z"
+ },
  "iaIntentos": 0
 }

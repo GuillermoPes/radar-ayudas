@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:58.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Torre-Pacheco convoca el XXVI Concurso de Escaparates de Navidad 2026 para promover la decoración comercial y dinamizar el sector minorista. La cuantía total estimada de la convocatoria es de 1.800 euros.",
+  "paraQuien": "Establecimientos comerciales minoristas con sede en Torre-Pacheco que dispongan de escaparate.",
+  "cuantia": "1.800,00 euros (presupuesto total estimado de la convocatoria).",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BORM hasta el 2 de diciembre de 2026 (inclusive).",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Tener sede social en el municipio de Torre-Pacheco.",
+   "Disponer de escaparate en el local de venta.",
+   "Ejercer la actividad como comercio minorista en vigor.",
+   "Pertenecer a los epígrafes del IAE de las agrupaciones 64, 65 y 97."
+  ],
+  "tags": [
+   "comercio",
+   "escaparates",
+   "navidad",
+   "torre-pacheco",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:50:01.783Z"
+ },
  "iaIntentos": 0
 }

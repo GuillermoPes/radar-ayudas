@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:09.566Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Pozuelo de Alarcón destinadas a financiar el coste de la primera hora de aparcamiento para clientes en comercios y establecimientos adheridos del Área Comercial Urbana. El presupuesto global asciende a 84.000,00 € y cada ticket subvencionable se fija en 2,50 euros.",
+  "paraQuien": "Titulares de establecimientos comerciales y de servicios situados en el Área Comercial Urbana de Pozuelo de Alarcón-Pueblo.",
+  "cuantia": "Hasta 3.500,00 € (máximo 1.400 tickets) para establecimientos en Subzona 1 y hasta 1.000,00 € (máximo 400 tickets) en Subzona 2, a razón de 2,50 € por ticket.",
+  "plazo": "10 días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Comunidad de Madrid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener un establecimiento comercial o de servicios abierto al público ubicado en el Área Comercial Urbana de Pozuelo de Alarcón-Pueblo.",
+   "Estar dado de alta en el Directorio General de Empresas y Comercios de Pozuelo de Alarcón.",
+   "Hallarse al corriente de las obligaciones tributarias frente al Ayuntamiento de Pozuelo de Alarcón.",
+   "Presentar la solicitud de adhesión (Anexo IV) dentro del plazo establecido junto con la documentación requerida."
+  ],
+  "tags": [
+   "comercio",
+   "aparcamiento",
+   "pozuelo",
+   "ayudas",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:44:10.796Z"
+ },
  "iaIntentos": 0
 }

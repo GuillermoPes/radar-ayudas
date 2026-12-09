@@ -1,0 +1,73 @@
+{
+ "id": "947425",
+ "slug": "convocatoria-para-la-concesion-del-servicio-de-atencion-domiciliaria-del-947425",
+ "titulo": "CONVOCATORIA PARA LA CONCESION DEL SERVICIO DE ATENCIÓN DOMICILIARIA DEL AYUNTAMIENTO DE FOIOS",
+ "organo": "AYUNTAMIENTO DE FOIOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "1 de enero 2027",
+ "textoFin": "31 de diciembre de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 132000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "OTROS INSTRUMENTOS DE AYUDA"
+ ],
+ "urlBases": "https://bop.dival.es/bop/downloads?anuncioNumReg=2023/02460&lang=va",
+ "urlSede": "https://foios.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947425",
+ "documentos": [
+  {
+   "id": "1572600",
+   "nombre": "Resolució_DECRET 2026-1025 SAD .pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572600"
+  },
+  {
+   "id": "1572599",
+   "nombre": "Resolució_DECRET 2026-1025 SAD .pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572599"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:27.799Z",
+ "ia": {
+  "resumen": "Esta convocatoria regula el Servicio de Atención Domiciliaria prestado por el Ayuntamiento de Foios como una subvención en especie. Está destinada a personas físicas que no desarrollan actividad económica para atender necesidades de la vida diaria y limitaciones físicas, sociales o psicológicas. La cuantía consiste en el coste del servicio ofrecido en concepto de gastos de personal.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Subvención en especie equivalente al coste del servicio ofrecido en concepto de gastos de personal.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Presentar limitaciones físicas, sociales o psicológicas.",
+   "Cumplir con lo establecido en el artículo quinto de las bases reguladoras."
+  ],
+  "tags": [
+   "ayuda a domicilio",
+   "servicios sociales",
+   "ayuntamiento de foios",
+   "subvención en especie"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:38:02.137Z"
+ },
+ "iaIntentos": 0
+}

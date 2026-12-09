@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:46.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Venta de Baños destina 8.200 euros en régimen de concurrencia competitiva para facilitar el acceso y la permanencia en viviendas de alquiler a jóvenes. La ayuda cubre hasta 100 euros al mes por un periodo máximo de doce meses del año 2026. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Jóvenes de entre 18 y 35 años que no desarrollan actividad económica en Venta de Baños.",
+  "cuantia": "Hasta un máximo de 1.200 euros al año, a razón de 100 euros al mes.",
+  "plazo": "Quince días naturales contados a partir del día siguiente de la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener entre 18 y 35 años de edad.",
+   "Ser titular de un contrato de arrendamiento de vivienda en Venta de Baños destinado a residencia habitual.",
+   "Que los ingresos de la unidad de convivencia no excedan de 3 veces el IPREM de 2025.",
+   "Que la renta de la vivienda no exceda de 500 euros al mes y el gasto en alquiler sea superior al 30% de los ingresos."
+  ],
+  "tags": [
+   "alquiler",
+   "jovenes",
+   "ayuntamiento",
+   "vivienda",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:55:34.175Z"
+ },
  "iaIntentos": 0
 }

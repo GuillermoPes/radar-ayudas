@@ -1,0 +1,72 @@
+{
+ "id": "947464",
+ "slug": "subvenciones-a-entidades-de-voluntariado-con-cualificacion-y-actividad-947464",
+ "titulo": "Subvenciones a entidades de voluntariado con cualificación y  actividad específica en el ámbito de la protección civil y hayan firmado el convenio de  colaboración con Gobierno de Navarra",
+ "organo": "DEPARTAMENTO DE INTERIOR, FUNCION PUBLICA Y JUSTICIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación de las bases en el Boletín Oficial de Navarra",
+ "textoFin": " 20 días hábiles a partir del día siguiente a la publicación de las bases en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84",
+   "nombre": "Administración pública y defensa; seguridad social obligatoria"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 70000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bon.navarra.es/es/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947464",
+ "documentos": [
+  {
+   "id": "1572709",
+   "nombre": "Resolución de aprobación de las BBRR Subvenciones a entidades sin ánimo de lucro 2027_7686E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572709"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:17.799Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades de voluntariado de protección civil en Navarra para contribuir a su funcionamiento e inversiones entre el 1 de noviembre de 2026 y el 31 de octubre de 2027. Financia gastos corrientes y de inversión vinculados a rescates, emergencias y prevención. El presupuesto total es de 70.000 euros.",
+  "paraQuien": "Entidades de voluntariado en el ámbito de la protección civil en Navarra con convenio firmado.",
+  "cuantia": "70.000,00 euros en total (55.000 euros para gastos corrientes y 15.000 euros para inversiones).",
+  "plazo": "20 días hábiles a partir del día siguiente a la publicación de las bases en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas como entidades de voluntariado en el ámbito de protección civil con fines específicos en sus estatutos.",
+   "Haber suscrito un convenio de colaboración con el Gobierno de Navarra en materia de Protección Civil.",
+   "Operar en el ámbito geográfico de Navarra.",
+   "Cumplir los requisitos generales establecidos en el artículo 13 de la Ley Foral 11/2005, de subvenciones."
+  ],
+  "tags": [
+   "proteccion civil",
+   "navarra",
+   "voluntariado",
+   "subvencion",
+   "emergencias",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:37:31.072Z"
+ },
+ "iaIntentos": 0
+}

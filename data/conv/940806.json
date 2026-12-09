@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:56.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión ética de colonias felinas mediante el método CER (Captura, Esterilización y Retorno), incluyendo control higiénico-sanitario, alimentación y servicios veterinarios. Está destinada a entidades que cumplan los requisitos establecidos en la convocatoria oficial. La cuantía total asignada es de 2507 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "2507 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones tributarias y con la Diputación",
+   "Cumplir con la finalidad de gestión ética de colonias felinas mediante el método CER",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "diputacion cordoba",
+   "colonias felinas",
+   "metodo cer",
+   "subvencion",
+   "animales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:14:16.912Z"
+ },
  "iaIntentos": 0
 }

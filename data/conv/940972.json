@@ -49,6 +49,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:50.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Palol de Revardit financia gastos escolares para el curso 2025/2026. Cuenta con un presupuesto total máximo de 5.300 euros y está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Dotación total máxima de 5.300,00 euros.",
+  "plazo": "Diez días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP de Girona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "educacion",
+   "girona",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:04:57.539Z"
+ },
  "iaIntentos": 0
 }

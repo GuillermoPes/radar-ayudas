@@ -1,0 +1,86 @@
+{
+ "id": "947439",
+ "slug": "convocatoria-de-subvenciones-en-regimen-de-evaluacion-individualizada-destinada-947439",
+ "titulo": "Convocatoria de Subvenciones en Régimen de Evaluación Individualizada destinada a proporcionar, mediante la utilización de bonotaxi, un medio alternativo de transporte adaptado a personas afectadas por graves discapacidades en su movilidad. Año 2027",
+ "organo": "AYUNTAMIENTO DE PAMPLONA/IRUÑA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-10-31",
+ "textoInicio": "Desde el día siguiente de su publicación en el BON",
+ "textoFin": "31/10/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.1",
+   "nombre": "Actividades de servicios sociales sin alojamiento para personas mayores o con discapacidad"
+  }
+ ],
+ "regiones": [
+  "ES220 - Navarra"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 267000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sedeelectronica.pamplona.es/buscadortramites.aspx?cat=3&subcat=2&pagina=0&enlace=LiConcAyudasSubvenciones",
+ "urlSede": "https://sedeelectronica.pamplona.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947439",
+ "documentos": [
+  {
+   "id": "1572642",
+   "nombre": "BASES CONVOCATORIA CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572642"
+  },
+  {
+   "id": "1572645",
+   "nombre": "ANEXO I CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572645"
+  },
+  {
+   "id": "1572644",
+   "nombre": "ANEXO EUSKERA BONOTAXI.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572644"
+  },
+  {
+   "id": "1572643",
+   "nombre": "BASES CONVOCATORIA EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572643"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:24.800Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Pamplona financia el uso de transportes adaptados mediante tarjeta bono-taxi durante el año 2027. Está destinada a personas con graves discapacidades en su movilidad para facilitar su vida independiente. La cuantía máxima es de 267.000 euros distribuidos en ayudas mensuales individuales según baremos.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y presentan graves discapacidades en su movilidad.",
+  "cuantia": "Máximo de 103 euros o 62 euros al mes según baremo de movilidad, con posibles incrementos o reducciones.",
+  "plazo": "Desde el día siguiente de su publicación en el BON hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar empadronado/a en el municipio de Pamplona desde el 1 de enero de 2026.",
+   "Estar afectado/a por una discapacidad igual o superior al 33% con dificultades de acceso al transporte colectivo.",
+   "No superar los límites máximos de renta y patrimonio de la unidad familiar.",
+   "Estar al corriente en las obligaciones tributarias con el Ayuntamiento de Pamplona."
+  ],
+  "tags": [
+   "bonotaxi",
+   "movilidad",
+   "discapacidad",
+   "pamplona",
+   "transporte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:28:32.773Z"
+ },
+ "iaIntentos": 0
+}

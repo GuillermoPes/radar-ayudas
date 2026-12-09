@@ -1,0 +1,77 @@
+{
+ "id": "947348",
+ "slug": "bases-reguladoras-y-la-convocatoria-del-sorteo-de-navidad-descubre-los-9-bancos-947348",
+ "titulo": "BASES REGULADORAS Y LA CONVOCATORIA DEL SORTEO DE NAVIDAD «DESCUBRE LOS 9 BANCOS DE URDULIZ DEL PROYECTO BANKU ANITZAK 2026",
+ "organo": "AYUNTAMIENTO DE URDULIZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2026-12-17",
+ "finSolicitud": "2026-12-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 300,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "En la publicación",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947348",
+ "documentos": [
+  {
+   "id": "1572359",
+   "nombre": "Decreto firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572359"
+  },
+  {
+   "id": "1572358",
+   "nombre": "Decreto firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572358"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:39.790Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Urduliz convoca el sorteo de Navidad \"Descubre los 9 bancos de Urduliz del proyecto Banku Anitzak 2026\" para fomentar la participación ciudadana y dinamizar el comercio local. La ayuda consiste en tres cestas de Navidad adquiridas en comercios del municipio con un valor individual de 100 euros. Está destinada a personas físicas mayores de 18 años que cumplan los requisitos de participación en Instagram.",
+  "paraQuien": "Personas físicas mayores de 18 años con cuenta en Instagram.",
+  "cuantia": "300 euros en total (3 premios en especie de 100 euros cada uno).",
+  "plazo": "Del 17 de diciembre de 2026 al 28 de diciembre de 2026.",
+  "finSolicitud": "2026-12-28",
+  "requisitos": [
+   "Seguir la cuenta oficial de Instagram del Ayuntamiento de Urduliz (@urdulizkoudala_).",
+   "Realizar fotografías de los nueve bancos participantes y publicarlas juntas en una única publicación de Instagram.",
+   "Aparecer como mínimo una persona junto a cada banco de manera identificable.",
+   "Etiquetar la cuenta oficial del Ayuntamiento y mantener el perfil público durante el sorteo."
+  ],
+  "tags": [
+   "urduliz",
+   "sorteo",
+   "navidad",
+   "comercio local",
+   "instagram",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:30:27.505Z"
+ },
+ "iaIntentos": 0
+}

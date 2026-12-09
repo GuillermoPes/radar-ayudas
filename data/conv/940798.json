@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:59.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda dirigida al Ayuntamiento de Hinojosa del Duque para financiar la gestión ética de colonias felinas mediante el método CER. La subvención cubre los costes de control higiénico-sanitario, alimentación, servicios veterinarios y medios de recogida. El presupuesto total asignado es de 4456 euros.",
+  "paraQuien": "Ayuntamiento de Hinojosa del Duque",
+  "cuantia": "4456 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación",
+   "Aplicar el método CER para la gestión de colonias felinas",
+   "Cumplir con las obligaciones de justificación y publicidad establecidas"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "gatos",
+   "bienestar animal",
+   "cordoba",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:15:17.960Z"
+ },
  "iaIntentos": 0
 }

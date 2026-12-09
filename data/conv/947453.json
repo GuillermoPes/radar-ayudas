@@ -1,0 +1,102 @@
+{
+ "id": "947453",
+ "slug": "convocatoria-de-subvenciones-a-las-entidades-y-organizaciones-locales-de-947453",
+ "titulo": "Convocatoria de subvenciones a las entidades y organizaciones locales de voluntarios de protección civil para 2027",
+ "organo": "DEPARTAMENTO DE INTERIOR, FUNCION PUBLICA Y JUSTICIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación de las bases en el Boletín Oficial de Navarra",
+ "textoFin": "20 días hábiles a partir del día siguiente a la publicación de las bases en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84",
+   "nombre": "Administración pública y defensa; seguridad social obligatoria"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 120000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bon.navarra.es/es/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947453",
+ "documentos": [
+  {
+   "id": "1572679",
+   "nombre": "Resolución de aprobación de la convocatoria de subvenciones a organizaciones locales voluntarios pc_7669E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572679"
+  },
+  {
+   "id": "1572680",
+   "nombre": "2.1 ANEXO I Solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572680"
+  },
+  {
+   "id": "1572681",
+   "nombre": "2.2 ANEXO II Presupuesto.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572681"
+  },
+  {
+   "id": "1572685",
+   "nombre": "2.6 ANEXO VI Justificacion de la elecccion del proveedor.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572685"
+  },
+  {
+   "id": "1572683",
+   "nombre": "2.4 ANEXO IV Relacion vehiculos y otros medios.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572683"
+  },
+  {
+   "id": "1572684",
+   "nombre": "2.5 ANEXO V Declaracion responsable otras subvenciones y gastos ORG LOCALES VOL PC.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572684"
+  },
+  {
+   "id": "1572682",
+   "nombre": "2.3 ANEXO III Relacion personal voluntario.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572682"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:19.801Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a los ayuntamientos de Navarra con agrupación municipal de voluntarios de protección civil y a las asociaciones locales de voluntarios para contribuir a su funcionamiento y mantenimiento entre el 1 de noviembre de 2026 y el 31 de octubre de 2027. Financia gastos corrientes e inversiones necesarias para la prestación del servicio. El presupuesto total asciende a 120.000 euros.",
+  "paraQuien": "Ayuntamientos de Navarra con agrupación de voluntarios de protección civil y asociaciones locales de voluntarios firmantes del convenio de colaboración.",
+  "cuantia": "120.000 euros en total.",
+  "plazo": "20 días hábiles a partir del día siguiente a la publicación de las bases en el BON.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de una agrupación municipal de voluntarios de protección civil o ser asociación local de voluntarios.",
+   "Haber suscrito el Convenio de colaboración con el Gobierno de Navarra en materia de Protección Civil.",
+   "Cumplir con los requisitos generales establecidos en el artículo 13 de la Ley Foral 11/2005, de Subvenciones.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "proteccion civil",
+   "navarra",
+   "subvencion",
+   "voluntariado",
+   "ayuntamientos",
+   "emergencias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:37:44.700Z"
+ },
+ "iaIntentos": 0
+}

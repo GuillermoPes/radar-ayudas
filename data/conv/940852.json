@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:34.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvencion anticipada plurianual para financiar actividades y proyectos de entidades sin animo de lucro en el ambito de las politicas del Departament d'Igualtat i Feminisme en Cataluna. La convocatoria cuenta con un presupuesto total de 2.080.000 euros para los ejercicios 2027 y 2028, cubriendo hasta el 80% del presupuesto de la actividad subvencionada con un limite de 50.000 euros por proyecto.",
+  "paraQuien": "Entidades y federaciones de entidades constituidas legalmente sin animo de lucro que desarrollen sus actividades en Cataluna.",
+  "cuantia": "Hasta el 80% del presupuesto de la actividad subvencionada, con un maximo de 50.000,00 euros por proyecto, dentro de un presupuesto total de 2.080.000,00 euros.",
+  "plazo": "Fijado hasta el dia 14 de diciembre de 2026, inclos.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar constituidas legalmente como entidades sin animo de lucro y desarrollar su actividad de manera real y efectiva en el ambito de Cataluna.",
+   "Presentar un maximo de dos proyectos de la linea A en el marco de esta convocatoria.",
+   "Garantizar que el proyecto obtenga un minimo de 60 puntos sobre 100 en la valoracion.",
+   "Realizar la presentacion de forma telematica a través del portal Tramits Gencat dentro del plazo establecido."
+  ],
+  "tags": [
+   "igualdad",
+   "feminismo",
+   "cures",
+   "subvencion",
+   "cataluna",
+   "entidades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:11:16.314Z"
+ },
  "iaIntentos": 0
 }

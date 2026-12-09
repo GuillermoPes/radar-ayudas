@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:32.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones deportivas del Ayuntamiento de Sanlúcar la Mayor para la temporada 2026 destinada a financiar proyectos de fomento del deporte base, escuelas deportivas y la participación de deportistas individuales en competiciones oficiales. El presupuesto total asciende a 30.000 euros distribuidos en dos líneas específicas.",
+  "paraQuien": "Clubes, asociaciones, escuelas deportivas sin ánimo de lucro y deportistas individuales empadronados en Sanlúcar la Mayor.",
+  "cuantia": "30.000,00 euros en total (28.500 euros para la Línea 1 y 1.500 euros para la Línea 2).",
+  "plazo": "10 días naturales a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-11-21",
+  "requisitos": [
+   "Estar inscrito en el Registro Andaluz de Entidades Deportivas y tener domicilio social en Sanlúcar la Mayor (para clubes y escuelas).",
+   "Estar empadronado en Sanlúcar la Mayor al menos un año antes y disponer de licencia federativa en vigor (para deportistas individuales).",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones previstas en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deportes",
+   "subvenciones",
+   "sanlucar",
+   "clubes",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:46:36.240Z"
+ },
  "iaIntentos": 0
 }

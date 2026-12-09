@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:13.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Casar de Cáceres convoca subvenciones en régimen de concurrencia competitiva para asociaciones municipales en el ejercicio 2026. Financian proyectos orientados a promover la educación, cultura, juventud, tradiciones, igualdad y medio ambiente con un presupuesto total de 6.500 euros.",
+  "paraQuien": "Asociaciones municipales y entidades sin actividad económica de Casar de Cáceres.",
+  "cuantia": "6.500 euros en total para la convocatoria.",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación del extracto de la convocatoria en BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias con la AEAT, Seguridad Social y el Ayuntamiento de Casar de Cáceres.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Presentar memoria explicativa del proyecto a realizar con sus objetivos, presupuesto y forma de financiación.",
+   "Cumplimentar y firmar los anexos de solicitud correspondientes."
+  ],
+  "tags": [
+   "subvención",
+   "asociaciones",
+   "casar de cáceres",
+   "2026",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:07:54.533Z"
+ },
  "iaIntentos": 0
 }

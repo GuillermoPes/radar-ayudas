@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:24.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar proyectos desarrollados por asociaciones de madres y padres de alumnos en centros educativos públicos de Extremadura para el curso 2026/2027. El presupuesto total asciende a 100.000 euros y se dirige a potenciar la participación activa de las familias en la vida escolar.",
+  "paraQuien": "Asociaciones de madres y padres del alumnado (AMPA) de centros educativos de Extremadura sostenidos con fondos públicos.",
+  "cuantia": "Hasta 700 euros para proyectos individuales y un máximo de 500 euros por asociación participante en proyectos conjuntos (con un límite de 3.000 euros).",
+  "plazo": "Diez días hábiles contados desde el día siguiente al de la publicación de la convocatoria en el Diario Oficial de Extremadura.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro General de Asociaciones de la Comunidad Autónoma de Extremadura y en el Registro de AMPA de la consejería competente.",
+   "Presentar la solicitud en modelo normalizado junto con el proyecto a desarrollar.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Realizar la actividad reflejada en el proyecto antes del 30 de mayo de 2027."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "extremadura",
+   "subvencion",
+   "familias",
+   "proyectos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:00:20.504Z"
+ },
  "iaIntentos": 0
 }

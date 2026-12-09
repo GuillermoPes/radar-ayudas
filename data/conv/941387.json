@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:08.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Cigales dirigidas a clubes, asociaciones y entidades sin ánimo de lucro para financiar actividades deportivas realizadas durante el año 2026. El presupuesto total asciende a 7.500 euros y se concede un máximo de 1.500 euros por beneficiario.",
+  "paraQuien": "Clubes, asociaciones y entidades sin ánimo de lucro inscritas en el Registro Municipal de Asociaciones de Cigales a 1 de enero de 2026.",
+  "cuantia": "Máximo de 1.500 euros por beneficiario, dentro de un presupuesto total de 7.500 euros.",
+  "plazo": "10 días hábiles contados a partir del día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Valladolid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Asociaciones del Ayuntamiento de Cigales a fecha 1 de enero de 2026.",
+   "Realizar actividades deportivas subvencionables durante el año 2026.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Presentar la solicitud junto con la memoria de actividades, certificados correspondientes y cuenta justificativa con facturas."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "cigales",
+   "asociaciones",
+   "valladolid",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:51:40.480Z"
+ },
  "iaIntentos": 0
 }

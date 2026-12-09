@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:46.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de becas del Ayuntamiento de Bolaños de Calatrava dirigida a deportistas locales para apoyar su progresión y tecnificación deportiva. El presupuesto global es de 4.000 euros, con un máximo de 1.000 euros por beneficiario.",
+  "paraQuien": "Deportistas locales de modalidades individuales o colectivas, desde categoría juvenil hasta absoluta y veteranos.",
+  "cuantia": "Máximo de 1.000 euros por beneficiario, determinado según baremo de puntos y presupuesto global de 4.000 euros.",
+  "plazo": "20 días naturales a contar desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado o ser natural de Bolaños de Calatrava.",
+   "Estar en posesión de la licencia federativa de Castilla-La Mancha o Nacional de la temporada 2025.",
+   "Haber participado en al menos una actividad de la Concejalía de Deportes si se requiere.",
+   "Cumplir méritos específicos para deportes individuales o colectivos según baremo."
+  ],
+  "tags": [
+   "deportes",
+   "becas",
+   "bolaños de calatrava",
+   "subvención",
+   "castilla la mancha",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:48:30.109Z"
+ },
  "iaIntentos": 0
 }

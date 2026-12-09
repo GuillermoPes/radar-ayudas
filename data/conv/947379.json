@@ -1,0 +1,74 @@
+{
+ "id": "947379",
+ "slug": "reconocimiento-del-derecho-a-prestamos-garantizados-por-el-instrumento-947379",
+ "titulo": "Reconocimiento del derecho a préstamos garantizados por el Instrumento Financiero de Gestión Centralizada de Castilla-La Mancha en el marco de las intervenciones 6841.2 y 6842.2 del Plan Estratégico de la PAC 2023-2027.",
+ "organo": "VICECONSEJERÍA DE LA POLÍTICA AGRARIA COMÚN Y POLÍTICA AGROAMBIENTAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "22/10/2026",
+ "textoFin": "Fin PEPAC 2023-2027 o hasta agotar disponibilidades presupuestarias.",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 21491075.58,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "GARANTÍA"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2026/06/24/html/2026_4735.html&tipo=rutaDocm",
+ "urlSede": "https://apliagri.castillalamancha.es/instrumento-financiero",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947379",
+ "documentos": [
+  {
+   "id": "1572438",
+   "nombre": "Orden 90-2026 IFCG CLM.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572438"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:35.816Z",
+ "ia": {
+  "resumen": "Esta convocatoria apoya la concesión de préstamos garantizados mediante el Instrumento Financiero de Gestión Centralizada en Castilla-La Mancha. Está dirigida a explotaciones agrícolas, ganaderas e industrias agroalimentarias para financiar inversiones de modernización y mejora. Los importes de los préstamos varían entre 10.000 y 1.300.000 euros según la intervención.",
+  "paraQuien": "Titulares de explotaciones agrarias e industrias agroalimentarias en Castilla-La Mancha.",
+  "cuantia": "Entre 10.000 y 1.300.000 euros según la intervención.",
+  "plazo": "Desde el 22/10/2026 hasta el fin del PEPAC 2023-2027 o hasta agotar disponibilidades presupuestarias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en los registros agrarios oficiales o de industrias agroalimentarias de Castilla-La Mancha.",
+   "No ser empresa en crisis.",
+   "Presentar un plan de mejora o técnico descriptivo de las inversiones.",
+   "Obtener un informe favorable de viabilidad crediticia de SAECA."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "agroalimentario",
+   "castilla-la mancha",
+   "prestamos",
+   "pac"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:38:20.064Z"
+ },
+ "iaIntentos": 0
+}

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:18.524Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas individuales concedidas por el Ayuntamiento de Alfoz para sufragar los gastos de desplazamiento de estudiantes de Bachillerato, ciclos formativos y personas con diversidad funcional en centros públicos de la comarca de A Mariña durante el curso 2026/2027. La cuantía máxima destinada al conjunto de la convocatoria es de 2.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica (estudiantes y familias en Alfoz)",
+  "cuantia": "Máximo de 400 euros por curso para Bachillerato y FP (40 euros/mes), y hasta 440 euros para formación ocupacional de personas con diversidad funcional (40 euros/mes durante 11 meses)",
+  "plazo": "15 días hábiles desde la publicación del extracto en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y tener residencia efectiva en el Ayuntamiento de Alfoz",
+   "Estar matriculado en centros sostenidos con fondos públicos de la Comarca de A Mariña para el curso 2026/2027",
+   "No ser deudor de la Hacienda Municipal, Autonómica, Estatal ni de la Seguridad Social",
+   "No tener pendiente de justificación ninguna subvención concedida por el Concello de Alfoz"
+  ],
+  "tags": [
+   "educación",
+   "transporte",
+   "ayudas",
+   "alfoz",
+   "estudiantes",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:52:15.519Z"
+ },
  "iaIntentos": 0
 }

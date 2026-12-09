@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:22.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa concedida al Ayuntamiento de Elche para financiar la organización de la actividad \"Baloncesto en Silla de Ruedas Femenino-Deporte Inclusivo All Star Game\". La ayuda asciende a 12.500,00 euros y cubre parcialmente el coste total de dicho evento deportivo celebrado en marzo de 2026.",
+  "paraQuien": "Ayuntamiento de Elche",
+  "cuantia": "12.500,00 €",
+  "plazo": "Tres meses desde la notificación de la concesión o terminación de la actividad, con fecha límite el 20 de noviembre de 2026",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "Realizar la actividad directamente por la Entidad beneficiaria sin subcontratación",
+   "Presentar cuenta justificativa ajustada al modelo Impreso 1A con sus respectivos justificantes de gasto",
+   "Aportar declaración responsable de cumplimiento de objetivos",
+   "Acreditar el cumplimiento de la obligación de publicitar la subvención otorgada"
+  ],
+  "tags": [
+   "deporte inclusivo",
+   "baloncesto en silla de ruedas",
+   "elche",
+   "subvención nominativa",
+   "diputación de alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:52:57.393Z"
+ },
  "iaIntentos": 0
 }

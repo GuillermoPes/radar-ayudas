@@ -56,6 +56,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:21.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades anuales de asociaciones de madres y padres (ANPAs) de centros escolares en Sada para fomentar la conciliación familiar y la participación escolar. El presupuesto total asciende a 25.000 euros para el ejercicio 2026.",
+  "paraQuien": "Asociaciones de madres y padres (ANPAs) de centros escolares del municipio de Sada.",
+  "cuantia": "Máximo de 5.000 euros por entidad según baremo de puntos, sin superar el coste de la actividad.",
+  "plazo": "15 días naturales desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Municipal de Asociaciones de Sada.",
+   "Tener domicilio social en el municipio y desarrollar la actividad en un centro escolar de Sada.",
+   "Realizar un programa de actividades complementarias sin ánimo de lucro.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "anpa",
+   "sada",
+   "educacion",
+   "conciliacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:45:14.253Z"
+ },
  "iaIntentos": 0
 }

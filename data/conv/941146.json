@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:57.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de El Cuervo de Sevilla convoca el XXII Concurso del Mosto para premiar la producción de este producto local. Va dirigido a personas físicas que no desarrollan actividad económica en el municipio de Sevilla. El presupuesto total de la convocatoria es de 800 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "800 euros en total",
+  "plazo": "Desde el día siguiente a la publicación de las bases hasta el 09/12/2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Ser productor de mosto",
+   "Completar la solicitud de inscripción",
+   "Disponer de una tasca participante"
+  ],
+  "tags": [
+   "concurso",
+   "mosto",
+   "sevilla",
+   "el cuervo",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:57:05.370Z"
+ },
  "iaIntentos": 0
 }

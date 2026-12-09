@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:06.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Langreo concede subvenciones para actividades culturales y festejos dirigidas a personas jurídicas sin actividad económica. La convocatoria cuenta con un presupuesto total de 50.000 euros para financiar proyectos culturales en el municipio.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "50000 euros de presupuesto total",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Presentar el modelo de solicitud junto con el proyecto y el presupuesto desglosado.",
+   "Aportar la documentación requerida como el CIF y las declaraciones responsables."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "langreo",
+   "cultura",
+   "festejos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:06:23.467Z"
+ },
  "iaIntentos": 0
 }

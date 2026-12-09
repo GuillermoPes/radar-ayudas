@@ -5,9 +5,9 @@
  "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-03",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-10",
  "finSolicitud": "2027-02-10",
- "textoInicio": "El día siguiente al de su publicación en BOCyL",
+ "textoInicio": null,
  "textoFin": null,
  "abierto": false,
  "beneficiarios": [
@@ -45,27 +45,27 @@
  ],
  "ingestadoEn": "2026-12-04T14:37:04.152Z",
  "ia": {
-  "resumen": "Estas ayudas financian la adquisición y aplicación de vacunas frente a la salmonella en explotaciones de avicultura de puesta en Castilla y León. Están dirigidas a pymes titulares de explotaciones ganaderas y Agrupaciones de Defensa Sanitaria Ganadera. Cuentan con un presupuesto total de 650.000 euros para el año 2027.",
-  "paraQuien": "Titulares de explotaciones de gallinas ponedoras (pymes) y Agrupaciones de Defensa Sanitaria Ganadera (ADS) en Castilla y León.",
-  "cuantia": "El 100% del gasto subvencionable para ADS y el 50% para titulares no integrados en ADS, con límites por dosis según el tipo de vacuna.",
-  "plazo": "Desde el día siguiente al de la publicación del extracto de la convocatoria en el BOCyL hasta el 10 de febrero de 2027.",
+  "resumen": "Ayudas dirigidas a la adquisición y aplicación de vacunas frente a salmonela en explotaciones de avicultura de puesta en Castilla y León para el año 2027. Van destinadas a pymes titulares de explotaciones o Agrupaciones de Defensa Sanitaria Ganaderas (ADS). El presupuesto total asciende a 650.000 euros.",
+  "paraQuien": "Titulares de explotaciones de gallinas ponedoras (pymes) y Agrupaciones de Defensa Sanitaria Ganaderas (ADS) en Castilla y León.",
+  "cuantia": "El 100% del gasto subvencionable para las ADS y el 50% para los titulares de explotaciones no integradas en ADS, con límites máximos de 0,04 euros o 0,08 euros por dosis y ave según el tipo de vacuna.",
+  "plazo": "Desde el 11 de diciembre de 2026 hasta el 10 de febrero de 2027.",
   "finSolicitud": "2027-02-10",
   "requisitos": [
-   "Estar ubicado en Castilla y León y registrado en la Sección Ganadera del Registro de Explotaciones Agrarias con clasificación para producción de huevos.",
+   "Estar ubicadas en Castilla y León y registradas en la Sección Ganadera del Registro de Explotaciones Agrarias.",
    "Tener la condición de pyme.",
    "Cumplir con el Programa Nacional de Control de determinados serotipos de Salmonella.",
-   "No haber sido sancionado en firme por incumplimientos en materia de sanidad, identificación o bienestar animal en los últimos dos años."
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social."
   ],
   "tags": [
-   "avicultura",
-   "salmonella",
-   "castilla y leon",
+   "ayudas",
+   "agricultura",
    "ganaderia",
+   "castillayleon",
    "subvencion"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-05T14:49:48.394Z"
+  "generadoEn": "2026-12-09T19:32:29.722Z"
  },
- "iaIntentos": 1
+ "iaIntentos": 0
 }

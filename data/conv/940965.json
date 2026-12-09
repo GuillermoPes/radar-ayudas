@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:52.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a deportistas de alta competición de Lanzarote y La Graciosa para apoyar los resultados deportivos obtenidos en competiciones oficiales. La cuantía varía entre 500 € y 2.500 € según el grupo de clasificación, con un presupuesto total de 71.500 €.",
+  "paraQuien": "Personas físicas deportistas de alta competición residentes en Lanzarote y La Graciosa.",
+  "cuantia": "De 500 € a 2.500 € según el grupo de clasificación (Grupo A: 2.500 €, Grupo B: 1.500 €, Grupo C: 1.000 €, Grupo D: 500 €).",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de la licencia federativa en vigor para la temporada objeto de la convocatoria.",
+   "Ser natural de Lanzarote o La Graciosa, o acreditar residencia o empadronamiento continuado con una antigüedad mínima de dos años.",
+   "Competir de forma individual o por parejas y cumplir con los criterios de los grupos A, B, C o D de alta competición.",
+   "No estar cumpliendo sanción en firme por infracción disciplinaria o administrativa en materia deportiva."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "lanzarote",
+   "altacompeteticion",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:05:26.404Z"
+ },
  "iaIntentos": 0
 }

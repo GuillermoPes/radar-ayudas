@@ -1,0 +1,78 @@
+{
+ "id": "947472",
+ "slug": "resolucion-del-director-general-del-ica-por-la-que-se-convocan-ayudas-economicas-947472",
+ "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL ICA, POR LA QUE SE CONVOCAN AYUDAS ECONÓMICAS, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DESTINADAS A PROFESIONALES DE LAS ARTES PLÁSTICAS Y VISUALES PARA PROYECTOS EXPOSITIVOS NACIONALES E INTERNACIONALES",
+ "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-31",
+ "textoInicio": "A partir del día siguiente a la publicación del extracto de la convocatoria en el BORM.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947472",
+ "documentos": [
+  {
+   "id": "1572703",
+   "nombre": "01 Resolu Ayudas Proyectos Expositivos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572703"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:13.801Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la producción y exhibición de proyectos de artes plásticas y visuales en espacios situados fuera de la Región de Murcia. Está dirigida a profesionales y artistas visuales de la región con el fin de impulsar su proyección nacional e internacional. El presupuesto total es de 150.000 euros, con ayudas de hasta 25.000 euros para proyectos internacionales y 15.000 euros para nacionales.",
+  "paraQuien": "Artistas visuales y profesionales de las artes plásticas y visuales con residencia fiscal o natural de la Región de Murcia.",
+  "cuantia": "Hasta 25.000 euros para proyectos internacionales y hasta 15.000 euros para proyectos nacionales (máximo 80% del presupuesto total).",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BORM hasta el 31 de marzo de 2027.",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Tener residencia fiscal y/o ser natural de la Región de Murcia.",
+   "Estar al corriente de las obligaciones fiscales, tributarias y con la Seguridad Social.",
+   "Contar con una trayectoria acreditada con exposiciones individuales previas fuera del territorio regional.",
+   "Disponer de al menos un catálogo individual provisto de ISBN y Depósito Legal."
+  ],
+  "tags": [
+   "artes visuales",
+   "exposiciones",
+   "murcia",
+   "cultura",
+   "artistas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:26:38.682Z"
+ },
+ "iaIntentos": 0
+}

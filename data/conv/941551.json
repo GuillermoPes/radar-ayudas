@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:39.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar inversiones forestales no productivas, actuaciones silvícolas ambientales y la construcción o mejora de viales forestales en fincas de titularidad pública y de interés general en Cataluña. El presupuesto total de la convocatoria asciende a 1.750.000 euros cofinanciados por el FEADER. Las solicitudes deben presentarse de forma telemática en el plazo establecido.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica, titulares de finques de titularidad pública o con actuaciones de interés general.",
+  "cuantia": "Hasta 1.750.000,00 euros en total, con un límite máximo de 60.000,00 euros por beneficiario y costes máximos según tipo de actuación.",
+  "plazo": "Un mes a contar desde el día siguiente de la publicación de la resolución en el Diari Oficial de la Generalitat de Catalunya (DOGC), iniciándose el 14 de noviembre de 2026.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos generales para obtener la condición de persona beneficiaria establecidos en las bases reguladoras de la Orden ACC/185/2024.",
+   "Presentar la solicitud de forma telemática a través de la sede electrónica de la Generalitat de Catalunya.",
+   "En el caso de construcción de vials, disponer de finques con densidades de vials inferiores a 80 metros por hectárea (o 100 metros en orografía complexa).",
+   "Alcanzar una puntuación mínima de 6,3 puntos en los criterios de priorización."
+  ],
+  "tags": [
+   "silvicultura",
+   "forestal",
+   "cataluña",
+   "ayudas",
+   "medio ambiente",
+   "pac"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:47:18.448Z"
+ },
  "iaIntentos": 0
 }

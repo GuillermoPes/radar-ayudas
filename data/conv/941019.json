@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:28.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión ética de colonias felinas mediante el método CER en Villa del Río. Está destinada a entidades locales y cubre los costes de control higiénico-sanitario, alimentación y servicios veterinarios. La cuantía total asciende a 4673 euros.",
+  "paraQuien": "Ayuntamientos o entidades locales de la provincia de Córdoba.",
+  "cuantia": "4673 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Diputación de Córdoba.",
+   "Aplicar el método CER para la gestión de colonias felinas.",
+   "Cumplir con las obligaciones de justificación de gastos en el plazo máximo de tres meses."
+  ],
+  "tags": [
+   "colonias felinas",
+   "diputación córdoba",
+   "método cer",
+   "subvención municipal",
+   "bienestar animal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:01:25.209Z"
+ },
  "iaIntentos": 0
 }

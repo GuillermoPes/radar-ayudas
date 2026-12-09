@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:49.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a fomentar la economía azul sostenible y el desarrollo de las comunidades pesqueras y acuícolas en Canarias. Financia operaciones dentro de las Estrategias de Desarrollo Local Participativo (EDLP) gestionadas por los GALPA. El presupuesto total asciende a 2.600.000 euros para los ejercicios 2027 y 2028.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector de la pesca y la acuicultura en Canarias.",
+  "cuantia": "2.600.000,00 euros distribuidos entre los distintos GALPA para los años 2027 y 2028.",
+  "plazo": "Dos meses contados a partir del día siguiente a la publicación del extracto en el Boletín Oficial de Canarias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar la solicitud conforme al modelo normalizado (Anexo I).",
+   "Aportar el modelo normalizado de viabilidad financiera-económica.",
+   "Presentar la declaración responsable de cumplimiento de requisitos y accesibilidad para personas con discapacidad.",
+   "Desarrollar operaciones dentro de las Estrategias de Desarrollo Local Participativo (EDLP) de los GALPA."
+  ],
+  "tags": [
+   "pesca",
+   "acuicultura",
+   "canarias",
+   "economia azul",
+   "subvencion",
+   "fempa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:04:43.623Z"
+ },
  "iaIntentos": 0
 }

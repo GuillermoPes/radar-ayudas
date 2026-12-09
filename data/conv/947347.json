@@ -1,0 +1,72 @@
+{
+ "id": "947347",
+ "slug": "convocatoria-subvenciones-para-la-financiacion-de-gastos-derivados-de-la-947347",
+ "titulo": "CONVOCATORIA  SUBVENCIONES PARA LA FINANCIACIÓN DE GASTOS DERIVADOS DE LA ADQUISICIÓN DE EQUIPAMIENTO O ACTUACIONES\nDE REHABILITACIÓN,REFORMA Y REPARACIÓN NECESARIAS PARA EL MANTENIMIENTO DE\nCENTROS DE DÍA Y RESIDENCIAS DE MAYORES DE TITULARIDAD MUNICIPAL",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BADAJOZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": "1 MES, a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES431 - Badajoz"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 2000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipbadajoz. es/bop/index.php",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947347",
+ "documentos": [
+  {
+   "id": "1572361",
+   "nombre": "DECRETO CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572361"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:40.795Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la adquisición de equipamiento y la realización de obras de rehabilitación, reforma y reparación en centros de día y residencias de mayores de titularidad municipal. Está dirigida a municipios de menos de 20.000 habitantes y entidades locales menores de la provincia de Badajoz. Cuenta con una cuantía total máxima de 2.000.000 euros.",
+  "paraQuien": "Municipios de menos de 20.000 habitantes y entidades locales menores de la provincia de Badajoz titulares de centros de día o residencias de mayores.",
+  "cuantia": "2.000.000 euros",
+  "plazo": "1 mes a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser municipio de menos de 20.000 habitantes o entidad local menor de la provincia de Badajoz titular de centros de día o residencias de mayores.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Destinar las inversiones a centros de titularidad municipal incluidos en el registro del SEPAD a fecha 30 de octubre de 2026.",
+   "No haber financiado los bienes o actuaciones con cargo al Plan de Servicios Sociales de la Diputación de Badajoz de 2026."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "badajoz",
+   "mayores",
+   "residencias",
+   "reformas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:38:28.084Z"
+ },
+ "iaIntentos": 0
+}

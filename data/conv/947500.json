@@ -1,0 +1,69 @@
+{
+ "id": "947500",
+ "slug": "resolucion-de-04-12-2026-credito-presupuestario-disponible-de-ayudas-a-familias-947500",
+ "titulo": "Resolución de 04/12/2026: crédito presupuestario disponible de ayudas a Familias Numerosas 2027",
+ "organo": "VICECONSEJERÍA DE SERVICIOS Y PRESTACIONES SOCIALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 7600000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/detalleDocumento.do?idDisposicion=1335428297718430868",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947500",
+ "documentos": [
+  {
+   "id": "1572802",
+   "nombre": "RESOLUC. DISPONIBILIDAD PRESUP. FAMILIAS NUMEROSAS 2027_133854.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572802"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:04.794Z",
+ "ia": {
+  "resumen": "Esta resolución publica el crédito presupuestario para financiar las ayudas económicas a familias numerosas en Castilla-La Mancha durante el ejercicio 2027. Cuenta con un presupuesto total estimado de 7.600.000,00 euros destinados a personas físicas que cumplan los requisitos de familia numerosa.",
+  "paraQuien": "Personas físicas titulares de familia numerosa en Castilla-La Mancha.",
+  "cuantia": "7.600.000,00 euros de presupuesto total máximo estimado.",
+  "plazo": "Del 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Tener la condición de familia numerosa en Castilla-La Mancha.",
+   "Cumplir con lo establecido en el Decreto 80/2012.",
+   "Disponer de hijos menores de 18 años que vivan a expensas de los titulares."
+  ],
+  "tags": [
+   "familias numerosas",
+   "castilla-la mancha",
+   "ayudas sociales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:25:18.468Z"
+ },
+ "iaIntentos": 0
+}

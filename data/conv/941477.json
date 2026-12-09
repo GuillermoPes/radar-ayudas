@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:00.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para agrupaciones carnavalescas (comparsas y chirigotas) que participen en el concurso oficial de Marbella 2027. Va dirigida a asociaciones carnavalescas y personas físicas que representen a las agrupaciones. El presupuesto total destinado a premios asciende a 20.500 euros.",
+  "paraQuien": "Asociaciones carnavalescas y personas físicas representantes de agrupaciones de comparsas y chirigotas.",
+  "cuantia": "20.500,00 euros en total, con premios individuales de hasta 4.000 euros por modalidad y un accésit de 500 euros.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOPMA hasta el 31 de enero de 2027.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Presentar la solicitud de inscripción mediante los modelos Anexo I y Anexo II junto con el CIF de la asociación o documentación identificativa.",
+   "Cumplir con los límites de componentes establecidos (12 a 17 para comparsas y 10 a 15 para chirigotas).",
+   "No hallarse incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cultura",
+   "carnaval",
+   "marbella",
+   "subvencion",
+   "concurso",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:50:09.338Z"
+ },
  "iaIntentos": 0
 }

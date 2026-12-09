@@ -71,6 +71,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:14.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Agullent financia obras de rehabilitación en inmuebles del casco urbano y centro histórico. Va dirigido a propietarios y comunidades, cubriendo hasta el 50% del presupuesto con un máximo de 8.000 euros por vivienda.",
+  "paraQuien": "Propietarios de inmuebles y comunidades de propietarios en el casco urbano de Agullent.",
+  "cuantia": "Hasta el 50% del presupuesto total de la actuación, con un máximo de 8.000 euros por vivienda.",
+  "plazo": "20 días naturales a contar desde el día siguiente a la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser propietario o comunidad de propietarios del inmueble objeto de la actuación.",
+   "El inmueble debe estar ubicado en el centro histórico o ser un edificio del casco urbano de más de 50 años.",
+   "Presentar la solicitud acompañada de la memoria valorada y la acreditación de la propiedad.",
+   "Aportar el Informe de Evaluación del Edificio (IEE) cuando corresponda."
+  ],
+  "tags": [
+   "rehabilitacion",
+   "vivienda",
+   "ayuntamiento",
+   "agullent",
+   "subvencion",
+   "obras"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:52:07.208Z"
+ },
  "iaIntentos": 0
 }

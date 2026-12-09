@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:28.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda del Ayuntamiento de Esplugues de Llobregat para fomentar el consumo local mediante la participación de comercios en la plataforma digital municipal. Va dirigida a autónomos y pymes del municipio con menos de 20 trabajadores, excluyendo sectores específicos. La cuantía máxima es de 2.000 euros por establecimiento hasta agotar el presupuesto de 22.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas con menos de 20 trabajadores que realicen una actividad comercial o de servicios en Esplugues de Llobregat y estén dadas de alta en la plataforma jocomproaesplugues.cat.",
+  "cuantia": "Máximo de 2.000,00 € por establecimiento, con un presupuesto total de la convocatoria de 22.000,00 €.",
+  "plazo": "Del 9 de noviembre de 2026 al 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Disponer de un establecimiento comercial o de servicios en Esplugues de Llobregat dado de alta en la Plataforma Digital jocomproaesplugues.cat.",
+   "Tener menos de 20 personas trabajadoras.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en ninguna de las prohibiciones previstas para ser beneficiario de subvenciones públicas."
+  ],
+  "tags": [
+   "comercio",
+   "esplugues",
+   "subvencion",
+   "autonomos",
+   "pymes",
+   "consumo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:53:29.007Z"
+ },
  "iaIntentos": 0
 }

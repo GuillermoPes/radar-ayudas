@@ -89,6 +89,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:10.533Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ponferrada convoca subvenciones destinadas a clubes deportivos para financiar la organización de eventos y actividades deportivas de carácter permanente. El presupuesto total asciende a 156.400 euros distribuidos entre las diferentes líneas de ayuda.",
+  "paraQuien": "Clubes deportivos del municipio de Ponferrada inscritos en el Registro Municipal de Asociaciones.",
+  "cuantia": "Hasta 156.400 euros en total, con límites individuales según la línea (máximo 7.000 euros para la Línea A y Línea B1, y 8.200 euros para la Línea B2).",
+  "plazo": "Del 17 de noviembre de 2026 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar legalmente inscrito en el Registro de Asociaciones del Ayuntamiento de Ponferrada con al menos un año de antigüedad.",
+   "Tener el domicilio social en el término municipal de Ponferrada y desarrollar las actividades en el mismo.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Disponer de certificado electrónico y medios para la presentación telemática."
+  ],
+  "tags": [
+   "deportes",
+   "subvenciones",
+   "ponferrada",
+   "clubes deportivos",
+   "ayudas públicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:51:55.197Z"
+ },
  "iaIntentos": 0
 }

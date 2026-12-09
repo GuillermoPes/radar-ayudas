@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:14.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Manzanares concede una subvención directa al Club de Judo Manzanares para financiar el proyecto Actividades 2026. La ayuda asciende a 3.750 euros y cubre parcialmente los gastos del proyecto.",
+  "paraQuien": "Club de Judo Manzanares.",
+  "cuantia": "3.750 euros.",
+  "plazo": "Vigente desde el momento de su firma hasta el 31 de diciembre de 2026.",
+  "finSolicitud": "2026-06-15",
+  "requisitos": [
+   "Destinar la subvención a financiar el proyecto Actividades 2026.",
+   "Presentar cuenta justificativa del gasto total realizado.",
+   "Aportar certificación del Secretario de la actividad realizada y de otras subvenciones obtenidas.",
+   "Aportar facturas y justificantes de pago originales."
+  ],
+  "tags": [
+   "subvención",
+   "deporte",
+   "judo",
+   "manzanares",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:44:32.844Z"
+ },
  "iaIntentos": 0
 }

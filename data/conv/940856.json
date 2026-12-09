@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:32.532Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención directa y de pago único destinada a personas con ELA u otras enfermedades de alta complejidad y curso irreversible en la Región de Murcia. Financia los gastos derivados de la enfermedad para ayudar a afrontar el proceso degenerativo. El importe máximo es de 6.000 euros por persona dentro de un presupuesto total de 500.000 euros.",
+  "paraQuien": "Personas físicas residentes en la Región de Murcia diagnosticadas de ELA u otras enfermedades de alta complejidad y curso irreversible.",
+  "cuantia": "Importe máximo de 6.000 euros por persona.",
+  "plazo": "Hasta el 18 de noviembre de 2026 inclusive.",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Estar diagnosticadas de ELA o de otra enfermedad o proceso irreversible y de alta complejidad en su cuidado.",
+   "Estar empadronado en algún municipio de la Región de Murcia con al menos dos meses de antelación a la apertura del plazo.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de permiso de residencia en vigor en caso de extranjeros no comunitarios, o certificado del Ministerio del Interior para refugiados."
+  ],
+  "tags": [
+   "ela",
+   "salud",
+   "murcia",
+   "dependencia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:11:02.190Z"
+ },
  "iaIntentos": 0
 }

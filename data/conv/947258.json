@@ -1,0 +1,77 @@
+{
+ "id": "947258",
+ "slug": "resolucion-n-1618-de-03-12-2026-propuesta-de-resolucion-aprobacion-de-las-bases-947258",
+ "titulo": "Resolución Nº 1618 de 03/12/2026 \"Propuesta de resolución aprobación de las bases del concurso de belenes 2026\"",
+ "organo": "AYUNTAMIENTO DE GODELLA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-08",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "a partir del día siguiente de la publicación de las bases en el BOP",
+ "textoFin": "10 días naturales desde el día siguiente al de la publicación del extracto ",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 600,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.godella.es/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947258",
+ "documentos": [
+  {
+   "id": "1571508",
+   "nombre": "Resolución Nº 1618 de 03_12_2026 _Propuesta de resolución aprobación de las bases del concurso de belenes 2026_ - SEGRA 1266507.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571508"
+  },
+  {
+   "id": "1571507",
+   "nombre": "Resolución Nº 1618 de 03_12_2026 _Propuesta de resolución aprobación de las bases del concurso de belenes 2026_ - SEGRA 1266507.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571507"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:47.801Z",
+ "ia": {
+  "resumen": "Convocatoria del IV Concurso de Belenes de Godella 2026 para fomentar el comercio local y la participación ciudadana mediante la creación de montajes navideños. Está dirigida a vecinos y asociaciones del municipio. Cuenta con un presupuesto total de 600 euros repartidos en tres premios.",
+  "paraQuien": "Vecinos mayores de 18 años con vivienda en Godella y asociaciones situadas en el término municipal.",
+  "cuantia": "600 euros en total (300 euros para el primer premio, 200 euros para el segundo y 100 euros para el tercero).",
+  "plazo": "10 días naturales desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado o tener la vivienda/asociación ubicada en el término municipal de Godella.",
+   "Presentar la solicitud mediante el impreso CUL-PE-100 junto con una foto y descripción del montaje.",
+   "El belén debe contener un mínimo de tres pasajes, siendo obligatoria la escena del nacimiento.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Godella."
+  ],
+  "tags": [
+   "concurso",
+   "belenes",
+   "godella",
+   "comercio local",
+   "navidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:38:56.145Z"
+ },
+ "iaIntentos": 0
+}

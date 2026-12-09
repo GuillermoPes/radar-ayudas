@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:54.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Andratx convoca el concurso de belenes y fachadas navideñas 2026 para incentivar la participación ciudadana y escolar en las fiestas de Navidad. Se destinan 2.200 euros en premios en metálico y vales de compra distribuidos en diferentes categorías para fachadas y belenes.",
+  "paraQuien": "Personas físicas y jurídicas o centros educativos que no desarrollan actividad económica, residentes en Andratx.",
+  "cuantia": "2.200 euros en total, con premios individuales según la categoría y modalidad (desde 75 € hasta 350 €).",
+  "plazo": "Del 14 de noviembre de 2026 hasta el 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Estar residiendo o ubicado en el término municipal de Andratx.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud y la documentación requerida dentro del plazo establecido.",
+   "Mantener la decoración o belén montado durante el periodo mínimo comprendido entre el 10 de diciembre de 2026 y el 6 de enero de 2027."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "belenes",
+   "fachadas",
+   "andratx",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:49:33.920Z"
+ },
  "iaIntentos": 0
 }

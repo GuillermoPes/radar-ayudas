@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:22.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sada convoca subvenciones para financiar la organización de fiestas patronales parroquiales en 2026. Está dirigida a entidades organizadoras para fomentar la participación ciudadana y la conservación de tradiciones, cubriendo hasta el 80% del coste total con un presupuesto de 25.000 euros.",
+  "paraQuien": "Entidades organizadoras de fiestas patronales en las parroquias del Concello de Sada.",
+  "cuantia": "Hasta el 80% del coste total realizado, con un presupuesto total de 25.000,00 euros.",
+  "plazo": "15 días naturales desde el día siguiente al de publicación del extracto de convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener como objeto social la realización de actividades relacionadas con los fines de la subvención.",
+   "Desarrollar la actividad en el término municipal y ámbito parroquial de Sada.",
+   "Haber realizado durante 2026 una fiesta patronal en una parroquia de Sada dentro del período subvencionable.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas",
+   "fiestas patronales",
+   "sada",
+   "cultura",
+   "subvenciones",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:45:30.238Z"
+ },
  "iaIntentos": 0
 }

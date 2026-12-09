@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:15.534Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones en régimen de concurrencia competitiva destinada a financiar la participación de peñas en el Carnaval del Campo Arañuelo 2027. El presupuesto total asciende a 92.600 euros y está dirigida a entidades y personas que no desarrollan actividad económica.",
+  "paraQuien": "Peñas y entidades que no desarrollen actividad económica participantes en el Carnaval del Campo Arañuelo 2027.",
+  "cuantia": "92.600 euros en total para la convocatoria.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Participar en el Carnaval del Campo Arañuelo 2027",
+   "No desarrollar actividad económica",
+   "Cumplir con lo establecido en las bases de la convocatoria"
+  ],
+  "tags": [
+   "carnaval",
+   "subvencion",
+   "navalmoral de la mata",
+   "peñas",
+   "festejos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:44:36.215Z"
+ },
  "iaIntentos": 0
 }

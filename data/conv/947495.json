@@ -1,0 +1,101 @@
+{
+ "id": "947495",
+ "slug": "convocatoria-de-subvenciones-a-los-ayuntamientos-de-navarra-que-dispongan-de-una-947495",
+ "titulo": "Convocatoria de subvenciones a los ayuntamientos de Navarra que  dispongan de una agrupación municipal de bomberos voluntarios para contribuir a su funcionamiento",
+ "organo": "DEPARTAMENTO DE INTERIOR, FUNCION PUBLICA Y JUSTICIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación de las bases en el Boletín Oficial de Navarra",
+ "textoFin": "20 días hábiles, contados a partir del día siguiente a la publicación de estas bases en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84",
+   "nombre": "Administración pública y defensa; seguridad social obligatoria"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 203000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bon.navarra.es/es/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947495",
+ "documentos": [
+  {
+   "id": "1572784",
+   "nombre": "Resolución de aprobación de las BBRR Subvenciones a ayuntamientos para bomberos voluntarios 2027_7707E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572784"
+  },
+  {
+   "id": "1572785",
+   "nombre": "2.1 ANEXO I Solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572785"
+  },
+  {
+   "id": "1572786",
+   "nombre": "2.2 ANEXO II Presupuesto.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572786"
+  },
+  {
+   "id": "1572790",
+   "nombre": "2.6 ANEXO VI Justificación elección proveedor.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572790"
+  },
+  {
+   "id": "1572788",
+   "nombre": "2.4 ANEXO IV Listado vehículos y otros equipos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572788"
+  },
+  {
+   "id": "1572789",
+   "nombre": "2.5 ANEXO V Declaración otras subvenciones, ayudas o ingresos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572789"
+  },
+  {
+   "id": "1572787",
+   "nombre": "2.3 ANEXO III Listado personal voluntario.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572787"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:06.849Z",
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona a los ayuntamientos de Navarra con agrupaciones municipales de bomberos voluntarios para contribuir a su funcionamiento y mantenimiento entre el 1 de noviembre de 2026 y el 31 de octubre de 2027. Financia gastos corrientes y de inversión necesarios para la actividad de los parques. Cuenta con un presupuesto total de 203.000 euros.",
+  "paraQuien": "Ayuntamientos de Navarra que dispongan de agrupación municipal de bomberos voluntarios y hayan suscrito el convenio de colaboración.",
+  "cuantia": "203.000,00 euros (181.000 euros para gastos corrientes y 22.000 euros para inversiones), con posibilidad de un incremento máximo de 30.000 euros.",
+  "plazo": "20 días hábiles, contados a partir del día siguiente a la publicación de las bases en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un Ayuntamiento de Navarra que disponga de una agrupación municipal de bomberos voluntarios.",
+   "Haber suscrito el Convenio de colaboración con el Gobierno de Navarra en materia de Protección Civil.",
+   "Cumplir los requisitos generales establecidos en el artículo 13 de la Ley Foral 11/2005, de 9 de noviembre, de subvenciones.",
+   "Presentar la solicitud firmada por la alcaldía o presidencia de la corporación local de forma telemática."
+  ],
+  "tags": [
+   "bomberos",
+   "navarra",
+   "ayuntamientos",
+   "emergencias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:36:14.198Z"
+ },
+ "iaIntentos": 0
+}

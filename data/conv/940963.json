@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:53.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones convocadas por el Cabildo Insular de Lanzarote para sufragar los gastos de desplazamiento de equipos y deportistas a competiciones oficiales fuera de las islas de Lanzarote y La Graciosa. La convocatoria cuenta con un presupuesto total de 636.900,00 euros divididos en dos líneas de ayuda para la temporada 2025/2026.",
+  "paraQuien": "Clubes, entidades deportivas y deportistas de las islas de Lanzarote y La Graciosa.",
+  "cuantia": "Presupuesto total de 636.900,00 euros (198.900,00 € para la Línea 1 y 438.000,00 € para la Línea 2).",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido e inscrito en el Registro de Entidades Deportivas de Canarias (en el caso de clubes).",
+   "Tener residencia habitual de manera permanente e ininterrumpida en un municipio de la isla de Lanzarote (para deportistas individuales).",
+   "Participar en competiciones deportivas oficiales fuera de las islas de Lanzarote y La Graciosa.",
+   "Presentar la solicitud de forma telemática a través de la Sede Electrónica del Cabildo de Lanzarote."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "lanzarote",
+   "desplazamientos",
+   "cabildo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:05:37.209Z"
+ },
  "iaIntentos": 0
 }

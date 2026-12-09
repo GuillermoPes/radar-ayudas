@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:43.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Burlada ofrece subvenciones por un total de 8.000 euros destinadas a financiar la realización de actividades extraescolares y complementarias durante el curso escolar 2026-2027. La ayuda está dirigida a colegios públicos de Educación Primaria y Secundaria, así como a asociaciones que fomenten la labor educativa en el municipio. El importe varía según el grupo solicitante y se asigna en régimen de concurrencia competitiva.",
+  "paraQuien": "Colegios públicos de Educación Primaria y Secundaria con sede en Burlada y asociaciones que fomenten la labor educativa.",
+  "cuantia": "8.000 € en total (Grupos: 3.800 € para primaria, 2.000 € para secundaria y 2.200 € para asociaciones).",
+  "plazo": "20 días hábiles desde el anuncio de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar domiciliado en Burlada y reunir los requisitos generales.",
+   "No tener ánimo de lucro.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber incumplido obligaciones con el Ayuntamiento de Burlada en los dos ejercicios anteriores."
+  ],
+  "tags": [
+   "educación",
+   "extraescolares",
+   "burlada",
+   "subvención",
+   "curso escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:12:25.317Z"
+ },
  "iaIntentos": 0
 }

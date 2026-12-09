@@ -56,6 +56,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:41.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Cascante convoca subvenciones destinadas a financiar los gastos derivados de la participación en competiciones deportivas oficiales de carácter autonómico, nacional e internacional no profesionales. Van dirigidas a deportistas locales, clubes o asociaciones deportivas de la localidad para el periodo entre el 16 de octubre de 2025 y el 15 de octubre de 2026. La cuantía máxima es de 300 euros por beneficiario.",
+  "paraQuien": "Deportistas locales, clubes o asociaciones deportivas de Cascante.",
+  "cuantia": "Máximo 300 euros por beneficiario, cuantificados mediante baremo según los puntos obtenidos.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Navarra (BON).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Cascante desde la fecha de inicio del periodo objeto de las subvenciones o tener domicilio social en el municipio para los clubes.",
+   "Participar en competiciones deportivas oficiales de carácter autonómico, nacional o internacional no profesional.",
+   "Estar al corriente en el pago de obligaciones tributarias y con la Seguridad Social o de pago de obligaciones por reintegro de deudas con el Ayuntamiento de Cascante.",
+   "No tener suscrito convenio o acuerdo de financiación con el Ayuntamiento de Cascante para la misma finalidad."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "cascante",
+   "navarra",
+   "competicion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:12:07.573Z"
+ },
  "iaIntentos": 0
 }

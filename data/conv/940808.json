@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:55.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financiada por la Diputación Provincial de Córdoba está destinada al Ayuntamiento de Villanueva del Duque para la gestión y control ético de plagas de palomas bravías. Cuenta con un presupuesto total de 1.854 euros que cubre íntegramente la contratación externa de los servicios de control de población de aves.",
+  "paraQuien": "Ayuntamiento de Villanueva del Duque",
+  "cuantia": "1854 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Estar al corriente de las obligaciones tributarias y con la corporación provincial",
+   "Cumplir con la normativa de justificación de subvenciones aplicable"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "plagas",
+   "cordoba",
+   "subvencion",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:14:12.810Z"
+ },
  "iaIntentos": 0
 }

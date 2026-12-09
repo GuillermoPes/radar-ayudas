@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:15.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva destinadas al fomento de la actividad física y deportiva para el desarrollo de programas de escuelas deportivas en la temporada 2026/2027. Financia actividades de promoción deportiva base en Villafranca de los Barros para clubes deportivos sin ánimo de lucro con un presupuesto total de 50.000,00 euros.",
+  "paraQuien": "Clubes deportivos sin ánimo de lucro, legalmente constituidos y firmantes del convenio de colaboración municipal.",
+  "cuantia": "Importe total de 50.000,00 euros (7.500,00 euros con cargo a 2026 y 42.500,00 euros a 2027), con un máximo por beneficiario de 13.000,00 euros en la primera valoración.",
+  "plazo": "10 días hábiles contados a partir del siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dados de alta en el Registro de entidades deportivas de la Junta de Extremadura y en el Registro Municipal de Asociaciones del Ayuntamiento.",
+   "Estar federado en la correspondiente federación y realizar actividades de interés y competencia local.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener ninguna subvención pendiente de justificar en los servicios de intervención municipal."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "villafranca de los barros",
+   "escuelas deportivas",
+   "concurrencia competitiva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:59:09.374Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:33.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Finestrat convoca el XIX Concurso de Postales Navideñas 2026 para fomentar la creatividad artística infantil. Está dirigido a menores escolarizados o empadronados en el municipio y ofrece tres premios en especie consistentes en lotes de material valorados en hasta 100 euros cada uno.",
+  "paraQuien": "Alumnado de segundo ciclo de Educación Infantil y de Educación Primaria escolarizado en Finestrat o empadronado en el municipio.",
+  "cuantia": "Tres premios en especie consistentes en lotes de material educativo, artístico o cultural de hasta 100 euros cada uno (presupuesto total de 300 euros).",
+  "plazo": "Siete días hábiles a contar desde el día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en segundo ciclo de Educación Infantil o Educación Primaria en colegios públicos de Finestrat, o estar empadronado en Finestrat y matriculado en cualquier otro centro educativo.",
+   "Presentar una postal original de temática navideña con la expresión 'BON NADAL', reflejando algún elemento de Finestrat en tamaño A5 y sin elementos en relieve.",
+   "Aportar el formulario del Anexo I debidamente cumplimentado y firmado por el representante legal.",
+   "No estar incurso en las prohibiciones para obtener la condición de persona beneficiaria previstas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "infantil",
+   "finestrat",
+   "cultura",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:11:09.558Z"
+ },
  "iaIntentos": 0
 }

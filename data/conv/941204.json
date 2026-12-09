@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:47.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ibi convoca subvenciones destinadas a financiar proyectos sociales propios de entidades sin ánimo de lucro. La dotación presupuestaria total es de 100.000,00 euros y cubre gastos directamente relacionados con la ejecución del proyecto.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro, con domicilio social en Ibi y ámbito de actuación en acción social.",
+  "cuantia": "100.000,00 euros de presupuesto máximo total; la cantidad a solicitar por cada entidad será acorde al proyecto presentado.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación de las bases en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad de interés social, sin ánimo de lucro y con implantación municipal en Ibi.",
+   "Estar legalmente constituida e inscrita en el Registro correspondiente.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y la Hacienda Local Municipal.",
+   "No estar incursa en las prohibiciones para obtener la condición de beneficiaria según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "subvencion",
+   "servicios sociales",
+   "ibi",
+   "asociaciones",
+   "accion social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:56:04.312Z"
+ },
  "iaIntentos": 0
 }

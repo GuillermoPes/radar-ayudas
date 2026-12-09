@@ -1,0 +1,71 @@
+{
+ "id": "947354",
+ "slug": "bases-y-convocatoria-de-la-campana-comercial-para-el-fomento-del-comercio-local-947354",
+ "titulo": "BASES Y CONVOCATORIA DE LA CAMPAÑA COMERCIAL PARA EL FOMENTO DEL COMERCIO LOCAL 2026-2027: “REGALA TORREDELCAMPO. CAMPAÑA DE NAVIDAD 2026-2027”",
+ "organo": "AYUNTAMIENTO DE TORREDELCAMPO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2026-12-02",
+ "finSolicitud": "2027-01-05",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES616 - Jaén"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 1500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://torredelcampo.sedelectronica.es/board",
+ "urlSede": "https://torredelcampo.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947354",
+ "documentos": [
+  {
+   "id": "1572406",
+   "nombre": "Decreto aprobando las bases.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572406"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:37.793Z",
+ "ia": {
+  "resumen": "Campaña de fomento del comercio local en Torredelcampo mediante un sorteo de premios para personas consumidoras que realicen compras en establecimientos adheridos. Cuenta con un presupuesto total máximo estimado de 1.500 euros distribuidos en 9 premios.",
+  "paraQuien": "Personas físicas mayores de 18 años que realicen compras en los establecimientos adheridos.",
+  "cuantia": "9 premios en total: uno de 300 euros y 8 de 150 euros cada uno.",
+  "plazo": "Del 2 de diciembre de 2026 al 5 de enero de 2027.",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "Ser mayor de 18 años.",
+   "Contar con una ficha de inscripción con cinco sellos de diferentes establecimientos adheridos.",
+   "Cada sello requiere una compra igual o superior a 20 euros.",
+   "Presentar los tickets de compra correspondientes."
+  ],
+  "tags": [
+   "comercio local",
+   "navidad",
+   "torredelcampo",
+   "sorteo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:30:11.199Z"
+ },
+ "iaIntentos": 0
+}

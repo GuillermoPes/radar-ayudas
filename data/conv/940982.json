@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:48.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Almoradí convoca subvenciones destinadas a financiar parcialmente los gastos de escolarización en escuelas infantiles o guarderías para niños de 0 a 3 años durante el año 2026. La ayuda está dirigida a familias empadronadas con requisitos socioeconómicos y laborales específicos para facilitar la conciliación.",
+  "paraQuien": "Personas físicas: padre, madre, tutor o acogedor legal del menor escolarizado.",
+  "cuantia": "Máximo de 225 euros por mes completo de asistencia y hasta 1.150 euros de cuantía máxima total por menor, con un presupuesto total de 10.000 euros.",
+  "plazo": "15 días hábiles contados desde el día siguiente a la publicación del extracto de la convocatoria en el B.O.P. de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronados en Almoradí con una antigüedad mínima de 1 año a la fecha de finalización del plazo de solicitudes.",
+   "La unidad familiar no podrá superar el umbral de renta de 44.000 euros en el IRPF 2025.",
+   "Los progenitores o tutores de la unidad familiar deben estar laboralmente activos durante el año 2026.",
+   "El menor debe haber estado matriculado y asistido a una escuela infantil o guardería en parte del año 2026."
+  ],
+  "tags": [
+   "guarderia",
+   "educacion infantil",
+   "conciliacion",
+   "ayudas municipales",
+   "almoradi",
+   "0 a 3 anos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:04:40.277Z"
+ },
  "iaIntentos": 0
 }

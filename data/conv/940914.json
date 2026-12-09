@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:11.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Laguna de Duero convoca subvenciones dirigidas a entidades deportivas sin ánimo de lucro de la localidad para financiar actividades deportivas y su participación en competiciones oficiales durante 2025. El presupuesto total asciende a 27.500 euros y la cuantía por beneficiario se determina mediante un sistema de baremación, con un límite máximo de 5.000 euros por club.",
+  "paraQuien": "Entidades, clubes y asociaciones deportivas sin ánimo de lucro de Laguna de Duero.",
+  "cuantia": "27.500,00 euros en total, con un límite máximo de 5.000,00 euros por club.",
+  "plazo": "10 días naturales a contar desde el día siguiente de la publicación en el BOP de Valladolid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro de Entidades Deportivas de la Junta de Castilla y León.",
+   "Tener la sede social en Laguna de Duero o desarrollar la actividad exclusivamente allí.",
+   "Que al menos el 60% de los deportistas jugadores estén empadronados en Laguna de Duero.",
+   "Que el presupuesto económico del club sea superior a la cantidad solicitada."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "laguna de duero",
+   "asociaciones",
+   "competiciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:07:36.212Z"
+ },
  "iaIntentos": 0
 }

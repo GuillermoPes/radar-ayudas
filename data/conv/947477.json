@@ -1,0 +1,71 @@
+{
+ "id": "947477",
+ "slug": "bases-especificas-convocatoria-ayudas-municipales-destinadas-a-facilitar-el-947477",
+ "titulo": "BASES ESPECÍFICAS CONVOCATORIA AYUDAS MUNICIPALES DESTINADAS A FACILITAR EL ACCESO A LA VIVIENDA EN RÉGIMEN DE ARRENDAMIENTO PARA PERSONAS JÓVENES DEL MUNICIPIO DE TORREVIEJA, EJERCICIO 2026",
+ "organo": "AYUNTAMIENTO DE TORREVIEJA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2026-12-15",
+ "finSolicitud": "2027-01-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://torrevieja.es/es/ayuntamiento/ayudas-subvenciones",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947477",
+ "documentos": [
+  {
+   "id": "1572720",
+   "nombre": "Extracto publicación Subvencion ayudas al alquiler para jóvenes.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572720"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:10.801Z",
+ "ia": {
+  "resumen": "Ayudas municipales en Torrevieja dirigidas a personas jóvenes para facilitar el pago del alquiler de su vivienda habitual y permanente del ejercicio 2026. El crédito inicial de la convocatoria asciende a 200.000 euros y cubre parcialmente las mensualidades de alquiler justificadas.",
+  "paraQuien": "Personas físicas de 18 a 35 años titulares de un contrato de arrendamiento en Torrevieja.",
+  "cuantia": "Entre 150 y 450 euros mensuales según la unidad de convivencia, con posibles complementos por discapacidad.",
+  "plazo": "Del 15 de diciembre de 2026 al 31 de enero de 2027.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Tener entre 18 y 35 años de edad.",
+   "Estar empadronado en Torrevieja y en la vivienda objeto de la ayuda con al menos 24 meses de antigüedad ininterrumpida.",
+   "Disponer de un contrato de arrendamiento vigente con una renta mensual no superior a 900 euros.",
+   "Cumplir con los límites de ingresos establecidos en función del IPREM."
+  ],
+  "tags": [
+   "alquiler",
+   "jovenes",
+   "torrevieja",
+   "vivienda",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:26:17.717Z"
+ },
+ "iaIntentos": 0
+}

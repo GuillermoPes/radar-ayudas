@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:27.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades y proyectos de prevención, atención y reparación para la erradicación de las violencias masclistes en Cataluña. Está dirigida a entidades y federaciones sin ánimo de lucre y cuenta con un presupuesto total de 9.810.000 euros para los ejercicios 2027 y 2028.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades sin ánimo de lucro en Cataluña.",
+  "cuantia": "Hasta el 80% del presupuesto de la actividad, con un máximo de 85.000 euros para las sublínias B1 y B3, y 250.000 euros para la sublínia B2.",
+  "plazo": "Hasta el 14 de desembre de 2026",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro o censo correspondiente al menos con dos años de antelación.",
+   "Tener recogidas en los estatutos finalidades institucionales adecuadas.",
+   "Acreditar experiencia y especialización en la atención a los colectivos destinatarios.",
+   "Desarrollar la actividad en el ámbito de Cataluña."
+  ],
+  "tags": [
+   "igualdad",
+   "violencia machista",
+   "subvencion",
+   "cataluña",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:10:25.670Z"
+ },
  "iaIntentos": 0
 }

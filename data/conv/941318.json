@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:20.533Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Villamuriel de Cerrato concede subvenciones para gastos de transporte dirigidas a estudiantes de enseñanzas superiores que cursan estudios fuera de la localidad. La cuantía varía entre 140 y 200 euros según la distancia de desplazamiento.",
+  "paraQuien": "Estudiantes de enseñanzas universitarias que realizan estudios fuera de Villamuriel de Cerrato.",
+  "cuantia": "Entre 140,00 € y 200,00 € por alumno según la distancia de desplazamiento.",
+  "plazo": "20 días naturales desde la publicación en el Boletín Oficial de la Provincia de Palencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Villamuriel de Cerrato.",
+   "Cumplir con el umbral de renta establecido para la unidad familiar.",
+   "Estar al corriente de pago con el Ayuntamiento y Aquona S.A.",
+   "No tener pendiente de devolución material prestado por la Casa de Cultura."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "universitarios",
+   "ayuntamiento",
+   "villamuriel"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:52:37.286Z"
+ },
  "iaIntentos": 0
 }

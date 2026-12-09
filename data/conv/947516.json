@@ -1,0 +1,73 @@
+{
+ "id": "947516",
+ "slug": "bases-reguladoras-para-la-concesion-de-subvenciones-en-concurrencia-competitiva-947516",
+ "titulo": "BASES REGULADORAS PARA LA CONCESIÓN DE SUBVENCIONES EN CONCURRENCIA COMPETITIVA PARA LA REALIZACIÓN DE ACTUACIONES CULTURALES DEL EXCMO. AYTO. DE VERA (ALMERÍA) DURANTE LOS AÑOS 2025 Y 2026",
+ "organo": "AYUNTAMIENTO DE VERA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "SIETE DÍAS NATURALES A PARTIR DEL SIGUIENTE A PUBLICACIÓN EN EL BOP ALMERIA",
+ "textoFin": "ÚLTIMO DÍA DE LOS SIETE DÍAS NATURALES DESPUÉS DE LA PUBLICACIÓN EN EL BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES611 - Almería"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://vera.sedelectronica.es/board/975b37c8-f59b-11de-b600-00237da12c6a/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947516",
+ "documentos": [
+  {
+   "id": "1572863",
+   "nombre": "20261203_Resolución_DECRETO 2026-2608 [Resolución PR_2026_2128 - Convocatoria].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572863"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:12:57.792Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Vera para la realización de actuaciones culturales, lúdico-sociales y educativas durante los años 2025 y 2026. Van dirigidas a asociaciones sin ánimo de lucro y personas físicas del municipio con un presupuesto total de 30.000 euros.",
+  "paraQuien": "Asociaciones sin ánimo de lucro y personas físicas que realicen actividades culturales, sociales o educativas en Vera.",
+  "cuantia": "Hasta 5.000 € para asociaciones y hasta 2.000 € para personas físicas, sin superar el 100% de la actividad (o hasta el 10% en obras de mantenimiento/reparación).",
+  "plazo": "Siete días naturales a contar desde el siguiente a la publicación de la convocatoria en extracto en el BOP de Almería.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Desarrollar la actividad principal y tener domicilio social o estar empadronado en el término municipal de Vera.",
+   "Estar inscrito en el Registro de Asociaciones (en el caso de entidades) o desarrollar proyectos de interés cultural, social y educativo.",
+   "Presentar la instancia general junto con la memoria del proyecto y la documentación requerida."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento de vera",
+   "subvencion",
+   "asociaciones",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:36:05.333Z"
+ },
+ "iaIntentos": 0
+}

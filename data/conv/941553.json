@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:37.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el desarrollo de proyectos de arte y educación en La Rioja para entidades privadas con ánimo de lucro y autónomos. Las ayudas cubren un máximo del 80% del presupuesto de la actividad, con un importe mínimo de 10.000 euros y un máximo de 25.000 euros por proyecto.",
+  "paraQuien": "Entidades privadas con ánimo de lucro y profesionales inscritos en el RETA con objeto social cultural.",
+  "cuantia": "Entre 10.000 euros y un máximo de 25.000 euros (hasta el 80% del presupuesto).",
+  "plazo": "Siete días hábiles a partir del día siguiente a la publicación del extracto en el BOR.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Estar inscrito en el Régimen Especial de Trabajadores Autónomos o ser entidad privada con ánimo de lucro con objeto social cultural.",
+   "Presentar una memoria de la intervención y presupuestos detallados de ingresos y gastos.",
+   "Tener unos gastos subvencionables mínimos de 25.000 euros y máximos de 31.250 euros.",
+   "Realizar las intervenciones culturales entre el 24 de junio de 2026 y el 23 de junio de 2027."
+  ],
+  "tags": [
+   "arte",
+   "educacion",
+   "cultura",
+   "la rioja",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:47:00.986Z"
+ },
  "iaIntentos": 0
 }

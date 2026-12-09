@@ -1,0 +1,71 @@
+{
+ "id": "947476",
+ "slug": "bases-generales-reguladora-de-ayudas-economicas-por-nacimiento-o-adopcion-de-947476",
+ "titulo": "BASES GENERALES REGULADORA  DE AYUDAS ECONÓMICAS POR NACIMIENTO O ADOPCIÓN DE HIJOS EN EL MUNICIPIO DE\nVALVERDON (SALAMANCA)",
+ "organo": "AYUNTAMIENTO DE VALVERDÓN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2026-12-09",
+ "finSolicitud": "2027-02-09",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES415 - Salamanca"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://valverdon.sedelectronica.es/info.0",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947476",
+ "documentos": [
+  {
+   "id": "1572723",
+   "nombre": "20261013_Otros_BASES GENERALES AYUDA NACIMIENTO O ADOPCION DE HIJOS EN VALVERDON.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572723"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:11.792Z",
+ "ia": {
+  "resumen": "Ayuda económica de pago único concedida por el Ayuntamiento de Valverdón para apoyar por el nacimiento o adopción de hijos. Está dirigida a progenitores empadronados en el municipio y ofrece una cuantía fija por cada hijo nacido o adoptado.",
+  "paraQuien": "Progenitores o adoptantes empadronados en el municipio de Valverdón.",
+  "cuantia": "500 euros por hijo nacido o adoptado.",
+  "plazo": "Tres meses a contar desde el día siguiente al nacimiento o, en caso de adopción, a partir del día siguiente a su inscripción en el Libro de Familia.",
+  "finSolicitud": "2027-02-09",
+  "requisitos": [
+   "Estar empadronados los progenitores o adoptantes en el municipio de Valverdón, al igual que el recién nacido.",
+   "Ser español o extranjero con residencia legal en España.",
+   "Estar al corriente en las obligaciones tributarias con la Agencia Tributaria, la Seguridad Social y la Hacienda Local.",
+   "Mantener los requisitos durante los doce meses siguientes a la resolución de concesión."
+  ],
+  "tags": [
+   "ayuntamiento de valverdón",
+   "nacimiento",
+   "adopción",
+   "ayuda familiar",
+   "salamanca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:26:29.642Z"
+ },
+ "iaIntentos": 0
+}

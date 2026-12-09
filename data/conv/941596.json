@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:19.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sada convoca bolsas de comedor escolar basadas en la renta familiar para el curso 2026/2027. Financia parcialmente el servicio de comedor gestionado por ANPAs en centros educativos públicos del municipio para facilitar la conciliación y la alimentación saludable. El presupuesto total asciende a 41.800 euros con ayudas cuantificadas según baremos diarios y mensuales.",
+  "paraQuien": "Alumnado matriculado en centros educativos públicos de Sada que utilicen el servicio de comedor escolar gestionado por ANPAs.",
+  "cuantia": "Hasta 43,40 € mensuales por alumno o según baremo diario y número de hijos en la unidad familiar (máximo 41.800 € en total).",
+  "plazo": "15 días hábiles desde el día siguiente al de publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en un centro educativo del municipio de Sada con comedor autorizado o haber solicitado la matrícula en plazo.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No incurrir en los supuestos de prohibición para ser beneficiario de subvenciones según la Ley General de Subvenciones.",
+   "Realizar los trámites con la entidad gestora para tener asignada una plaza en el servicio de comedor escolar."
+  ],
+  "tags": [
+   "comedor escolar",
+   "ayudas",
+   "sada",
+   "conciliación",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:44:48.875Z"
+ },
  "iaIntentos": 0
 }

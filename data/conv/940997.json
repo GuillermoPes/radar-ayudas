@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:38.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión y control de plagas de palomas bravías en entornos urbanos y periurbanos mediante métodos éticos. Está dirigida a entidades públicas y jurídicas específicas de la provincia de Córdoba. Cuenta con un presupuesto total de 2.800 euros aportados íntegramente por la Diputación Provincial.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y ayuntamientos de la provincia de Córdoba.",
+  "cuantia": "2800 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación Provincial.",
+   "Cumplir las condiciones establecidas en la Ley General de Subvenciones.",
+   "No superar el 100% del coste total de la actividad con la acumulación de otras ayudas."
+  ],
+  "tags": [
+   "ayudas públicas",
+   "subvención",
+   "córdoba",
+   "control de plagas",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:02:26.572Z"
+ },
  "iaIntentos": 0
 }

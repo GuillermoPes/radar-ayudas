@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:51.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas al mantenimiento y desarrollo de los centros integrados en la Red Estatal de Centros de Excelencia de Formación Profesional en el año 2026. Financia la ejecución de proyectos primarios de formación, innovación y actualización curricular de los centros seleccionados. El presupuesto total es de 15.000.000 euros con una cuantía máxima por centro de 200.000 euros.",
+  "paraQuien": "Administraciones públicas competentes en materia de formación profesional en representación de los centros ya integrados en la red.",
+  "cuantia": "Un máximo de 200.000 euros por centro beneficiario.",
+  "plazo": "Quince días contados desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial del Estado.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar integrado en la Red Estatal de Centros de Excelencia de Formación Profesional en las convocatorias 2022, 2023 o 2025.",
+   "Presentar la solicitud a través de la sede electrónica asociada del Ministerio de Educación, Formación Profesional y Deportes.",
+   "Aportar la documentación requerida incluyendo la valoración económica inicial, la memoria de desarrollo y consolidación y la propuesta de proyectos.",
+   "Obtener una puntuación mínima de 50 puntos en la valoración técnica."
+  ],
+  "tags": [
+   "formación profesional",
+   "centros de excelencia",
+   "subvención",
+   "innovación educativa",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:49:19.354Z"
+ },
  "iaIntentos": 0
 }

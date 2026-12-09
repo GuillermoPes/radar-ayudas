@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:16.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Llíria destinada a contribuir a paliar parcialmente el sobrecoste derivado de la alimentación específica de las personas celíacas. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 5.000 euros.",
+  "paraQuien": "Personas físicas residentes en Llíria afectadas por enfermedad celíaca que no desarrollan actividad económica.",
+  "cuantia": "No especificado",
+  "plazo": "Al cumplirse los 15 días hábiles desde el día después de su publicación en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar solicitud debidamente formulada",
+   "Aportar documento acreditativo del diagnóstico de enfermedad celíaca",
+   "Aportar ficha de mantenimiento de terceros relativa a una cuenta bancaria de la persona solicitante",
+   "Presentar declaración responsable del correcto cumplimiento de los requisitos"
+  ],
+  "tags": [
+   "ayudas",
+   "celiaqueria",
+   "lliria",
+   "alimentacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:08:16.722Z"
+ },
  "iaIntentos": 0
 }

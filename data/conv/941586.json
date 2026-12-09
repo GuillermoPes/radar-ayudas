@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:23.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sada convoca subvenciones para entidades sin ánimo de lucro destinadas a organizar actividades culturales durante el año 2026. La ayuda financia hasta el 80% del coste total efectivo de cada proyecto subvencionable, con un presupuesto total de 35.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro y asociaciones culturales inscritas en el Registro Municipal de Asociaciones de Sada.",
+  "cuantia": "Hasta el 80% del coste total efectivo del proyecto con un presupuesto máximo de 35.000 euros para el total de la convocatoria.",
+  "plazo": "15 días naturales desde el día siguiente al de publicación del extracto de convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Asociaciones y haber presentado la documentación para el año 2026.",
+   "Tener como objeto social realizar actividades relacionadas directamente con los fines de la subvención.",
+   "Haber realizado un programa de actividades de promoción cultural abierto al público en el término municipal.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social, así como con el Ayuntamiento de Sada."
+  ],
+  "tags": [
+   "cultura",
+   "asociaciones",
+   "sada",
+   "ayudas",
+   "subvenciones",
+   "actividades culturales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:45:39.195Z"
+ },
  "iaIntentos": 0
 }

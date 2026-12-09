@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:59:40.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la selección de la imagen representativa de la Fira del Vi 2027 en Pollença. Va dirigido tanto a profesionales como a no profesionales del diseño y las bellas artes, ofreciendo una dotación económica única para la obra ganadora.",
+  "paraQuien": "Profesionales y no profesionales del diseño y las bellas artes, de forma individual o colectiva.",
+  "cuantia": "600 euros",
+  "plazo": "15 días naturales siguientes a la publicación de las bases en el BOIB",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar una obra original e inédita.",
+   "Formato de la obra de 24x65 cm o proporcional, apta para formato vertical y horizontal.",
+   "Incluir los literales obligatorios de la Fira del Vi 2027.",
+   "Entregar la propuesta en un USB en formato editable y también impresa sobre cartón pluma."
+  ],
+  "tags": [
+   "concurso",
+   "diseño",
+   "arte",
+   "premio",
+   "pollenca",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:43:41.264Z"
+ },
  "iaIntentos": 1
 }

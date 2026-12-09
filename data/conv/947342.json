@@ -1,0 +1,76 @@
+{
+ "id": "947342",
+ "slug": "becas-del-mncars-en-investigacion-coordinacion-formacion-y-formacion-947342",
+ "titulo": "Becas del MNCARS en Investigación, coordinación - formación y formación",
+ "organo": "MUSEO NACIONAL CENTRO DE ARTE REINA SOFÍA",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al de la publicación del extracto de la resolución en el BOE.",
+ "textoFin": "Decimoquinto día hábil, contado a partir del día siguiente al de la publicación del extracto",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 281647.77,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-17455",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947342",
+ "documentos": [
+  {
+   "id": "1572370",
+   "nombre": "report_Resolución convocatoria de becas MNCARS 2027-2028.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572370"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:41.800Z",
+ "ia": {
+  "resumen": "El Museo Nacional Centro de Arte Reina Sofía convoca becas de investigación, coordinación-formación y formación en materias artísticas y de gestión cultural. Van destinadas a personas físicas que no desarrollan actividad económica y cuentan con una dotación económica variable según la modalidad.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y cumplen los requisitos académicos específicos.",
+  "cuantia": "Entre 18.000 y 24.000 euros brutos según la beca, con un presupuesto total de 281.647,77 euros.",
+  "plazo": "Quince días hábiles a partir del día siguiente de la publicación del extracto en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de los títulos académicos oficiales indicados para cada clase de beca.",
+   "Estar en situación de legalidad en España en el caso de ser extranjero.",
+   "Acreditar el dominio del español en el caso de nacionales de Estados cuya lengua oficial no sea el español.",
+   "Cumplir con los requisitos específicos del perfil indicado en el Anexo I."
+  ],
+  "tags": [
+   "becas",
+   "arte",
+   "investigación",
+   "formación",
+   "cultura",
+   "museo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:38:33.083Z"
+ },
+ "iaIntentos": 0
+}

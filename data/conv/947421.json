@@ -1,0 +1,76 @@
+{
+ "id": "947421",
+ "slug": "2026-bases-reguladoras-y-convocatoria-del-proceso-de-seleccion-y-de-concesion-de-947421",
+ "titulo": "2026 - BASES REGULADORAS Y CONVOCATORIA DEL PROCESO DE SELECCIÓN Y DE CONCESIÓN DE AYUDA DESTINADAS A FAVORECER LA ASISTENCIA Y PERMANENCIA EN LA ESCUELA DE ACOGIDA MARITIMA 2026.",
+ "organo": "AYUNTAMIENTO DE GANDIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2026-12-21",
+ "finSolicitud": "2027-01-07",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 4680,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.bop.dival.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947421",
+ "documentos": [
+  {
+   "id": "1572596",
+   "nombre": "20261201_Certificat_LCAJGCG 2026-0596 [Cert. punt 4- Exp. 53388-2026. Aprovació de les bases i de la convocatòria d ajudes de naturalesa social per a l assistència i permanència en l Esc].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572596"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:28.791Z",
+ "ia": {
+  "resumen": "Ayudas de naturaleza social impulsadas por el Ayuntamiento de Gandia para facilitar la asistencia y permanencia de personas en situación de vulnerabilidad en la Escuela de Acogida Marítima 2026. Financia los gastos de manutención durante la formación con un apoyo económico individual basado en la participación y la asistencia efectiva.",
+  "paraQuien": "Personas físicas admitidas en la Escuela de Acogida Marítima que se encuentren en situación de vulnerabilidad.",
+  "cuantia": "Cuantía máxima de 156,00 euros por persona beneficiaria, calculada a razón de 2,40 euros por hora computable hasta un máximo de 65 horas.",
+  "plazo": "10 días hábiles contados desde el día siguiente a la publicación de las bases y convocatoria.",
+  "finSolicitud": "2027-01-07",
+  "requisitos": [
+   "Disponer de Pasaporte, DNI, NIE o documento equivalente en vigor y tener cumplidos 16 años.",
+   "Estar empadronadas en el municipio de Gandia, salvo excepciones de protección internacional.",
+   "Tener la condición de participante en la edición correspondiente de la Escuela de Acogida Marítima y no haber obtenido la ayuda en la otra edición.",
+   "Acreditar la situación de vulnerabilidad mediante informe social."
+  ],
+  "tags": [
+   "gandia",
+   "empleo",
+   "formacion",
+   "vulnerabilidad",
+   "ayudas sociales",
+   "maritima"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:28:57.369Z"
+ },
+ "iaIntentos": 0
+}

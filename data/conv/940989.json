@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:45.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia íntegramente la gestión de plagas de palomas bravías en entornos urbanos y periurbanos del municipio de Iznájar. Está dirigida a entidades públicas y personas jurídicas sin actividad económica para aplicar métodos éticos y eficaces de control animal. El presupuesto total de la ayuda asciende a 1.854 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y ayuntamientos.",
+  "cuantia": "1.854 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones con la Diputación de Córdoba",
+   "Comunicar la obtención de otras subvenciones para la misma finalidad"
+  ],
+  "tags": [
+   "palomas",
+   "cordoba",
+   "plagas",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:04:21.191Z"
+ },
  "iaIntentos": 0
 }

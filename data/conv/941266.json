@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:32.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Vila-real destinada a entidades sin ánimo de lucro para organizar campamentos dirigidos a la población infantojuvenil. El presupuesto total de la convocatoria es de 10.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Entidades sin ánimo de lucro de ámbito local que no desarrollan actividad económica en Castellón.",
+  "cuantia": "Hasta un total de 10.000 euros presupuestados para la convocatoria.",
+  "plazo": "Diez días hábiles a partir del día siguiente de la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una persona jurídica sin ánimo de lucro de ámbito local.",
+   "No desarrollar actividad económica.",
+   "Organizar campamentos dirigidos a la población infantojuvenil de Vila-real."
+  ],
+  "tags": [
+   "vila-real",
+   "campamentos",
+   "juventud",
+   "subvencion",
+   "local"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:53:46.039Z"
+ },
  "iaIntentos": 0
 }

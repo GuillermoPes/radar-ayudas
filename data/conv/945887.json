@@ -5,9 +5,9 @@
  "organo": "CONSEJERÍA DE EDUCACIÓN",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-01",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-10",
  "finSolicitud": "2027-02-05",
- "textoInicio": "Día siguiente a la publicación de extracto de la convocatoria",
+ "textoInicio": null,
  "textoFin": null,
  "abierto": false,
  "beneficiarios": [
@@ -45,16 +45,16 @@
  ],
  "ingestadoEn": "2026-12-04T14:44:54.544Z",
  "ia": {
-  "resumen": "Esta convocatoria financia actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos en Castilla y León para el curso 2026-2027. Va dirigida a las AMPA inscritas en el censo de la Consejería de Educación y ofrece una cuantía individualizada máxima de 1.000 euros.",
-  "paraQuien": "Asociaciones de madres y padres de alumnos (AMPA) de Castilla y León.",
-  "cuantia": "Máximo 1.000,00 € por beneficiario.",
-  "plazo": "Hasta el 5 de febrero de 2027 incluido.",
+  "resumen": "Esta convocatoria financia actividades de participación educativa realizadas por asociaciones de madres y padres de alumnos (AMPAs) en Castilla y León para el curso 2026-2027. Destina un presupuesto global de 130.000 euros para cubrir gastos derivados de proyectos de actuación, con un límite máximo de 1.000 euros por beneficiario.",
+  "paraQuien": "Asociaciones de madres y padres de alumnos (AMPAs) de centros docentes de Castilla y León.",
+  "cuantia": "Máximo de 1.000,00 euros por beneficiario, dentro de un presupuesto global de 130.000,00 euros.",
+  "plazo": "Desde el 10 de diciembre de 2026 hasta el 5 de febrero de 2027.",
   "finSolicitud": "2027-02-05",
   "requisitos": [
-   "Estar constituida como asociación de madres y padres de alumnos en centros docentes de Castilla y León y figurar inscrita en el censo de la Consejería de Educación.",
-   "Presentar un proyecto de actuación con las actividades subvencionables y un presupuesto económico desglosado.",
-   "Conseguir un mínimo de 3,5 puntos en los criterios de valoración.",
-   "Hallarse al corriente de las obligaciones tributarias y frente a la Seguridad Social."
+   "Estar constituida como asociación de madres y padres de alumnos en un centro docente de Castilla y León y figurar inscrita en el censo de la Consejería de Educación.",
+   "Presentar un proyecto de actuación que obtenga una puntuación mínima de 3,5 puntos en los criterios de valoración.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Disponer de certificado electrónico para la presentación telemática de la solicitud y documentación."
   ],
   "tags": [
    "educacion",
@@ -65,7 +65,7 @@
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T15:56:48.980Z"
+  "generadoEn": "2026-12-09T19:34:01.971Z"
  },
  "iaIntentos": 0
 }

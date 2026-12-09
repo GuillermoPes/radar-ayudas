@@ -1,0 +1,67 @@
+{
+ "id": "947545",
+ "slug": "feria-de-ganado-san-jose-obrero-2026-947545",
+ "titulo": "Feria de Ganado San José Obrero 2026",
+ "organo": "AYUNTAMIENTO DE AGÜIMES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2026-03-23",
+ "finSolicitud": "2026-04-24",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES705 - Gran Canaria"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 10930,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.boplaspalmas.net/nbop2/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947545",
+ "documentos": [],
+ "ingestadoEn": "2026-12-09T19:12:51.992Z",
+ "ia": {
+  "resumen": "Ayuda económica directa concedida por el Ayuntamiento de Agüimes destinada a la Feria de Ganado San José Obrero 2026. Cuenta con un presupuesto total de 10.930 euros y está dirigida a pymes y personas físicas del sector agrícola y ganadero en Gran Canaria.",
+  "paraQuien": "PYMEs, personas físicas que desarrollan actividad económica y particulares de la agricultura, ganadería, silvicultura y pesca en Gran Canaria.",
+  "cuantia": "Presupuesto total de la convocatoria de 10.930 euros.",
+  "plazo": "Del 23 de marzo de 2026 al 24 de abril de 2026.",
+  "finSolicitud": "2026-04-24",
+  "requisitos": [
+   "Pertenecer al sector de agricultura, ganadería, silvicultura y pesca.",
+   "Desarrollar la actividad en Gran Canaria.",
+   "Ser PYME, persona física con actividad económica o persona física sin actividad económica."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "agüimes",
+   "ayudas",
+   "subvención",
+   "gran canaria"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:34:17.376Z"
+ },
+ "iaIntentos": 0
+}

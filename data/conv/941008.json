@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:34.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sevilla convoca el concurso infantil de postales navideñas del Distrito Casco Antiguo para el año 2026. Está dirigido a alumnos de educación infantil y primaria de los centros educativos de la demarcación territorial. Los premios consisten en lotes de libros y material didáctico.",
+  "paraQuien": "Alumnos de educación infantil y primaria de centros educativos del Distrito Casco Antiguo.",
+  "cuantia": "Premios de hasta 300 euros en lotes de libros y/o material didáctico por categoría, con un presupuesto total de 2.500 euros.",
+  "plazo": "Del 13 de noviembre de 2026 al 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Cursar educación infantil o primaria en centros educativos del Distrito Casco Antiguo.",
+   "Presentar un dibujo navideño original e inédito en formato A4.",
+   "Utilizar lápices de colores y/o rotuladores.",
+   "Adjuntar la solicitud de participación y la fotocopia del DNI/NIE/pasaporte del representante."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "dibujo",
+   "sevilla",
+   "premios",
+   "infantil"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:01:43.612Z"
+ },
  "iaIntentos": 0
 }

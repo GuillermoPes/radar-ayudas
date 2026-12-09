@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:37.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el control ético de plagas de palomas bravías en entornos urbanos y periurbanos del municipio de El Viso. Está dirigida al Ayuntamiento para cubrir los costes de gestión, captura y métodos anticonceptivos. Cuenta con un presupuesto total de 1.854 euros aportados íntegramente por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Ayuntamiento de El Viso.",
+  "cuantia": "1.854 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación Provincial.",
+   "Cumplir con la Ley General de Subvenciones.",
+   "Destinar la ayuda exclusivamente al proyecto de gestión de palomas bravías.",
+   "Aportar la justificación de los gastos en el plazo máximo de tres meses."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "el viso",
+   "plagas",
+   "diputacion cordoba",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:02:19.236Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,77 @@
+{
+ "id": "947456",
+ "slug": "ii-concurso-de-elaboracion-de-dulces-de-navidad-el-rebost-de-la-marquesa-del-947456",
+ "titulo": "II concurso de elaboración de dulces de Navidad \"el rebost de la marquesa\" del Ayuntamiento de Benigànim",
+ "organo": "AYUNTAMIENTO DE BENIGÀNIM",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2026-11-24",
+ "finSolicitud": "2026-12-04",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 600,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.beniganim.es/sites/www.beniganim.es/files/20200926_Uns%20altres_ORDENANZA%20GENERAL%20DE%20CONCESION%20DE%20SUBVENCIONES.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947456",
+ "documentos": [
+  {
+   "id": "1572686",
+   "nombre": "20261112_Uns altres_BASES CONVOCATÒRIA II EDICIÓ - 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572686"
+  },
+  {
+   "id": "1572678",
+   "nombre": "20261203_Resolució_Decret d'Alcaldia _ Decret de Presidència_DECRETO 2026-1458 [Decret d'Alcaldia d'aprovació de les bases i de la convocatòria, així com d'autorització de la despesa].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572678"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:18.794Z",
+ "ia": {
+  "resumen": "Este concurso premia la elaboración artesanal de dulces navideños tradicionales para fomentar la participación ciudadana y conservar el patrimonio gastronómico local. Está dirigido a personas físicas mayores de edad que presenten una creación única junto con su receta y una cantidad mínima de doce unidades. Los premios económicos van desde los 100 hasta los 300 euros para las mejores puntuaciones.",
+  "paraQuien": "Personas físicas mayores de edad.",
+  "cuantia": "300 euros para el primer premio, 200 euros para el segundo y 100 euros para el tercero, además de diplomas acreditativos.",
+  "plazo": "Del 24 de noviembre al 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Ser persona física mayor de edad.",
+   "Presentar un único dulce navideño de carácter tradicional y artesanal.",
+   "Aportar una cantidad mínima de 12 unidades o una unidad divisible en 12 raciones.",
+   "Entregar la ficha descriptiva con los ingredientes y la explicación de la receta."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "dulces",
+   "gastronomia",
+   "artesanal",
+   "beniganim"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:37:39.250Z"
+ },
+ "iaIntentos": 0
+}

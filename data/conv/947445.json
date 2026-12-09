@@ -1,0 +1,77 @@
+{
+ "id": "947445",
+ "slug": "xxix-concurso-de-postales-de-navidad-del-ayuntamiento-de-beniganim-947445",
+ "titulo": "XXIX concurso de postales de navidad del Ayuntamiento de Benigànim",
+ "organo": "AYUNTAMIENTO DE BENIGÀNIM",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2026-12-09",
+ "finSolicitud": "2026-12-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 600,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.beniganim.es/sites/www.beniganim.es/files/20200926_Uns%20altres_ORDENANZA%20GENERAL%20DE%20CONCESION%20DE%20SUBVENCIONES.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947445",
+ "documentos": [
+  {
+   "id": "1572649",
+   "nombre": "20261124_Uns altres_BASES XXIX Concurs de postals de nadal versió 2.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572649"
+  },
+  {
+   "id": "1572648",
+   "nombre": "20261204_Uns altres_DECRETO 2026-1463 [DECRET D'APROVACIÓ DE CONVOCATÒRIA].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572648"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:23.802Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Benigànim convoca el XXIX concurso de postales de navidad para premiar la creatividad artística infantil. Se otorgan un total de doce premios de 50 euros cada uno para las diferentes categorías establecidas.",
+  "paraQuien": "Personas físicas con año de nacimiento comprendido entre 2015 y 2024.",
+  "cuantia": "600 euros en total, distribuidos en doce premios de 50 euros cada uno.",
+  "plazo": "Del 9 al 15 de desembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Estar cursando educación infantil o primaria con año de nacimiento entre 2015 y 2024.",
+   "Presentar copia del DNI o NIE del menor y del padre, madre o tutor legal.",
+   "Aportar la solicitud normalizada firmada y la declaración responsable.",
+   "Presentar la postal de navidad en tamaño DIN-A4 en un sobre cerrado sin datos identificativos."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "benigànim",
+   "infantil",
+   "arte",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:28:02.096Z"
+ },
+ "iaIntentos": 0
+}

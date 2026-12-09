@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:45.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas municipales a fondo perdido destinadas a pymes y personas físicas para la modernización sostenible de explotaciones agrarias en Andújar. Financian pequeñas inversiones orientadas a mejorar la eficiencia hídrica, la sostenibilidad ambiental y la competitividad del sector. El presupuesto total de la convocatoria asciende a 30.000 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector agrario.",
+  "cuantia": "30.000,00 € en total para la convocatoria.",
+  "plazo": "A los diez días hábiles a contar desde el día siguiente de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividad económica en el sector agrario.",
+   "Tener la explotación agraria radicada en el término municipal de Andújar.",
+   "Realizar inversiones para la modernización sostenible, eficiencia hídrica o mejora de la competitividad."
+  ],
+  "tags": [
+   "agricultura",
+   "subvencion",
+   "andujar",
+   "modernizacion",
+   "sostenibilidad",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:55:23.701Z"
+ },
  "iaIntentos": 0
 }

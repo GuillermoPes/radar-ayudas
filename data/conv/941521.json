@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:47.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia Programas Experienciales de empleo y formación impulsados por Entidades Locales de la Región de Murcia. Su objetivo es mejorar la empleabilidad de jóvenes desempleados de entre 18 y 29 años del Sistema Nacional de Garantía Juvenil mediante formación en alternancia con la práctica profesional. El presupuesto total asciende a 4.429.000 euros.",
+  "paraQuien": "Entidades Locales de la Región de Murcia, organismos autónomos y entidades dependientes.",
+  "cuantia": "4.429.000,00 euros",
+  "plazo": "10 días a partir del día siguiente a la publicación del extracto de la convocatoria en el BORM",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas como Entidades Locales de la Comunidad Autónoma de la Región de Murcia o entidades dependientes.",
+   "No haber sido sancionadas mediante resolución administrativa firme con exclusión del acceso a ayudas de empleo.",
+   "Estar al corriente de las obligaciones tributarias con la Administración Pública de la Comunidad Autónoma.",
+   "Asumir el compromiso de cumplimiento del Código de Conducta en materia de subvenciones de la Región de Murcia."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "garantía juvenil",
+   "murcia",
+   "entidades locales",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:48:59.514Z"
+ },
  "iaIntentos": 0
 }

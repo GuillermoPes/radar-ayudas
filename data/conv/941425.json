@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:05.532Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad Internacional de Andalucía convoca premios para Trabajos de Fin de Grado y Máster sobre conservación de la biodiversidad y uso sostenible de los recursos en el Mediterráneo. Financia con un total de 600 euros distribuidos en dos categorías para estudiantes universitarios egresados.",
+  "paraQuien": "Estudiantes egresados de grado o postgrado de universidades públicas de Andalucía o del Magreb.",
+  "cuantia": "600 euros en total (300 euros para el mejor TFG y 300 euros para el mejor TFM oficial).",
+  "plazo": "Hasta el 1 de diciembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Haber defendido el trabajo de fin de grado o máster entre el 1 de octubre de 2025 y el 30 de septiembre de 2026.",
+   "Tratar sobre la conservación de la biodiversidad y el uso sostenible de los recursos naturales en el Mediterráneo.",
+   "El trabajo debe ser inédito y no haber sido galardonado en otros concursos.",
+   "Presentar la solicitud y documentación por vía electrónica a través de la Sede electrónica de la UNIA."
+  ],
+  "tags": [
+   "premios",
+   "universidad",
+   "biodiversidad",
+   "andalucia",
+   "tfg",
+   "tfm"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:51:15.086Z"
+ },
  "iaIntentos": 0
 }

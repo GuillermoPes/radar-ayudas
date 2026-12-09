@@ -128,6 +128,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:33.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Montoro convoca el XIII Concurso de Belenes para fomentar las tradiciones navideñas y dinamizar el comercio local. Está dirigido a autónomos, pymes, entidades y particulares que realicen un montaje en el municipio, otorgando un premio de 100 euros por modalidad.",
+  "paraQuien": "Autónomos, pymes, entidades y personas físicas que realicen un montaje de belén en Montoro.",
+  "cuantia": "100 euros por modalidad",
+  "plazo": "Hasta el 17 de diciembre de 2026 inclusive.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Realizar el montaje de un belén dentro del término municipal de Montoro con la temática del Nacimiento de Jesús.",
+   "Presentar la solicitud de forma telemática en la Sede Electrónica del Ayuntamiento (obligatorio para autónomos y empresas).",
+   "Mantener el belén completamente montado, iluminado y en condiciones de conservación del 18 de diciembre al 6 de enero.",
+   "Garantizar la visibilidad desde la vía pública o un acceso adecuado para los clientes durante el horario comercial."
+  ],
+  "tags": [
+   "concurso",
+   "belenes",
+   "comercio",
+   "navidad",
+   "montoro",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:53:53.683Z"
+ },
  "iaIntentos": 0
 }

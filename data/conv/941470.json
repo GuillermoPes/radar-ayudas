@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:02.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian planes para incorporar nuevos centros de formación profesional a la Red Estatal de Centros de Excelencia en 2026. Están destinadas a administraciones públicas competentes en materia de formación profesional y ofrecen un importe máximo de hasta 700.000 euros por proyecto y centro.",
+  "paraQuien": "Administraciones públicas competentes en materia de formación profesional.",
+  "cuantia": "Máximo de 700.000,00 € por proyecto y centro.",
+  "plazo": "Quince días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar la solicitud por parte de la administración competente en materia de formación profesional mediante la sede electrónica del Ministerio de Educación, Formación Profesional y Deportes.",
+   "Aportar la documentación requerida incluyendo la descripción del plan, la valoración económica inicial desagregada y la acreditación del poder del firmante.",
+   "Estar al corriente de las obligaciones tributarias y frente a la Seguridad Social, así como no tener deudas por reintegro de ayudas con la administración.",
+   "Cumplir con los requisitos de baremo establecidos en la convocatoria alcanzando las puntuaciones mínimas exigidas."
+  ],
+  "tags": [
+   "formación profesional",
+   "centros de excelencia",
+   "subvención",
+   "innovación educativa",
+   "educación",
+   "ministerio de educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:51:01.072Z"
+ },
  "iaIntentos": 0
 }

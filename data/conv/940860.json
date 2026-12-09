@@ -52,6 +52,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:29.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ente Público Extremeño de Servicios Educativos Complementarios financia ayudas individualizadas de transporte y/o comedor escolar para el alumnado escolarizado en centros sostenidos con fondos públicos en Extremadura durante el curso 2026/2027. El presupuesto máximo asciende a 3.000.000 de euros distribuidos en las anualidades 2026 y 2027.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica (alumnado escolarizado en centros sostenidos con fondos públicos en Extremadura).",
+  "cuantia": "Cuantías fijas según tramos de kilómetros para transporte diario (de 280 a 930 euros) y fin de semana (de 100 a 400 euros), o hasta 764,64 euros para comedor.",
+  "plazo": "Quince días hábiles contados desde el día siguiente al de la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener residencia familiar en Extremadura en la fecha de la solicitud o la condición de extremeño en el exterior.",
+   "Estar matriculado en un centro sostenido con fondos públicos de la Comunidad Autónoma de Extremadura en los niveles educativos correspondientes.",
+   "Ser poseedor de un número de identificación fiscal a fecha de finalización del plazo de presentación de solicitudes.",
+   "Cumplir los requisitos específicos de distancia, carencia de transporte o límites de renta según la modalidad solicitada."
+  ],
+  "tags": [
+   "transporte escolar",
+   "comedor escolar",
+   "extremadura",
+   "ayudas educativas",
+   "curso 2026-2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:10:34.988Z"
+ },
  "iaIntentos": 0
 }

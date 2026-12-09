@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:40.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la restauración de bienes inmuebles histórico-artísticos de propiedad municipal en los municipios de la provincia de Zaragoza para los ejercicios 2027 y 2028. Cuenta con un presupuesto total de 1.500.000 euros dividido en dos anualidades. Está destinada a entidades que cumplan con los requisitos establecidos en las normas reguladoras.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades locales de la provincia de Zaragoza.",
+  "cuantia": "1.500.000 euros en total, distribuidos en 750.000 euros para el año 2027 y 750.000 euros para el año 2028.",
+  "plazo": "Un mes desde la publicación del extracto en el Boletín Oficial de la Provincia (BOP).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer al ámbito territorial de la provincia de Zaragoza.",
+   "Tratarse de bienes inmuebles histórico-artísticos de propiedad municipal.",
+   "Cumplir con las normas reguladoras y anexos de la convocatoria.",
+   "No desarrollar actividad económica para los beneficiarios especificados."
+  ],
+  "tags": [
+   "zaragoza",
+   "patrimonio",
+   "restauracion",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:02:48.234Z"
+ },
  "iaIntentos": 0
 }

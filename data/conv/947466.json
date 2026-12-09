@@ -1,0 +1,75 @@
+{
+ "id": "947466",
+ "slug": "xxxviii-muestra-escolar-de-villancicos-2026-947466",
+ "titulo": "XXXVIII Muestra escolar de Villancicos 2026",
+ "organo": "AYUNTAMIENTO DE TOMELLOSO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-11-20",
+ "textoInicio": "Dia siguiente de su publicación en Tablón de Anuncios del Ayuntamiento de Tomelloso",
+ "textoFin": "15:00 horas ",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES422 - Ciudad Real"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 1800,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://etablon.dipucr.es:4443/eTablon/tablon.jsf?entidad=037",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947466",
+ "documentos": [
+  {
+   "id": "1572702",
+   "nombre": "DECRETO XXXVIII Muestra escolar de villancicos 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572702"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:16.790Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Tomelloso convoca la XXXVIII Muestra Escolar de Villancicos 2026 para financiar la participación de los centros educativos de la localidad. La ayuda consiste en una subvención de 100 euros por cada centro escolar participante. El plazo de inscripción finaliza el 20 de noviembre de 2026.",
+  "paraQuien": "Centros de educación infantil, primaria, secundaria o educación especial de Tomelloso.",
+  "cuantia": "100 euros por cada centro escolar participante.",
+  "plazo": "Hasta las 15:00 horas del 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Ser un centro de educación infantil, primaria, secundaria o educación especial de la localidad de Tomelloso.",
+   "Presentar la solicitud de inscripción dentro del plazo establecido.",
+   "Participar en la muestra con 2 villancicos y un tiempo de actuación no superior a 10 minutos.",
+   "Presentar facturas de material adquirido para la actividad por un importe no inferior a la cuantía otorgada."
+  ],
+  "tags": [
+   "educacion",
+   "cultura",
+   "ayuntamiento",
+   "tomelloso",
+   "villancicos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:37:22.197Z"
+ },
+ "iaIntentos": 0
+}

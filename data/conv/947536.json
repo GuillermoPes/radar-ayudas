@@ -1,0 +1,72 @@
+{
+ "id": "947536",
+ "slug": "plan-provincial-de-cooperacion-de-obras-y-servicios-2027-obras-e-inversiones-947536",
+ "titulo": "PLAN PROVINCIAL DE COOPERACIÓN DE OBRAS Y SERVICIOS 2027 (OBRAS E INVERSIONES)",
+ "organo": "DIPUTACIÓN PROVINCIAL DE JAÉN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de la publicación del extracto en el BOP",
+ "textoFin": "30 días hábiles a partir publicación del extracto en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES616 - Jaén"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 3616830.15,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipujaen.es/export/files/transparencia/presupuesto2026/presupuestos2026.html",
+ "urlSede": "https://sede.dipujaen.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947536",
+ "documentos": [
+  {
+   "id": "1572901",
+   "nombre": "CERTIFICADO_ACUERDO_DE_PLENO_N__9__REFERENTE_A_LA_CONVOCATORIA_PPOS27.._ac._nº_9._propuesta_aprobac._plan_prov._2027..pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572901"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:12:53.805Z",
+ "ia": {
+  "resumen": "La Diputación Provincial de Jaén financia obras y servicios de competencia municipal mediante el Plan Provincial de Cooperación 2027. La subvención va destinada a los municipios de la provincia con una dotación total de más de 18,6 millones de euros para inversiones y mantenimiento.",
+  "paraQuien": "Municipios de la provincia de Jaén.",
+  "cuantia": "18.616.830,15 euros",
+  "plazo": "30 días hábiles a partir de la publicación en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Acuerdo del Pleno del Ayuntamiento manifestando la voluntad de participación.",
+   "Presentar solicitud y documentación a través de la Sede Electrónica de la Diputación de Jaén.",
+   "Aportar memoria descriptiva y valorada o proyecto técnico de la obra o servicio.",
+   "Cumplir con las obligaciones formales y plazos establecidos en la convocatoria."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "jaén",
+   "obras",
+   "servicios",
+   "subvención",
+   "inversión"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:35:05.807Z"
+ },
+ "iaIntentos": 0
+}

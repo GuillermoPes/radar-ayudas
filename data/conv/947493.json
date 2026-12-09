@@ -1,0 +1,70 @@
+{
+ "id": "947493",
+ "slug": "resolucion-de-04-12-2026-convocatoria-ingreso-minimo-de-solidaridad-2027-947493",
+ "titulo": "Resolución de 04/12/2026: Convocatoria Ingreso Mínimo de Solidaridad 2027",
+ "organo": "VICECONSEJERÍA DE SERVICIOS Y PRESTACIONES SOCIALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 400000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.castillalamancha.es/portaldocm/detalleDocumento.do?idDisposicion=1262006725366660887",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947493",
+ "documentos": [
+  {
+   "id": "1572782",
+   "nombre": "RESOLUCIÓN CONVOCATORIA IMS 2027_132908.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572782"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:07.805Z",
+ "ia": {
+  "resumen": "Convocatoria para la renovación y renovación excepcional de las ayudas del ingreso mínimo de solidaridad en Castilla-La Mancha durante 2027. Está destinada a personas físicas que ya tuvieran reconocida la ayuda con anterioridad para atender necesidades básicas. El presupuesto total asciende a 400.000 euros.",
+  "paraQuien": "Personas físicas que ya tienen reconocida la ayuda del ingreso mínimo de solidaridad con anterioridad.",
+  "cuantia": "Máximo de 6.300 euros anuales por unidad familiar de un solo miembro, incrementable según los miembros adicionales, con un mínimo de 50 euros mensuales.",
+  "plazo": "Desde el 4 de enero de 2027 hasta el final del ejercicio o el agotamiento del crédito.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Tener reconocida la ayuda del ingreso mínimo de solidaridad con anterioridad a la publicación de esta resolución.",
+   "Cumplir los requisitos para la renovación o renovación excepcional establecidos en las bases reguladoras.",
+   "No se admiten nuevas solicitudes."
+  ],
+  "tags": [
+   "castilla la mancha",
+   "ingreso minimo",
+   "solidaridad",
+   "renovacion",
+   "ayudas sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:25:41.710Z"
+ },
+ "iaIntentos": 0
+}

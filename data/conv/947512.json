@@ -1,0 +1,83 @@
+{
+ "id": "947512",
+ "slug": "orden-de-26-de-noviembre-de-2026-por-la-que-se-establecen-las-bases-reguladoras-947512",
+ "titulo": "ORDEN de 26 de noviembre de 2026 , por la que se establecen las bases reguladoras de las ayudas, en régimen de concurrencia competitiva, para la conservación, protección y mejora de los árboles y formaciones incluidos en el Catálogo gallego de árboles sin",
+ "organo": "CONSELLERÍA DE MEDIO AMBIENTE Y CAMBIO CLIMÁTICO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2026-12-12",
+ "finSolicitud": "2027-01-12",
+ "textoInicio": "Será de 1 mes contado a partir del día siguiente de la publicación de la orden en el Diario Oficial ",
+ "textoFin": "12 de enero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "02.1",
+   "nombre": "Silvicultura y otras actividades forestales"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 60000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947512",
+ "documentos": [
+  {
+   "id": "1572858",
+   "nombre": "orde_e_anexos_2026_MT804C_gal_20261209_140729.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572858"
+  },
+  {
+   "id": "1572857",
+   "nombre": "orden_y_anexos_2026_MT804C_cas_20261209_140708.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572857"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:12:59.791Z",
+ "ia": {
+  "resumen": "Estas ayudas financian actuaciones para la conservación, protección y mejora de árboles y formaciones incluidos en el Catálogo gallego de árboles senlleiras. Están dirigidas a propietarios de estos elementos y cubren hasta el 100% de los gastos con límites por ejemplar o formación. El presupuesto total de la convocatoria es de 60.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas, distintas de entidades locales, propietarias de elementos incluidos en el Catálogo gallego de árboles senlleiras.",
+  "cuantia": "Hasta el 100% de los gastos subvencionables, con un importe máximo de 4.500 euros por árbol y 8.000 euros por formación.",
+  "plazo": "1 mes contado a partir del día siguiente de la publicación de la orden en el Diario Oficial.",
+  "finSolicitud": "2027-01-12",
+  "requisitos": [
+   "Ser propietario de elementos incluidos en el Catálogo gallego de árboles senlleiras en la fecha de publicación de la orden.",
+   "Cumplir las obligaciones tributarias y con la Seguridad Social, así como no estar incurso en prohibiciones para obtener subvenciones.",
+   "No tener sanciones firmes en vía administrativa pendientes de pago por infracciones de la normativa de patrimonio natural de Galicia.",
+   "Obtener la certificación de non inicio o validación previa del Servizo de Patrimonio Natural antes de iniciar las actuaciones cuando sea preceptivo."
+  ],
+  "tags": [
+   "medio ambiente",
+   "galicia",
+   "arboles senlleiras",
+   "silvicultura",
+   "conservacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:24:16.474Z"
+ },
+ "iaIntentos": 0
+}

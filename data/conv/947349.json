@@ -1,0 +1,112 @@
+{
+ "id": "947349",
+ "slug": "ayudas-a-empresas-de-navarra-en-el-marco-del-programa-europa-cerca-en-el-ano-947349",
+ "titulo": "Ayudas a empresas de Navarra en el marco del programa Europa+cerca en el año 2027",
+ "organo": "DEPARTAMENTO DE MEMORIA Y CONVIVENCIA, ACCIÓN EXTERIOR Y EUSKERA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-10-01",
+ "textoInicio": "Desde el día siguiente a la publicación en el BON",
+ "textoFin": "Hasta el 1 de octubre de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 21000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/ayudas-a-empresas-en-el-marco-del-programa-europa-cerca",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947349",
+ "documentos": [
+  {
+   "id": "1572399",
+   "nombre": "Orden Foral aprobar convocatoria Europa + Cerca 2027_102E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572399"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:38.790Z",
+ "ia": {
+  "resumen": "Estas ayudas financian los gastos de viaje, alojamiento y manutención para empresas navarras que participen en misiones empresariales, tecnológicas o eventos en Bruselas orientados a la financiación europea. Cubren el 100% de los costes subvencionables hasta un máximo de 1.500 euros por beneficiaria. El presupuesto total de la convocatoria asciende a 21.000 euros.",
+  "paraQuien": "Empresas y personas físicas con domicilio fiscal en Navarra que desarrollen una actividad económica.",
+  "cuantia": "Hasta un máximo de 1.500 euros por empresa beneficiaria, cubriendo el 100% de los gastos subvencionables.",
+  "plazo": "Desde el día siguiente a la publicación en el Boletín Oficial de Navarra hasta el 1 de octubre de 2027.",
+  "finSolicitud": "2027-10-01",
+  "requisitos": [
+   "Tener el domicilio fiscal en Navarra.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No haber sido beneficiaria de esta ayuda en los últimos tres años.",
+   "Participar en las actividades subvencionables del programa dentro del periodo elegible."
+  ],
+  "tags": [
+   "navarra",
+   "europa",
+   "bruselas",
+   "pymes",
+   "subvencion",
+   "internacionalizacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:30:17.551Z"
+ },
+ "iaIntentos": 0
+}

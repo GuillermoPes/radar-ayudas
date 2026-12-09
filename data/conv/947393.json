@@ -1,0 +1,71 @@
+{
+ "id": "947393",
+ "slug": "resolucion-de-2-de-diciembre-de-2026-de-la-direccion-general-de-ayudas-directas-947393",
+ "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Ayudas Directas y de Mercados, por la que se convoca para el ejercicio 2027 la presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+ "organo": "CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-10-31",
+ "textoInicio": "3 PLAZOS: EN, MAY, SEPT-OCT",
+ "textoFin": "3 PLAZOS: EN, MAY, SEPT-OCT",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 136000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX:32021R2115",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947393",
+ "documentos": [
+  {
+   "id": "1572519",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572519"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:31.791Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia solicitudes de pago de ayudas de fondos y programas operativos para organizaciones de productores en el sector de frutas y hortalizas en Andalucía. Está dirigida a organizaciones y asociaciones de productores reconocidas para cubrir anticipos, pagos parciales o saldos de fondos operativos. El presupuesto total asciende a 136.000.000 euros con cargo al FEAGA.",
+  "paraQuien": "Organizaciones de productores de frutas y hortalizas y sus asociaciones reconocidas en Andalucía.",
+  "cuantia": "136.000.000 euros en total; la cuantía por beneficiario se calcula en función de la ayuda aprobada, gastos ejecutados y el valor de la producción comercializada.",
+  "plazo": "Varía según el tipo de solicitud: anticipos en enero, mayo y septiembre; pagos parciales hasta el 31 de octubre; ayuda financiera o saldo hasta el 15 de febrero de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar reconocido como organización de productores de frutas y hortalizas o asociación en Andalucía.",
+   "Tener un programa operativo aprobado para su ejecución en las anualidades correspondientes.",
+   "Cumplir con la normativa aplicable en cuanto a gastos subvencionables y uso de recintos SIGPAC.",
+   "Disponer de la documentación e inscripciones obligatorias en registros agrarios como el ROMA o RIA cuando proceda."
+  ],
+  "tags": [
+   "agricultura",
+   "frutas y hortalizas",
+   "andalucia",
+   "pac",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:29:18.911Z"
+ },
+ "iaIntentos": 0
+}

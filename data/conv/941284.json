@@ -135,6 +135,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:29.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la contratación de talento joven para autónomos y pymes en Cádiz con un presupuesto total de 25.000 euros. Está destinada a incentivar el empleo juvenil en diversos sectores económicos de la región.",
+  "paraQuien": "Autónomos, pymes y personas físicas que desarrollan actividad económica en Cádiz.",
+  "cuantia": "Hasta agotar el presupuesto total de 25.000 euros.",
+  "plazo": "Hasta el 31/12/2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Desarrollar actividad económica en Cádiz.",
+   "Pertenecer a los sectores subvencionables indicados en la convocatoria.",
+   "Cumplir con las condiciones de contratación de talento joven."
+  ],
+  "tags": [
+   "empleo",
+   "jovenes",
+   "cadiz",
+   "contratacion",
+   "pymes",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:53:43.000Z"
+ },
  "iaIntentos": 0
 }

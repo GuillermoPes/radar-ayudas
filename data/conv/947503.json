@@ -1,0 +1,77 @@
+{
+ "id": "947503",
+ "slug": "resolucion-por-la-cual-se-aprueba-la-convocatoria-anticipada-del-ano-2027-para-947503",
+ "titulo": "Resolución  por la cual se aprueba la convocatoria anticipada del año 2027, , para la concesión de subvenciones de la línia 2 a las empresas de inserción para la realización de acciones para la mejora de la ocupación y la inserción laboral",
+ "organo": "DEPARTAMENT D'EMPRESA I TREBALL  ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2027-01-19",
+ "finSolicitud": "2027-02-01",
+ "textoInicio": null,
+ "textoFin": "15:00 h del 15 de Julio de 2021",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 8300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1020431",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947503",
+ "documentos": [
+  {
+   "id": "1572811",
+   "nombre": "Resol_convo_EI_L2_castellà_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572811"
+  },
+  {
+   "id": "1572812",
+   "nombre": "CA_Resol_convo_EI_L2_catala_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572812"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:03.801Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia a las empresas de inserción para la contratación o mantenimiento de puestos de trabajo destinados a colectivos en riesgo de exclusión social. Cuenta con un presupuesto total de 8.300.000,00 euros y se articula mediante módulos mensuales y diarios para cubrir los costes salariales.",
+  "paraQuien": "Empresas de inserción en Cataluña que contraten a personas en riesgo o situación de exclusión social.",
+  "cuantia": "Módulo mensual de 997,15 euros y diario de 32,78 euros para jornada completa (con un módulo mínimo mensual de 250,00 euros y diario de 8,21 euros). Presupuesto total de 8.300.000,00 euros.",
+  "plazo": "Del 19 de enero de 2027 a las 9:00 h hasta el 1 de febrero de 2027 a las 14:00 h.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Estar en posesión de los requisitos como persona beneficiaria según las bases reguladoras.",
+   "Cumplir con la cuota de reserva para la integración social de personas con discapacidad.",
+   "Las personas contratadas deben estar inscritas como desempleadas o en mejora de empleo en el SOC.",
+   "Las contrataciones deben haberse ejecutado entre el 1 de septiembre de 2026 y el 31 de diciembre de 2026."
+  ],
+  "tags": [
+   "empleo",
+   "inserción",
+   "cataluña",
+   "subvención",
+   "autónomos",
+   "fse"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:24:58.336Z"
+ },
+ "iaIntentos": 0
+}

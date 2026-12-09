@@ -84,6 +84,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:07.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Cáceres financia el desarrollo de proyectos audiovisuales en la provincia. Está dirigida a empresas y autónomos del sector de la producción cinematográfica y audiovisual con un presupuesto total de 260.000 euros.",
+  "paraQuien": "Empresas y personas trabajadoras autónomas del sector de la producción cinematográfica y audiovisual en la provincia de Cáceres.",
+  "cuantia": "Hasta fin de presupuesto total de 260.000 euros.",
+  "plazo": "Del 13 de noviembre de 2026 al 26 de noviembre de 2026.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Desarrollar la actividad en el sector de la producción cinematográfica y audiovisual.",
+   "Estar ubicado o desarrollar el proyecto en la provincia de Cáceres.",
+   "Disponer de los derechos necesarios o disponibilidad jurídica sobre el proyecto.",
+   "Cumplir con los plazos de presentación de solicitudes establecidos."
+  ],
+  "tags": [
+   "audiovisual",
+   "cine",
+   "cáceres",
+   "autónomos",
+   "subvención",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:51:28.952Z"
+ },
  "iaIntentos": 0
 }

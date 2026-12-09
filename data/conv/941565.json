@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:34.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Burgos subvenciona la contratación de personal técnico de apoyo para facilitar la inserción socio-laboral de personas con discapacidad en entidades privadas sin ánimo de lucro. El importe máximo es de hasta el 80% del coste del programa con un límite de 21.500 euros al año.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro en Burgos.",
+  "cuantia": "Hasta el 80% del coste total del programa, con un límite máximo de 21.500 euros al año por entidad.",
+  "plazo": "20 días naturales desde la publicación en el B.O.P. de Burgos.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Entidades privadas sin ánimo de lucro con ámbito de actuación en Burgos.",
+   "Contratación de personal técnico de apoyo con titulación habilitante o experiencia acreditada mínima de dos años.",
+   "Proyectos orientados a la inserción socio-laboral de personas con discapacidad con un grado igual o superior al 33%.",
+   "Estar al corriente en obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "discapacidad",
+   "empleo",
+   "burgos",
+   "subvencion",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:46:41.112Z"
+ },
  "iaIntentos": 0
 }

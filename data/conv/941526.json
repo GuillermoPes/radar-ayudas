@@ -52,6 +52,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:45.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria aprueba el reglamento de la XXXIV Carrera Popular El Cuervo de Sevilla, celebrada el 6 de diciembre de 2026. Está dirigida a personas físicas que no desarrollan actividad económica para fomentar el deporte mediante premios económicos y trofeos.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1500 euros",
+  "plazo": "Hasta el 2 de diciembre de 2026",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Realizar la inscripción en la página web oficial sportmaniacs.com.",
+   "Abonar la cuota de inscripción de cinco euros en las categorías que corresponda.",
+   "Aceptar el reglamento de la prueba y las condiciones de participación."
+  ],
+  "tags": [
+   "deporte",
+   "carrera",
+   "sevilla",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:48:18.185Z"
+ },
  "iaIntentos": 0
 }

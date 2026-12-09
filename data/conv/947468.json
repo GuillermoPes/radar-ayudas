@@ -1,0 +1,82 @@
+{
+ "id": "947468",
+ "slug": "bases-prestacion-vinculada-al-servicio-de-atencion-diurna-2027-947468",
+ "titulo": "BASES PRESTACIÓN VINCULADA AL SERVICIO DE ATENCIÓN DIURNA 2027",
+ "organo": "AYUNTAMIENTO DE LEIOA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": "El plazo de solicitud estará abierto durante todo 2027, una vez publicado el extracto en el BOB",
+ "textoFin": "estará abierto durante todo 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.9",
+   "nombre": "Otras actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 70000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udaletxean.leioa.eus",
+ "urlSede": "https://udaletxean.leioa.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947468",
+ "documentos": [
+  {
+   "id": "1572715",
+   "nombre": "Resolución.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572715"
+  },
+  {
+   "id": "1572717",
+   "nombre": "Resolución.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572717"
+  },
+  {
+   "id": "1572716",
+   "nombre": "Resolución.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572716"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:15.803Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Leioa financia una prestación económica vinculada al servicio de atención diurna para personas en riesgo o situación de dependencia. Va dirigida a personas físicas que cumplan los requisitos de edad y empadronamiento, cubriendo entre el 15% y el 85% del coste efectivo mensual del servicio.",
+  "paraQuien": "Personas físicas mayores de 65 años en situación de riesgo o dependencia en Leioa.",
+  "cuantia": "Entre el 15% y el 85% del coste efectivo mensual del servicio.",
+  "plazo": "Abierto durante todo el año 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado y residir efectivamente en Leioa.",
+   "Tener 65 años o más.",
+   "Tener reconocida la calificación de persona en situación de riesgo o dependencia con una puntuación entre 23 y 39 puntos en el baremo BVD.",
+   "Contar con prescripción técnica del servicio social correspondiente."
+  ],
+  "tags": [
+   "dependencia",
+   "atencion diurna",
+   "leioa",
+   "mayores",
+   "prestacion",
+   "servicios sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:26:43.359Z"
+ },
+ "iaIntentos": 0
+}

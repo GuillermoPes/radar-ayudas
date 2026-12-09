@@ -69,6 +69,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:22.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Lesaka financia actividades socioculturales organizadas por entidades sin ánimo de lucro en el año 2027. El presupuesto total asciende a 31.100 euros para apoyar el trabajo cultural y musical sin ánimo de lucro en el municipio. Está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Entidades socioculturales y personas jurídicas sin ánimo de lucro de Lesaka.",
+  "cuantia": "31.100 euros en total para la convocatoria.",
+  "plazo": "Un mes a partir de la publicación de las bases en el Boletín Oficial de Navarra (BON).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir las condiciones establecidas en las bases generales de la convocatoria.",
+   "Presentar la planificación anual y el presupuesto junto con la solicitud.",
+   "Realizar las actividades entre el 1 de enero y el 30 de noviembre de 2027."
+  ],
+  "tags": [
+   "ayudas",
+   "cultura",
+   "lesaka",
+   "navarra",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:59:56.972Z"
+ },
  "iaIntentos": 0
 }

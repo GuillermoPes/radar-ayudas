@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:21.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la organización de la actividad deportiva II Desembarco. Carrera de Obstáculos celebrada en Pilar de la Horadada. Está destinada al ayuntamiento de la localidad con una cuantía máxima de 25.000,00 euros.",
+  "paraQuien": "Ayuntamiento de Pilar de la Horadada",
+  "cuantia": "25.000,00 euros",
+  "plazo": "Del 14 de octubre de 2026 al 11 de noviembre de 2026",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "Tramite exclusivo para interesados con subvencion consignada en el presupuesto vigente",
+   "Realizar la actividad directamente sin subcontratacion",
+   "Justificar la ejecucion total de la actividad en el plazo establecido",
+   "Dar publicidad a la financiacion de la Diputacion Provincial de Alicante"
+  ],
+  "tags": [
+   "deportes",
+   "carrera de obstaculos",
+   "pilar de la horadada",
+   "alicante",
+   "subvencion nominativa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:52:48.040Z"
+ },
  "iaIntentos": 0
 }

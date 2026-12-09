@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:27.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Riola destinadas a financiar el transporte escolar para estudiantes que cursan estudios obligatorios y postobligatorios fuera del municipio durante el curso académico 2026-2027. La ayuda consiste en un importe fijo por beneficiario con un presupuesto total de 6.000 euros.",
+  "paraQuien": "Personas físicas de entre 12 y 24 años residentes en Riola que cursan estudios fuera del municipio.",
+  "cuantia": "Importe fijo de 250,00 euros por beneficiario.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener entre 12 y 24 años cumplidos.",
+   "Estar inscrito en el padrón municipal de habitantes de Riola.",
+   "Estar matriculado de forma presencial en estudios reglados (secundaria, bachillerato, ciclos formativos o universidad) en un centro fuera de Riola.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "transporte",
+   "beca escolar",
+   "ayuntamiento de riola",
+   "estudiantes",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:01:08.190Z"
+ },
  "iaIntentos": 0
 }

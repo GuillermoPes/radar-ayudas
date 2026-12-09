@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:57.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Almoradí destinada a financiar parcialmente los gastos de transporte para estudiantes universitarios y de ciclos formativos que deben desplazarse fuera del municipio. El presupuesto total asciende a 30.000 euros para el curso académico 2026-2027.",
+  "paraQuien": "Estudiantes empadronados en Almoradí que cursan estudios universitarios o de ciclos formativos fuera del municipio.",
+  "cuantia": "30.000 euros en total, calculándose la cuantía individual mediante un sistema de puntos según renta, situación familiar y distancia.",
+  "plazo": "Un mes contado desde el día siguiente a la publicación del extracto de la convocatoria en el B.O.P. de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el padrón municipal de habitantes de Almoradí con una antigüedad mínima de 1 año.",
+   "Estar matriculado en estudios universitarios o ciclos formativos de grado medio o superior (no impartidos en el municipio) para el curso 2026-2027.",
+   "Cumplir con los requisitos a la fecha de finalización del plazo de presentación de solicitudes."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "universidad",
+   "almoradi",
+   "becas",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:05:53.964Z"
+ },
  "iaIntentos": 0
 }

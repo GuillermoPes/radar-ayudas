@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:18.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Riola para la concesión de subvenciones destinadas al fomento del deporte. Está dirigida a personas físicas que no desarrollan actividad económica en el municipio. El presupuesto total asciende a 5.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "5.000 euros de presupuesto total.",
+  "plazo": "10 días hábiles desde la fecha de inicio.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Riola.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con la Corporación Municipal.",
+   "Disponer de ficha federativa del ejercicio 2025-2026.",
+   "No incurrir en ninguna de las causas del artículo 13.2 de la Ley 38/2003 General de Subvenciones."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "riola",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:59:39.370Z"
+ },
  "iaIntentos": 0
 }

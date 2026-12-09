@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:24.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia actividades y proyectos en el ámbito de los derechos humanos, la igualdad de trato, la no discriminación, el antirracismo y la lucha contra los discursos de odio en Cataluña. Está dirigida a entidades sin ánimo de lucre y cubre hasta el 80% del presupuesto de la actividad con un límite de 50.000 euros por proyecto.",
+  "paraQuien": "Entidades y federaciones de entidades constituidas legalmente que no tengan ánimo de lucre en Cataluña.",
+  "cuantia": "Hasta el 80% del presupuesto del proyecto, con un máximo de 50.000,00 euros por proyecto y un presupuesto total de la convocatoria de 2.137.097,74 euros.",
+  "plazo": "Del 14 de noviembre de 2026 al 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar constituida legalmente sin ánimo de lucre y desarrollar actividades en Cataluña.",
+   "Presentar el proyecto de manera telemática a través del portal Tràmits Gencat.",
+   "Obtener un mínimo de 60 puntos sobre 100 en los criterios de valoración.",
+   "Cumplir con la normativa vigente y los requisitos específicos de la línea D de actuación."
+  ],
+  "tags": [
+   "igualdad",
+   "derechos humanos",
+   "antirracismo",
+   "cataluña",
+   "subvención",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:09:07.352Z"
+ },
  "iaIntentos": 0
 }

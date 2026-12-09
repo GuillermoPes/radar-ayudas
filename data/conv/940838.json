@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:38.534Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión ética y el control de poblaciones de palomas bravías en entornos urbanos y periurbanos de Valenzuela. Está destinada al Ayuntamiento para cubrir los costes de servicios especializados en control de plagas y sanidad animal. El presupuesto total de la ayuda es de 1854 euros.",
+  "paraQuien": "Ayuntamiento de Valenzuela.",
+  "cuantia": "1854 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Diputación Provincial de Córdoba.",
+   "Cumplir con la normativa de la Ley General de Subvenciones.",
+   "Destinar la ayuda íntegramente a la ejecución del proyecto de control de palomas."
+  ],
+  "tags": [
+   "valenzuela",
+   "diputacion de cordoba",
+   "plagas",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:11:52.862Z"
+ },
  "iaIntentos": 0
 }

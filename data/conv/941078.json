@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:08.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Los Fayos financia la adquisición de libros de texto para el curso 2026/2027 destinada a familias del municipio con menores en edad escolar. Las ayudas van desde los 100 hasta los 150 euros por niño/a según la etapa educativa. El presupuesto total asignado es de 1.500 euros.",
+  "paraQuien": "Padres, madres o tutores con hijos escolarizados en Los Fayos.",
+  "cuantia": "Hasta 100€ o 125€ para infantil y primaria, y hasta 150€ para ESO y bachillerato.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Los Fayos con al menos un año de antigüedad.",
+   "Ser mayor de edad o menor emancipado legalmente.",
+   "Cursar estudios en el Colegio Público Comarcal Moncayo y/o en IES públicos.",
+   "No ser beneficiario de prestaciones para el mismo fin por otra entidad pública."
+  ],
+  "tags": [
+   "educacion",
+   "libros de texto",
+   "ayuntamiento",
+   "zaragoza",
+   "familias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:58:35.840Z"
+ },
  "iaIntentos": 0
 }

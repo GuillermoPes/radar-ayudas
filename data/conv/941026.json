@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:25.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Distrito de Usera financia proyectos y gastos de funcionamiento para asociaciones sin ánimo de lucro. Cuenta con un presupuesto total de 170.000 euros dividido entre proyectos y gastos de sedes sociales.",
+  "paraQuien": "Asociaciones de base con domicilio social en el Distrito de Usera e inscritas en el Censo Municipal.",
+  "cuantia": "170.000,00 euros en total (100.000 euros para la modalidad de proyectos y 70.000 euros para gastos de funcionamiento de sedes sociales y equipamiento).",
+  "plazo": "15 días hábiles contados desde el día siguiente a la publicación del extracto en el BOCAM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio social en el Distrito de Usera.",
+   "Estar inscritas en la sección 1ª del Censo Municipal de Entidades y Colectivos Ciudadanos del Ayuntamiento de Madrid.",
+   "Cumplir con los requisitos establecidos en la Ordenanza de Bases Reguladoras Generales (OBRGS).",
+   "Presentar la solicitud junto con la documentación específica según la modalidad (Memoria explicativa o Anexos)."
+  ],
+  "tags": [
+   "asociacionismo",
+   "usera",
+   "madrid",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:00:47.562Z"
+ },
  "iaIntentos": 0
 }

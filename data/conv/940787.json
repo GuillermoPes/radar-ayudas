@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:01.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión ética de colonias felinas mediante el método CER en el municipio de Fuente Palmeras. Está destinada a entidades locales y cubre gastos veterinarios, de alimentación y de control higiénico-sanitario. El importe total de la convocatoria asciende a 6740 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades locales.",
+  "cuantia": "6740 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación provincial.",
+   "Cumplir con las condiciones de la Ley General de Subvenciones.",
+   "Aplicar la metodología CER para el control de colonias felinas.",
+   "Justificar los gastos en el plazo máximo establecido."
+  ],
+  "tags": [
+   "colonias felinas",
+   "método cer",
+   "diputación córdoba",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:15:25.632Z"
+ },
  "iaIntentos": 0
 }

@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:23.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Neda convoca subvenciones para fomentar el deporte individual y la participación en competiciones oficiales de deportistas del municipio. El presupuesto total destinado a esta línea de ayudas es de 5.000 euros. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Deportistas individuales que no desarrollan actividad económica y representan a Neda en competiciones oficiales.",
+  "cuantia": "5.000,00 euros en total.",
+  "plazo": "20 días naturales contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia (BOP) de A Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica.",
+   "Practicar un deporte de carácter individual.",
+   "Participar en competiciones oficiales representando al Ayuntamiento de Neda.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "neda",
+   "ayudas",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:53:09.495Z"
+ },
  "iaIntentos": 0
 }

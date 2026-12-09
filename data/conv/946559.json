@@ -1,12 +1,12 @@
 {
  "id": "946559",
  "slug": "resolucion-de-la-direccion-general-de-economia-circular-y-agenda-2030-de-946559",
- "titulo": "Resolución de la Dirección General de Economía Circular y Agenda 2030 de convocatoria de ayudas a jóvenes para impulsar proyectos innovadores de      \neconomía circular en Castilla-La Mancha",
+ "titulo": "Resolución de la Dirección General de Economía Circular y Agenda 2030 de convocatoria de ayudas a jóvenes para impulsar proyectos innovadores de          \neconomía circular en Castilla-La Mancha",
  "organo": "DIRECCIÓN GENERAL DE ECONOMÍA CIRCULAR",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-03",
- "inicioSolicitud": null,
- "finSolicitud": null,
+ "inicioSolicitud": "2026-12-10",
+ "finSolicitud": "2027-01-11",
  "textoInicio": "Desde el día siguiente a la publicación en el DOCM",
  "textoFin": "Un mes desde el día siguiente a la publicación en el DOCM",
  "abierto": false,
@@ -38,35 +38,35 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946559",
  "documentos": [
   {
-   "id": "1569442",
+   "id": "1572769",
    "nombre": "7.5 CONVOCATORIA JÓVENES CIRCULARES +ANEXOS_090113.PDF",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1569442"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572769"
   }
  ],
  "ingestadoEn": "2026-12-04T14:36:57.153Z",
  "ia": {
-  "resumen": "Estas ayudas financian proyectos innovadores de economía circular desarrollados por jóvenes en Castilla-La Mancha. Van dirigidas a autónomos, empresas y cooperativas con órganos de dirección jóvenes. El importe máximo por beneficiario es de 15.000 euros, cubriendo entre el 60% y el 100% de los costes según la zona de despoblación.",
-  "paraQuien": "Jóvenes autónomos, empresas y cooperativas de entre 18 y 45 años en Castilla-La Mancha.",
-  "cuantia": "Hasta 15.000 euros por beneficiario (cubre del 60% al 100% de los costes del proyecto).",
-  "plazo": "Un mes desde el día siguiente a la publicación en el DOCM.",
-  "finSolicitud": null,
+  "resumen": "Esta ayuda financia proyectos innovadores de economía circular desarrollados por jóvenes en Castilla-La Mancha. Está dirigida a autónomos, empresas y cooperativas con órganos directivos jóvenes, cubriendo hasta el 60% de los costes con un máximo de 15.000 euros.",
+  "paraQuien": "Jóvenes autónomos, empresas y cooperativas con órganos de dirección integrados por personas de 18 a 45 años en Castilla-La Mancha.",
+  "cuantia": "Importe máximo de 15.000 euros por beneficiario, cubriendo el 60% de los costes (ampliable hasta el 100% en zonas en riesgo de despoblación).",
+  "plazo": "Un mes desde el día siguiente a la publicación de la convocatoria en el DOCM.",
+  "finSolicitud": "2027-01-11",
   "requisitos": [
-   "Tener entre 18 y 45 años a fecha de presentación (en autónomos o integrantes de los órganos de dirección).",
-   "Estar dado de alta en el RETA o ser una empresa/cooperativa con órganos de dirección compuestos en su totalidad por jóvenes de 18 a 45 años.",
-   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
-   "No superar los límites de ayudas de minimis establecidos."
+   "Personas físicas o administradores de entre 18 y 45 años.",
+   "Estar dado de alta en el RETA o ser empresa/cooperativa en Castilla-La Mancha.",
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de plan de igualdad o de prevención de riesgos laborales cuando proceda."
   ],
   "tags": [
-   "castilla-la mancha",
    "economia circular",
-   "autonomos",
    "jovenes",
-   "subvencion",
-   "innovacion"
+   "castilla-la mancha",
+   "autonomos",
+   "innovacion",
+   "subvencion"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-06T21:06:48.662Z"
+  "generadoEn": "2026-12-09T19:32:17.390Z"
  },
  "iaIntentos": 0
 }

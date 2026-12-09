@@ -5,9 +5,9 @@
  "organo": "CONSEJERÍA DE EDUCACIÓN",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-01",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-10",
  "finSolicitud": "2027-02-05",
- "textoInicio": "Día siguiente a la publicación de extracto de la convocatoria",
+ "textoInicio": null,
  "textoFin": null,
  "abierto": false,
  "beneficiarios": [
@@ -45,27 +45,27 @@
  ],
  "ingestadoEn": "2026-12-04T14:44:49.554Z",
  "ia": {
-  "resumen": "Esta convocatoria financia actividades y proyectos de federaciones y confederaciones de asociaciones de padres y madres de alumnos de enseñanza no universitaria en Castilla y León. El presupuesto global asciende a 55.000 euros para el curso escolar 2026-2027.",
-  "paraQuien": "Federaciones y confederaciones de asociaciones de madres y padres de alumnos de Castilla y León.",
-  "cuantia": "Hasta 7.500 euros para confederaciones y hasta 5.000 euros para federaciones.",
-  "plazo": "Desde el día siguiente a la publicación en el BOCYL hasta el 5 de febrero de 2027.",
+  "resumen": "Esta convocatoria de subvenciones de la Consejería de Educación de Castilla y León financia las actividades de federaciones y confederaciones de asociaciones de madres y padres de alumnos para el curso escolar 2026-2027. La cuantía global máxima asciende a 55.000 euros, con límites de hasta 7.500 euros para confederaciones y 5.000 euros para federaciones. Las ayudas están dirigidas a entidades inscritas en el censo oficial de la comunidad autónoma.",
+  "paraQuien": "Federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria en Castilla y León.",
+  "cuantia": "Máximo de 7.500 euros para confederaciones y 5.000 euros para federaciones, dentro de un presupuesto total de 55.000 euros.",
+  "plazo": "Del 10 de diciembre de 2026 al 5 de febrero de 2027.",
   "finSolicitud": "2027-02-05",
   "requisitos": [
-   "Estar inscritas en el censo dependiente de la Consejería de Educación.",
-   "Presentar un proyecto de actuación y presupuesto económico desglosado.",
-   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
-   "Presentar la solicitud exclusivamente por vía electrónica."
+   "Estar inscrito en el censo dependiente de la Consejería de Educación de Castilla y León.",
+   "Presentar un proyecto de actuación con las actividades subvencionables y presupuesto desglosado.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en ninguna de las prohibiciones establecidas en el artículo 13 de la Ley General de Subvenciones."
   ],
   "tags": [
    "educación",
    "ampas",
    "castilla y león",
    "subvención",
-   "asociaciones"
+   "familias"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T15:55:33.301Z"
+  "generadoEn": "2026-12-09T19:33:56.867Z"
  },
  "iaIntentos": 0
 }

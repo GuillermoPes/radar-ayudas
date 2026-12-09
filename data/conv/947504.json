@@ -1,0 +1,71 @@
+{
+ "id": "947504",
+ "slug": "resolucion-04-12-2026-ayudas-de-emergencia-social-2027-947504",
+ "titulo": "Resolución 04/12/2026: ayudas de Emergencia Social 2027.",
+ "organo": "VICECONSEJERÍA DE SERVICIOS Y PRESTACIONES SOCIALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 10315780,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.castillalamancha.es/portaldocm/detalleDocumento.do?idDisposicion=13394037",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947504",
+ "documentos": [
+  {
+   "id": "1572813",
+   "nombre": "RESOLUCIÓN CONVOCATORIA EMERGENCIA SOCIAL 2027_135305.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572813"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:02.803Z",
+ "ia": {
+  "resumen": "Estas ayudas de emergencia social en Castilla-La Mancha financian situaciones de urgente y grave necesidad para prevenir la exclusión social. Están dirigidas a personas físicas que no desarrollan actividad económica y cuentan con un presupuesto total de 10.315.780,00 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y se encuentran en situación de emergencia social.",
+  "cuantia": "10.315.780,00 euros",
+  "plazo": "Del 4 de enero de 2027 hasta el final del ejercicio o el agotamiento del crédito.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Residir en Castilla-La Mancha con al menos un año de antelación previo a la solicitud o haber nacido en la región y haber retornado.",
+   "Ser mayor de edad.",
+   "Carecer de medios económicos suficientes y no poder hacer frente al gasto con recursos propios.",
+   "No haber recibido otras prestaciones para la misma finalidad de cualquier Administración pública o entidad privada."
+  ],
+  "tags": [
+   "emergencia social",
+   "castilla-la mancha",
+   "ayudas sociales",
+   "vulnerabilidad",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:24:52.283Z"
+ },
+ "iaIntentos": 0
+}

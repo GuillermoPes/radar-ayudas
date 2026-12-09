@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:19.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de Calaf financia actividades deportivas en el municipio para fomentar hábitos saludables y la inserción de jóvenes. Cuenta con un presupuesto total de 13.000 euros y se otorga mediante concurrencia competitiva. Está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "13.000 euros en total para la convocatoria.",
+  "plazo": "Del 29 de enero de 2026 al 6 de febrero de 2026.",
+  "finSolicitud": "2026-02-06",
+  "requisitos": [
+   "Ser persona jurídica sin actividad económica",
+   "Presentar solicitud en el plazo establecido",
+   "Cumplir con los criterios de valoración de la concurrencia competitiva"
+  ],
+  "tags": [
+   "deportes",
+   "calaf",
+   "barcelona",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:52:19.017Z"
+ },
  "iaIntentos": 0
 }

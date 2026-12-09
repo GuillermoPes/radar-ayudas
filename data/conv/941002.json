@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:36.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financiada por la Diputación Provincial de Córdoba está destinada al Ayuntamiento de Peñarroya para la gestión ética de colonias felinas mediante el método CER. Financia gastos corrientes como control sanitario, alimentación y servicios veterinarios por un importe total de 6.986 euros.",
+  "paraQuien": "Ayuntamiento de Peñarroya.",
+  "cuantia": "6.986 euros.",
+  "plazo": "Del 1 de noviembre al 13 de noviembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Ser entidad beneficiaria elegible según la convocatoria.",
+   "Aplicar el método CER para la gestión de colonias felinas.",
+   "Justificar los gastos en el plazo máximo de tres meses desde la finalización o firma."
+  ],
+  "tags": [
+   "colonias felinas",
+   "metodo cer",
+   "diputacion cordoba",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:02:10.327Z"
+ },
  "iaIntentos": 0
 }

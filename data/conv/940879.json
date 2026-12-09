@@ -74,6 +74,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:22.551Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Camargo convoca subvenciones destinadas a financiar proyectos de asociaciones de padres, madres y familias de alumnos (AMPAS/AFAS) para el curso 2026/2027. Cuenta con un presupuesto total de 10.400 euros para apoyar actividades educativas en el municipio.",
+  "paraQuien": "Asociaciones de padres, madres y familias de alumnos (AMPAS/AFAS) del municipio de Camargo.",
+  "cuantia": "10.400 euros en total para la convocatoria.",
+  "plazo": "Del 17/11/2026 al 16/12/2026.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Ser una Asociación de Padres, Madres y Familias de Alumnos (AMPAS/AFAS) del municipio de Camargo.",
+   "Realizar proyectos educativos durante el curso 2026/2027.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "ayuntamiento",
+   "camargo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:09:00.434Z"
+ },
  "iaIntentos": 0
 }

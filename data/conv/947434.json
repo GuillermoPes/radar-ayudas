@@ -1,0 +1,79 @@
+{
+ "id": "947434",
+ "slug": "convocatoria-prestaciones-sociales-de-caracter-economico-para-situaciones-de-947434",
+ "titulo": "CONVOCATORIA PRESTACIONES SOCIALES DE CARÁCTER ECONÓMICO PARA SITUACIONES DE ESPECIAL NECESIDAD Y/O EMERGENCIA SOCIAL. AÑO 2027 (Tramitación anticipada)",
+ "organo": "AYUNTAMIENTO DE OVIEDO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "EL 01 DE ENERO DE 2027",
+ "textoFin": "EL MISMO DIA QUE TERMINE LA VIGENCIA DE LA CONVOCATORIA",
+ "abierto": true,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 3050000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.oviedo.es/documents/25047/1520877/Texto+consolidado+situaciones+emergencia+social+2024.pdf/239cd7b4-f07a-4e08-91f4-9dba07ceee9b",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947434",
+ "documentos": [
+  {
+   "id": "1572629",
+   "nombre": "RESOLUCIÓN_DE_ALCALDIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572629"
+  },
+  {
+   "id": "1572628",
+   "nombre": "CONVOCATORIA_CONCESIÓN_PRESTACIONES_SOCIALES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572628"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:25.793Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Oviedo convoca prestaciones económicas destinadas a personas y familias en situación de especial necesidad o emergencia social para el ejercicio 2027. Financia necesidades básicas, vivienda, garantía energética y apoyo a familias con menores con un presupuesto total de 3.050.000 euros. Está dirigido a personas físicas que carezcan de medios económicos suficientes.",
+  "paraQuien": "Personas físicas y unidades familiares en situación de vulnerabilidad o riesgo de exclusión social en Oviedo.",
+  "cuantia": "3.050.000 euros en total, con cuantías específicas variables según el tipo de prestación (apoyo a la intervención, gastos ordinarios, vivienda, garantía energética y familias con menores).",
+  "plazo": "Abierto durante todo el año 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado y tener residencia efectiva en el municipio de Oviedo al menos con un año de antelación.",
+   "Tener unos ingresos de la unidad de convivencia que no superen los baremos establecidos en la convocatoria.",
+   "No superar los 2.000 euros de límite de ahorros bancarios en la unidad de convivencia.",
+   "Estar incardinado en un proceso de intervención social y aceptar el plan de intervención correspondiente, cuando proceda."
+  ],
+  "tags": [
+   "ayuntamiento de ovi",
+   "emergencia social",
+   "prestaciones económicas",
+   "vulnerabilidad",
+   "ayudas sociales",
+   "oviedo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:28:44.775Z"
+ },
+ "iaIntentos": 0
+}

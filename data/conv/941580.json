@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:27.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas al estudio para el curso escolar 2026-2027 en el municipio de Santa María de Cayón, dirigida a familias con alumnos en diferentes etapas educativas. Financia material o gastos de estudio con importes que varían entre 60 y 200 euros según el nivel formativo, con un presupuesto total de 60.000 euros.",
+  "paraQuien": "Personas físicas sin actividad económica que formen parte de unidades familiares con estudiantes matriculados.",
+  "cuantia": "Ayudas de 60 €, 100 € o 200 € según el grupo de estudios.",
+  "plazo": "Del 12 de noviembre de 2026 al 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "La unidad familiar debe estar empadronada en el municipio de Santa María de Cayón.",
+   "Estar al corriente de pago de impuestos, tasas y precios públicos municipales.",
+   "Estar matriculado en el curso escolar 2026-2027 en los niveles educativos subvencionables.",
+   "Presentar la solicitud en el modelo oficial junto con la documentación requerida."
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "ayudas estudio",
+   "santa maria de cayon",
+   "cantabria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:45:53.768Z"
+ },
  "iaIntentos": 0
 }

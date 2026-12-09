@@ -1,0 +1,79 @@
+{
+ "id": "947481",
+ "slug": "xxv-convocatoria-del-premi-joves-fotograf-e-s-de-catalunya-convocatoria-947481",
+ "titulo": "XXV Convocatòria del Premi Joves Fotògraf(e)s de Catalunya _ Convocatòria anticipada",
+ "organo": "DIPUTACIÓN PROVINCIAL DE GIRONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2027-03-01",
+ "finSolicitud": "2027-04-07",
+ "textoInicio": "1 de març de 2027",
+ "textoFin": "7 d`abril de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.ddgi.cat/basescast/2025/BASES_REGULADORAS.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947481",
+ "documentos": [
+  {
+   "id": "1572757",
+   "nombre": "XXV_Convocatòria_del_Premi_Joves_Fotògrafs.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572757"
+  },
+  {
+   "id": "1572756",
+   "nombre": "XXV_Convocatoria_del_Premio_Jóvenes_Fotógrafos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572756"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:09.803Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia y premia la selección de un proyecto fotográfico para su exposición pública y edición en un catálogo. Está dirigida a jóvenes fotógrafos y se dota con una cuantía de 2.500 euros brutos.",
+  "paraQuien": "Personas físicas de entre 18 y 30 años nacidas y/o empadronadas en un municipio de Catalunya.",
+  "cuantia": "2.500,00 € brutos",
+  "plazo": "Del 1 de marzo al 7 de abril de 2027",
+  "finSolicitud": "2027-04-07",
+  "requisitos": [
+   "Tener entre 18 y 30 años en el momento de presentar la solicitud.",
+   "Estar nacido y/o empadronado en un municipio de Catalunya.",
+   "Presentar un único proyecto fotográfico con una antigüedad máxima de tres años.",
+   "Aportar entre 15 y 30 imágenes en formato digital (TIFF y JPG) sin generación por inteligencia artificial."
+  ],
+  "tags": [
+   "fotografia",
+   "cultura",
+   "girona",
+   "premios",
+   "exposicion",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:26:14.742Z"
+ },
+ "iaIntentos": 0
+}

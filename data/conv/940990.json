@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:44.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Córdoba financia el control de plagas de palomas bravías en Espiel. Está dirigida al Ayuntamiento para la gestión ética de la población de aves en entornos urbanos. El presupuesto total es de 1.854 euros.",
+  "paraQuien": "Ayuntamiento de Espiel",
+  "cuantia": "1.854 euros",
+  "plazo": "Del 1 de noviembre al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la corporación provincial",
+   "Comunicar otras ayudas obtenidas o solicitadas para la misma finalidad",
+   "Cumplir con la normativa de justificación de subvenciones"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "espiel",
+   "plagas",
+   "palomas",
+   "diputacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:03:41.973Z"
+ },
  "iaIntentos": 0
 }

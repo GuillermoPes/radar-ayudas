@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:25.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa directa concedida por el Ayuntamiento de Granadilla de Abona a la Asociación AFES Salud Mental. Financia el desarrollo del proyecto de servicios sociales Servicio de Orientación y Acompañamiento en Salud Mental Granadilla de Abona con un importe total de 20.000,00 euros.",
+  "paraQuien": "Asociación AFES Salud Mental",
+  "cuantia": "20.000,00 euros",
+  "plazo": "Del 01/01/2026 al 30/09/2026",
+  "finSolicitud": "2026-09-30",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No mantener deudas pendientes con el Ayuntamiento ni con el Consorcio de Tributos.",
+   "Justificar la ejecución del proyecto y los gastos realizados conforme al convenio.",
+   "Cumplir con las obligaciones de publicidad y visibilidad de la cofinanciación municipal."
+  ],
+  "tags": [
+   "subvencion",
+   "salud mental",
+   "granadilla de abona",
+   "servicios sociales",
+   "asociacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:09:20.150Z"
+ },
  "iaIntentos": 0
 }

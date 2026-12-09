@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:08.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones destinadas a financiar proyectos de modernización, mejora y puesta en valor de infraestructuras de recursos turísticos impulsando un turismo accesible en los municipios de la Región de Murcia. La cuantía máxima es de 1.170.000 euros, con un límite de hasta 30.000 euros por proyecto subvencionable.",
+  "paraQuien": "Municipios de la Región de Murcia.",
+  "cuantia": "Máximo de 30.000 euros por proyecto subvencionable, dentro de un presupuesto total de 1.170.000 euros.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un municipio de la Región de Murcia.",
+   "Presentar una única solicitud y proyecto que incluya medidas de accesibilidad.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT, la CARM y la Seguridad Social.",
+   "Hallarse al corriente de pago de obligaciones por reintegro de subvenciones."
+  ],
+  "tags": [
+   "turismo",
+   "murcia",
+   "ayuntamientos",
+   "accesibilidad",
+   "inversión",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:06:55.215Z"
+ },
  "iaIntentos": 0
 }

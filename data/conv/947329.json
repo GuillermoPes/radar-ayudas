@@ -1,0 +1,70 @@
+{
+ "id": "947329",
+ "slug": "ayudas-economicas-del-ayuntamiento-de-paymogo-para-el-fomento-de-la-natalidad-y-947329",
+ "titulo": "AYUDAS ECONÓMICAS DEL AYUNTAMIENTO DE PAYMOGO PARA EL FOMENTO DE LA NATALIDAD Y LA ADOPCIÓN, MEDIANTE EL PROGRAMA «CHEQUE BEBÉ 2026»",
+ "organo": "AYUNTAMIENTO DE PAYMOGO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-31",
+ "textoInicio": "Al día siguiente de su publicación en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [],
+ "presupuesto": 17500,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://paymogo.sedelectronica.es/preview-document/640f9edc-3de8-4b7c-97ee-65527a6e42dd/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947329",
+ "documentos": [
+  {
+   "id": "1572273",
+   "nombre": "RESOLUCIÓN DE ALCALDÍA Y BASES DE LA CONVOCATORIA cheque bebé 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572273"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:44.791Z",
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Paymogo mediante el programa «Cheque Bebé 2026» para fomentar la natalidad y el arraigo de la población. Se otorgan 400 euros a los progenitores por cada niño nacido o adoptado entre el 1/01/2023 y el 31/12/2026, con un presupuesto total de 17.500 euros.",
+  "paraQuien": "Personas físicas progenitoras de niños nacidos o adoptados entre el 1/01/2023 y el 31/12/2026.",
+  "cuantia": "400,00 euros por menor nacido o adoptado.",
+  "plazo": "Hasta el 31/01/2027, incluido.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Que el menor esté empadronado en Paymogo (Huelva).",
+   "Que el menor haya nacido o sido adoptado entre el 1/01/2023 y el 31/12/2026.",
+   "Que los progenitores estén empadronados en Paymogo con al menos un año desde el nacimiento o adopción, salvo en familias monoparentales.",
+   "Aportar los documentos requeridos, incluyendo DNI y certificados de empadronamiento."
+  ],
+  "tags": [
+   "ayuntamiento de paymogo",
+   "cheque bebé",
+   "natalidad",
+   "adopción",
+   "ayudas locales",
+   "huelva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:30:55.336Z"
+ },
+ "iaIntentos": 0
+}

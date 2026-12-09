@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:12.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas convocadas por el Ayuntamiento de Santa Coloma de Gramenet destinadas a movilizar el parque privado de viviendas vacías para su alquiler durante 2026. Financia el IBI, los costes de la cédula y certificado energético, o la rehabilitación de la vivienda. El presupuesto global es de 4.000,00 €.",
+  "paraQuien": "Personas físicas propietarias de viviendas en Santa Coloma de Gramenet que no desarrollan actividad económica.",
+  "cuantia": "4.000,00 € en total para la convocatoria, con importes específicos según el programa (por ejemplo, el alquiler mensual máximo previsto es de 600 €).",
+  "plazo": "Del 16 de noviembre de 2026 al 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Ser persona física propietaria de la vivienda sin desarrollar actividad económica.",
+   "Haber firmado el contrato de alquiler a partir del 1 de enero de 2019 y que esté vigente.",
+   "Que la renta de alquiler mensual no supere los 600 €.",
+   "Que el arrendatario tenga como máximo 38 años a 31 de diciembre del año de la convocatoria."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "santa coloma",
+   "subvencion",
+   "rehabilitacion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:51:58.781Z"
+ },
  "iaIntentos": 0
 }

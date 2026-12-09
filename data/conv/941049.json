@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:14.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Alcalá de Guadaíra dirigidas a entidades sociales para sufragar la adquisición de mobiliario y equipamiento para sus sedes. El presupuesto total disponible es de 63.400 euros y se concede en régimen de concurrencia competitiva.",
+  "paraQuien": "Entidades sociales sin ánimo de lucro con sede en Alcalá de Guadaíra y fines en servicios sociales, salud o cooperación internacional.",
+  "cuantia": "63.400 euros de presupuesto máximo total, determinándose la cuantía individual por el volumen de solicitudes con valoración positiva.",
+  "plazo": "10 días hábiles desde la publicación del extracto de la convocatoria en el BOP de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser organización sin ánimo de lucro debidamente constituida e inscrita en el registro correspondiente.",
+   "Estar inscritas en el Registro Municipal de Asociaciones con al menos un año de antigüedad.",
+   "Tener la sede social en Alcalá de Guadaíra o disponer de delegación en el municipio.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "subvención",
+   "servicios sociales",
+   "alcalá de guadaíra",
+   "mobiliario",
+   "equipamiento",
+   "entidades sin ánimo de lucro"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:58:59.346Z"
+ },
  "iaIntentos": 0
 }

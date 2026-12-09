@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:00.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades y asociaciones sin ánimo de lucro para financiar gastos ordinarios en proyectos de acción social durante el ejercicio 2026. El presupuesto total asciende a 43.000 euros y cubre hasta el 75% del presupuesto del proyecto.",
+  "paraQuien": "Entidades y asociaciones privadas sin ánimo de lucro con sede social y actividad en la Comarca de Cinco Villas.",
+  "cuantia": "Hasta un máximo de 9.000 euros para entidades prestadoras de servicios y de 1.000 euros para el resto de entidades, sin superar el 75% del coste del proyecto.",
+  "plazo": "5 días hábiles a partir del día siguiente de la publicación del extracto en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y debidamente inscritas en el Registro de Asociaciones de la DGA.",
+   "Tener su sede social y desarrollar actividades de acción social en los municipios de la Comarca de Cinco Villas.",
+   "Estar al corriente de pago con la Hacienda Pública, la Seguridad Social y la Comarca de Cinco Villas."
+  ],
+  "tags": [
+   "acción social",
+   "cinco villas",
+   "subvenciones",
+   "asociaciones",
+   "zaragoza"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:15:22.497Z"
+ },
  "iaIntentos": 0
 }

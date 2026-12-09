@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:43.547Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas para el programa Erasmus-ELAN del curso 2027/2028 gestionadas por la Universidad de Salamanca. Está dirigida a personas físicas que no desarrollan actividad económica en el ámbito de la educación. El presupuesto total asignado es de 55.590 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "55.590 euros",
+  "plazo": "Del 20 de noviembre de 2026 al 4 de diciembre de 2026",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Completar el formulario de solicitud ELAN",
+   "Adjuntar carta de motivación",
+   "Presentar propuesta de proyecto de estudio"
+  ],
+  "tags": [
+   "educación",
+   "erasmus",
+   "becas",
+   "universidad",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:54:43.107Z"
+ },
  "iaIntentos": 0
 }

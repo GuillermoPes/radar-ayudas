@@ -1,0 +1,81 @@
+{
+ "id": "947333",
+ "slug": "ayudas-a-las-asociaciones-de-estudiantado-universitario-para-el-curso-2026-2027-947333",
+ "titulo": "Ayudas a las asociaciones de estudiantado universitario para el curso 2026-2027 (AEU)",
+ "organo": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-25",
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  },
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 26636.4,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1060204",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947333",
+ "documentos": [
+  {
+   "id": "1572346",
+   "nombre": "5163C26_Convocatoria_AEU_2026__CAT_CA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572346"
+  },
+  {
+   "id": "1572345",
+   "nombre": "5163C26_Convocatoria_AEU_2026__ES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572345"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:42.898Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar actividades de internacionalización, científicas, formativas o sociales organizadas por asociaciones de estudiantado universitario en Cataluña. La cuantía total de la convocatoria es de 26.636,40 euros, con un máximo de 3.000,00 euros por entidad beneficiaria.",
+  "paraQuien": "Asociaciones de estudiantado universitario de Cataluña.",
+  "cuantia": "Máximo de 3.000,00 euros por asociación beneficiaria.",
+  "plazo": "Hasta las 14:00 horas del 25 de enero de 2027.",
+  "finSolicitud": "2027-01-25",
+  "requisitos": [
+   "Estar en posesión de los requisitos para obtener la condición de entidad beneficiaria según las bases reguladoras.",
+   "Presentar la solicitud de forma telemática con el formulario general y los documentos anexo requeridos.",
+   "Aportar el certificado de vinculación del vicerrector o vicerrectora competente.",
+   "Ejecutar las actividades dentro del periodo comprendido entre el 13 de septiembre de 2026 y el 12 de septiembre de 2027."
+  ],
+  "tags": [
+   "universidad",
+   "estudiantes",
+   "subvención",
+   "cataluña",
+   "asociaciones",
+   "juventud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:30:51.624Z"
+ },
+ "iaIntentos": 0
+}

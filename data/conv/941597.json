@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:18.534Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Lena financia actividades deportivas para deportistas y clubes del concejo durante el ejercicio 2026. Cuenta con un presupuesto total de 28.000,00 euros destinado a entidades y personas sin actividad económica. Las solicitudes deben presentarse en el plazo establecido tras su publicación en el BOPA.",
+  "paraQuien": "Deportistas y clubes deportivos del concejo de Lena.",
+  "cuantia": "28.000,00 euros en total.",
+  "plazo": "A los diez días hábiles a contar desde el día siguiente al de la publicación de este anuncio en BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado o tener sede en el concejo de Lena.",
+   "Ser deportista o club deportivo del concejo de Lena.",
+   "Cumplir con la Ordenanza específica reguladora de la convocatoria."
+  ],
+  "tags": [
+   "deportes",
+   "lena",
+   "subvencion",
+   "clubes",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:44:39.857Z"
+ },
  "iaIntentos": 0
 }

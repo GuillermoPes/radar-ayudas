@@ -55,6 +55,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:41.554Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso convocado por el Ayuntamiento de Almussafes premia la decoración navideña de comercios, asociaciones y particulares para dinamizar el comercio local. Financia premios en metálico con un presupuesto total de 1.800 euros.",
+  "paraQuien": "PYMEs, personas físicas que desarrollan actividad económica, ciudadanía y asociaciones en Almussafes.",
+  "cuantia": "Importe máximo total de 1.800,00 euros.",
+  "plazo": "Desde el día siguiente a la publicación de las bases hasta el 9 de diciembre de 2026 a las 14:00h.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Realizar la inscripción y el envío de fotografías dentro del plazo establecido.",
+   "Participar en la decoración navideña de los espacios correspondientes según las categorías.",
+   "Cumplir con las bases reguladoras del concurso y la normativa municipal aplicable."
+  ],
+  "tags": [
+   "navidad",
+   "comercio local",
+   "almussafes",
+   "concurso",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:54:22.445Z"
+ },
  "iaIntentos": 0
 }

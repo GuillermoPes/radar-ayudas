@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:44.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia el convenio para la gestión ética de colonias felinas mediante el método CER en el municipio de Montoro. Va dirigida a personas jurídicas que no desarrollan actividad económica y cuenta con un presupuesto total de 6.141 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "6141 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones tributarias y con la Corporación",
+   "Comunicar otras ayudas obtenidas o solicitadas"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "cordoba",
+   "animales",
+   "subvencion",
+   "montoro"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:12:44.706Z"
+ },
  "iaIntentos": 0
 }

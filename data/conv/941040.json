@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:17.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Riola convoca una subvención destinada al fomento de actividades culturales para el año 2026. Esta ayuda está dirigida a personas físicas que no desarrollan actividad económica para apoyar su formación o participación cultural. El presupuesto total de la convocatoria es de 1000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica empadronadas en Riola.",
+  "cuantia": "No especificada de forma individualizada (presupuesto total de 1.000 euros).",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con la Corporación Municipal.",
+   "No incurrir en ninguna de las causas del artículo 13.2 de la Ley 38/2003, General de Subvenciones.",
+   "Aportar la matrícula y notas finales del curso o certificado acreditativo.",
+   "Estar empadronado en el municipio de Riola."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "riola",
+   "subvencion",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:59:33.282Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:48.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda destinada a financiar la gestión ética de colonias felinas mediante el método CER (Captura, Esterilización y Retorno) en Luque. Está dirigida a entidades sin actividad económica y cuenta con un presupuesto total de 1.907 euros aportados por la Diputación de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1907 euros",
+  "plazo": "Del 1 de noviembre al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones con la Corporación",
+   "Aplicar el método CER para la gestión de colonias felinas"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "diputacion",
+   "gatos",
+   "cordoba",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:13:28.544Z"
+ },
  "iaIntentos": 0
 }

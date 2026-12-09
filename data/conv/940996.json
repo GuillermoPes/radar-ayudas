@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:39.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian actuaciones de mejora turística-cultural, accesibilidad, patrimonio y señalización en los municipios turísticos de Andalucía. Está dirigida a municipios turísticos andaluces y cuenta con un presupuesto total de 5.121.374,72 euros.",
+  "paraQuien": "Municipios turísticos de Andalucía.",
+  "cuantia": "5.121.374,72 euros",
+  "plazo": "Dos meses desde el día siguiente de la publicación en el BOJA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ostentar la declaración como Municipio Turístico de Andalucía vigente a la fecha de publicación de la convocatoria.",
+   "Presentar la solicitud en formato electrónico junto con el Anexo I.",
+   "Cumplir con la normativa general de subvenciones y hallarse al corriente de obligaciones."
+  ],
+  "tags": [
+   "andalucia",
+   "turismo",
+   "subvencion",
+   "municipios",
+   "patrimonio",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:02:45.476Z"
+ },
  "iaIntentos": 0
 }

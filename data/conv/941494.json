@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:53.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Alberic premia y financia la decoración navideña de escaparates en establecimientos comerciales locales. Está dirigida a autónomos y pymes con comercio tradicional o de proximidad en el municipio. El presupuesto total destinado a los premios es de 2.000 euros.",
+  "paraQuien": "Establecimientos comerciales, pymes y personas físicas con actividad en Alberic.",
+  "cuantia": "2.000 €",
+  "plazo": "Hasta el 4 de diciembre de 2026",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Ser mayor de edad, persona física o jurídica",
+   "Desarrollar actividad de comercio tradicional o de proximidad",
+   "Tener el establecimiento comercial situado en el municipio de Alberic",
+   "Decorar el escaparate y el exterior con ambientación navideña"
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "alberic",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:49:23.553Z"
+ },
  "iaIntentos": 0
 }

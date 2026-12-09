@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:28.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones destinadas a entidades locales de Extremadura para sufragar el coste de los materiales y medios auxiliares en obras y servicios del AEPSA. Su cuantía es complementaria a las ayudas concedidas por el SEPE para la contratación de trabajadores agrarios. El presupuesto total de la convocatoria es de 5.469.180 euros.",
+  "paraQuien": "Entidades locales de la Comunidad Autónoma de Extremadura beneficiarias de ayudas del SEPE bajo el AEPSA.",
+  "cuantia": "Variable según el crédito disponible y la subvención concedida previamente por el SEPE, sin superar el presupuesto de materiales aprobado.",
+  "plazo": "20 días desde el día siguiente al de la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber sido beneficiaria en el ejercicio anterior de ayudas del SEPE para la contratación de personas trabajadoras bajo el AEPSA.",
+   "No estar incursa en los motivos de exclusión de la normativa autonómica de subvenciones.",
+   "Estar al corriente de las obligaciones tributarias con la Hacienda Estatal y Autonómica y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas",
+   "empleo",
+   "aepsa",
+   "extremadura",
+   "entidades locales",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:10:29.484Z"
+ },
  "iaIntentos": 0
 }

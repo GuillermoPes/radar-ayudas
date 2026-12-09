@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:35.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia de forma parcial los gastos de programación de espectáculos escénicos profesionales en salas privadas de Tenerife para el año 2026. Está dirigida a autónomos y pymes titulares o arrendatarios de estos espacios con aforo inferior a 500 localidades. La cuantía máxima es de 20.000 euros por beneficiario, sin superar el 80% del presupuesto de la programación.",
+  "paraQuien": "Autónomos y pymes titulares o arrendatarios de salas privadas de artes escénicas y música en Tenerife.",
+  "cuantia": "Máximo 20.000,00 € por beneficiario, sin superar el 80% del presupuesto total de la programación.",
+  "plazo": "Quince (15) días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el Impuesto de Actividades Económicas en el epígrafe correspondiente antes del 1 de septiembre de 2025.",
+   "Disponer de una sala privada de artes escénicas o música ubicada en Tenerife con aforo inferior a 500 localidades y fecha de apertura anterior al 1 de septiembre de 2025.",
+   "Proponer una programación estable durante al menos ocho meses entre el 1 de septiembre de 2026 y el 31 de agosto de 2027.",
+   "Estar al corriente en las obligaciones tributarias con la Hacienda Estatal, Autonómica, Cabildo de Tenerife y con la Seguridad Social."
+  ],
+  "tags": [
+   "artes escénicas",
+   "salas privadas",
+   "tenerife",
+   "cultura",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:46:54.703Z"
+ },
  "iaIntentos": 0
 }

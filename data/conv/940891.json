@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:18.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para fomentar la decoración navideña de fachadas, balcones y ventanas en el municipio de Serradilla. Está dirigida a personas físicas y comunidades de vecinos, quedando excluidos los establecimientos empresariales. El presupuesto total asciende a 240 euros distribuidos en tres premios principales.",
+  "paraQuien": "Personas físicas y comunidades de vecinos.",
+  "cuantia": "240 euros en total (Primer premio: 100 euros, Segundo premio: 80 euros, Tercer premio: 60 euros).",
+  "plazo": "Hasta las 14:00 horas del viernes 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "La decoración debe ser de temática exclusivamente navideña.",
+   "Estar ubicada en la parte principal visible desde la vía pública, excluyendo establecimientos empresariales.",
+   "Los elementos decorativos deben mantenerse instalados desde el 8 de diciembre de 2026 hasta al menos el 6 de enero de 2027.",
+   "Presentar la solicitud en el Registro de entrada del Ayuntamiento o mediante los medios de la Ley 39/2015."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "ayuntamiento",
+   "serradilla",
+   "decoracion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:08:22.111Z"
+ },
  "iaIntentos": 0
 }

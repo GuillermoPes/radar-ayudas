@@ -74,6 +74,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:55.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación de León financia actividades de mejora de las condiciones de seguridad y salud en centros de trabajo del sector agrario. Está dirigida a PYMEs y personas físicas de la provincia de León con un presupuesto total de 545.000 euros. Las actuaciones deben ubicarse en municipios de menos de 2.000 habitantes.",
+  "paraQuien": "PYMEs y personas físicas del sector agrario en municipios de menos de 2.000 habitantes de León.",
+  "cuantia": "Presupuesto total de la convocatoria de 545.000 euros.",
+  "plazo": "Veinte días hábiles contados a partir del siguiente a la fecha de publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividad económica en el sector agrario.",
+   "Tener el centro o lugar de trabajo en municipios de menos de 2.000 habitantes de la provincia de León.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No ser deudor por resolución de procedencia de reintegro de subvenciones."
+  ],
+  "tags": [
+   "ganadería",
+   "agricultura",
+   "seguridad laboral",
+   "león",
+   "ayudas autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:05:47.875Z"
+ },
  "iaIntentos": 0
 }

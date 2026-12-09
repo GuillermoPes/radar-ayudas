@@ -1,0 +1,72 @@
+{
+ "id": "947446",
+ "slug": "concurso-de-microrrelatos-villa-de-canet-d-en-berenguer-947446",
+ "titulo": "CONCURSO DE MICRORRELATOS “VILLA DE CANET D’EN BERENGUER”",
+ "organo": "AYUNTAMIENTO DE CANET D'EN BERENGUER",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-03-11",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 450,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://canetdenberenguer.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947446",
+ "documentos": [
+  {
+   "id": "1572657",
+   "nombre": "20261203_Resolución_DECRETO 2026-2830 [INFORME-RESOLUCIÓN-NOTIFICACIÓN  Bases Concurs de microrrelatos].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572657"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:22.799Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Canet d'en Berenguer convoca el I Concurso de Microrrelatos con el objetivo de fomentar la creatividad literaria y promover la cultura. Está dirigido a personas físicas de cualquier edad que presenten un microrrelato original e inédito en castellano o valenciano que incluya la palabra \"CANET\". Los premios consisten en vales de 100 y 50 euros canjeables por material de librería y papelería.",
+  "paraQuien": "Personas físicas de cualquier edad, divididas en categorías infantil, juvenil y adultos.",
+  "cuantia": "Premios de 100 euros (primer premio) y 50 euros (segundo premio) por categoría, en vales para material de librería y papelería.",
+  "plazo": "Del 11 de enero de 2027 al 11 de marzo de 2027 a las 23:59 horas.",
+  "finSolicitud": "2027-03-11",
+  "requisitos": [
+   "Incluir obligatoriamente la palabra \"CANET\" de forma natural en el texto.",
+   "El microrrelato debe tener una extensión mínima de 75 palabras y máxima de 150 palabras.",
+   "El trabajo debe ser original, inédito y redactado en castellano o valenciano.",
+   "Presentar la obra en formato PDF exclusivamente por correo electrónico junto con los archivos requeridos."
+  ],
+  "tags": [
+   "concurso",
+   "microrrelatos",
+   "cultura",
+   "literatura",
+   "canet d'en berenguer",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:27:48.463Z"
+ },
+ "iaIntentos": 0
+}

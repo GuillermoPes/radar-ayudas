@@ -1,0 +1,72 @@
+{
+ "id": "947391",
+ "slug": "concurso-del-desfile-de-la-cabalgata-de-reyes-2027-947391",
+ "titulo": "Concurso del Desfile de la Cabalgata de Reyes 2027",
+ "organo": "AYUNTAMIENTO DE LEGANÉS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de la publicación de la convocatoria en el BOCM",
+ "textoFin": "21 de diciembre de 2026 a las 23:59",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90.3",
+   "nombre": "Actividades de apoyo a la creación artística y a las artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://sede.leganes.org",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947391",
+ "documentos": [
+  {
+   "id": "1572517",
+   "nombre": "Resolución Concejales delegados Fiscalizacion .PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572517"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:32.804Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Leganés convoca el concurso para el desfile de la Cabalgata de Reyes 2027, destinado a premiar la participación de entidades locales sin ánimo de lucro y colectivos. El presupuesto total asciende a 20.000 euros distribuidos en diferentes premios y accéssits según la originalidad, vistosidad y laboriosidad.",
+  "paraQuien": "Clubes, asociaciones, peñas, AMPAs y centros educativos con personalidad jurídica y sede en Leganés.",
+  "cuantia": "Un máximo de 20.000 euros en total, con premios que van desde los 550 hasta los 1.300 euros.",
+  "plazo": "Hasta el 21 de diciembre de 2026 a las 23:59.",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Estar constituido como entidad jurídica con sede en Leganés.",
+   "Formar un grupo de al menos 15 personas.",
+   "Presentar la solicitud a través del registro electrónico municipal.",
+   "Limitar la participación a un máximo de 30 inscritos."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "leganés",
+   "cultura",
+   "fiestas",
+   "premio",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:38:11.710Z"
+ },
+ "iaIntentos": 0
+}

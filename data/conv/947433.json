@@ -1,0 +1,75 @@
+{
+ "id": "947433",
+ "slug": "convocatoria-anual-de-subvenciones-en-regimen-de-concurrencia-competitiva-para-947433",
+ "titulo": "CONVOCATORIA ANUAL DE SUBVENCIONES, EN REGIMEN DE CONCURRENCIA COMPETITIVA,  PARA ENTIDADES SIN ÁNIMO DE LUCRO DESTINADAS A PROYECTOS PARA EL FOMENTO DE  INICIATIVAS SOCIALES DE INTERES PUBLICO. AÑO 2027 (Tramitación anticipada)",
+ "organo": "AYUNTAMIENTO DE OVIEDO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "AL DIA SIGUIENTE A LA PUBLICACION DEL EXTRACTO DE LA CONVOCATORIA EN EL BOPA",
+ "textoFin": "20 DIAS HABILES DESDE LA PUBLICACION DEL EXTRACTO DE LA CONVOCATORIA EN EL BOPA",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 73000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.oviedo.es/documents/25047/1520877/Texto+consolidado+ayudas+iniciativas+sociales+anual.pdf/1d79cd17-730a-4f20-b0b8-c916f2d6cc56",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947433",
+ "documentos": [
+  {
+   "id": "1572627",
+   "nombre": "CERTIFICADO_JUNTA_DE_GOBIERNO_CONVOCATORIA_SUBVENCIONES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572627"
+  },
+  {
+   "id": "1572626",
+   "nombre": "CONVOCATORIA_SUBVENCIONES_ENTIDADES_SIN_ÁNIMO_LUCRO_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572626"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:26.792Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Oviedo financia proyectos para el fomento de iniciativas sociales de interés público realizados por entidades sin ánimo de lucro. Cuenta con un presupuesto total de 73.000 euros para el año 2027.",
+  "paraQuien": "Entidades sin ánimo de lucro.",
+  "cuantia": "73.000,00 € en total.",
+  "plazo": "20 días hábiles desde la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituida como entidad sin ánimo de lucro.",
+   "Desarrollar proyectos para el fomento de iniciativas sociales de interés público.",
+   "Cumplir con los requisitos de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayudas",
+   "oviedo",
+   "social",
+   "tercer sector",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:37:54.851Z"
+ },
+ "iaIntentos": 0
+}

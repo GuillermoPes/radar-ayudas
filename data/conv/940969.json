@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:51.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en concurrencia competitiva del Cabildo Insular de Lanzarote para financiar la organización de actividades y eventos de deportes y juegos motores autóctonos y tradicionales de Canarias en Lanzarote y La Graciosa (Línea 3). Financia hasta el 60% del coste total de un evento por peticionario con un presupuesto total de 45.600 euros.",
+  "paraQuien": "Entidades deportivas, asociaciones y entidades privadas vinculadas a los deportes tradicionales canarios con domicilio fiscal en Lanzarote o La Graciosa.",
+  "cuantia": "45.600,00 euros en total (financia como máximo el 60% del coste total del evento).",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación de la convocatoria en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido e inscrito en el registro correspondiente con domicilio social y fiscal en Lanzarote o La Graciosa.",
+   "Cumplir los requisitos del artículo 13 de la Ley General de Subvenciones.",
+   "Presentar una única solicitud por entidad deportiva para un evento de interés insular.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social si la subvención supera los 3.000 euros."
+  ],
+  "tags": [
+   "deportes autóctonos",
+   "lanzarote",
+   "cabildo",
+   "subvención",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:05:18.213Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,73 @@
+{
+ "id": "947473",
+ "slug": "decreto-xx-2026-de-9-de-diciembre-por-el-que-se-regula-la-concesion-directa-de-947473",
+ "titulo": "Decreto xx/2026, de 9 de diciembre, por el que se regula la concesión directa de ayudas destinadas a la recuperación del potencial productivo de las explotaciones agrícolas y ganaderas afectadas por la depresión aislada a niveles altos (DANA), acaecida en",
+ "organo": "DIRECCIÓN GENERAL DESARROLLO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde la publicación de este decreto en el Diario Oficial de Castilla-La Mancha y de la relación de",
+ "textoFin": "10 días hábiles  desde la publicación de este decreto en el Diario Oficial de Castilla-La Mancha y",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES421 - Albacete",
+  "ES423 - Cuenca"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 4000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/buscar/pdf/2002/DOCM-q-2002-90021-consolidado.pdf",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947473",
+ "documentos": [
+  {
+   "id": "1572736",
+   "nombre": "DECRETO DANA EXPLOTACIONES_122448.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572736"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:12.834Z",
+ "ia": {
+  "resumen": "Ayudas directas dirigidas a explotaciones agrícolas y ganaderas de Castilla-La Mancha afectadas por la DANA de octubre de 2024. Financia la recuperación, reposición y mantenimiento del potencial productivo mediante costes unitarios y porcentajes según el tipo de beneficiario. El presupuesto asciende a 4.000.000 euros.",
+  "paraQuien": "Titulares de explotaciones agrícolas y ganaderas en municipios afectados de Albacete y Cuenca.",
+  "cuantia": "Entre el 30% y el 40% del coste de recuperación calculado por hectárea o infraestructura, con un máximo de 60.000 euros por explotación (100.000 euros en titularidades compartidas).",
+  "plazo": "10 días hábiles desde la publicación del decreto en el Diario Oficial de Castilla-La Mancha.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular a 28 de octubre de 2024 de una explotación ubicada en los municipios afectados de Albacete o Cuenca.",
+   "Haber solicitado pagos directos en la solicitud única PAC 2025 o estar inscrito en el Registro de Explotaciones.",
+   "Tener la condición de agricultor activo.",
+   "Mantener la explotación en alta y activa en el momento de la concesión."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "dana",
+   "subvención",
+   "castilla-la mancha",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:36:24.591Z"
+ },
+ "iaIntentos": 0
+}

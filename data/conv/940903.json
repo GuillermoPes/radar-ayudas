@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:15.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la contratación indefinida de personas desempleadas empadronadas en Vilagarcía de Arousa. Está dirigida a empresas y personas físicas con actividad económica en las comarcas de O Salnés y Caldas. La cuantía máxima oscila entre 800 y 3.000 euros según las características de la empresa y del trabajador contratado.",
+  "paraQuien": "PYMEs y autónomos radicados en las comarcas de O Salnés y Caldas que contraten indefinidamente a desempleados de Vilagarcía de Arousa.",
+  "cuantia": "Desde 800 hasta 3.000 euros por contrato, calculados mediante baremo de puntos según el tipo de empresa y el colectivo del trabajador.",
+  "plazo": "Hasta el 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Formalizar contratos indefinidos a tiempo completo con personas desempleadas inscritas en el SPEG y empadronadas en Vilagarcía de Arousa.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Mantener la contratación subvencionada durante un mínimo de dos años.",
+   "Presentar la solicitud de forma telemática a través de la Sede Electrónica del Concello de Vilagarcía de Arousa."
+  ],
+  "tags": [
+   "empleo",
+   "contratación",
+   "vilagarcía",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:07:58.672Z"
+ },
  "iaIntentos": 0
 }

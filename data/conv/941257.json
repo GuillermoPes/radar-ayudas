@@ -84,6 +84,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:35.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Utrera convoca subvenciones para la promoción de proyectos educativos (Línea Estratégica 5, Sublínea LS1) para el ejercicio 2026. La convocatoria cuenta con un presupuesto total de 60.000 euros destinado a financiar el 100% de los costes de los proyectos seleccionados en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas jurídicas y entidades sin ánimo de lucro que no desarrollan actividad económica, como AMPAS.",
+  "cuantia": "60.000,00 euros en total, con un porcentaje máximo del 100% del coste de la actividad.",
+  "plazo": "5 días hábiles a partir de la fecha de publicación del extracto de las bases en el Boletín Oficial de la Provincia de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias, frente a la Seguridad Social y con el Ayuntamiento de Utrera.",
+   "Presentar la solicitud junto con la documentación exigida en los modelos normalizados.",
+   "No ser deudor por resolución de procedencia de reintegro."
+  ],
+  "tags": [
+   "educación",
+   "utrera",
+   "subvención",
+   "ampas",
+   "proyectos educativos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:54:03.615Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:53.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda directa de la Diputación Provincial de Córdoba financia la gestión ética de colonias felinas en La Rambla mediante el método CER. Está dirigida a entidades sin actividad económica y cuenta con un presupuesto de 5055 euros para cubrir gastos de control sanitario, alimentación y material de recogida.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, específicamente el Ayuntamiento de La Rambla.",
+  "cuantia": "5055 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones con la Diputación Provincial",
+   "Aplicar el método CER para la gestión de colonias felinas",
+   "Comunicar otras ayudas obtenidas o solicitadas"
+  ],
+  "tags": [
+   "colonias felinas",
+   "método cer",
+   "código",
+   "diputación",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:14:07.136Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:21.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Riola convoca la subvención Cheque Bebé 2026 dirigida a personas físicas que no desarrollan actividad económica. Esta ayuda económica está destinada a apoyar los gastos derivados del nacimiento o adopción dentro de la unidad familiar.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "No especificado",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con la Corporación.",
+   "No incurrir en ninguna de las causas del artículo 13.2 de la Ley 38/2003 General de Subvenciones.",
+   "Aportar fotocopia del DNI, NIE o tarjeta de residencia en vigor de ambos progenitores.",
+   "Presentar el libro de familia, certificado de nacimiento o volante de empadronamiento de la unidad familiar."
+  ],
+  "tags": [
+   "ayuntamiento de riola",
+   "cheque bebé",
+   "valencia",
+   "ayudas familias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:59:52.523Z"
+ },
  "iaIntentos": 0
 }

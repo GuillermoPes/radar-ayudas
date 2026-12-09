@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:46.533Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Novelda para conceder becas de transporte público destinadas a estudiantes de estudios superiores. Se otorgan 74 becas por un importe máximo de 300 euros cada una para cofinanciar los desplazamientos al centro educativo durante el curso 2025/2026.",
+  "paraQuien": "Estudiantes empadronados en Novelda menores de 30 años matriculados en estudios superiores (FP de Grado Superior o universitarios).",
+  "cuantia": "74 becas de un importe máximo de 300 euros cada una.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Novelda desde al menos un año natural antes de la publicación de la convocatoria.",
+   "Estar matriculado en un centro de estudios superiores para el curso 2025/2026 y no tener cumplidos 30 años en la fecha de publicación.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Utilizar el servicio de transporte público para los desplazamientos habituales."
+  ],
+  "tags": [
+   "becas",
+   "transporte",
+   "estudiantes",
+   "educacion",
+   "novelda",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:13:09.016Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:12.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Fuenlabrada dirigidas a familias con hijos cursando estudios universitarios de grado en universidades públicas. Financian parcialmente los estudios con importes que varían según el tramo de renta familiar, con un presupuesto total de 600.000 euros.",
+  "paraQuien": "Familias empadronadas en Fuenlabrada con hijos cursando estudios universitarios en universidades públicas españolas.",
+  "cuantia": "Desde 320€ hasta 800€ según nivel de renta, con complementos adicionales de hasta 250€ por el Banco Municipal de Tiempo y hasta 93,02€ por el Bono PAU.",
+  "plazo": "Del 12 de noviembre de 2026 al 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Estar empadronados en Fuenlabrada a 1 de septiembre de 2026.",
+   "Estar matriculado de un mínimo de 30 créditos en el curso 2026/2027 en centros propios de universidades públicas españolas.",
+   "La renta de la unidad familiar no podrá superar los 54.000 euros.",
+   "Estar al corriente de pago de las obligaciones tributarias con el Ayuntamiento de Fuenlabrada."
+  ],
+  "tags": [
+   "universidad",
+   "fuenlabrada",
+   "ayudas",
+   "estudiantes",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:58:44.201Z"
+ },
  "iaIntentos": 0
 }

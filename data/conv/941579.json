@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:28.534Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en concurrencia competitiva del Ayuntamiento de Santa María de Cayón para la promoción de la cultura, el interés social y la participación ciudadana. Cuenta con un presupuesto total de 28.350 euros. Está destinada a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en Cantabria.",
+  "cuantia": "28.350 euros (presupuesto total de la convocatoria)",
+  "plazo": "Del 12 de noviembre de 2026 al 25 de noviembre de 2026",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica",
+   "Cumplir con los requisitos establecidos para la promoción de la cultura, el interés social y la participación ciudadana",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "cultura",
+   "interes social",
+   "participacion ciudadana",
+   "ayuntamiento",
+   "cantabria"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:46:19.050Z"
+ },
  "iaIntentos": 0
 }

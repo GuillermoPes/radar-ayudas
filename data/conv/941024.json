@@ -44,6 +44,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:26.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda está destinada a financiar actuaciones relacionadas con el convenio de colonias felinas en el ámbito local. Cuenta con un presupuesto total de 1.000 euros aportado por la Diputación Provincial de Córdoba. Está dirigida a entidades que cumplan con los requisitos específicos de la convocatoria.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1.000 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Pertenecer al ámbito territorial de Córdoba",
+   "Cumplir con los términos establecidos para el convenio de colonias felinas"
+  ],
+  "tags": [
+   "colonias felinas",
+   "diputacion cordoba",
+   "ayuda local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:00:55.402Z"
+ },
  "iaIntentos": 0
 }

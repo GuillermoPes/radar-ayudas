@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:59.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tineo convoca ayudas de emergencia social dirigidas a familias con menores para el año 2026. Cuenta con un presupuesto total de 19.600 euros y se tramita en régimen de concurrencia competitiva. Está destinada a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y familias con menores en Asturias.",
+  "cuantia": "19.600 euros de presupuesto total.",
+  "plazo": "A los 10 días hábiles siguientes a la publicación del anuncio de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Pertenecer a una unidad familiar con menores",
+   "Cumplir con los requisitos de emergencia social establecidos por el Ayuntamiento de Tineo"
+  ],
+  "tags": [
+   "ayudas sociales",
+   "familias",
+   "tineo",
+   "asturias",
+   "emergencia social"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:57:14.883Z"
+ },
  "iaIntentos": 0
 }

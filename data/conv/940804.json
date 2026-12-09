@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:57.542Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Puerto del Rosario subvenciona la adquisición de material escolar para el alumnado de segundo ciclo de educación infantil, primaria y secundaria obligatoria. Ofrece una ayuda directa para familias con menores a cargo con el fin de cubrir gastos en libros de lectura, cuadernos, material de escritura y otros complementos escolares.",
+  "paraQuien": "Familias empadronadas en Puerto del Rosario con menores matriculados en centros educativos públicos del municipio.",
+  "cuantia": "70 euros por cada alumno matriculado.",
+  "plazo": "15 días hábiles desde la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronados y residir de forma efectiva en el municipio de Puerto del Rosario durante un periodo previo de 6 meses.",
+   "Haber renovado la matrícula para el curso 2026/2027 en un centro escolar sostenido con fondos públicos del municipio.",
+   "Que los ingresos de la unidad familiar no superen los límites establecidos según el IPREM.",
+   "Presentar la solicitud junto con las facturas justificantes del gasto efectuado entre el 1 de julio de 2026 y la fecha de fin de presentación."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "ayudas municipales",
+   "fuerteventura",
+   "familias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:14:28.896Z"
+ },
  "iaIntentos": 0
 }

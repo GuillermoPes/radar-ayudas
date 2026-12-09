@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:17.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del concurso de postales de Navidad 2026 organizado por el Ayuntamiento de Albal mediante concurrencia competitiva. Cuenta con un presupuesto global máximo de 300 euros destinado a personas físicas que no desarrollan actividad económica. El plazo de presentación de solicitudes está abierto desde el 25 de noviembre hasta el 2 de diciembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica",
+  "cuantia": "300,00 euros de cuantía global máxima",
+  "plazo": "Del 25 de noviembre de 2026 al 2 de diciembre de 2026",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica",
+   "Cumplir con las bases de la convocatoria del concurso de postales de Navidad 2026"
+  ],
+  "tags": [
+   "cultura",
+   "premios",
+   "concurso",
+   "navidad",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:52:09.827Z"
+ },
  "iaIntentos": 0
 }

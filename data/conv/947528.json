@@ -1,0 +1,76 @@
+{
+ "id": "947528",
+ "slug": "convocatoria-de-subvenciones-en-materia-de-servicios-sociales-en-regimen-de-947528",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES, EN MATERIA DE SERVICIOS SOCIALES, EN RÉGIMEN DE EVALUACIÓN INDIVIDUALIZADA, DESTINADAS A LA CONCESIÓN DE PRESTACIONES ECONÓMICAS DIRECTAS A PERSONAS Y/O FAMILIAS EN PROCESOS DE INCLUSIÓN SOCIAL Y/O EN SITUACIÓN DE EMERGENCIA",
+ "organo": "AYUNTAMIENTO DE BURLADA/BURLATA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de la publicación en BON",
+ "textoFin": "Todo el año",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 75000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.burlada.es/",
+ "urlSede": "www.burlada.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947528",
+ "documentos": [
+  {
+   "id": "1572887",
+   "nombre": "0 Convocatoria ayudas de emergencia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572887"
+  },
+  {
+   "id": "1572888",
+   "nombre": "jgl CONVOCATORIA AYUDAS EMERGENCIA SOCIAL - SEFYCU 419606.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572888"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:12:55.801Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Burlada ofrece prestaciones económicas directas destinadas a personas y familias en situación de emergencia social o en procesos de inclusión social. Financia gastos básicos como alojamiento, suministros, nutrición y formación, con un límite máximo por unidad familiar de 3.000 euros anuales.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, unidades familiares o individuales en situación de exclusión social o emergencia.",
+  "cuantia": "Hasta un máximo de 3.000 euros anuales por unidad familiar en su conjunto para el total de conceptos.",
+  "plazo": "Todo el año, a partir del día siguiente de la publicación en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de 18 años o menor emancipado con menores a cargo.",
+   "Estar empadronado en la localidad de Burlada.",
+   "Tener unos ingresos medios en los últimos 6 meses inferiores a 1.5 veces la cantidad máxima de la Renta Garantizada.",
+   "Presentar una situación que dificulte afrontar gastos específicos para prevenir la exclusión social."
+  ],
+  "tags": [
+   "servicios sociales",
+   "emergencia social",
+   "burlada",
+   "inclusión social",
+   "ayudas económicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:35:25.822Z"
+ },
+ "iaIntentos": 0
+}

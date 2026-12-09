@@ -1,0 +1,76 @@
+{
+ "id": "947507",
+ "slug": "extracto-de-la-convocatoria-de-las-ayudas-y-prestaciones-economicas-de-947507",
+ "titulo": "EXTRACTO DE LA CONVOCATORIA DE LAS AYUDAS Y PRESTACIONES ECONÓMICAS DE EMERGENCIA SOCIAL Y PARA LA MEJORA DE LA AUTONOMÍA DE LAS PERSONAS MAYORES PARA EL EJERCICIO 2026.",
+ "organo": "AYUNTAMIENTO DE GUADASSUAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-10-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 16000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.guadassuar.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947507",
+ "documentos": [
+  {
+   "id": "1572810",
+   "nombre": "EXTRACTE CONVOCATÒRIA DE LES AJUDES I PRESTACIONS ECONÒMIQUES EMERGÈNCIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572810"
+  },
+  {
+   "id": "1572809",
+   "nombre": "EXTRACTO DE LA CONVOCATORIA DE LAS AYUDAS Y PRESTACIONES ECONÓMICAS DE EMERGENCIA SOCIAL Y PARA LA MEJORA DE LA AUTONOMÍA DE LAS PERSONAS MAYORES PARA EL EJERCICIO 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572809"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:13:01.805Z",
+ "ia": {
+  "resumen": "Ayudas económicas de emergencia social y para la mejora de la autonomía personal destinadas a personas físicas en situación de vulnerabilidad o necesidad en Guadassuar. El presupuesto total asciende a 16.000 euros con un límite máximo de 1.000 euros por unidad familiar.",
+  "paraQuien": "Personas físicas residentes en Guadassuar que no desarrollan actividad económica y se encuentran en situación de necesidad o vulnerabilidad.",
+  "cuantia": "Máximo de 1.000 euros por unidad familiar, con un presupuesto total de la convocatoria de 16.000 euros.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar empadronado y residir en Guadassuar al menos seis meses antes de la solicitud.",
+   "Ser mayor de 18 años o encontrarse en situación excepcional.",
+   "No disponer de recursos económicos suficientes y tener una renta per cápita inferior al 100% del IPREM.",
+   "Disponer de informe técnico de los servicios sociales."
+  ],
+  "tags": [
+   "emergencia social",
+   "ayuntamiento de guadassuar",
+   "autonomia personal",
+   "ayudas sociales",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:24:33.984Z"
+ },
+ "iaIntentos": 0
+}

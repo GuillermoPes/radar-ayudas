@@ -42,6 +42,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:05.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de cooperación internacional al desarrollo impulsados por entidades sin ánimo de lucro y personas físicas. Cuenta con un presupuesto total de 7.640,50 euros destinado a colaborar en iniciativas en países en vías de desarrollo.",
+  "paraQuien": "Entidades sin ánimo de lucro, ONGs y personas físicas, preferentemente de Palma del Río y Córdoba.",
+  "cuantia": "7.640,50 euros en total",
+  "plazo": "15 días hábiles desde la publicación del extracto en el Boletín Oficial de la Provincia de Córdoba",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "No tener ánimo de lucro",
+   "Presentar una memoria técnica con los datos e índice requeridos",
+   "No encontrarse en las circunstancias prohibitivas de la Ley General de Subvenciones"
+  ],
+  "tags": [
+   "cooperación",
+   "internacional",
+   "desarrollo",
+   "ayuntamiento",
+   "palma del río",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:06:14.722Z"
+ },
  "iaIntentos": 0
 }

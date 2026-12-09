@@ -1,0 +1,79 @@
+{
+ "id": "947520",
+ "slug": "financiacion-de-gastos-de-personal-de-los-monitores-de-comedor-recreo-y-947520",
+ "titulo": "Financiación de gastos de personal de los monitores de comedor, recreo y transporte de los centros educativos privados concertados de educación especial.",
+ "organo": "DEPARTAMENT D'EDUCACIÓ I FORMACIÓ PROFESSIONAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": "10 Dies Hàbils",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 9077623.89,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/?documentId=1055401",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947520",
+ "documentos": [
+  {
+   "id": "1572871",
+   "nombre": "Convocatoria_monitors_26_27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572871"
+  },
+  {
+   "id": "1572870",
+   "nombre": "Convocatòria_monitors_26_27_es.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572870"
+  }
+ ],
+ "ingestadoEn": "2026-12-09T19:12:56.793Z",
+ "ia": {
+  "resumen": "Esta subvención financia las gastos de personal de los monitores de comedor, esbarjo y transporte en centros educativos privados concertados de educación especial en Cataluña para el curso 2026-2027. Va dirigida a personas jurídicas y autónomos o PYMES que desarrollen actividad económica en este sector, con una cuantía total máxima de 9.077.623,89 euros. Las solicitudes deben presentarse por vía telemática en el plazo establecido.",
+  "paraQuien": "Centros educativos privados concertados de educación especial y entidades que presten servicios de monitores en Cataluña.",
+  "cuantia": "9.077.623,89 euros en total; por módulos se otorgan 4.592,51 euros por monitor de comedor o esbarjo por curso, y 11.481,27 euros por monitor de transporte por curso.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación de la convocatoria en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos para obtener la condición de persona beneficiaria establecidos en las bases reguladoras.",
+   "Presentar la documentación requerida de forma telemática en la sede electrónica.",
+   "Destinar la ayuda exclusivamente al fin de financiar las nóminas y costes de seguridad social del personal de monitores o facturas de la empresa prestadora.",
+   "Ejecutar la actividad en el periodo comprendido entre el 1 de septiembre de 2026 y el 31 de agosto de 2027."
+  ],
+  "tags": [
+   "educación",
+   "subvención",
+   "cataluña",
+   "monitores",
+   "autónomos",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:35:49.788Z"
+ },
+ "iaIntentos": 0
+}

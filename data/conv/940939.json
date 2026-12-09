@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:01.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Oropesa del Mar convoca subvenciones por concurrencia competitiva destinadas a entidades sin ánimo de lucro para financiar actividades culturales durante el ejercicio 2026. El presupuesto total asciende a 30.000 euros y se distribuye según criterios de valoración cultural y de arraigo municipal.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro, legalmente constituidas e inscritas, domiciliadas en Oropesa del Mar o que realicen actividades culturales en el municipio.",
+  "cuantia": "30.000,00 euros en total, calculados mediante un precio unitario por punto obtenido según baremo de valoración.",
+  "plazo": "Diez días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Castellón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro público correspondiente.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Tener correctamente justificadas las ayudas y subvenciones concedidas por el Ayuntamiento en ejercicios anteriores.",
+   "Comprometerse a aportar al menos el 25% del coste total del programa subvencionado."
+  ],
+  "tags": [
+   "cultura",
+   "subvencion",
+   "oropesa del mar",
+   "asociaciones",
+   "ayuntamiento",
+   "castellon"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:06:07.051Z"
+ },
  "iaIntentos": 0
 }

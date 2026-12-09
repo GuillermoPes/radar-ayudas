@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:43.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Benalmádena para subvencionar el coste del transporte universitario y de estudios postobligatorios durante el curso 2026/2027. Están destinadas a estudiantes empadronados en el municipio que cumplan requisitos de renta y busquen cubrir los desplazamientos a la UMA u otros centros formativos.",
+  "paraQuien": "Alumnos universitarios o de estudios postobligatorios empadronados en Benalmádena con un mínimo de dos años de antigüedad.",
+  "cuantia": "Máximo de 8.000,00 euros globales para el presupuesto de la convocatoria, con importes variables según el periodo y el campus de destino (Teatinos o El Ejido).",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación de la convocatoria en el BOP de Málaga.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en estudios universitarios de la UMA o postobligatorios no existentes en la localidad.",
+   "Estar empadronado en Benalmádena con una antigüedad mínima de dos años.",
+   "No superar el IPREM per cápita en los ingresos brutos anuales de la unidad familiar.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "transporte",
+   "universidad",
+   "becas",
+   "benalmadena",
+   "estudiantes",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:47:56.544Z"
+ },
  "iaIntentos": 0
 }

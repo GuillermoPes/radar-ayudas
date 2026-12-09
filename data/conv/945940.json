@@ -5,8 +5,8 @@
  "organo": "UNIVERSITAT DE VALÈNCIA (ESTUDI GENERAL)",
  "nivel": "OTROS",
  "fechaPublicacion": "2026-12-01",
- "inicioSolicitud": null,
- "finSolicitud": null,
+ "inicioSolicitud": "2026-12-05",
+ "finSolicitud": "2027-01-07",
  "textoInicio": "Al día siguiente de su publicación en el DOGV",
  "textoFin": "Finaliza a los 20 días hábiles desde la publicación del extracto en el DOGV",
  "abierto": false,
@@ -38,17 +38,17 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945940",
  "documentos": [
   {
-   "id": "1567472",
+   "id": "1572874",
    "nombre": "resolucio_i_bases-val.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567472"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572874"
   },
   {
-   "id": "1567471",
+   "id": "1572873",
    "nombre": "resolucion_y_bases-cas.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1567471"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572873"
   }
  ],
  "ingestadoEn": "2026-12-04T14:44:43.541Z",
  "ia": null,
- "iaIntentos": 3
+ "iaIntentos": 1
 }

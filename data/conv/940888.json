@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:19.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Laguna de Duero destinadas a deportistas individuales para sufragar gastos de competiciones oficiales durante 2025. El presupuesto total asciende a 12.500,00 € y las ayudas pueden cubrir hasta el 100% del gasto justificado con un límite máximo de 1.500,00 € por deportista.",
+  "paraQuien": "Deportistas individuales empadronados en Laguna de Duero que participen en competiciones oficiales.",
+  "cuantia": "Hasta el 100% del gasto justificado con un máximo de 1.500,00 € por deportista (presupuesto total de 12.500,00 €).",
+  "plazo": "10 días naturales a contar desde el día siguiente de la publicación en el BOP de Valladolid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Laguna de Duero con una antigüedad mínima de un año desde la publicación de la convocatoria.",
+   "Estar en posesión de la correspondiente licencia federativa en vigor en el momento de la solicitud.",
+   "Haber participado durante el año 2025 en campeonatos oficiales nacionales o internacionales, o haber sido convocado por la selección autonómica o nacional.",
+   "No percibir retribuciones periódicas por la práctica deportiva en virtud de contrato profesional o semiprofesional."
+  ],
+  "tags": [
+   "deportistas",
+   "subvenciones",
+   "laguna de duero",
+   "competición",
+   "deporte",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:08:28.670Z"
+ },
  "iaIntentos": 0
 }

@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:20.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Zamudio convoca bonos de consumo para subvencionar la compra de bienes y servicios en establecimientos locales de comercio y hostelería. Cada bonificación permite obtener un bono de 50 euros pagando únicamente 25 euros, destinando un presupuesto total de 45.000 euros para esta campaña.",
+  "paraQuien": "Personas físicas mayores de 16 años empadronadas en Zamudio.",
+  "cuantia": "25 euros de subvención por bono, con un máximo de 2 bonos (uno por modalidad) y 50 euros en total por persona.",
+  "plazo": "Del 2 de noviembre de 2026 al 26 de noviembre de 2026.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Estar empadronado o empadronada en Zamudio.",
+   "Ser mayor de 16 años.",
+   "Adquirir los bonos a través de la aplicación AdiZamudio o en la web municipal.",
+   "Realizar el pago correspondiente de 25 euros por bono mediante tarjeta bancaria u otro medio habilitado."
+  ],
+  "tags": [
+   "zamudio",
+   "bonos",
+   "comercio",
+   "hosteleria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:44:57.503Z"
+ },
  "iaIntentos": 0
 }

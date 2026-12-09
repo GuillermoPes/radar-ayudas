@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:53.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas del Ayuntamiento de Arganda del Rey destinada a facilitar el pago del alquiler de la vivienda habitual para personas físicas que no desarrollan actividad económica. Cuenta con un presupuesto total de 132.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "132.000 euros (presupuesto total de la convocatoria)",
+  "plazo": "15 días naturales desde el día siguiente a la publicación en el BOCM",
+  "finSolicitud": null,
+  "requisitos": [
+   "No haber sido titular o beneficiario de una ayuda para la misma finalidad en el periodo subvencionable (1 noviembre 2025 - 1 noviembre 2026).",
+   "Estar al corriente de las obligaciones tributarias y de Seguridad Social.",
+   "No estar incurso en las causas de prohibición para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Disponer de contrato de arrendamiento completo y en vigor, aportando justificantes de pago de los 12 últimos meses."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "ayuntamiento",
+   "madrid",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:56:26.938Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:46.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas directas destinadas a compensar los gastos de estancia y estudios del alumnado del Máster Erasmus Mundus en Estudios de las Mujeres y de Género (GEMMA) en la Universidad de Oviedo. El presupuesto total asciende a 30.000 euros para el curso académico 2026-2027.",
+  "paraQuien": "Estudiantes matriculados en el Máster Erasmus Mundus en Estudios de las Mujeres y de Género (GEMMA) con destino en la Universidad de Oviedo.",
+  "cuantia": "Máximo de 6.000 euros para estudiantes de primer curso y de 3.600 euros para estudiantes de segundo curso, según gastos justificados.",
+  "plazo": "Diez días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en la Universidad de Oviedo en el curso académico 2026/2027 en el Máster Erasmus Mundus en Estudios de las Mujeres y de Género (GEMMA).",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "No ser deudor por obligaciones de reintegro de otras subvenciones.",
+   "No estar incurso en las prohibiciones previstas en el artículo 13 de la Ley 38/2003, General de Subvenciones."
+  ],
+  "tags": [
+   "becas",
+   "universidad",
+   "estudiantes",
+   "master",
+   "genero",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:04:35.327Z"
+ },
  "iaIntentos": 0
 }

@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:01:56.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Xirivella convoca ayudas en forma de bonos de comercio por un importe total de 25.000 euros para fomentar las compras en establecimientos locales y de servicios de la localidad. Está dirigido a pymes y autónomos que desarrollen su actividad en determinados epígrafes del IAE.",
+  "paraQuien": "Comercios, artesanos y negocios de servicios personales de Xirivella incluidos en los epígrafes de la convocatoria.",
+  "cuantia": "25.000,00 euros distribuidos mediante prorrateo en lotes de bonos de 10 euros.",
+  "plazo": "Hasta el 26 de noviembre de 2026, a contar desde el día siguiente a la publicación en el BOP y BDNS.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Desarrollar la actividad con carácter permanente en un establecimiento en Xirivella.",
+   "Estar dado de alta en el censo de obligados tributarios y en el régimen correspondiente de la Seguridad Social.",
+   "Estar en posesión de la licencia de apertura o haber presentado la declaración responsable.",
+   "Pertenecer a los epígrafes del IAE indicados en la convocatoria."
+  ],
+  "tags": [
+   "comercio",
+   "xirivella",
+   "bonos",
+   "ayudas",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:49:47.277Z"
+ },
  "iaIntentos": 0
 }

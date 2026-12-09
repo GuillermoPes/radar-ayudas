@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:02:34.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Badajoz convoca el Concurso de Belenes 2026-2027 para fomentar la creación de belenes y mantener la tradición de su instalación. Va dirigido a entidades, residencias, asociaciones y centros educativos del municipio, con una dotación presupuestaria total de 5.000 euros repartida en premios por categorías.",
+  "paraQuien": "Asociaciones, residencias, centros de mayores, colectivos religiosos, entidades juveniles y centros educativos de Badajoz.",
+  "cuantia": "Premios variables entre 200 y 800 euros según modalidad y categoría, con un presupuesto total de 5.000 euros.",
+  "plazo": "Desde el día siguiente de la publicación del extracto en el BOP de Badajoz hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente cuando proceda.",
+   "Instalar el belén en el término municipal de Badajoz y cumplir las condiciones de visita o representación.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud y declaración responsable en el modelo normalizado dentro del plazo establecido."
+  ],
+  "tags": [
+   "badajoz",
+   "navidad",
+   "belenes",
+   "cultura",
+   "premios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T19:53:58.612Z"
+ },
  "iaIntentos": 0
 }

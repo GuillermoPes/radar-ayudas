@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:07.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Logroño para la participación en el proyecto Logro-Europa IX del programa Erasmus+. Financia un máximo de 30 movilidades de prácticas profesionales para estudiantes y recién titulados de Formación Profesional con un presupuesto total de 161.061 euros.",
+  "paraQuien": "Estudiantes de último año y recién titulados de Ciclos Formativos de Grado Medio de centros educativos consorciados con el Ayuntamiento de Logroño.",
+  "cuantia": "Importe máximo total de 161.061,00 euros, con ayudas para viajes (entre 211 € y 785 € según distancia y tipo) y apoyo individual diario según el país de destino.",
+  "plazo": "10 días hábiles a contar desde el día siguiente hábil al de la publicación del extracto de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser estudiante de último año o recién titulado de Grado Medio en un centro educativo consorciado de Logroño.",
+   "Reunir los requisitos previstos en las Bases Reguladoras y en el artículo 13 de la Ley General de Subvenciones.",
+   "Presentar la solicitud de participación a través de los centros educativos o por los medios previstos legalmente."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "formacion profesional",
+   "logroño",
+   "empleo",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-09T20:06:44.890Z"
+ },
  "iaIntentos": 0
 }
