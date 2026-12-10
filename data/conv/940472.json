@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:28.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Villacarriedo ofrece becas y ayudas al estudio para el curso 2026-2027 con un presupuesto total de 5.650 euros. Está destinada a personas jurídicas que no desarrollan actividad económica en el sector de la educación. El plazo de solicitud es de un mes a contar desde el día siguiente al de la publicación en el BOC.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica",
+  "cuantia": "5.650 euros",
+  "plazo": "Un mes a contar desde el inicio del plazo de solicitud",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertener al colectivo de personas jurídicas que no desarrollan actividad económica",
+   "Cumplir con los plazos establecidos tras la publicación en el BOC"
+  ],
+  "tags": [
+   "becas",
+   "ayudas",
+   "educacion",
+   "villacarriedo",
+   "cantabria",
+   "local"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:45:21.103Z"
+ },
  "iaIntentos": 0
 }

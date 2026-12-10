@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:20.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia estancias breves de movilidad internacional Erasmus+ (acción KA131) para estancias docentes y formativas en instituciones de educación superior de terceros países no asociados. Está destinada al personal docente, investigador, técnico, de gestión y de administración y servicios de la Universidad Miguel Hernández de Elche. La cuantía total estimada es de 15.105 euros.",
+  "paraQuien": "Personal docente, investigador y personal técnico, de gestión y de administración y servicios de la Universidad Miguel Hernández de Elche.",
+  "cuantia": "Importe estimado total de 15.105 euros, con una ayuda por día de subsistencia de 190 euros y dietas de viaje según distancia.",
+  "plazo": "10 días hábiles desde el día siguiente de la publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser miembro de la plantilla de personal docente e investigador o PTGAS de la Universidad Miguel Hernández de Elche en activo.",
+   "Poseer la nacionalidad de un estado miembro de la UE, país asociado o tercer país con permiso de residencia en España.",
+   "Acreditar al menos un nivel B1 del idioma del país de destino en caso de países de habla no hispana, o B2 de inglés si la actividad no lo requiere.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "movilidad",
+   "docencia",
+   "internacional",
+   "elche"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:53:09.026Z"
+ },
  "iaIntentos": 0
 }

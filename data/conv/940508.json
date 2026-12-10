@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:24.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los costes salariales para la contratación de personas jóvenes desempleadas menores de treinta años en el marco de 'Proyectos Investigo' en Ceuta. Está dirigida a organismos públicos de investigación, universidades y entidades sanitarias públicas que desarrollen I+D+i. La cuantía varía entre 23.595,96 y 39.327,31 euros al año según el grupo de cotización, con un presupuesto total de 1.055.804,34 euros.",
+  "paraQuien": "Organismos públicos de investigación, universidades públicas y entidades sanitarias públicas vinculadas al SNS en Ceuta.",
+  "cuantia": "Entre 23.595,96 y 39.327,31 euros al año por contrato según grupo de cotización, más 1.000 euros anuales por desplazamiento si procede.",
+  "plazo": "10 días naturales para costes salariales y 7 días naturales para desplazamiento.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la condición de organismo público de investigación, universidad pública o entidad sanitaria pública vinculada al SNS con centro de trabajo en Ceuta.",
+   "Realizar actividades de investigación y desarrollo (I+D) o innovación tecnológica (iT) sin constituir una actividad económica de mercado.",
+   "Contratar a personas jóvenes desempleadas menores de treinta años por un período mínimo de doce meses y máximo de veinticuatro meses.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "empleo",
+   "investigación",
+   "jóvenes",
+   "ceuta",
+   "i+d+i",
+   "sepe"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:45:02.519Z"
+ },
  "iaIntentos": 0
 }

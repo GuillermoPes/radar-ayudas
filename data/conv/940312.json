@@ -54,6 +54,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:37.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Pozoblanco financia el IV Concurso de Postales Navideñas mediante concurrencia competitiva. Cuenta con un presupuesto total de 500 euros destinado a premiar obras de carácter artístico en el ámbito navideño. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "500,00 euros en total para la convocatoria.",
+  "plazo": "Hasta el 27/11/2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Presentar la solicitud conforme a las bases del concurso."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "pozoblanco",
+   "navidad",
+   "concurso",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:55:47.788Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:53.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el primer premio del Concurso de Pintura Rápida de Otoño 2026 organizado por el Ayuntamiento de Berga. Está dirigida a artistas y participantes que pinten in situ durante el evento. La cuantía total del premio del ayuntamiento es de 500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "500 euros para el primer premio.",
+  "plazo": "Inscripción el 3 de octubre de 2026 de 8:00 a 9:00 h y presentación de obras de 12:00 a 13:00 h.",
+  "finSolicitud": "2026-10-04",
+  "requisitos": [
+   "Pintar la obra in situ desde las zonas indicadas de Berga.",
+   "Utilizar un tamaño de lienzo entre 12F y 40F o equivalente.",
+   "Realizar la inscripción y el sellado de los lienzos en el horario establecido.",
+   "Presentar la obra en el plazo fijado el día del concurso."
+  ],
+  "tags": [
+   "pintura",
+   "concurso",
+   "arte",
+   "berga",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:57:33.515Z"
+ },
  "iaIntentos": 0
 }

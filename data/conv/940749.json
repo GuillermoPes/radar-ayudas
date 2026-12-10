@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:13.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión ética de colonias felinas en El Carpio mediante el método CER (Captura, Esterilización y Retorno). Está destinada a entidades jurídicas y cuenta con un presupuesto total de 2.951 euros aportados por la Diputación de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en El Carpio.",
+  "cuantia": "2951 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación",
+   "Aplicar el método CER para la gestión de colonias felinas",
+   "Comunicar otras ayudas obtenidas o solicitadas para la misma finalidad"
+  ],
+  "tags": [
+   "colonias felinas",
+   "el carpio",
+   "diputación de córdoba",
+   "método cer",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:33:45.578Z"
+ },
  "iaIntentos": 0
 }

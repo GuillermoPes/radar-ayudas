@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:07.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Náquera convoca el IV Concurso de Belenes para fomentar las tradiciones navideñas y dinamizar la vida cultural. Está dirigido a personas físicas, asociaciones y comercios locales que monten un belén en el municipio. Los premios consisten en lotes de productos navideños con un valor máximo por premio de 80 euros.",
+  "paraQuien": "Personas físicas, asociaciones y comercios locales de Náquera.",
+  "cuantia": "Importe total de 600 euros, con un máximo de 80 euros por premio en lotes de productos navideños.",
+  "plazo": "10 días hábiles a contar a partir del día siguiente a la publicación de la convocatoria en el BOPV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Náquera o ser una asociación o comercio local inscrito en el registro municipal.",
+   "El belén debe contener como mínimo la escena obligatoria del nacimiento y estar completamente terminado en el momento de la visita del jurado.",
+   "Los participantes deben encontrarse en el domicilio o local al efectuar la visita el jurado.",
+   "Presentar la solicitud en el modelo normalizado establecido en el Registro de Entrada del Ayuntamiento o mediante la Ley 39/2015."
+  ],
+  "tags": [
+   "ayudas",
+   "concurso",
+   "navidad",
+   "comercio",
+   "cultura",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:40:39.250Z"
+ },
  "iaIntentos": 0
 }

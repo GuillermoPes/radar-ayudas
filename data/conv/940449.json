@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:37.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas dirigidas a estudiantes del municipio para fomentar su formación y aligerar los costes de matriculación en estudios oficiales de cicles formatius, bachillerato (excepto Sineu) o universidad. El presupuesto total es de 3.025 euros, distribuyéndose entre las solicitudes aceptadas.",
+  "paraQuien": "Estudiantes empadronados en Lloret de Vistalegre menores de 30 años matriculados en estudios oficiales autorizados.",
+  "cuantia": "3.025,00 euros en total, prorrateados o divididos entre el total de solicitudes aceptadas.",
+  "plazo": "Un mes a contar desde el día siguiente de la publicación en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Lloret de Vistalegre antes del 30 de junio de 2027.",
+   "Ser menor de 30 años y realizar estudios en cicles formatius, batxiller (que no sea en Sineu) o universidad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las causas de prohibición para obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "estudiantes",
+   "ayuntamiento",
+   "mallorca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:48:26.634Z"
+ },
  "iaIntentos": 0
 }

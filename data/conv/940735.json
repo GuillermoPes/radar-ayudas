@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:19.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas individuales del Ayuntamiento de Monistrol de Montserrat destinadas a reducir los costes de libros de texto, material escolar y material informático para el curso 2026-2027. La cuantía global máxima de la convocatoria es de 4.000 euros.",
+  "paraQuien": "Alumnos empadronados en Monistrol de Montserrat en edad de escolarización obligatoria (entre 3 y 16 años) con necesidades socioeconómicas.",
+  "cuantia": "Cuantía global máxima de 4.000 euros.",
+  "plazo": "Del 2026-11-12 al 2026-12-02.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Estar empadronado en Monistrol de Montserrat.",
+   "Estar en edad de escolarización obligatoria (entre 3 y 16 años).",
+   "Cursar estudios en las escuelas de referencia del municipio, institutos de referencia o escuelas de Educación Especial.",
+   "Presentar necesidades socioeconómicas."
+  ],
+  "tags": [
+   "educacion",
+   "escolarizacion",
+   "ayudas",
+   "monistrol de montserrat",
+   "material escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:34:45.843Z"
+ },
  "iaIntentos": 0
 }

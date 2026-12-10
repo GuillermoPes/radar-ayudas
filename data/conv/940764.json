@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:09.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión ética de colonias felinas mediante el método CER (Captura, Esterilización y Retorno) en Fernán Núñez. Está dirigida al ayuntamiento local para cubrir gastos sanitarios, de alimentación y servicios veterinarios. Cuenta con un presupuesto total de 6.595 euros aportados por la Diputación de Córdoba.",
+  "paraQuien": "Ayuntamiento de Fernán Núñez.",
+  "cuantia": "6595 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Ser una entidad jurídica sin actividad económica destinada a la gestión del proyecto.",
+   "Estar al corriente de las obligaciones con la Corporación Provincial.",
+   "Cumplir con la normativa de la Ley General de Subvenciones.",
+   "Aportar la justificación de la subvención en el plazo establecido."
+  ],
+  "tags": [
+   "colonias felinas",
+   "diputación córdoba",
+   "método cer",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:33:24.429Z"
+ },
  "iaIntentos": 0
 }

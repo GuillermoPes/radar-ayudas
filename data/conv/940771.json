@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:06.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión ética de colonias felinas mediante el método CER en Fuente Carreteros. Está dirigida a entidades sin actividad económica y cuenta con un presupuesto de 1.000 euros para cubrir gastos de control sanitario y alimentación.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1.000 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Cumplir con las obligaciones con la Diputación Provincial de Córdoba.",
+   "Aplicar el método CER en la gestión de colonias felinas."
+  ],
+  "tags": [
+   "colonias felinas",
+   "diputación córdoba",
+   "método cer",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:32:47.022Z"
+ },
  "iaIntentos": 0
 }

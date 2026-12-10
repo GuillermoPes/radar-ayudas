@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:05.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Córdoba concede una subvención directa destinada a Belalcázar para financiar la gestión ética de colonias felinas mediante el método CER. El presupuesto total de la ayuda asciende a 2.109 euros para cubrir los gastos de control higiénico-sanitario, alimentación y servicios veterinarios.",
+  "paraQuien": "Ayuntamiento de Belalcázar.",
+  "cuantia": "2109 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación Provincial.",
+   "Cumplir con la Ley General de Subvenciones.",
+   "Destinar la ayuda íntegramente a la aplicación del método CER y mantenimiento de colonias felinas."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "gatos",
+   "cordoba",
+   "subvencion",
+   "animales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:51:58.832Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:58.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión de plagas y poblaciones de palomas bravías en entornos urbanos y periurbanos mediante métodos éticos y eficaces. Está dirigida a entidades jurídicas que no desarrollan actividad económica en Córdoba y cuenta con un presupuesto total de 2800 euros financiados al 100 por ciento.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica",
+  "cuantia": "2800 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones con la Corporación",
+   "Cumplir con la Ley General de Subvenciones"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "córdoba",
+   "subvención",
+   "plagas",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:51:36.387Z"
+ },
  "iaIntentos": 0
 }

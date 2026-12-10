@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:31.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Oropesa del Mar convoca subvenciones destinadas a entidades sin ánimo de lucro para financiar actividades de carácter social de interés municipal durante el ejercicio 2026. El presupuesto total asciende a 12.000 euros para apoyar proyectos preventivos, rehabilitadores o asistenciales.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro legalmente constituidas e inscritas.",
+  "cuantia": "12.000,00 euros en total para la convocatoria.",
+  "plazo": "Diez días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Castellón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro público correspondiente.",
+   "Tener correctamente justificadas todas las ayudas y subvenciones concedidas por el Ayuntamiento en ejercicios anteriores.",
+   "Coordinarse con el departamento de servicios sociales municipal con carácter previo a la presentación de la solicitud.",
+   "Comprometerse a aportar al menos el 25% del coste total del programa, salvo motivación contraria."
+  ],
+  "tags": [
+   "servicios sociales",
+   "asociaciones",
+   "oropesa del mar",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:46:24.465Z"
+ },
  "iaIntentos": 0
 }

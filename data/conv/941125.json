@@ -79,6 +79,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:03:00.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Santa Eulària des Riu financia actuaciones para la conservación y mejora del entorno rural en el municipio. Cuenta con un presupuesto total de 80.000 euros y está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "80000 euros",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento, la Agencia Tributaria y la Seguridad Social.",
+   "No haber solicitado ni recibido otras ayudas públicas o privadas para el mismo objeto.",
+   "No estar incurso en las prohibiciones previstas en el artículo 13 de la Ley General de Subvenciones.",
+   "No haber sido objeto de sanciones administrativas o sentencias firmes por prácticas laborales discriminatorias."
+  ],
+  "tags": [
+   "entorno rural",
+   "santa eulària",
+   "subvención",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:30:06.870Z"
+ },
  "iaIntentos": 1
 }

@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:25.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de San Fernando de Henares concede subvenciones destinadas a propietarios de inmuebles afectados por resoluciones de ruina u orden de desalojo vinculadas a la Línea 7-B de Metro. El presupuesto total de la convocatoria asciende a 200.000,00 euros para paliar la pérdida de uso y consecuencias patrimoniales.",
+  "paraQuien": "Personas físicas o jurídicas propietarias de inmuebles afectados por ruina o desalojo de la Línea 7-B de Metro en San Fernando de Henares.",
+  "cuantia": "200.000,00 euros en total.",
+  "plazo": "10 días naturales desde la publicación en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser propietario de un inmueble con referencia catastral propia declarado en ruina o con orden de desalojo entre el 1 de diciembre de 2020 y el 30 de septiembre de 2026.",
+   "No haber cedido el uso ni arrendado el inmueble desde la declaración de ruina durante el periodo subvencionable.",
+   "Que el inmueble esté incluido en el listado de calles del Anexo I (San Fernando de Henares).",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas",
+   "vivienda",
+   "metro",
+   "san fernando",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:45:08.210Z"
+ },
  "iaIntentos": 0
 }

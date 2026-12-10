@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:43.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcoy convoca subvenciones destinadas a financiar proyectos de cooperación internacional al desarrollo realizados por ONGD durante el año 2026. La dotación presupuestaria total es de 25.000 euros, distribuyéndose en un máximo de 16.000 euros para el proyecto mejor valorado y 9.000 euros para el segundo.",
+  "paraQuien": "Organizaciones no gubernamentales para el desarrollo (ONGD) inscritas en el Registro de Asociaciones del Ayuntamiento de Alcoy.",
+  "cuantia": "25.000,00 € en total, con un máximo de 16.000 € para el primer proyecto y 9.000 € para el segundo (hasta el 80% del coste total del proyecto).",
+  "plazo": "5 días hábiles siguientes a la publicación de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en los registros oficiales correspondientes y en el Registro de Asociaciones del Ayuntamiento de Alcoy.",
+   "Tener como fines estatutarios la cooperación internacional para el desarrollo y carecer de ánimo de lucro.",
+   "Acreditar una experiencia mínima de dos años en el campo de la cooperación.",
+   "Estar implantadas en la Comunidad Valenciana con presencia y actividad continuada en Alcoy."
+  ],
+  "tags": [
+   "cooperación internacional",
+   "ongd",
+   "alcoy",
+   "subvención",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:38:19.295Z"
+ },
  "iaIntentos": 0
 }

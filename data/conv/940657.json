@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:52.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sant Pere de Ribes convoca subvenciones para instalaciones de autoconsumo con energía solar fotovoltaica, solar térmica y biomasa ejecutadas y legalizadas entre el 1 de agosto de 2025 y el 31 de julio de 2026. La ayuda financia los costes de inversión de estas instalaciones con un presupuesto total de 35.000 euros en régimen de concurrencia no competitiva.",
+  "paraQuien": "Personas físicas, jurídicas sin ánimo de lucro, comunidades de propietarios y entidades del municipio.",
+  "cuantia": "Máximo de 2.000 euros para ayudas individualizadas y 3.000 euros para comunidades de propietarios, asociaciones y entidades.",
+  "plazo": "20 días naturales desde el día siguiente de la publicación en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y sin deudas con el Ayuntamiento.",
+   "Disponer de la instalación ejecutada y legalizada ante el órgano competente de la Generalitat de Cataluña entre el 1 de agosto de 2025 y el 31 de julio de 2026.",
+   "Que la instalación no sea obligatoria por normativa.",
+   "Cumplir con los requisitos técnicos específicos según el tipo de energía renovable elegida."
+  ],
+  "tags": [
+   "autoconsumo",
+   "energia solar",
+   "biomasa",
+   "subvencion municipal",
+   "sant pere de ribes",
+   "renovables"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:39:03.196Z"
+ },
  "iaIntentos": 0
 }

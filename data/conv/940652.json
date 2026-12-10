@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:55.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades de formación y entidades locales en Aragón para financiar programas formativos orientados a la actualización de competencias y mejora de la empleabilidad de trabajadores ocupados. La convocatoria cuenta con un presupuesto total de 8.983.840 euros.",
+  "paraQuien": "Entidades locales y entidades de formación privadas con centros en Aragón.",
+  "cuantia": "8.983.840,00 euros",
+  "plazo": "Diez días hábiles, contados a partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial de Aragón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias, con la Seguridad Social y sin deudas pendientes con la Comunidad Autónoma de Aragón.",
+   "Disponer de instalaciones debidamente inscritas en Aragón en el momento de iniciar la formación.",
+   "No haber sido sancionada por resoluciones firmes en materia de discriminación o derechos LGTBI.",
+   "Contar con un sistema de contabilidad separado o código contable adecuado para las transacciones de la subvención."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "aragon",
+   "inaem",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:39:46.362Z"
+ },
  "iaIntentos": 0
 }

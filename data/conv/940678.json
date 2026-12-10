@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:35.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso escolar de dibujo postal de Navidad convocado por el Ayuntamiento de Tui para elegir la felicitación navideña del año 2026. Está dirigido a alumnos de los centros educativos del municipio. Cuenta con un presupuesto total de 190 euros.",
+  "paraQuien": "Alumnos de los centros educativos del municipio de Tui.",
+  "cuantia": "190 euros en total para la convocatoria.",
+  "plazo": "Hasta el 27 de noviembre de 2027.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Ser alumno de los centros educativos del municipio de Tui.",
+   "Participar en el concurso escolar de dibujo postal de Navidad."
+  ],
+  "tags": [
+   "educacion",
+   "concurso",
+   "navidad",
+   "tui",
+   "dibujo",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:37:27.369Z"
+ },
  "iaIntentos": 0
 }

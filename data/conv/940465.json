@@ -76,6 +76,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:32.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Elche pone en marcha la campaña 'Bonos Consumo Elche 2026' con un presupuesto de 1.495.455 euros para revitalizar el comercio local. La iniciativa consiste en la emisión de bonos de descuento para la ciudadanía, cuyos establecimientos adheridos podrán cobrar mediante compensación semanal.",
+  "paraQuien": "Comercios, microempresas y pymes locales de Elche con local abierto al público y alta en los epígrafes del IAE subvencionables.",
+  "cuantia": "Presupuesto total de la convocatoria de 1.495.455 euros para cofinanciar las compras de los consumidores mediante bonos de 20, 50, 100 y 200 euros.",
+  "plazo": "Del 09 de noviembre al 30 de noviembre de 2026 para la adhesión de los establecimientos.",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "Tener la condición de autónomo, microempresa o PYME con domicilio fiscal en Elche.",
+   "Estar dado de alta en el IAE en los epígrafes incluidos en las bases de la campaña.",
+   "Estar al corriente en las obligaciones tributarias con la Agencia Tributaria, TGSS y Ayuntamiento de Elche.",
+   "Registrarse en la plataforma habilitada por la entidad colaboradora adjuntando la documentación requerida."
+  ],
+  "tags": [
+   "bonos consumo",
+   "elche",
+   "comercio local",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:46:33.579Z"
+ },
  "iaIntentos": 0
 }

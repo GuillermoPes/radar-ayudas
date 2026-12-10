@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:13.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica dirigida a pymes y autónomos que comercializan producto de Mallorca para compensar los efectos económicos negativos en los suministros de energía derivados de la guerra en Oriente Medio. Cuenta con un presupuesto total de 600.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Entidades con y sin ánimo de lucro, pymes y personas físicas que desarrollan actividad económica.",
+  "cuantia": "600.000 euros en total",
+  "plazo": "15 días hábiles desde el día siguiente de la publicación de la convocatoria en el BOIB",
+  "finSolicitud": null,
+  "requisitos": [
+   "Comercializar producto de Mallorca",
+   "Pertenecer al sector de comercio al por mayor y al por menor",
+   "Desarrollar la actividad en Mallorca"
+  ],
+  "tags": [
+   "mallorca",
+   "energia",
+   "comercio",
+   "pymes",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:42:00.136Z"
+ },
  "iaIntentos": 0
 }

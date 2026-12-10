@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:09.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en concurrencia competitiva destinada a asociaciones empresariales del sector turístico de Torrevieja para financiar proyectos de dinamización, promoción y digitalización. Cuenta con un presupuesto total de 90.000 euros y se asigna mediante un sistema de valoración por puntos.",
+  "paraQuien": "Asociaciones empresariales sin ánimo de lucro del sector turístico de Torrevieja.",
+  "cuantia": "90.000,00 euros en total; la cuantía individual se determina según la puntuación obtenida en el sistema de valoración.",
+  "plazo": "3 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como asociación sin ánimo de lucro que represente a empresas turísticas de Torrevieja.",
+   "Estar inscrita en el Registro Municipal de Asociaciones a fecha de publicación del extracto.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y fiscales con el Ayuntamiento.",
+   "No estar incursa en las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "turismo",
+   "torrevieja",
+   "asociaciones",
+   "hostelería",
+   "subvención",
+   "digitalización"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:41:46.655Z"
+ },
  "iaIntentos": 0
 }

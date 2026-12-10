@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:23.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos temporales de programas experienciales de empleo y formación TándEM para mejorar la inserción de personas desempleadas en Ceuta mediante cualificación y práctica profesional. Cuenta con un presupuesto total estimado de 3.658.644,50 euros para los ejercicios 2026 a 2028.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica (entidades promotoras).",
+  "cuantia": "3.658.644,50 euros máximos estimados (distribuidos entre 2026 y 2028), incluyendo módulos de costes salariales y de funcionamiento.",
+  "plazo": "10 días naturales contados a partir del día siguiente al de la publicación del extracto en el Boletín Oficial de la Ciudad de Ceuta.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir las condiciones establecidas en el artículo 32 del Real Decreto 818/2021 y los artículos 6 y 7 de la Orden TES/1077/2023.",
+   "Acreditar la titularidad jurídica del objeto de actuación o su disponibilidad para la ejecución de la obra o servicio.",
+   "Contar con la inscripción en el registro correspondiente para impartir la formación conducente a certificados profesionales.",
+   "Adoptar medidas para permitir la conciliación de la vida familiar y laboral de las personas trabajadoras participantes."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "ceuta",
+   "sepe",
+   "subvención",
+   "tándem"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:44:29.258Z"
+ },
  "iaIntentos": 0
 }

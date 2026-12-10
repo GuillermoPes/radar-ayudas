@@ -49,6 +49,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:33.896Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios a Trabajos Fin de Grado de Ingeniería Química de la Universidad de Castilla-La Mancha en colaboración con Repsol. Va dirigida a personas físicas que no desarrollan actividad económica. El presupuesto total es de 820 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "820 euros",
+  "plazo": "Del 5 de noviembre de 2026 al 11 de noviembre de 2026",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "Haber realizado el Trabajo Fin de Grado del Grado en Ingeniería Química de la UCLM.",
+   "Participar en el curso académico 2025-26 en colaboración con Repsol."
+  ],
+  "tags": [
+   "universidad",
+   "premios",
+   "ingenieria",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:55:07.639Z"
+ },
  "iaIntentos": 0
 }

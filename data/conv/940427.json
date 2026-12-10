@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:46.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Monforte del Cid pone en marcha la campaña \"Bono Consumo 2026\" para incentivar las compras en el comercio y hostelería locales mediante bonos subvencionados al 50%. Cuenta con un presupuesto total de 173.824 euros para financiar ayudas directas a los consumidores.",
+  "paraQuien": "Personas físicas mayores de 18 años que adquieran bonos para gastar en comercios, hostelería y servicios adheridos de Monforte del Cid.",
+  "cuantia": "Importe nominal máximo de 200 euros por persona, lo que representa una subvención municipal máxima de 100 euros (el ciudadano paga el 50%).",
+  "plazo": "Del 16 de noviembre de 2026 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Ser mayor de 18 años.",
+   "Estar en posesión de un DNI o NIE y tarjeta bancaria.",
+   "Comprar los bonos a través de la plataforma online habilitada o en el servicio de venta presencial.",
+   "Canjear los bonos en los establecimientos adheridos dentro del plazo establecido."
+  ],
+  "tags": [
+   "bono consumo",
+   "comercio local",
+   "monforte del cid",
+   "subvencion",
+   "hosteleria",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:50:12.422Z"
+ },
  "iaIntentos": 0
 }

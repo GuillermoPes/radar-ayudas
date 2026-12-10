@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:35.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la adquisición e instalación de tótems interactivos de exterior para digitalizar oficinas de turismo en municipios de la provincia de Palencia menores de 20.000 habitantes. Está dirigida a ayuntamientos y cubre hasta el 90% del presupuesto con un límite máximo de 13.950 euros por entidad.",
+  "paraQuien": "Ayuntamientos de la provincia de Palencia con población inferior a 20.000 habitantes.",
+  "cuantia": "Hasta el 90% del presupuesto aceptado, con un máximo de 13.950,00 euros por entidad.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a un municipio de la provincia de Palencia con población inferior a 20.000 habitantes.",
+   "Gestionar oficinas municipales de turismo, puntos de información turística o contar con entidades sin ánimo de lucro colaboradoras para dicho servicio.",
+   "Presentar un presupuesto mínimo de 11.000,00 euros y máximo de 15.500,00 euros para el cálculo de la ayuda.",
+   "Estar al corriente de pago con las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "turismo",
+   "digitalizacion",
+   "ayuntamientos",
+   "palencia",
+   "totems"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:55:39.674Z"
+ },
  "iaIntentos": 0
 }

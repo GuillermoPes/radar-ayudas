@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:50.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Casas-Ibáñez organiza el VII Concurso de Escaparates Navideños para premiar la creatividad y el atractivo comercial de los establecimientos locales durante las fiestas. Se reparten un total de 700 euros en tres premios entre los comercios participantes que cumplan con los requisitos de decoración y exposición.",
+  "paraQuien": "Titulares de establecimientos comerciales abiertos al público en Casas Ibáñez.",
+  "cuantia": "700,00 euros en total (1º premio de 300 €, 2º premio de 250 € y 3º premio de 150 €).",
+  "plazo": "Del 9 al 17 de diciembre de 2026, ambos incluidos.",
+  "finSolicitud": "2026-12-17",
+  "requisitos": [
+   "Ser titular de un establecimiento comercial regularmente abierto al público en Casas Ibáñez.",
+   "Estar al corriente de las obligaciones tributarias, Seguridad Social y tributos municipales.",
+   "Presentar la solicitud en el modelo oficial dentro del plazo establecido.",
+   "Tener instalado y decorado el escaparate con motivo navideño al menos desde el 18 de diciembre de 2026 hasta el 7 de enero de 2027."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "premios",
+   "casas ibáñez",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:38:44.205Z"
+ },
  "iaIntentos": 0
 }

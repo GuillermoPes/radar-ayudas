@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:43.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia soluciones innovadoras orientadas a mejorar la calidad de vida de personas con discapacitat mediante el uso de plásticos y fabricación aditiva. Está dirigida a estudiantes de la Universitat Jaume I y reparte un total de 1.000 euros en premios.",
+  "paraQuien": "Estudiantes de grado o máster de la Universitat Jaume I, de forma individual o en equipos de hasta 4 personas.",
+  "cuantia": "Primer premio de 750 € y accésit de 250 € (importe global de 1.000 euros).",
+  "plazo": "Hasta el 25 de enero de 2027 para la Fase 1.",
+  "finSolicitud": "2027-01-25",
+  "requisitos": [
+   "Ser estudiante de grado o máster de la Universitat Jaume I en la fecha de finalización del plazo de presentación.",
+   "Formar un equipo de un máximo de 4 estudiantes si se participa de forma grupal.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud y la memoria descriptiva del diseño por medios electrónicos."
+  ],
+  "tags": [
+   "universidad",
+   "innovación",
+   "discapacidad",
+   "plásticos",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:56:43.321Z"
+ },
  "iaIntentos": 0
 }

@@ -42,6 +42,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:32.545Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Cabra convoca el Concurso de Agrupaciones Carnavalescas (CAC - Cabra 2027) para premiar a las mejores comparsas y chirigotas/murgas. El presupuesto total asciende a 10.500 euros destinados a gratificaciones y premios para las agrupaciones participantes. Las inscripciones están abiertas hasta el 22 de diciembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y agrupaciones carnavalescas.",
+  "cuantia": "10.500 euros en total, con primeros premios de 1.500 euros y trofeo por modalidad, además de accésits y gratificaciones por participación.",
+  "plazo": "Hasta el 22 de diciembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Presentar la solicitud de inscripción dentro de plazo en la Sede Electrónica del Registro.",
+   "Aportar la documentación requerida incluyendo DNI del representante y anexos correspondientes.",
+   "Cumplir con los límites de componentes según la modalidad (comparsas de 10 a 18, chirigotas/murgas de 8 a 16).",
+   "Al menos el 50% de los componentes en activo deben tener 18 años cumplidos."
+  ],
+  "tags": [
+   "carnaval",
+   "cabra",
+   "concurso",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:37:05.310Z"
+ },
  "iaIntentos": 0
 }

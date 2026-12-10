@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:11.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda está destinada a la gestión y control de colonias felinas en el ámbito local de Córdoba mediante concesión directa. Cuenta con un presupuesto total de 2165 euros financiado por la Diputación Provincial de Córdoba. El plazo de solicitud finaliza el 13 de noviembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "2165 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con los requisitos de la concesión directa",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "colonias felinas",
+   "diputación córdoba",
+   "ayuda local",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:33:32.640Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:44.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión ética de colonias felinas aplicando el método CER (Captura, Esterilización y Retorno) en Priego de Córdoba. Está destinada a entidades sin actividad económica y cuenta con un presupuesto total de 14.842 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y ayuntamientos.",
+  "cuantia": "14842 euros",
+  "plazo": "Del 01-11-2026 al 13-11-2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Cumplir con la aplicación del método CER en el municipio.",
+   "Estar al corriente de las obligaciones tributarias y con la corporación provincial."
+  ],
+  "tags": [
+   "colonias felinas",
+   "priego de córdoba",
+   "método cer",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:56:49.405Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:21.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión ética de colonias felinas mediante la aplicación del método CER (Captura, Esterilización y Retorno) en Cabra. Está destinada a entidades jurídicas sin actividad económica y cuenta con un presupuesto total de 13636 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "13636 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de obligaciones tributarias y con la corporación",
+   "Comunicar otras ayudas obtenidas o solicitadas"
+  ],
+  "tags": [
+   "cabra",
+   "diputacion de cordoba",
+   "colonias felinas",
+   "metodo cer",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:34:55.853Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:25.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda directa concedida por la Diputación Provincial de Córdoba al Ayuntamiento de Belmez para financiar la gestión ética de colonias felinas mediante el método CER. Financia gastos de control sanitario, alimentación, servicios veterinarios y mejora de medios de recogida. Cuenta con un presupuesto total de 1.932 euros.",
+  "paraQuien": "Ayuntamiento de Belmez.",
+  "cuantia": "1.932 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación Provincial.",
+   "Cumplir con la Ley General de Subvenciones y su normativa de desarrollo.",
+   "Aplicar la subvención íntegramente a la ejecución del método CER y mantenimiento de colonias felinas."
+  ],
+  "tags": [
+   "belmez",
+   "diputacion de cordoba",
+   "colonias felinas",
+   "metodo cer",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:35:39.327Z"
+ },
  "iaIntentos": 0
 }

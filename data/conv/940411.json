@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:51.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Ramirás dirigida a la adquisición de libros y material escolar para el curso 2026-2027. Cuenta con un presupuesto total de 3.000 euros y está destinada a familias con alumnos en centros docentes públicos.",
+  "paraQuien": "Familias del alumnado matriculado en centros docentes públicos de Educación Infantil, Primaria y Secundaria Obligatoria.",
+  "cuantia": "3.000,00 euros en total para la convocatoria.",
+  "plazo": "5 días hábiles desde su publicación en el BOP de Ourense.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en Centros Docentes Públicos de Educación Infantil, Primaria o Secundaria Obligatoria.",
+   "Pertenecer a familias del alumnado del municipio de Ramirás."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "ayuda municipal",
+   "ramiras",
+   "ourense"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:51:06.895Z"
+ },
  "iaIntentos": 0
 }

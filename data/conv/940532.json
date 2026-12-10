@@ -48,6 +48,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:19.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de El Molar financia la realización de actividades de interés deportivo para el año 2026. Está dirigida a entidades y asociaciones sin ánimo de lucro y cuenta con un presupuesto total de 12.600 euros, siendo la cuantía máxima por proyecto de 4.000 euros.",
+  "paraQuien": "Entidades y asociaciones deportivas sin ánimo de lucro.",
+  "cuantia": "Máximo 4000 euros por proyecto, dentro de un presupuesto total de 12.600 euros.",
+  "plazo": "10 días hábiles desde el día siguiente de la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad o asociación deportiva sin ánimo de lucro.",
+   "Estar registrada en El Molar.",
+   "Presentar el proyecto y la documentación en el Registro General del Ayuntamiento o medios habilitados."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "el molar",
+   "asociaciones",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:43:12.647Z"
+ },
  "iaIntentos": 0
 }

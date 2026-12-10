@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:31.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica destinada a estudiantes universitarios para el curso 2026-2027 convocada por el Ayuntamiento de Algaida. Cuenta con un presupuesto total de 12.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y cursan estudios universitarios.",
+  "cuantia": "12000 euros (presupuesto total de la convocatoria)",
+  "plazo": "10 días hábiles desde el día siguiente al de publicación en BOIB",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Ser estudiante universitario",
+   "Cumplir con los plazos establecidos tras la publicación en el BOIB"
+  ],
+  "tags": [
+   "educacion",
+   "universitarios",
+   "ayuntamiento",
+   "algaida",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:54:35.405Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:47.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar inversiones en equipamiento y material de agrupaciones y asociaciones de voluntarios de protección civil durante el año 2027. Las ayudas oscilan entre 1.000,00 € y 12.000,00 € para entidades en ayuntamientos de menos de 50.000 habitantes.",
+  "paraQuien": "Agrupaciones, asociaciones y asociaciones de agrupaciones de voluntarios de protección civil de ayuntamientos de menos de 50.000 habitantes en A Coruña.",
+  "cuantia": "Entre 1.000,00 € y 12.000,00 € por ayuda, con un presupuesto total de 115.000,00 €.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 hasta el 18 de diciembre de 2026 a las 14:00.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida como entidad sin ánimo de lucro con un mínimo de 5 miembros.",
+   "Tener domicilio fiscal en A Coruña o realizar la inversión en dicha provincia.",
+   "Colaborar con el ayuntamiento correspondiente de menos de 50.000 habitantes mediante convenio u otros medios acreditados.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "proteccion civil",
+   "a coruña",
+   "inversiones",
+   "subvencion",
+   "voluntariado",
+   "equipamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:50:44.319Z"
+ },
  "iaIntentos": 0
 }

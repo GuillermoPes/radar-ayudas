@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:28.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia planes de formación dirigidos a la capacitación para el diálogo social y la negociación colectiva en la Comunitat Valenciana. El presupuesto global asciende a 1.122.356,00 euros y se destina a organizaciones sindicales y asociaciones empresariales. La cuantía máxima se determina mediante módulos económicos y el número de horas y participantes.",
+  "paraQuien": "Organizaciones sindicales, asociaciones empresariales y fundaciones constituidas por estas en la Comunitat Valenciana.",
+  "cuantia": "1.122.356,00 euros en total, calculada según el producto de horas, alumnos y el módulo económico máximo aplicable.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituido como organización sindical o asociación empresarial en la Comunitat Valenciana con anterioridad a la fecha de publicación.",
+   "No haber sido sancionado por resolución firme en los dos años anteriores por infracción muy grave en seguridad y salud o infracción grave en materia de relaciones laborales.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir la normativa sobre integración laboral de personas con discapacidad o contar con la exención correspondiente."
+  ],
+  "tags": [
+   "formación",
+   "diálogo social",
+   "negociación colectiva",
+   "comunitat valenciana",
+   "sindicatos",
+   "empresas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:54:27.157Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:27.893Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda dirigida al Ayuntamiento de Villaralto para financiar la gestión ética de colonias felinas mediante el método CER. Cubre los costes de control higiénico-sanitario, alimentación y servicios veterinarios de los animales. El presupuesto total asignado es de 1000 euros.",
+  "paraQuien": "Ayuntamiento de Villaralto.",
+  "cuantia": "1000 euros.",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones fiscales y con la Diputación de Córdoba.",
+   "Destinar la ayuda exclusivamente a la finalidad prevista en el convenio.",
+   "Cumplir con las obligaciones de justificación y publicidad establecidas."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "gatos",
+   "villaralto",
+   "diputacion de cordoba",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:54:02.748Z"
+ },
  "iaIntentos": 0
 }

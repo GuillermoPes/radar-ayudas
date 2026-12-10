@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:24.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones extraordinarias del Cabildo de Gran Canaria para compensar el incremento de costes energéticos y de insumos en el sector pesquero artesanal y acuícola debido a la crisis en Oriente Próximo. Va dirigida a armadores de buques pesqueros artesanales y titulares de explotaciones acuícolas en la isla. Cuenta con un presupuesto total de 400.000 euros.",
+  "paraQuien": "Propietarios o armadores de buques pesqueros con puerto base en Gran Canaria y empresas de acuicultura que operen en la isla.",
+  "cuantia": "400.000,00 euros (con una cuantía adicional máxima de 100.000 euros). Límite máximo de 40.000 euros por beneficiario.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "Ser empresa afectada económicamente por la crisis de Oriente Próximo iniciada en febrero de 2026.",
+   "No superar el límite de 40.000 euros en ayudas de minimis durante los tres ejercicios fiscales correspondientes.",
+   "Cumplir los plazos de pago establecidos en la Ley 3/2004 de medidas de lucha contra la morosidad."
+  ],
+  "tags": [
+   "pesca",
+   "acuicultura",
+   "gran canaria",
+   "subvencion",
+   "crisis"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:35:33.212Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:12.534Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convenio de colaboración destinado a financiar la gestión ética y el control de plagas de palomas bravías en entornos urbanos y periurbanos del municipio de Fernán Núñez. Está dirigido a entidades locales y cubre íntegramente los costes derivados de las actuaciones de control poblacional mediante métodos éticos. El presupuesto total de la ayuda asciende a 2.800 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y ayuntamientos.",
+  "cuantia": "2.800 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación Provincial.",
+   "Cumplir con la normativa de la Ley General de Subvenciones.",
+   "No superar el 100% del coste total de la actividad combinando otras ayudas."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "cordoba",
+   "plagas",
+   "medio ambiente",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:33:40.801Z"
+ },
  "iaIntentos": 0
 }

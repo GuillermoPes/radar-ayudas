@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:14.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de El Casar concede subvenciones en régimen de concurrencia competitiva para asociaciones sin ánimo de lucro de carácter social. Cuenta con un presupuesto total de 6.000,00 euros destinado a fomentar el beneficio social en el municipio. Se ha aprobado una ampliación del plazo de presentación de solicitudes.",
+  "paraQuien": "Asociaciones sin ánimo de lucro de carácter social inscritas en el Registro Municipal de Asociaciones de El Casar.",
+  "cuantia": "6.000,00 euros en total para la convocatoria.",
+  "plazo": "Diez días hábiles originales más una ampliación suplementaria de cinco días hábiles adicionales.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Estar constituido como entidad sin ánimo de lucro de carácter social.",
+   "Estar inscrito en el Registro Municipal de Asociaciones del Ayuntamiento de El Casar.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "bienestar social",
+   "subvencion",
+   "el casar",
+   "asociaciones",
+   "concurrencia competitiva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:52:50.838Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:47.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del XX Certamen de cartas a los Reyes Magos en Talavera de la Reina dirigida a alumnos de centros educativos. Se premia la redacción de cartas navideñas con vales regalo, entradas de cine, menús infantiles y juguetes educativos. La dotación económica total asciende a doscientos euros.",
+  "paraQuien": "Alumnos de centros educativos de Talavera de la Reina y sus EATIM.",
+  "cuantia": "200 euros en total, con un vale de 50 euros por categoría.",
+  "plazo": "Desde el 6 de noviembre de 2026 hasta el 30 de noviembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Ser alumno de 1º a 6º de Primaria o de Educación Especial en centros de Talavera de la Reina o sus EATIM.",
+   "Presentar una carta manuscrita de una sola cara en formato DIN A-4.",
+   "Incluir los datos personales y de contacto en el reverso de la carta.",
+   "Entregar la solicitud en la Concejalía de Festejos dentro del plazo establecido."
+  ],
+  "tags": [
+   "educacion",
+   "cultura",
+   "premios",
+   "navidad",
+   "talavera"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:57:01.558Z"
+ },
  "iaIntentos": 0
 }

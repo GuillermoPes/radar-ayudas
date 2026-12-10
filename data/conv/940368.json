@@ -71,6 +71,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:13.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para la rehabilitación, conservación, consolidación o restauración de bienes inmuebles integrantes del patrimonio histórico en la isla de Mallorca. Van dirigidas a personas físicas y jurídicas privadas, comunidades de bienes y otras entidades propietarias o titulares de derechos sobre dichos bienes. La cuantía máxima es de hasta 120.000 euros para bienes de interés cultural (monumentos o jardines históricos) y hasta 80.000 euros para el resto de casos.",
+  "paraQuien": "Personas físicas y jurídicas privadas, comunidades de bienes y entidades titulares de bienes inmuebles del patrimonio histórico en Mallorca.",
+  "cuantia": "Hasta 120.000 euros para monumentos o jardines históricos y hasta 80.000 euros para el resto de inmuebles protegidos.",
+  "plazo": "15 días naturales a contar desde el día siguiente de la publicación del extracto de la convocatoria en el BOIB.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Ser propietario, poseedor o titular de derechos reales sobre un inmueble integrante del patrimonio histórico de Mallorca (Bé d'Interès Cultural, Bé Catalogat o conjunto histórico con protección A1 o A2).",
+   "Presentar una única solicitud por interesado y bien inmueble.",
+   "Contar con la autorización previa de la Comisión Insular de Patrimonio Histórico y la licencia municipal de obras antes de iniciar los trabajos.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "patrimonio histórico",
+   "mallorca",
+   "rehabilitación",
+   "conservación",
+   "subvención",
+   "inmuebles"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:52:46.712Z"
+ },
  "iaIntentos": 0
 }

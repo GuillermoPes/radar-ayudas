@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:32.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de subvenciones de la Junta de Extremadura financia el fomento de la cría en pureza de razas autóctonas para titulares de explotaciones ganaderas en la comunidad. Cuenta con un presupuesto inicial de 1.300.000 euros para compensar la desventaja de la cría de estas razas y preservar los recursos genéticos.",
+  "paraQuien": "Titulares de explotaciones ganaderas inscritas en BADIGEX en Extremadura.",
+  "cuantia": "La ayuda máxima a percibir por titular es de 20.000 euros, calculada según los ejemplares subvencionables.",
+  "plazo": "10 días hábiles computados a partir del día siguiente a la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de explotaciones ganaderas de Extremadura (BADIGEX).",
+   "Formar parte de la asociación de criadores de la raza autóctona y estar al corriente de pago.",
+   "Tener inscritos los animales en el libro genealógico correspondiente.",
+   "Hallarse al corriente en obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ganadería",
+   "razas autóctonas",
+   "extremadura",
+   "subvención",
+   "ayudas",
+   "agraria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:54:54.702Z"
+ },
  "iaIntentos": 0
 }

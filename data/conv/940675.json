@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:38.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alhama de Murcia convoca subvenciones destinadas a clubes y asociaciones deportivas locales sin ánimo de lucro para la contratación de entrenadores y monitores de deportistas en categorías menores. La cuantía total máxima para el ejercicio 2026 es de 36.000 euros.",
+  "paraQuien": "Clubes y asociaciones deportivas sin ánimo de lucro legalmente constituidas y con domicilio social en Alhama de Murcia.",
+  "cuantia": "Cuantía máxima total de 36.000 euros, incluyendo un importe fijo de 650 euros por club solicitante en concepto de asesoría y riesgos laborales.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido, en activo y con domicilio social en Alhama de Murcia.",
+   "Estar inscrito en el Registro de Asociaciones de Alhama de Murcia.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Estar al corriente de pago de obligaciones por reintegro de subvenciones y de justificación de ayudas anteriores de la Concejalía."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "alhama de murcia",
+   "monitores",
+   "clubes deportivos",
+   "deporte base"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:37:41.632Z"
+ },
  "iaIntentos": 0
 }

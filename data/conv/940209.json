@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:56.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia prácticas académicas externas remuneradas para estudiantes universitarios con discapacidad. Está dirigida a alumnos de Grado y Máster de la Universidad de Burgos para facilitar su inserción laboral. Ofrece una cuantía de 600 euros brutos al mes durante un periodo de tres meses.",
+  "paraQuien": "Estudiantes matriculados de grado o máster en la Universidad de Burgos con discapacidad reconocida igual o superior al 33%.",
+  "cuantia": "600,00 euros brutos al mes por un máximo de tres meses de prácticas.",
+  "plazo": "Desde el día siguiente de la publicación en el Tablón de Anuncios de la Sede Electrónica de la Universidad de Burgos hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar matriculado en estudios de grado o máster en la Universidad de Burgos en el curso 2026/2027.",
+   "Tener una discapacidad reconocida igual o superior al 33%.",
+   "Inscribirse en la plataforma de becas de la Fundación ONCE y presentar la solicitud en la Sede Electrónica de la Universidad de Burgos o registros habilitados."
+  ],
+  "tags": [
+   "becas",
+   "prácticas",
+   "discapacidad",
+   "universidad",
+   "empleabilidad",
+   "burgos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:58:45.126Z"
+ },
  "iaIntentos": 0
 }

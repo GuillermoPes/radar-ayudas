@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:25.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el convenio para la gestión de las plagas de palomas bravías en Puente Genil. Está destinada al ayuntamiento de la localidad para sufragar los costes de control ético y poblacional de estas aves. El presupuesto total asignado es de 5006 euros.",
+  "paraQuien": "Ayuntamiento de Puente Genil",
+  "cuantia": "5006 euros",
+  "plazo": "Del 01/11/2026 al 16/11/2026",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la corporación provincial",
+   "Comunicar otras ayudas obtenidas o solicitadas para la misma actividad",
+   "Realizar la justificación mediante cuenta justificativa simplificada"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "plagas",
+   "palomas",
+   "córdoba",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:53:35.234Z"
+ },
  "iaIntentos": 0
 }

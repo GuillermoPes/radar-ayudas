@@ -44,6 +44,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:53.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Córdoba financia actuaciones relacionadas con convenios de colonias felinas en la zona. Cuenta con un presupuesto total de 29.603 euros y está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "29.603 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Ser persona jurídica"
+  ],
+  "tags": [
+   "subvencion",
+   "cordoba",
+   "colonias felinas",
+   "diputacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:51:16.954Z"
+ },
  "iaIntentos": 0
 }

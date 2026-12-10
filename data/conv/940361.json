@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:15.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la promoción, conservación y fomento de la tradición belenista en Santa Úrsula mediante el Concurso de Belenes 2026. Está dirigida a residentes, asociaciones y colectivos del municipio con un presupuesto total de 1.000,00 €.",
+  "paraQuien": "Personas físicas residentes, asociaciones vecinales, colectivos culturales y centros educativos de Santa Úrsula.",
+  "cuantia": "Importe total de la convocatoria de 1.000,00 €.",
+  "plazo": "20 días naturales desde el día siguiente a la publicación en el B.O.P. de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Participar en el Concurso de Belenes 2026.",
+   "Estar ubicado el belén en el término municipal de Santa Úrsula.",
+   "Representar la temática propia de la celebración navideña."
+  ],
+  "tags": [
+   "belenes",
+   "navidad",
+   "santa úrsula",
+   "cultura",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:52:54.435Z"
+ },
  "iaIntentos": 0
 }

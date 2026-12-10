@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:15.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del programa Ocell de Foc destinadas a fomentar la ocupación juvenil, con especial atención a la salud mental y el bienestar emocional en Cataluña. Financia proyectos de inserción laboral y apoyo a la autonomía personal con una cuantía total máxima de 9.900.000 euros para el periodo 2027-2029.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades agrupadas en Cataluña.",
+  "cuantia": "Hasta 380.000 euros por cada nucli de la Línia 1 y hasta 400.000 euros para proyectos de la Línia 2, cubriendo hasta el 100% del coste.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación de la convocatoria en el DOGC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con los requisitos generales establecidos en las bases reguladoras del programa Ocell de foc.",
+   "Cumplir la cuota de reserva para la integración social de personas con discapacidad según la legislación vigente.",
+   "Presentar la solicitud de forma telemática junto con la documentación requerida (presupuesto, memoria y declaraciones responsables).",
+   "Formalizar un convenio de colaboración en el caso de agrupaciones de entidades beneficiarias."
+  ],
+  "tags": [
+   "empleo juvenil",
+   "salud mental",
+   "cataluña",
+   "subvención",
+   "inserción laboral"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:42:31.985Z"
+ },
  "iaIntentos": 0
 }

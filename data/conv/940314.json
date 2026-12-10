@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:36.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la aplicación del método CER (Captura, Esterilización y Retorno) para la gestión ética de colonias felinas en Belalcázar. Está destinada a entidades jurídicas sin actividad económica e incluye gastos de control higiénico-sanitario, alimentación y servicios veterinarios. Cuenta con un presupuesto total de 1.854 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1.854 euros",
+  "plazo": "Desde el 01-11-2026 hasta el 13-11-2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones con la Corporación",
+   "Comunicar otras ayudas obtenidas o solicitadas"
+  ],
+  "tags": [
+   "colonias felinas",
+   "diputación córdoba",
+   "método cer",
+   "subvención",
+   "belalcázar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:55:44.036Z"
+ },
  "iaIntentos": 0
 }

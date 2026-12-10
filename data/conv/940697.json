@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:26.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Instituto Cántabro de Estadística convoca el XVIII Concurso Escolar de Trabajos Estadísticos para fomentar el uso de la estadística en centros educativos. Financia premios en especie para estudiantes y docentes que presenten trabajos de temática estadística. El presupuesto total de la convocatoria asciende a 14.175 euros.",
+  "paraQuien": "Alumnado que curse estudios de ESO, Bachillerato o Ciclos Formativos en centros de Cantabria, junto con su profesorado.",
+  "cuantia": "Premios en especie de hasta 250 euros para estudiantes (primer premio) y hasta 1.000 euros para docentes.",
+  "plazo": "A partir del día siguiente a la publicación del extracto en el BOC y hasta el 5 de mayo de 2027.",
+  "finSolicitud": "2027-05-05",
+  "requisitos": [
+   "Cursar estudios de ESO, Bachillerato o Ciclos Formativos en un centro de Cantabria.",
+   "Realizar trabajos en grupos de entre 1 y 5 estudiantes dirigidos por un profesor.",
+   "Presentar el trabajo en formato DIN A-4 con una extensión máxima de 20 páginas.",
+   "Incluir contenido estadístico original e inédito."
+  ],
+  "tags": [
+   "educacion",
+   "estadistica",
+   "cantabria",
+   "premios escolares",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:35:56.636Z"
+ },
  "iaIntentos": 0
 }

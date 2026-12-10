@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:02.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Torrefarrera financia premios en especie mediante sets de LEGO para los ganadores de los concursos de dioramas, mini-figura amagada y concentración de minifiguras en la 6a edición de la Expo \"Torrefabrick 2026\". Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 710 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "710 euros en total, con premios en sets de LEGO valorados entre 20 y 150 euros.",
+  "plazo": "Del 2 de noviembre de 2026 al 22 de noviembre de 2026.",
+  "finSolicitud": "2026-11-22",
+  "requisitos": [
+   "Inscribirse en la zona de muntatge lliure el sábado 21 de noviembre.",
+   "Para el concurso de diorames, diseñar una obra con la temática \"SOMNIS\" utilizando únicamente las piezas disponibles en la zona de montaje libre.",
+   "Para el concurso de la mini-figura amagada, rellenar y depositar la butlleta en la urna correspondiente.",
+   "Para el reto de concentración, aportar minifiguras LEGO para la exposición."
+  ],
+  "tags": [
+   "lego",
+   "torrefabrick",
+   "concurso",
+   "dioramas",
+   "torrefarrera",
+   "ocio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:32:20.388Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:48.536Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión ética de colonias felinas mediante el método CER (Captura, Esterilización y Retorno) en Torrecampo. Está dirigida a entidades públicas locales y cuenta con un presupuesto de 1000 euros para cubrir gastos veterinarios, alimentación y control higiénico.",
+  "paraQuien": "Ayuntamientos o entidades públicas locales de la provincia de Córdoba.",
+  "cuantia": "1000 euros.",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Pertenecer a la región de Córdoba.",
+   "No desarrollar actividad económica.",
+   "Destinar los fondos a la gestión ética de colonias felinas mediante el método CER.",
+   "Estar al corriente de las obligaciones con la Corporación."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "gatos",
+   "bienestar animal",
+   "córdoba",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:50:48.190Z"
+ },
  "iaIntentos": 0
 }

@@ -42,6 +42,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:46.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa destinada a financiar el funcionamiento de la Escuela Municipal de Música y Danza Maestro Tomás Ureña para el curso 2026/2027. Va dirigida a la Asociación Amigos de la Música de Puente Genil mediante concesión directa. Cuenta con un presupuesto total de 146.939,84 euros.",
+  "paraQuien": "Asociación Amigos de la Música de Puente Genil.",
+  "cuantia": "146.939,84 euros",
+  "plazo": "Curso académico 2026/2027 (septiembre de 2026 a agosto de 2027)",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias con la Agencia Estatal de Administración Tributaria.",
+   "Estar al corriente de las obligaciones con la Tesorería General de la Seguridad Social.",
+   "Justificación de la subvención correspondiente al ejercicio anterior."
+  ],
+  "tags": [
+   "subvención",
+   "música",
+   "puente genil",
+   "cultura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:56:57.111Z"
+ },
  "iaIntentos": 0
 }

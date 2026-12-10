@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:03.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión ética de colonias felinas mediante el método CER (Captura, Esterilización y Retorno) en Añora, Córdoba. Está dirigida a entidades jurídicas sin actividad económica y cuenta con un presupuesto total de 1.014 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1014 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación y obligaciones tributarias.",
+   "Aplicar el método CER para la gestión de colonias felinas.",
+   "Cumplir con la justificación de gastos en el plazo máximo de tres meses.",
+   "Dar la adecuada publicidad institucional del proyecto."
+  ],
+  "tags": [
+   "ayudas",
+   "subvenciones",
+   "córdoba",
+   "añora",
+   "gatos",
+   "municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:51:50.033Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:04.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión y control ético de poblaciones de palomas bravías en entornos urbanos y periurbanos del municipio de Cabra. Está destinada a entidades locales y cubre el cien por cien de los costes de la actividad. El presupuesto total asignado es de 5006 euros.",
+  "paraQuien": "Ayuntamiento de Cabra.",
+  "cuantia": "5006 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación provincial.",
+   "Cumplir con la Ley General de Subvenciones.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "córdoba",
+   "plagas",
+   "medio ambiente",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:40:25.703Z"
+ },
  "iaIntentos": 0
 }

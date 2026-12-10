@@ -52,6 +52,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:03.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de El Boalo convoca subvenciones en concurrencia competitiva para financiar proyectos desarrollados en el ámbito municipal. El presupuesto total asciende a 21.500 euros divididos en diferentes líneas de actuación que incluyen medio ambiente, cultura, educación, deporte y empleo.",
+  "paraQuien": "Asociaciones, entidades y colectivos sin ánimo de lucro y con personalidad jurídica propia.",
+  "cuantia": "21.500,00 euros en total, con límites por línea de 1.500 a 9.500 euros.",
+  "plazo": "El décimo quinto día hábil siguiente a la publicación de la convocatoria en el tablón de edictos.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de personalidad jurídica propia",
+   "Carecer de ánimo de lucro",
+   "Programar actividades dentro del ámbito de competencias y líneas de actuación establecidas",
+   "Desarrollar los proyectos en El Boalo, Cerceda y/o Mataelpino"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "el boalo",
+   "subvencion",
+   "asociaciones",
+   "proyectos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:32:25.399Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:14.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Cabildo Insular de Gran Canaria financia a los ayuntamientos la contratación de personal auxiliar educativo de apoyo para alumnado con necesidades educativas especiales en campamentos inclusivos durante periodos de vacaciones. El presupuesto total de la convocatoria asciende a 90.000 euros y se concede en régimen de concurrencia competitiva.",
+  "paraQuien": "Ayuntamientos de la isla de Gran Canaria.",
+  "cuantia": "Máximo de 10.000 euros por ayuntamiento, calculada mediante un módulo de 500 euros por figura auxiliar y semana a jornada completa.",
+  "plazo": "10 días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Ser un ayuntamiento de la isla de Gran Canaria.",
+   "Presentar una única solicitud por ayuntamiento junto con la documentación requerida.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No hallarse incurso en ninguna de las prohibiciones establecidas en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "educacion",
+   "campamentos",
+   "inclusivos",
+   "gran canaria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:34:10.022Z"
+ },
  "iaIntentos": 0
 }

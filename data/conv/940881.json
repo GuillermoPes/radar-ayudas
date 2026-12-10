@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:04:21.553Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia actividades y proyectos del ámbito de las políticas del Departamento de Igualdad y Feminismo de Cataluña para los ejercicios 2027 y 2028. Va dirigida a entidades sin ánimo de lucre para fomentar la igualdad y los derechos de las mujeres, con un presupuesto total de 3.600.000 euros.",
+  "paraQuien": "Entidades y federaciones de entidades constituidas legalmente que no tengan ánimo de lucro y desarrollen su actividad en Cataluña.",
+  "cuantia": "Hasta el 80% del presupuesto de la actividad, con un máximo de 30.000 euros para las sublínias E.1 y E.2, y de 12.000 euros para la sublínia E.3.",
+  "plazo": "Hasta el 14 de diciembre de 2026, inclòs.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar constituida legalmente como entidad sin ánimo de lucro y desarrollar actividades de manera real y efectiva en Cataluña.",
+   "Cumplir con los requisitos generales de las actuaciones subvencionables, incorporando perspectiva de género e interseccional.",
+   "Presentar un máximo de dos proyectos de la línea E en esta convocatoria.",
+   "Declarar un presupuesto anual executat inferior a 20.000 euros en el ejercicio anterior exclusivamente para la sublínia E3."
+  ],
+  "tags": [
+   "igualdad",
+   "feminismo",
+   "subvencion",
+   "cataluña",
+   "derechos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:30:34.689Z"
+ },
  "iaIntentos": 1
 }

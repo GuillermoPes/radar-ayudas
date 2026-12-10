@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:34.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia un premio económico al mejor Trabajo Fin de Grado en Ingeniería Química relacionado con el tratamiento de aguas. Está dirigido a estudiantes que hayan defendido su TFG en la Universidad de Castilla-La Mancha durante el curso 2025-2026. La cuantía total asciende a 600 euros.",
+  "paraQuien": "Estudiantes que hayan defendido su TFG en Ingeniería Química en la UCLM.",
+  "cuantia": "600 euros",
+  "plazo": "Desde el 5 de noviembre de 2026 hasta el 11 de noviembre de 2026",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "Haber defendido un TFG en el grado en Ingeniería Química de la UCLM en el curso 2025-2026.",
+   "Haber obtenido una puntuación igual o superior a 8 sobre 10 en el TFG.",
+   "La temática del TFG debe estar relacionada con el tratamiento de aguas.",
+   "Estar al corriente de las obligaciones legales, tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "premio",
+   "ingeniería química",
+   "universidad",
+   "castilla-la mancha",
+   "tratamiento de aguas",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:55:31.114Z"
+ },
  "iaIntentos": 0
 }

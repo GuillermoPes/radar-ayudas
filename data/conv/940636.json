@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:59.532Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión de plagas de palomas bravías en entornos urbanos y periurbanos del municipio de Almodóvar. Está destinada al Ayuntamiento de Córdoba para aplicar métodos de control éticos y eficaces. El presupuesto total de la convocatoria es de 2800 euros.",
+  "paraQuien": "Ayuntamiento de Córdoba",
+  "cuantia": "2800 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Ostentar la competencia de gestión de la fauna urbana",
+   "Estar al corriente de las obligaciones con la Corporación",
+   "Presentar la solicitud dentro del plazo establecido",
+   "Destinar la ayuda íntegramente a los gastos subvencionables del proyecto"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "plagas",
+   "cordoba",
+   "subvencion",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:39:59.772Z"
+ },
  "iaIntentos": 0
 }

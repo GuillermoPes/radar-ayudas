@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:08.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la escolarización de niños y niñas de 0 a 3 años en centros de educación infantil de titularidad privada en Cabanillas del Campo para el curso 2025/2026. Está dirigida a progenitores, tutores o guardadores legales empadronados en el municipio. La cuantía global máxima destinada es de 30.000,00 euros y cubre la diferencia entre la tarifa del centro privado y la escuela municipal.",
+  "paraQuien": "Progenitores, tutores o guardadores legales empadronados en Cabanillas del Campo con niños matriculados en centros de educación infantil privados.",
+  "cuantia": "Máximo de 30.000,00 euros en total para la convocatoria, calculada de forma mensual según el tipo de jornada y el número de hermanos.",
+  "plazo": "Diez días hábiles a partir de la publicación en el BOP de la provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronados ambos progenitores y el menor en Cabanillas del Campo al menos desde el 1 de abril de 2025.",
+   "Estar matriculado en un centro de educación infantil privado autorizado en Cabanillas del Campo para el curso 2025/2026.",
+   "Estar al corriente de las obligaciones tributarias con la Agencia Estatal, la Seguridad Social y el Ayuntamiento.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario de subvenciones."
+  ],
+  "tags": [
+   "educacion",
+   "infantil",
+   "conciliacion",
+   "ayuntamiento",
+   "cabanillas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:52:08.192Z"
+ },
  "iaIntentos": 0
 }

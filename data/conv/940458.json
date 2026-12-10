@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:34.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Peligros convoca subvenciones destinadas a financiar parcialmente el gasto de alquiler de la vivienda habitual y permanente. La ayuda está dirigida a personas físicas mayores de 18 años empadronadas en el municipio que cumplan los requisitos de ingresos y renta establecidos. La cuantía máxima es de 1.200 euros por vivienda para un periodo de 12 meses.",
+  "paraQuien": "Personas físicas mayores de 18 años empadronadas en el municipio de Peligros y arrendatarias de una vivienda en el mismo.",
+  "cuantia": "Máximo 1.200,00 euros (100 euros mensuales por vivienda durante 12 meses).",
+  "plazo": "15 días hábiles a partir del día siguiente a la publicación de la convocatoria en el BOP de Granada.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener una edad superior a 18 años en el momento de solicitar la ayuda y estar empadronado en la vivienda objeto de la subvención.",
+   "Ser arrendatario de una vivienda situada en Peligros con un contrato de una antigüedad no superior a 36 meses y una renta mensual máxima de 750 euros.",
+   "Estar al corriente de pago con el arrendador, con la Agencia Tributaria, la Seguridad Social y la Hacienda municipal.",
+   "Los ingresos de la unidad familiar no pueden superar el límite calculado mediante la fórmula de 3 veces el IPREM por el número de miembros."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "ayuntamiento",
+   "peligros",
+   "subvencion",
+   "andalucia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:46:47.293Z"
+ },
  "iaIntentos": 0
 }

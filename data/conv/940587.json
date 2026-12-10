@@ -60,6 +60,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:11.540Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia parcialmente el desarrollo de proyectos de nodos edge e infraestructuras en la nube en el marco del programa IPCEI-CIS. Está dirigida a participantes directos en dichos proyectos e incluye un presupuesto total de 15.000.000 euros en forma de ayuda a fondo perdido anticipada mediante fondos FEDER.",
+  "paraQuien": "Participantes directos en Proyectos Importantes de Interés Común Europeo de Servicios en la Nube (IPCEI-CIS), incluyendo grandes empresas, pymes y personas físicas que desarrollan actividad económica en regiones FEDER seleccionadas.",
+  "cuantia": "15.000.000 euros en total, con intensidades máximas de ayuda del 60% o 85% según la Comunidad Autónoma (Asturias, Canarias, Castilla - La Mancha, Ceuta, Galicia y Murcia).",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria en el BOE hasta las 13:00 horas del tercer día hábil.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar incluido como participante directo en la Decisión de la Comisión Europea C(2023) 8552 final de 5 de diciembre.",
+   "Cumplir con las obligaciones de la Orden ETD/1236/2023 y la normativa FEDER aplicable.",
+   "Estar al corriente de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Cumplir con los principios medioambientales de no causar un perjuicio significativo (DNSH) y protección frente al cambio climático."
+  ],
+  "tags": [
+   "edge",
+   "cloud",
+   "feder",
+   "ipcei",
+   "digitalizacion",
+   "telecomunicaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:41:59.127Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:02.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Segorbe convoca el XXXI Concurso Local de Belenes para dinamizar las fiestas navideñas premiando los mejores belenes instalados en el municipio. Los ganadores reciben una placa y una cesta con productos locales de alimentación, y todos los participantes obtienen una placa conmemorativa. El plazo de inscripción finaliza el 4 de diciembre de 2026.",
+  "paraQuien": "Personas físicas y jurídicas que instalen un belén en domicilios, colegios, comercios o sedes de Segorbe.",
+  "cuantia": "Una placa y una cesta con productos locales de alimentación para los ganadores, y una placa de participación para todos los concursantes.",
+  "plazo": "Desde el día siguiente a la publicación hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Instalar un belén en el término municipal de Segorbe.",
+   "Incluir un mínimo de tres pasajes con la escena del nacimiento obligatoria.",
+   "Presentar la solicitud y la declaración responsable (Anexo I) a través del Registro General o la sede electrónica.",
+   "Las personas jurídicas están obligadas a realizar la tramitación de forma electrónica."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "belenes",
+   "segorbe",
+   "cultura",
+   "comercio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:51:46.086Z"
+ },
  "iaIntentos": 0
 }

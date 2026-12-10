@@ -99,6 +99,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:14.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia actuaciones de modernización, adecuación, mejora y ampliación de polígonos industriales en la provincia de León. Está dirigida a ayuntamientos y personas jurídicas para proyectos de infraestructura industrial. El presupuesto total asciende a 6.000.000 de euros.",
+  "paraQuien": "Ayuntamientos y personas jurídicas en la provincia de León.",
+  "cuantia": "Presupuesto total de 6.000.000 euros.",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación en el B.O.P.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Estar al corriente de las obligaciones pecuniarias con la Diputación Provincial de León.",
+   "Presentar la memoria de la actuación y la memoria económica justificativa.",
+   "Cumplir con las medidas de difusión exigidas."
+  ],
+  "tags": [
+   "polígonos industriales",
+   "mejora",
+   "león",
+   "diputación",
+   "infraestructuras",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:42:05.059Z"
+ },
  "iaIntentos": 0
 }

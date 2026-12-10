@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:44.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas individuales de comedor escolar en el Tarragonès para el curso 2026/27. Financia entre el 70% y el 100% del coste del servicio para alumnos matriculados que cumplan ciertos requisitos socioeconómicos. El presupuesto total es de 8.922.873,35 euros.",
+  "paraQuien": "Alumnos matriculados en centros educativos de Tarragona que cumplan requisitos socioeconómicos específicos.",
+  "cuantia": "Entre el 70% y el 100% del coste del servicio de comedor escolar, sin superar el precio máximo establecido.",
+  "plazo": "Del 23 de noviembre al 4 de diciembre de 2026 (primera convocatoria) y del 15 de febrero al 26 de febrero de 2027 (segunda convocatoria).",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar matriculado en un centro educativo sostenido con fondos públicos de Cataluña.",
+   "Hacer uso del servicio de comedor escolar.",
+   "No tener el servicio de comedor con carácter preceptivo y gratuito.",
+   "Cumplir los criterios socioeconómicos y de priorización establecidos."
+  ],
+  "tags": [
+   "comedor escolar",
+   "becas",
+   "tarragona",
+   "educacion",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:50:02.220Z"
+ },
  "iaIntentos": 0
 }

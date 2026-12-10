@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:07.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda destinada al Ayuntamiento de Zuheros para financiar la gestión y control ético de plagas de palomas bravías en el municipio. Está dirigida a entidades públicas y cuenta con un presupuesto total de 1.854 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Ayuntamiento de Zuheros (personas jurídicas que no desarrollan actividad económica)",
+  "cuantia": "1854 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Diputación Provincial de Córdoba",
+   "Comunicar la obtención de otras ayudas para la misma finalidad",
+   "Cumplir con la normativa general de subvenciones",
+   "Justificar los gastos en el plazo máximo de tres meses desde la finalización del proyecto"
+  ],
+  "tags": [
+   "zuheros",
+   "cordoba",
+   "plagas",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:52:03.268Z"
+ },
  "iaIntentos": 0
 }

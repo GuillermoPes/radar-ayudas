@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:27.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica directa destinada a financiar la gestión ética de colonias felinas mediante el método CER en el municipio de La Victoria. Financia la contratación externa de servicios veterinarios, alimentación y medios de recogida de animales.",
+  "paraQuien": "Ayuntamiento de La Victoria.",
+  "cuantia": "1582 euros.",
+  "plazo": "Del 2026-11-01 al 2026-11-13.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación y obligaciones tributarias.",
+   "Aplicar el método CER para la gestión de colonias felinas.",
+   "Cumplir con las obligaciones de justificación y publicidad establecidas."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "gatos",
+   "cordoba",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:36:03.328Z"
+ },
  "iaIntentos": 0
 }

@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:39.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Paracuellos de Jarama convoca subvenciones para financiar proyectos de asociaciones de mujeres, mayores e integración social. El importe total máximo destinado es de 15.000 euros distribuidos en tres áreas de servicios sociales, mujer y mayores.",
+  "paraQuien": "Asociaciones, fundaciones y entidades sin ánimo de lucro de Paracuellos de Jarama.",
+  "cuantia": "Importe total máximo de 15.000 euros (5.000 euros por cada área: servicios sociales, mujer y mayores).",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el registro de asociaciones del Ayuntamiento de Paracuellos de Jarama.",
+   "Presentar programas, proyectos y actividades con finalidad social de interés general.",
+   "Permitir la participación de la población destinataria sin limitarse exclusivamente a personas asociadas."
+  ],
+  "tags": [
+   "paracuellos de jarama",
+   "servicios sociales",
+   "asociaciones",
+   "mujeres",
+   "mayores",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:55:56.000Z"
+ },
  "iaIntentos": 0
 }

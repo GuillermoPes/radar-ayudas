@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:06.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Salou financia proyectos, programas y actividades de carácter comunitario dirigidos a personas mayores. Está destinada a entidades sin ánimo de lucro y cuenta con un presupuesto total máximo de 5.500 euros.",
+  "paraQuien": "Entidades de personas mayores sin ánimo de lucro del municipio de Salou.",
+  "cuantia": "Importe máximo total de la convocatoria de 5.500,00 euros.",
+  "plazo": "Del 16 de noviembre de 2026 al 27 de noviembre de 2026, ambos inclusive.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Ser entidad de personas mayores sin ánimo de lucro.",
+   "Desarrollar la actividad en el término municipal de Salou.",
+   "Presentar la solicitud por medios electrónicos a través de la sede del Ayuntamiento de Salou.",
+   "Cumplir con los requisitos establecidos en las bases reguladoras."
+  ],
+  "tags": [
+   "salou",
+   "personas mayores",
+   "subvencion",
+   "comunitario",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:40:33.556Z"
+ },
  "iaIntentos": 0
 }

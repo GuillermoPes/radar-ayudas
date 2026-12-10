@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:08.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Casabermeja convoca ayudas económicas para sufragar gastos de actividades programadas y realizadas durante 2026 por asociaciones locales sin subvención nominativa. La cuantía total es de 7.000 euros a repartir a partes iguales entre los solicitantes admitidos.",
+  "paraQuien": "Asociaciones y colectivos sin ánimo de lucro del municipio de Casabermeja que no perciban subvenciones nominativas.",
+  "cuantia": "7.000 euros totales a repartir a partes iguales entre las asociaciones solicitantes admitidas.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del anuncio en el BOP Málaga.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio social en el municipio de Casabermeja.",
+   "Estar activo y al día con la documentación legal y de alta en registro.",
+   "Presentar la Memoria Justificativa de la actuación y el proyecto de actividades.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "asociaciones",
+   "casabermeja",
+   "ayudas",
+   "subvenciones",
+   "local",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:41:14.790Z"
+ },
  "iaIntentos": 0
 }

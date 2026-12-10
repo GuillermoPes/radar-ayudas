@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:30.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria ha sido anulada por el Ayuntamiento de Segorbe debido a la falta de retención de crédito para los premios. El concurso estaba dirigido a personas físicas sin actividad económica para la decoración de fachadas navideñas. Se procederá a convocar de nuevo en el futuro.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica",
+  "cuantia": "530 euros en total",
+  "plazo": "Desde el 07/11/2026 hasta el 04/12/2026",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Participar en el concurso de decoración de fachadas navideñas"
+  ],
+  "tags": [
+   "segorbe",
+   "navidad",
+   "fachadas",
+   "concurso",
+   "anulada"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:54:34.300Z"
+ },
  "iaIntentos": 0
 }

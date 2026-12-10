@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:51.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión ética y el control de plagas de palomas bravías en el municipio de El Carpio. Está destinada a entidades locales y cubre el cien por cien de la actividad mediante una subvención nominativa. El presupuesto total asignado es de 1854 euros.",
+  "paraQuien": "Ayuntamientos y personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1854 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Diputación Provincial de Córdoba",
+   "Cumplir con las condiciones establecidas en la Ley General de Subvenciones",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "plagas",
+   "cordoba",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:38:50.032Z"
+ },
  "iaIntentos": 0
 }

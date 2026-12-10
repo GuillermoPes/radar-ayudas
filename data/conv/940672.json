@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:40.535Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Marratxí financia actividades y servicios culturales en el municipio para fomentar la cultura local. Está dirigida a personas físicas y jurídicas, con o sin ánimo de lucre, que realicen actividades culturales. La cuantía máxima es de 3.000 euros por entidad o persona física, dentro de un presupuesto total de 15.000 euros.",
+  "paraQuien": "Personas físicas y jurídicas, con o sin ánimo de lucre, dedicadas al sector cultural y con domicilio en Marratxí.",
+  "cuantia": "Máximo de 3.000 euros por entidad o persona física, sobre un presupuesto total de 15.000 euros.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación de las bases en la web municipal.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Tener el domicilio o la seu social en el municipio de Marratxí.",
+   "Estar al corriente de las obligaciones tributarias con la Administración Tributaria, la Hisenda Municipal y la Seguridad Social.",
+   "Estar inscrito y actualizado en el registre municipal d'entitats ciutadanes i veïnals de Marratxí en el caso de entidades sin ánimo de lucro.",
+   "Haber realizado actividades culturales en beneficio de los ciudadanos del municipio durante el periodo subvencionable."
+  ],
+  "tags": [
+   "cultura",
+   "ayudas",
+   "marratxí",
+   "subvenciones",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:38:01.259Z"
+ },
  "iaIntentos": 0
 }

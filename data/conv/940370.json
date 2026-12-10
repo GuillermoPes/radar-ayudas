@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:12.543Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión y el control de plagas de palomas bravías en entornos urbanos y periurbanos del municipio. Está destinada a entidades locales y cubre el cien por cien del coste del proyecto mediante una subvención nominativa. Su objetivo es garantizar una convivencia armónica y un entorno saludable.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades locales.",
+  "cuantia": "1.854 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación",
+   "Comunicar otras ayudas obtenidas o solicitadas para la misma actividad",
+   "Justificar adecuadamente el uso de los fondos públicos en el plazo máximo de tres meses"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "córdoba",
+   "plagas",
+   "subvención",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:52:32.469Z"
+ },
  "iaIntentos": 0
 }

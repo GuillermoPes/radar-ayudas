@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:41.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión ética de colonias felinas mediante el método CER (Captura, Esterilización y Retorno) en el municipio de La Carlota. Está dirigida al ayuntamiento de la localidad y cuenta con un presupuesto total de 9.891 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Ayuntamientos de la provincia de Córdoba",
+  "cuantia": "9891 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación provincial",
+   "Aplicar el método CER para la gestión de colonias felinas",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "cordoba",
+   "animales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:56:04.346Z"
+ },
  "iaIntentos": 0
 }

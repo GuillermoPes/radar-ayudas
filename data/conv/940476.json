@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:27.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en especie del Ayuntamiento de Irun que consiste en la cesión temporal de uso de carpas, mesas y sillas para asociaciones vecinales. Está dotada con un presupuesto total de 14.948,10 euros y busca facilitar la realización de actividades culturales, festivas y de participación ciudadana.",
+  "paraQuien": "Asociaciones vecinales con domicilio social en Irun e inscritas en el Registro General de Asociaciones del Gobierno Vasco.",
+  "cuantia": "Cesión de un máximo de dos carpas, dos mesas y cuatro sillas por asociación vecinal.",
+  "plazo": "15 días naturales desde el día siguiente de la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa (BOG).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio social en Irun y marco de actuación en el municipio.",
+   "Estar constituidas legalmente e inscritas en el Registro General de Asociaciones del Gobierno Vasco.",
+   "Presentar la solicitud dentro del plazo establecido.",
+   "Destinar el material entregado exclusivamente a actividades propias de sus fines."
+  ],
+  "tags": [
+   "irun",
+   "asociaciones",
+   "subvencion",
+   "cesion",
+   "mobiliario",
+   "vecinal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:45:19.980Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:45.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas individuales concedidas por el Ayuntamiento de Móra la Nova para minorar la cuota mensual de asistencia a la guardería municipal 'El Comellar' durante el curso 2025/2026. Van destinadas a familias con niños matriculados y empadronados en el municipio. La cuantía varía entre 5,50 € y 29,00 € al mes según la renta familiar y el tiempo de empadronamiento.",
+  "paraQuien": "Familias con niños matriculados en la guardería municipal 'El Comellar' de Móra la Nova.",
+  "cuantia": "Entre 5,50 € y 29,00 € al mes por hijo, con un presupuesto total de 1.593 €.",
+  "plazo": "30 días naturales a partir del día siguiente de la publicación de la convocatoria en el BOPT.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronados en el municipio de Móra la Nova.",
+   "Tener al niño matriculado en la Llar d'Infants municipal 'El Comellar'.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento, AEAT y Seguridad Social.",
+   "Aportar la documentación económica o declaraciones de IRPF solicitadas."
+  ],
+  "tags": [
+   "guardería",
+   "educación",
+   "ayudas municipales",
+   "familias",
+   "móra la nova"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:56:53.708Z"
+ },
  "iaIntentos": 0
 }

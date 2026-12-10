@@ -59,6 +59,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:21.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de San Fernando destina 85.000 euros a subvencionar inversiones para la mitigación acústica en las terrazas de establecimientos de hostelería del municipio. Está dirigida a pymes y personas físicas del sector en Cádiz para facilitar el cumplimiento de la normativa ambiental.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica en el sector de la hostelería en San Fernando.",
+  "cuantia": "85.000 euros de presupuesto total.",
+  "plazo": "A los 10 días hábiles siguientes a la publicación del extracto en el BOP de la Provincia de Cádiz.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividad económica en el sector de hostelería.",
+   "Estar ubicado en el municipio de San Fernando (Cádiz).",
+   "Realizar inversiones orientadas a la mitigación acústica."
+  ],
+  "tags": [
+   "hostelería",
+   "subvención",
+   "san fernando",
+   "acústica",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:43:47.899Z"
+ },
  "iaIntentos": 0
 }

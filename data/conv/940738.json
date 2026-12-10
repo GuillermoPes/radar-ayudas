@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:17.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda destinada al Ayuntamiento de Cañete de las Torres para financiar la gestión ética de colonias felinas mediante el método CER. Cubre gastos de control higiénico-sanitario, alimentación, servicios veterinarios y mejora de medios de recogida. La cuantía total asciende a 1.886 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Ayuntamiento de Cañete de las Torres.",
+  "cuantia": "1.886 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Estar al corriente de las obligaciones tributarias y con la seguridad social",
+   "Cumplir con la normativa de gestión ética de colonias felinas"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "diputacion de cordoba",
+   "colonias felinas",
+   "metodo cer",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:34:19.142Z"
+ },
  "iaIntentos": 0
 }

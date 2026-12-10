@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:57.576Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Cornellà de Llobregat financia proyectos educativos para el curso escolar 2026/2027 en centros públicos y de formación. El presupuesto total asciende a 52.293 euros repartidos entre diferentes tipos de centros educativos. Está destinada a entidades jurídicas sin actividad económica que promuevan mejoras en la calidad educativa.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "52.293,00 euros en total, divididos en 24.048,00 euros para escuelas públicas, 23.190,00 euros para institutos públicos, 2.527,50 euros para el centro de formación de adultos y 2.527,50 euros para la escuela oficial de idiomas.",
+  "plazo": "20 días hábiles a contar desde el día siguiente de la publicación del extracto de la convocatoria en el DOGC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos establecidos en las bases reguladoras aprobadas el 12 de septiembre de 2024.",
+   "Presentar proyectos de carácter educativo que promuevan y potencien el curso escolar 2026/2027.",
+   "Justificar las subvenciones otorgadas como límite el día 28 de junio de 2027."
+  ],
+  "tags": [
+   "educación",
+   "cornellà",
+   "subvención",
+   "proyectos educativos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:51:31.824Z"
+ },
  "iaIntentos": 0
 }

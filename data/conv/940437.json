@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:42.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona a clubes deportivos locales convenidos en Zizur Mayor para la organización de escuelas de enseñanza deportiva durante el año 2027. Financia gastos de mantenimiento, personal, desplazamientos y actividades de competición con una cuantía total máxima de 183.000 euros.",
+  "paraQuien": "Clubes deportivos de Zizur Mayor convenidos que organicen escuelas de enseñanza deportiva.",
+  "cuantia": "183.000 euros",
+  "plazo": "Un mes después de la publicación del extracto en el BON",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser clubes convenidos mediante convenio con el Ayuntamiento de Zizur Mayor y haberlo cumplido en su integridad.",
+   "Estar al corriente de las obligaciones fiscales y de Seguridad Social.",
+   "No tener pendiente la justificación de importes de subvenciones recibidas en años anteriores.",
+   "Disponer de un protocolo de actuación y de la figura del delegado o delegada de protección frente a la violencia en menores y adolescentes."
+  ],
+  "tags": [
+   "deportes",
+   "zizur mayor",
+   "subvencion",
+   "clubes",
+   "navarra",
+   "escuelas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:49:36.808Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:45.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el mantenimiento y gestión ética de colonias felinas mediante el método CER en la provincia de Córdoba. Está dirigida a entidades que no desarrollan actividad económica y cuenta con un presupuesto total de 1433 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1433 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones tributarias y con la Diputación",
+   "Aplicar el método CER en la gestión de colonias felinas"
+  ],
+  "tags": [
+   "colonias felinas",
+   "diputación córdoba",
+   "método cer",
+   "ayuda local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:38:23.412Z"
+ },
  "iaIntentos": 0
 }

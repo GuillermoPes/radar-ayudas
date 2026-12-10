@@ -59,6 +59,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:11.531Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos de matrícula de microcredenciales universitarias organizadas por la Universidad de Alicante para promover la formación y mejorar la empleabilidad. Está dirigida a personas mayores de 18 años inscritas en el programa y ofrece una cuantía máxima de 300 euros por beca.",
+  "paraQuien": "Personas mayores de 18 años que se inscriban en las microcredenciales de la Universidad de Alicante.",
+  "cuantia": "Máximo de 300 euros por beca.",
+  "plazo": "Del 20 de noviembre de 2026 al 26 de noviembre de 2026.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Ser mayor de 18 años.",
+   "Estar inscrito en el Portal de becas Santander.",
+   "Estar preinscrito en una de las microcredenciales de la Universidad de Alicante."
+  ],
+  "tags": [
+   "becas",
+   "universidad",
+   "formación",
+   "alicante",
+   "microcredenciales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:52:28.132Z"
+ },
  "iaIntentos": 0
 }

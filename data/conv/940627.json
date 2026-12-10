@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:02.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión ética de colonias felinas mediante el método CER (Captura, Esterilización y Retorno) en Dos Torres. Está dirigida a entidades locales o jurídicas sin actividad económica para cubrir gastos veterinarios, de alimentación y control higiénico-sanitario. El presupuesto total asciende a 1596 euros aportados por la Diputación Provincial de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades locales.",
+  "cuantia": "1596 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Diputación Provincial de Córdoba.",
+   "Destinar la cuantía íntegramente a los gastos subvencionables del método CER.",
+   "Cumplir con las obligaciones de justificación y publicidad establecidas en la convocatoria.",
+   "Comunicar la obtención de otras ayudas o subvenciones para la misma finalidad."
+  ],
+  "tags": [
+   "colonias felinas",
+   "método cer",
+   "córdoba",
+   "diputación",
+   "bienestar animal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:40:16.770Z"
+ },
  "iaIntentos": 0
 }

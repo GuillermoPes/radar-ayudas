@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:40.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención nominativa financia la organización del evento deportivo Costa Blanca Trails 2026. Está destinada exclusivamente al Club de Montaña Reto 8000. La cuantía máxima concedida es de 40.000,00 euros.",
+  "paraQuien": "Club de Montaña Reto 8000.",
+  "cuantia": "40.000,00 euros.",
+  "plazo": "Del 04-05-2026 al 06-11-2026.",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Estar consignado en el presupuesto vigente como subvención nominativa.",
+   "Realizar la actividad directamente sin subcontratación parcial ni total.",
+   "Justificar la ejecución de la actividad y remitir la documentación en el plazo establecido.",
+   "Dar publicidad a la financiación de la Diputación Provincial de Alicante."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "alicante",
+   "evento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:56:00.773Z"
+ },
  "iaIntentos": 0
 }

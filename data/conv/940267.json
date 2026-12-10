@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:51.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica directa destinada a la gestión y control ético de plagas de palomas bravías en entornos urbanos y periurbanos de Priego de Córdoba. Financia íntegramente la contratación externa de servicios especializados y medidas de control poblacional. Está dirigida a entidades locales y no contempla actividad económica para autónomos.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y ayuntamientos.",
+  "cuantia": "5006 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "No hallarse incurso en ninguna de las prohibiciones de la Ley General de Subvenciones",
+   "Presentar la solicitud dentro del plazo establecido",
+   "Aportar la documentación justificativa requerida"
+  ],
+  "tags": [
+   "subvencion",
+   "priego de cordoba",
+   "diputacion de cordoba",
+   "control de plagas",
+   "ayuntamiento",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:57:28.620Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:30.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Rueda dirigidas a familias para financiar la adquisición de material escolar en el segundo ciclo de Educación Infantil (hasta 125 euros) y libros de texto en Educación Primaria (hasta 200 euros). El presupuesto máximo total es de 3.200 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Progenitores o representantes legales del alumnado matriculado en Educación Infantil o Primaria en el curso 2026/2027.",
+  "cuantia": "Máximo de 125 euros por alumno de Infantil y 200 euros por alumno de Primaria.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Valladolid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Rueda.",
+   "Estar matriculado en el segundo ciclo de Educación Infantil o en el colegio público Nuestra Señora de la Asunción en Educación Primaria durante el curso 2026/2027.",
+   "Acreditar el gasto mediante factura o documento equivalente y justificante de pago.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas escolares",
+   "educacion infantil",
+   "educacion primaria",
+   "material escolar",
+   "ayuntamiento de rueda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:45:57.215Z"
+ },
  "iaIntentos": 0
 }

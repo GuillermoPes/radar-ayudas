@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:00.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia parcialmente los gastos de terapias específicas realizadas durante 2026 para menores con diversidad funcional. Está dirigida a familias con menores de 0 a 17 años en Azuqueca de Henares y ofrece ayudas de hasta 300, 400 o 500 euros según baremo.",
+  "paraQuien": "Familias con menores de 0 a 17 años con diversidad funcional en Azuqueca de Henares.",
+  "cuantia": "Hasta 300 €, 400 € o 500 € por persona beneficiaria según criterios de valoración.",
+  "plazo": "10 días naturales desde el día siguiente de la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Contar con menor o menores entre 0 y 17 años con más de un 33% de discapacidad y/o grado de dependencia.",
+   "Haber realizado durante el año 2026 una o varias de las terapias subvencionadas.",
+   "Ser titular de la Tarjeta Ciudadana de Azuqueca de Henares.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y por reintegro de subvenciones."
+  ],
+  "tags": [
+   "terapias",
+   "diversidad funcional",
+   "ayuntamiento de azuqueca",
+   "menores",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T04:00:43.326Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:00.541Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión ética de colonias felinas en Castro del Río mediante la aplicación del método CER. Está destinada a entidades sin actividad económica y cuenta con un presupuesto total de 5.181 euros aportados por la Diputación de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y ayuntamientos.",
+  "cuantia": "5.181 euros",
+  "plazo": "Del 1 de noviembre al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con las obligaciones con la Diputación Provincial de Córdoba",
+   "Destinar los fondos exclusivamente al mantenimiento de colonias felinas y método CER",
+   "Justificar los gastos en el plazo máximo de tres meses desde la finalización"
+  ],
+  "tags": [
+   "colonias felinas",
+   "castro del rio",
+   "diputacion de cordoba",
+   "metodo cer",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:40:02.819Z"
+ },
  "iaIntentos": 0
 }

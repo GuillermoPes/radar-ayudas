@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:22.534Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Sant Pere de Riudebitlles destinada a reducir los gastos de transporte para estudiantes que cursan estudios post-obligatorios fuera del municipio. La cuantía máxima es de 45 euros para centros situados hasta 25 km y de 90 euros para más de 25 km, con un presupuesto total de 1.500 euros.",
+  "paraQuien": "Personas físicas entre 16 y 25 años empadronadas en Sant Pere de Riudebitlles que cursan estudios post-obligatorios fuera del municipio.",
+  "cuantia": "Máximo de 45 euros para desplazamientos de hasta 25 km y de 90 euros para desplazamientos de más de 25 km.",
+  "plazo": "Del 9 de noviembre de 2026 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Tener entre 16 y 25 años y estar empadronado en Sant Pere de Riudebitlles.",
+   "Cursar estudios formales o reglados de carácter post-obligatorio en un centro público fuera del municipio.",
+   "Utilizar transporte público o privado para los desplazamientos habituales.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "becas",
+   "sant pere de riudebitlles",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:43:56.016Z"
+ },
  "iaIntentos": 0
 }

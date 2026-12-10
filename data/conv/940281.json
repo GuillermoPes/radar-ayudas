@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:48.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso de fotografía turística en Montilla que premia imágenes sobre el patrimonio, cultura y mundo del vino local. Dirigido a personas mayores de edad, tanto profesionales como amateurs. Los premios varían entre 200 y 800 euros más trofeo.",
+  "paraQuien": "Personas mayores de edad, profesionales o amateurs, que no desarrollen actividad económica relacionada.",
+  "cuantia": "2.000,00 € en total distribuidos en varios premios (premios por modalidad de 200€ a 600€ y premio especial de 800€).",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Ser mayor de edad.",
+   "Presentar un máximo de 4 fotografías realizadas dentro del término municipal de Montilla entre el 2 de noviembre de 2025 y el 30 de noviembre de 2026.",
+   "Enviar las obras exclusivamente a través del formulario online habilitado en formato JPG (máximo 10 MB por archivo).",
+   "No incorporar elementos generados mediante Inteligencia Artificial."
+  ],
+  "tags": [
+   "fotografía",
+   "turismo",
+   "montilla",
+   "cultura",
+   "vino",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:57:17.928Z"
+ },
  "iaIntentos": 0
 }

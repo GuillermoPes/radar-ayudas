@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:05.538Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de El Cuervo de Sevilla convoca el Concurso de Escaparates Navideños 2026 para premiar la decoración navideña de los establecimientos comerciales locales. Cuenta con un presupuesto total de 500 euros destinado a pymes y personas físicas que desarrollen actividades comerciales en el municipio.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad comercial en El Cuervo de Sevilla.",
+  "cuantia": "Presupuesto total de la convocatoria de 500 euros.",
+  "plazo": "Desde el día siguiente a la publicación de las bases hasta el 04/12/2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Disponer de un establecimiento en El Cuervo de Sevilla.",
+   "Desarrollar una actividad comercial dentro del sector correspondiente.",
+   "Presentar la solicitud de inscripción debidamente cumplimentada."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "sevilla",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:40:29.323Z"
+ },
  "iaIntentos": 0
 }

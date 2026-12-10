@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:30.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión ética de colonias felinas en el municipio de Baena mediante el método CER. Está destinada a entidades jurídicas sin actividad económica y cuenta con un presupuesto de 12.539 euros aportados por la Diputación de Córdoba.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades locales.",
+  "cuantia": "12.539 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones fiscales y con la corporación",
+   "Aplicar el método CER para la gestión de colonias felinas",
+   "Justificar los gastos en el plazo máximo de tres meses tras la finalización"
+  ],
+  "tags": [
+   "baena",
+   "colonias felinas",
+   "diputacion de cordoba",
+   "metodo cer",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:36:11.580Z"
+ },
  "iaIntentos": 0
 }

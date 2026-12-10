@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:17.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Foral de Bizkaia financia parcialmente los gastos de preproducción, producción y promoción de proyectos audiovisuales realizados durante 2026. Está dirigida a pymes y personas físicas que actúan como productoras en el sector. El presupuesto total asciende a 500.000 euros.",
+  "paraQuien": "PYMEs y personas físicas que actúan como productoras audiovisuales con domicilio o sede en Bizkaia.",
+  "cuantia": "Hasta el 50% del presupuesto depurado, con límites máximos según la modalidad (por ejemplo, hasta 40.000 euros en preproducción o producción general, ampliables a 50.000 euros si es íntegramente en euskera).",
+  "plazo": "Cinco (5) días hábiles contados a partir del día siguiente al de la publicación del decreto en el Boletín Oficial de Bizkaia (BOB).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio social y/o fiscal en el Territorio Histórico de Bizkaia.",
+   "Tener como objeto social la producción audiovisual y estar de alta en el epígrafe I.A.E. 961.1.",
+   "Presentar una única solicitud por modalidad que contenga un solo proyecto.",
+   "Acreditar el cumplimiento de obligaciones tributarias y de Seguridad Social."
+  ],
+  "tags": [
+   "audiovisual",
+   "bizkaia",
+   "cine",
+   "subvencion",
+   "cultura",
+   "produccion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:43:03.055Z"
+ },
  "iaIntentos": 0
 }

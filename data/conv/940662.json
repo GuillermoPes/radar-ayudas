@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:47.537Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia una beca de iniciación a la investigación en la Universitat Jaume I para colaborar en un proyecto de ciencia de materiales y química inorgánica. Está dirigida a estudiantes del máster específico de la universidad y ofrece una retribución bruta de 698,50 euros mensuales durante seis meses.",
+  "paraQuien": "Estudiantado de la Universitat Jaume I del Máster en Química Aplicada y Farmacológica.",
+  "cuantia": "698,50 euros brutos mensuales por una duración prevista de 6 meses y un presupuesto global de 4.271,50 euros.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente de la publicación del extracto de la convocatoria en el Diari Oficial de la Generalitat Valenciana (DOGV).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar cursando el Máster en Química Aplicada y Farmacológica de la Universitat Jaume I sin haber superado todos los créditos de la titulación.",
+   "Poseer la nacionalidad española, ser nacional de un estado miembro de la UE o disponer de permiso de residencia o estudios en España en vigor.",
+   "No mantener una relación laboral con la Universitat Jaume I ni recibir otras becas o ayudas incompatibles.",
+   "Presentar la solicitud y la documentación acreditativa a través del Registro Electrónico de la Universitat Jaume I dentro del plazo establecido."
+  ],
+  "tags": [
+   "beca investigacion",
+   "universitat jaume i",
+   "quimica",
+   "comunidad valenciana",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:38:38.257Z"
+ },
  "iaIntentos": 0
 }

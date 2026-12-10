@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:01.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso de decoración de fachadas organizado por el Ayuntamiento de Náquera premia la ambientación navideña de balcones, ventanas, comercios y asociaciones locales. La ayuda se otorga en especie mediante lotes de productos navideños para los ganadores de las diferentes categorías. El presupuesto total máximo destinado a la iniciativa es de 600 euros.",
+  "paraQuien": "Personas físicas, asociaciones locales y comercios ubicados en Náquera.",
+  "cuantia": "Máximo de 600 euros en total, con lotes de productos valorados entre 40 y 80 euros por premio según la categoría.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación de las bases y la convocatoria en el BOPV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Realizar el montaje de decoración navideña en balcón, ventana, puerta, fachada, jardín o local dentro del término municipal de Náquera.",
+   "Presentar la solicitud mediante el modelo oficial en el Registro de Entrada del Ayuntamiento o por los medios previstos en la Ley 39/2015.",
+   "Tratándose de asociaciones, estar inscritas en el registro municipal de asociaciones."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "comercios",
+   "fachadas",
+   "subvencion",
+   "náquera"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:40:11.275Z"
+ },
  "iaIntentos": 0
 }

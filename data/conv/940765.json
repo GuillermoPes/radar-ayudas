@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:08.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia un convenio de colaboración para la gestión y control de plagas de palomas bravías en Villanueva del Rey. Está destinada a entidades jurídicas sin actividad económica para cubrir los costes de los métodos éticos de control poblacional. El presupuesto total asignado es de 1.854 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1.854 euros",
+  "plazo": "Del 1 de noviembre al 13 de noviembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolle actividad económica.",
+   "Estar al corriente de las obligaciones tributarias y con la seguridad social.",
+   "Cumplir con la normativa aplicable para la subvención nominativa."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "córdoba",
+   "plagas",
+   "subvención",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:33:15.286Z"
+ },
  "iaIntentos": 0
 }

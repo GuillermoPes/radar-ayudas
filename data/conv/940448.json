@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:38.539Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a cubrir el coste anual de la matrícula y la estancia en residencia universitaria para estudiantes del Grado en Ingeniería Minera y Energética en Almadén. El presupuesto total de la convocatoria asciende a 70.000 euros para el curso 2026-2027.",
+  "paraQuien": "Estudiantes con residencia en Hispanoamérica, Guinea Ecuatorial o españoles empadronados en Ciudad Real que cursen el grado indicado.",
+  "cuantia": "Hasta un máximo de 7.000 euros por estudiante.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la fecha de publicación del extracto de la convocatoria en el DOCM.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Tener residencia en Hispanoamérica, Guinea Ecuatorial o estar empadronado en la provincia de Ciudad Real.",
+   "Formalizar la matrícula de Grado en Ingeniería Minera y Energética en la Escuela de Ingeniería Minera e Industrial de Almadén.",
+   "No estar en posesión o disposición legal de obtener un título universitario oficial en España.",
+   "Estar al corriente de las obligaciones legales, tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "becas",
+   "educacion",
+   "universidad",
+   "ingenieria",
+   "castilla-la mancha",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:48:51.451Z"
+ },
  "iaIntentos": 0
 }

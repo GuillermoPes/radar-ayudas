@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:54.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda directa concedida por la Diputación Provincial de Córdoba para financiar la gestión ética de colonias felinas mediante el método CER. Está dirigida a entidades públicas y no económicas locales para cubrir gastos higiénico-sanitarios y veterinarios.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, específicamente administraciones locales de la provincia de Córdoba.",
+  "cuantia": "1084 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación Provincial.",
+   "Cumplir con la normativa de la Ley General de Subvenciones.",
+   "Destinar íntegramente la ayuda a la finalidad prevista de gestión de colonias felinas."
+  ],
+  "tags": [
+   "colonias felinas",
+   "diputacion cordoba",
+   "metodo cer",
+   "ayuda local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:39:07.479Z"
+ },
  "iaIntentos": 0
 }

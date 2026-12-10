@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:29.529Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del III Concurso de Canción Andaluza de Alcalá de Guadaíra. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 4.200 euros en premios artísticos.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "4.200 euros en total, distribuidos en cuatro premios principales de hasta 2.000 euros y premios de consolación.",
+  "plazo": "Sin plazo de solicitud especificado.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Participar en el concurso de copla y canción andaluza.",
+   "Cumplir con las bases reguladoras aprobadas por el Ayuntamiento."
+  ],
+  "tags": [
+   "cultura",
+   "musica",
+   "copla",
+   "premios",
+   "sevilla",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:36:06.764Z"
+ },
  "iaIntentos": 0
 }

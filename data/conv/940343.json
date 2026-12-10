@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:26.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia una beca de colaboración de carácter formativo para un estudiante de doctorado en criminología. La ayuda apoya tareas de investigación en dos proyectos del Centro de Investigación en Criminología de la UCLM en Albacete. El importe bruto mensual es de 514,45 euros.",
+  "paraQuien": "Estudiantes matriculados en el Doctorado en Criminología de la UCLM durante el curso 2026/2027.",
+  "cuantia": "514,45 euros mensuales brutos.",
+  "plazo": "Desde la firma de la convocatoria hasta las 14 horas del 11 de noviembre de 2026.",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "Estar matriculado/a en enseñanza oficial de Doctorado en Criminología de la UCLM en el curso 2026/2027.",
+   "No estar en posesión o disposición legal de obtener un título universitario oficial, salvo el requerido para el acceso.",
+   "No estar incurso/a en prohibiciones de la Ley General de Subvenciones ni haber renunciado previamente a una beca similar sin causa.",
+   "Estar al corriente de obligaciones tributarias y no haber superado el límite de 22 meses de disfrute previo de becas de colaboración en la UCLM."
+  ],
+  "tags": [
+   "beca",
+   "doctorado",
+   "criminologia",
+   "uclm",
+   "investigacion",
+   "castilla la mancha"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:53:58.912Z"
+ },
  "iaIntentos": 0
 }

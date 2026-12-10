@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:49.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión ética y el control de plagas de palomas bravías en entornos urbanos y periurbanos del municipio de Obejo. Está destinada a entidades sin actividad económica y cuenta con un presupuesto total de 1.854 euros aportado íntegramente por la Diputación Provincial de Córdoba. El plazo de presentación de solicitudes finaliza el 13 de noviembre de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y ayuntamientos.",
+  "cuantia": "1854 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación y obligaciones tributarias.",
+   "Cumplir con las condiciones establecidas en la Ley General de Subvenciones.",
+   "No superar el 100% del coste total de la actividad al acumular otras ayudas."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "control de plagas",
+   "córdoba",
+   "subvención",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:50:53.101Z"
+ },
  "iaIntentos": 0
 }

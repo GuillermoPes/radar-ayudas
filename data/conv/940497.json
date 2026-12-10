@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:26.528Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de la Universidad de Granada para la movilidad internacional y estancias formativas durante el curso académico 2026/2027. Va dirigida a estudiantes universitarios para cubrir gastos en destinos internacionales específicos. La cuantía varía según el destino y la facultad de adscripción.",
+  "paraQuien": "Estudiantes universitarios de la Universidad de Granada",
+  "cuantia": "Variable según destino, entre 350 euros y 1000 euros totales por ayuda incluyendo el Plan Propio y la aportación del centro",
+  "plazo": "Del 13 de noviembre de 2026 al 25 de noviembre de 2026",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Estar matriculado en los estudios correspondientes en la Universidad de Granada",
+   "Cumplir con los créditos ECTS mínimos exigidos según la titulación",
+   "Acreditar el nivel de idioma requerido en cada destino",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "becas",
+   "movilidad",
+   "internacional",
+   "universidad",
+   "granada",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:45:12.142Z"
+ },
  "iaIntentos": 0
 }

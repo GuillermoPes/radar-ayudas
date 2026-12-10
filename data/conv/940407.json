@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:54.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión y control de plagas de palomas bravías en entornos urbanos y periurbanos del municipio de La Victoria. Está dirigida a entidades públicas y financia el cien por cien del proyecto con un presupuesto total de 1.854 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, específicamente el Ayuntamiento.",
+  "cuantia": "1.854 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones con la Corporación Provincial",
+   "Comunicar otras ayudas obtenidas o solicitadas"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "córdoba",
+   "plagas",
+   "subvención",
+   "agrícola"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:51:23.130Z"
+ },
  "iaIntentos": 0
 }

@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:42.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Amposta financia proyectos de mejora escolar y de menjador escolar para AMPA y AFA de centros educativos públicos y concertados. El presupuesto total asciende a 34.500,00 euros distribuidos en líneas específicas según la tipología del centro.",
+  "paraQuien": "Asociaciones de madres y padres de alumnos (AMPA) y asociaciones de familias de alumnos (AFA) de centros educativos públicos y concertados de educación infantil y primaria de Amposta.",
+  "cuantia": "Entre 3.000 y 6.750 euros según la línea y el porcentaje de becas comedor, o 6.000 euros fijos para escuelas rurales.",
+  "plazo": "A partir del día siguiente de la publicación en el BOPT y hasta el 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Implementarse en centros educativos de infantil y primaria del término municipal de Amposta.",
+   "Promover rutinas y hábitos alimentarios saludables entre el alumnado.",
+   "Contemplar la inclusión de todo el alumnado en el espacio mediodía.",
+   "Presentar un proyecto de menjador escolar que se ajuste a las finalidades de la convocatoria."
+  ],
+  "tags": [
+   "educacion",
+   "menjador escolar",
+   "amposta",
+   "subvencion",
+   "ampa",
+   "afa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:56:10.692Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:23.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la gestión y control ético de plagas de palomas bravías en entornos urbanos y periurbanos del municipio. Está dirigida al Ayuntamiento de La Carlota para cubrir los costes de contratación de servicios especializados. El presupuesto total asignado es de 2800 euros.",
+  "paraQuien": "Ayuntamiento de La Carlota.",
+  "cuantia": "2800 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación Provincial.",
+   "Cumplir con los requisitos de la Ley General de Subvenciones.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "plagas",
+   "palomas",
+   "cordoba",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:53:32.306Z"
+ },
  "iaIntentos": 0
 }

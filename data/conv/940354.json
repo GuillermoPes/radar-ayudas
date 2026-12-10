@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:19.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia la actividad 'Digital Builders' organizada por el Aula NTT DATA-UCLM y la Escuela Superior de Informática. Va dirigida a personas físicas que no desarrollan actividad económica en Castilla-La Mancha. El presupuesto total es de 1500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1500 euros",
+  "plazo": "Del 5 de noviembre de 2026 al 12 de noviembre de 2026",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Participar en la actividad Digital Builders"
+  ],
+  "tags": [
+   "premios",
+   "educación",
+   "castilla-la mancha",
+   "uclm",
+   "ntt data"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:52:57.968Z"
+ },
  "iaIntentos": 0
 }

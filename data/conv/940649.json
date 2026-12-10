@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:56.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la gestión de plagas de palomas bravías en entornos urbanos y periurbanos mediante métodos éticos y eficaces. Está dirigida a entidades públicas y cuenta con un presupuesto total de 5006 euros aportados íntegramente por la Diputación Provincial de Córdoba. El plazo de presentación de solicitudes finaliza el 13 de noviembre de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y ayuntamientos de la provincia de Córdoba.",
+  "cuantia": "5006 euros",
+  "plazo": "Del 1 de noviembre de 2026 al 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación provincial.",
+   "Cumplir con la Ley General de Subvenciones.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "diputacion cordoba",
+   "ayudas locales",
+   "gestion de plagas",
+   "medio ambiente",
+   "salud publica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:39:50.519Z"
+ },
  "iaIntentos": 0
 }

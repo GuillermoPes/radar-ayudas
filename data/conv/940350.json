@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:22.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Benidorm destinadas a financiar clases de refuerzo escolar para alumnado de Educación Primaria y Secundaria Obligatoria durante el primer semestre de 2027. La cuantía máxima es de 50 euros mensuales por alumno, abonados directamente a la academia colaboradora.",
+  "paraQuien": "Familias de escolares de 2º y 3r ciclo de Educación Primaria y E.S.O. en centros de Benidorm.",
+  "cuantia": "Máximo de 50 euros mensuales por alumno/a entre enero y junio de 2027.",
+  "plazo": "Del 18 de noviembre al 2 de diciembre de 2026.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Estar empadronados y residir en Benidorm de forma ininterrumpida antes del 1 de septiembre de 2025.",
+   "Disponer de un informe positivo del Equipo de Orientación del centro educativo.",
+   "No superar los umbrales máximos de renta familiar del ejercicio 2025.",
+   "Estar matriculado en centros educativos de Benidorm sostenidos con fondos públicos."
+  ],
+  "tags": [
+   "educacion",
+   "refuerzo escolar",
+   "benidorm",
+   "ayudas",
+   "primaria",
+   "secundaria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:53:28.023Z"
+ },
  "iaIntentos": 0
 }

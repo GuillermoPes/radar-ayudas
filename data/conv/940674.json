@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:39.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda destinada a financiar la gestión ética de colonias felinas aplicando el método CER (Captura, Esterilización y Retorno). Está dirigida al Ayuntamiento de Almodóvar a través de la Diputación Provincial de Córdoba. El presupuesto total de la convocatoria asciende a 5483 euros.",
+  "paraQuien": "Ayuntamiento de Almodóvar",
+  "cuantia": "5483 euros",
+  "plazo": "Del 01/11/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Corporación provincial",
+   "Aplicar el método CER para el control de colonias felinas",
+   "Cumplir con las obligaciones de justificación y publicidad de los fondos"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "colonias felinas",
+   "método cer",
+   "diputación córdoba",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:37:46.534Z"
+ },
  "iaIntentos": 0
 }

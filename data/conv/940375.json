@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:09.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del II Certamen de Poesía contra la violencia hacia las mujeres \"Francisca de Pedraza\" del Ayuntamiento de Alcalá de Henares. Financia obras literarias inéditas que traten sobre la sensibilización contra la violencia machista. Destinado a personas mayores de edad con premios económicos de entre 150 y 600 euros.",
+  "paraQuien": "Personas físicas mayores de edad.",
+  "cuantia": "Primer premio de 600 euros, segundo premio de 300 euros y tercer premio de 150 euros.",
+  "plazo": "Del 7 de noviembre de 2026 al 22 de noviembre de 2026.",
+  "finSolicitud": "2026-11-22",
+  "requisitos": [
+   "Ser mayor de edad.",
+   "Presentar un poema original e inédito redactado en castellano.",
+   "Prohibición expresa del uso de herramientas de Inteligencia Artificial Generativa.",
+   "Extensión del poema entre 14 y 60 versos."
+  ],
+  "tags": [
+   "poesía",
+   "cultura",
+   "igualdad",
+   "premios",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:52:23.726Z"
+ },
  "iaIntentos": 0
 }

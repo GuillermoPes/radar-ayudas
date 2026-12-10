@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:49.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financiada por la Diputación Provincial de Córdoba está dirigida a personas jurídicas que no desarrollan actividad económica para la gestión ética de colonias felinas mediante el método CER. El presupuesto total asciende a 11.547 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "11547 euros",
+  "plazo": "Del 2026-11-01 al 2026-11-13",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la corporación",
+   "No superar el 100% del coste total con la acumulación de otras ayudas",
+   "Comunicar en la solicitud otras ayudas obtenidas o solicitadas"
+  ],
+  "tags": [
+   "colonias felinas",
+   "diputación córdoba",
+   "método cer",
+   "subvención nominativa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:57:24.392Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:18.530Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Cabildo de Gran Canaria financia la pérdida de ingresos provocada por el incremento de los costes de los insumos debido a la crisis en Oriente Próximo. Está dirigida a titulares de explotaciones ganaderas en la isla para ayudar a mantener su viabilidad. La cuantía mínima es de 1.000 euros por beneficiario, pudiendo alcanzar un máximo de 50.000 euros.",
+  "paraQuien": "Titulares de explotaciones ganaderas en Gran Canaria con un censo mínimo de 3 UGM.",
+  "cuantia": "Mínimo de 1.000 euros por solicitante y máximo de 50.000 euros, calculados según las unidades de ganado mayor.",
+  "plazo": "Diez días hábiles a contar a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Ser titular de una explotación ganadera inscrita y actualizada en el Registro de Explotaciones Ganaderas de Canarias a 28 de febrero de 2026.",
+   "Tener un censo mínimo de 3 unidades de ganado mayor (UGM) a fecha de septiembre de 2026.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "No superar el límite de 50.000 euros en ayudas de minimis en el periodo de tres años."
+  ],
+  "tags": [
+   "ganadería",
+   "gran canaria",
+   "subvención",
+   "crisis",
+   "sector primario",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:34:27.729Z"
+ },
  "iaIntentos": 0
 }

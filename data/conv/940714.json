@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:20.534Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia el Concurs de Cartells de Festes 2026 convocado por el Ajuntament de Castelló mediante un procedimiento de concurrencia competitiva. Está destinada a personas físicas que no desarrollan actividad económica, con un presupuesto total de 500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "500 euros en total",
+  "plazo": "Desde el 2026-04-01 hasta el 2026-06-30",
+  "finSolicitud": "2026-06-30",
+  "requisitos": [
+   "Participar en el concurso de carteles de fiestas 2026",
+   "Cumplir con lo establecido en las bases de la convocatoria",
+   "Ser persona física sin actividad económica"
+  ],
+  "tags": [
+   "cartel",
+   "fiestas",
+   "cultura",
+   "subvencion",
+   "castello"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T03:34:49.641Z"
+ },
  "iaIntentos": 0
 }
