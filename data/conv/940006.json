@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:01.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Granada convoca subvenciones destinadas a la adquisición o alquiler de elementos decorativos de simbología navideña, carrozas y vestimentas para entidades locales en riesgo de despoblación. La ayuda financia hasta 3.700 euros por entidad local beneficiaria para fomentar la dinamización social y económica.",
+  "paraQuien": "Municipios y entidades locales autónomas (ELAS) de la provincia de Granada en riesgo de despoblación.",
+  "cuantia": "Hasta un máximo de 3.700 euros por entidad local.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Pertenecer a municipios o ELAS de la provincia de Granada con población inferior a 2.000 habitantes y disminución demográfica o incremento inferior al 1%, o población inferior a 1.000 habitantes.",
+   "Presentar una única solicitud por entidad local para la actuación de promoción navideña 2026.",
+   "Utilizar los modelos normalizados facilitados por la Diputación de Granada.",
+   "Disponer de firma electrónica para la tramitación a través de la sede electrónica."
+  ],
+  "tags": [
+   "navidad",
+   "granada",
+   "despoblacion",
+   "ayuntamientos",
+   "subvencion",
+   "iluminacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:38:31.436Z"
+ },
  "iaIntentos": 0
 }

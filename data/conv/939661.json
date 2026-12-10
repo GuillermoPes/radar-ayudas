@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:39.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas directas del Ayuntamiento de Sedaví destinadas a sufragar parcialmente los gastos de obras ya ejecutadas para reparar los daños en portales o zaguanes de edificios residenciales plurifamiliares causados por la DANA. Va dirigida a comunidades de propietarios con un límite máximo de 10.000 euros por solicitud.",
+  "paraQuien": "Comunidades de propietarios de edificios residenciales plurifamiliares situados en Sedaví.",
+  "cuantia": "Máximo de 10.000 € por solicitud, dentro de un crédito total de 311.000 €.",
+  "plazo": "Diez días naturales a contar desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una comunidad de propietarios de un edificio residencial plurifamiliar en Sedaví.",
+   "Haber ejecutado y pagado las obras de reparación en portales o zaguanes dañados directamente por la DANA del 29 de octubre de 2024.",
+   "Presentar la solicitud en modelo oficial junto al título habilitante, reportaje fotográfico y factura pagada.",
+   "Acreditar la afectación por el temporal conforme a las bases reguladoras."
+  ],
+  "tags": [
+   "dana",
+   "sedavi",
+   "comunidad de propietarios",
+   "obras",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:46:44.225Z"
+ },
  "iaIntentos": 0
 }

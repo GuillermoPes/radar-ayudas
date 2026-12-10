@@ -1,0 +1,74 @@
+{
+ "id": "947625",
+ "slug": "convocatoria-del-vi-certamen-de-cine-corto-de-tres-cantos-947625",
+ "titulo": "CONVOCATORIA DEL VI CERTAMEN DE CINE CORTO DE TRES CANTOS",
+ "organo": "AYUNTAMIENTO DE TRES CANTOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2026-12-04",
+ "finSolicitud": "2027-01-11",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 11200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2025/12/30/BOCM-20251230-100.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947625",
+ "documentos": [
+  {
+   "id": "1573160",
+   "nombre": "BASES CINE CORTO TC 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573160"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:03.800Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Tres Cantos convoca el VI Certamen de Cine Corto para premiar obras audiovisuales originales de creadores y pymes del sector. La dotación presupuestaria total es de 11.200 euros repartidos en diferentes categorías y premios.",
+  "paraQuien": "Personas físicas mayores de 18 años y pymes del sector audiovisual con domicilio fiscal o social en España.",
+  "cuantia": "11.200,00 euros en total, con premios individuales que van desde los 600 euros hasta los 4.000 euros según la categoría.",
+  "plazo": "Desde el día siguiente a la publicación de las bases hasta el 11 de enero de 2027.",
+  "finSolicitud": "2027-01-11",
+  "requisitos": [
+   "Obras originales de tema libre y una duración máxima de 30 minutos.",
+   "Trabajos realizados entre el 1 de enero de 2025 y la fecha de inscripción.",
+   "Formato de archivo .mp4 con códec de vídeo H264 y audio AAC.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cine",
+   "cortometrajes",
+   "cultura",
+   "premios",
+   "tres cantos",
+   "audiovisual"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:23:03.777Z"
+ },
+ "iaIntentos": 0
+}

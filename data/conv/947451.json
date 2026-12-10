@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-09T19:13:21.793Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia y premia experiencias educativas innovadoras y pedagógicas con un total de 6.000 euros. Está destinada a personas físicas que no desarrollan actividad económica en el ámbito educativo. El importe principal es de 5.000 euros distribuidos entre el autor y el centro.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "6.000 euros en total (5.000 euros para el premio principal y 1.000 euros para posibles accèssits).",
+  "plazo": "Del 13 de enero de 2027 al 26 de febrero de 2027, ambos inclusive.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Presentar un proyecto educativo innovador inédito escrito en catalán.",
+   "El trabajo debe tener una extensión mínima de 30 páginas y máxima de 100.",
+   "Garantizar el anonimato absoluto sin referencias explícitas a autores, centros o población.",
+   "Aportar los documentos obligatorios en formato PDF según las especificaciones de nomenclatura."
+  ],
+  "tags": [
+   "educación",
+   "premios",
+   "innovación",
+   "figueres",
+   "girona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:31:55.143Z"
+ },
  "iaIntentos": 2
 }

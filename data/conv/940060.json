@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:47.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Álora para la exhibición de arado de la anualidad 2026. Ofrece un obsequio de 100 euros a todos los participantes hasta un máximo de 3.000 euros totales, además de trofeos para el gañán de mayor y menor edad.",
+  "paraQuien": "Personas físicas que participen en la exhibición con yunta y animales.",
+  "cuantia": "100 euros por participante, con un límite presupuestario total de 3.000 euros.",
+  "plazo": "Inscripción el mismo día de la exhibición, el 7 de noviembre de 2026.",
+  "finSolicitud": "2026-11-07",
+  "requisitos": [
+   "Estar provisto de una yunta compuesta por un arado con su yugo y los animales correspondientes.",
+   "Inscribirse antes de que comience la exhibición el día 7 de noviembre de 2026.",
+   "Respetar el límite máximo de 30 participantes."
+  ],
+  "tags": [
+   "agricultura",
+   "arado",
+   "ayuntamiento",
+   "malaga",
+   "premio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:19.577Z"
+ },
  "iaIntentos": 0
 }

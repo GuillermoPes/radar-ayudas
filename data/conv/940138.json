@@ -57,6 +57,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:19.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Almería convoca el Concurso Local de Belenes de la Navidad 2026/2027 para fomentar la tradición belenística y el realce de las fiestas navideñas. Está dirigido a centros educativos, asociaciones, comercios y personas físicas que instalen un belén en la ciudad de Almería. La cuantía total de los premios asciende a 4.800 euros.",
+  "paraQuien": "Comercios, pymes, asociaciones, centros educativos y personas físicas que instalen un belén en Almería.",
+  "cuantia": "Premios de hasta 900 euros (primer premio en modalidades A y B) y accésits de 200 euros, con un presupuesto total de 4.800 euros.",
+  "plazo": "Veinte días naturales desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Almería.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar el Belén en un establecimiento, local, sede o domicilio situado en la ciudad de Almería.",
+   "Aportar la solicitud de participación acompañada de la documentación requerida y declaración responsable.",
+   "Mantener el belén instalado y accesible para su visita y valoración por el Jurado."
+  ],
+  "tags": [
+   "belenes",
+   "navidad",
+   "almeria",
+   "premios",
+   "cultura",
+   "comercio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:35:06.963Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:24.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Murcia convoca subvenciones de concurrencia competitiva destinadas a financiar gastos de inversión para proyectos de cooperación al desarrollo en países menos desarrollados. El presupuesto total asciende a 75.000 euros para apoyar iniciativas presentadas por entidades sin ánimo de lucro locales.",
+  "paraQuien": "Organizaciones No Gubernamentales de Desarrollo (ONGD), entidades, instituciones y asociaciones sin ánimo de lucro establecidas localmente en el municipio de Murcia.",
+  "cuantia": "75.000,00 € en total para la convocatoria, sin superar el 50 por ciento del presupuesto del proyecto presentado.",
+  "plazo": "CINCO DÍAS, a contar desde el día siguiente de la publicación del extracto de la Convocatoria en el Boletín Oficial de la Región de Murcia.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Tener personalidad jurídica, capacidad de obrar y estar inscritas en el Registro correspondiente al menos dos años antes de la publicación.",
+   "Tener sede abierta en el municipio y estar inscritas en el Registro Municipal de Asociaciones Ciudadanas del Ayuntamiento de Murcia.",
+   "No perseguir fines de lucro ni depender económica o institucionalmente de entidades lucrativas o Administraciones Públicas.",
+   "Acreditar un funcionamiento real y efectivo en el municipio de Murcia durante los últimos 2 años."
+  ],
+  "tags": [
+   "cooperación",
+   "desarrollo",
+   "murcia",
+   "subvención",
+   "inversión",
+   "ongd"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:35:33.746Z"
+ },
  "iaIntentos": 0
 }

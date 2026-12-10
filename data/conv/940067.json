@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:45.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso de decoración navideña en espacios municipales de Leganés destinado a entidades que trabajan con personas con discapacidad. Financia cinco premios económicos entre 400 y 2.300 euros para fomentar la integración social.",
+  "paraQuien": "Entidades, asociaciones y colectivos que trabajen habitualmente con personas con discapacidad en Leganés.",
+  "cuantia": "6.000,00 euros en total, con premios de 2.300€, 1.600€, 1.100€, 600€ y 400€.",
+  "plazo": "Seis días hábiles a partir del día siguiente de la publicación en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Trabajar habitualmente con personas con discapacidad en el municipio de Leganés.",
+   "Estar al corriente en obligaciones tributarias y con la Seguridad Social.",
+   "Presentar declaración responsable de no estar incurso en prohibiciones de la Ley General de Subvenciones.",
+   "Realizar el montaje y desmontaje de la decoración en las fechas establecidas."
+  ],
+  "tags": [
+   "discapacidad",
+   "navidad",
+   "leganés",
+   "concurso",
+   "subvención",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:14.924Z"
+ },
  "iaIntentos": 0
 }

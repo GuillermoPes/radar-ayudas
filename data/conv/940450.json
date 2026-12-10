@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:36.526Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Cerdanyola del Vallès cofinancia actividades de interés vecinal, sociocultural y comunitario organizadas por entidades vecinales. Cuenta con un presupuesto total de 13.200 euros para el año 2026. Está destinada a fomentar la participación ciudadana y la cohesión social en los barrios.",
+  "paraQuien": "Asociaciones de vecinos y entidades vecinales sin actividad económica.",
+  "cuantia": "13.200 euros de presupuesto total para la convocatoria.",
+  "plazo": "Diez días hábiles desde la publicación de la convocatoria en el BOP de Barcelona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "No encontrarse en ninguna de las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Presentar una única solicitud por entidad vecinal para una actividad o programa durante el año 2026.",
+   "Aportar la documentación requerida incluyendo presupuestos y declaraciones responsables."
+  ],
+  "tags": [
+   "subvencion",
+   "vecindario",
+   "cerdanyola",
+   "comunidad",
+   "cultura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:33:24.011Z"
+ },
  "iaIntentos": 1
 }

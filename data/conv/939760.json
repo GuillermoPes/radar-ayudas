@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:08.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Campaña de bonos al consumo impulsada por el Ayuntamiento de Sant Joan d’Alacant para incentivar las compras locales en comercios, hostelería y servicios del municipio. Se financia con un presupuesto total de 362.731 euros mediante bonos de descuento del 50% para la ciudadanía.",
+  "paraQuien": "Comercios, establecimientos de hostelería y servicios locales adheridos, y personas físicas mayores de edad empadronadas.",
+  "cuantia": "Bonos con valores de 10 euros, 20 euros y 50 euros (el usuario paga el 50%) con un límite máximo de subvención de 150 euros por consumidor.",
+  "plazo": "Del 3 de diciembre al 24 de diciembre de 2026.",
+  "finSolicitud": "2026-12-24",
+  "requisitos": [
+   "Disponer de un establecimiento permanente abierto al público en Sant Joan d’Alacant o domicilio fiscal en el municipio.",
+   "Estar dado de alta en los epígrafes del IAE incluidos en las bases de la convocatoria.",
+   "Acreditar la situación en el censo de actividades económicas de la AEAT.",
+   "Formalizar la solicitud de adhesión telemáticamente a través de la página web de la campaña."
+  ],
+  "tags": [
+   "bonos consumo",
+   "sant joan d alacant",
+   "comercio local",
+   "hosteleria",
+   "ayudas municipales",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:44:15.429Z"
+ },
  "iaIntentos": 0
 }

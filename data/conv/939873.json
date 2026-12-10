@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:38.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva destinadas a clubes deportivos y filiales de Navarra con equipos en Ligas oficiales de carácter nacional o interautonómico para la temporada 2026-2027. El presupuesto total de la convocatoria asciende a 2.700.000 euros para sufragar parcialmente los gastos de participación.",
+  "paraQuien": "Clubes deportivos y clubes deportivos filiales sin ánimo de lucro inscritos en el Registro del Deporte de Navarra.",
+  "cuantia": "2.700.000 euros en total, calculada según tramos de presupuesto, nivel de competición y coeficientes específicos de la convocatoria.",
+  "plazo": "30 días naturales desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro del Deporte de Navarra y adscrito a su federación deportiva correspondiente.",
+   "Estar al corriente en el pago de obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones del artículo 13.2 de la Ley Foral 11/2005 de Subvenciones, incluyendo la prohibición de patrocinio por empresas de apuestas.",
+   "Disponer de licencia federativa para las jugadoras y jugadores."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "navarra",
+   "clubes",
+   "competicion",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:41:22.477Z"
+ },
  "iaIntentos": 0
 }

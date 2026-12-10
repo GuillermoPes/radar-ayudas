@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:00.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Onil convoca subvenciones económicas en régimen de concurrencia competitiva para deportistas de élite y alto nivel de la anualidad 2026. Financia gastos vinculados a la actividad deportiva como material, licencias, asistencia médica o desplazamientos. La cuantía total asciende a 2.500 euros y se distribuye de forma equitativa entre los beneficiarios.",
+  "paraQuien": "Personas físicas empadronadas en Onil que tengan la condición de deportistas de élite de la Comunidad Valenciana o de alto nivel nacional y cumplan los requisitos de renta.",
+  "cuantia": "2.500,00 euros en total para la convocatoria, repartidos de forma equitativa entre los beneficiarios según los criterios de las bases.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Onil.",
+   "Tener la condición de deportista de élite de la Comunidad Valenciana o de alto nivel según el CSD.",
+   "Obtener una renta inferior a 12.000,00 euros anuales en el ejercicio 2025.",
+   "Hallarse al corriente en obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Onil."
+  ],
+  "tags": [
+   "deportistas",
+   "onil",
+   "subvencion",
+   "elite",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:38:25.303Z"
+ },
  "iaIntentos": 0
 }

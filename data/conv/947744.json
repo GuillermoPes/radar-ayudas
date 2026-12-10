@@ -1,0 +1,77 @@
+{
+ "id": "947744",
+ "slug": "premios-a-trabajos-fin-de-grado-y-fin-de-master-tfg-tfm-de-la-catedra-de-947744",
+ "titulo": "PREMIOS A TRABAJOS FIN DE GRADO Y FIN DE MÁSTER (TFG/TFM) DE LA CÁTEDRA DE ESTUDIOS TURÍSTICOS PEDRO ZARAGOZA ORTS DE LA UNIVERSIDAD DE ALICANTE",
+ "organo": "UNIVERSIDAD DE ALICANTE",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2026-12-21",
+ "finSolicitud": "2027-02-01",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 2400,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boua.ua.es/Acuerdos/DescargarAcuerdo/71162",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947744",
+ "documentos": [
+  {
+   "id": "1573434",
+   "nombre": "2027SBV020_conv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573434"
+  },
+  {
+   "id": "1573433",
+   "nombre": "2027SBV020_conv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573433"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:34.799Z",
+ "ia": {
+  "resumen": "Convocatoria de premios para los mejores Trabajos Fin de Grado (TFG) y Trabajos Fin de Máster (TFM) desarrollados durante el curso académico 2025/2026 en el ámbito del turismo. Está dirigida a estudiantes que hayan defendido su TFG o TFM en la Universidad de Alicante o en cualquier otra universidad nacional o internacional. Las cuantías de los premios oscilan entre los 150 y los 400 euros según la categoría y posición obtenida.",
+  "paraQuien": "Alumnado que haya desarrollado y defendido un TFG o TFM relacionado con el turismo durante el curso académico 2025/2026.",
+  "cuantia": "Máximo de 400 euros para el primer premio, 250 euros para el segundo y 150 euros para el tercero, con un presupuesto total de 2.400 euros.",
+  "plazo": "Del 21 de diciembre de 2026 al 1 de febrero de 2027 a las 23:59 h.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Haber desarrollado y defendido el TFG o TFM durante el curso académico 2025/2026.",
+   "El trabajo debe estar relacionado con el turismo.",
+   "Para la categoría de trabajos no realizados en la UA, el trabajo debe estar relacionado con el turismo y la provincia de Alicante.",
+   "Presentar la solicitud y la documentación requerida a través de la administración electrónica de la Universidad de Alicante."
+  ],
+  "tags": [
+   "turismo",
+   "premios",
+   "universidad",
+   "investigacion",
+   "tfg",
+   "tfm"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:20:20.083Z"
+ },
+ "iaIntentos": 0
+}

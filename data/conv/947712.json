@@ -1,0 +1,71 @@
+{
+ "id": "947712",
+ "slug": "subvencion-en-regimen-de-concurrencia-competitiva-de-festejos-convocatoria-para-947712",
+ "titulo": "Subvención en régimen de concurrencia competitiva de FESTEJOS. Convocatoria para la concesión de los premios con motivo del Carnaval de Ciudad Real 2027",
+ "organo": "AYUNTAMIENTO DE CIUDAD REAL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2026-12-29",
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES422 - Ciudad Real"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 31050,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ciudadreal.es/sede-electronica/210-sede-electronica/16281-subvenciones.html",
+ "urlSede": "https://www.ciudadreal.es/sede-electronica.html",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947712",
+ "documentos": [
+  {
+   "id": "1573371",
+   "nombre": "Certificado de acuerdos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573371"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:44.790Z",
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Ciudad Real para la concesión de premios en concurrencia competitiva con motivo del Carnaval 2027. Cuenta con un presupuesto total de 31.050 euros destinado a potenciar las iniciativas culturales de la ciudad. Está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades o asociaciones culturales.",
+  "cuantia": "31.050 euros en total",
+  "plazo": "A partir del 29 de diciembre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Participar y difundir la cultura carnavalesca en el 1º Domingo de Carnaval y el Domingo de Piñata",
+   "Pertenecer a entidades o asociaciones culturales",
+   "Cumplir con los requisitos de la Ordenanza General Reguladora del Ayuntamiento de Ciudad Real",
+   "Estar sujeto a la existencia de crédito presupuestario adecuado y suficiente"
+  ],
+  "tags": [
+   "carnaval",
+   "ciudad real",
+   "premios",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:20:52.728Z"
+ },
+ "iaIntentos": 0
+}

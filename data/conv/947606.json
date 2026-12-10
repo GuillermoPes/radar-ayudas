@@ -1,0 +1,72 @@
+{
+ "id": "947606",
+ "slug": "resolucion-del-rector-magfco-de-la-universidad-rey-juan-carlos-por-la-que-se-947606",
+ "titulo": "Resolución del Rector Magfco. de la Universidad Rey Juan Carlos por la que se aprueba y hacen públicas las bases de la convocatoria de becas de movilidad, financiadas por la CAM, para realizar estudios en el curso académico 2026/2027 ERASMUS+ KA131",
+ "organo": "UNIVERSIDAD REY JUAN CARLOS",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación de la convocatoria en el tablón electrónico de la URJC",
+ "textoFin": "Diez días hábiles desde la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 385630,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.urjc.es/convocatorias",
+ "urlSede": "https://sede.urjc.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947606",
+ "documentos": [
+  {
+   "id": "1573116",
+   "nombre": "C. BECAS ERASMUS CAM 2026-27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573116"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:07.790Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas de movilidad internacional Erasmus+ KA131 para estudiantes universitarios de la Universidad Rey Juan Carlos. Su objetivo es sufragar los gastos de estancias en el extranjero durante el curso 2026-2027 con un presupuesto total de 385.630 euros.",
+  "paraQuien": "Estudiantes universitarios de la Universidad Rey Juan Carlos con plaza Erasmus+ KA131 concedida.",
+  "cuantia": "Entre 150 y 200 euros al mes según el grupo de países de destino, con un presupuesto total de 385.630 euros.",
+  "plazo": "Diez días hábiles desde la publicación de la convocatoria en el Tablón Electrónico Oficial de la URJC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en una titulación oficial de Grado o Máster de la URJC en el curso 2026-2027.",
+   "Tener concedido un intercambio académico Erasmus+ KA131 en una universidad con convenio.",
+   "Tener acreditado el conocimiento suficiente de la lengua de los estudios de destino.",
+   "Cumplir con los requisitos de nacionalidad o disponer de permiso de residencia válido en España."
+  ],
+  "tags": [
+   "becas",
+   "erasmus",
+   "universidad",
+   "movilidad",
+   "madrid",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:31:19.968Z"
+ },
+ "iaIntentos": 0
+}

@@ -67,6 +67,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:12.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Laredo premia la decoración de escaparates navideños de comercios y pequeños negocios locales. Está dirigida a autónomos y pymes que desarrollen actividad económica en el municipio con un presupuesto total de 1.700 euros. Su finalidad es incentivar el atractivo comercial durante las fiestas navideñas.",
+  "paraQuien": "Autónomos y PYME que desarrollan actividad económica en el sector comercio, hostelería u otros servicios en Cantabria.",
+  "cuantia": "Hasta un total de 1.700 euros destinados a los premios del concurso.",
+  "plazo": "Desde el 27 de noviembre de 2026 hasta el 4 de diciembre de 2026 a las 12:00 h.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias con la AEAT.",
+   "Estar al corriente de las obligaciones con la Seguridad Social.",
+   "Estar al corriente con la Administración pública de la CC.AA. de Cantabria.",
+   "Estar al corriente de obligaciones con el Ayuntamiento de Laredo."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "premios",
+   "cantabria",
+   "autonomos",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:44:39.399Z"
+ },
  "iaIntentos": 0
 }

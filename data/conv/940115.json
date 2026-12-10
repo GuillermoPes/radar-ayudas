@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:30.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas convocadas por el Ayuntamiento de Móra la Nova para financiar parcialmente los gastos de transporte de estudiantes empadronados en el municipio que cursan estudios reglados fuera de la comarca durante el curso académico 2025/2026. La cuantía máxima total de la convocatoria es de 7.000 euros.",
+  "paraQuien": "Estudiantes empadronados en Móra la Nova menores de 28 años que cursan estudios fuera de la comarca.",
+  "cuantia": "De 103,00 euros hasta 216,30 euros por curso académico según la distancia o si se realizan en el extranjero.",
+  "plazo": "30 días naturales a partir del día siguiente de la publicación de la convocatoria en el Boletín Oficial Provincial de Tarragona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Móra la Nova.",
+   "Ser menor de 28 años en el momento de finalizar el plazo de presentación.",
+   "Cursar estudios reglados que no se puedan realizar en centros educativos de la comarca.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educacion",
+   "transporte",
+   "estudiantes",
+   "ayuntamiento",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:09.594Z"
+ },
  "iaIntentos": 0
 }

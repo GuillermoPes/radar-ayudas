@@ -1,0 +1,75 @@
+{
+ "id": "947569",
+ "slug": "convocatoria-de-ayudas-escolares-y-extraescolares-2026-del-ayuntamiento-de-947569",
+ "titulo": "CONVOCATORIA DE AYUDAS ESCOLARES Y EXTRAESCOLARES 2026 DEL AYUNTAMIENTO DE LLOCNOU DE SANT JERONI POR PROCEDIMIENTO DE CONCURRENCIA",
+ "organo": "AYUNTAMIENTO DE LLOCNOU DE SANT JERONI",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": "2026-12-17",
+ "finSolicitud": "2027-01-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 2500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026/14527&lang=va",
+ "urlSede": "https://llocnoudesantjeroni.sede.dival.es/catalogoservicios.aspx?area=&ambito=3",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947569",
+ "documentos": [
+  {
+   "id": "1573057",
+   "nombre": "ANEXE CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573057"
+  },
+  {
+   "id": "1573056",
+   "nombre": "ANEXO CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573056"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:13.811Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Llocnou de Sant Jeroni convoca ayudas escolares y extraescolares para financiar gastos del curso 2026-2027. Va dirigida a padres, madres o tutores legales empadronados en el municipio con menores escolarizados. La cuantía es de 35 euros por menor beneficiario.",
+  "paraQuien": "Padres, madres o tutores legales de menores escolarizados en educación obligatoria o en la Escola de Música Vall d'Albaida.",
+  "cuantia": "35,00 euros por menor beneficiario (presupuesto total de 2.500 euros).",
+  "plazo": "Del 17 de diciembre de 2026 al 18 de enero de 2027.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Estar empadronado en Llocnou de Sant Jeroni junto con los menores al menos desde el 1 de enero de 2026 hasta la finalización del curso escolar.",
+   "Estar matriculado en los centros indicados para las líneas escolares o extraescolares durante el periodo de septiembre a junio.",
+   "En caso de separación o divorcio, ostentar la custodia legal acreditada mediante resolución."
+  ],
+  "tags": [
+   "educacion",
+   "ayudas escolares",
+   "valencia",
+   "llocnou de sant jeroni",
+   "extraescolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:23:13.433Z"
+ },
+ "iaIntentos": 0
+}

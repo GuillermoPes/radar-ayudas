@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:54.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención nominativa del Ayuntamiento de Alcobendas financia a la Hermandad Nuestra Señora de la Paz para la organización de las Fiestas Patronales Virgen de la Paz 2026. El importe total asciende a 22.000 euros destinados a la realización de actos culturales y religiosos tradicionales en el municipio.",
+  "paraQuien": "Hermandad Nuestra Señora de la Paz de Alcobendas.",
+  "cuantia": "22.000,00 €",
+  "plazo": "Del 02/01/2026 al 09/02/2026",
+  "finSolicitud": "2026-02-09",
+  "requisitos": [
+   "Presentar el proyecto anual de actividades 2026.",
+   "Estar al corriente en cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Justificar los gastos mediante cuenta justificativa simplificada y facturas."
+  ],
+  "tags": [
+   "alcobendas",
+   "subvencion",
+   "cultura",
+   "fiestas",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:43:10.082Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,84 @@
+{
+ "id": "947718",
+ "slug": "convocatoria-concurso-de-disfraces-de-carnaval-para-el-ano-2027-947718",
+ "titulo": "CONVOCATORIA CONCURSO DE DISFRACES DE CARNAVAL PARA EL AÑO 2027",
+ "organo": "AYUNTAMIENTO DE OLESA DE MONTSERRAT",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-21",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.diba.cat/anunci/3725608/aprovacio-de-les-noves-bases-del-concurs-de-carnestoltes-versio-en-catala-i-castella-ajuntament-d-olesa-de-montserrat",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947718",
+ "documentos": [
+  {
+   "id": "1573375",
+   "nombre": "CONVOCATORIA_CARNAVAL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573375"
+  },
+  {
+   "id": "1573377",
+   "nombre": "JGL_CARNAVAL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573377"
+  },
+  {
+   "id": "1573376",
+   "nombre": "CONVOCATORIA_CARNESTOLTES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573376"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:40.790Z",
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona mediante premios económicos los mejores disfraces de carnaval fomentando la creatividad y sostenibilidad en Olesa de Montserrat. Está dirigida a personas mayores de 12 años y comparsas, con un presupuesto total de 2.000 euros.",
+  "paraQuien": "Personas mayores de 12 años y comparsas de Olesa de Montserrat.",
+  "cuantia": "Premios económicos entre 100 y 600 euros según categoría.",
+  "plazo": "Del 7 al 21 de enero de 2027.",
+  "finSolicitud": "2027-01-21",
+  "requisitos": [
+   "Ser mayor de 12 años o participar dentro de una comparsa de adultos.",
+   "Las entidades deben estar inscritas en el Registro Municipal de Entidades.",
+   "Inscribirse a través de la Plataforma Participa 311 dentro del plazo establecido.",
+   "Presentar una declaración responsable sobre el uso de vehículos a motor y equipos de sonido."
+  ],
+  "tags": [
+   "carnaval",
+   "ayuntamiento",
+   "olesa de montserrat",
+   "premios",
+   "comparsas",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:20:42.408Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,155 @@
+{
+ "id": "947716",
+ "slug": "convocatoria-de-concesion-de-subvencion-a-empresas-para-la-contratacion-de-947716",
+ "titulo": "CONVOCATORIA DE CONCESION DE SUBVENCION A EMPRESAS PARA LA CONTRATACION DE PERSONAS DESEMPLEADAS EMPADRONADAS EN EL MUNICIPIO DENOMINADA \"CHEQUE EMPLEO 2027\"",
+ "organo": "AYUNTAMIENTO DE PATERNA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-10-31",
+ "textoInicio": "A PARTIR DEL DIA SIGUIENTE DE LA PUBLICACION DE LA CONVOCATORIA EN EL BOP DE VALENCIA",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "U",
+   "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "V",
+   "nombre": "ORGANISMOS EXTRATERRITORIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 85000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.paterna.es/opensiac/informacionpublica/catalogos.action",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947716",
+ "documentos": [
+  {
+   "id": "1573364",
+   "nombre": "TEXTO INTEGRO CONVOCATORIA CHEQUE EMPLEO 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573364"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:42.791Z",
+ "ia": {
+  "resumen": "Subvenciones a fondo perdido dirigidas a empresas y autónomos para fomentar la contratación indefinida o temporal de personas desempleadas empadronadas en Paterna. La cuantía oscila entre 3.000 y 4.200 euros según la duración del contrato y el colectivo del trabajador.",
+  "paraQuien": "Empresas de cualquier forma jurídica y autónomos que contraten a desempleados en Paterna.",
+  "cuantia": "Entre 3.000 y 4.200 euros por contrato a jornada completa, prorrateable para media jornada y con incrementos para determinados colectivos o conversión indefinida.",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria en el BOPV hasta el 31 de octubre de 2027 (plazo máximo de 1 mes tras la contratación).",
+  "finSolicitud": "2026-10-31",
+  "requisitos": [
+   "Mantener el nivel de empleo indefinido en los 6 meses anteriores a la contratación.",
+   "Contratar a personas desempleadas empadronadas en Paterna al menos 6 meses antes.",
+   "Duración mínima del contrato de 3 meses.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "empleo",
+   "contratacion",
+   "paterna",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:29:27.826Z"
+ },
+ "iaIntentos": 0
+}

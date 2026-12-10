@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:49.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de investigación geológico-minera y estudios de evaluación económica preliminar de residuos de extracción de materias primas fundamentales. Está dirigida a empresas y autónomos del sector de industrias extractivas. Las cuantías varían según el tipo de proyecto con límites máximos y mínimos específicos.",
+  "paraQuien": "PYMEs, gran empresa y personas físicas que desarrollan actividad económica en el sector minero.",
+  "cuantia": "Para investigación geológico-minera entre 50.000 y 350.000 euros (hasta 50% de costes). Para estudios de residuos entre 25.000 y 300.000 euros (hasta 60% de costes), con incrementos para pequeñas y medianas empresas.",
+  "plazo": "Un mes a partir de la publicación del extracto en el Boletín Oficial del Estado.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de la titularidad del aprovechamiento del dominio minero o de un expediente de derecho minero admitido a trámite.",
+   "Presentar una única solicitud de ayuda por derecho minero o por proyecto o estudio conjunto.",
+   "Aportar la memoria del proyecto ajustada a los modelos de la sede electrónica.",
+   "Cumplir con la tramitación electrónica obligatoria en todas las fases."
+  ],
+  "tags": [
+   "minería",
+   "exploración",
+   "subvención",
+   "materias primas",
+   "industria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:24.642Z"
+ },
  "iaIntentos": 0
 }

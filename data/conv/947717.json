@@ -1,0 +1,75 @@
+{
+ "id": "947717",
+ "slug": "bases-y-convocatoria-subvenciones-a-otras-asociaciones-sin-animo-de-lucro-947717",
+ "titulo": "BASES Y CONVOCATORIA SUBVENCIONES A OTRAS ASOCIACIONES SIN ANIMO DE LUCRO DEPORTIVAS",
+ "organo": "AYUNTAMIENTO EL CASAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en el Boletín Oficial de la Provincia",
+ "textoFin": "Diez días hábiles desde el día siguiente a la publicación en el Boletín Oficial de la Provincia",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://elcasar.sedelectronica.es/preview-document/5e077756-3b3c-448c-a748-c4b7f5626b5b/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947717",
+ "documentos": [
+  {
+   "id": "1573342",
+   "nombre": "20261201_Resolución_DECRETO 2026-3194 CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573342"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:41.801Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de El Casar destinadas a financiar proyectos y actividades deportivas de asociaciones y clubes locales sin ánimo de lucro durante 2026. El importe global asciende a 15.000 euros, con una cuantía máxima individual de 2.500 euros por beneficiario.",
+  "paraQuien": "Clubes, asociaciones y entidades deportivas sin ánimo de lucro con domicilio fiscal en El Casar.",
+  "cuantia": "Máximo de 2.500,00 € por entidad beneficiaria, sin superar el 95 % de la cantidad solicitada (presupuesto total de 15.000,00 €).",
+  "plazo": "Diez días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Guadalajara.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidos e inscritos en el registro autonómico y en el Registro Municipal de Asociaciones de El Casar.",
+   "Tener el domicilio social y fiscal en el término municipal de El Casar.",
+   "Garantizar una estructura interna y un funcionamiento democrático.",
+   "Participar en competiciones oficiales durante la temporada 2026 u organizar actividades de promoción deportiva en el municipio."
+  ],
+  "tags": [
+   "deportes",
+   "subvenciones",
+   "el casar",
+   "asociaciones",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:29:20.161Z"
+ },
+ "iaIntentos": 0
+}

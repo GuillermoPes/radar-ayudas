@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-09T19:13:30.803Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la contratación de seguros agrarios combinados en la Comunidad Autónoma de las Islas Baleares para el año 2027. Está dirigida a autónomos, pymes y personas físicas o jurídicas titulares de explotaciones agrarias. El presupuesto total destinado es de 600.000 euros para cubrir un porcentaje de la prima comercial base neta.",
+  "paraQuien": "Autónomos, pymes y personas físicas o jurídicas subscriptoras de pólizas de seguros agrarios en las Illes Balears.",
+  "cuantia": "Hasta el 50,00 % de la prima comercial base neta de la póliza de seguro, con un presupuesto total de 600.000 euros.",
+  "plazo": "Del 1 de enero de 2027 al 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Ser subscriptor de pólizas de seguros agrarios incluidas en el plan correspondiente y figurar en la Base de Datos CIAS de ENESA.",
+   "No tener la consideración de gran empresa ni estar dedicado a la transformación y comercialización de productos agrícolas.",
+   "No encontrarse en situación de crisis ni sujeto a una orden de recuperación de ayudas.",
+   "Formalizar la póliza de seguro dentro de los plazos establecidos y mantener los requisitos durante al menos un año."
+  ],
+  "tags": [
+   "seguros agrarios",
+   "baleares",
+   "agricultura",
+   "ganadería",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:24:16.007Z"
+ },
  "iaIntentos": 2
 }

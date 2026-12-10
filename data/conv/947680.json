@@ -1,0 +1,76 @@
+{
+ "id": "947680",
+ "slug": "subvenciones-para-el-fomento-de-la-natalidad-y-apoyo-economico-a-las-familias-947680",
+ "titulo": "Subvenciones para el fomento de la natalidad y apoyo económico a las familias empadronadas en el municipio de Vallmoll.",
+ "organo": "AYUNTAMIENTO DE VALLMOLL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-31",
+ "textoInicio": "Al día siguiente de su publicación en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1500,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/bopt/web/anunci/363203/bases-reguladores-de-la-concessio-de-subvencions-per-al-foment-de-la-natalitat-i-de-suport-economic-a-les-families-empadronades-al-municipi-aprovacio-inicial-ajuntament-vallmoll",
+ "urlSede": "https://vallmoll.sedelectronica.es/info.3",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947680",
+ "documentos": [
+  {
+   "id": "1573162",
+   "nombre": "Bases reguladores de la concessió de subvencions per al foment de la natalitat i de suport econòmic a les famílies empadronades al municipi.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573162"
+  },
+  {
+   "id": "1573224",
+   "nombre": "Bases reguladoras de la concesión de subvenciones para el fomento de la natalidad y de apoyo económico a las familias empadronadas en el municipio.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573224"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:50.806Z",
+ "ia": {
+  "resumen": "Esta ayuda financia el apoyo económico a las familias para fomentar la natalidad en el municipio de Vallmoll. Está destinada a personas físicas que sean padres, madres, tutores o adoptantes empadronados. La cuantía es de 100 euros por cada hijo nacido o adoptado.",
+  "paraQuien": "Personas físicas progenitoras, tutoras o adoptantes de menores nacidos o adoptados en Vallmoll.",
+  "cuantia": "100 euros por cada hijo o filla nacido o adoptado.",
+  "plazo": "El establecido en la convocatoria anual, sin extenderse más allá del 31 de enero del ejercicio siguiente.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Estar empadronado en el municipio de Vallmoll con una antigüedad mínima de seis meses o desde el nacimiento.",
+   "El menor debe estar empadronado en el mismo domicilio del solicitante.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud y la documentación exigida dentro de plazo."
+  ],
+  "tags": [
+   "natalidad",
+   "ayuntamiento",
+   "vallmoll",
+   "familias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:21:29.772Z"
+ },
+ "iaIntentos": 0
+}

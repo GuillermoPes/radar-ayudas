@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:26.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Murcia convoca subvenciones destinadas a financiar proyectos de educación y sensibilización para el desarrollo durante el ejercicio 2026. La ayuda está dirigida a organizaciones sin ánimo de lucro y cuenta con un presupuesto total de 56.000 euros.",
+  "paraQuien": "Organizaciones no gubernamentales de desarrollo, entidades, instituciones y asociaciones sin ánimo de lucro establecidas en el municipio de Murcia.",
+  "cuantia": "56.000,00 euros en total, sin superar el 50 por ciento del presupuesto del proyecto presentado.",
+  "plazo": "Del 11 de noviembre de 2026 al 17 de noviembre de 2026.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Tener personalidad jurídica y estar debidamente inscritas al menos dos años antes de la convocatoria.",
+   "Tener sede abierta en el municipio e inscrita en el Registro Municipal de Asociaciones Ciudadanas de Murcia.",
+   "No perseguir fines de lucro ni depender económicamente de entidades lucrativas o Administraciones Públicas.",
+   "Acreditar un funcionamiento real y efectivo en el municipio de Murcia durante los últimos dos años."
+  ],
+  "tags": [
+   "ayuntamiento de murcia",
+   "educacion",
+   "sensibilizacion",
+   "cooperacion",
+   "ongd",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:35:53.938Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,73 @@
+{
+ "id": "947796",
+ "slug": "premios-josep-martinez-bisbal-2027-947796",
+ "titulo": "Premios Josep Martínez Bisbal 2027",
+ "organo": "UNIVERSITAT DE VALÈNCIA (ESTUDI GENERAL)",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-04-26",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.6",
+   "nombre": "Actividades auxiliares a la educación"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://webges.uv.es/uvTaeWeb/MuestraInformacionEdictoPublicoFrontAction.do?idEdictoSeleccionado=114386",
+ "urlSede": "https://www.uv.es/sede-electronica/es/sede-electronica-uv.html",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947796",
+ "documentos": [
+  {
+   "id": "1573524",
+   "nombre": "resolucio_i_bases-val_i_cas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573524"
+  },
+  {
+   "id": "1573523",
+   "nombre": "resolucio_i_bases-val_i_cas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573523"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:26.789Z",
+ "ia": {
+  "resumen": "Los Premios Josep Martínez Bisbal 2027 convocados por la Universitat de València otorgan ayudas económicas para actividades auxiliares a la educación. El presupuesto total es de 20.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Hasta completar un presupuesto total de 20.000 euros.",
+  "plazo": "Del 11 de enero de 2027 al 26 de abril de 2027.",
+  "finSolicitud": "2027-04-26",
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica.",
+   "Cumplir con los requisitos establecidos para los premios Josep Martínez Bisbal 2027."
+  ],
+  "tags": [
+   "premios",
+   "educacion",
+   "valencia",
+   "universitat de valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:19:33.241Z"
+ },
+ "iaIntentos": 0
+}

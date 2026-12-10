@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:43.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Gines convoca subvenciones destinadas a deportistas destacados del municipio para financiar gastos derivados de su actividad deportiva en la temporada 2024-2025. El presupuesto total de esta línea asciende a 3.500 euros y se otorga mediante concurrencia competitiva.",
+  "paraQuien": "Deportistas destacados empadronados en Gines y con licencia federativa en vigor.",
+  "cuantia": "3.500 euros en total para la línea de deportistas destacados.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Gines al menos un año antes de la publicación de la convocatoria.",
+   "Tener la condición de deportista federado en la temporada para la que se propone la subvención.",
+   "Competir en pruebas federadas reconocidas por el Consejo Superior de Deportes.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "gines",
+   "deportistas",
+   "sevilla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:42:01.634Z"
+ },
  "iaIntentos": 0
 }

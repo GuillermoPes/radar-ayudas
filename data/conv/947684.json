@@ -1,0 +1,72 @@
+{
+ "id": "947684",
+ "slug": "resolucion-del-9-12-2026-de-la-direccion-general-de-produccion-agroalimentaria-y-947684",
+ "titulo": "Resolución del 9/12/2026, de la Dirección General de Producción Agroalimentaria y Cooperativas, por la que se convocan, por el procedimiento de tramitación anticipada, en el año 2026, las ayudas a inversiones en actividades de transformación y comercializ",
+ "organo": "DIRECCIÓN GENERAL PRODUCCIÓN AGROALIMENTARIA Y COOPERATIVAS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "desde el día siguiente al de la publicación del extracto de esta convocatoria en la Base de Datos Na",
+ "textoFin": "2 meses desde el día siguiente al de la publicación del extracto de esta convocatoria en la Base de",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 1190873,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2025/09/22/pdf/2025_7015.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947684",
+ "documentos": [
+  {
+   "id": "1573312",
+   "nombre": "FIRRMA CONVOCATORIA FEMPA_092237.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573312"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:48.801Z",
+ "ia": {
+  "resumen": "Estas ayudas financian inversiones destinadas a la transformación y comercialización de productos de la pesca y la acuicultura en Castilla-La Mancha. Van dirigidas a PYMEs y personas físicas del sector que cumplan los requisitos de la convocatoria. Consisten en una subvención de capital del 50% del presupuesto subvencionable total del proyecto.",
+  "paraQuien": "PYMEs y personas físicas titulares de industrias agroalimentarias dedicadas a la transformación o comercialización de productos pesqueros y acuícolas en Castilla-La Mancha.",
+  "cuantia": "Subvención de capital del 50% del presupuesto subvencionable total del proyecto, con un presupuesto máximo subvencionable por proyecto de 2.000.000 de euros.",
+  "plazo": "2 meses desde el día siguiente al de la publicación del extracto de la convocatoria en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No exceder el tamaño de PYME y estar localizado en Castilla-La Mancha.",
+   "Estar inscrito en el Registro de Industrias Agroalimentarias de Castilla-La Mancha.",
+   "Disponer del terreno necesario para las inversiones en caso de obras o nuevas instalaciones.",
+   "Disponer de un Plan de Prevención de Riesgos Laborales y no estar en crisis."
+  ],
+  "tags": [
+   "pesca",
+   "acuicultura",
+   "castilla la mancha",
+   "pyme",
+   "inversion",
+   "fempa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:29:53.707Z"
+ },
+ "iaIntentos": 0
+}

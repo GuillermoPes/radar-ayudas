@@ -1,0 +1,81 @@
+{
+ "id": "947662",
+ "slug": "convocatoria-derivada-de-las-bases-reguladoras-de-las-ayudas-postdoctorales-947662",
+ "titulo": "Convocatoria derivada de las bases reguladoras de las ayudas postdoctorales Beatriu de Pinós 2026",
+ "organo": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2027-01-12",
+ "finSolicitud": "2027-02-24",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 10137814.8,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1060460",
+ "urlSede": "https://web.gencat.cat/ca/seu-electronica/tramitacio/20806-ajuts-postdoctorals-beatriu-de-pinos--bp-2026-",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947662",
+ "documentos": [
+  {
+   "id": "1573248",
+   "nombre": "5167C26_Convocatoria_BP_2026_CAT_signat_Copia autèntica.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573248"
+  },
+  {
+   "id": "1573247",
+   "nombre": "5167C26_Convocatoria_BP_2026_ES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573247"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:55.790Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a promover la incorporación de personal investigador postdoctoral al sistema catalán de ciencia y tecnología mediante la financiación de contratos laborales. Cada ayuda asciende a 168.963,58 euros y se dirige a entidades e investigadores que cumplan los requisitos de la convocatoria en Cataluña.",
+  "paraQuien": "Universidades, centros de investigación, fundaciones hospitalarias e infraestructuras de recerca en Cataluña, así como personal investigador postdoctoral.",
+  "cuantia": "168.963,58 euros por cada ayuda (incluye coste de contratación y un importe complementario de 12.000,00 euros).",
+  "plazo": "Del 12/01/2027 al 24/02/2027 para la presentación de solicitudes provisionales.",
+  "finSolicitud": "2027-02-24",
+  "requisitos": [
+   "Estar en posesión de los requisitos establecidos en las bases reguladoras para entidades y personas solicitantes.",
+   "Presentar la solicitud de manera telemática a través de la Seu electrònica junto con el documento annex.",
+   "Formalizar el contrato laboral de acuerdo con la normativa vigente dentro del periodo establecido.",
+   "Cumplir con la normativa general de subvenciones y las obligaciones de justificación."
+  ],
+  "tags": [
+   "investigación",
+   "postdoctoral",
+   "cataluña",
+   "subvención",
+   "universidades",
+   "ciencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:22:16.812Z"
+ },
+ "iaIntentos": 0
+}

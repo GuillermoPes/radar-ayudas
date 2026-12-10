@@ -1,0 +1,71 @@
+{
+ "id": "947646",
+ "slug": "subvenciones-a-entidades-deportivas-de-ampuero-para-el-desarrollo-de-escuelas-947646",
+ "titulo": "Subvenciones a entidades deportivas de Ampuero para el desarrollo de escuelas deportivas durante la temporada 2026-2027",
+ "organo": "AYUNTAMIENTO DE AMPUERO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2026-12-10",
+ "finSolicitud": "2026-12-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES130 - Cantabria"
+ ],
+ "ccaa": [
+  "cantabria"
+ ],
+ "presupuesto": 66350,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://ampuero.sedelectronica.es/transparency/c32b8fac-cb05-4606-a553-4f8127b96105/",
+ "urlSede": "https://ampuero.sedelectronica.es/info.10",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947646",
+ "documentos": [
+  {
+   "id": "1573212",
+   "nombre": "Convocatoria subvenciones escuelas deportivas 2026 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573212"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:59.789Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Ampuero financia el desarrollo de escuelas deportivas municipales durante la temporada 2026-2027. Está dirigida a entidades y clubes deportivos locales para cubrir gastos derivados de la actividad, con un presupuesto total de 66.350 euros. Las ayudas se calculan según los grupos participantes en disciplinas como fútbol, baloncesto, gimnasia rítmica, karate y pasabolo.",
+  "paraQuien": "Clubes y entidades deportivas con sede en Ampuero inscritos en el registro de Cantabria.",
+  "cuantia": "Hasta 250 euros por cada mes de actividad por grupo, con máximos específicos por disciplina y un presupuesto total de 66.350 euros.",
+  "plazo": "Diez días naturales contados a partir del día siguiente a la publicación en el Boletín Oficial de Cantabria.",
+  "finSolicitud": "2026-12-28",
+  "requisitos": [
+   "Estar inscrito en el registro de asociaciones y/o clubes deportivos de Cantabria.",
+   "Tener sede en Ampuero.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar el proyecto de la actividad y el certificado del número de asociados."
+  ],
+  "tags": [
+   "deportes",
+   "ampuero",
+   "subvencion",
+   "escuelas deportivas",
+   "cantabria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:22:48.794Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,79 @@
+{
+ "id": "947789",
+ "slug": "decreto-foral-107-2026-de-10-de-diciembre-de-la-dfb-que-aprueba-bases-947789",
+ "titulo": "DECRETO FORAL 107/2026, de 10 de diciembre, de la DFB, que aprueba bases reguladoras y la convocatoria de subvenciones a empresas y asociaciones que en 2027, elaboren productos que fomenten la presencia del euskera en el entorno digital",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": null,
+ "textoFin": "A las 13:30",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "62",
+   "nombre": "Programación, consultoría y otras actividades relacionadas con la informática"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 210000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://web.bizkaia.eus/es/bob",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947789",
+ "documentos": [
+  {
+   "id": "1573508",
+   "nombre": "DLD_IKT_2027_KTS_1795007918684_20261203_110637682.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573508"
+  },
+  {
+   "id": "1573507",
+   "nombre": "DLD_IKT_2027_KTS_1795007918684_20261203_110637682.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573507"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:29.792Z",
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Foral de Bizkaia financia proyectos orientados a fomentar la presencia del euskera en el entorno digital durante el ejercicio 2027. Está dirigida a pymes, autónomos, sociedades y entidades sin ánimo de lucro del territorio. Las ayudas cubren un porcentaje del coste depurado del proyecto, con límites máximos y mínimos según el tipo de beneficiario.",
+  "paraQuien": "Sociedades mercantiles, cooperativas, personas jurídicas privadas sin ánimo de lucro, autónomos y profesionales con domicilio social en Bizkaia.",
+  "cuantia": "Máximo de 18.000 euros para autónomos y pymes (y hasta 30.000 euros para entidades sin ánimo de lucro), sin superar el porcentaje máximo financiable y con un límite inferior de 1.000 o 2.000 euros según el caso. Presupuesto total de 210.000 euros.",
+  "plazo": "Desde el 18 de enero de 2027 hasta el 15 de febrero de 2027 a las 13:30.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Tener el domicilio social en el Territorio Histórico de Bizkaia y estar inscrito en el registro correspondiente cuando proceda.",
+   "Desarrollar la actividad subvencionada durante el ejercicio 2027 y hacerla accesible antes de finalizar el año.",
+   "Cumplir con la financiación propia exigida (mínimo 35% para entidades sin ánimo de lucro y 45% para el resto).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "euskera",
+   "bizkaia",
+   "digital",
+   "subvencion",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:19:39.062Z"
+ },
+ "iaIntentos": 0
+}

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:00.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de especial interés en centros escolares para trabajar valores universales y prevención de riesgos. El presupuesto máximo global es de 40.000 euros aportados por el Ayuntamiento de Leioa. La cuantía por solicitud cubre hasta el 80% del presupuesto total con un límite máximo de 1.800 euros.",
+  "paraQuien": "Centros escolares públicos y privados concertados de Leioa, o sus asociaciones de madres y padres (AMPA).",
+  "cuantia": "Hasta el 80% del presupuesto del proyecto con un límite máximo de 1.800 euros por solicitud.",
+  "plazo": "10 días hábiles a partir de la publicación del extracto de la convocatoria en el Boletín Oficial de Bizkaia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar solicitud general de subvención en la Sede Electrónica del Ayuntamiento de Leioa.",
+   "Aportar una memoria detallada del proyecto que incluya objetivos, actividades y presupuesto.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No tener pendiente la justificación de subvenciones anteriores concedidas por el Ayuntamiento de Leioa."
+  ],
+  "tags": [
+   "educación",
+   "ayuntamiento de leioa",
+   "subvención escolar",
+   "proyectos educativos",
+   "valores"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:48:53.943Z"
+ },
  "iaIntentos": 0
 }

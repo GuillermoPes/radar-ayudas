@@ -1,0 +1,80 @@
+{
+ "id": "947616",
+ "slug": "bases-reguladoras-y-convocatoria-de-subvenciones-en-regimen-de-concurrencia-947616",
+ "titulo": "BASES REGULADORAS Y CONVOCATORIA DE SUBVENCIONES, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, PARA EL FOMENTO DEL VOLUNTARIADO SOCIAL Y ACTUACIONES SOCIALES CON INCIDENCIA EN COLECTIVOS Y PERSONAS VULNERABLES DEL AÑO 2027",
+ "organo": "AYUNTAMIENTO DE CÓRDOBA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente de su publicación en BOP",
+ "textoFin": "15 días hábiles contados a partir del siguiente al de su publicación en BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES613 - Córdoba"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.cordoba.es/el-ayuntamiento/ordenanzas-bandos-y-otros/ordenanzas-y-reglamentos-municipales-no-fiscales-/subvenciones-y-patrocinios",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947616",
+ "documentos": [
+  {
+   "id": "1573135",
+   "nombre": "BASES Y CONVOCATORIA CONCURRENCIA COMPETITIVA VOLUNTARIADO SOCIAL Y ACTUACIONES SOCIALES 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573135"
+  },
+  {
+   "id": "1573132",
+   "nombre": "1449-26-Bases Subvención Voluntariado Social 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573132"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:06.799Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Córdoba para financiar proyectos de voluntariado social y actuaciones destinadas a personas y colectivos vulnerables durante el año 2027. Están dirigidas a entidades sin ánimo de lucro y del tercer sector que cumplan con los requisitos específicos en el municipio. La ayuda consiste en un importe fijo de 5.000 euros por entidad beneficiaria.",
+  "paraQuien": "Fundaciones, asociaciones, federaciones y entidades sin ánimo de lucro del tercer sector.",
+  "cuantia": "5.000,00 euros en importe fijo por entidad beneficiaria.",
+  "plazo": "15 días hábiles contados a partir del día siguiente al de la publicación del extracto de la Convocatoria en el Boletín Oficial de la Provincia de Córdoba.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener personalidad jurídica y carecer de ánimo de lucro.",
+   "Estar inscrita en el Registro Municipal de Entidades Ciudadanas de Córdoba.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No tener pendiente de justificación ninguna subvención anterior del Ayuntamiento de Córdoba."
+  ],
+  "tags": [
+   "voluntariado",
+   "servicios sociales",
+   "vulnerabilidad",
+   "córdoba",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:31:10.298Z"
+ },
+ "iaIntentos": 0
+}

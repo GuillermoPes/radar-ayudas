@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:16.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el premio del concurso de carteles del Carnaval 2027 del Ayuntamiento de Alhaurín el Grande. Está dirigida a personas físicas mayores de edad que presenten una obra original e inédita. La cuantía total presupuestada es de 140 euros.",
+  "paraQuien": "Personas físicas mayores de edad que no desarrollan actividad económica.",
+  "cuantia": "140 euros",
+  "plazo": "Del 2026-11-06 al 2026-12-03",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Tener cumplidos 18 años en la fecha de presentación.",
+   "Presentar una obra de autoría individual, original e inédita.",
+   "Presentar una única obra por participante.",
+   "No estar incurso en prohibiciones legales para obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "concurso",
+   "carteles",
+   "carnaval",
+   "alhaurin el grande",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:35:02.802Z"
+ },
  "iaIntentos": 0
 }

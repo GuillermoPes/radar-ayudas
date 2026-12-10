@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:30.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Ciudad Real convoca subvenciones para financiar proyectos de prevención y sensibilización en materia de adicciones dirigidos a jóvenes y adolescentes. Va dirigido a entidades sin ánimo de lucro y cuenta con un presupuesto total de 6.000,00 euros.",
+  "paraQuien": "Asociaciones, entidades y organizaciones sin ánimo de lucro con personalidad jurídica.",
+  "cuantia": "6.000,00 € en total para la convocatoria.",
+  "plazo": "10 días naturales a contar desde el día siguiente de la publicación en el BOP Ciudad Real.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Municipal de entidades del Ayuntamiento de Ciudad Real.",
+   "Reflejar en sus estatutos fines relacionados con el ámbito social, prevención de adicciones y/o promoción de la salud.",
+   "Disponer de domicilio social o delegación permanente en el municipio de Ciudad Real.",
+   "Estar al corriente de obligaciones fiscales, tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "adicciones",
+   "prevención",
+   "juventud",
+   "salud",
+   "ciudad real",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:46:12.269Z"
+ },
  "iaIntentos": 0
 }

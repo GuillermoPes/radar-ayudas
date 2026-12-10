@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:09.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia el mejor Trabajo Fin de Máster en el Máster Universitario en Química defendido en la Universidad de Castilla-La Mancha durante el curso 2025/2026. Está dirigida a estudiantes que hayan obtenido una calificación igual o superior a 9,0 y cuenta con una dotación económica única de 450 euros.",
+  "paraQuien": "Estudiantes que hayan defendido el Trabajo Fin de Máster en Química en la UCLM.",
+  "cuantia": "450 €",
+  "plazo": "Del 3 de noviembre de 2026 al 11 de noviembre de 2026",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "Haber defendido un TFM en el Máster Universitario en Química en la UCLM durante el curso 2025-2026.",
+   "Haber obtenido una puntuación igual o superior a 9,0 sobre 10,0 en el TFM.",
+   "Estar al corriente de las obligaciones legales, tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "premio",
+   "quimica",
+   "uclm",
+   "master",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:49:19.031Z"
+ },
  "iaIntentos": 0
 }

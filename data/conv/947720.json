@@ -1,0 +1,75 @@
+{
+ "id": "947720",
+ "slug": "convocatoria-para-fomentar-la-transformacion-de-viviendas-situadas-en-el-concejo-947720",
+ "titulo": "Convocatoria para fomentar la transformación de viviendas situadas en el concejo de Llanes que estén destinadas al alquiler de temporada en la modalidad de vivienda vacacional (VV) o vivienda de uso turístico (VUT) al alquiler residencial habitual",
+ "organo": "AYUNTAMIENTO DE LLANES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2026-12-17",
+ "finSolicitud": "2027-04-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ayuntamientodellanes.com/",
+ "urlSede": "https://www.ayuntamientodellanes.com/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947720",
+ "documentos": [
+  {
+   "id": "1573382",
+   "nombre": "CONVOCATORIA AYUDAS TRANSFORMACION.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573382"
+  },
+  {
+   "id": "1573381",
+   "nombre": "CONVOCATORIA AYUDAS TRANSFORMACION.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573381"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:39.790Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Llanes financia la transformación de viviendas vacacionales o de uso turístico en alquiler residencial habitual. Está dirigida a personas físicas y jurídicas titulares de dichos inmuebles, ofreciendo una cuantía fija de 2.500 euros por vivienda transformada.",
+  "paraQuien": "Personas físicas y jurídicas titulares de viviendas vacacionales o de uso turístico en Llanes.",
+  "cuantia": "2.500,00 euros por cada vivienda transformada.",
+  "plazo": "Hasta el 16 de abril de 2027.",
+  "finSolicitud": "2027-04-15",
+  "requisitos": [
+   "Ser titular de un título que habilite para la realización de alquiler de vivienda vacacional o de uso turístico emitido por el Ayuntamiento de Llanes.",
+   "Renunciar expresamente a la habilitación turística de la vivienda por tiempo indefinido o por un periodo no inferior a 5 años.",
+   "Formalizar un contrato de alquiler residencial no turístico en un plazo no superior a 2 años desde la adjudicación de la subvención."
+  ],
+  "tags": [
+   "vivienda",
+   "alquiler",
+   "llanes",
+   "asturias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:20:37.954Z"
+ },
+ "iaIntentos": 0
+}

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:42.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones municipales del Ayuntamiento de Cabanas destinadas a asociaciones y entidades sin ánimo de lucro para financiar programas y actividades culturales, educativas, deportivas y vecinales durante el año 2026. La cuantía total del presupuesto es de 8000 euros, estableciéndose una asignación mínima de 500 euros para gastos de mantenimiento para aquellas entidades que alcancen la puntuación mínima.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro legalmente constituidas con sede social en Cabanas.",
+  "cuantia": "Presupuesto total de 8.000 € (la ayuda no supera el 80% del coste de la actividad y se establece una asignación mínima de 500 € para gastos de mantenimiento).",
+  "plazo": "15 días naturales desde el día siguiente al de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Asociaciones vecinales del Ayuntamiento o haberlo solicitado.",
+   "Estar legalmente constituidas y con sede social en el término municipal de Cabanas.",
+   "Tener un mínimo de 15 socios en la fecha de presentación de la solicitud.",
+   "Estar al corriente en las obligaciones tributarias con la Agencia Tributaria, la Seguridad Social y con el Ayuntamiento."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "cabanillas",
+   "subvencion",
+   "asociaciones",
+   "cultura",
+   "deportes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:01.222Z"
+ },
  "iaIntentos": 0
 }

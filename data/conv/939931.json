@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:22.898Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Puig de Santa María convoca becas municipales dirigidas a estudiantes de Secundaria y Bachillerato para realizar labores de corresponsales juveniles. El programa financia la difusión de información y dinamización juvenil local con un importe total de 1.500 euros divididos en 10 becas.",
+  "paraQuien": "Alumnado del Instituto de Educación Secundaria del Municipio del Puig que curse ESO, Bachillerato o FPB.",
+  "cuantia": "10 becas de 150 euros cada una, con un importe total de 1.500 euros.",
+  "plazo": "Diez días a partir del día siguiente a la publicación del extracto de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el curso correspondiente en el IES El Puig.",
+   "Estar cursando 1º, 2º, 3º, 4º de ESO, 1º, 2º de bachillerato y/o FPB.",
+   "Presentar solicitud de participación como Corresponsal Juvenil en el ESPAI JOVE EL PUIG.",
+   "Aportar un breve proyecto y la documentación requerida."
+  ],
+  "tags": [
+   "becas",
+   "juventud",
+   "el puig",
+   "estudiantes",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:39:41.641Z"
+ },
  "iaIntentos": 0
 }

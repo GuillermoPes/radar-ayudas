@@ -47,6 +47,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:36.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia mediante un premio en metálico la creación del cartel oficial para el Carnaval de Cabra 2027. Está dirigida a personas físicas que presenten una obra original e inédita.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "600 euros",
+  "plazo": "Hasta el 21 de diciembre de 2026 a las 14:15 h",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Presentar un cartel original e inédito",
+   "Aportar la solicitud de participación y declaración responsable cumplimentadas"
+  ],
+  "tags": [
+   "cultura",
+   "concurso",
+   "carteles",
+   "carnaval",
+   "cabra",
+   "premio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:46:35.328Z"
+ },
  "iaIntentos": 0
 }

@@ -64,6 +64,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:01.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda municipal destinada a financiar la adquisición de libros de texto y material didáctico complementario para el curso escolar en Neda. El presupuesto total asciende a 4.000 euros para esta línea.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "4.000,00 €",
+  "plazo": "20 días naturales a contar desde el día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con el límite de ingresos establecido en las bases reguladoras",
+   "Pertenecer a una de las unidades familiares valoradas"
+  ],
+  "tags": [
+   "educación",
+   "libros",
+   "material escolar",
+   "ayuda municipal",
+   "neda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:43:46.772Z"
+ },
  "iaIntentos": 0
 }

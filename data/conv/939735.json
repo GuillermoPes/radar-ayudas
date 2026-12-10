@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:19.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar actividades de entidades asociativas y agrupaciones agrarias, ganaderas y forestales en 2027. Cuenta con un presupuesto total de 225.000 euros para apoyar proyectos de recuperación y valorización de recursos endógenos. Las ayudas cubren entre el 20% y el 80% de los gastos subvencionables, con importes por subvención de entre 1.000 y 24.000 euros.",
+  "paraQuien": "Entidades asociativas, federaciones y agrupaciones de entidades agrarias, labriegas, ganaderas y forestales sin ánimo de lucro.",
+  "cuantia": "Importe total de la convocatoria de 225.000 euros. Subvención por beneficiario de entre 1.000 y 24.000 euros (del 20% al 80% del presupuesto de gastos).",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas al 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida antes de la presentación de la solicitud con estatutos adaptados a la ley vigente.",
+   "Tener domicilio fiscal en la provincia de A Coruña o acreditar que las actividades se realizarán en su ámbito territorial.",
+   "Hallarse al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incursa en las prohibiciones previstas en el artículo 10 de la Ley de Subvenciones de Galicia."
+  ],
+  "tags": [
+   "a coruña",
+   "agraria",
+   "ganadera",
+   "forestal",
+   "subvencion",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:45:17.330Z"
+ },
  "iaIntentos": 0
 }

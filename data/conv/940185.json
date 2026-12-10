@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:06.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica en régimen de concurrencia competitiva otorgada por el Ayuntamiento de Derio para sufragar gastos en viajes y dietas de deportistas locales. Cuenta con un presupuesto total de 4.000 euros para el ejercicio.",
+  "paraQuien": "Deportistas de Derio que no desarrollan actividad económica.",
+  "cuantia": "4.000 euros de presupuesto total para la convocatoria.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser deportista en el municipio de Derio.",
+   "No desarrollar actividad económica.",
+   "Destinar la ayuda a sufragar gastos en viajes y dietas."
+  ],
+  "tags": [
+   "deportes",
+   "viajes",
+   "ayuntamiento de derio",
+   "bizkaia",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:34:25.992Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:29.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian el fomento del consumo de carne fresca de origen local en Canarias para la campaña 2026. Están destinadas a PYMEs y personas físicas que desarrollan actividad económica en el sector ganadero. El presupuesto total asciende a 2.685.520 euros distribuidos por tipos de ganado.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica y son propietarias de canales de carne en Canarias.",
+  "cuantia": "2.685.520,00 euros en total, con importes unitarios variables según la especie (por ejemplo, 144 €/tonelada para bovino, 300 €/tonelada para porcino y conejo).",
+  "plazo": "Del 15 al 31 de enero de 2027",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Ser propietario de canales de carne a la salida del matadero.",
+   "Haber sacrificado las cantidades de carne correspondientes en mataderos autorizados de Canarias durante el año 2026.",
+   "Presentar la solicitud de forma electrónica en el plazo establecido.",
+   "Aportar la documentación de sacrificio emitida por el matadero y la certificación bancaria de titularidad."
+  ],
+  "tags": [
+   "ganadería",
+   "canarias",
+   "carne fresca",
+   "posei",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:40:05.399Z"
+ },
  "iaIntentos": 0
 }

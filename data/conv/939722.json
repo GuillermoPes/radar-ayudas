@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:22.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa financia inversiones para asociaciones vecinales y de mujeres en A Coruña con el fin de dinamizar la participación y mejorar infraestructuras o equipamientos. El presupuesto total de la convocatoria asciende a 200.000 euros.",
+  "paraQuien": "Asociaciones vecinales y de mujeres sin ánimo de lucro de la provincia de A Coruña.",
+  "cuantia": "Importe total de 200.000 euros, con subvenciones por beneficiario entre 1.000,00 y 28.000,00 euros.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida como entidad sin ánimo de lucro en la provincia de A Coruña.",
+   "Presentar los estatutos adaptados a la legislación vigente y la memoria de solicitud.",
+   "Realizar inversiones orientadas al uso público y a los objetivos de la convocatoria.",
+   "Hallarse al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "subvencion",
+   "a coruña",
+   "asociaciones",
+   "inversiones",
+   "diputacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:45:25.315Z"
+ },
  "iaIntentos": 0
 }

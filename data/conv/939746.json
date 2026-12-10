@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:14.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alhaurín el Grande convoca subvenciones en concurrencia competitiva dirigidas a deportistas locales de especialidades individuales. Financia su participación y resultados en competiciones oficiales entre el 1 de septiembre de 2025 y la fecha de solicitud, con un presupuesto total de 3.000 euros.",
+  "paraQuien": "Deportistas alhaurinos de especialidades individuales con edades comprendidas entre 12 y 35 años.",
+  "cuantia": "3.000 euros en total (becas de 1.000 euros para los dos primeros y de 500 euros para el tercero y cuarto clasificados según baremo).",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Tener entre 12 y 35 años cumplidos durante el año 2025.",
+   "Estar empadronado en Alhaurín el Grande con una antigüedad mínima de dos años.",
+   "Disponer de licencia federativa en vigor para la modalidad deportiva individual.",
+   "Obtener un mínimo de 25 puntos en la baremación total."
+  ],
+  "tags": [
+   "deportistas",
+   "becas",
+   "alhaurín el grande",
+   "subvención",
+   "competición"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:44:52.709Z"
+ },
  "iaIntentos": 0
 }

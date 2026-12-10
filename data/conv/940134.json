@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:22.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Viana de Cega financia actividades sociales y culturales para asociaciones y entidades sin ánimo de lucro del municipio. El presupuesto total destinado a estas subvenciones es de 4.000 euros. Se gestiona en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro del municipio de Viana de Cega.",
+  "cuantia": "Presupuesto total de la convocatoria: 4.000 euros.",
+  "plazo": "Vigésimo día natural siguiente al de la publicación del extracto de las bases en el BOP Valladolid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una asociación o entidad sin ánimo de lucro.",
+   "Estar ubicada o desarrollar actividades en el municipio de Viana de Cega.",
+   "Presentar el modelo de memoria del proyecto o actividad junto con el presupuesto."
+  ],
+  "tags": [
+   "ayudas",
+   "cultura",
+   "social",
+   "viana de cega",
+   "asociaciones",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:35:19.957Z"
+ },
  "iaIntentos": 0
 }

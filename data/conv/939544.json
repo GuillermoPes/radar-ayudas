@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:04.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a Asociaciones de Madres y Padres de Alumnos (AMPAs) en Valdepeñas para financiar proyectos de conciliación familiar y laboral, como aulas matinales y educación no formal. La ayuda cuenta con un presupuesto total de 20.000 euros para el ejercicio 2026.",
+  "paraQuien": "Asociaciones de Madres y Padres de Alumnos (AMPAs) de Valdepeñas.",
+  "cuantia": "20.000 euros en total, sin superar el 100% del coste del proyecto presentado.",
+  "plazo": "20 días naturales a partir del día siguiente de la publicación de la convocatoria en el BOP.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Estar al corriente de las obligaciones fiscales con la Agencia Tribunal, Seguridad Social y el Ayuntamiento de Valdepeñas.",
+   "Estar inscrita en el Registro Municipal de Entidades.",
+   "No estar incursa en prohibiciones de la Ley General de Subvenciones.",
+   "Desarrollar el proyecto en el municipio de Valdepeñas durante el ejercicio 2026."
+  ],
+  "tags": [
+   "ampas",
+   "valdepeñas",
+   "conciliación",
+   "educación",
+   "ayudas",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:49:02.451Z"
+ },
  "iaIntentos": 0
 }

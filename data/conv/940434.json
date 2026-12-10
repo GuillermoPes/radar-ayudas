@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:06:43.527Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones municipales del Ayuntamiento de Sada destinadas a financiar parcialmente los gastos de transporte escolar para el curso 2026. Van dirigidas a estudiantes empadronados que cursan enseñanzas oficiales no obligatorias en centros públicos. La cuantía máxima es de 15.000 euros en total.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica (estudiantes empadronados en Sada).",
+  "cuantia": "Importe individual variable entre 130,00 y 240,00 euros según puntuación obtenida en base a renta, distancia y otros criterios.",
+  "plazo": "15 días naturales desde el día siguiente al de publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el Concello de Sada.",
+   "Estar matriculado en modalidad presencial en un centro público en enseñanzas oficiales no obligatorias.",
+   "No estar incurso en las prohibiciones previstas en el artículo 13 de la Ley 38/2003, general de subvenciones."
+  ],
+  "tags": [
+   "transporte escolar",
+   "educación",
+   "ayudas",
+   "sada",
+   "estudiantes",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:33:43.976Z"
+ },
  "iaIntentos": 1
 }

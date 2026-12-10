@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:58.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Cabildo Insular de Tenerife convoca subvenciones para financiar parcialmente gastos de producción de obras y espectáculos escénicos profesionales (teatro, danza, circo y artes de calle) que se realicen y estrenen entre diciembre de 2026 y noviembre de 2027. La ayuda se divide en dos modalidades según el presupuesto del proyecto, destinando un presupuesto total de 210.000 euros para fomentar la consolidación de compañías y autónomos del sector.",
+  "paraQuien": "Empresas y profesionales autónomos con domicilio fiscal en Tenerife y dados de alta en el IAE de actividad teatral, de danza o circo.",
+  "cuantia": "Modalidad A: hasta el 90% del gasto (máximo 6.000 euros) para proyectos de hasta 8.500 euros. Modalidad B: hasta el 70% del gasto (máximo 30.000 euros) para proyectos desde 8.501 euros.",
+  "plazo": "Quince días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Canarias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio fiscal en la isla de Tenerife y estar dado de alta en el IAE correspondiente a teatro, danza o circo.",
+   "Realizar y estrenar la producción entre el 1 de diciembre de 2026 y el 30 de noviembre de 2027.",
+   "Acreditar el carácter profesional de la producción mediante contratos, altas y cotizaciones a la Seguridad Social del equipo interviniente.",
+   "Presentar un presupuesto de gastos viable y un plan de financiación detallado que coincidan en su cuantía total."
+  ],
+  "tags": [
+   "artes escénicas",
+   "teatro",
+   "danza",
+   "circo",
+   "tenerife",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:38:12.214Z"
+ },
  "iaIntentos": 0
 }

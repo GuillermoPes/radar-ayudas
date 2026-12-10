@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:34.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Vallirana financia actividades y proyectos en el ámbito social dirigidos a la ciudadanía del municipio. Cuenta con un presupuesto total de 10.000 euros destinado a entidades sociales.",
+  "paraQuien": "Entidades de carácter social que realicen actividades de atención social en Vallirana.",
+  "cuantia": "10.000 euros en total",
+  "plazo": "Del 13 al 27 de noviembre de 2026",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Ser una entidad de carácter social",
+   "Realizar actividades en el ámbito de la atención social",
+   "Dirigir las actividades a los ciudadanos de Vallirana"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "vallirana",
+   "social",
+   "subvencion",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:27.230Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:50.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a clubs deportivos locales sin ánimo de lucro en Gines para potenciar la actividad y el nivel deportivo. Financia gastos de funcionamiento, personal, federativos, seguros y equipamiento mediante concurrencia competitiva. El presupuesto total asciende a 39.500 euros, de los cuales 36.000 euros se destinan a la línea 1.",
+  "paraQuien": "Clubs deportivos locales sin ánimo de lucro de Gines.",
+  "cuantia": "39.500 euros en total (36.000 euros para la línea 1 de clubs deportivos y 3.500 euros para la línea 2 de deportistas destacados).",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un club sin ánimo de lucro.",
+   "Estar inscrito en el Registro Andaluz de Entidades Deportivas con anterioridad al 14 de marzo de 2024.",
+   "Tener el domicilio social y sede en el municipio de Gines con anterioridad al 14 de marzo de 2024.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "gines",
+   "clubs",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:42:46.785Z"
+ },
  "iaIntentos": 0
 }

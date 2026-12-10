@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:07.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria general de subvenciones deportivas del Ayuntamiento de Vitoria-Gasteiz para el año 2027. Financia actividades deportivas, recreativas y de entretenimiento para apoyar a entidades sin ánimo de lucro. El presupuesto total de la convocatoria asciende a 400.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "400.000,00 euros de presupuesto máximo total.",
+  "plazo": "20 días hábiles a partir del día siguiente de la publicación en BOTHA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Formar parte de los colectivos privados organizadores de actividades físico-deportivas.",
+   "Cumplir con la Ordenanza General de Subvenciones del Ayuntamiento de Vitoria-Gasteiz."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "vitoria-gasteiz",
+   "2027",
+   "municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:39:03.749Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:05:42.525Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universitat Jaume I convoca los V Premios de Investigación para Trabajos de Final de Grado (TFG) en materia de transparencia, buen gobierno y participación ciudadana. Esta convocatoria otorga un máximo de dos premios económicos a estudiantes que cumplan con los requisitos académicos establecidos. El presupuesto global asignado es de 800 euros.",
+  "paraQuien": "Alumnos de la UJI que hayan obtenido un título de grado de la Facultad de Ciencias Jurídicas y Económicas en el curso 2023/2024.",
+  "cuantia": "Primer premio de 500 € y segundo premio de 300 € (importe global de 800 €).",
+  "plazo": "10 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber obtenido un título de grado de la Facultad de Ciencias Jurídicas y Económicas de la UJI en el curso 2023/2024.",
+   "Haber obtenido una calificación mínima de 8 sobre 10 en el trabajo final de grado.",
+   "Presentar el trabajo de final de grado centrado en materia de transparencia, bon gobierno y participación ciudadana en formato PDF.",
+   "Presentar la solicitud mediante el Registro electrónico de la UJI."
+  ],
+  "tags": [
+   "premios",
+   "investigacion",
+   "universidad",
+   "uji",
+   "transparencia",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:33:14.655Z"
+ },
  "iaIntentos": 1
 }

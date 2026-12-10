@@ -1,0 +1,81 @@
+{
+ "id": "947878",
+ "slug": "decreto-de-alcaldia-1150-26-de-9-de-diciembre-por-el-que-se-aprueban-las-bases-947878",
+ "titulo": "Decreto de Alcaldía 1150/26, de 9 de diciembre, por el que se aprueban las bases reguladoras para la concesión de subvenciones con\ndestino a  los usuarios del servicio de Taxi-Auzunea de Iurreta durante el año 2027.",
+ "organo": "AYUNTAMIENTO DE IURRETA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 21000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/subvenciones-transporte.aspx",
+ "urlSede": "www.egoitza.iurreta.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947878",
+ "documentos": [
+  {
+   "id": "1573667",
+   "nombre": "1150-GOB2026-0000342-Aprobación bases taxi-auzunea.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573667"
+  },
+  {
+   "id": "1573669",
+   "nombre": "261202-INSTACIA SOLICITUD SUBVENCIÓN.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573669"
+  },
+  {
+   "id": "1573668",
+   "nombre": "1150-GOB2026-0000342-Aprobación bases taxi-auzunea.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573668"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:07.792Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Iurreta convoca ayudas para financiar parcialmente el servicio de taxi a precio reducido (Taxi-Auzunea) entre los núcleos rurales y el casco urbano durante el año 2027. La subvención está destinada a personas empadronadas en el municipio y cubre 9 euros de cada trayecto valorado en 11 euros, con un presupuesto total de 21.000 euros.",
+  "paraQuien": "Personas residentes y empadronadas en el municipio de Iurreta.",
+  "cuantia": "9,00 euros por cada trayecto (el coste total del trayecto es de 11,00 euros).",
+  "plazo": "Del 1 de enero de 2027 al 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado en el municipio de Iurreta.",
+   "Estar al corriente de las obligaciones municipales, fiscales y con la Seguridad Social.",
+   "En caso de menores de edad (entre 12 y 18 años), contar con permiso parental firmado y fotocopia del DNI del responsable.",
+   "No tener deudas municipales pendientes para la adquisición de los bonos."
+  ],
+  "tags": [
+   "transporte",
+   "taxi",
+   "iurreta",
+   "movilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:18:37.633Z"
+ },
+ "iaIntentos": 0
+}

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:31.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Sant Joan d'Alacant destinadas a sufragar los gastos de comedor escolar para el alumnado de educación infantil y primaria matriculado en centros públicos o concertados del municipio. La cuantía total asciende a 35.000 euros y se dirige a familias que hayan solicitado la ayuda autonómica sin resultar beneficiarias.",
+  "paraQuien": "Alumnado de educación infantil y primaria escolarizado en colegios públicos o en el colegio concertado Ntra. Sra. del Carmen de Sant Joan d'Alacant.",
+  "cuantia": "Hasta el 97.5% del importe mínimo otorgado por la Conselleria, según baremo de puntuación, con un presupuesto total de 35.000 euros.",
+  "plazo": "10 días hábiles desde la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residente en Sant Joan d'Alacant.",
+   "Estar matriculado en un centro educativo público o concertado del municipio en tercer nivel de infantil de primer ciclo, segundo ciclo de infantil o primaria durante el curso 2026-2027.",
+   "Haber solicitado previamente la ayuda de comedor de la Consellería de Educación sin haber resultado beneficiario por no alcanzar la puntuación mínima.",
+   "Presentar la solicitud en el modelo oficial dentro del plazo establecido."
+  ],
+  "tags": [
+   "comedor escolar",
+   "becas",
+   "educación",
+   "ayudas municipales",
+   "sant joan d'alacant",
+   "curso 2026-2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:40:21.901Z"
+ },
  "iaIntentos": 0
 }

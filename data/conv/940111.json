@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:32.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Concurso de Belenes Particulares de Navidad 2026 organizada por el Ayuntamiento de Priego de Córdoba. Financia premios económicos al mérito artístico para fomentar la tradición belenística y la participación ciudadana. La cuantía total máxima es de 650,00 euros distribuidos en tres premios.",
+  "paraQuien": "Personas físicas, asociaciones y entidades sin ánimo de lucro de Priego de Córdoba y sus aldeas.",
+  "cuantia": "650,00 euros en total, divididos en tres premios de 300,00 euros, 200,00 euros y 150,00 euros.",
+  "plazo": "Diez días hábiles contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Córdoba.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Instalar el belén en un inmueble o espacio situado dentro del término municipal de Priego de Córdoba en condiciones que permitan su visita.",
+   "El belén debe representar de manera reconocible el Nacimiento de Jesús y la tradición belenista.",
+   "Mantener el belén instalado y abierto al público entre el 18 de diciembre de 2026 y el 7 de enero de 2027.",
+   "Presentar un único belén por cada persona o entidad participante."
+  ],
+  "tags": [
+   "navidad",
+   "belenes",
+   "premio",
+   "cultura",
+   "ayuntamiento",
+   "cordoba"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:19.716Z"
+ },
  "iaIntentos": 0
 }

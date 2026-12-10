@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:05.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda financiera de emergencia en Aragón para compensar las pérdidas económicas de agricultores y ganaderos debidas al aumento en los costes de fertilizantes y energía por la crisis en Oriente Próximo. Está dotada con 13.632.077,79 euros y financia superficies agrícolas admisibles y unidades de ganado mayor elegibles.",
+  "paraQuien": "Titulares de explotaciones agrícolas o ganaderas ubicadas en Aragón que hayan presentado la Solicitud Única de la PAC 2026.",
+  "cuantia": "10 euros/ha para secano, 21 euros/ha para regadío y 10 euros/UGM para ganadería extensiva y apicultura (con un mínimo de 100 euros por beneficiario y un límite máximo de 300 unidades por explotación).",
+  "plazo": "Del 1 de febrero de 2026 al 15 de mayo de 2026.",
+  "finSolicitud": "2026-05-15",
+  "requisitos": [
+   "Haber presentado la Solicitud Única de la PAC 2026.",
+   "Estar afiliado y en alta en la Seguridad Social por actividad agraria o ser titular de una explotación agraria prioritaria.",
+   "Contar con superficies agrícolas admisibles (excluyendo barbechos y pastos) o unidades de ganado mayor de extensiva y apicultura elegibles.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "aragón",
+   "pac 2026",
+   "subvención",
+   "ayuda emergencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:34:24.281Z"
+ },
  "iaIntentos": 0
 }

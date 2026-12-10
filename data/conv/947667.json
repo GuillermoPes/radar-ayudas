@@ -1,0 +1,71 @@
+{
+ "id": "947667",
+ "slug": "convocatoria-de-los-premios-ciudad-de-salamanca-de-poesia-y-novela-2027-947667",
+ "titulo": "Convocatoria de los Premios ciudad de Salamanca de Poesía y Novela 2027",
+ "organo": "AYUNTAMIENTO DE SALAMANCA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-03-12",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES415 - Salamanca"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 23000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.ciudaddecultura.org",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947667",
+ "documentos": [
+  {
+   "id": "1573253",
+   "nombre": "Resolución aprobación bases Premios PyN 2027 (Fda).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573253"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:53.800Z",
+ "ia": {
+  "resumen": "Convocatoria de los Premios Ciudad de Salamanca de Poesía y Novela 2027, dirigidos a personas físicas para premiar obras literarias inéditas en español. Ofrece una dotación económica de 15.000 euros para novela y 8.000 euros para poesía, además de la publicación y distribución de las obras premiadas.",
+  "paraQuien": "Personas físicas mayores de edad de cualquier nacionalidad.",
+  "cuantia": "15.000 euros para el premio de novela y 8.000 euros para el premio de poesía.",
+  "plazo": "Del 18 de enero de 2027 al 12 de marzo de 2027 a las 13:00 h.",
+  "finSolicitud": "2027-03-12",
+  "requisitos": [
+   "Ser mayor de edad y de cualquier nacionalidad.",
+   "Presentar obras inéditas escritas en español que cumplan con la extensión establecida.",
+   "No haber sido premiadas en otro concurso ni comprometidas con editorial alguna.",
+   "Presentar los trabajos exclusivamente en formato digital a través de la plataforma www.mundoarti.com."
+  ],
+  "tags": [
+   "premios literarios",
+   "novela",
+   "poesía",
+   "salamanca",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:22:09.838Z"
+ },
+ "iaIntentos": 0
+}

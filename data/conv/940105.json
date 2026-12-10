@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:33.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sangüesa/Zangoza financia proyectos de acción social desarrollados durante 2026. Está dirigida a entidades sin ánimo de lucro y cuenta con un presupuesto total de 10.000 euros.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro que desarrollan actividades en el área de la acción social.",
+  "cuantia": "Máximo de 2.500 euros por proyecto según la puntuación obtenida, con un presupuesto total de 10.000,00 euros.",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación del extracto en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica legalmente constituida y sin ánimo de lucro.",
+   "Estar al corriente de las obligaciones fiscales y de Seguridad Social.",
+   "Disponer de estructura y experiencia que garanticen la viabilidad del proyecto.",
+   "Desarrollar el proyecto en el municipio de Sangüesa/Zangoza o para sus vecinos."
+  ],
+  "tags": [
+   "acción social",
+   "subvención",
+   "sangüesa",
+   "navarra",
+   "asociaciones",
+   "bienestar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:24.037Z"
+ },
  "iaIntentos": 0
 }

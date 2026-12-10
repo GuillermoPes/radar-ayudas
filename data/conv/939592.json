@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:55.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de O Carballiño destinadas a asociaciones vecinales para financiar gastos de inversión en locales y gastos corrientes de funcionamiento durante el año 2026. El presupuesto total asciende a 8.510,08 euros.",
+  "paraQuien": "Asociaciones vecinales del Ayuntamiento de O Carballiño.",
+  "cuantia": "8.510,08 euros en total, con límites por entidad de 1.000 euros para inversión y 600 euros para gastos corrientes.",
+  "plazo": "Diez días hábiles contados a partir del día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro de asociaciones de la Xunta de Galicia y del Concello de O Carballiño.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Ostentar la titularidad o cesión de uso del local social para las ayudas de inversión.",
+   "No haber incurrido en causas de prohibición para obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "subvencion",
+   "asociaciones",
+   "carballino",
+   "locales",
+   "funcionamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:48:08.846Z"
+ },
  "iaIntentos": 0
 }

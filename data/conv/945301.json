@@ -1,12 +1,12 @@
 {
  "id": "945301",
  "slug": "convocatoria-de-las-ayudas-en-regimen-de-concurrencia-competitiva-para-el-945301",
- "titulo": "Convocatoria de las ayudas en régimen de concurrencia competitiva, para el fomento de la moda andaluza.",
+ "titulo": "Resolución de 2 de diciembre de 2026, Convocatoria de las ayudas en régimen de concurrencia competitiva, para el fomento de la moda andaluza.",
  "organo": "CONSEJERÍA DE CULTURA, PATRIMONIO HISTÓRICO Y DEPORTE",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-11-27",
- "inicioSolicitud": null,
- "finSolicitud": null,
+ "inicioSolicitud": "2026-12-11",
+ "finSolicitud": "2027-01-04",
  "textoInicio": "desde las 12:00 horas del dia siguiente habil a la publicacion en BOJA",
  "textoFin": "15 dias desde el inicio del periodo",
  "abierto": false,
@@ -38,35 +38,35 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945301",
  "documentos": [
   {
-   "id": "1564595",
+   "id": "1573196",
    "nombre": "TextoConvocatoria.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1564595"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573196"
   }
  ],
  "ingestadoEn": "2026-12-04T14:46:27.551Z",
  "ia": {
-  "resumen": "Estas subvenciones de la Junta de Andalucía financian la participación en desfiles y eventos de moda o la organización de los mismos, tanto a nivel nacional como internacional. Van dirigidas a pymes y personas físicas del sector de la moda andaluza con al menos tres años de antigüedad. El presupuesto total asciende a 500.000 euros.",
-  "paraQuien": "Pymes y personas físicas del sector de la moda andaluza con al menos tres años de antigüedad.",
-  "cuantia": "Hasta 12.000 euros para la Línea 1 y hasta 20.000 euros para la Línea 2, cubriendo hasta el 75% del presupuesto aceptado.",
-  "plazo": "15 días hábiles desde el día siguiente hábil a la publicación en el BOJA (desde las 12:00 horas hasta las 12:00 horas del último día).",
-  "finSolicitud": null,
+  "resumen": "Ayudas en régimen de concurrencia competitiva destinadas al fomento de la moda andaluza, articuladas en dos líneas para la participación en desfiles y eventos o su organización. Financian hasta el 75% del presupuesto aceptado con un importe máximo de 12.000 euros para la línea 1 y 20.000 euros para la línea 2, dirigidas a personas físicas y jurídicas del sector.",
+  "paraQuien": "Personas físicas o jurídicas privadas con actividad vinculada a la creación, difusión o promoción de la moda andaluza.",
+  "cuantia": "Máximo de 12.000 euros para la Línea 1 y de 20.000 euros para la Línea 2, cubriendo hasta el 75% del presupuesto.",
+  "plazo": "15 días hábiles contados desde el día siguiente hábil a la publicación del extracto de la convocatoria en el BOJA.",
+  "finSolicitud": "2027-01-04",
   "requisitos": [
    "Tener al menos tres años de antigüedad en el ejercicio de la actividad.",
-   "Disponer de un establecimiento o sucursal en Andalucía en el momento de la resolución de concesión.",
-   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
-   "Estar dado de alta en el IAE en los grupos correspondientes según la línea solicitada."
+   "Disponer de un establecimiento o sucursal en Andalucía en el momento de la concesión.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Estar dado de alta en el IAE en los epígrafes correspondientes según la línea solicitada."
   ],
   "tags": [
-   "moda",
-   "andalucia",
+   "moda andaluza",
    "subvencion",
    "autonomos",
    "pymes",
-   "textil"
+   "creacion",
+   "andalucia"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-07T18:18:13.125Z"
+  "generadoEn": "2026-12-10T21:27:25.026Z"
  },
  "iaIntentos": 0
 }

@@ -61,6 +61,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:51.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Paracuellos de Jarama para financiar proyectos de asociaciones y entidades en el ámbito deportivo durante el año 2026. El presupuesto total asignado es de 15.000 euros.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro de ámbito deportivo.",
+  "cuantia": "Hasta agotar el presupuesto total de 15.000 euros.",
+  "plazo": "15 días hábiles desde la publicación en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una asociación o entidad de ámbito deportivo.",
+   "Presentar el proyecto de actividades para el año 2026.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "madrid",
+   "paracuellos",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:32.197Z"
+ },
  "iaIntentos": 0
 }

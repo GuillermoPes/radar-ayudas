@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:21.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda del Ayuntamiento de Biota destinada a colaborar en el desarrollo de actividades sociales, culturales y deportivas de asociaciones y entidades sin ánimo de lucro. El presupuesto total es de 7.000 euros divididos en dos tramos para financiar hasta el 80% del coste de las actividades.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro con domicilio social en Biota.",
+  "cuantia": "Hasta 3.500 euros por tramo, cubriendo el 80% del coste de ejecución de las actividades.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio social en Biota e estar inscritas en el Registro de Asociaciones del Gobierno de Aragón.",
+   "No encontrarse en ninguna de las circunstancias del artículo 13.2 de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social.",
+   "Presentar la cuenta justificativa de los gastos subvencionables realizados entre el 1 de enero de 2026 y el último día de presentación."
+  ],
+  "tags": [
+   "biota",
+   "asociaciones",
+   "subvencion",
+   "cultura",
+   "deporte",
+   "zaragoza"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:45:20.547Z"
+ },
  "iaIntentos": 0
 }

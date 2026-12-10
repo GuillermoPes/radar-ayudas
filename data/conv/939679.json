@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:37.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad Internacional de Andalucía convoca los premios extraordinarios de doctorado para el curso 2025-2026 destinados a tesis doctorales especialmente meritorias. La ayuda financia la exención del pago del precio público por la expedición del título de doctor, con un presupuesto total de 600,60 euros.",
+  "paraQuien": "Personas físicas que hayan defendido su tesis doctoral en la Universidad Internacional de Andalucía.",
+  "cuantia": "Cuantía máxima de 600,60 euros en función del número de distinciones, incluyendo la exención del precio público de expedición del título por valor de 200,20 euros.",
+  "plazo": "Del 5 al 18 de noviembre de 2026.",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Haber defendido la Tesis Doctoral en la Universidad Internacional de Andalucía en el curso de la convocatoria o en el inmediatamente anterior.",
+   "Haber obtenido la máxima calificación junto con la mención cum laude.",
+   "Obtener una puntuación mínima de 70 puntos conforme a los criterios de baremación."
+  ],
+  "tags": [
+   "doctorado",
+   "premios",
+   "universidad",
+   "investigación",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:46:40.769Z"
+ },
  "iaIntentos": 0
 }

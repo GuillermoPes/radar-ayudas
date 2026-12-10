@@ -75,6 +75,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:27.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Monachil destina 20.000 euros a subvencionar la actividad de clubes deportivos y a ofrecer becas a deportistas destacados. Financia gastos directos de la temporada 2023-2024 para clubes y méritos del año 2023 para deportistas empadronados. El importe se calcula mediante baremos específicos según la actividad y los méritos acreditados.",
+  "paraQuien": "Clubes deportivos domiciliados en Monachil y deportistas empadronados en el municipio.",
+  "cuantia": "20.000 euros en total para la convocatoria, calculados según fórmula de baremación para clubes y deportistas.",
+  "plazo": "10 días naturales desde el día siguiente a la publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en obligaciones tributarias y con la Seguridad Social.",
+   "No incurrir en prohibiciones para obtener subvenciones según la Ley General de Subvenciones.",
+   "Clubes domiciliados y con actividad en Monachil durante la temporada 2023-2024.",
+   "Deportistas empadronados en Monachil con cualidades deportivas especiales en ámbito federativo durante 2023."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "monachil",
+   "clubes",
+   "becas",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:46:03.424Z"
+ },
  "iaIntentos": 0
 }

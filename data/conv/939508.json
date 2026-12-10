@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:13.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de San Fernando de Henares financia los gastos de transporte y desplazamiento en competiciones oficiales de ámbito nacional para entidades deportivas locales. El presupuesto total es de 25.000 euros y cubre costes de locomoción bajo criterios específicos y límites máximos establecidos.",
+  "paraQuien": "Entidades deportivas de San Fernando de Henares que participan en competiciones oficiales de ámbito nacional fuera de la Comunidad de Madrid.",
+  "cuantia": "25.000 euros en total, con límites por vehículo, billete o autocar y posible aplicación de prorrateo si hay exceso de demanda.",
+  "plazo": "Diez (10) días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Comunidad de Madrid (BOCM).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Asociaciones de San Fernando de Henares y en el Registro de Entidades Deportivas de la Comunidad de Madrid con al menos dos años de antigüedad.",
+   "Tener su sede o domicilio social y desarrollar su actividad en el término municipal de San Fernando de Henares.",
+   "Participar en competiciones deportivas oficiales de ámbito nacional organizadas por la correspondiente Federación Española o con fase final de carácter estatal.",
+   "Estar al corriente de pago con las obligaciones tributarias de la AEAT, Seguridad Social y Ayuntamiento de San Fernando de Henares."
+  ],
+  "tags": [
+   "deportes",
+   "transporte",
+   "ayudas",
+   "san fernando de henares",
+   "competición nacional",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:49:27.070Z"
+ },
  "iaIntentos": 0
 }

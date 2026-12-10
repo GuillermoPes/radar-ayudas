@@ -51,6 +51,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:03.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sestao convoca subvenciones por un importe total de 142.000 euros destinadas a apoyar el desarrollo de actividades en materia de actividad física y deporte para las temporadas 2024/2025 y/o 2025/2026. Esta ayuda está dirigida a entidades y personas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollan actividad económica en Bizkaia.",
+  "cuantia": "142.000 euros de presupuesto total",
+  "plazo": "30 días naturales desde publicación en el Boletín Oficial de Bizkaia",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Realizar actividades en materia de actividad física y deporte",
+   "Corresponder a las temporadas 2024/2025 y/o 2025/2026"
+  ],
+  "tags": [
+   "deporte",
+   "sestao",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:48:57.153Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:38.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica en régimen de concurrencia competitiva concedida por el Ayuntamiento de Algaida para apoyar a los deportistas locales en la práctica de deportes individuales. El presupuesto total de la convocatoria es de 1500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y practican deportes individuales en Algaida.",
+  "cuantia": "1500 euros de presupuesto total",
+  "plazo": "10 días hábiles desde el día siguiente al de publicación en BOIB",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser deportista local",
+   "Practicar un deporte individual",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "deportes",
+   "ayuntamiento de algaida",
+   "mallorca",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:43.184Z"
+ },
  "iaIntentos": 0
 }

@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:50.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Jumilla convoca subvenciones destinadas a financiar programas y actividades que fomenten la promoción y difusión de la cultura en el municipio. El presupuesto total asciende a 45.000 euros distribuidos en diferentes líneas de ayuda según el tipo de proyecto cultural.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollan actividad económica.",
+  "cuantia": "Hasta 45.000 euros en total, con límites máximos según línea: 30% para publicaciones, 20% para exposiciones y talleres, y 50% para conciertos, festivales y artes escénicas.",
+  "plazo": "Diez días naturales a partir del siguiente a la publicación del extracto en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con los requisitos descritos en el artículo 4 de las bases reguladoras.",
+   "Presentar solicitud y documentación en el plazo establecido.",
+   "Realizar actividades que tengan por objeto la promoción y difusión de la cultura en Jumilla."
+  ],
+  "tags": [
+   "cultura",
+   "ayudas",
+   "jumilla",
+   "subvenciones",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:47:48.685Z"
+ },
  "iaIntentos": 0
 }

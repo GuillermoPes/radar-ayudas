@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:25.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de protección, conservación y difusión del patrimonio cultural material e inmaterial en la Comarca de Cinco Villas. Está dirigida a municipios, entidades locales menores, asociaciones y fundaciones sin ánimo de lucro de la zona. Se subvenciona hasta el 80% del presupuesto con un límite máximo de 3.000 euros por proyecto.",
+  "paraQuien": "Municipios, entidades locales menores, asociaciones y fundaciones sin ánimo de lucro en la Comarca de Cinco Villas.",
+  "cuantia": "Hasta el 80% del presupuesto del proyecto, con un máximo individual de 3.000,00 euros.",
+  "plazo": "10 días hábiles a partir de la publicación del extracto en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener interés público y relación directa con la finalidad de las bases.",
+   "Ser técnica, económica y temporalmente viables.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Estar inscrito en el registro correspondiente y tener sede social en la comarca (para asociaciones y fundaciones)."
+  ],
+  "tags": [
+   "patrimonio",
+   "cultura",
+   "cinco villas",
+   "subvencion",
+   "zaragoza"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:45:41.314Z"
+ },
  "iaIntentos": 0
 }

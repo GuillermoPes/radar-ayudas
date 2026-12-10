@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:25.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Griñón financia premios en especie y material didáctico para los ganadores del concurso de disfraces de Halloween 2026. Está dirigida a personas físicas y el presupuesto total asciende a 420 euros.",
+  "paraQuien": "Personas físicas que participen en el concurso de disfraces por categorías de edad.",
+  "cuantia": "420 euros en total (premios de 60 euros para material didáctico y jamones valorados en 150 euros según la categoría).",
+  "plazo": "Hasta las 18:00 horas del 6 de noviembre de 2026.",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Cumplir con alguna de las cuatro categorías de edad establecidas.",
+   "Presentar la solicitud de inscripción dentro del plazo establecido.",
+   "Disfraz inédito con temática inspirada en Halloween.",
+   "No hallarse incurso en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayuntamiento de griñón",
+   "concurso",
+   "disfraces",
+   "halloween",
+   "premios",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:39:49.534Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,100 @@
+{
+ "id": "947739",
+ "slug": "convocatoria-de-ayudas-para-la-adquisicion-de-libros-de-texto-material-escolar-y-947739",
+ "titulo": "CONVOCATORIA DE AYUDAS PARA LA ADQUISICIÓN DE LIBROS DE TEXTO, MATERIAL ESCOLAR Y GASTOS DE MATRÍCULA UNIVERSITARIA CURSO 2026-2027",
+ "organo": "AYUNTAMIENTO DE SAN VICENTE DE LA BARQUERA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente al de la publicación del extracto en el BOC",
+ "textoFin": "Un mes desde la publicación del extracto en el BOC",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES13 - CANTABRIA"
+ ],
+ "ccaa": [
+  "cantabria"
+ ],
+ "presupuesto": 17000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://aytosanvicentedelabarquera.es/",
+ "urlSede": "https://sedesanvicentedelabarquera.simplificacloud.com/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947739",
+ "documentos": [
+  {
+   "id": "1573413",
+   "nombre": "05 Autorización cliente ligero.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573413"
+  },
+  {
+   "id": "1573406",
+   "nombre": "01 Formulario solicitud ayuda libros y materia escolar 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573406"
+  },
+  {
+   "id": "1573404",
+   "nombre": "Resolución de alcaldía 1785 (26 noviembre 2026).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573404"
+  },
+  {
+   "id": "1573415",
+   "nombre": "06 Ficha terceros.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573415"
+  },
+  {
+   "id": "1573411",
+   "nombre": "04 Declaración responsable cumplimiento artículo 12 ley subvenciones.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573411"
+  },
+  {
+   "id": "1573407",
+   "nombre": "02 Formulario solicitud ayuda matrícula universitaria 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573407"
+  },
+  {
+   "id": "1573408",
+   "nombre": "03 Declaración responsable otras ayudas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573408"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:36.797Z",
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de San Vicente de la Barquera financia la adquisición de libros de texto, material escolar y gastos de matrícula universitaria. Cuenta con un presupuesto total de 17.000 euros y está dirigida a personas físicas que no desarrollan actividad económica. El plazo para solicitar la subvención es de un mes desde la publicación del extracto en el Boletín Oficial de Cantabria.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Presupuesto total de la convocatoria de 17.000 euros.",
+  "plazo": "Un mes desde la publicación del extracto en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Formar parte de la unidad familiar solicitante.",
+   "Autorizar la consulta de datos tributarios y de la Seguridad Social."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "universidad",
+   "ayudas",
+   "cantabria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:29:10.256Z"
+ },
+ "iaIntentos": 0
+}

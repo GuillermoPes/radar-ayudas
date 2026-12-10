@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:36.887Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Baza convoca el VII Concurso de Decoración Navideña 2026 para premiar la decoración navideña. Cuenta con un presupuesto total de 6.000 euros. Está dirigido a personas físicas y jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollan actividad económica.",
+  "cuantia": "6000 euros",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 2 de diciembre de 2026",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Participar en el concurso de decoración navideña",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "baza",
+   "navidad",
+   "concurso",
+   "decoracion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:41:12.446Z"
+ },
  "iaIntentos": 0
 }

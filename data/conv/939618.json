@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:47.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas subvenciones tienen como objeto promocionar y fomentar la reincorporación de la mujer a la práctica física y deportiva en el Principado de Asturias. Van dirigidas a mujeres árbitras, jueces, deportistas y entrenadoras que hayan sido madres en los tres años anteriores a la convocatoria. La cuantía máxima por beneficiaria es de 6.000 euros en función de la puntuación obtenida.",
+  "paraQuien": "Mujeres árbitras, jueces, deportistas y entrenadoras en Asturias que hayan sido madres recientemente.",
+  "cuantia": "Hasta un máximo de 6.000 euros por beneficiaria.",
+  "plazo": "10 días hábiles contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Poseer la condición de asturiana al menos dos años antes de la fecha de publicación de la convocatoria.",
+   "Haber sido madre por embarazo, adopción o acogimiento permanente en los tres años anteriores a la convocatoria.",
+   "Disponer de licencia deportiva en vigor para la temporada correspondiente.",
+   "Obtener una valoración igual o superior a 3 puntos según los criterios de la convocatoria."
+  ],
+  "tags": [
+   "deporte femenino",
+   "maternidad",
+   "asturias",
+   "subvenciones",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:47:27.019Z"
+ },
  "iaIntentos": 0
 }

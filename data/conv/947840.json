@@ -1,0 +1,75 @@
+{
+ "id": "947840",
+ "slug": "resolucion-de-concesion-a-promotores-privados-de-festivales-de-musica-de-la-947840",
+ "titulo": "Resolución de concesión a promotores privados de festivales de música de la Región de Murcia, para la promoción de la marca \"Festivales Región de Murcia\" en sus ediciones de 2026",
+ "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Ninguno",
+ "textoFin": "Ninguno",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 2800000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.borm.es/services/anuncio/ano/2026/numero/6106/pdf?id=846790",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947840",
+ "documentos": [
+  {
+   "id": "1573597",
+   "nombre": "DECRETO 312-2026 BORM 284 10-12-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573597"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:18.806Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la promoción de la marca Festivales Región de Murcia en su edición 2026 para promotores privados de festivales de música en vivo. Cuenta con un presupuesto total de 2.800.000 euros distribuidos de forma proporcional según la inversión de cada evento.",
+  "paraQuien": "Promotores privados licenciatarios de la marca Festivales Región de Murcia.",
+  "cuantia": "Variable según la inversión del festival, con un límite máximo del 25% de la inversión realizada y topes de 650.000, 350.000 o 100.000 euros según el formato.",
+  "plazo": "No especificado por tratarse de una concesión directa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser licenciatario y ostentar el derecho de uso vigente de la marca Festivales Región de Murcia.",
+   "Estar al corriente en las obligaciones tributarias con el Estado y la Comunidad Autónoma, así como con la Seguridad Social.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones.",
+   "Asumir el compromiso de cumplimiento del Código de Conducta en materia de subvenciones de la Región de Murcia."
+  ],
+  "tags": [
+   "festivales",
+   "musica",
+   "murcia",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:28:20.094Z"
+ },
+ "iaIntentos": 0
+}

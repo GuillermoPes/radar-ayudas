@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:51.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de O Bolo para apoyar la crianza y escolarización de menores. Financia gastos de crianza mediante bonos para comercios locales o mediante reembolso los gastos de escolarización en el CEIP de O Bolo. La cuantía es de hasta 100 euros por menor.",
+  "paraQuien": "Familias con menores residentes y empadronados en el municipio de O Bolo.",
+  "cuantia": "Hasta 100,00 euros por menor.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP de Ourense hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar empadronado y residir efectivamente en el Ayuntamiento de O Bolo.",
+   "Que el menor esté empadronado y resida en el municipio.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento.",
+   "Cumplir los requisitos específicos de edad o escolarización de cada modalidad."
+  ],
+  "tags": [
+   "ayudas municipales",
+   "crianza",
+   "escolarizacion",
+   "o bolo",
+   "comercio local",
+   "familias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:47:53.491Z"
+ },
  "iaIntentos": 0
 }

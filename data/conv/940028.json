@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:53.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la realización de cancioneros del folclore popular en formato digital para entidades locales de la provincia de Almería. Va dirigida a municipios de hasta 10.000 habitantes y cuenta con un presupuesto total de 20.000 euros para fomentar la cultura local.",
+  "paraQuien": "Entidades locales de hasta 10.000 habitantes de la provincia de Almería.",
+  "cuantia": "20.000,00 euros en total para la convocatoria.",
+  "plazo": "Un mes a contar desde la fecha de publicación en el B.O.P. de Almería.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad local de la provincia de Almería.",
+   "Tener una población de hasta 10.000 habitantes.",
+   "Realizar el cancionero del folclore popular en formato digital según las bases.",
+   "Presentar la solicitud acompañada de la documentación específica establecida dentro del plazo."
+  ],
+  "tags": [
+   "almeria",
+   "cultura",
+   "ayuntamiento",
+   "folclore",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:42.771Z"
+ },
  "iaIntentos": 0
 }

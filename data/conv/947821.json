@@ -1,0 +1,77 @@
+{
+ "id": "947821",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-para-la-concesion-de-ayudas-947821",
+ "titulo": "CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES PARA LA CONCESIÓN DE AYUDAS INDIVIDUALES PARA LA COMPRA DE LIBROS Y/O MATERIAL ESCOLAR, GASTOS DE MATRÍCULA, GASTOS DE TRANSPORTE Y ALOJAMIENTO DEL AYUNTAMIENTO DE PALMA D'EBRE.",
+ "organo": "AYUNTAMIENTO DE PALMA D'EBRE, LA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación en el BOPT",
+ "textoFin": "15 días a partir de la publicación en el BOPT",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2750,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.palmadebre.cat/wp-content/uploads/Anexo_convocatoria-1.pdf",
+ "urlSede": "http://www.palmadebre.cat/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947821",
+ "documentos": [
+  {
+   "id": "1573561",
+   "nombre": "Annex_convocatòria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573561"
+  },
+  {
+   "id": "1573560",
+   "nombre": "Anexo_convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573560"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:22.798Z",
+ "ia": {
+  "resumen": "Ayudas individuales concedidas por el Ayuntamiento de Palma d'Ebre para sufragar gastos de libros, material escolar, matrícula, transporte y alojamiento escolar. Están destinadas a unidades familiares con menores o jóvenes empadronados que cursan estudios obligatorios o postobligatorios. La cuantía máxima varía entre 100 y 125 euros por curso según la línea de enseñanza.",
+  "paraQuien": "Unidades familiares con menores o jóvenes empadronados que cursen estudios reglados obligatorios o postobligatorios.",
+  "cuantia": "Fins a 100,00 euros por curso (Enseñanza obligatoria ESO) o fins a 125,00 euros por curso (Enseñanza no obligatoria).",
+  "plazo": "15 días a partir de la publicación del extracto en el BOPT.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Formar parte de una unidad familiar con menores o jóvenes empadronados en el municipio que cursen formación reglada.",
+   "Estar toda la unidad familiar empadronada en el municipio durante todo el curso escolar.",
+   "Tener hasta un máximo de 22 años de edad durante el año natural de la convocatoria.",
+   "Aportar los comprovantes de la despesa generada y el justificant de matrícula oficial."
+  ],
+  "tags": [
+   "educación",
+   "material escolar",
+   "becas",
+   "ayuntamiento",
+   "palma d'ebre",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:28:36.379Z"
+ },
+ "iaIntentos": 0
+}

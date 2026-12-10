@@ -1,0 +1,84 @@
+{
+ "id": "947715",
+ "slug": "orden-de-1-de-diciembre-de-2026-por-la-que-se-modifica-la-orden-de-11-de-947715",
+ "titulo": "Orden de 1 de diciembre de 2026 por la que se modifica la Orden de 11 de diciembre de 2025 por la que se establecen las bases reguladoras de las ayudas de la intervención 7169 Cooperación para la sucesión de explotaciones agrarias, en el marco del Plan es",
+ "organo": "CONSELLERÍA DEL MEDIO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación en el DOG",
+ "textoFin": "31 de marzo de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.6",
+   "nombre": "Actividades de apoyo a la agricultura, a la ganadería y de preparación posterior a la cosecha"
+  },
+  {
+   "codigo": "01.5",
+   "nombre": "Producción agrícola combinada con la producción ganadera"
+  },
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 2092540,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947715",
+ "documentos": [
+  {
+   "id": "1573374",
+   "nombre": "G0426-021226-0001 Orde_convocatoria 7169_MR617D_gal_20261210_110137.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573374"
+  },
+  {
+   "id": "1573373",
+   "nombre": "G0426-021226-0001 Orde_convocatoria 7169_MR617D_cast _20261210_111238.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573373"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:43.808Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a favorecer el relevo generacional en explotaciones agrarias mediante la cooperación para su sucesión. Financia a agricultores y ganaderos que cesan en su actividad cediendo la explotación, con un importe máximo total de 30.000 euros.",
+  "paraQuien": "Titulares de explotaciones agrarias que cumplan requisitos de jubilación o incapacidad y deseen cederla.",
+  "cuantia": "Hasta 30.000 euros en total, con un máximo anual de 6.000 euros durante 5 años.",
+  "plazo": "Desde el día siguiente a la publicación en el DOG hasta el 31 de marzo de 2027.",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Cumplir requisitos para acceder a la jubilación o incapacidad permanente al realizar la transmisión.",
+   "Presentar un proyecto de cooperación formalizado con la persona cesionaria.",
+   "Estar dado de alta en el Reaga y haber ejercido la actividad agraria durante los cinco años anteriores.",
+   "Contar con una producción estándar total mínima de 8.000 euros y no tener más de 70 años."
+  ],
+  "tags": [
+   "agricultura",
+   "relevo generacional",
+   "galicia",
+   "subvencion",
+   "explotacion agraria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:29:33.521Z"
+ },
+ "iaIntentos": 0
+}

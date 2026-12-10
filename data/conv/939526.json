@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:10.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios dinerarios dirigidos a estudiantes de la Facultad de Ciencias y Tecnologías Químicas de la Universidad de Castilla-La Mancha por la realización de Trabajos Fin de Grado en Química. El presupuesto total asignado es de 550 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "550 euros",
+  "plazo": "Del 2026-11-03 al 2026-11-11",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Haber presentado el Trabajo Fin de Grado en Química en la Facultad de Ciencias y Tecnologías Químicas de la UCLM",
+   "Participar en el curso académico 2025/2026"
+  ],
+  "tags": [
+   "química",
+   "premio",
+   "uclm",
+   "estudiantes",
+   "universidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:49:21.785Z"
+ },
  "iaIntentos": 0
 }

@@ -64,6 +64,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:23.898Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en régimen de concurrencia competitiva del Ayuntamiento de Alhaurín el Grande para el Concurso de fachadas, barrios y balcones navideños 2026. Financia la ambientación y decoración navideña con un presupuesto total de 1.380 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1380 euros en total",
+  "plazo": "Del 16 de noviembre de 2026 al 4 de diciembre de 2026",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Participar en alguna de las modalidades establecidas (balcones, fachadas, campo, barrio o calle)",
+   "Cumplir con los criterios de ambientación y espíritu navideño"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "alhaurin el grande",
+   "navidad",
+   "concurso",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:35:23.762Z"
+ },
  "iaIntentos": 0
 }

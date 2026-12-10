@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:50.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia una beca de prácticas en el Instituto Interuniversitario de Lenguas Modernas Aplicadas (IULMA) de la Universidad de Alicante. Está dirigida a estudiantes matriculados en determinadas titulaciones oficiales de la misma universidad para realizar tareas de apoyo a la investigación y edición académica. La dotación económica es de 570 euros brutos mensuales.",
+  "paraQuien": "Estudiantes de la Universidad de Alicante en titulaciones específicas de lenguas y traducción.",
+  "cuantia": "570 euros brutos mensuales, con un presupuesto global máximo de 1.710 euros.",
+  "plazo": "Del 17 de noviembre de 2026 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Alicante durante el curso académico 2026-27 en una titulación oficial concreta del área de lenguas o traducción.",
+   "Estar en posesión del nivel B2 de inglés.",
+   "No mantener relación contractual de tipo laboral, de prestación de servicios o asimilable con la Universidad de Alicante.",
+   "Cumplir los requisitos para realizar prácticas a través de su centro según la normativa aplicable."
+  ],
+  "tags": [
+   "beca",
+   "universidad",
+   "alicante",
+   "prácticas",
+   "investigación",
+   "idiomas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:28.573Z"
+ },
  "iaIntentos": 0
 }

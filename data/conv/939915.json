@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:26.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Barakaldo convoca subvenciones para la rehabilitación de elementos comunes en edificios destinadas a la mejora de seguridad, accesibilidad, habitabilidad y eficiencia energética. Las ayudas están dirigidas a personas físicas promotoras de las obras que cumplan con los límites de renta establecidos. La cuantía total de la convocatoria asciende a 227.652,00 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y hayan promovido obras de rehabilitación en elementos comunes.",
+  "cuantia": "Porcentajes de ayuda de entre el 10% y el 50% en función de los ingresos anuales computables, con un incremento del 10% si se convive con hijos menores de edad.",
+  "plazo": "Tres meses a computar desde el día siguiente a la publicación en el B.O.B. de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber finalizado la obra desde el 10 de diciembre de 2025 hasta la finalización del plazo de presentación.",
+   "Tener unos ingresos anuales computables inferiores a 58.016,00 euros (3,5 veces el SMI).",
+   "No disponer de dinero y valores por una cuantía equivalente o superior a 66.304,00 euros.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "rehabilitación",
+   "edificios",
+   "barakaldo",
+   "ayudas",
+   "vivienda",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:39:53.591Z"
+ },
  "iaIntentos": 0
 }

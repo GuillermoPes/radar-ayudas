@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:03.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso fotográfico del Ayuntamiento de Vilobí d'Onyar premia con 250 euros y la publicación en el calendario municipal al autor de la mejor fotografía del municipio. Está dirigido a personas físicas no profesionales de la fotografía que presenten obras originales e inéditas. El plazo finaliza el 24 de noviembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollen actividad económica ni sean profesionales de la fotografía.",
+  "cuantia": "250 euros para la persona ganadora, más la publicación de su obra y un obsequio para las 11 obras finalistas seleccionadas.",
+  "plazo": "Hasta el 24 de noviembre de 2026.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "No ser profesional de la fotografía ni miembro del jurado.",
+   "Presentar un máximo de 3 obras originales, inéditas y en formato JPEG, JPG o PNG.",
+   "Las fotografías deben haber sido realizadas en el término municipal de Vilobí d'Onyar.",
+   "Cumplir los requisitos de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "concurso",
+   "fotografia",
+   "girona",
+   "premios",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:38:37.302Z"
+ },
  "iaIntentos": 0
 }

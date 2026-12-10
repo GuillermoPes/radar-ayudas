@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:36.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de desplaçament destinadas a estudiantes de la isla de Formentera que cursen estudios universitarios oficiales presenciales de grado o máster en la Unión Europea (UE-27) durante el curso 2025-2026. La convocatoria cuenta con un presupuesto total de 44.817 euros y una cuantía individual máxima de 850 euros.",
+  "paraQuien": "Estudiantes con domicilio familiar en Formentera matriculados en universidades de la UE-27.",
+  "cuantia": "Importe máximo de 850,00 euros por beneficiario, con un presupuesto total de 44.817,00 euros.",
+  "plazo": "30 días hábiles desde el día siguiente a la publicación en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Formentera durante un período mínimo de doce meses anteriores a la finalización del plazo de solicitud.",
+   "Cursar estudios universitarios oficiales presenciales de grado o máster en la UE-27 durante el curso 2025-2026.",
+   "Estar matriculado de un mínimo de 42 créditos, salvo excepciones para el último curso.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educación",
+   "universidad",
+   "becas",
+   "formentera",
+   "estudiantes",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:40.659Z"
+ },
  "iaIntentos": 0
 }

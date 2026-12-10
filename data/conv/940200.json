@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:59.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas solidarias destinadas a compensar los gastos de manutención de estudiantes universitarios con necesidades económicas demostradas en la Universidad de Huelva. La ayuda financia un bono de 70 comidas en el Comedor Universitario del Campus de El Carmen. El presupuesto total de la convocatoria asciende a 55000 euros.",
+  "paraQuien": "Estudiantes matriculados en estudios oficiales de Grado o Máster en la Universidad de Huelva con necesidades económicas.",
+  "cuantia": "Bono de 70 comidas en el Comedor Universitario.",
+  "plazo": "15 días hábiles a partir del día siguiente a su publicación en el BOJA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado como estudiante oficial en el curso 2026-2027 en estudios de Grado o Máster en la Universidad de Huelva.",
+   "Formalizar matrícula de al menos 60 créditos.",
+   "Cumplir con los requisitos de nota media según se inicie o continúen los estudios.",
+   "No superar los umbrales de renta familiar establecidos en la convocatoria."
+  ],
+  "tags": [
+   "comedor",
+   "universidad",
+   "beca",
+   "huelva",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:34:11.447Z"
+ },
  "iaIntentos": 0
 }

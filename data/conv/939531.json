@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:08.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa concedida al Club Deportivo Parres Center de Santa Pola para financiar parcialmente la organización del World SUP Festival Costa Blanca 2026. La ayuda asciende a 12.500,00 euros y cubre un porcentaje del coste total de la actividad deportiva.",
+  "paraQuien": "Club Deportivo Parres Center de Santa Pola",
+  "cuantia": "12.500,00 euros",
+  "plazo": "Hasta el 15 de noviembre de 2026 para la justificación de la actividad",
+  "finSolicitud": "2026-11-03",
+  "requisitos": [
+   "Realizar la actividad directamente sin subcontratación total o parcial",
+   "Presentar la cuenta justificativa mediante el Impreso 1B",
+   "Aportar facturas o recibos originales o compulsados de los gastos realizados",
+   "Dar publicidad a la financiación de la Diputación Provincial de Alicante"
+  ],
+  "tags": [
+   "deportes",
+   "santa pola",
+   "alicante",
+   "subvencion",
+   "festival"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:49:13.106Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:23.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa de la Diputación Provincial de A Coruña financia inversiones en inventario y gastos relacionados con la protección y el cuidado de animales domésticos (caninos y felinos) durante el año 2027. Está dirigido a asociaciones privadas sin ánimo de lucro inscritas en el registro correspondiente. El presupuesto total de la convocatoria es de 50.000 euros.",
+  "paraQuien": "Asociaciones privadas sin ánimo de lucro legalmente constituidas e inscritas en el Registro Gallego de Asociaciones para la Protección y Defensa de los Animales de Compañía.",
+  "cuantia": "Entre 2.000,00 € y 20.000,00 € por beneficiario, representando del 20% al 80% del presupuesto de gastos subvencionables.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida y disponer de domicilio social u oficina permanente en la provincia de A Coruña.",
+   "Estar inscrita en el Registro Gallego de Asociaciones para la Protección y Defensa de los Animales de Compañía.",
+   "Realizar la tramitación y presentación de solicitudes exclusivamente por vía telemática a través de la plataforma SUBTEL.",
+   "Destinar los gastos subvencionables a centros de recogida y alojamiento autorizados en la provincia de A Coruña."
+  ],
+  "tags": [
+   "proteccion animal",
+   "a coruña",
+   "subvencion",
+   "inversiones",
+   "asociaciones",
+   "gatos y perros"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:45:30.154Z"
+ },
  "iaIntentos": 0
 }

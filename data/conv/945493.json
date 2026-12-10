@@ -5,9 +5,9 @@
  "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-11-30",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-11",
  "finSolicitud": "2027-01-29",
- "textoInicio": "Desde el día siguiente a la publicación de la Resolución en el BOIB",
+ "textoInicio": null,
  "textoFin": null,
  "abierto": false,
  "beneficiarios": [
@@ -50,27 +50,28 @@
  ],
  "ingestadoEn": "2026-12-04T14:45:48.552Z",
  "ia": {
-  "resumen": "Esta convocatoria financia parcialmente los costes de las cuotas de renovación del Consejo Balear de Producción Agraria Ecológica (CBPAE) para el año 2026. Está dirigida a operadores productores y elaboradores inscritos en dicho consejo en las Illes Balears. La ayuda cubre el 80% del gasto subvencionable con un límite máximo de 50.000 euros por beneficiario.",
-  "paraQuien": "Operadores productores y elaboradores inscritos en el Consejo Balear de Producción Agraria Ecológica (CBPAE).",
-  "cuantia": "El 80% del gasto subvencionable, con un importe máximo de 50.000 euros por beneficiario.",
-  "plazo": "Desde el día siguiente al de la publicación en el BOIB hasta el 29 de enero de 2027.",
+  "resumen": "Ayudas destinadas a compensar parcialmente los costes de las cuotas de renovación del año 2026 abonadas al Consejo Balear de la Producción Agraria Ecológica (CBPAE). Van dirigidas a operadores productores y elaboradores inscritos en dicho consejo en las Illes Balears. La cuantía cubre el 80% del gasto subvencionable con un límite máximo de 50.000 euros por beneficiario.",
+  "paraQuien": "Operadores productores y elaboradores inscritos en el Consejo Balear de la Producción Agraria Ecológica (CBPAE).",
+  "cuantia": "El 80% del gasto subvencionable, con un límite máximo de 50.000 euros por beneficiario.",
+  "plazo": "Desde el 11 de diciembre de 2026 hasta el 29 de enero de 2027.",
   "finSolicitud": "2027-01-29",
   "requisitos": [
-   "Estar inscrito a fecha de solicitud en el Consejo Balear de Producción Agraria Ecológica (CBPAE) como operador productor o elaborador.",
-   "Haber realizado y pagado las cuotas de renovación del CBPAE correspondientes al año 2026 entre el 1 de enero y el 31 de diciembre de 2026.",
+   "Estar inscrito en el Consejo Balear de Producción Agraria Ecológica (CBPAE) a fecha de la solicitud.",
+   "Haber realizado y pagado los gastos en concepto de cuotas de renovación del año 2026 entre el 1 de enero y el 31 de diciembre de 2026.",
    "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
-   "No estar incurso en las prohibiciones establecidas en la normativa de subvenciones aplicable."
+   "No incurrir en ninguna de las prohibiciones establecidas en el Texto Refundido de la Ley de Subvenciones."
   ],
   "tags": [
-   "agricultura ecológica",
+   "agricultura",
+   "ecologico",
    "illes balears",
-   "ayudas minimis",
-   "subvención",
-   "autónomos"
+   "subvencion",
+   "autonomos",
+   "minimis"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-04T16:09:00.456Z"
+  "generadoEn": "2026-12-10T21:26:57.207Z"
  },
  "iaIntentos": 0
 }

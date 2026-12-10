@@ -75,6 +75,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:48.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Monachil financia la actividad de los clubes deportivos locales durante la temporada 2024-2025 y ofrece becas a deportistas empadronados con méritos federativos en 2024. El presupuesto total asciende a 28.500 euros y las cuantías se calculan mediante fórmulas basadas en baremos de puntuación específicos.",
+  "paraQuien": "Clubes deportivos domiciliados en Monachil y deportistas empadronados en el municipio con actividad federada.",
+  "cuantia": "28.500 euros en total (repartidos mediante fórmula según baremos para clubes y becas para deportistas).",
+  "plazo": "10 días naturales desde el día siguiente a la publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias con el Estado, la Seguridad Social y el Ayuntamiento de Monachil.",
+   "Para clubes: estar domiciliados y con actividad en Monachil durante las temporadas 2024-2025 y 2025-2026.",
+   "Para deportistas: estar empadronados en Monachil y acreditar méritos deportivos federativos durante el año 2024.",
+   "No incurrir en ninguna de las circunstancias de prohibición establecidas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "monachil",
+   "clubes deportivos",
+   "becas",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:42:35.959Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:32.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "La campaña de bonos consumo del Ayuntamiento de Altea financia descuentos para incentivar las compras en el comercio local. El presupuesto total asciende a 344.388 euros para apoyar a los establecimientos adheridos y a los consumidores del municipio.",
+  "paraQuien": "Pequeños negocios, autónomos y pymes con menos de 50 trabajadores situados en Altea.",
+  "cuantia": "344.388 € en total, con bonos de 10 € para descuentos en compras.",
+  "plazo": "Del 9 de noviembre al 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Ejercer la actividad económica en establecimiento permanente en Altea con licencia de actividad o ambiental.",
+   "Tener la consideración de pyme, pequeño empresario, autónomo o profesional con menos de 50 trabajadores.",
+   "Estar al corriente de las obligaciones tributarias con la Agencia Tributaria, la Hacienda local y la Seguridad Social.",
+   "Formalizar la solicitud de adhesión telemáticamente hasta el 6 de noviembre de 2026."
+  ],
+  "tags": [
+   "comercio",
+   "altea",
+   "bonos",
+   "autónomos",
+   "subvención",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:46:19.846Z"
+ },
  "iaIntentos": 0
 }

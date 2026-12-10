@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:52.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian programas sanitarios, de prevención, control y erradicación de enfermedades animales, así como medidas de bioseguridad para agrupaciones de defensa sanitaria ganaderas en Castilla-La Mancha. El presupuesto total asciende a 2.000.000 de euros para el año 2026. Las cuantías varían según el tipo de actuación y programa sanitario aplicable.",
+  "paraQuien": "Agrupaciones de Defensa Sanitaria Ganaderas (ADSG) en Castilla-La Mancha.",
+  "cuantia": "Hasta el 100% del coste elegible según los límites máximos y módulos establecidos para cada programa (por ejemplo, hasta 1,50 €/UGM o por colmena para programas mínimos obligatorios).",
+  "plazo": "Diez días hábiles desde el día siguiente al de la publicación de la convocatoria y del extracto en el Diario Oficial de Castilla-La Mancha.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituido como Agrupación de Defensa Sanitaria Ganadera (ADSG) oficialmente reconocida en Castilla-La Mancha.",
+   "Cumplir los requisitos contemplados en el artículo 3.2 de la orden de bases antes de finalizar el plazo de presentación de solicitudes.",
+   "Llevar a cabo un programa sanitario mínimo obligatorio en todas las explotaciones integradas.",
+   "Presentar la solicitud y la documentación exclusivamente por medios electrónicos a través de la sede electrónica de la Junta de Comunidades de Castilla-La Mancha."
+  ],
+  "tags": [
+   "ganadería",
+   "sanidad animal",
+   "subvenciones",
+   "castilla-la mancha",
+   "adsg",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:42:51.107Z"
+ },
  "iaIntentos": 0
 }

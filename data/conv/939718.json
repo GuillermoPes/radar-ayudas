@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:24.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios para la creación audiovisual joven organizada por el Ayuntamiento de Jaén. Financia diferentes categorías de obras audiovisuales con importes que varían según el premio establecido. Está dirigida a personas físicas y colectivos que cumplan los requisitos de residencia y edad.",
+  "paraQuien": "Personas físicas y colectivos que no desarrollan actividad económica, con residencia en España y menores de 35 años.",
+  "cuantia": "3000 euros de presupuesto total de la convocatoria, con premios específicos por categoría que van desde 1.000 hasta 3.000 euros.",
+  "plazo": "Del 24 de junio de 2026 al 30 de julio de 2026",
+  "finSolicitud": "2026-07-30",
+  "requisitos": [
+   "Ser residente en territorio español.",
+   "Haber cumplido los 18 años a la presentación de la solicitud.",
+   "Tener menos de 35 años cumplidos en la fecha de cierre de la convocatoria.",
+   "Presentar una obra que cumpla los requisitos técnicos y normativos establecidos para cada categoría."
+  ],
+  "tags": [
+   "audiovisual",
+   "cultura",
+   "jaén",
+   "premios",
+   "jóvenes",
+   "cine"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:45:36.656Z"
+ },
  "iaIntentos": 0
 }

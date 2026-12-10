@@ -1,0 +1,72 @@
+{
+ "id": "947820",
+ "slug": "convocatoria-publica-de-subvenciones-en-regimen-de-concurrencia-competitiva-947820",
+ "titulo": "Convocatoria pública de subvenciones, en régimen de concurrencia competitiva, destinadas a establecimientos de la ciudad de Sevilla afectados por las obras públicas para la construcción del carril bus segregado Santa Justa-Plaza del Duque de la Victoria.",
+ "organo": "AYUNTAMIENTO DE SEVILLA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del dia siguiente a la publicacion en el BOP de Sevilla del extracto de la convocatoria",
+ "textoFin": "20 días hábiles a contar desde el siguiente a la publicación en el BOP de Sevilla del extracto de la",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES618 - Sevilla"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.dipusevilla.es/export/bop/200507/14.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947820",
+ "documentos": [
+  {
+   "id": "1573539",
+   "nombre": "12. ACUERDO JG.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573539"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:23.792Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Sevilla concede subvenciones dirigidas a autónomos y microempresas ubicados en zonas de la ciudad afectadas por las obras del carril bus segregado Santa Justa-Plaza del Duque. La ayuda financia gastos corrientes como alquiler, servicios externos, suministros y cotizaciones a la Seguridad Social. El presupuesto total asciende a 150.000 euros.",
+  "paraQuien": "Microempresas y autónomos con establecimientos a pie de calle en zonas afectadas por las obras.",
+  "cuantia": "Variable según la zona de afectación, con importes máximos que oscilan entre 400 y 2.400 euros por establecimiento.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la consideración de microempresa (menos de 10 trabajadores y volumen de negocio o balance anual inferior a 2 millones de euros).",
+   "Ser titular de un establecimiento situado a pie de calle y en planta baja en las zonas de afectación directa.",
+   "Haber mantenido la actividad económica de forma ininterrumpida desde al menos un mes antes del inicio de la afectación de la zona.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "sevilla",
+   "autónomos",
+   "subvención",
+   "obras",
+   "comercio",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:28:41.771Z"
+ },
+ "iaIntentos": 0
+}

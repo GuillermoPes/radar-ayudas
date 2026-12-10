@@ -1,0 +1,77 @@
+{
+ "id": "947723",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-a-entidades-sin-animo-de-lucro-en-947723",
+ "titulo": "Convocatoria para la concesión de subvenciones a entidades sin ánimo de lucro en materia de acción deportiva 2026 - Senior",
+ "organo": "COMARCA CAMPO DE CARIÑENA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Cinco días naturales a contar desde el día siguiente a la publicación en BOPZ",
+ "textoFin": "A partir del sexto día natural desde la publicación en el BOPZ",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES243 - Zaragoza"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 18000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://campocarinena.sedelectronica.es",
+ "urlSede": "https://campocarinena.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947723",
+ "documentos": [
+  {
+   "id": "1573362",
+   "nombre": "Anexos Senior 2026.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573362"
+  },
+  {
+   "id": "1573359",
+   "nombre": "CONVOCATORIA SUBVENCIONES DEPORTE FUERA AMBITO ESCOLAR Y JUVENIL 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573359"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:38.804Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos ordinarios necesarios para actividades deportivas senior fuera del ámbito escolar y juvenil en la Comarca Campo de Cariñena. Está dirigida a asociaciones y entidades deportivas privadas sin ánimo de lucro y cuenta con un presupuesto total de 18.000 euros.",
+  "paraQuien": "Asociaciones, clubes y entidades deportivas privadas sin ánimo de lucro de la Comarca Campo de Cariñena.",
+  "cuantia": "Máximo 5.000 euros por beneficiario, sin superar el 80% de la actividad subvencionable.",
+  "plazo": "Cinco días naturales a contar desde el día siguiente a la publicación en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y registradas con domicilio fiscal en la Comarca Campo de Cariñena con una antelación mínima de dos meses.",
+   "Participar en competiciones deportivas fuera del ámbito escolar y juvenil.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar simultáneamente la solicitud y la documentación justificativa de la actividad."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "zaragoza",
+   "senior",
+   "asociaciones",
+   "comarca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:29:14.368Z"
+ },
+ "iaIntentos": 0
+}

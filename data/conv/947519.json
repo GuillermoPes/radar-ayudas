@@ -1,0 +1,76 @@
+{
+ "id": "947519",
+ "slug": "quinta-convocatoria-para-la-seleccion-de-participantes-y-concesion-de-becas-de-947519",
+ "titulo": "QUINTA CONVOCATORIA PARA LA SELECCIÓN DE PARTICIPANTES Y CONCESIÓN DE BECAS DE FORMACIÓN EN LOS ITINERARIOS DE\nINSERCIÓN LABORAL DEL PROYECTO “VÉLEZ-MÁLAGA INTEGRA+”, FINANCIADO POR EL FSE+",
+ "organo": "AYUNTAMIENTO DE VÉLEZ-MÁLAGA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación del extracto en el BOP de Málaga",
+ "textoFin": "10 días hábiles",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES617 - Málaga"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 62946,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://velezmalaga.es/index.php?mod=normativamunicipal& id=151",
+ "urlSede": "https://sede.velezmalaga.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947519",
+ "documentos": [
+  {
+   "id": "1572869",
+   "nombre": "Resolucion_5__convocatoria_participantes_EFESO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572869"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:14.803Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Vélez-Málaga ofrece becas de formación e itinerarios de inserción laboral financiados por el Fondo Social Europeo Plus. Está dirigida a personas desempleadas del municipio para mejorar su empleabilidad y acceso al empleo mediante formación específica y práctica. La cuantía de la beca de formación es de 13,45 euros por persona formada y día de asistencia efectiva.",
+  "paraQuien": "Personas desempleadas e inscritas como demandantes de empleo en el municipio de Vélez-Málaga.",
+  "cuantia": "13,45 euros por persona formada y día de asistencia efectiva a la formación y tutorías.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto en el BOP de Málaga.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronadas en el municipio de Vélez-Málaga.",
+   "Estar desempleadas e inscritas como demandantes de empleo en los servicios públicos de empleo.",
+   "No haber participado en otras acciones formativas financiadas por el Fondo Social Europeo Plus.",
+   "No percibir rentas o ingresos mensuales iguales o superiores al 75 % del IPREM vigente al inicio del itinerario para optar a la beca."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "becas",
+   "vélez-málaga",
+   "desempleados",
+   "fse+"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:31:46.114Z"
+ },
+ "iaIntentos": 0
+}

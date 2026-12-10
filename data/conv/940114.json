@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:31.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos de estancia en régimen de pensión completa en Colegios Mayores propios de la Universidad Complutense de Madrid para el curso 2026-27. Se dirige a estudiantes en situaciones económicas desfavorables matriculados en estudios oficiales. El importe total destinado es de 112.000 euros para cubrir el 100% o el 50% del curso colegial.",
+  "paraQuien": "Estudiantes de grado, doble grado y máster de la UCM en situación económica desfavorable.",
+  "cuantia": "Financiación del 100% (3 ayudas de 9.735,26 €) o del 50% (17 ayudas de 4.867,63 €) del importe del curso colegial de 9 meses.",
+  "plazo": "10 días hábiles tras la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en estudios oficiales de grado, doble grado o máster en centros propios de la UCM en el curso 2026-27.",
+   "Tener plaza en uno de los Colegios Mayores de titularidad propia de la UCM para el curso 2026-27.",
+   "No superar el umbral de renta familiar y patrimonio establecidos en la convocatoria.",
+   "No haber obtenido otra ayuda para la misma finalidad."
+  ],
+  "tags": [
+   "ucm",
+   "becas",
+   "colegios mayores",
+   "universidad",
+   "madrid",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:14.721Z"
+ },
  "iaIntentos": 0
 }

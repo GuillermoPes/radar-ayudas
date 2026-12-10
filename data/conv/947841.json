@@ -1,0 +1,74 @@
+{
+ "id": "947841",
+ "slug": "convocatoria-certamen-literario-2027-947841",
+ "titulo": "Convocatoria Certamen Literario 2027",
+ "organo": "AYUNTAMIENTO DE BARBASTRO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "al día siguiente de la publicación ",
+ "textoFin": "El 18-01-2027 Novela y Poesía, 15-02-2027 Humor Hiperbreve y 8-03-2027 Narrativa Escolar",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [],
+ "presupuesto": 31100,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.dphuesca.es/index.php/mod.bopboletines/mem.visualizarpdf/relcategoria.60002/idbopboletin.5027/chk.b19586bc8b243af91ca6170eb2889a96.html",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947841",
+ "documentos": [
+  {
+   "id": "1573596",
+   "nombre": "Resolución Nº 3808 de 09_12_2026 _Decreto aprobación convocatoria y bases premios Certamen Literario 2027_ - SEGRA 1098444.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573596"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:17.789Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Barbastro convoca el Certamen Literario 2027 para fomentar la creación literaria, la economía de la cultura y la profesionalización de los escritores. La convocatoria incluye premios de novela, poesía, relato breve y narrativa escolar con un presupuesto total de 31.100 euros.",
+  "paraQuien": "Escritores españoles y extranjeros mayores de 18 años, así como jóvenes estudiantes en la modalidad escolar.",
+  "cuantia": "31.100,00 euros en total, divididos en varios premios (20.000 € para novela, 10.000 € para poesía, 500 € para relato humorístico y 600 € para narrativa escolar).",
+  "plazo": "El plazo finaliza el 18 de enero de 2027 para Novela y Poesía, el 15 de febrero de 2027 para Humor Hiperbreve y el 8 de marzo de 2027 para Narrativa Escolar.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar obras originales, inéditas y escritas en lengua española.",
+   "No haber sido premiado anteriormente en el mismo certamen.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Queda prohibido el uso parcial o total de herramientas de inteligencia artificial para la escritura."
+  ],
+  "tags": [
+   "cultura",
+   "literatura",
+   "premios",
+   "novela",
+   "poesía",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:28:15.789Z"
+ },
+ "iaIntentos": 0
+}

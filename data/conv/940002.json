@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:04.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Santa Cruz de La Palma convoca prestaciones básicas de servicios sociales para cubrir gastos de mantenimiento de la vivienda habitual y de bienestar físico-salud. Estas ayudas van dirigidas a personas físicas que cumplan determinados requisitos de vulnerabilidad y renta. El presupuesto total de la convocatoria asciende a 19.200 euros.",
+  "paraQuien": "Personas físicas mayores de edad o emancipadas en situación de vulnerabilidad.",
+  "cuantia": "Dependiendo del concepto, con límites máximos que van desde 480 euros hasta 3.000 euros por ayuda.",
+  "plazo": "Un mes a contar desde el día siguiente de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y con residencia efectiva en Santa Cruz de La Palma.",
+   "No contar con recursos económicos suficientes según el IPREM vigente.",
+   "No superar los límites máximos de ingresos establecidos para la unidad de convivencia.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "servicios sociales",
+   "ayudas municipales",
+   "vivienda",
+   "salud",
+   "santa cruz de la palma",
+   "prestaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:38:49.699Z"
+ },
  "iaIntentos": 0
 }

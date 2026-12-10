@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:13.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Robledo de Chavela para el transporte escolar del curso 2026/2027 destinadas a familias con hijos escolarizados en enseñanzas de bachillerato, ciclos formativos o estudios universitarios. La subvención consiste en un importe único de 50 euros por cada alumno que cumpla los requisitos, con un presupuesto total de 6.650 euros.",
+  "paraQuien": "Familias de Robledo de Chavela con hijos cursando bachillerato, ciclos formativos o estudios universitarios.",
+  "cuantia": "50 euros por cada alumno que cumpla los requisitos (importe único por el curso 2026/2027).",
+  "plazo": "Treinta días hábiles desde la publicación en el Boletín Oficial de la Comunidad de Madrid (BOCM).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Unidades familiares con personas cursando bachillerato, ciclos formativos o estudios universitarios en el curso 2026/2027.",
+   "Los alumnos deben estar empadronados en Robledo de Chavela con anterioridad a la adopción del acuerdo de la convocatoria.",
+   "Presentar la solicitud debidamente firmada junto con la documentación obligatoria requerida.",
+   "No hallarse incurso en ninguno de los supuestos del artículo 13.2 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "transporte escolar",
+   "ayudas",
+   "educación",
+   "robledo de chavela",
+   "familias",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:44:45.276Z"
+ },
  "iaIntentos": 0
 }

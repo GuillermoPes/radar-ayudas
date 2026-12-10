@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:15.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia actuaciones preparatorias en el Ayuntamiento de Lodoso para la correcta organización y seguridad de los puntos de observación del eclipse solar total del 12 de agosto de 2026. Está dirigida a entidades públicas y cuenta con un presupuesto total de 6.000 euros.",
+  "paraQuien": "Entidad Local Menor de Lodoso",
+  "cuantia": "6.000,00 euros",
+  "plazo": "Desde el 1 de enero de 2026 hasta el 31 de agosto de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser la Entidad Local Menor de Lodoso",
+   "No encontrarse en ninguna de las causas de prohibición del artículo 13 de la Ley General de Subvenciones",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social"
+  ],
+  "tags": [
+   "burgos",
+   "eclipse",
+   "turismo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:44:57.734Z"
+ },
  "iaIntentos": 0
 }

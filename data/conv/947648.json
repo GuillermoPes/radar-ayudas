@@ -1,0 +1,70 @@
+{
+ "id": "947648",
+ "slug": "resolucion-04-12-2026-sobre-disponibilidad-presupuestaria-ayudas-mantenimiento-947648",
+ "titulo": "Resolución 04/12/2026 sobre Disponibilidad presupuestaria Ayudas Mantenimiento Condiciones Básicas de Vida 2027",
+ "organo": "VICECONSEJERÍA DE SERVICIOS Y PRESTACIONES SOCIALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 123200,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/detalleDocumento.do?idDisposicion=123061891170650816",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947648",
+ "documentos": [
+  {
+   "id": "1573221",
+   "nombre": "RESOLUC.DISPON.PRESUP. AMCBV 2027 FIRMADA_150043.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573221"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:58.799Z",
+ "ia": {
+  "resumen": "Esta resolución publica el crédito presupuestario para las ayudas destinadas al mantenimiento de condiciones básicas de vida en Castilla-La Mancha durante 2027. Va dirigida a personas en estado de viudedad o familiares convivientes que dependían económicamente de la persona fallecida. El presupuesto total máximo es de 123.200 euros.",
+  "paraQuien": "Personas en estado de viudedad o familiares convivientes dependientes económicos de la persona fallecida.",
+  "cuantia": "123.200,00 euros de presupuesto total máximo para 2027.",
+  "plazo": "Del 1 de enero de 2027 al 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar en estado de viudedad o análoga relación de afectividad o ser familiar conviviente dependiente económico de la persona fallecida.",
+   "No poder mantener unas condiciones básicas de vida en el hogar habitual a través de las fuentes de ingresos propias.",
+   "Cumplir con los requisitos establecidos en el artículo 3 del Decreto 112/2007."
+  ],
+  "tags": [
+   "viudedad",
+   "ayudas sociales",
+   "castilla-la mancha",
+   "mantenimiento",
+   "familiares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:22:37.522Z"
+ },
+ "iaIntentos": 0
+}

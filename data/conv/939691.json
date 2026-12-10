@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:34.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Zaratamo convoca las Ayudas de Emergencia Social (AES) para el ejercicio 2026 para financiar gastos específicos ordinarios o extraordinarios destinados a prevenir o paliar situaciones de exclusión social. La dotación presupuestaria total es de 23.807,52 euros.",
+  "paraQuien": "Personas físicas integradas en una unidad de convivencia con recursos insuficientes para hacer frente a gastos específicos.",
+  "cuantia": "Depende del concepto subvencionable, estableciéndose un límite máximo general de 3.600 euros anuales por expediente y topes específicos por tipo de gasto.",
+  "plazo": "Desde el 1 de enero de 2026 hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Tener recursos insuficientes en la unidad de convivencia para hacer frente a gastos específicos.",
+   "Haber solicitado previamente todas las posibles subvenciones o prestaciones correspondientes de otras administraciones.",
+   "Aportar la documentación acreditativa de identidad, de los gastos y de los recursos de la unidad familiar.",
+   "Estar empadronado y cumplir los requisitos específicos de cada tipología de gasto subvencionable."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "emergencia social",
+   "zaratamo",
+   "ayuntamiento",
+   "vivienda",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:46:26.866Z"
+ },
  "iaIntentos": 0
 }

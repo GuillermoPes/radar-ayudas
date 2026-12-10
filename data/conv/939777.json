@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:59.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Neda financia gastos de transporte para estudios universitarios y de Formación Profesional. Está dirigida a personas físicas que no desarrollan actividad económica en el municipio. El presupuesto total de esta línea es de 2.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "2.000 euros",
+  "plazo": "20 días naturales a contar desde el día siguiente a la publicación del extracto en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar cursando estudios universitarios o de Formación Profesional",
+   "Cumplir con los límites de ingresos establecidos en las bases reguladoras",
+   "Cumplir los requisitos de la unidad familiar a valorar"
+  ],
+  "tags": [
+   "transporte",
+   "universidad",
+   "formacion profesional",
+   "ayuntamiento de neda",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:43:38.689Z"
+ },
  "iaIntentos": 0
 }

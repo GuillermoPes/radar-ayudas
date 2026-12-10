@@ -38,7 +38,13 @@
  "urlBases": "http://www.boplaspalmas.net/nbop2/",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947545",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1572937",
+   "nombre": "Convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572937"
+  }
+ ],
  "ingestadoEn": "2026-12-09T19:12:51.992Z",
  "ia": {
   "resumen": "Ayuda económica directa concedida por el Ayuntamiento de Agüimes destinada a la Feria de Ganado San José Obrero 2026. Cuenta con un presupuesto total de 10.930 euros y está dirigida a pymes y personas físicas del sector agrícola y ganadero en Gran Canaria.",

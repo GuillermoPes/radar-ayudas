@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:40.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Mairena del Aljarafe para facilitar el acceso y el mantenimiento de la vivienda. Está destinada a personas físicas que no desarrollan actividad económica en el municipio. El presupuesto total asciende a 94.369,10 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Presupuesto total de la convocatoria de 94.369,10 euros.",
+  "plazo": "Del 09/11/2026 al 20/11/2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Estar al corriente de pago con la Seguridad Social.",
+   "Estar al corriente de las obligaciones tributarias.",
+   "Presentar la solicitud y la documentación requerida dentro de plazo."
+  ],
+  "tags": [
+   "vivienda",
+   "mairena del aljarafe",
+   "ayudas",
+   "subvenciones",
+   "sevilla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:41:44.303Z"
+ },
  "iaIntentos": 0
 }

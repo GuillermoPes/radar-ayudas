@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:14.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Andújar convoca el programa Bono Comercio Campaña de Navidad 2026 para incentivar el consumo local en establecimientos minoristas de proximidad. Se financian descuentos directos mediante bonos de 25 euros para compras superiores a 50 euros, actuando los comercios como intermediarios para el reembolso.",
+  "paraQuien": "Comercios minoristas con establecimiento físico, domicilio fiscal y social en Andújar o sus pedanías.",
+  "cuantia": "50.000,00 € en total, con bonos de 25 € por cada compra superior a 50 €.",
+  "plazo": "Diez días naturales a partir de la publicación de la convocatoria en el Boletín Oficial de la Provincia de Jaén.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el IAE en alguno de los epígrafes del Anexo I.",
+   "Tener domicilio fiscal y social en Andújar o sus pedanías y local permanente abierto al público.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de certificado bancario de titularidad y medios técnicos para acceder a la Web-App."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "andújar",
+   "bono comercio",
+   "ayudas autónomos",
+   "subvención local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:34:39.555Z"
+ },
  "iaIntentos": 0
 }

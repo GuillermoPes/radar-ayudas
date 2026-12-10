@@ -1,0 +1,74 @@
+{
+ "id": "947663",
+ "slug": "extracto-de-bases-y-convocatoria-para-la-concesion-de-subvenciones-por-947663",
+ "titulo": "Extracto de bases y convocatoria para la concesión de subvenciones por procedimiento de concurrencia competitiva para actividades educativas, deportivas, culturales, festivas, asociaciones vecinales y otras, anualidad 2026.",
+ "organo": "AYUNTAMIENTO DE TEVERGA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde la publicación",
+ "textoFin": "Quince días hábiles desde la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 14000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://teverga.sedelectronica.e-ayuntamiento.es/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947663",
+ "documentos": [
+  {
+   "id": "1573246",
+   "nombre": "EXTRACTO BIEN BOPA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573246"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:54.799Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Teverga financia actividades educativas, deportivas, culturales, festivas y de asociaciones vecinales para la anualidad 2026. Cuenta con un presupuesto total de 14.000 euros en régimen de concurrencia competitiva. Está dirigida a personas físicas, asociaciones, clubes y entidades del concejo.",
+  "paraQuien": "Personas físicas, asociaciones, clubes deportivos, centros educativos y entidades del concejo de Teverga.",
+  "cuantia": "Presupuesto total de 14.000 euros.",
+  "plazo": "Quince días hábiles desde el día siguiente de la publicación en el Boletín Oficial del Principado de Asturias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividades educativas, deportivas, culturales, festivas o de asociaciones vecinales en el concejo de Teverga.",
+   "Presentar la solicitud dentro del plazo establecido de quince días hábiles."
+  ],
+  "tags": [
+   "ayuntamiento de teverga",
+   "subvencion",
+   "actividades culturales",
+   "deportes",
+   "asociaciones",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:30:24.719Z"
+ },
+ "iaIntentos": 0
+}

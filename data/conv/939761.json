@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:07.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios y ayudas para la participación en las comparsas, carrossas y actos del Carnaval de Sant Feliu de Guíxols 2027. Financia la participación en las rúas, concursos y actividades locales con una dotación presupuestaria total de 35.000 euros dirigida a entidades y grupos participantes.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro y grupos de personas organizados para participar en el Carnaval.",
+  "cuantia": "35.000,00 € (incluye 28.225,00 € para participación, 2.775,00 € para la Colla Carnestoltes y 4.000,00 € para el concurso de carrozas y comparsas).",
+  "plazo": "Del 11 al 15 de enero de 2027.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Presentar la solicitud de inscripción mediante el modelo normalizado dentro del plazo establecido.",
+   "Aportar la memoria o proyecto de participación con la descripción de la actividad y número de participantes.",
+   "Cumplir con las normas técnicas, de funcionamiento y de seguridad exigidas para los vehículos y plataformas.",
+   "Declaración responsable de no incurrir en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "carnaval",
+   "premios",
+   "subvencion",
+   "cultura",
+   "girona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:44:09.376Z"
+ },
  "iaIntentos": 0
 }

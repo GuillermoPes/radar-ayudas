@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:57.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Águilas financia programas anuales y específicos de actividades juveniles de asociaciones para apoyar el asociacionismo juvenil e iniciativas culturales, sociales, formativas y de tiempo libre. La cuantía total máxima destinada a las subvenciones es de 9.000 euros. Las ayudas se otorgan en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones juveniles y otras asociaciones que organicen actividades para la población juvenil en Águilas.",
+  "cuantia": "9.000 euros de presupuesto total máximo.",
+  "plazo": "Treinta días naturales desde el día siguiente al de la publicación de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y tener domicilio social en Águilas, o proponer actividades dirigidas a la población juvenil aguileña.",
+   "No haber sido beneficiario de una subvención anterior sin haberla justificado debidamente.",
+   "Presentar hoja de solicitud, DNI del solicitante, CIF de la asociación, programa detallado y presupuesto detallado.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "juventud",
+   "asociaciones",
+   "cultura",
+   "educación",
+   "ayuntamiento de águilas",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:48:19.417Z"
+ },
  "iaIntentos": 0
 }

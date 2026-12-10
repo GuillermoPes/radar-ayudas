@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:44.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a establecimientos turísticos privados de la Región de Murcia para financiar actuaciones de mejora en accesibilidad universal. La ayuda cubre hasta el 100% de la cantidad solicitada con un límite de 50.000 euros por proyecto.",
+  "paraQuien": "Empresas privadas del sector turístico, personas físicas o jurídicas, comunidades de bienes y entidades sin personalidad jurídica propietarias, explotadoras, arrendatarias o concesionarias de recursos turísticos en la Región de Murcia.",
+  "cuantia": "Hasta el 100% de la cantidad solicitada, con un máximo de 50.000,00 euros por proyecto subvencionable.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto de la Orden en el Boletín Oficial de la Región de Murcia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en situación de crisis ni sujeto a orden de recuperación pendiente de ayudas.",
+   "Realizar actuaciones que mejoren la accesibilidad en edificios o complejos destinados a alojamientos turísticos, agencias de viajes, parques temáticos, turismo activo o bodegas en la Región de Murcia.",
+   "Iniciar las actuaciones con posterioridad a la fecha de registro de la solicitud."
+  ],
+  "tags": [
+   "turismo",
+   "accesibilidad",
+   "murcia",
+   "pyme",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:42:12.289Z"
+ },
  "iaIntentos": 0
 }

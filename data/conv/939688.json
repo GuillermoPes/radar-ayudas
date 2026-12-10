@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:35.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia actuaciones preparatorias para la organización de puntos de observación del eclipse solar total del 12 de agosto de 2026 en Hacinas. Está dirigida al Ayuntamiento de Hacinas para garantizar la seguridad, accesibilidad y servicios durante el evento. La cuantía asciende a 6.000,00 euros.",
+  "paraQuien": "Ayuntamiento de Hacinas.",
+  "cuantia": "6.000,00 euros.",
+  "plazo": "Del 1 de enero de 2026 hasta el 31 de agosto de 2026.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser Entidad Local Administrativa sin ánimo de lucro.",
+   "No encontrarse incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Haber justificado adecuadamente cualquier otra ayuda o subvención concedida previamente por SODEBUR."
+  ],
+  "tags": [
+   "burgos",
+   "hacinas",
+   "eclipse",
+   "turismo",
+   "sodebur",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:46:32.255Z"
+ },
  "iaIntentos": 0
 }

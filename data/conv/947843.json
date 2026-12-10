@@ -1,0 +1,85 @@
+{
+ "id": "947843",
+ "slug": "resolucion-de-la-alcaldia-3877-2026-por-la-que-se-aprueban-las-bases-y-la-947843",
+ "titulo": "Resolución de la Alcaldía 3877/2026, por la que se aprueban las bases y la convocatoria de los premios del V Concurso de decoración de Navidad vecinal del Ayuntamiento de Ames 2026",
+ "organo": "AYUNTAMIENTO DE AMES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación del extracto de la convocatoria en el BOP de A Coruña",
+ "textoFin": "A los 5 días hábiles desde la publicación del extracto de la convocatoria en el BOP de A Coruña",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES111 - A Coruña"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 2000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.concellodeames.gal",
+ "urlSede": "https://sede.concellodeames.gal",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947843",
+ "documentos": [
+  {
+   "id": "1573601",
+   "nombre": "Cert Dec 3877-2026 decoracion vecinal.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573601"
+  },
+  {
+   "id": "1573600",
+   "nombre": "Cert Dec 3877-2026 decoracion vecinal.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573600"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:16.793Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Ames convoca el V Concurso de decoración de Navidad vecinal 2026 para premiar la decoración e iluminación navideña de viviendas unifamiliares. Está dirigido a personas físicas mayores de edad empadronadas en el municipio y cuenta con un presupuesto total de 2.000 euros repartido en cuatro premios.",
+  "paraQuien": "Propietarios o arrendatarios de viviendas unifamiliares mayores de edad empadronados en el municipio de Ames.",
+  "cuantia": "2.000 euros en total, divididos en 4 premios de 500 euros cada uno (primero, segundo, tercero y cuarto clasificado).",
+  "plazo": "5 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de A Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de edad y estar empadronado en el municipio de Ames.",
+   "Ser propietario o arrendatario de una vivienda unifamiliar en el municipio.",
+   "Estar al corrente en las obligaciones tributarias y con la Seguridad Social, así como sin deudas en período ejecutivo con el Ayuntamiento.",
+   "Enviar dos fotos de la decoración al correo electrónico indicado antes del 14 de diciembre de 2026."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "ames",
+   "decoracion",
+   "premios",
+   "vivienda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:28:07.267Z"
+ },
+ "iaIntentos": 0
+}

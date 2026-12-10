@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:29.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia actuaciones preparatorias para la organización de puntos de observación del eclipse solar total del 12 de agosto de 2026 en Quintanarraya. Está destinada al Ayuntamiento de Quintanarraya para garantizar la seguridad, accesos y servicios durante el evento. La cuantía total es de 6.000 euros.",
+  "paraQuien": "Ayuntamiento de Quintanarraya.",
+  "cuantia": "6.000,00 euros.",
+  "plazo": "Del 1 de enero de 2026 al 31 de agosto de 2026.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser entidad beneficiaria directa designada por convenio.",
+   "Cumplir con las obligaciones tributarias y frente a la Seguridad Social.",
+   "Estar al corriente en la justificación de otras ayudas concedidas por SODEBUR."
+  ],
+  "tags": [
+   "burgos",
+   "sodebur",
+   "eclipse",
+   "turismo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:46:08.546Z"
+ },
  "iaIntentos": 0
 }

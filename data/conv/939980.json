@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:10.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta línea de subvenciones de la Diputación Provincial de Sevilla financia inversiones para obras, reposición de mobiliario y equipamiento en parques de bomberos. Está destinada a municipios integrados en el Consorcio de Prevención, Extinción de Incendios y Salvamento de la Provincia de Sevilla servidos exclusivamente con personal funcionario. El presupuesto total de la convocatoria es de 1.400.000,00€.",
+  "paraQuien": "Municipios integrados en el Consorcio de Prevención, Extinción de Incendios y Salvamento de la Provincia de Sevilla servidos exclusivamente con personal funcionario.",
+  "cuantia": "Importe máximo total de 1.400.000,00€, con un límite máximo por beneficiario de 93.333,33€ mediante reparto lineal.",
+  "plazo": "10 días hábiles a partir de la publicación del extracto de la convocatoria en la BDNS.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a municipios integrados en el Consorcio de Prevención, Extinción de Incendios y Salvamento de la Provincia de Sevilla con parques de bomberos servidos exclusivamente por personal funcionario.",
+   "Cumplir los requisitos generales establecidos en los artículos 13 y 14 de la Ley 38/2003, General de Subvenciones.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud acompañada de Anexo I y Anexo II (Memoria de la actividad subvencionada) de forma telemática."
+  ],
+  "tags": [
+   "sevilla",
+   "bomberos",
+   "obras",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:39:24.405Z"
+ },
  "iaIntentos": 0
 }

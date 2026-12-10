@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:21.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Manlleu convoca subvenciones destinadas a financiar actuaciones socio-sanitarias y de atención social de interés público. El presupuesto máximo para esta convocatoria es de 13.000 euros. Va dirigida a entidades y personas jurídicas sin actividad económica que desarrollen este tipo de iniciativas en el municipio.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "13.000,00 euros",
+  "plazo": "Del 22/09/2026 al 30/11/2026",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Llevar a cabo actuaciones de interés público y social en el ámbito socio-sanitario.",
+   "Complementar la competencia municipal o responder a necesidades sociales del municipio."
+  ],
+  "tags": [
+   "ayuntamiento de manlleu",
+   "socio-sanitario",
+   "servicios sociales",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:39:33.137Z"
+ },
  "iaIntentos": 0
 }

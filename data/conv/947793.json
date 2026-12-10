@@ -1,0 +1,75 @@
+{
+ "id": "947793",
+ "slug": "convocatoria-de-subvenciones-destinadas-a-actividades-para-la-conciliacion-947793",
+ "titulo": "Convocatoria de subvenciones destinadas a actividades para la conciliación familiar en centros escolares sostenidos con fondos públicos de Alicante, curso escolar 2026-2027.",
+ "organo": "AYUNTAMIENTO DE ALICANTE/ALACANT",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a su publicación en el B.O.P.",
+ "textoFin": "Hasta el vigésimo día hábil desde el día siguiente de su publicación en el B.O.P.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 38900,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.alicante.es/es/contenidos/presupuesto-general-ayuntamiento-alicante-ejercicio-2026",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947793",
+ "documentos": [
+  {
+   "id": "1573518",
+   "nombre": "DECRETO_CONVOCATORIA_SUBV_CONCILIACIOÓN_26-27.FDO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573518"
+  },
+  {
+   "id": "1573517",
+   "nombre": "CONVOCATORIA_CONCILIACIÓN_INDICE_Y_ANEXOS_26-27.firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573517"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:28.790Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades matinales y extraescolares dirigidas a facilitar la conciliación familiar en centros escolares de Alicante. Está destinada a Asociaciones de Familias de Alumnado (AFA) y entidades sin ánimo de lucro vinculadas a centros sostenidos con fondos públicos. El presupuesto total asciende a 38.900 euros.",
+  "paraQuien": "Asociaciones de Familias de Alumnado (AFA) de centros escolares de Alicante",
+  "cuantia": "38.900,00 euros en total",
+  "plazo": "Hasta el vigésimo día hábil desde el día siguiente de su publicación en el B.O.P.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividades matinales o extraescolares para la conciliación familiar",
+   "Actuar en centros escolares sostenidos con fondos públicos de Alicante",
+   "Estar constituido como Asociación de Familias de Alumnado (AFA) u organización asimilada"
+  ],
+  "tags": [
+   "conciliación",
+   "educación",
+   "alicante",
+   "subvención",
+   "familias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:28:58.302Z"
+ },
+ "iaIntentos": 0
+}

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:04.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Cabanillas del Campo financia actividades socioculturales y deportivas realizadas durante el año 2025. Está dirigida a asociaciones legalmente constituidas e inscritas en el registro municipal. El presupuesto total asciende a 29.000 euros con un límite máximo de ayuda por beneficiario.",
+  "paraQuien": "Asociaciones culturales, sociales, deportivas y de interés municipal.",
+  "cuantia": "29.000,00 € en total, con un máximo de 3.000,00 € por beneficiario.",
+  "plazo": "10 días hábiles desde la publicación en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Municipal de Asociaciones de Cabanillas del Campo al menos desde el 1 de enero del año anterior.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento, la Seguridad Social y la Agencia Tributaria.",
+   "Haber realizado las actividades subvencionadas entre el 1 de enero y el 31 de diciembre de 2025.",
+   "Obtener una puntuación mínima de 20 puntos en la fase de valoración de solicitudes."
+  ],
+  "tags": [
+   "subvencion",
+   "asociaciones",
+   "cabanillas del campo",
+   "cultura",
+   "deporte",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:43:54.376Z"
+ },
  "iaIntentos": 0
 }

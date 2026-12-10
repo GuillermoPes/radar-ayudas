@@ -79,6 +79,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:26.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de San Bartolomé para fomentar la rehabilitación de viviendas privadas destinadas al uso habitual y permanente. Va dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 323.793,18 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "323.793,18 euros de presupuesto total.",
+  "plazo": "2 meses desde la publicación de la convocatoria en el BOP Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Destinar la vivienda a uso habitual y permanente.",
+   "Acreditar el título de propiedad, copropiedad, usufructo o condición de heredero.",
+   "Aportar memoria explicativa y presupuesto de las actuaciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "rehabilitacion",
+   "vivienda",
+   "san bartolome",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:45:56.587Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,76 @@
+{
+ "id": "947638",
+ "slug": "ayudas-al-fomento-de-las-razas-autoctonas-para-el-ano-2027-947638",
+ "titulo": "Ayudas al fomento de las razas autóctonas para el año 2027",
+ "organo": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": "15 Dies Hàbils",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 125000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/rd/2025/12/10/1133",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947638",
+ "documentos": [
+  {
+   "id": "1573192",
+   "nombre": "RESOLUCIÓ FOMENT RACES AUTÒCTONES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573192"
+  },
+  {
+   "id": "1573191",
+   "nombre": "RESOLUCIÓN FOMENTO RAZAS AUTOCTÓNAS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573191"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:01.805Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar actividades para el fomento de razas autóctonas en Cataluña. La convocatoria cuenta con un presupuesto total de 125.000 euros y se otorga en régimen de concurrencia competitiva.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector agrario y ganadero.",
+  "cuantia": "125.000,00 euros de presupuesto máximo total, con importes variables según el tipo de actuación subvencionable y límites específicos por raza autóctona.",
+  "plazo": "15 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Reunir los requisitos para obtener la condición de beneficiaria de acuerdo con la normativa aplicable.",
+   "Presentar una declaración sobre si se han pedido u obtenido otras subvenciones para la misma actividad.",
+   "Estar dada de alta en el censo de el impuesto sobre actividades económicas cuando sea obligatorio para personas físicas.",
+   "Adherirse a los principios éticos y de conducta establecidos en la convocatoria."
+  ],
+  "tags": [
+   "ganadería",
+   "razas autóctonas",
+   "subvención",
+   "cataluña",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:30:55.819Z"
+ },
+ "iaIntentos": 0
+}

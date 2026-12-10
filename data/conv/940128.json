@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:27.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Murcia convoca subvenciones para financiar proyectos de cooperación internacional al desarrollo en países menos desarrollados. Está dirigida a organizaciones sin ánimo de lucro y ONGD con sede en el municipio de Murcia. El presupuesto total de la convocatoria asciende a 100.000 euros.",
+  "paraQuien": "Organizaciones No Gubernamentales de Desarrollo (ONGD) y entidades sin ánimo de lucro establecidas en el municipio de Murcia.",
+  "cuantia": "Hasta el 50 por ciento del presupuesto del proyecto presentado, dentro de un crédito total disponible de 100.000 euros.",
+  "plazo": "Del 11 de noviembre de 2026 al 17 de noviembre de 2026.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Tener personalidad jurídica, capacidad de obrar y estar inscritas en el Registro correspondiente al menos dos años antes de la convocatoria.",
+   "Tener sede abierta en el municipio de Murcia e inscrita en el Registro Municipal de Asociaciones Ciudadanas.",
+   "No perseguir fines de lucro ni depender económica o institucionalmente de entidades lucrativas o administraciones públicas.",
+   "Acreditar un funcionamiento real y efectivo en el municipio de Murcia durante los últimos 2 años."
+  ],
+  "tags": [
+   "cooperacion",
+   "desarrollo",
+   "murcia",
+   "subvencion",
+   "ongd"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:02.404Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:39.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Tafalla cofinancia proyectos de cooperación internacional al desarrollo en países en vías de desarrollo. Cuenta con un presupuesto total de 47.000 euros dirigido a organizaciones y asociaciones sin ánimo de lucro. Las actuaciones prioritarias incluyen áreas como saneamiento, educación, salud básica y vivienda.",
+  "paraQuien": "Organizaciones, instituciones o asociaciones sin ánimo de lucro y con sede o delegación en Navarra.",
+  "cuantia": "47.000 euros en total para la convocatoria.",
+  "plazo": "30 días naturales a contar desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituida legalmente e inscrita en el Registro Municipal de Asociaciones o en el Registro de ONGD de la AECID.",
+   "Carecer de fines de lucro y tener como fin expreso la cooperación al desarrollo y solidaridad entre los pueblos.",
+   "Tener sede social o delegación permanente y activa en Navarra.",
+   "Contar con la documentación actualizada y cumplir los requisitos de las bases reguladoras."
+  ],
+  "tags": [
+   "cooperación",
+   "desarrollo",
+   "tafalla",
+   "navarra",
+   "ong",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:47.922Z"
+ },
  "iaIntentos": 0
 }

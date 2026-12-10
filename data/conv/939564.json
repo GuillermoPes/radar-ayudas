@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:59.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Finestrat convoca ayudas de acción social dirigidas a personas empadronadas en el municipio en situación de vulnerabilidad. Estas subvenciones financian la cobertura de suministros básicos, alimentación y gastos esenciales del hogar, con una cuantía máxima de 400 euros por beneficiario.",
+  "paraQuien": "Personas físicas empadronadas en Finestrat que pertenezcan a colectivos vulnerables o específicos y cumplan los límites de renta.",
+  "cuantia": "400,00 euros por persona beneficiaria, con un presupuesto total de 25.000,00 euros.",
+  "plazo": "Un mes desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Finestrat con una antigüedad mínima ininterrumpida de un año.",
+   "Pertenecer a colectivos específicos como mayores de 65 años, pensionistas, familias numerosas o monoparentales, personas con discapacidad o en situación de dependencia.",
+   "No superar el límite de renta de la unidad familiar o de convivencia establecido según el IPREM.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "finestrat",
+   "vulnerabilidad",
+   "subvenciones",
+   "hogar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:48:45.434Z"
+ },
  "iaIntentos": 0
 }

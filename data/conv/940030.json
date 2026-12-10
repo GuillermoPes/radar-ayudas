@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:52.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Benicarló convoca subvenciones destinadas a entidades de protección animal para financiar los gastos de recogida, tratamientos veterinarios, alimentación y búsqueda de familias adoptivas de perros abandonados durante 2026. La dotación presupuestaria total es de 3.000,00 euros para el conjunto de la convocatoria.",
+  "paraQuien": "Entidades de protección animal sin ánimo de lucro inscritas en el Registro Municipal de Asociaciones con un año de antigüedad y domicilio social en Benicarló.",
+  "cuantia": "3.000,00 euros en total, distribuidos por concurrencia competitiva entre los proyectos presentados.",
+  "plazo": "15 días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Castellón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Asociaciones con al menos un año de antigüedad a la fecha de solicitud.",
+   "Tener domicilio social o representación permanente en Benicarló con estructura organizativa adecuada.",
+   "Figurar en los estatutos la finalidad de fomento de la adopción de perros abandonados.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "perros",
+   "proteccion animal",
+   "benicarlo",
+   "subvencion",
+   "veterinaria",
+   "adopcion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:39.378Z"
+ },
  "iaIntentos": 0
 }

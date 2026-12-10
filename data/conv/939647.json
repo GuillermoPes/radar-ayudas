@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:43.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria ofrece una beca de formación práctica para personas con titulación en Grado en Derecho en la Secretaría General Técnica del Departamento de Vivienda, Juventud y Políticas Migratorias de Navarra. La ayuda cuenta con un presupuesto total de 19.001 euros para 12 meses, dotada con una cantidad bruta de 1.500 euros mensuales.",
+  "paraQuien": "Personas físicas con titulación universitaria de Grado en Derecho que no desarrollan actividad económica.",
+  "cuantia": "1.500 euros mensuales brutos, con un importe total destinado de 19.001 euros.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de edad.",
+   "Tener nacionalidad española o de un Estado miembro de la Unión Europea y capacitación en castellano.",
+   "Estar empadronado en Navarra al menos desde un año antes de la convocatoria.",
+   "Estar en posesión del título de Grado en Derecho obtenido dentro de los tres años anteriores a la publicación."
+  ],
+  "tags": [
+   "derecho",
+   "navarra",
+   "beca",
+   "formación",
+   "empleo público"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:46:56.156Z"
+ },
  "iaIntentos": 0
 }

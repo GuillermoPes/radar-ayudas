@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:35.884Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Figueres destinadas a compensar los gastos en títulos de transporte público colectivo para estudiantes. Van dirigidas a jóvenes de entre 16 y 29 años matriculados en estudios fuera del municipio de Figueres durante el curso 2025-2026. La dotación máxima presupuestaria es de 5.000 euros.",
+  "paraQuien": "Estudiantes de 16 a 29 años con desplazamiento habitual fuera de Figueres.",
+  "cuantia": "Máximo del 40% del importe total de la despesa subvencionable acreditada, con un presupuesto total de 5.000,00 euros.",
+  "plazo": "Del 10 al 17 de noviembre de 2026",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Tener entre 16 y 29 años y estar empadronado en Figueres.",
+   "Estar matriculado en estudios universitarios o cicles formatius de grau mitjà o superior fuera de Figueres.",
+   "Estar matriculado de un mínimo de 45 créditos o del 75% de la carga lectiva.",
+   "Desplazarse habitualmente en transporte público colectivo al menos tres días por semana."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "transporte",
+   "estudiantes",
+   "figueres",
+   "becas",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:41:08.186Z"
+ },
  "iaIntentos": 0
 }

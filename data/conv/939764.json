@@ -68,6 +68,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:05.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Neda para financiar actividades culturales y deportivas. Dirigidas a entidades sin ánimo de lucro para gasto corriente y promoción de actividades. El presupuesto total asciende a 16.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro",
+  "cuantia": "16.000 euros en total (10.000 euros para actividades culturales y 6.000 euros para actividades deportivas)",
+  "plazo": "20 días naturales a contar desde el día siguiente a la publicación del extracto en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad sin fin de lucro",
+   "Realizar actividades culturales o deportivas",
+   "Cumplir con las bases reguladoras de la convocatoria"
+  ],
+  "tags": [
+   "cultura",
+   "deportes",
+   "neda",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:43:57.750Z"
+ },
  "iaIntentos": 0
 }

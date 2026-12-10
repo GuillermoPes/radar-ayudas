@@ -1,0 +1,75 @@
+{
+ "id": "947860",
+ "slug": "resolucion-del-director-general-del-ica-por-la-que-se-convoca-la-concesion-de-947860",
+ "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL ICA POR LA QUE SE CONVOCA LA CONCESIÓN DE AYUDAS ECONÓMICAS, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, A PROFESIONALES DEL SECTOR AUDIOVISUAL PARA LA PRODUCCIÓN DE CORTOMETRAJES",
+ "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-28",
+ "textoInicio": "A partir del día siguiente a la publicación del extracto de la resolución deconvocatoria en el BORM.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947860",
+ "documentos": [
+  {
+   "id": "1573634",
+   "nombre": "01 Resol AYUDAS PRODUCCIÓN CORTOMETRAJE.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573634"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:12.800Z",
+ "ia": {
+  "resumen": "Esta convocatoria del ICA financia la producción de cortometrajes de ficción, animación o documentales con una duración máxima de treinta minutos. Está dirigida a profesionales independientes del sector audiovisual con domicilio en la Región de Murcia. El presupuesto total destinado es de 100.000 euros.",
+  "paraQuien": "Profesionales del sector audiovisual, personas físicas o jurídicas, con domicilio social y fiscal en la Región de Murcia.",
+  "cuantia": "100.000 euros en total, con un presupuesto global mínimo de producción de 20.000 euros por proyecto y un límite de ayuda del 75%.",
+  "plazo": "A partir del día siguiente a la publicación del extracto en el BORM hasta el 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Tener domicilio social y fiscal en la Región de Murcia.",
+   "Estar dado de alta en el epígrafe del I.A.E. 961.1 en el momento de la publicación de la convocatoria.",
+   "Hallarse al corriente de las obligaciones fiscales y tributarias y con la Seguridad Social.",
+   "No haber iniciado el rodaje o producción del proyecto antes de la fecha de publicación de la convocatoria."
+  ],
+  "tags": [
+   "audiovisual",
+   "cortometrajes",
+   "murcia",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:18:55.706Z"
+ },
+ "iaIntentos": 0
+}

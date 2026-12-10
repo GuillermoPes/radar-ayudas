@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:07.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia primas de participación para comparsas escolares (AMPAS) en el Desfile Infantil de Máscaras y Comparsas de Alcázar de San Juan 2026. El presupuesto máximo global es de 7.150 euros distribuidos en premios monetarios según el número de escolares. El plazo de inscripción finaliza el 30 de noviembre de 2026.",
+  "paraQuien": "AMPAS de centros escolares de la localidad con grupos de escolares de hasta 14 años.",
+  "cuantia": "Hasta 7.150,00 € en total, con primas individuales de 400,00 €, 500,00 € o 650,00 € según el tamaño de la comparsa.",
+  "plazo": "Del 9 de noviembre al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Formar parte de una AMPA de un centro escolar de la localidad con escolares de hasta 14 años.",
+   "Presentar la solicitud exclusivamente a través de la sede electrónica del Ayuntamiento de Alcázar de San Juan usando certificado digital.",
+   "Adjuntar el impreso de ficha de terceros debidamente cumplimentado y firmado."
+  ],
+  "tags": [
+   "carnaval",
+   "subvencion",
+   "cultura",
+   "infantil",
+   "alcazar de san juan"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:49:05.645Z"
+ },
  "iaIntentos": 0
 }

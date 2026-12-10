@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:46.884Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de La Rioja convoca becas de iniciación a la investigación para el curso 2026-2027 destinadas a estudiantes. La ayuda financia tareas de investigación con una dotación de 250 euros al mes hasta un máximo de 2.000 euros por beca.",
+  "paraQuien": "Estudiantes matriculados en Grado o Máster universitario en la Universidad de La Rioja.",
+  "cuantia": "250 euros al mes, con un máximo de 2.000 euros por beca y un presupuesto total de 52.247 euros.",
+  "plazo": "15 días naturales a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar formalmente matriculado en el curso 2026-2027 en la Universidad de La Rioja en Grado o Máster universitario.",
+   "Presentar un proyecto de colaboración con el Departamento correspondiente.",
+   "Cumplir con los requisitos establecidos en las bases reguladoras de la convocatoria."
+  ],
+  "tags": [
+   "becas",
+   "investigación",
+   "universidad",
+   "estudiantes",
+   "la rioja",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:42:19.246Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,72 @@
+{
+ "id": "947780",
+ "slug": "resolucion-de-09-12-2026-subvenciones-programas-infancia-y-familia-2027-947780",
+ "titulo": "Resolución de 09/12/2026: subvenciones programas Infancia y Familia 2027",
+ "organo": "DIRECCIÓN GENERAL DE INFANCIA Y FAMILIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente al de la publicación en el DOCM",
+ "textoFin": "15 días hábiles a partir del día siguiente al de la publicación en el DOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 7890975.17,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/detalleDocumento.do?idDisposicion=1539245021953740000",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947780",
+ "documentos": [
+  {
+   "id": "1573492",
+   "nombre": "RESOLUCIÓN CONVOCATORIA INFANCIA Y FAMILIA 2027_123243.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573492"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:32.791Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia el desarrollo de servicios y programas de prevención y atención a la infancia y a las familias, así como estudios de relevancia en Castilla-La Mancha. Está dirigida a entidades privadas sin ánimo de lucro y cuenta con un presupuesto total de 7.890.975,17 euros.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro en Castilla-La Mancha.",
+  "cuantia": "Máximo de 2.500.000,00 euros por proyecto, dentro de un presupuesto total de 7.890.975,17 euros.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro de Servicios Sociales de Castilla-La Mancha.",
+   "Carecer de fin de lucro y hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de estructura técnica, capacidad financiera y espacios adecuados para el desarrollo de las actividades.",
+   "Acreditar que el personal no ha sido condenado por delitos contra la libertad sexual y contar con certificado negativo del Registro Central de Delincuentes Sexuales."
+  ],
+  "tags": [
+   "infancia",
+   "familia",
+   "servicios sociales",
+   "castilla-la mancha",
+   "subvenciones",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:29:06.649Z"
+ },
+ "iaIntentos": 0
+}

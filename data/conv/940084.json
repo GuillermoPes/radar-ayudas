@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:40.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el desarrollo de programas y actividades deportivas en el municipio de Jumilla durante el ejercicio 2026. Está dirigida a personas jurídicas que no desarrollan actividad económica para respaldar distintas categorías deportivas y eventos. El presupuesto total asignado es de 155.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica",
+  "cuantia": "155.000,00 € en total, dividida en diferentes porcentajes según el programa deportivo",
+  "plazo": "Cinco días hábiles desde la publicación del extracto de la convocatoria en el BORM",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con lo descrito en el artículo 4 de las bases reguladoras",
+   "Acreditar los requisitos según lo señalado en el artículo 9 de las bases reguladoras"
+  ],
+  "tags": [
+   "deportes",
+   "jumilla",
+   "murcia",
+   "subvencion",
+   "actividades deportivas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:55.273Z"
+ },
  "iaIntentos": 0
 }

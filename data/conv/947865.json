@@ -1,0 +1,76 @@
+{
+ "id": "947865",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-a-entidades-sin-animo-de-lucro-en-947865",
+ "titulo": "Convocatoria para la concesión de subvenciones a entidades sin ánimo de lucro en materia de acción deportiva 2026 - Juegos Escolares",
+ "organo": "COMARCA CAMPO DE CARIÑENA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Cinco días naturales a contar desde el día siguiente a la publicación en BOPZ",
+ "textoFin": "A partir del sexto día natural desde la publicación en el BOPZ",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES243 - Zaragoza"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 18000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://campocarinena.sedelectronica.es",
+ "urlSede": "https://campocarinena.sedelectronica.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947865",
+ "documentos": [
+  {
+   "id": "1573643",
+   "nombre": "Anexos JJEE 2026.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573643"
+  },
+  {
+   "id": "1573642",
+   "nombre": "CONVOCATORIA SUBVENCIONES DEPORTE JUEGOS ESCOLARES 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573642"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:10.794Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia gastos ordinarios para el desarrollo de actividades en materia de acción deportiva de los Juegos Escolares en la Comarca Campo de Cariñena. Está dirigida a asociaciones y entidades deportivas sin ánimo de lucro y cuenta con un presupuesto total de 18.000 euros.",
+  "paraQuien": "Asociaciones, clubes y entidades deportivas sin ánimo de lucro en la Comarca Campo de Cariñena.",
+  "cuantia": "Hasta el 80% de la actividad subvencionable, con un mínimo del 10% del importe solicitado para solicitudes que cumplan los requisitos, dentro de un presupuesto total de 18.000 euros.",
+  "plazo": "Cinco días naturales a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida y registrada, con sede social o delegación en la Comarca del Campo de Cariñena.",
+   "Estar participando en deportes escolares y categorías juveniles y tener como objeto la promoción deportiva comarcal.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones."
+  ],
+  "tags": [
+   "deportes",
+   "juegos escolares",
+   "subvención",
+   "comarca campo de cariñena",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:27:42.177Z"
+ },
+ "iaIntentos": 0
+}

@@ -5,9 +5,9 @@
  "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-02",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-11",
  "finSolicitud": "2027-02-26",
- "textoInicio": "Desde el día siguiente a la publicación de la Resolución en el BOIB",
+ "textoInicio": null,
  "textoFin": null,
  "abierto": false,
  "beneficiarios": [
@@ -51,28 +51,28 @@
  ],
  "ingestadoEn": "2026-12-04T14:43:29.544Z",
  "ia": {
-  "resumen": "Esta ayuda financia el mantenimiento de explotaciones de bovino de leche en las Illes Balears y apoya los procesos de digitalización en su gestión. Está dirigida a titulares de explotaciones ganaderas y cuenta con un presupuesto total de 395000 euros para el sector.",
-  "paraQuien": "Titulares de explotaciones ramaderes de boví de llet o mixta a les Illes Balears.",
-  "cuantia": "Variable según módulos por vaca reproductora y litros de leche producidos, con un límite máximo de 50000 euros por beneficiario.",
-  "plazo": "Desde el día siguiente a la publicación de la Resolución en el BOIB hasta el 26 de febrero de 2027.",
+  "resumen": "Ayuda destinada a compensar los sobrecostes de producción del sector lácteo bovino de las Illes Balears durante el año 2025 y a apoyar los procesos de digitalización en las explotaciones. Va dirigida a titulares de explotaciones de boví de llet o mixtas en las islas, con un presupuesto total de 395.000 euros para esta convocatoria en el resto de islas.",
+  "paraQuien": "Titulares de explotaciones ramaderes de boví de llet o mixtas en las Illes Balears.",
+  "cuantia": "Importe máximo de 50.000,00 euros por beneficiario, calculado mediante un sistema de módulos según el número y raza de vaque reproductoras y los litros de leche producidos.",
+  "plazo": "Del 11 de diciembre de 2026 al 26 de febrero de 2027.",
   "finSolicitud": "2027-02-26",
   "requisitos": [
-   "Estar inscrito y actualizado en el Registro de Explotaciones Ganaderas (REGA) como titular de una explotación de bovino de leche o mixta dentro del año 2025.",
-   "Tener la explotación ubicada en las Illes Balears.",
+   "Estar inscrito y actualizado en el Registro d'Explotacions Ramaderes (REGA) como explotación de boví de llet o mixta en 2025.",
+   "Estar la explotación ubicada en las Illes Balears.",
    "Haber producido leche durante el año 2025 y tener los datos actualizados en el sistema INFOLAC.",
    "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
   ],
   "tags": [
+   "sector lácteo",
    "bovino",
-   "leche",
-   "ganadería",
+   "illes balears",
    "digitalización",
-   "baleares",
-   "ayuda"
+   "ganadería",
+   "subvención"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-05T14:51:04.056Z"
+  "generadoEn": "2026-12-10T21:26:10.794Z"
  },
- "iaIntentos": 1
+ "iaIntentos": 0
 }

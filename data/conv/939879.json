@@ -72,6 +72,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:34.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para los ganadores del V Concurso de Fotografía \"A Laracha en el objetivo\". Está dirigida a personas físicas y jurídicas que no desarrollan actividad económica para premiar imágenes del patrimonio natural o cultural del municipio. El presupuesto total asciende a 1.500 euros.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollan actividad económica.",
+  "cuantia": "Importe total de 1.500 euros repartido en premios de 600 €, 400 € y 250 € según la modalidad.",
+  "plazo": "25 días naturales a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de A Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar fotografías inéditas que muestren el patrimonio natural o cultural del Ayuntamiento de A Laracha de forma reconocible.",
+   "Cumplir con los requisitos técnicos de las imágenes en formato digital (resolución mínima en modalidad general y alta resolución en redes sociales).",
+   "Aportar la documentación de inscripción requerida (Anexos de solicitud y declaración responsable).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "fotografia",
+   "concurso",
+   "a laracha",
+   "cultura",
+   "premios",
+   "patrimonio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:41:04.499Z"
+ },
  "iaIntentos": 0
 }

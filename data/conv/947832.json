@@ -1,0 +1,85 @@
+{
+ "id": "947832",
+ "slug": "resolucion-de-la-alcaldia-3878-2026-por-la-que-se-aprueban-las-bases-y-la-947832",
+ "titulo": "Resolución de la Alcaldía 3878/2026, por la que se aprueban las bases y la convocatoria de los premios del XXI Concurso de escaparates del Ayuntamiento de Ames Navidad 2026",
+ "organo": "AYUNTAMIENTO DE AMES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente a la publicación del extracto en el BOP de A Coruña",
+ "textoFin": "A los 5 días hábiles desde el siguiente al de la publicación del extracto en el BOP de A Coruña",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES111 - A Coruña"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 4000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.concellodeames.gal",
+ "urlSede": "https://sede.concellodeames.gal",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947832",
+ "documentos": [
+  {
+   "id": "1573571",
+   "nombre": "Cert Dec 3878-2026 escaparates.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573571"
+  },
+  {
+   "id": "1573570",
+   "nombre": "Cert Dec 3878-2026 escaparates.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573570"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:20.798Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Ames convoca el XXI Concurso de escaparates de Navidad 2026 para premiar la decoración navideña de los establecimientos comerciales y de hostelería locales. Se reparten cuatro premios en metálico que van desde los 600 hasta los 1.500 euros, además de espacios publicitarios en la radio municipal.",
+  "paraQuien": "Personas físicas y jurídicas titulares o cotitulares de establecimientos situados en Ames dados de alta en el IAE.",
+  "cuantia": "4.000 € en total, con premios de 1.500 €, 1.100 €, 800 € y 600 €.",
+  "plazo": "5 días hábiles desde el día siguiente al de la publicación del extracto en el BOP de A Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en la matrícula del IAE del Concello de Ames.",
+   "Estar al corrente en las obligaciones tributarias y con la Seguridad Social.",
+   "Tener el escaparate expuesto con motivos navideños como mínimo entre el 10 de diciembre de 2026 y el 1 de enero de 2027.",
+   "Enviar una foto del escaparate a amesnarua@gmail.com antes del 14 de diciembre de 2026."
+  ],
+  "tags": [
+   "comercio",
+   "hosteleria",
+   "navidad",
+   "premios",
+   "escaparates",
+   "ames"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:28:27.278Z"
+ },
+ "iaIntentos": 0
+}

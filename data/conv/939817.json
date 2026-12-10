@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:55.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Etxebarri convoca subvenciones para facilitar la emancipación y el alquiler compartido de personas jóvenes mediante el pago del alquiler de su vivienda habitual. La cuantía máxima es de hasta 300 euros mensuales según tramos de IPREM, con un presupuesto total de 30.000 euros.",
+  "paraQuien": "Personas físicas jóvenes de entre 18 y 35 años residentes o que cumplan requisitos de empadronamiento en Etxebarri.",
+  "cuantia": "Hasta 300 euros al mes por persona o unidad convivencial, calculados según tramos basados en el IPREM y el porcentaje aplicable al alquiler.",
+  "plazo": "Desde el día siguiente de la publicación en el Boletín Oficial de Bizkaia hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Tener una edad comprendida entre los 18 y 35 años (ambos inclusive).",
+   "Estar empadronado en Etxebarri y cumplir con los periodos de antigüedad exigidos.",
+   "No poseer ninguna vivienda en propiedad y ser titular de un contrato de arrendamiento de vivienda libre.",
+   "Cumplir con los límites de ingresos establecidos en función del IPREM."
+  ],
+  "tags": [
+   "emancipación",
+   "alquiler",
+   "jóvenes",
+   "etxebarri",
+   "vivienda",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:43:26.418Z"
+ },
  "iaIntentos": 0
 }

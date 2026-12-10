@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:56.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de Ferrol financia la participación de deportistas y entidades deportivas locales en competiciones nacionales e internacionales de alto nivel para la temporada 2025/2026. El presupuesto total de la convocatoria es de 69.500 euros y se otorga en régimen de concurrencia no competitiva.",
+  "paraQuien": "Deportistas y entidades deportivas del municipio de Ferrol.",
+  "cuantia": "69.500,00 euros en total para la convocatoria.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de A Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos y finalidades establecidos en las bases reguladoras para el fomento de la educación física y el deporte en el término municipal de Ferrol.",
+   "Acreditar el talento deportivo mediante la entrega de la documentación exigida en las bases.",
+   "Participar en competiciones deportivas comprendidas en el período de la temporada 2025/2026 (del 1 de octubre de 2025 al 30 de septiembre de 2026)."
+  ],
+  "tags": [
+   "deporte",
+   "ferrol",
+   "subvencion",
+   "competicion",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:48:16.129Z"
+ },
  "iaIntentos": 0
 }

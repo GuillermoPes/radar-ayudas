@@ -1,0 +1,77 @@
+{
+ "id": "947732",
+ "slug": "subvencion-asociacion-amics-del-teatre-de-vila-seca-947732",
+ "titulo": "SUBVENCIÓN ASOCIACIÓN AMICS DEL TEATRE DE VILA-SECA",
+ "organo": "AYUNTAMIENTO DE VILA-SECA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 12500,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://seu-e.cat/ca/web/vilaseca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/pla-estrategic-de-subvencions-188",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947732",
+ "documentos": [
+  {
+   "id": "1573398",
+   "nombre": "carta subvenció cat 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573398"
+  },
+  {
+   "id": "1573399",
+   "nombre": "carta subvenció cast2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573399"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:37.789Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Vila-Seca convoca subvenciones para colaborar en la financiación de las actividades de las entidades del municipio durante el año 2026. El presupuesto total es de 12.500 euros y el plazo de presentación de justificantes finaliza generalmente el 31 de octubre de 2026.",
+  "paraQuien": "Entidades y personas jurídicas sin actividad económica del municipio de Vila-Seca.",
+  "cuantia": "12500 euros en total.",
+  "plazo": "Durante el año 2026 en convocatoria abierta, con fecha límite de justificación el 31 de octubre de 2026.",
+  "finSolicitud": "2026-10-31",
+  "requisitos": [
+   "Presentar la solicitud mediante el modelo oficial firmado y segellado junto con los anexos requeridos.",
+   "Aportar la memoria-proyecto de las actividades y los datos económicos de subvenciones.",
+   "Presentar la fotocopia del NIF del perceptor o entidad.",
+   "Realizar las actividades subvencionadas y justificar los gastos correspondientes al ejercicio de 2026."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "vila-seca",
+   "subvencion",
+   "actividades",
+   "cultura",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:20:32.795Z"
+ },
+ "iaIntentos": 0
+}

@@ -5,8 +5,8 @@
  "organo": "AGENCIA DIGITAL DE ANDALUCÍA",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-01",
- "inicioSolicitud": null,
- "finSolicitud": null,
+ "inicioSolicitud": "2026-12-11",
+ "finSolicitud": "2026-12-24",
  "textoInicio": "Día siguiente publicación extracto",
  "textoFin": "10 días hábiles",
  "abierto": false,
@@ -38,33 +38,35 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945695",
  "documentos": [
   {
-   "id": "1565795",
+   "id": "1573292",
    "nombre": "TextoConvocatoria.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1565795"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573292"
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:18.540Z",
  "ia": {
-  "resumen": "Subvenciones dirigidas a entidades asociativas sin ánimo de lucro en zonas desfavorecidas de Andalucía para la dinamización de centros de competencias digitales durante el ejercicio 2027. Financia acciones de sensibilización y capacitación digital en zonas específicas con una cuantía mínima de 34.785,96 euros.",
-  "paraQuien": "Entidades asociativas sin ánimo de lucro en zonas desfavorecidas de Andalucía",
+  "resumen": "Subvenciones dirigidas a entidades asociativas sin ánimo de lucro para la dinamización de centros de competencias digitales en zonas desfavorecidas de Andalucía durante 2027. Financian gastos de personal, alquiler, mantenimiento y fungible relacionados con el mantenimiento de la red de centros. La cuantía mínima de la ayuda es de 34.785,96 euros.",
+  "paraQuien": "Entidades asociativas sin ánimo de lucro en zonas desfavorecidas de Andalucía.",
   "cuantia": "34.785,96 euros",
   "plazo": "10 días hábiles",
-  "finSolicitud": null,
+  "finSolicitud": "2026-12-24",
   "requisitos": [
-   "Estar legalmente constituida como entidad asociativa sin ánimo de lucro e inscrita en el registro público correspondiente",
-   "Haber resultado beneficiaria al amparo de la convocatoria inmediatamente anterior en la misma zona desfavorecida",
-   "Desarrollar la actividad en alguna de las zonas desfavorecidas especificadas en la convocatoria"
+   "Estar legalmente constituida como entidad asociativa sin ánimo de lucro e inscrita en el registro público correspondiente.",
+   "Haber resultado beneficiaria en la convocatoria inmediatamente anterior en la misma zona desfavorecida.",
+   "Contar con personal con formación específica certificada en competencias digitales y titulación mínima de Bachillerato o equivalente.",
+   "Disponer de un local adecuado con mobiliario, equipamiento informático y red de área local operativa."
   ],
   "tags": [
    "andalucia",
-   "brecha digital",
-   "asociaciones",
+   "digitalizacion",
    "subvencion",
-   "competencias digitales"
+   "tercersector",
+   "empleo",
+   "formacion"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-07T18:11:58.683Z"
+  "generadoEn": "2026-12-10T21:26:41.673Z"
  },
  "iaIntentos": 0
 }

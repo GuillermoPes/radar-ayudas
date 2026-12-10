@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:59.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de La Rinconada financia proyectos socioeducativos y material inventariable para AMPAS y entidades educativas del municipio. Cuenta con un presupuesto total de 41.000 euros para cubrir hasta el 100% de la actividad.",
+  "paraQuien": "AMPAS y entidades educativas sin ánimo de lucro del municipio de La Rinconada.",
+  "cuantia": "41.000,00 euros en total, con un porcentaje variable según el presupuesto del proyecto presentado.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar gestionada por entidades financiadas total o parcialmente con aportaciones de padres y madres de alumnos.",
+   "Ser entidades educativas con educación reglada, reconocidas por la Junta de Andalucía, gratuitas y con NIF propio.",
+   "Hallarse al corriente de obligaciones tributarias, con la Seguridad Social y con la Hacienda Local.",
+   "No tener pendiente de justificar subvenciones anteriores concedidas por el Ayuntamiento de La Rinconada."
+  ],
+  "tags": [
+   "educación",
+   "ampas",
+   "sevilla",
+   "ayudas",
+   "subvenciones",
+   "la rinconada"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:38:19.644Z"
+ },
  "iaIntentos": 0
 }

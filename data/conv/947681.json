@@ -1,0 +1,77 @@
+{
+ "id": "947681",
+ "slug": "convocatoria-de-plazas-y-ayudas-en-el-programa-de-movilidad-para-estudiantado-de-947681",
+ "titulo": "Convocatoria de plazas y ayudas en el programa de movilidad para estudiantado de máster Erasmus+ estudios (KA 131) 2027.",
+ "organo": "UNIVERSIDAD JAUME I DE CASTELLÓN",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Periodo de entrega de solicitudes abierto desde  hasta .",
+ "textoFin": "Periodo de de entrega de solicitudes cerrado el dia .",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 40000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "ujiapps.uji.es/seu/info-adm/tao/convocatoriesRH?pArId=91326",
+ "urlSede": "ujiapps.uji.es/seu/info-adm/tao/convocatoriesRH?pArId=91326",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947681",
+ "documentos": [
+  {
+   "id": "1573298",
+   "nombre": "VAL_convoc_erasmus+master2027 revisadaok.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573298"
+  },
+  {
+   "id": "1573297",
+   "nombre": "ES_convoc_erasmus+master2027 revisadaok.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573297"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:49.798Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad Jaume I financia plazas y ayudas de movilidad internacional para estudiantes de máster en el marco del programa Erasmus+ estudios (KA 131) y para estancias en Suiza durante 2027. Cuenta con un presupuesto total de 40.000 euros destinado a facilitar estancias académicas con reconocimiento en universidades europeas.",
+  "paraQuien": "Estudiantes matriculados en un máster de la Universitat Jaume I participante en la convocatoria.",
+  "cuantia": "40.000 euros en total, con ayudas calculadas según destino, meses de estancia (máximo 5 meses) y la normativa del SEPIE.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el curso 2026-2027 en un máster de la UJI participante y al corriente de pago.",
+   "Disponer de al menos 18 ECTS para cursar en el plan de estudios del máster.",
+   "Acreditar el nivel de idioma requerido para el destino elegido a través del Servicio de Lenguas y Terminología.",
+   "Tener una ficha de terceros dada de alta en la base de datos de la UJI con cuenta bancaria propia."
+  ],
+  "tags": [
+   "erasmus",
+   "movilidad",
+   "master",
+   "universidad",
+   "becas",
+   "uji"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:30:10.262Z"
+ },
+ "iaIntentos": 0
+}

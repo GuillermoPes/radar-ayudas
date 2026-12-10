@@ -1,0 +1,74 @@
+{
+ "id": "947572",
+ "slug": "acuerdo-de-la-junta-de-gobierno-local-de-fecha-4-de-diciembre-de-2026-por-el-que-947572",
+ "titulo": "ACUERDO DE LA JUNTA DE GOBIERNO LOCAL, DE FECHA 4 DE DICIEMBRE DE 2026 POR EL QUE SE APRUEBA LA MODIFICACIÓN PUNTUAL DE LA CONVOCATORIA DE LAS AYUDAS A LAS PERSONAS EN RELACIÓN A SU CAPACIDAD SOCIOECONÓMICA, 2026.",
+ "organo": "AYUNTAMIENTO DE DELTEBRE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente a la publicación de esta convocatoria.",
+ "textoFin": "31 de marzo de 2026 según supuestos o hasta el 31 de octubre de 2026.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 125035.44,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/bopt/web/anuncio/227987/modificacio-de-les-bases-reguladores-per-a-la-concessio-d-ajuts-a-les-persones-en-relacio-a-la-seva-capacitat-socioeconomica-aprovacio-definitiva-ajuntament-deltebre",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947572",
+ "documentos": [
+  {
+   "id": "1573065",
+   "nombre": "modificació convocatòria 2026 ajuts socioeconòmics mod_puntual_apartat_8_modalitat_3_8.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573065"
+  },
+  {
+   "id": "1573064",
+   "nombre": "modificació convocatòria 2026 ajuts socioeconòmics mod_puntual_apartat_8_modalitat_3_8.ca.es.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573064"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:12.799Z",
+ "ia": {
+  "resumen": "Modificación puntual de la convocatoria de ayudas socioeconómicas del Ayuntamiento de Deltebre para 2026, que incrementa la dotación de la modalidad 3.8 destinada a actividades extraescolares, terapéuticas y conciliación. El presupuesto total de la ayuda alcanza los 125.035,44 euros mediante redistribución de saldos sobrantes de otras modalidades. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "125.035,44 euros en total para la convocatoria, con un incremento específico para la modalidad 3.8 hasta los 15.035,44 euros.",
+  "plazo": "Finalizado el 31 de marzo de 2026 según supuestos o hasta el 31 de octubre de 2026.",
+  "finSolicitud": "2026-10-31",
+  "requisitos": [
+   "Pertenecer a personas físicas que no desarrollan actividad económica",
+   "Cumplir con los requisitos específicos de acceso de la convocatoria de ayudas socioeconómicas",
+   "Solicitar la ayuda dentro del plazo establecido"
+  ],
+  "tags": [
+   "ayudas",
+   "deltebre",
+   "socioeconomico",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:31:40.645Z"
+ },
+ "iaIntentos": 0
+}

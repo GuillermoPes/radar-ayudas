@@ -1,0 +1,76 @@
+{
+ "id": "947591",
+ "slug": "convocatoria-de-subvenciones-jovenes-pruebas-selectivas-opos-grup-a1-a2-adm-947591",
+ "titulo": "Convocatoria de subvenciones jóvenes pruebas selectivas opos grup A1 A2 Adm especial facultativos CAIB \"Beca oposX",
+ "organo": "ESCUELA BALEAR DE ADMINISTRACIÓN PÚBLICA (EBAP)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "al dia siguiente de la publicación en el BOIB",
+ "textoFin": "15 días hàbiles desde el día siguiente a la publicación en el BOIB",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 240000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.caib.es/eboibfront/eli/es-ib/o/2024/10/04/35/dof/spa/html",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947591",
+ "documentos": [
+  {
+   "id": "1573088",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573088"
+  },
+  {
+   "id": "1573087",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573087"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:09.790Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia becas destinadas a fomentar la participación de jóvenes en las pruebas selectivas de ingreso a determinados cuerpos y especialidades de la Administración especial de la CAIB con mayor déficit de aspirantes. Otorga una cuantía mensual máxima de 500 euros durante un periodo de hasta diez meses para apoyar la preparación de los opositores.",
+  "paraQuien": "Personas físicas residentes en las Illes Balears que no desarrollan actividad económica y participan en los procesos selectivos convocados.",
+  "cuantia": "500,00 euros mensuales con un máximo de 10 meses (hasta 5.000,00 euros en total por beneficiario).",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No superar los treinta y cinco años en la fecha de finalización del plazo de presentación de solicitudes.",
+   "Estar inscrito en el padrón municipal de las Illes Balears durante un periodo de cinco años dentro de los últimos diez años anteriores.",
+   "Reunir los requisitos de titulación y estar admitido o participar en el proceso selectivo correspondiente.",
+   "No estar disfrutando de otras ayudas o subvenciones para el mismo objeto."
+  ],
+  "tags": [
+   "oposiciones",
+   "empleo público",
+   "illes balears",
+   "jovenes",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:31:29.470Z"
+ },
+ "iaIntentos": 0
+}

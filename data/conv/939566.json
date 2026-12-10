@@ -47,6 +47,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:58.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas convocadas por el Ayuntamiento de Alcaudete para financiar actividades de tipo cultural-educativo dentro del término municipal durante el curso 2026/2027. Van dirigidas a entidades sin ánimo de lucro, centros educativos, asociaciones y personas que promuevan iniciativas educativas. El presupuesto total de la convocatoria es de 4.600 euros.",
+  "paraQuien": "Asociaciones de madres y padres, centros educativos, asociaciones estudiantiles y personas físicas o jurídicas sin ánimo de lucro.",
+  "cuantia": "4600 euros (presupuesto total de la convocatoria)",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Actuar sin ánimo de lucro como promotores de actividades educativas y culturales en Alcaudete",
+   "Presentar el proyecto-memoria y el presupuesto total de la actividad",
+   "Estar al corriente de pagos con la Hacienda Estatal, Autonómica, Ayuntamiento y Seguridad Social",
+   "No encontrarse en ninguna de las circunstancias del artículo 13 de la Ley General de Subvenciones"
+  ],
+  "tags": [
+   "educación",
+   "cultura",
+   "alcaudete",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:48:35.554Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:44.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de La Rinconada convoca becas para prácticas universitarias extracurriculares de primera experiencia durante 2027. Financia estancias de formación práctica en áreas municipales para estudiantes universitarios. La ayuda consiste en 500 euros brutos al mes.",
+  "paraQuien": "Personas físicas empadronadas en La Rinconada que cursan estudios universitarios.",
+  "cuantia": "500 euros brutos al mes.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de La Rinconada con una antigüedad continuada de al menos 6 meses.",
+   "Estar realizando alguno de los estudios incluidos en el catálogo del puesto ofertado.",
+   "Cumplir con los requisitos de la normativa de prácticas externas de la universidad o fundación.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, de la seguridad social y con la Hacienda Local."
+  ],
+  "tags": [
+   "becas",
+   "universitarios",
+   "empleabilidad",
+   "prácticas",
+   "la rinconada",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:09.272Z"
+ },
  "iaIntentos": 0
 }

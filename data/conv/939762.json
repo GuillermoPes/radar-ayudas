@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:06.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convenio de concesión directa entre SODEBUR y el Ayuntamiento de Tejada para financiar actuaciones preparatorias y de organización de puntos de observación para el eclipse solar total de 2026. La ayuda asciende a 6.000 euros y se destina a garantizar la seguridad, accesibilidad y servicios públicos durante el evento.",
+  "paraQuien": "Ayuntamiento de Tejada.",
+  "cuantia": "6.000,00 euros",
+  "plazo": "Desde el 1 de enero de 2026 hasta el 31 de agosto de 2026.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser el Ayuntamiento de Tejada.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No hallarse incurso en ninguna de las causas de prohibición previstas en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "sodebur",
+   "burgos",
+   "tejada",
+   "eclipse",
+   "turismo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:44:04.480Z"
+ },
  "iaIntentos": 0
 }

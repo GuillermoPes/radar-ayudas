@@ -1,0 +1,74 @@
+{
+ "id": "947601",
+ "slug": "convocatoria-anticipada-prestaciones-comedor-escolar-curso-2027-2028-947601",
+ "titulo": "CONVOCATORIA ANTICIPADA PRESTACIONES COMEDOR ESCOLAR CURSO 2027-2028",
+ "organo": "AYUNTAMIENTO DE FOIOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2027-06-01",
+ "finSolicitud": "2027-06-20",
+ "textoInicio": "1 de junio de 2027",
+ "textoFin": "20 de junio de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 60000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dival.es/bop/downloads?anuncioNumReg=2024/08159&lang=es",
+ "urlSede": "https://foios.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947601",
+ "documentos": [
+  {
+   "id": "1573115",
+   "nombre": "DECRET MENJADOR ESCOLAR ANTICIPAT.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573115"
+  },
+  {
+   "id": "1573114",
+   "nombre": "DECRET MENJADOR ESCOLAR ANTICIPAT.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573114"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:08.788Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Foios financia prestaciones económicas de comedor escolar como instrumento de intervención social. Está destinada a unidades de convivencia en situaciones de riesgo o vulnerabilidad para el curso 2027-2028. El presupuesto total máximo es de 60.000 euros distribuidos en anualidades.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en situación de vulnerabilidad o exclusión social.",
+  "cuantia": "60.000 euros en total (25.500 euros para 2027 y 34.500 euros para 2028).",
+  "plazo": "Del 1 al 20 de junio de 2027.",
+  "finSolicitud": "2027-06-20",
+  "requisitos": [
+   "Cumplir los requisitos recogidos en el artículo 5 de las bases reguladoras.",
+   "Presentar la documentación e información señalada en el anexo I de las bases."
+  ],
+  "tags": [
+   "comedor escolar",
+   "ayuntamiento de foios",
+   "servicios sociales",
+   "ayudas sociales",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:23:08.524Z"
+ },
+ "iaIntentos": 0
+}

@@ -57,6 +57,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:15.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Almería convoca el concurso de villancicos de las fiestas de Navidad 2026/2027 para financiar actividades artísticas y de entretenimiento. Está dirigido a personas físicas, jurídicas y pymes, con un presupuesto total de 4.800 euros.",
+  "paraQuien": "Personas físicas, jurídicas y pymes que desarrollan o no actividad económica.",
+  "cuantia": "4.800 euros",
+  "plazo": "Veinte días naturales posteriores a la publicación en el B.O.P.A.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario establecidas en el artículo 13 de la Ley General de Subvenciones.",
+   "Cumplir con los requisitos específicos de participación previstos en la convocatoria.",
+   "Presentar la solicitud en la forma y plazo establecidos."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "villancicos",
+   "almería",
+   "cultura",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:35:00.140Z"
+ },
  "iaIntentos": 0
 }

@@ -47,6 +47,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:06.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia gastos de galerías de arte en la Comunitat Valenciana para su dinamización, promoción y difusión artística, incluyendo la asistencia a ferias y la realización de actividades culturales. Está dirigida a autónomos y PYMEs titulares de galeries d'art en la región. La cuantía máxima por galería es de 50.000 euros, cubriendo el 60 % de los gastos subvencionables.",
+  "paraQuien": "Personas físicas o jurídicas titulares de galerías de arte en la Comunitat Valenciana.",
+  "cuantia": "El 60 % de los gastos subvencionables, con un límite máximo de 50.000,00 euros por galería.",
+  "plazo": "10 días hábiles a partir del siguiente al de su publicación",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Tener el domicilio fiscal o social y el establecimiento en la Comunitat Valenciana.",
+   "Estar dado de alta en el CNAE e IAE correspondientes a la actividad de galería de arte.",
+   "Realizar actividades subvencionables entre el 1 de noviembre de 2025 y el 31 de octubre de 2026.",
+   "Cumplir con el régimen de minimis y no encontrarse en prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "galerias de arte",
+   "cultura",
+   "valencia",
+   "subvencion",
+   "autonomos",
+   "arte contemporaneo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:38:56.132Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:03.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Robledo de Chavela financia la compra de libros y material escolar para familias con hijos escolarizados en el curso 2026/2027. Otorga una cuantía única de 100 euros por alumno, con un presupuesto total de 64.000 euros.",
+  "paraQuien": "Familias de Robledo de Chavela con hijos escolarizados en enseñanzas de infantil, primaria, secundaria, bachillerato, FP o universidad.",
+  "cuantia": "100 euros por cada alumno de la unidad familiar que cumpla los requisitos.",
+  "plazo": "Treinta días hábiles a contar desde el siguiente a la publicación en el Boletín Oficial de la Comunidad de Madrid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Unidades familiares con estudiantes cursando estudios desde educación infantil hasta universidad en el curso 2026/2027.",
+   "Los alumnos deben estar empadronados en Robledo de Chavela con anterioridad a la adopción del acuerdo de la convocatoria.",
+   "Presentar la solicitud debidamente firmada junto a la documentación requerida."
+  ],
+  "tags": [
+   "ayudas escolares",
+   "material escolar",
+   "robledo de chavela",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:43:50.564Z"
+ },
  "iaIntentos": 0
 }

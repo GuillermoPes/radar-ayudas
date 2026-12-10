@@ -1,0 +1,106 @@
+{
+ "id": "947782",
+ "slug": "resolucion-1-2026-de-10-de-diciembre-del-director-del-centro-universitario-de-la-947782",
+ "titulo": "Resolución 1/2026, de 10 de diciembre, del Director del Centro Universitario de la Guardia Civil (CUGC), mediante la cual se hace pública la convocatoria por la que se establecen las condiciones para la concesión de subvenciones otorgadas por el CUGC.",
+ "organo": "CENTRO UNIVERSITARIO DE LA GUARDIA CIVIL",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DESDE EL DIA SIGUIENTE PUBLICACIÓN EN BOE DEL EXTRACTO CONVOCATORIA",
+ "textoFin": "QUINCE DÍAS HABILES A CONTAR DESDE EL DIA SIGUIENTE PUBLICACIÓN EN BOE DEL EXTRACTO",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 24000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/o/2024/03/13/int247",
+ "urlSede": "https://www.cugc.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947782",
+ "documentos": [
+  {
+   "id": "1573472",
+   "nombre": "2026.12.10 firmado Convocatoria Subvenciones 2027 Resolucion 1-2026_signed.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573472"
+  },
+  {
+   "id": "1573473",
+   "nombre": "Anexo_I_Solicitud.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573473"
+  },
+  {
+   "id": "1573480",
+   "nombre": "Anexo II dietas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573480"
+  },
+  {
+   "id": "1573479",
+   "nombre": "Anexo II Kilometraje.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573479"
+  },
+  {
+   "id": "1573477",
+   "nombre": "Anexo_II_Presupuesto_Resumen.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573477"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:30.790Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la realización de proyectos de investigación en el ámbito de la seguridad pública. Está dirigida a personas físicas, jurídicas, agrupaciones y autónomos con domicilio en la Unión Europea. La cuantía máxima es de 6.000 euros por proyecto, con un presupuesto total de 24.000 euros.",
+  "paraQuien": "Personas físicas, jurídicas, agrupaciones y autónomos con domicilio en la Unión Europea.",
+  "cuantia": "Máximo 6.000 euros por proyecto, dentro de un presupuesto total de 24.000 euros.",
+  "plazo": "Quince días hábiles a contar desde el día siguiente de la publicación en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar relacionado con las líneas de investigación en el ámbito de la seguridad.",
+   "No estar incurso en las causas de exclusión de la Ley General de Subvenciones.",
+   "Aportar recursos humanos y materiales suficientes para llevar a cabo el proyecto.",
+   "Alcanzar una puntuación mínima de 30 puntos sobre 100 en el informe de valoración."
+  ],
+  "tags": [
+   "investigación",
+   "seguridad",
+   "subvención",
+   "guardia civil",
+   "autónomos",
+   "proyectos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:29:01.946Z"
+ },
+ "iaIntentos": 0
+}

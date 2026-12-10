@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:39.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Talavera de la Reina convoca el V Concurso Fotográfico para premiar obras relacionadas con la ciudad en diferentes temáticas como cerámica, río Tajo, arquitectura y ferias. Va dirigido a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 1.100 euros repartido en varios premios.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Premios individuales de 100 euros, con un presupuesto total de 1.100 euros.",
+  "plazo": "Del 07 de septiembre de 2026 al 03 de noviembre de 2026.",
+  "finSolicitud": "2026-11-03",
+  "requisitos": [
+   "Presentar una obra fotográfica conforme a las temáticas establecidas en las bases.",
+   "Estar al corriente en el cumplimiento de las obligaciones con el Ayuntamiento, la AEAT y la Seguridad Social.",
+   "No tener pendiente de justificar o reintegrar subvenciones anteriores otorgadas por el Ayuntamiento."
+  ],
+  "tags": [
+   "fotografia",
+   "cultura",
+   "concurso",
+   "talavera de la reina",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:41:30.615Z"
+ },
  "iaIntentos": 0
 }

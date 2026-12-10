@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:45.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa directa concedida por el Ayuntamiento de Alcobendas a la asociación PDCIRCO para financiar la organización y desarrollo del XII Festival de Circo MADN 2026. La ayuda asciende a 16.000 euros con destino a fomentar y promocionar las artes circenses en el municipio.",
+  "paraQuien": "Asociación PDCIRCO",
+  "cuantia": "16.000,00 euros",
+  "plazo": "Concesión directa para el año 2026",
+  "finSolicitud": "2026-09-22",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Cumplir el objetivo y ejecutar el proyecto XII Festival MADN Alcobendas.",
+   "Justificar los gastos subvencionables realizados a partir del 2 de enero del año de la convocatoria mediante cuenta justificativa simplificada.",
+   "Adoptar las medidas de difusión contenidas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "cultura",
+   "circo",
+   "ayuntamiento",
+   "alcobendas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:47:01.042Z"
+ },
  "iaIntentos": 0
 }

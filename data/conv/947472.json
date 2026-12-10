@@ -5,7 +5,7 @@
  "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-09",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-13",
  "finSolicitud": "2027-03-31",
  "textoInicio": "A partir del día siguiente a la publicación del extracto de la convocatoria en el BORM.",
  "textoFin": null,
@@ -51,28 +51,28 @@
  ],
  "ingestadoEn": "2026-12-09T19:13:13.801Z",
  "ia": {
-  "resumen": "Esta convocatoria financia la producción y exhibición de proyectos de artes plásticas y visuales en espacios situados fuera de la Región de Murcia. Está dirigida a profesionales y artistas visuales de la región con el fin de impulsar su proyección nacional e internacional. El presupuesto total es de 150.000 euros, con ayudas de hasta 25.000 euros para proyectos internacionales y 15.000 euros para nacionales.",
-  "paraQuien": "Artistas visuales y profesionales de las artes plásticas y visuales con residencia fiscal o natural de la Región de Murcia.",
-  "cuantia": "Hasta 25.000 euros para proyectos internacionales y hasta 15.000 euros para proyectos nacionales (máximo 80% del presupuesto total).",
-  "plazo": "Desde el día siguiente a la publicación del extracto en el BORM hasta el 31 de marzo de 2027.",
+  "resumen": "Esta convocatoria financia proyectos expositivos nacionales e internacionales de profesionales de las artes plásticas y visuales. El presupuesto total asciende a 150.000 euros, con ayudas de hasta 15.000 euros para el ámbito nacional y hasta 25.000 euros para el internacional.",
+  "paraQuien": "Profesionales de las artes plásticas y visuales con residencia fiscal o natural de la Región de Murcia.",
+  "cuantia": "Hasta 15.000 € para proyectos nacionales y hasta 25.000 € para internacionales (máximo 80% del presupuesto total).",
+  "plazo": "Desde el 13 de diciembre de 2026 hasta el 31 de marzo de 2027.",
   "finSolicitud": "2027-03-31",
   "requisitos": [
-   "Tener residencia fiscal y/o ser natural de la Región de Murcia.",
-   "Estar al corriente de las obligaciones fiscales, tributarias y con la Seguridad Social.",
-   "Contar con una trayectoria acreditada con exposiciones individuales previas fuera del territorio regional.",
-   "Disponer de al menos un catálogo individual provisto de ISBN y Depósito Legal."
+   "Tener residencia fiscal o ser natural de la Región de Murcia.",
+   "Hallarse al corriente de obligaciones fiscales, tributarias y con la Seguridad Social.",
+   "Contar con una trayectoria objetivada y al menos un catálogo individual con ISBN y Depósito Legal.",
+   "Acreditar exposiciones individuales previas fuera del territorio regional según el ámbito del proyecto."
   ],
   "tags": [
-   "artes visuales",
+   "artes plásticas",
    "exposiciones",
-   "murcia",
    "cultura",
-   "artistas",
-   "subvencion"
+   "murcia",
+   "artistas visuales",
+   "subvención"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-09T19:26:38.682Z"
+  "generadoEn": "2026-12-10T21:23:34.640Z"
  },
  "iaIntentos": 0
 }

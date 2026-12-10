@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:57.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia la decoración navideña de fachadas y escaparates de establecimientos comerciales en Talavera de la Reina. Financia con un presupuesto total de 2.500 euros las mejores propuestas para potenciar la imagen del comercio local durante la campaña navideña. Va dirigida a PYMES y personas físicas que desarrollen una actividad económica en el municipio.",
+  "paraQuien": "Pequeños y medianos comerciantes y establecimientos minoristas en Talavera de la Reina.",
+  "cuantia": "Premio de 1.500 euros para la decoración de fachadas y 1.000 euros para la decoración de escaparates.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia de Toledo hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Talavera de la Reina.",
+   "Ser titular de un establecimiento minorista ubicado en el municipio de Talavera de la Reina.",
+   "Contar con el visto bueno del Presidente de la Comunidad de Propietarios y/o propietario titular del local en el caso de fachadas.",
+   "No tener pendiente la justificación, fuera de plazo, de otras subvenciones otorgadas por el Ayuntamiento de Talavera de la Reina."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "talavera de la reina",
+   "premios",
+   "escaparates",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:34:03.524Z"
+ },
  "iaIntentos": 0
 }

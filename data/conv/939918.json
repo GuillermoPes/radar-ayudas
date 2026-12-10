@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:24.884Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Consorcio Casa África convoca el concurso de microrrelatos Purorrelato 2027 para fomentar la creación literaria vinculada con el continente africano. La convocatoria premia económicamente los mejores textos con cuantías de hasta 750 euros para personas físicas autoras de las obras. El plazo de presentación de solicitudes está abierto desde el 16 de enero de 2027 hasta el 16 de abril de 2027.",
+  "paraQuien": "Personas físicas mayores de 18 años autoras de los microrrelatos.",
+  "cuantia": "Primer premio de 750 euros, segundo premio de 375 euros y tercer premio de 225 euros.",
+  "plazo": "Del 16 de enero de 2027 al 16 de abril de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-04-16",
+  "requisitos": [
+   "Ser persona física mayor de 18 años y autora del microrrelato.",
+   "Presentar un máximo de tres microrrelatos con una longitud máxima de 1.500 caracteres cada uno.",
+   "No haber resultado premiado en anteriores convocatorias de los premios Purorrelato.",
+   "No mantener relación laboral o profesional con Casa África ni parentesco con sus miembros."
+  ],
+  "tags": [
+   "concurso",
+   "literatura",
+   "cultura",
+   "africa",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:39:44.947Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,76 @@
+{
+ "id": "947657",
+ "slug": "becas-para-deportistas-de-la-provincia-2027-bdep-2027-947657",
+ "titulo": "Becas para deportistas de la provincia 2027. (BDEP/2027)",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CORUÑA, A",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-02-04",
+ "textoInicio": null,
+ "textoFin": "04/02/2027 14:00",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  }
+ ],
+ "regiones": [
+  "ES111 - A Coruña"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 248500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007845.pdf",
+ "urlSede": "https://sede.dacoruna.gal/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947657",
+ "documentos": [
+  {
+   "id": "1573237",
+   "nombre": "Bases e convocatoria BDEP-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573237"
+  },
+  {
+   "id": "1573236",
+   "nombre": "Bases y convocatoria BDEP-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573236"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:56.809Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de A Coruña financia becas para deportistas individuales con el fin de apoyar su práctica y rendimiento deportivo. Se conceden un total de 71 bolsas con una cuantía individual de 3.500 euros, dirigidas a personas residentes en la provincia que cumplan los requisitos de edad y nivel deportivo.",
+  "paraQuien": "Deportistas individuales de 12 años en adelante residentes en la provincia de A Coruña.",
+  "cuantia": "3.500 euros por beca (presupuesto total de 248.500,00 euros).",
+  "plazo": "Del 4 de enero de 2027 al 4 de febrero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-02-04",
+  "requisitos": [
+   "Acreditar residencia ininterrumpida en la provincia de A Coruña durante los dos años anteriores a la publicación de las bases.",
+   "Disponer de licencia deportiva en vigor en la fecha de publicación de la convocatoria.",
+   "Contar con historial deportivo acreditado y proyecto deportivo para la temporada.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "becas",
+   "a coruña",
+   "subvención",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:22:22.226Z"
+ },
+ "iaIntentos": 0
+}

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:55.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la renovación de la flota de taxis en Melilla mediante la adquisición de vehículos nuevos con etiqueta Cero emisiones o ECO que sustituyan a vehículos antiguos. Está dirigida a los titulares de licencias de autotaxi en la Ciudad Autónoma con un presupuesto total de 135.859,95 euros. La cuantía cubre hasta el 50% del precio de adquisición según las condiciones de achatarramiento.",
+  "paraQuien": "Titulares de licencias de autotaxi en la Ciudad Autónoma de Melilla.",
+  "cuantia": "Hasta el 50% del precio de adquisición del vehículo nuevo (excluida la imposición indirecta), dependiendo de si se produce el achatarramiento del vehículo sustituido.",
+  "plazo": "Desde el día siguiente de la publicación en el BOME hasta el 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Ser titular de una de las licencias de autotaxi otorgadas por la Ciudad Autónoma de Melilla.",
+   "Adquirir o haber adquirido un vehículo nuevo con clasificación Cero emisiones o ECO que sustituya a uno con una antigüedad superior a 5 años.",
+   "Encontrarse al corriente en las obligaciones con la Seguridad Social, la Agencia Tributaria y la Recaudación de la Ciudad Autónoma.",
+   "Presentar la solicitud junto con la documentación exigida a través de medios electrónicos en la Sede Electrónica."
+  ],
+  "tags": [
+   "taxi",
+   "melilla",
+   "transporte",
+   "movilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:53.453Z"
+ },
  "iaIntentos": 0
 }

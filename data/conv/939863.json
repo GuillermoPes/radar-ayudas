@@ -67,6 +67,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:41.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta campaña del Ayuntamiento de A Laracha dinamiza el comercio local mediante la distribución de tarjetas 'rasca y gana' entre los negocios adheridos. Se reparten 15.000 euros en premios directos y experiencias especiales para fomentar las compras en establecimientos de proximidad.",
+  "paraQuien": "Autónomos y pequeñas y medianas empresas con establecimiento permanente o licencia de taxi en A Laracha.",
+  "cuantia": "15.000 euros en total, repartidos en 1.500 rasca y gana premiados de 10 euros cada uno, además de tres experiencias especiales mediante sorteo.",
+  "plazo": "Hasta el 18 de noviembre de 2026",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Disponer de establecimiento permanente o licencia de taxi en A Laracha, excluyendo venta ambulante y online.",
+   "Ser empresario autónomo o pequeña y mediana empresa según la normativa de la UE.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT, la Seguridad Social y el Ayuntamiento de A Laracha."
+  ],
+  "tags": [
+   "comercio local",
+   "a laracha",
+   "hostelería",
+   "subvención",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:41:50.174Z"
+ },
  "iaIntentos": 0
 }

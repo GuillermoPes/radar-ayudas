@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:35.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Móra la Nova concede ayudas para compensar el pago del Impuesto sobre Bienes Inmuebles (IBI) de la vivienda habitual. Está dirigido a personas viudas o solteras pensionistas del municipio de 70 años o más y que vivan solas. El presupuesto total es de 2.700 euros.",
+  "paraQuien": "Personas viudas o solteras pensionistas de 70 años o más, empadronadas y residentes en Móra la Nova.",
+  "cuantia": "Hasta un máximo de 95 euros, calculado según tramos sobre la cuota del IBI.",
+  "plazo": "30 días naturales a partir del día siguiente de la publicación en el Boletín Oficial Provincial de Tarragona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Móra la Nova y vivir solo.",
+   "Tener 70 años o más.",
+   "Ser pensionista por viudedad o, en caso de personas solteras, pensionista por cualquier concepto con ingresos brutos anuales inferiores a 13.000 euros.",
+   "Ser contribuyente del Impuesto sobre Bienes Inmuebles (IBI) urbano por la vivienda habitual y no tener deudas con el Ayuntamiento."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "mora la nova",
+   "ibi",
+   "pensionistas",
+   "vivienda",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:31.469Z"
+ },
  "iaIntentos": 0
 }

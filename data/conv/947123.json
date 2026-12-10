@@ -1,0 +1,82 @@
+{
+ "id": "947123",
+ "slug": "9-convocatoria-de-ayudas-a-la-contratacion-indefinida-personas-desempleadas-947123",
+ "titulo": "9ª CONVOCATORIA DE AYUDAS A LA CONTRATACIÓN INDEFINIDA, PERSONAS DESEMPLEADAS,PROGRAMA  FSE + PARA CEUTA PERÍODO 2021-2027 PRIORIDAD 1 OBJETIVO ESPECÍFICO ESO4.1 MEDIDA 1.A.03.",
+ "organo": "PROCESA SOCIEDAD DE DESARROLLO DE CEUTA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-07",
+ "inicioSolicitud": "2027-09-01",
+ "finSolicitud": "2027-12-30",
+ "textoInicio": "Desde el 1 de septiembre  de 2027",
+ "textoFin": "a las 13:00 horas 30 DE DICIEMBRE DE 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES63 - CIUDAD AUTONOMA DE CEUTA"
+ ],
+ "ccaa": [
+  "ceuta"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ceuta.es/ceuta/bocce",
+ "urlSede": "PROCESA www.procesa.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947123",
+ "documentos": [
+  {
+   "id": "1571166",
+   "nombre": "03-RESOLUCIÓN-NOVENA-CONVOCATORIA-CI FIRMADA.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571166"
+  },
+  {
+   "id": "1571168",
+   "nombre": "MODIF BBRR CI BOCCE 6503 11-04-2025.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571168"
+  },
+  {
+   "id": "1571167",
+   "nombre": "BBRR CI BOCCE 6464 26-11-2024.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571167"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:20.800Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la contratación indefinida de personas desempleadas pertenecientes a colectivos con especiales dificultades para la inserción laboral. Está dirigida a pymes y autónomos con actividad económica en Ceuta. Las cuantías varían entre 7.350 y 10.265 euros según el grupo de cotización, con posibles incrementos adicionales.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica en Ceuta.",
+  "cuantia": "Entre 7.350 euros y 10.265 euros según el grupo de cotización, con incrementos de 500 euros si se cumplen ciertos requisitos de perfil.",
+  "plazo": "Desde el 1 de septiembre a las 13:00 horas del 30 de diciembre de 2027.",
+  "finSolicitud": "2027-12-30",
+  "requisitos": [
+   "Formalizar un contrato indefinido a jornada completa o parcial (al menos media jornada) con personas desempleadas de colectivos vulnerables.",
+   "Suponer un incremento de la plantilla fija total respecto a la existente en el momento de la solicitud.",
+   "Estar localizado en Ceuta y hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber destruido empleo fijo en los seis meses anteriores a la solicitud (salvo excepciones justificadas)."
+  ],
+  "tags": [
+   "empleo",
+   "contratacion",
+   "ceuta",
+   "autonomos",
+   "pymes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:25:12.808Z"
+ },
+ "iaIntentos": 0
+}

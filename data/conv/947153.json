@@ -1,0 +1,77 @@
+{
+ "id": "947153",
+ "slug": "8-conv-ayudas-contratacion-infefinida-para-personas-desempleadas-marco-del-947153",
+ "titulo": "8ª CONV. AYUDAS CONTRATACIÓN INFEFINIDA PARA PERSONAS DESEMPLEADAS, MARCO DEL PROGRAMA FSE+ PARA CEUTA PERIODO 21-27, PRIORIDAD 5, OBJ ESPECIFICO ESO4.1, MEDIDA 5.A.02. CONTRAT. INDEFINIDA DE JOVENES INSCRITOS EN EL SISTEMA NACIONAL DE GARANTIA  JUVENIL.",
+ "organo": "PROCESA SOCIEDAD DE DESARROLLO DE CEUTA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-07",
+ "inicioSolicitud": "2027-09-01",
+ "finSolicitud": "2027-12-30",
+ "textoInicio": "Desde el 1 de septiembre de 2027",
+ "textoFin": "13:00 horas del 30 de diciembre de 2027.",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES63 - CIUDAD AUTONOMA DE CEUTA"
+ ],
+ "ccaa": [
+  "ceuta"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ceuta.es/ceuta/bocce",
+ "urlSede": "PROCESA www.procesa.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947153",
+ "documentos": [
+  {
+   "id": "1571235",
+   "nombre": "BBRR CIGJ BOCCE 6464 26-11-2024.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571235"
+  },
+  {
+   "id": "1571229",
+   "nombre": "03-RESOLUCIÓN-OCTAVA-CONVOCATORIA-CIGJ FIRMADO.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571229"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:08:17.790Z",
+ "ia": {
+  "resumen": "Ayudas para la contratación indefinida de jóvenes desempleados inscritos en el Sistema Nacional de Garantía Juvenil en la Ciudad Autónoma de Ceuta. Financia la creación de empleo estable en pymes y autónomos locales mediante baremos estándar de costes unitarios. Las cuantías varían según el grupo de cotización de la persona contratada.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en Ceuta.",
+  "cuantia": "Desde 7.350 hasta 10.265 euros según grupo de cotización, con incrementos de 500 euros si la persona contratada es mujer o posee discapacidad.",
+  "plazo": "Desde el 1 de septiembre de 2027 hasta las 13:00 horas del 30 de diciembre de 2027.",
+  "finSolicitud": "2027-12-30",
+  "requisitos": [
+   "Formalizar contratos indefinidos a tiempo completo o parcial (no inferiores a 20 horas semanales) a jóvenes inscritos en Garantía Juvenil.",
+   "Suponer un incremento neto de la plantilla media y de la plantilla fija de la empresa.",
+   "Estar localizado en Ceuta y hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Mantener el empleo indefinido creado durante un período mínimo de dos años."
+  ],
+  "tags": [
+   "empleo",
+   "contratacion",
+   "jovenes",
+   "garantia juvenil",
+   "ceuta",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:24:47.761Z"
+ },
+ "iaIntentos": 0
+}

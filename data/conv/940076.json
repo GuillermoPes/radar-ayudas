@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:43.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de la Universidad de Alicante destinadas a financiar la participación en congresos científicos y la realización de estancias breves de investigación para estudiantes de doctorado. El presupuesto total asciende a 12.000 euros para cubrir gastos de inscripción, desplazamiento, alojamiento y actividades de investigación.",
+  "paraQuien": "Estudiantes matriculados en los programas de doctorado de la Universidad de Alicante.",
+  "cuantia": "Hasta 200 euros para congresos nacionales, 300 euros para congresos internacionales o estancias breves en España, y 500 euros para estancias breves en el extranjero.",
+  "plazo": "Del 17 de noviembre al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar matriculado en un programa de doctorado de la Universidad de Alicante durante los cursos académicos 2025-2026 o 2026-2027 sin baja temporal.",
+   "Haber superado la última evaluación anual del plan de investigación.",
+   "No haber defendido la tesis doctoral antes de la realización de la actividad.",
+   "No ser beneficiario de otra ayuda destinada al mismo objeto."
+  ],
+  "tags": [
+   "doctorado",
+   "universidad de alicante",
+   "congresos",
+   "investigación",
+   "ayudas",
+   "estancias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:05.115Z"
+ },
  "iaIntentos": 0
 }

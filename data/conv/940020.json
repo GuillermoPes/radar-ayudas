@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:57.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Onil convoca subvenciones destinadas a fomentar la promoción económica en el ámbito de comercio y hostelería. Van dirigidas a entidades inscritas en el registro local que desarrollen proyectos estables y permanentes. La cuantía total de la convocatoria asciende a 5.000 euros.",
+  "paraQuien": "Asociaciones y entidades ciudadanas inscritas en el Registro Local de Asociaciones de Onil.",
+  "cuantia": "5.000,00 euros en total (importe prorrateado según puntuación).",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el BOP de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar registradas en el Registro de Asociaciones del Ayuntamiento de Onil con datos actualizados.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incursas en las prohibiciones para obtener la condición de beneficiario de la Ley General de Subvenciones.",
+   "Presentar la solicitud junto con la documentación justificativa y la cuenta justificativa de gastos."
+  ],
+  "tags": [
+   "comercio",
+   "hosteleria",
+   "ayuntamiento de onil",
+   "asociaciones",
+   "promocion economica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:38:07.176Z"
+ },
  "iaIntentos": 0
 }

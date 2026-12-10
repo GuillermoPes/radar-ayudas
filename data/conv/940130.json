@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:25.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Murcia convoca subvenciones destinadas a financiar proyectos de ayuda humanitaria en países en desarrollo, impulsados por entidades sin ánimo de lucro locales. El presupuesto total de la convocatoria asciende a 66.000 euros, cubriendo un máximo del 50% de cada proyecto presentado.",
+  "paraQuien": "ONGD, instituciones, fundaciones y asociaciones sin ánimo de lucro con establecimiento local en el municipio de Murcia.",
+  "cuantia": "66.000 euros en total, con un máximo del 50% del presupuesto de cada proyecto solicitado.",
+  "plazo": "Del 11 de noviembre de 2026 al 17 de noviembre de 2026.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente al menos dos años antes de la publicación de la convocatoria.",
+   "Tener sede abierta en el municipio de Murcia e inscrita en el Registro Municipal de Asociaciones Ciudadanas.",
+   "Disponer de estructura y medios suficientes para garantizar el cumplimiento del proyecto.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y no ser deudora de la Hacienda Municipal."
+  ],
+  "tags": [
+   "ayuda humanitaria",
+   "cooperación",
+   "subvención",
+   "murcia",
+   "ongd"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:35:44.595Z"
+ },
  "iaIntentos": 0
 }

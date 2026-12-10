@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:07:54.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia actividades, programas y campañas de promoción de la igualdad entre mujeres y hombres y prevención de la violencia de género. Está destinada a las asociaciones que forman parte del Consell de les Dones d'Alboraya. El presupuesto total de la convocatoria asciende a 2.212,22 euros.",
+  "paraQuien": "Asociaciones sin ánimo de lucro que forman parte del Consell de les Dones de Alboraya.",
+  "cuantia": "Importe máximo total de 2.212,22 euros, determinado en función de las solicitudes y disponibilidades presupuestarias.",
+  "plazo": "10 días hábiles a partir de la publicación del anuncio en el Tablón de Anuncios del Ayuntamiento.",
+  "finSolicitud": "2026-11-19",
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Asociaciones de Alboraya.",
+   "Haber asistido al menos al 40% de las reuniones realizadas desde que la asociación comenzó a formar parte del Consell de les Dones.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Alboraya.",
+   "Disponer de capacidad jurídica y firma electrónica avanzada para la presentación telemática."
+  ],
+  "tags": [
+   "igualdad",
+   "alboraya",
+   "asociaciones",
+   "subvencion",
+   "violencia de genero",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:33:59.640Z"
+ },
  "iaIntentos": 0
 }

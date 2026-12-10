@@ -89,6 +89,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:04.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades de promoción y difusión de la cultura relacionadas con las artes escénicas y musicales en Utrera. Está dirigida a entidades sin actividad económica y cuenta con un presupuesto total de 22.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "22.000,00 € en total para la convocatoria.",
+  "plazo": "10 días hábiles a partir de la fecha de publicación del extracto de las bases en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Presentar el proyecto de actividades conforme a los modelos oficiales.",
+   "Cumplir con la ejecución del proyecto antes del 31 de diciembre de 2026."
+  ],
+  "tags": [
+   "cultura",
+   "artes escénicas",
+   "música",
+   "utrera",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:34:19.281Z"
+ },
  "iaIntentos": 0
 }

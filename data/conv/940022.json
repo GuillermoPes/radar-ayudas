@@ -58,6 +58,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:56.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para el Concurso de Christmas de Centros Educativos de Navidad 2026 organizado por el Ayuntamiento de Priego de Córdoba. Está dirigida a centros educativos y su alumnado para premiar trabajos originales. El presupuesto total de la convocatoria es de 540 euros.",
+  "paraQuien": "Centros educativos de Priego de Córdoba.",
+  "cuantia": "540 euros en total.",
+  "plazo": "Del 18 de noviembre de 2026 al 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Presentar trabajos originales e inéditos realizados por el alumnado.",
+   "Aportar la relación del alumnado participante organizada por categorías.",
+   "Entregar la solicitud y los trabajos en la Oficina de Información del Ayuntamiento."
+  ],
+  "tags": [
+   "premio escolar",
+   "navidad",
+   "priego de córdoba",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:37:59.666Z"
+ },
  "iaIntentos": 0
 }

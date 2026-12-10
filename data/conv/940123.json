@@ -61,6 +61,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:08:28.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el Concurso de Carrozas de la Cabalgata de Reyes Magos 2027 en Priego de Córdoba, fomentando la participación ciudadana y de colectivos locales. Destina un presupuesto máximo de 21.350 euros distribuido en premios de participación y clasificación para un máximo de doce carrozas.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica.",
+  "cuantia": "21.350,00 euros en total, con un premio de participación de 1.750,00 euros por carroza y tres premios adicionales de clasificación de 200,00, 100,00 y 50,00 euros.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Córdoba.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar solicitud de participación mediante el modelo normalizado.",
+   "Aportar el proyecto de la carroza según los anexos establecidos.",
+   "No superar el límite máximo de doce carrozas participantes admitidas.",
+   "Cumplir con las bases reguladoras de la convocatoria."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "priego de córdoba",
+   "reyes magos",
+   "concurso",
+   "carrozas",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:36:05.555Z"
+ },
  "iaIntentos": 0
 }

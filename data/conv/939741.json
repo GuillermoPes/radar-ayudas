@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:16.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de subvenciones de la Diputación Provincial de A Coruña para financiar inversiones en el año 2027 destinadas a la recuperación y valoración de recursos agrarios, ganaderos y forestales. Está dirigido a entidades asociativas agrarias, ganaderas, forestales y asociaciones de cazadores de la provincia. Las ayudas concedidas oscilan entre un mínimo de 1.000 euros y un máximo de 24.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro, asociaciones agrarias, ganaderas, forestales y de cazadores con domicilio o inversiones en A Coruña.",
+  "cuantia": "Entre 1.000,00 € y 24.000,00 € por beneficiario, cubriendo del 20% al 80% del presupuesto subvencionable.",
+  "plazo": "Del 20 de noviembre de 2026 a las 08:00 horas hasta el 18 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Estar legalmente constituida antes de la presentación de la solicitud con los estatutos adaptados.",
+   "Tener domicilio fiscal en la provincia de A Coruña o acreditar que las inversiones se realizarán en su ámbito territorial.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en ninguna de las prohibiciones para ser beneficiaria de subvenciones públicas."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "forestal",
+   "a coruña",
+   "inversión",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:45:01.582Z"
+ },
  "iaIntentos": 0
 }

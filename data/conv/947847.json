@@ -1,0 +1,72 @@
+{
+ "id": "947847",
+ "slug": "conv-ayudas-proy-para-prog-de-activid-de-i-d-en-proc-humanos-y-sociales-947847",
+ "titulo": "CONV AYUDAS PROY PARA PROG DE ACTIVID DE I+D EN PROC HUMANOS Y SOCIALES",
+ "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "AL DIA SIGUIENTE DE LA PUBLICACIÓN DEL EXTRACTO EN EL BOLETÍN OFICIAL DE LA CM",
+ "textoFin": "UN MES A CONTAR DESDE EL SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 8500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2024/06/13/BOCM-20240613-27.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947847",
+ "documentos": [
+  {
+   "id": "1573614",
+   "nombre": "Texto Convocatoria BDNS  ORDEN CONVOCATORIA HUMANIDADES 26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573614"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:15.802Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia programas de actividades de I+D en procesos humanos y sociales realizados en colaboración entre grupos de investigación de universidades y organismos de Madrid. Está dirigida a entidades que cumplen la definición de organismo de investigación y difusión de conocimientos, con un presupuesto total de 8.500.000 euros.",
+  "paraQuien": "Universidades y organismos de investigación de la Comunidad de Madrid en colaboración.",
+  "cuantia": "Máximo de 150.000 euros por programa de actividades de I+D y año.",
+  "plazo": "Un mes a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar compuesto por un consorcio de un mínimo de tres y un máximo de diez grupos de investigación.",
+   "Los grupos de investigación deben pertenecer como mínimo a tres entidades diferentes.",
+   "Cada grupo de investigación debe estar dirigido por un investigador principal en posesión del grado de doctor.",
+   "Todos los miembros de un grupo de investigación deben tener vinculación laboral con la entidad correspondiente."
+  ],
+  "tags": [
+   "i+d",
+   "madrid",
+   "investigación",
+   "subvención",
+   "sociales",
+   "universidades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:28:03.427Z"
+ },
+ "iaIntentos": 0
+}

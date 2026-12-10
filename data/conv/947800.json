@@ -1,0 +1,77 @@
+{
+ "id": "947800",
+ "slug": "decreto-foral-106-2026-de-10-de-diciembre-de-la-dfb-bases-reguladoras-y-947800",
+ "titulo": "DECRETO FORAL 106/2026 de 10 de diciembre de la DFB. Bases reguladoras y convocatoria de subvenciones para la consolidación, desarrollo y normalización de proyectos comunicativos locales, comarcales y territoriales en euskera, 2027 - HEDABIDEAK",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": null,
+ "textoFin": "A las 13:30",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "58",
+   "nombre": "Edición"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 1319150,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://web.bizkaia.eus/es/bob",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947800",
+ "documentos": [
+  {
+   "id": "1573534",
+   "nombre": "DLD_EUS_2027_BFAFD_Hedabideak_KTS_1795083266602_20261130_102823068.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573534"
+  },
+  {
+   "id": "1573533",
+   "nombre": "DLD_EUS_2027_BFAFD_Hedabideak_KTS_1795083266602_20261130_102823068.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573533"
+  }
+ ],
+ "ingestadoEn": "2026-12-10T21:07:25.790Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a consolidar, desarrollar y normalizar proyectos comunicativos locales, comarcales y territoriales íntegramente en euskera en Bizkaia durante 2027. Financia parcialmente los gastos de creación, funcionamiento, promoción, imprenta y difusión de la entidad beneficiaria.",
+  "paraQuien": "PYMEs, personas físicas autónomas, profesionales y entidades privadas sin ánimo de lucro de Bizkaia.",
+  "cuantia": "1.319.150 euros de presupuesto total, con un porcentaje de subvención basado en puntuación (mínimo 30 puntos para un 35% del presupuesto depurado, hasta un máximo del 49%, más un 5% adicional si se desarrolla íntegramente en vizcaíno). Subvención mínima de 2.000 euros.",
+  "plazo": "Desde el 18 de enero de 2027 hasta el 15 de febrero de 2027 a las 13:30.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Tener el domicilio social en el Territorio Histórico de Bizkaia.",
+   "Desarrollar proyectos comunicativos de información general o multidisciplinar íntegramente en euskera durante todo el ejercicio 2027.",
+   "Contar con un Plan de Negocio que abarque el período 2025-2028.",
+   "Disponer de la financiación propia mínima exigida del 20%."
+  ],
+  "tags": [
+   "euskera",
+   "bizkaia",
+   "hedabideak",
+   "medios",
+   "comunicacion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-10T21:19:10.726Z"
+ },
+ "iaIntentos": 0
+}
