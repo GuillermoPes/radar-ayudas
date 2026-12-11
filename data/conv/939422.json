@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:38.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Granada financia gastos corrientes para autónomos y pymes de sectores de proximidad en municipios en riesgo de despoblación de hasta 1.000 habitantes. La ayuda consiste en una subvención de pago único de hasta 1.000 euros por actividad económica.",
+  "paraQuien": "Autónomos y titulares de pymes de sectores de proximidad en municipios de Granada de hasta 1.000 habitantes.",
+  "cuantia": "Hasta 1.000 euros por actividad económica.",
+  "plazo": "Diez días hábiles contados a partir del día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-11-19",
+  "requisitos": [
+   "Estar empadronado en un municipio o ELA de hasta 1.000 habitantes de la provincia de Granada con anterioridad a la fecha de publicación.",
+   "Ser autónomo o titular/cotitular de una pyme con actividad en sectores de proximidad (comercio al por menor, alimentación, hospedaje o servicios personales).",
+   "Disponer de un establecimiento físico o local comercial abierto al público en la entidad local solicitante.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "granada",
+   "despoblacion",
+   "autonomos",
+   "comercio",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:18.260Z"
+ },
  "iaIntentos": 0
 }

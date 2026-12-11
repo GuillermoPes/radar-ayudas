@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:32.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Cártama financia premios económicos para el Concurso de Escaparates de Navidad 2026. Está dirigida a comercios locales y valora aspectos como la limpieza, el hilo argumental y la originalidad decorativa. El presupuesto total es de 600 euros divididos en tres premios.",
+  "paraQuien": "Comercios y establecimientos participantes en el concurso de escaparates de Cártama.",
+  "cuantia": "300 € para el 1º premio, 200 € para el 2º premio y 100 € para el 3º premio.",
+  "plazo": "Del 15/10/2026 al 06/11/2026",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Participar en el Concurso de Escaparates de Navidad 2026",
+   "Cumplir con los criterios de valoración establecidos en las bases",
+   "Establecer un hilo argumental o temática en el escaparate",
+   "Utilizar iluminación adecuada y elementos decorativos originales"
+  ],
+  "tags": [
+   "comercio",
+   "escaparates",
+   "navidad",
+   "premios",
+   "cártama",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:17:43.948Z"
+ },
  "iaIntentos": 0
 }

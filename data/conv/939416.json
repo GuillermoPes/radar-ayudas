@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:41.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Ribadesella ofrece ayudas de pago único destinadas a familias con menores a cargo en situación de vulnerabilidad o riesgo de exclusión social. La cuantía fija es de 700 euros por familia beneficiaria, con un presupuesto total de 21.000 euros.",
+  "paraQuien": "Personas físicas sin actividad económica, familias con menores a cargo en situación de vulnerabilidad en Ribadesella.",
+  "cuantia": "700 euros de pago único por familia beneficiaria.",
+  "plazo": "Diez días hábiles a partir del día siguiente al de la publicación del extracto en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronadas y acreditar residencia efectiva en el municipio de Ribadesella al menos desde los seis meses anteriores a la solicitud.",
+   "Encontrarse en situación de riesgo de exclusión por no disponer de ingresos superiores al umbral de pobreza AROPE.",
+   "Permitir el seguimiento de los Servicios Sociales municipales.",
+   "Tener justificado fehacientemente el gasto de cualquier ayuda económica previa concedida por el Ayuntamiento."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "familias",
+   "menores",
+   "ribadesella",
+   "vulnerabilidad",
+   "pago unico"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:22.120Z"
+ },
  "iaIntentos": 0
 }

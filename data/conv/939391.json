@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:53.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a colaborar con las familias en la adquisición de libros de texto para el alumnado matriculado en el Colegio de Berlanga de Duero durante el curso 2026-2027. La subvención cubre el 50% del coste de adquisición del lote de libros obligatorios, con un presupuesto total de 500,00 €.",
+  "paraQuien": "Padres, madres o tutores legales de alumnos matriculados en 1º, 2º y 3º de Educación Infantil y 1º y 2º de Educación Primaria en el colegio de Berlanga de Duero.",
+  "cuantia": "El 50% del coste de adquisición del lote de libros obligatorios para el alumno.",
+  "plazo": "20 días naturales a partir del día siguiente de la publicación del anuncio en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el Colegio de la localidad de Berlanga de Duero en los cursos especificados.",
+   "Presentar la solicitud mediante el modelo normalizado junto con la factura original y justificante de pago.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "educación",
+   "libros de texto",
+   "ayudas escolares",
+   "berlanga de duero",
+   "familias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:11.459Z"
+ },
  "iaIntentos": 0
 }

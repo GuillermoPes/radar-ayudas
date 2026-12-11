@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:45.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia acciones formativas para el desarrollo de un programa de digitalización dirigido a jóvenes desempleados en Castilla y León. Está destinada a entidades sin ánimo de lucro para mejorar la empleabilidad juvenil en competencias digitales básicas y avanzadas. Cuenta con un presupuesto total de 220.847,33 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro con personalidad jurídica propia en Castilla y León.",
+  "cuantia": "220.847,33 euros distribuidos en dos líneas (110.847,33 € para competencias básicas y 110.000,00 € para avanzadas).",
+  "plazo": "20 días naturales contados a partir del siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Castilla y León.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente con al menos dos años de antelación.",
+   "Tener entre sus fines institucionales la formación y la mejora de la empleabilidad.",
+   "Contar con capacidad organizativa, técnica y de gestión suficientes para la ejecución del programa.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "digitalizacion",
+   "empleo",
+   "jovenes",
+   "formacion",
+   "castilla y leon",
+   "fse+"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:19:26.712Z"
+ },
  "iaIntentos": 0
 }

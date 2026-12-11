@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:04.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Mallén convoca las Becas Mallén Talent 2026 para premiar la calidad académica y el esfuerzo de los estudiantes con una aportación económica. Las ayudas están dirigidas a alumnos de distintas etapas educativas, desde ESO hasta grado universitario. El importe total destinado a esta convocatoria asciende a un máximo de 1.250 euros.",
+  "paraQuien": "Estudiantes matriculados en enseñanzas oficiales desde ESO hasta grado universitario.",
+  "cuantia": "Entre 100 y 300 euros según la categoría académica (Grado universitario: 300 euros; Grado superior: 250 euros; Bachillerato y Grado medio: 150 euros; ESO: 100 euros).",
+  "plazo": "30 días hábiles a contar desde el día siguiente a la publicación en la sede electrónica.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el curso académico correspondiente según la categoría.",
+   "Estar inscrito en el padrón municipal de Mallén con la antigüedad requerida en las bases.",
+   "No encontrarse en situación de deudora frente al Ayuntamiento.",
+   "Presentar la solicitud junto con la documentación académica y de identidad requerida."
+  ],
+  "tags": [
+   "becas",
+   "educacion",
+   "mallén",
+   "estudiantes",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:50.695Z"
+ },
  "iaIntentos": 0
 }

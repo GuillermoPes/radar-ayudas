@@ -58,6 +58,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:54.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Oñati convoca el Concurso de Escaparates 2026 para dinamizar los establecimientos comerciales y de servicios locales. Financia con 50 euros a cada participante por su participación y reparte premios de hasta 500 euros para los mejores escaparates según criterios del jurado y votación popular.",
+  "paraQuien": "Establecimientos comerciales y de servicios de Oñati.",
+  "cuantia": "50 euros por participación, más premios de entre 200 y 500 euros.",
+  "plazo": "Hasta el 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Desarrollar actividad económica en un establecimiento comercial o de servicios en Oñati.",
+   "Inscribirse a través del Registro del Ayuntamiento aportando los datos bancarios.",
+   "Exponer en el escaparate productos o servicios propios de la actividad habitual.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "comercio",
+   "escaparates",
+   "oñati",
+   "subvencion",
+   "autonomos",
+   "gipuzkoa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:15.550Z"
+ },
  "iaIntentos": 0
 }

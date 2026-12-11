@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:17.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Lloret de Mar subvenciona la compra de bicicletas urbanas para promover la movilidad sostenible en el municipio. Está dirigida a personas físicas empadronadas y ofrece un importe unitario de 300 euros por beneficiario.",
+  "paraQuien": "Personas físicas empadronadas en el municipio de Lloret de Mar.",
+  "cuantia": "300 euros por beneficiario, con un presupuesto total de 12.200 euros.",
+  "plazo": "30 días naturales desde la publicación del extracto de la convocatoria en el Butlletí Oficial de la Província.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Lloret de Mar desde antes del 19 de septiembre de 2025.",
+   "Ser mayor de 14 años (en caso de menores, la petición la realizará el tutor legal).",
+   "Presentar una única solicitud por persona física.",
+   "Un máximo de 2 peticiones por unidad familiar según la dirección de empadronamiento."
+  ],
+  "tags": [
+   "bicicletas",
+   "movilidad",
+   "sostenible",
+   "lloret de mar",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:44.017Z"
+ },
  "iaIntentos": 0
 }

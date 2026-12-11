@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:43.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tous concede subvenciones nominativas directas a la Asociación de Cazadores (6.600 euros) y a la Asociación de Columbicultura (2.200 euros) para el ejercicio 2026. Esta ayuda financia las actividades de estas entidades locales sin ánimo de lucro.",
+  "paraQuien": "Asociación de Cazadores de Tous y Asociación de Columbicultura de Tous.",
+  "cuantia": "8.800 euros en total (6.600 euros para la Sociedad de Cazadores y 2.200 euros para la Sociedad de Columbicultura).",
+  "plazo": "Del 01/01/2026 al 30/11/2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Ser entidad beneficiaria nominativa en el presupuesto municipal",
+   "Presentar la documentación requerida en plazo",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "subvencion",
+   "deporte",
+   "tous",
+   "asociacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:19:15.257Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:33.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universitat Jaume I convoca los premios Espacio Olímpico 2026 para reconocer el rendimiento académico de estudiantes finalistas en olimpiadas académicas y premios de grado. La ayuda financia incentivos económicos de hasta 600 euros para estudiantes matriculados en la UJI. La concesión se realiza de forma directa o mediante asignación oficial sin necesidad de solicitud previa.",
+  "paraQuien": "Estudiantes finalistas de olimpiadas académicas y premios de grado matriculados en la Universitat Jaume I.",
+  "cuantia": "Importe global máximo de 10.800 euros, con un máximo de 600 euros por estudiante premiado.",
+  "plazo": "No especificado",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber quedado finalista (primer, segundo o tercer lugar) en las olimpiadas locales o premios de grado de la UJI.",
+   "Haber superado las pruebas de acceso a la universidad (PAU) en el año 2026.",
+   "Haber formalizado la matrícula en el curso académico 2026-2027 en alguna de las titulaciones de la Universitat Jaume I."
+  ],
+  "tags": [
+   "premios",
+   "universidad",
+   "estudiantes",
+   "castellon",
+   "rendimiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:58.336Z"
+ },
  "iaIntentos": 0
 }

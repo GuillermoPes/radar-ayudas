@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:24.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Xove convoca ayudas al estudio para el curso 2026-2027 destinadas a sufragar gastos de material, tasas y formación en distintas modalidades. El presupuesto total asciende a 42.000 euros y las cuantías varían según el nivel de estudios y la renta familiar.",
+  "paraQuien": "Estudiantes empadronados en Xove que cumplan los requisitos socioeconómicos y académicos.",
+  "cuantia": "Hasta 1.200 euros según la modalidad de estudio y la renta per cápita.",
+  "plazo": "15 días naturales desde la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residir efetivamente en el Ayuntamiento de Xove.",
+   "Cumplir con los límites de renta per cápita establecidos según la modalidad.",
+   "Estar matriculado en los estudios para los que se solicita la ayuda.",
+   "No tener más de dos materias suspensas en estudios universitarios de cursos anteriores."
+  ],
+  "tags": [
+   "educación",
+   "ayudas",
+   "estudios",
+   "becas",
+   "xove",
+   "material escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:10.105Z"
+ },
  "iaIntentos": 0
 }

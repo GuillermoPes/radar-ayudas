@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:50.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda de minimis destinada a sufragar los costes de las quotes de renovacion del anio 2026 abonadas al CBPAE por los operadores productores y elaboradores. Financia el 80% de la despesa subvencionable con un presupuesto total de 150.000 euros para las Illes Balears. Va dirigida a personas fisicas o juridicas inscritas en el Consell Balear de Produccio Agraria Ecologica.",
+  "paraQuien": "Operadores productores y elaboradores inscritos en el Consell Balear de Produccio Agraria Ecologica (CBPAE).",
+  "cuantia": "El 80% de la despesa subvencionable, con un limite maximo de 50.000,00 euros por beneficiario.",
+  "plazo": "Desde el 11 de diciembre de 2026 hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar inscrito en el Consell Balear de Produccio Agraria Ecologica (CBPAE) a fecha de la solicitud como operador productor u operador elaborador.",
+   "Hacer frente a los costes de las cuotas de renovacion del ano 2026 abonadas al CBPAE.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No incurrir en ninguna de las prohibiciones establecidas en la normativa autonomica de subvenciones."
+  ],
+  "tags": [
+   "agricultura",
+   "ecologico",
+   "illes balears",
+   "subvencion",
+   "autonomos",
+   "minimis"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:04:53.808Z"
+ },
  "iaIntentos": 1
 }

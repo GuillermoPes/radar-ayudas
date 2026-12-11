@@ -58,6 +58,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:57.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Ciudad Autónoma de Ceuta financia la adquisición de material tecnológico para reducir la brecha digital en el ámbito educativo. Está destinada a personas físicas y cuenta con un presupuesto total de 168.300 euros. Las ayudas cubren conceptos como tablets, ordenadores, periféricos y software ofimático.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "168300 euros en total",
+  "plazo": "10 días naturales desde el día siguiente a la publicación en el BOCCE",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica",
+   "Presentar factura de gastos subvencionables como tablets, ordenadores o periféricos",
+   "Justificar adecuadamente la ayuda recibida en el plazo establecido"
+  ],
+  "tags": [
+   "brecha digital",
+   "ceuta",
+   "educacion",
+   "tecnologia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:28.553Z"
+ },
  "iaIntentos": 0
 }

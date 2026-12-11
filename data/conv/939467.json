@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:24.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcalá de Henares convoca el II Concurso de Villancicos 'Ciudad de Alcalá 2026' para premiar a grupos musicales corales. La ayuda financia premios económicos de entre 250 y 1.000 euros para los mejores grupos participantes según criterios de calidad artística y tradicional. Está dirigido a grupos de al menos cinco personas sin actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica agrupadas en coros o conjuntos.",
+  "cuantia": "2.500 euros en total (Primer premio: 1.000 €, Segundo premio: 500 €, Tercer premio: 250 €, Cuarto premio: 250 €, Premio al Mejor Grupo Joven: 500 €).",
+  "plazo": "Comienza el día siguiente de la publicación en la BDNS y finaliza a las 14:00 horas del 23 de noviembre de 2026.",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Grupos de un mínimo de 5 y un máximo de 50 personas.",
+   "Al menos uno de los componentes de cada grupo debe ser mayor de edad.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento.",
+   "No tener pendiente de justificación, fuera de plazo, subvenciones otorgadas por el Ayuntamiento de Alcalá de Henares."
+  ],
+  "tags": [
+   "villancicos",
+   "cultura",
+   "alcalá de henares",
+   "música",
+   "navidad",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:08:22.924Z"
+ },
  "iaIntentos": 0
 }

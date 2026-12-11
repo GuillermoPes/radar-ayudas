@@ -58,6 +58,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:49.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Iurreta concede subvenciones para cofinanciar el alquiler de vivienda habitual a jóvenes empadronados en el municipio. Se financia hasta el 50% del coste mensual del alquiler, con un límite máximo de 250 euros al mes por solicitud.",
+  "paraQuien": "Jóvenes de entre 18 y 35 años residentes y empadronados en Iurreta en régimen de alquiler.",
+  "cuantia": "Hasta el 50% del precio del alquiler mensual, con un máximo de 250 euros al mes (presupuesto total de 9.000 euros).",
+  "plazo": "Del 16 de noviembre al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Tener entre 18 y 35 años a 31 de diciembre de 2026.",
+   "Estar empadronado en la vivienda objeto de la ayuda y contar con una antigüedad mínima de 2 años de empadronamiento continuado en Iurreta al menos uno de los miembros.",
+   "No poseer ninguna vivienda en propiedad ni tener vinculación familiar hasta el segundo grado con el arrendador.",
+   "Cumplir con los límites máximos de ingresos según los miembros de la Unidad Convivencial y estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "alquiler",
+   "jovenes",
+   "vivienda",
+   "iurreta",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:52.504Z"
+ },
  "iaIntentos": 0
 }

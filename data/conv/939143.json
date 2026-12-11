@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:58.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de San Miguel de Abona convoca ayudas para el Programa de Turismo Social 2026, financiando actividades turísticas para personas mayores con menos recursos. Cuenta con un presupuesto total de 6.999,30 euros y una aportación municipal de 233,31 euros por plaza.",
+  "paraQuien": "Personas mayores de 60 años con menos recursos económicos empadronadas en el municipio.",
+  "cuantia": "233,31 euros por plaza aportados por el ayuntamiento.",
+  "plazo": "20 días naturales a partir del día siguiente a la publicación de la convocatoria en el BOP de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de 60 años o cumplir dicha edad durante el año natural del viaje.",
+   "No superar el límite de ingresos económicos establecidos según el IPREM.",
+   "Estar empadronado en el municipio con un mínimo de tres años de residencia antes del inicio del viaje.",
+   "No haber participado en la última Campaña de Turismo Social."
+  ],
+  "tags": [
+   "turismo social",
+   "mayores",
+   "san miguel de abona",
+   "ayudas",
+   "tenerife"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:26.538Z"
+ },
  "iaIntentos": 0
 }

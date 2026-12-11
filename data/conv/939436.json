@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:33.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Cabildo de Lanzarote concede ayudas económicas directas destinadas a víctimas de violencia de género en la región. Financia gastos individuales de carácter social con un presupuesto total de 31.729,75 euros.",
+  "paraQuien": "Personas físicas y PYMES que desarrollan actividad económica en Lanzarote, con especial enfoque en víctimas de violencia de género.",
+  "cuantia": "31.729,75 euros de presupuesto total.",
+  "plazo": "Desde el 01/01/2026 hasta el 01/12/2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Estar empadronado o desarrollar actividad económica en Lanzarote.",
+   "Acreditar la condición de víctima de violencia de género.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "lanzarote",
+   "violencia de genero",
+   "ayudas sociales",
+   "cabildo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:01.444Z"
+ },
  "iaIntentos": 0
 }

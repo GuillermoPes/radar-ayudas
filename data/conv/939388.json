@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:55.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Teulada pone en marcha la campaña de bonos consumo para incentivar las compras en los establecimientos locales del municipio. La cuantía total destinada es de 219.828,00 euros, permitiendo a los consumidores adquirir bonos de 20, 50 y 100 euros pagando la mitad de su valor.",
+  "paraQuien": "Personas físicas consumidoras en comercios y establecimientos locales adheridos.",
+  "cuantia": "Bonos de 20, 50 y 100 euros, financiando el ayuntamiento el 50% del valor nominal con un máximo de 200 euros en bonos por persona.",
+  "plazo": "Del 11 de noviembre al 30 de noviembre de 2026 o fin de existencias.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar en posesión de una tarjeta bancaria y del DNI/NIE.",
+   "Estar de acuerdo con las condiciones de la convocatoria.",
+   "No superar el límite máximo de compra de 200 euros en bonos por persona física.",
+   "Presentar el NIF/NIE antes del pago en el establecimiento."
+  ],
+  "tags": [
+   "bonos consumo",
+   "teulada",
+   "comercio local",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:19.659Z"
+ },
  "iaIntentos": 0
 }

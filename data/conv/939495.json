@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:18.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a asociaciones y clubes deportivos del municipio de Barbadás para financiar la organización de actividades deportivas y gastos de funcionamiento de la anualidad 2025. El presupuesto total asciende a 14.000 euros, dividido en dos líneas de ayuda diferentes. Se tramitan en régimen de concurrencia no competitiva.",
+  "paraQuien": "Asociaciones y clubes deportivos inscritos en el registro municipal de asociaciones deportivas de Barbadás.",
+  "cuantia": "Línea 1: máximo 5.000 € (2.500 euros por solicitud). Línea 2: máximo 9.000 € (900 euros por solicitud).",
+  "plazo": "10 días hábiles contados a partir del día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia de Ourense.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Asociaciones Deportivas del Ayuntamiento de Barbadás.",
+   "Carecer de fines de lucro.",
+   "Tener su domicilio social y desarrollar actividades en el ámbito territorial de Barbadás.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deporte",
+   "barbadás",
+   "subvención",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:07:55.483Z"
+ },
  "iaIntentos": 0
 }

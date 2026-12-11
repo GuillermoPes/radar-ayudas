@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:16.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Borja concede subvenciones en forma de bonos-descuento para incentivar el consumo en el comercio y servicios locales. La iniciativa compensa económicamente a los establecimientos adheridos por los bonos utilizados por los ciudadanos. El presupuesto total máximo de la convocatoria es de 12.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas titulares de comercios minoristas y establecimientos de servicios en Borja.",
+  "cuantia": "5 euros por bono canjeado, con un límite máximo de 500 euros por establecimiento.",
+  "plazo": "5 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Zaragoza.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar de alta en el Impuesto sobre Actividades Económicas en un epígrafe admitido y desarrollar la actividad en un establecimiento físico en Borja.",
+   "Ser persona trabajadora autónoma, microempresa o pequeña empresa.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Borja.",
+   "Disponer de medios para registrar los bonos y facilitar la comprobación de las ventas."
+  ],
+  "tags": [
+   "bonos",
+   "comercio",
+   "borja",
+   "subvencion",
+   "autonomos",
+   "consumo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:07:44.726Z"
+ },
  "iaIntentos": 0
 }

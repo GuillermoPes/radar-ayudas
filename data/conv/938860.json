@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:00.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Móstoles dirigida a familias monoparentales para apoyar la conciliación y los gastos básicos de los menores. El importe de la ayuda es de un pago único de 700 euros por familia monoparental. La gestión se realiza en régimen de concurrencia competitiva.",
+  "paraQuien": "Familias monoparentales del municipio de Móstoles",
+  "cuantia": "Pago único de 700 euros por familia monoparental",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente al de la publicación del anuncio de la convocatoria en el BOCM",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronadas y residentes en Móstoles",
+   "Tener un hijo menor de tres años durante el periodo subvencionable",
+   "Cumplir con los criterios de renta establecidos en las bases reguladoras"
+  ],
+  "tags": [
+   "familias",
+   "monoparentales",
+   "móstoles",
+   "conciliación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:21:02.916Z"
+ },
  "iaIntentos": 0
 }

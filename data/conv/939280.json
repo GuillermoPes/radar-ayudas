@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:27.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Berantevilla convoca un concurso infantil de postales navideñas para fomentar la creatividad en la población infantil. Se establecen dos categorías dirigidas a menores de entre 4 y 12 años, premiando a cada una con un bono de 50 euros para material escolar. La presentación de los trabajos se realiza en sobre cerrado con un código o símbolo.",
+  "paraQuien": "Niños y niñas de cuatro a doce años de edad.",
+  "cuantia": "Bono valorado en 50,00 euros para la compra de material escolar por categoría.",
+  "plazo": "Del 3 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Tener entre cuatro y doce años de edad.",
+   "Presentar una única obra original, inédita y de técnica libre en formato A4.",
+   "Entregar el trabajo en sobre cerrado garantizando el anonimato mediante un código o símbolo.",
+   "Incluir la autorización de participación de tutores legales para menores de edad."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "infantil",
+   "berantevilla",
+   "postales",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:25.866Z"
+ },
  "iaIntentos": 0
 }

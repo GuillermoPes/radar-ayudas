@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:52.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones en régimen de concurrencia competitiva del Servicio Canario de Empleo para financiar planes de formación destinados a la capacitación en diálogo social y negociación colectiva en Canarias. Cuenta con un presupuesto total de 520.000 euros dirigido a entidades sin ánimo de lucro y organizaciones representativas.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, organizaciones sindicales y asociaciones empresariales en Canarias.",
+  "cuantia": "520.000,00 euros en total, desglosados en 416.000 euros para diálogo social y 104.000 euros para negociación colectiva.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación del extracto en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber ejecutado correctamente los planes de formación en convocatorias anteriores conforme al porcentaje mínimo exigido.",
+   "Presentar un único plan de formación por cada tipo previsto en las bases reguladoras.",
+   "Acreditar la representatividad en el ámbito territorial y funcional correspondiente."
+  ],
+  "tags": [
+   "formación",
+   "diálogo social",
+   "negociación colectiva",
+   "canarias",
+   "empleo",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:50.323Z"
+ },
  "iaIntentos": 0
 }

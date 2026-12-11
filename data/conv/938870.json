@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:56.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Móstoles ofrece ayudas económicas destinadas al fomento de la natalidad por nacimiento. Está dirigida a madres y padres jóvenes de entre 18 y 25 años empadronados en el municipio. La cuantía consiste en un pago único de 500 euros por nacimiento.",
+  "paraQuien": "Madres y padres jóvenes de 18 a 25 años residentes en Móstoles.",
+  "cuantia": "Pago único de 500 euros por nacimiento.",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente al de la publicación del anuncio de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener una edad comprendida entre los 18 y los 25 años.",
+   "Estar empadronado en el municipio de Móstoles.",
+   "Haber tenido un hijo/a en el periodo establecido.",
+   "Cumplir con los criterios de valoración basados en rentas."
+  ],
+  "tags": [
+   "ayudas",
+   "natalidad",
+   "móstoles",
+   "jóvenes",
+   "nacimiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:20:44.711Z"
+ },
  "iaIntentos": 0
 }

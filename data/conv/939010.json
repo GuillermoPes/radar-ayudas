@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:26.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda individual convocada por el Ayuntamiento de Gijón para financiar los desplazamientos en taxi a personas con discapacidad y movilidad reducida. El presupuesto total asciende a 25.000 euros y está dirigida a personas físicas que no desarrollan actividad económica. El plazo se abre tras la publicación en el BOPA.",
+  "paraQuien": "Personas físicas con discapacidad igual o superior al 33%, movilidad reducida y dificultad para usar transporte colectivo.",
+  "cuantia": "25000 euros de presupuesto total para la convocatoria.",
+  "plazo": "20 días naturales desde el día siguiente al de la publicación en el BOPA extracto de la Convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Grado de discapacidad igual o superior al 33%",
+   "Tener reconocida la movilidad reducida",
+   "Presentar dificultad para utilizar transportes colectivos",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "gijón",
+   "taxi",
+   "discapacidad",
+   "movilidad reducida",
+   "transporte",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:17:06.767Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:29.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención anual del Ayuntamiento de Busturia financia las actividades ordinarias de asociaciones sin ánimo de lucro en áreas como medio ambiente, acción social, educación, cultura y deportes. Está dirigida a entidades inscritas en el Registro de Entidades Populares del municipio y cuenta con un presupuesto total de 16.323,13 euros.",
+  "paraQuien": "Asociaciones sin ánimo de lucro inscritas en el Registro de Entidades Populares de Busturia.",
+  "cuantia": "16.323,13 euros en total.",
+  "plazo": "Hasta el 7 de diciembre de 2026.",
+  "finSolicitud": "2026-12-07",
+  "requisitos": [
+   "Estar inscritas en el Registro de Entidades Populares de Busturia.",
+   "Cumplir con la normativa aplicable y las bases reguladoras de la subvención.",
+   "Presentar la solicitud por vía electrónica al ser persona jurídica."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "busturia",
+   "asociaciones",
+   "subvencion",
+   "cultura",
+   "deportes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:08:51.295Z"
+ },
  "iaIntentos": 0
 }

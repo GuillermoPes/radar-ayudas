@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:44.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica directa de pago único destinada a cubrir gastos de suministros básicos e instalaciones técnicas de garantía energética en la vivienda habitual. Está dirigida a personas o unidades familiares sin recursos suficientes en Ribadesella y cuenta con un presupuesto total de 30.638,49 euros.",
+  "paraQuien": "Personas o unidades familiares en situación de vulnerabilidad en Ribadesella.",
+  "cuantia": "Importe máximo de 500 euros por beneficiario.",
+  "plazo": "Diez días hábiles a partir del día siguiente al de la publicación del extracto en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Ribadesella con una antigüedad mínima de 6 meses.",
+   "Ser titular de un contrato de suministro energético o arrendatario obligado al pago.",
+   "Ser mayor de 18 años o menor emancipado.",
+   "No superar el baremo económico de ingresos mensuales establecido según los miembros de la unidad familiar."
+  ],
+  "tags": [
+   "ayuda energética",
+   "emergencia social",
+   "ribadesella",
+   "suministros",
+   "vulnerabilidad",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:25.862Z"
+ },
  "iaIntentos": 0
 }

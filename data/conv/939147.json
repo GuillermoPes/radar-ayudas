@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:57.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a contribuir en el sostenimiento de las Comisiones Falleras del municipio de Llíria y en sus gastos de organización o participación en actividades durante 2026. La cuantía total máxima de la convocatoria es de 9.000,00 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones y demás entidades falleras del municipio de Llíria.",
+  "cuantia": "9.000,00 euros (importe máximo a obtener según la base octava).",
+  "plazo": "10 días hábiles a contar desde el siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial de la Provincia de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como comisión o entidad fallera en el municipio de Llíria.",
+   "Cumplir con los requisitos establecidos en la base segunda de la ordenanza específica reguladora.",
+   "Presentar la solicitud dentro del plazo establecido en la Sede Electrónica municipal.",
+   "Aportar los documentos e informaciones requeridos en el trámite oficial."
+  ],
+  "tags": [
+   "fallas",
+   "lliria",
+   "cultura",
+   "ayudas",
+   "subvenciones",
+   "festejos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:20.135Z"
+ },
  "iaIntentos": 0
 }

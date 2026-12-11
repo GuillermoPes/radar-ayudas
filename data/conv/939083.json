@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:09.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Resolución definitiva de concesión de una beca de colaboración en formación en genética médica traslacional de la Universidad de Castilla-La Mancha. Financia un importe mensual de 746,67 euros para el curso académico 2026/2027.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "746,67 € mensuales",
+  "plazo": "Del 30 de octubre de 2026 al 9 de noviembre de 2026",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con los requisitos establecidos en las bases de la convocatoria",
+   "Candidato seleccionado según baremo de puntuación"
+  ],
+  "tags": [
+   "beca",
+   "universidad",
+   "castilla la mancha",
+   "genética",
+   "formación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:10.412Z"
+ },
  "iaIntentos": 0
 }

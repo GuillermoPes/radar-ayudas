@@ -69,6 +69,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:44.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Eibar financia los gastos de mantenimiento de ascensores comunitarios o zonales del año 2025. Cuenta con un presupuesto total de 6.000 euros y está dirigida a personas jurídicas que no desarrollan actividad económica. El plazo de presentación de solicitudes se extiende del 9 al 20 de noviembre de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "6.000 euros de presupuesto total.",
+  "plazo": "Del 9 de noviembre de 2026 al 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Pertenecer a Gipuzkoa",
+   "Ser persona jurídica sin actividad económica",
+   "Destinar la ayuda al mantenimiento de ascensores comunitarios o zonales",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "eibar",
+   "ascensores",
+   "mantenimiento",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:19:20.660Z"
+ },
  "iaIntentos": 0
 }

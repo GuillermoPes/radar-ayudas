@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:33.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convenio de colaboración entre el Ayuntamiento de Puente Genil y la Asociación de Comercio para dinamizar la zona comercial del Centro Comercial Abierto. Financia actividades de promoción, ferias y alumbrado navideño durante el ejercicio 2026. La cuantía total asciende a 190.000 euros.",
+  "paraQuien": "Asociación de Comercio de Puente Genil",
+  "cuantia": "190.000,00 €",
+  "plazo": "Hasta el 31 de diciembre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social",
+   "Presentar la cuenta justificativa en el plazo máximo de tres meses tras finalizar las actividades y como máximo el 31 de marzo de 2027",
+   "Acreditar el pago de las facturas mediante justificante bancario, prohibiendo pagos en efectivo iguales o superiores a 1.000 euros"
+  ],
+  "tags": [
+   "comercio",
+   "puente genil",
+   "subvencion",
+   "ayuntamiento",
+   "dinamizacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:17:48.685Z"
+ },
  "iaIntentos": 0
 }

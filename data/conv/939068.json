@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:13.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcoy convoca la 37ª Beca de Estudios Musicales Antonio Pérez Verdú para ayudar a un músico novel a realizar estudios de perfeccionamiento musical. La ayuda cuenta con una cuantía total de 2.250 euros repartida entre las anualidades 2026 y 2027.",
+  "paraQuien": "Personas que hayan finalizado el Grado Profesional de Música, con una edad máxima de 30 años y vinculación con Alcoy.",
+  "cuantia": "2.250 euros",
+  "plazo": "15 días naturales a partir del día siguiente al de la publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber finalizado los estudios de Grado Profesional de Música.",
+   "Tener una edad máxima de hasta treinta años.",
+   "Tener vinculación con la ciudad por nacimiento, residencia, formación o participación en entidades musicales.",
+   "Presentar la solicitud de forma electrónica en la sede del Ayuntamiento de Alcoy."
+  ],
+  "tags": [
+   "musica",
+   "beca",
+   "alcoy",
+   "cultura",
+   "jovenes",
+   "estudios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:32.444Z"
+ },
  "iaIntentos": 0
 }

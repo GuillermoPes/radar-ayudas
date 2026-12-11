@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:14.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Andújar convoca subvenciones destinadas a financiar actividades deportivas, escuelas de competición y deportistas de alto nivel durante 2026. El presupuesto total asciende a 168.000 euros distribuidos en tres líneas de actuación para entidades y personas sin ánimo de lucro.",
+  "paraQuien": "Asociaciones y clubs deportivos, entidades y personas físicas o jurídicas sin ánimo de lucro, y deportistas locales.",
+  "cuantia": "168.000,00 €",
+  "plazo": "10 días naturales desde el día siguiente a la publicación en el BOP de Jaén",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito como club o asociación deportiva en el Registro Municipal o ser entidad/persona sin ánimo de lucro",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social",
+   "Disponer de certificado digital para la tramitación telemática",
+   "Cumplir los requisitos específicos de cada línea de subvención solicitada"
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "andujar",
+   "asociaciones",
+   "ayudas",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:07:22.009Z"
+ },
  "iaIntentos": 0
 }

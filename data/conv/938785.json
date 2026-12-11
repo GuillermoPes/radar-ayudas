@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:21.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Galapagar para el concurso de carrozas y pasacalles de la Cabalgata de Reyes 2027. Financia premios económicos para las mejores carrozas y pasacalles participantes. Va dirigida a entidades locales inscritas en el registro municipal.",
+  "paraQuien": "Clubes, asociaciones, peñas y agrupaciones locales con entidad jurídica inscritos en el Registro de Asociaciones del Ayuntamiento de Galapagar.",
+  "cuantia": "Hasta 5.000 euros en total, con premios individuales entre 300 y 900 euros según la categoría.",
+  "plazo": "10 días naturales desde el siguiente al de la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de Asociaciones del Ayuntamiento de Galapagar.",
+   "Al menos uno de los componentes de la agrupación debe ser mayor de edad.",
+   "Realizar una carroza o pasacalles que cumpla con las medidas y normas de seguridad establecidas.",
+   "Presentar la solicitud en el Registro Municipal o mediante sede electrónica dentro del plazo establecido."
+  ],
+  "tags": [
+   "galapagar",
+   "reyes magos",
+   "carrozas",
+   "pasacalles",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:26:45.563Z"
+ },
  "iaIntentos": 0
 }

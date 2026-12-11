@@ -60,6 +60,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:46.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar fases de proyectos audiovisuales relacionados con la provincia de León, tales como preproducción, grabación o postproducción. Está destinada a profesionales autónomos y empresas del sector audiovisual. La ayuda cubre un máximo del 80% de la inversión efectuada con un límite de 10.000 euros por proyecto.",
+  "paraQuien": "Autónomos y empresas del sector audiovisual con proyectos relacionados con la provincia de León.",
+  "cuantia": "Hasta 10.000 euros o el 80% de la inversión efectuada por proyecto, dentro de un presupuesto total de 100.000 euros.",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar un proyecto audiovisual relacionado con la provincia de León.",
+   "Aportar como financiación propia o de otras vías un mínimo del 20% del importe total de la inversión.",
+   "No encontrarse en ninguna de las exclusiones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "audiovisual",
+   "leon",
+   "cultura",
+   "cine",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:32.310Z"
+ },
  "iaIntentos": 0
 }

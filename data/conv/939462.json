@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:26.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Masquefa financia premios económicos de hasta 500 euros para actuaciones artísticas de carácter drag y transformismo. Está dirigida a personas físicas mayores de edad que participen de forma individual o con un máximo de cinco personas en total sobre el escenario. El presupuesto total destinado a los premios asciende a 1.000 euros.",
+  "paraQuien": "Personas físicas mayores de edad que no desarrollan actividad económica.",
+  "cuantia": "1.000 euros en total (500 € para el primer premio, 300 € para el primer finalista y 200 € para el segundo finalista).",
+  "plazo": "Del 16 de novembre de 2026 al 14 de desembre de 2026",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Ser mayor de edad (18 años) conforme a la legislación española.",
+   "Participar de manera individual o con un máximo de cinco personas sobre el escenario.",
+   "Presentar una única actuación artística de carácter drag y/o transformismo.",
+   "Cumplimentar íntegramente el formulario de inscripción con la documentación requerida dentro del plazo establecido."
+  ],
+  "tags": [
+   "cultura",
+   "drag",
+   "premios",
+   "lgtbi",
+   "masquefa",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:08:26.968Z"
+ },
  "iaIntentos": 0
 }

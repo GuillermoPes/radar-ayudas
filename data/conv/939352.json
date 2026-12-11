@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:09.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Teguise convoca el concurso para elegir el cartel anunciador del Carnaval 2027. Otorga un premio único en metálico a la obra ganadora que cumpla con los requisitos temáticos y técnicos establecidos.",
+  "paraQuien": "Personas físicas mayores de 18 años creadoras y diseñadoras.",
+  "cuantia": "600,00 euros",
+  "plazo": "30 días hábiles a partir de la publicación en el BOP de Las Palmas",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de 18 años.",
+   "Presentar una única obra original e inédita.",
+   "Cumplir con la temática anual del carnaval Tropicalia, Sabor a Carnaval.",
+   "Aportar los datos requeridos en formato digital y en documento de Word."
+  ],
+  "tags": [
+   "cartel",
+   "carnaval",
+   "teguise",
+   "diseño",
+   "concurso",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:02.453Z"
+ },
  "iaIntentos": 0
 }

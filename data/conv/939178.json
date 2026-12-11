@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:50.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Fuente Álamo de Murcia convoca subvenciones en régimen de concurrencia competitiva para financiar gastos derivados de la organización de actos y actividades deportivas o relacionadas con la promoción de deportistas de élite. Las ayudas están dirigidas a asociaciones deportivas, clubs y deportistas de élite con sede en el municipio. El presupuesto total de la convocatoria es de 6.000,00 euros.",
+  "paraQuien": "Asociaciones deportivas, clubs y deportistas de élite con sede y ámbito de actuación en Fuente Álamo de Murcia.",
+  "cuantia": "Importe total máximo de la convocatoria de 6.000,00 euros.",
+  "plazo": "15 días hábiles contados desde el día siguiente a la publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede en el municipio de Fuente Álamo y que el ámbito de actuación comprenda el término municipal.",
+   "No haber recibido subvención del Ayuntamiento para la misma actividad y período solicitados.",
+   "Estar al corriente en el cumplimiento de las obligaciones con la Seguridad Social y Hacienda.",
+   "No incurrir en ninguna de las prohibiciones o motivos de exclusión establecidos en la ordenanza y en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "fuente alamo",
+   "asociaciones",
+   "deportistas elite"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:41.694Z"
+ },
  "iaIntentos": 0
 }

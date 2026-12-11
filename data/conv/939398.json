@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:50.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria ofrece 1.500 plazas gratuitas (ayudas en especie) para realizar el curso tutorizado en línea «Competencias para el desarrollo de la función directiva». Está dirigida a funcionarios docentes para facilitar la adquisición de competencias directivas en centros educativos.",
+  "paraQuien": "Personal funcionario docente de carrera o interino en servicio activo o determinadas situaciones de excedencia.",
+  "cuantia": "222.600,00 euros en total para la convocatoria, otorgándose plazas gratuitas (ayudas en especie) de 150 horas.",
+  "plazo": "Quince días naturales contados a partir del primer día hábil tras la publicación del extracto en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser funcionario docente de carrera o interino en servicio activo o en excedencia por cuidado de familiares, violencia de género o terrorismo.",
+   "No estar en posesión de una habilitación o acreditación equivalente para el ejercicio de la función directiva obtenida en los ocho años anteriores.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educacion",
+   "curso",
+   "funcionarios",
+   "directiva",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:59.953Z"
+ },
  "iaIntentos": 0
 }

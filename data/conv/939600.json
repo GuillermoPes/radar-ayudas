@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:10:52.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universitat Jaume I financia una beca de iniciación a la investigación vinculada al proyecto sobre el sistema Sherpa. Ofrece una retribución bruta de 487,22 euros mensuales durante nueve meses para tareas de investigación a tiempo parcial. Está dirigida a estudiantes de grado y máster de titulaciones específicas de la misma universidad.",
+  "paraQuien": "Estudiantes de la Universitat Jaume I de titulaciones de grado en inteligencia robótica, ingeniería informática o máster en sistemas inteligentes.",
+  "cuantia": "487,22 euros mensuales con un importe global de 4.499,98 euros.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente de la publicación del extracto en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el Grado en Inteligencia Robótica, Grado en Ingeniería Informática o Máster en Sistemas Inteligentes de la UJI.",
+   "Haber superado al menos el 50% de los créditos en el caso de estudiantes de grado sin haber completado la totalidad del plan de estudios.",
+   "Posesión de la nacionalidad española, de un Estado miembro de la UE o permiso de residencia o estudios en España para ciudadanos de terceros países.",
+   "Disponer de cuenta corporativa de la UJI y de firma electrónica o DNI electrónico para la tramitación telemática."
+  ],
+  "tags": [
+   "investigación",
+   "beca",
+   "universidad",
+   "robótica",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:07:17.471Z"
+ },
  "iaIntentos": 1
 }

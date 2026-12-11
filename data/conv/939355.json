@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:06.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Se convocan las bases para el XXVII Festival de Cine de Sant Joan d’Alacant 2027, con una cuantía total presupuestada de 3.600 euros repartida en diferentes premios. Financia cortometrajes nacionales e internacionales de producción posterior al 1 de enero de 2026 y una duración máxima de 30 minutos.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica y participan con cortometrajes.",
+  "cuantia": "3.600 euros en total (premios específicos de hasta 2.000 €, 1.000 €, 600 € y 500 €).",
+  "plazo": "A partir del día siguiente de la publicación de la convocatoria en el BOP Alicante hasta el 14/02/2027.",
+  "finSolicitud": "2027-02-14",
+  "requisitos": [
+   "Obras producidas con posterioridad al 1 de enero de 2026.",
+   "Duración máxima de las películas de 30 minutos.",
+   "Inscripción previa en una plataforma de visionado autorizada.",
+   "No se admiten obras inscritas en anteriores ediciones ni inacabadas o en abierto."
+  ],
+  "tags": [
+   "cine",
+   "cortometrajes",
+   "festival",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:54.354Z"
+ },
  "iaIntentos": 0
 }

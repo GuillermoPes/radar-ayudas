@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:49.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Fuente Álamo de Murcia convoca subvenciones en régimen de concurrencia competitiva para financiar actividades juveniles. Está dirigida a entidades y asociaciones del ámbito juvenil y cuenta con un presupuesto total de 3.000,00 euros. Las ayudas consisten en cuotas fijas de 1.000 euros para asociaciones nuevas y 1.200 euros para las de más de un año.",
+  "paraQuien": "Entidades y asociaciones del ámbito juvenil.",
+  "cuantia": "1.000,00 € para asociaciones juveniles nuevas y 1.200,00 € para asociaciones con más de un año (presupuesto total de la convocatoria de 3.000,00 €).",
+  "plazo": "15 días hábiles contados desde el día siguiente al de la publicación de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede en el municipio de Fuente Álamo y cuyo ámbito de actuación comprenda el término municipal.",
+   "No haber recibido subvención del Ayuntamiento para la misma actividad y período solicitados.",
+   "Estar al corriente en el cumplimiento de sus obligaciones con la Seguridad Social y Hacienda.",
+   "No incurrir en los motivos de exclusión del artículo 8 de la Ordenanza de Subvenciones ni en el artículo 13.2 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "juventud",
+   "ayudas",
+   "asociaciones",
+   "murcia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:37.991Z"
+ },
  "iaIntentos": 0
 }

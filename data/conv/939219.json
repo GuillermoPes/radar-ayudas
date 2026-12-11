@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:38.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Tona financia ayudas de transporte para la realización de estudios postobligatorios fuera del municipio durante el curso 2026-2027. Cuenta con un presupuesto total de 7.500 euros en régimen de concurrencia no competitiva. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "7.500 euros de presupuesto total",
+  "plazo": "Del 31 de octubre de 2026 al 23 de noviembre de 2026",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Realizar estudios postobligatorios fuera del municipio",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "transporte",
+   "estudios",
+   "educacion",
+   "ayuntamiento de tona",
+   "becas"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:14.018Z"
+ },
  "iaIntentos": 0
 }

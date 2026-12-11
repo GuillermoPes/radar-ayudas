@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:15.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Huelva convoca subvenciones para financiar proyectos de sociedades de cazadores federadas destinados a la conservación del patrimonio natural, la biodiversidad y la caza sostenible. La cuantía de la ayuda varía entre 5.000 y 10.000 euros según la puntuación obtenida, con un presupuesto total de 50.000 euros.",
+  "paraQuien": "Asociaciones de Cazadores Federadas de los municipios o ELA de la provincia de Huelva.",
+  "cuantia": "Entre 5.000 y 10.000 euros según la puntuación obtenida en la valoración del proyecto.",
+  "plazo": "20 días hábiles a partir del día siguiente de la publicación del extracto en el BOP de Huelva.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Llevar funcionando al menos un año con anterioridad a la publicación de la convocatoria.",
+   "Presentar un único proyecto por solicitante.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en ninguna de las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "caza",
+   "huelva",
+   "medio ambiente",
+   "subvencion",
+   "biodiversidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:07:39.361Z"
+ },
  "iaIntentos": 0
 }

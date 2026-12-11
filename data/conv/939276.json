@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:28.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica destinada a compensar a los productores agrarios de las Illes Balears por el sobrecoste de los fertilizantes derivado de la crisis en Oriente Medio. Financia superficies de tierra de conreu y conreus permanents con un presupuesto máximo de 1.500.000,00 euros.",
+  "paraQuien": "Productores agrarios y explotaciones agrarias en las Illes Balears afectados por el incremento de costes de fertilizantes.",
+  "cuantia": "67,00 euros por hectárea de secano y 176,00 euros por hectárea de regadío (con reducciones aplicables si se ha recibido ayuda estatal, hasta un máximo de 50.000,00 euros por beneficiario).",
+  "plazo": "Del 6 de noviembre de 2026 al 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Pertenecer a los sectores enumerados en el artículo 1.2 del Reglamento (UE) núm. 1308/2013.",
+   "Ser titular de una explotación agraria inscrita en el Registro Autonómico d’Explotacions Agrícoles (REA).",
+   "Cumplir con los requisitos específicos de titularidad prioritaria o haber sido beneficiario de ayudas PEPAC determinadas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "fertilitzants",
+   "illes balears",
+   "subvenció",
+   "fogtiba",
+   "pac"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:33.540Z"
+ },
  "iaIntentos": 0
 }

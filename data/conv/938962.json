@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:39.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones destinadas a escuelas que imparten enseñanzas artísticas no formales de artes escénicas en la Comunitat Valenciana. Financian parcialmente los gastos de actividad docente y funcionamiento del curso escolar 2025-2026. Cuentan con un presupuesto global máximo de 300.000 euros.",
+  "paraQuien": "Entidades locales o entidades privadas sin ánimo de lucro titulares de escuelas de artes escénicas no formales en la Comunitat Valenciana.",
+  "cuantia": "Importe máximo global de 300.000 euros, con un límite total de gastos subvencionables de 57.000 euros por beneficiario.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación de la Resolución en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Estar inscritas en el registro de centros docentes de la Comunitat Valenciana.",
+   "Haber iniciado la actividad escolar y disponer del personal docente de alta antes del primer día hábil de noviembre.",
+   "Garantizar que el personal que trabaje en contacto con menores carezca de antecedentes en el Registro Central de Delincuentes Sexuales.",
+   "Las entidades privadas deben acreditar no tener fines lucrativos."
+  ],
+  "tags": [
+   "artes escénicas",
+   "educación",
+   "subvención",
+   "comunitat valenciana",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:18:20.541Z"
+ },
  "iaIntentos": 0
 }

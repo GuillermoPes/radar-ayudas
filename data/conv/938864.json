@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:58.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas individualizadas al transporte destinadas a estudiantes que cursan estudios fuera del municipio de Ondara durante el curso 2025/2026. Financia gastos de desplazamiento con un presupuesto máximo de la convocatoria de 9.000 euros y un límite por beneficiario de hasta 500 euros.",
+  "paraQuien": "Estudiantes entre 16 y 30 años empadronados en Ondara que cursen estudios fuera del municipio sin oferta local.",
+  "cuantia": "Máximo de 500 euros por beneficiario, sujeto a baremación por puntos y presupuesto total de 9.000 euros.",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Ondara con una antigüedad mínima de un año.",
+   "Tener al menos 16 años y no superar los 30 años de edad en el momento de la publicación.",
+   "Cursar estudios oficiales no disponibles en Ondara en modalidad presencial fuera de la población.",
+   "Cumplir con los límites de renta y patrimonio familiar establecidos."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "ayudas",
+   "becas",
+   "ondara",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:20:55.313Z"
+ },
  "iaIntentos": 0
 }

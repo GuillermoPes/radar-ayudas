@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:20.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar proyectos de entidades de protección animal para el control, gestión y seguimiento de colonias felinas en Benicarló durante el año 2026. Financia gastos veterinarios, de mantenimiento, alimentación y gestión. Cuenta con un presupuesto total de 14.400 euros.",
+  "paraQuien": "Entidades sociales y asociaciones de protección animal de Benicarló.",
+  "cuantia": "14.400,00 euros en total para la convocatoria.",
+  "plazo": "15 días hábiles a partir del día siguiente a la publicación del anuncio de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Asociaciones con un año de antigüedad a la fecha de solicitud.",
+   "Tener domicilio social o representación permanente en la ciudad de Benicarló.",
+   "Figurar en los Estatutos la finalidad de gestión de población de gatos mediante colonias felinas.",
+   "No tener suscrito ningún contrato o convenio en vigor con el Ayuntamiento de Benicarló para el mismo objeto."
+  ],
+  "tags": [
+   "ayudas",
+   "proteccion animal",
+   "gatos",
+   "benicarlo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:54.882Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:18.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas destinadas a productoras audiovisuales no residentes en la Región de Murcia para financiar proyectos de cine y series con un presupuesto global superior a 1.600.000 euros. La cuantía varía entre el 10% y el 15% del presupuesto o un importe fijo máximo, con un presupuesto total de 3.500.000 euros.",
+  "paraQuien": "Personas jurídicas privadas con residencia fiscal en España fuera de la Región de Murcia que realicen producciones audiovisuales.",
+  "cuantia": "Entre el 10% y el 15% del presupuesto del proyecto o un máximo de 1.000.000 de euros según la dimensión del gasto.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BORM hasta el 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Residencia fiscal en España (no en la Región de Murcia) y alta en el IAE 961.1.",
+   "Presupuesto global del proyecto superior a 1.600.000 euros.",
+   "Acreditar la calificación de al menos dos películas o series en salas comerciales o plataformas.",
+   "Disponer de un plan de financiación confirmado de al menos el 50% del proyecto."
+  ],
+  "tags": [
+   "audiovisual",
+   "murcia",
+   "cine",
+   "subvencion",
+   "cultura",
+   "rodajes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:38.714Z"
+ },
  "iaIntentos": 0
 }

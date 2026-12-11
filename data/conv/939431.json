@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:35.900Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Palmera destinada a financiar parcialmente los estudios universitarios. Cuenta con un presupuesto total de 5.000 euros en régimen de concurrencia competitiva. Está dirigida exclusivamente a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "5.000 euros en total para la convocatoria.",
+  "plazo": "Diez días hábiles después de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Estar cursando estudios universitarios.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "educación",
+   "universidad",
+   "ayuntamiento de palmera",
+   "valencia",
+   "estudios"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:04.391Z"
+ },
  "iaIntentos": 0
 }

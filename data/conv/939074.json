@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:12.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar proyectos de fomento de la participación ciudadana y el asociacionismo en Castellón de la Plana durante el año 2027. Están dirigidas a entidades sin ánimo de actividad económica para realizar actividades en Centros Cívicos o asociacionismo vecinal. El presupuesto máximo total es de 100.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades sin ánimo de lucro.",
+  "cuantia": "Presupuesto máximo total de 100.000 euros con previsión de abono anticipado del 100%.",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad sin ánimo de lucro o persona jurídica que no desarrolla actividad económica.",
+   "Desarrollar proyectos de fomento de la participación ciudadana y el asociacionismo en Castellón de la Plana.",
+   "Realizar actividades en Centros Cívicos o asociacionismo vecinal vinculado a un barrio concreto.",
+   "Cumplir con los requisitos establecidos en las bases reguladoras y la Ordenanza General de Subvenciones."
+  ],
+  "tags": [
+   "castellón",
+   "participación ciudadana",
+   "asociacionismo",
+   "subvención",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:26.876Z"
+ },
  "iaIntentos": 0
 }

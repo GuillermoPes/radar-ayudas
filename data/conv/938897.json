@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:52.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Servicio Canario de Empleo financia la ejecución de planes de formación profesional para personas trabajadoras ocupadas. Está dirigida a pymes y personas físicas que desarrollan actividad económica en Canarias. El presupuesto total asciende a 16.000.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Canarias.",
+  "cuantia": "16.000.000 euros",
+  "plazo": "Diez días hábiles a partir de la publicación en el BOC",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a los sectores profesionales especificados en la convocatoria",
+   "Ser PYME o persona física con actividad económica",
+   "Desarrollar la actividad en Canarias",
+   "Cumplir con los plazos establecidos de presentación"
+  ],
+  "tags": [
+   "formacion",
+   "empleo",
+   "canarias",
+   "pyme",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:19:52.917Z"
+ },
  "iaIntentos": 0
 }

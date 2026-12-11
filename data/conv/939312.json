@@ -175,6 +175,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:19.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a empresas del sector industrial en la provincia de A Coruña para financiar proyectos de mejora de la sostenibilidad energética, eficiencia y descarbonización. El presupuesto total asciende a 12.500.000 euros, cofinanciados por la Unión Europea a través del Fondo de Transición Xusta.",
+  "paraQuien": "Empresas y pymes del sector industrial con centro de trabajo en la provincia de A Coruña.",
+  "cuantia": "Hasta el 65% del coste subvencionable según el tamaño de la empresa y la línea, con un máximo de 3.000.000 de euros por expediente.",
+  "plazo": "Convocatoria 2025.1: tres meses desde el octavo día natural siguiente a la publicación en el DOG; Convocatoria 2025.2: del 15 de mayo al 15 de septiembre de 2025.",
+  "finSolicitud": "2025-09-15",
+  "requisitos": [
+   "Disponer de un centro de trabajo o realizar actividad industrial en la provincia de A Coruña dentro de las divisiones CNAE 07 a 39.",
+   "No haber iniciado los trabajos del proyecto con anterioridad a la presentación de la solicitud.",
+   "Cumplir con un investimento mínimo subvencionable de 500.000 euros para pymes y 1.000.000 de euros para grandes empresas.",
+   "Cumplir con los rateos mínimos de ahorro energético y/o reducción de emisiones establecidos para cada línea."
+  ],
+  "tags": [
+   "eficiencia energética",
+   "industria",
+   "a coruña",
+   "sostenibilidad",
+   "descarbonización",
+   "fondos europeos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:49.605Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:16.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas dirigidas a entidades deportivas y asociaciones de familias de alumnos para fomentar y promocionar el deporte federado y escolar en Zaragoza durante la temporada 2026/2027. La dotación presupuestaria total asciende a 800.000 euros, financiando los proyectos deportivos según tramos de equipos o licencias hasta un máximo del 80% del coste total.",
+  "paraQuien": "Entidades deportivas y asociaciones de familias de alumnos (AMPAS/AFAS) en Zaragoza sin ánimo de lucro.",
+  "cuantia": "Máximo de 800.000,00 € en total, sin superar el 80% del coste del proyecto deportivo.",
+  "plazo": "Del 23 de noviembre al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente.",
+   "Tener su domicilio social y realizar la actividad deportiva en Zaragoza.",
+   "Contar con equipos inscritos en competición oficial o Juegos Deportivos en Edad Escolar.",
+   "Estar al corriente de obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento."
+  ],
+  "tags": [
+   "deporte",
+   "zaragoza",
+   "subvencion",
+   "escolar",
+   "federado"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:28.218Z"
+ },
  "iaIntentos": 0
 }

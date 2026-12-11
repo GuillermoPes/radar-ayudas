@@ -63,6 +63,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:14.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Motilla del Palancar convoca subvenciones para financiar actividades de interés cultural, deportivo, artístico y social realizadas en el municipio durante el ejercicio 2026. La cuantía total máxima asciende a 59.500 euros distribuidos entre servicios sociales, cultura y deportes.",
+  "paraQuien": "Entidades, asociaciones locales sin ánimo de lucro, personas físicas y agrupaciones que realicen actividades de interés general en Motilla del Palancar.",
+  "cuantia": "59.500,00 euros en total, distribuidos en 9.500 euros para servicios sociales, 35.000 euros para cultura y 15.000 euros para deportes.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Acreditar capacidad de obrar y estar constituidas formalmente según su normativa específica (para entidades y asociaciones).",
+   "Desarrollar la actividad principal y tener el domicilio social o residencia habitual en el término municipal de Motilla del Palancar.",
+   "No hallarse en ninguno de los supuestos del artículo 13 de la Ley General de Subvenciones.",
+   "Acreditar el interés social o general de la actividad para la que se solicita la ayuda."
+  ],
+  "tags": [
+   "ayudas",
+   "cultura",
+   "deportes",
+   "motilla del palancar",
+   "subvenciones",
+   "servicios sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:21.928Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:51.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas de movilidad Erasmus+ para estudiantes de la Universidad Rey Juan Carlos que participan en el Programa Intensivo Combinado (BIP) sobre responsabilidad social corporativa y comunicación. Ofrece un presupuesto total máximo de 4.560 euros para cubrir costes de estancia y desplazamiento en Milán. Va dirigida a estudiantes de Grado en Publicidad y Relaciones Públicas y dobles grados afines.",
+  "paraQuien": "Estudiantes de Grado de la Universidad Rey Juan Carlos en titulaciones de Publicidad y Relaciones Públicas y dobles grados afines.",
+  "cuantia": "Presupuesto total máximo de 4.560 euros, con ayudas individuales de 79 euros/día hasta el día 14 y 56 euros/día del 15 al 30, más complementos por desplazamiento y menos oportunidades.",
+  "plazo": "5 días hábiles a partir del día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Estar matriculado en las titulaciones de Grado o dobles grados a las que va dirigido el BIP en la URJC.",
+   "Contar con un nivel de idioma inglés B2.",
+   "Tener nacionalidad española, de un país de la UE, de un Estado participante en Erasmus+ o ser reconocido como refugiado, apátrida o residente.",
+   "No superar la duración máxima de las estancias Erasmus (12 meses) por ciclo de estudios."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "movilidad",
+   "universidad",
+   "madrid",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:07.019Z"
+ },
  "iaIntentos": 0
 }

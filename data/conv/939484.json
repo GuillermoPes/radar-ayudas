@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:21.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Lucena convoca el Concurso de Belenes Populares 2026 para fomentar la tradición navideña. Financia con premios económicos los mejores belenes presentados por instituciones, comercios, asociaciones, particulares y centros educativos. La cuantía máxima por premio es de 500 euros.",
+  "paraQuien": "Instituciones, comercios, asociaciones, particulares y centros educativos.",
+  "cuantia": "Premios de 500, 300 y 150 euros según la categoría.",
+  "plazo": "5 días hábiles a contar desde la publicación del anuncio en el Boletín Oficial de la Provincia de Córdoba.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Incluir al menos las tres escenas fundamentales: Anunciación de los Pastores, Nacimiento y Reyes Magos.",
+   "Presentar la solicitud de participación en el Servicio de Información y Atención Ciudadana del Ayuntamiento de Lucena o por medios telemáticos.",
+   "Aportar declaración responsable de no estar incurso en prohibiciones para obtener la condición de beneficiario.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "concurso",
+   "belenes",
+   "navidad",
+   "lucena",
+   "cultura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:08:10.668Z"
+ },
  "iaIntentos": 0
 }

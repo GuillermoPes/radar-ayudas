@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:02.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a las asociaciones de madres y padres de alumnado (AMPA) de los centros escolares de Carcaixent para financiar actividades y suministros destinados a la comunidad educativa durante el curso 2025-2026. El presupuesto total de la convocatoria asciende a 10.000 euros.",
+  "paraQuien": "Asociaciones de madres y padres de alumnado (AMPA) de los centros escolares de Carcaixent.",
+  "cuantia": "Importe global máximo de 10.000 euros, financiando hasta el 100% de los gastos subvencionables solicitados.",
+  "plazo": "20 días naturales a partir del día siguiente de la publicación de la convocatoria en el BOP de València.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro municipal de asociaciones.",
+   "Tener como finalidad fines relacionados con la integración, convivencia, actividades culturales, deportivas, sociales o educativas.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social, así como con el Ayuntamiento de Carcaixent.",
+   "No encontrarse incursas en ninguna de las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "educación",
+   "ampas",
+   "carcaixent",
+   "ayudas escolares",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:21:11.182Z"
+ },
  "iaIntentos": 0
 }

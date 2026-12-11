@@ -119,6 +119,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:20.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Utrera para subvencionar proyectos de utilidad pública e interés social en materia de medio ambiente, salud pública y participación ciudadana. Va dirigida a asociaciones y entidades sin ánimo de lucro, con un presupuesto total de 72.900 euros.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro que desarrollen su actividad en Utrera.",
+  "cuantia": "72.900,00 euros en total, con un porcentaje máximo subvencionable del 100% del coste del proyecto.",
+  "plazo": "7 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Entidades Ciudadanas con los datos actualizados.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Estar al corriente con la Hacienda municipal y en el pago de obligaciones por reintegro de subvenciones.",
+   "Tener debidamente justificadas o en plazo de justificación las subvenciones concedidas por el Ayuntamiento de Utrera en ejercicios anteriores."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "utrera",
+   "subvencion",
+   "asociaciones",
+   "medio ambiente",
+   "participacion ciudadana"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:26:10.601Z"
+ },
  "iaIntentos": 0
 }

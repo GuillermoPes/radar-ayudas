@@ -42,6 +42,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:36.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso financia con un premio único la creación del cartel anunciador de las XXXI Jornadas Gastronómicas de la Verdura de Calahorra 2027. Está dirigido a artistas y personas interesadas en el diseño gráfico y la creación artística. La dotación económica es de 800 euros brutos.",
+  "paraQuien": "Artistas y creadores interesados en el diseño del cartel anunciador.",
+  "cuantia": "800 euros brutos",
+  "plazo": "Hasta el 3 de diciembre de 2026 a las 23:59 horas",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Presentar obras originales y inéditas",
+   "Cumplir con los requisitos del artículo 13 de la Ley General de Subvenciones",
+   "Incluir los textos e imágenes obligatorios especificados en las bases",
+   "Presentar los trabajos en formato digital o físico según las normas indicadas"
+  ],
+  "tags": [
+   "concurso",
+   "cartel",
+   "diseño",
+   "calahorra",
+   "verdura",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:07.844Z"
+ },
  "iaIntentos": 0
 }

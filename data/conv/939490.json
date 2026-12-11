@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:20.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas destinadas a apoyar la realización de tesis doctorales en la Universidad de La Rioja. Está dirigida a titulados que cumplan los requisitos de vinculación investigadora y académica con la universidad. Se convocan 50 ayudas de 500 euros cada una.",
+  "paraQuien": "Profesores no doctores, contratados predoctorales e investigadores vinculados a la Universidad de La Rioja o al ICVV.",
+  "cuantia": "500 euros por ayuda (50 ayudas en total)",
+  "plazo": "20 días naturales desde su publicación en el BOR",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en estudios de Doctorado en la Universidad de La Rioja.",
+   "Estar inscrito en el Programa Becas Santander a través de su plataforma web.",
+   "Desarrollar la actividad investigadora en un Departamento de la Universidad de La Rioja o ICVV.",
+   "Cumplir con las condiciones específicas de titulación y vinculación como personal investigador o docente."
+  ],
+  "tags": [
+   "universidad",
+   "doctorado",
+   "investigación",
+   "la rioja",
+   "becas santander"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:08:03.061Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:24.890Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia inversiones en actividades de transformación y comercialización de productos de la pesca y la acuicultura en Aragón. Está dirigida a pymes y autónomos del sector, cubriendo hasta el 50% de los gastos subvencionables con un presupuesto total de 992.812,22 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollen actividad económica en el sector pesquero o de transformación y comercialización en Aragón.",
+  "cuantia": "Hasta el 50% de los gastos subvencionables, con un máximo de 700.000 euros por proyecto y una inversión mínima de 100.000 euros.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el BOA.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Realizar la inversión dentro del territorio de la Comunidad Autónoma de Aragón.",
+   "Acreditar la viabilidad económica y técnica de la empresa y del proyecto.",
+   "Cumplir con las normas mínimas en materia de medio ambiente, higiene y salud pública.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "pesca",
+   "acuicultura",
+   "aragon",
+   "fempa",
+   "subvencion",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:16:24.950Z"
+ },
  "iaIntentos": 0
 }

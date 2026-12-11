@@ -66,6 +66,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:10.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Zarzalejo financia la realización de actividades de interés público, social y cultural llevadas a cabo por asociaciones locales. Ofrece una cuantía máxima de hasta 1.200 euros por asociación, con un presupuesto total de 9.600 euros.",
+  "paraQuien": "Asociaciones del municipio de Zarzalejo inscritas en el Registro Municipal de Asociaciones.",
+  "cuantia": "Máximo de 1.200 € por asociación (presupuesto total de la convocatoria: 9.600 €).",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Asociaciones de Zarzalejo.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento.",
+   "No tener pendiente de justificar o reintegrar ninguna subvención municipal anterior.",
+   "Alcanzar una puntuación mínima de 50 puntos en los criterios de valoración."
+  ],
+  "tags": [
+   "zarzalejo",
+   "asociaciones",
+   "subvencion",
+   "cultura",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:14.563Z"
+ },
  "iaIntentos": 0
 }

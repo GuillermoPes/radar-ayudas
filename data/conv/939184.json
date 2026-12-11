@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:45.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda subvenciona el 33% del gasto realizado en concepto de matrícula y cuotas para actividades extraescolares. Está dirigida a familias con menores empadronados en Liédena. La cuantía máxima es de hasta 700 euros anuales por niño.",
+  "paraQuien": "Familias con hijos o menores bajo tutela empadronados en Liédena de menos de 17 años.",
+  "cuantia": "33% del gasto realizado, con un máximo de 700 euros anuales por niño.",
+  "plazo": "Del 1 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Menores de 17 años empadronados en el municipio de Liédena.",
+   "Antigüedad mínima de un año ininterrumpido en el padrón municipal tanto del menor como del solicitante a fecha 30 de noviembre.",
+   "Estar al corriente de pago de los impuestos municipales."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "educacion",
+   "extraescolares",
+   "navarra",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:28.769Z"
+ },
  "iaIntentos": 0
 }

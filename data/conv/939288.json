@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:26.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de ayudas del Ayuntamiento de Barbadás para financiar hasta el 50% de los gastos iniciales de creación y puesta en marcha de nuevos proyectos empresariales. Está dirigido a autónomos y pymes que hayan iniciado su actividad entre el 1 de abril de 2024 y el 31 de diciembre de 2025. La cuantía máxima es de 1.000 euros por beneficiario.",
+  "paraQuien": "Autónomos y pymes de nueva creación en Barbadás.",
+  "cuantia": "Hasta el 50% de los gastos subvencionables, con un límite máximo de 1.000 euros por beneficiario.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el Boletín Oficial de la Provincia de Ourense.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio fiscal y centro de trabajo en el Concello de Barbadás.",
+   "Haber iniciado la actividad empresarial entre el 1 de abril de 2024 y el 31 de diciembre de 2025.",
+   "Crear como mínimo un puesto de trabajo, incluido el de la persona promotora.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "barbadás",
+   "emprendimiento",
+   "autónomos",
+   "pymes",
+   "subvención",
+   "galicia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:21.609Z"
+ },
  "iaIntentos": 0
 }

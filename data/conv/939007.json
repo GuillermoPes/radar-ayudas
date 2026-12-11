@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:27.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la entrega en especie de terminales de comunicaciones TETRA para entidades locales con agrupaciones de voluntarios de protección civil en Castilla-La Mancha. El importe máximo estimado es de hasta 3.000 euros por entidad, dependiendo de si cuentan con efectivos de Policía Local. Está destinada a reforzar la Red de Comunicaciones de Emergencias regional.",
+  "paraQuien": "Entidades locales de Castilla-La Mancha con agrupación de voluntarios de protección civil inscrita.",
+  "cuantia": "Hasta 2.000 euros (2 terminales) o 3.000 euros (3 terminales) en especie, según dotación de Policía Local.",
+  "plazo": "15 días hábiles contados desde el día siguiente al de la publicación de la convocatoria en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Contar con una agrupación de voluntarios de protección civil inscrita y con acreditación vigente en Castilla-La Mancha.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Asumir con presupuesto propio el coste de alta y las cuotas de mantenimiento de los terminales durante 60 meses.",
+   "Haber adoptado por el órgano competente la decisión de solicitar la ayuda y aceptar las obligaciones."
+  ],
+  "tags": [
+   "castilla la mancha",
+   "emergencias",
+   "proteccion civil",
+   "ayuda en especie",
+   "feder",
+   "entidades locales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:17:12.214Z"
+ },
  "iaIntentos": 0
 }

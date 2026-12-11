@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:05.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria modifica la distribución de los premios del torneo Hackathon de los premios Santa Tecla 2026-ESI de la Universidad de Castilla-La Mancha. Financia premios económicos sin contraprestación para los ganadores de las diferentes categorías del torneo. Va dirigido a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Premio máximo de 1.000 euros para el primer premio del Hackathon, con otras cuantías menores según categoría.",
+  "plazo": "Del 29 de octubre de 2026 al 3 de noviembre de 2026.",
+  "finSolicitud": "2026-11-03",
+  "requisitos": [
+   "Participar en el torneo Hackathon de los premios Santa Tecla 2026-ESI",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "premios",
+   "hackathon",
+   "universidad",
+   "castilla la mancha",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:21:52.903Z"
+ },
  "iaIntentos": 0
 }

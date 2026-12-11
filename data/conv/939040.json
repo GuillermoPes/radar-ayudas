@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:18.913Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Daimiel concede subvenciones económicas destinadas a deportistas individuales para apoyar su participación en competiciones federadas oficiales de ámbito nacional e internacional durante el año 2026. El presupuesto global es de 6.000 euros y el importe máximo por beneficiario es de 800 euros.",
+  "paraQuien": "Deportistas individuales adscritos a federaciones deportivas que cumplan los requisitos de empadronamiento o vinculación con Daimiel.",
+  "cuantia": "Importe máximo de 800,00 euros por beneficiario, dentro de un presupuesto global de 6.000,00 euros.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Ciudad Real.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Tener vigente la licencia federativa en el año en curso.",
+   "Estar empadronado en Daimiel un mínimo de tres años a fecha 30 de septiembre de 2026, formar parte de una unidad familiar residente en Daimiel o haber nacido en Daimiel con residencia habitual fuera por razones familiares, académicas o deportivas.",
+   "Haber participado en Campeonatos de España, de Europa o del Mundo entre el 1 de enero y el 30 de noviembre de 2026.",
+   "No estar incurso en las circunstancias del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deportistas",
+   "subvencion",
+   "daimiel",
+   "competicion",
+   "deporte",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:50.461Z"
+ },
  "iaIntentos": 0
 }

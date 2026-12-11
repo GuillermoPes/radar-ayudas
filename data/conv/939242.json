@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:35.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Molins de Rei destinadas a financiar parcialmente el transporte escolar de jóvenes que cursan estudios postobligatorios fuera del municipio. El presupuesto total es de 3.000 euros y la cuantía máxima es de 150 euros por solicitud.",
+  "paraQuien": "Jóvenes empadronados en Molins de Rei que cursan estudios postobligatorios fuera del municipio.",
+  "cuantia": "Un máximo de 150 euros por solicitud, prorrateado según el presupuesto total de 3.000 euros.",
+  "plazo": "30 días naturales a partir del día siguiente a la publicación de la convocatoria en el BOP de Barcelona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Molins de Rei desde antes del 1 de octubre del año de inicio del curso.",
+   "Tener entre 17 y 25 años de edad.",
+   "Cursar estudios postobligatorios fuera de Molins de Rei en centros públicos, concertados o privados autorizados.",
+   "Presentar la solicitud y la documentación requerida a través de la sede electrónica o medios presenciales habilitados."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "ayuntamiento",
+   "molins de rei",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:01.712Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:36.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Andratx financia proyectos y actividades de acción social que complementan los servicios sociales municipales. Está dirigida a entidades sin ánimo de lucro del municipio para apoyar a colectivos vulnerables. Cuenta con un presupuesto total de 9.000 euros.",
+  "paraQuien": "Asociaciones o entidades sin ánimo de lucro inscritas en el Registro Municipal de Asociaciones de Andratx.",
+  "cuantia": "9.000 euros (el importe se calcula mediante fórmula en función de la puntuación obtenida y no puede superar el 80% de la cuantía solicitada, salvo justificación de hasta el 100%).",
+  "plazo": "7 días hábiles a contar desde el día siguiente a la publicación del extracto en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas, sin ánimo de lucro y con domicilio social en Andratx.",
+   "Estar al corriente de las obligaciones fiscales y tributarias con el Ayuntamiento, AEAT, ATIB y Seguridad Social.",
+   "Presentar un proyecto específico de la actividad detallando objetivos y presupuesto.",
+   "Realizar las actividades subvencionadas dentro del término municipal de Andratx."
+  ],
+  "tags": [
+   "acción social",
+   "andratx",
+   "subvención",
+   "tercer sector",
+   "mallorca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:11.875Z"
+ },
  "iaIntentos": 0
 }

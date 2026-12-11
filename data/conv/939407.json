@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:47.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención del Ayuntamiento de Langreo dirigida a financiar proyectos de promoción y dinamización del sector comercial y de hostelería. Cuenta con un presupuesto total de 13.000 euros para el ejercicio 2026.",
+  "paraQuien": "Asociaciones de comerciantes y/o hostelería.",
+  "cuantia": "Presupuesto total de la convocatoria: 13.000 euros.",
+  "plazo": "20 días hábiles desde el inicio de la solicitud.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar modelo de solicitud oficial.",
+   "Aportar CIF y documentos que acrediten la personalidad de la entidad.",
+   "Aportar presupuesto total desglosado de la actividad.",
+   "Declaración de cumplimiento del artículo 13.2 de la LGS."
+  ],
+  "tags": [
+   "comercio",
+   "hosteleria",
+   "langreo",
+   "subvencion",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:39.148Z"
+ },
  "iaIntentos": 0
 }

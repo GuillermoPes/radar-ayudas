@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:01.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Castilla-La Mancha convoca los premios \"Dulcinea con Talento\" para fomentar el emprendimiento femenino y el desarrollo rural en Castilla-La Mancha. La iniciativa financia con un total de 2.000 euros proyectos innovadores liderados por mujeres jóvenes para mitigar la despoblación. Los galardones incluyen un primer premio de 1.000 euros, un segundo de 500 euros y hasta dos accésits de 250 euros.",
+  "paraQuien": "Emprendedoras menores de 35 años con actividad económica en Castilla-La Mancha.",
+  "cuantia": "1.000 euros (1º premio), 500 euros (2º premio) y máximo dos accésits de 250 euros.",
+  "plazo": "Desde el 29 de octubre de 2026 hasta el 27 de noviembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Tener una edad inferior a 35 años.",
+   "La sede social de la actividad económica debe estar en Castilla-La Mancha.",
+   "El proyecto emprendedor debe haberse puesto en marcha en un plazo no superior a 10 años desde la fecha de publicación.",
+   "Estar al corriente de las obligaciones legales, tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "emprendimiento",
+   "femenino",
+   "rural",
+   "castilla la mancha",
+   "premios",
+   "despoblacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:21:06.991Z"
+ },
  "iaIntentos": 0
 }

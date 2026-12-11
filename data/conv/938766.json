@@ -135,6 +135,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:27.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para la financiación de proyectos no productivos de interés público o colectivo en el ámbito del GAL ADRI Cerrato Palentino. Dirigidas a promotores privados para actuaciones en infraestructuras, servicios básicos y conservación del patrimonio rural. El presupuesto total asciende a 67.967,22 euros con un límite máximo general de ayuda de 3.000 euros por beneficiario.",
+  "paraQuien": "Personas físicas, pymes, asociaciones, fundaciones y otras entidades del ámbito territorial de Palencia.",
+  "cuantia": "67.967,22 € (límite máximo general de ayuda de 3.000,00 € por proyecto)",
+  "plazo": "Desde el día siguiente de la publicación en el BOP hasta el 31/12/2027",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Presentar el proyecto no productivo antes de iniciar las inversiones y contar con el acta de no inicio.",
+   "Acreditar la propiedad o capacidad legal de uso y disfrute del inmueble donde se ejecute el proyecto por un periodo mínimo de 5 años.",
+   "Cumplir con las obligaciones de la Ley General de Subvenciones y los requisitos del régimen LEADER.",
+   "Estar al corriente de pagos con Hacienda y la Seguridad Social."
+  ],
+  "tags": [
+   "leader",
+   "palencia",
+   "ayudas",
+   "rural",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:29:51.092Z"
+ },
  "iaIntentos": 0
 }

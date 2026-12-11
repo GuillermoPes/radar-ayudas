@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:11.894Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sant Joan d'Alacant convoca la XX edición del certamen de narrativa de las Fiestas Patronales Hogueras para fomentar la creatividad literaria. Financia premios en metálico que van desde los 350€ hasta los 1.500€ dirigidos a personas físicas autoras de relatos originales.",
+  "paraQuien": "Personas físicas con nacionalidad española o residencia legal en España.",
+  "cuantia": "Premio principal de 1.500€, premio Masclet de 400€ y accésit de 350€.",
+  "plazo": "Desde el día siguiente de la publicación en el BOP de Alicante hasta el 5 de marzo de 2027.",
+  "finSolicitud": "2027-03-05",
+  "requisitos": [
+   "Presentar un relato original, inédito y de temática libre en castellano o valenciano.",
+   "Extensión máxima de cuatro folios en tipografía Arial de 12 pts e interlineado de 1,5.",
+   "Garantizar el anonimato de la obra firmando con un pseudónimo o lema.",
+   "Aportar la solicitud, la obra y la declaración responsable firmada."
+  ],
+  "tags": [
+   "cultura",
+   "narrativa",
+   "premios",
+   "literatura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:11.924Z"
+ },
  "iaIntentos": 0
 }

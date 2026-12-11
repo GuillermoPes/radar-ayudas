@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:37.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de Vilalba dels Arcs financia la recuperación, rehabilitación o revestimiento de fachadas con piedra natural. Está destinada a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 10.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "10000 euros de presupuesto total.",
+  "plazo": "Hasta el 30 de diciembre de 2026.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Realizar la actuación en fachadas utilizando piedra natural."
+  ],
+  "tags": [
+   "fachadas",
+   "rehabilitación",
+   "vilalba dels arcs",
+   "construcción",
+   "ayuntamiento"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:10.120Z"
+ },
  "iaIntentos": 0
 }

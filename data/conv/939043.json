@@ -59,6 +59,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:16.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de Santanyí financia programas de reutilización de libros de texto y material didáctico para el curso 2026-2027. Está dirigida a centros docentes y AMPAs del municipio con una dotación total de 10.000 euros.",
+  "paraQuien": "Centros docentes de enseñanza obligatoria y asociaciones de madres y padres (AMPA) de Santanyí.",
+  "cuantia": "10.000 euros en total para la convocatoria.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser centro docente de enseñanza obligatoria público o concertado en Santanyí, o asociación de padres y madres legalmente constituida.",
+   "Participar en el Programa de financiación de libros de texto de la Consejería o gestionar un programa propio."
+  ],
+  "tags": [
+   "educacion",
+   "libros",
+   "santanyi",
+   "ayudas",
+   "ampas",
+   "material escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:39.435Z"
+ },
  "iaIntentos": 0
 }

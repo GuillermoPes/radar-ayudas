@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:08.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Marchamalo convoca subvenciones para el fomento del deporte destinadas a clubes, entidades deportivas y deportistas individuales. La ayuda financia gastos relacionados con la actividad deportiva, competiciones y desplazamientos con un presupuesto total de 12.000 euros.",
+  "paraQuien": "Clubes, entidades deportivas sin ánimo de lucro y deportistas individuales federados vinculados a Marchamalo.",
+  "cuantia": "12.000,00 euros en total para la convocatoria.",
+  "plazo": "10 días naturales desde su publicación en el Boletín Oficial de la Provincia (BOP).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido e inscrito en el registro correspondiente y con domicilio social y fiscal en Marchamalo (para entidades).",
+   "Contar con licencia federativa en vigor y estar empadronado en Marchamalo (para deportistas individuales).",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "marchamalo",
+   "clubes deportivos",
+   "ayudas",
+   "guadalajara"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:59.558Z"
+ },
  "iaIntentos": 0
 }

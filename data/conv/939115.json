@@ -69,6 +69,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:02.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Distrito de Ciudad Lineal financia proyectos de asociaciones y gastos de mantenimiento de sus sedes sociales. Cuenta con un presupuesto total de 64.000 euros dividido en dos modalidades. Va dirigida a asociaciones de base inscritas en el registro correspondiente.",
+  "paraQuien": "Asociaciones de base con domicilio social en el Distrito de Ciudad Lineal e inscritas en el Registro de Entidades Ciudadanas.",
+  "cuantia": "64.000,00 euros en total (44.000,00 euros para proyectos y 20.000,00 euros para mantenimiento de sedes).",
+  "plazo": "15 días hábiles contados desde el día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio social en el Distrito de Ciudad Lineal.",
+   "Estar inscrita en el Registro de Entidades Ciudadanas del Ayuntamiento de Madrid.",
+   "Cumplir los requisitos de la Ordenanza de Bases Reguladoras Generales."
+  ],
+  "tags": [
+   "asociacionismo",
+   "madrid",
+   "subvencion",
+   "ciudad lineal",
+   "sedes sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:38.829Z"
+ },
  "iaIntentos": 0
 }

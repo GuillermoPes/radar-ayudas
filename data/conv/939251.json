@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:32.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este programa de la Universitat Jaume I financia hasta 24 ayudas económicas para la realización de prácticas académicas externas remuneradas durante el curso 2026-2027. Está dirigido a estudiantes de grado y máster de la propia universidad para facilitar su formación práctica con un presupuesto global máximo de 50.000 euros. Las cuantías varían según la dedicación horaria y la duración de la práctica en cada oferta específica.",
+  "paraQuien": "Estudiantes de grado y máster de la Universitat Jaume I.",
+  "cuantia": "Importe global máximo de 50.000 euros, con ayudas específicas por oferta que van desde 675 € hasta 3.150 € brutos totales según la dedicación.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Diari Oficial de la Generalitat Valenciana (DOGV).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser estudiante de la UJI con matrícula vigente en los estudios oficiales de grado o máster establecidos para cada oferta.",
+   "Haber superado almenys el 50 % de los créditos del título en el caso de estudiantes de grado, sin superar el 100 %.",
+   "Ser titular de un número de la Seguridad Social española (NUSS).",
+   "No mantener relación contractual con la UJI durante el periodo de disfrute de las prácticas remuneradas."
+  ],
+  "tags": [
+   "universidad",
+   "prácticas",
+   "emplepleo",
+   "becas",
+   "castellón"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:54.589Z"
+ },
  "iaIntentos": 0
 }

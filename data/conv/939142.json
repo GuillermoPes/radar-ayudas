@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:59.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas dirigidas a familias para paliar los gastos derivados de la inscripción en actividades educativas durante las vacaciones escolares de Navidad, Semana Santa y verano para alumnado con necesidades educativas especiales. El presupuesto total asciende a 70.000 euros y la cuantía se calcula según la renta per cápita familiar.",
+  "paraQuien": "Familias con hijos e hijas escolarizados entre 3 y 21 años con necesidades educativas especiales asociadas a discapacidad.",
+  "cuantia": "Entre el 50% y el 90% del coste de la actividad según la renta per cápita de la unidad familiar, con un incremento del 5% en supuestos específicos como familia numerosa o monoparental.",
+  "plazo": "Varía según el periodo vacacional: del 13 al 22 de enero de 2027 (Navidad), del 12 al 23 de abril de 2027 (Semana Santa) y del 23 de agosto al 23 de septiembre de 2027 (verano).",
+  "finSolicitud": "2027-09-23",
+  "requisitos": [
+   "Alumnos y alumnas con edades entre los 3 y los 21 años cumplidos a 31 de diciembre de 2027 y escolarizados.",
+   "Tener certificado de discapacidad, estar censado en EDUCA por necesidades educativas especiales o en proceso diagnóstico.",
+   "Tener domicilio en Navarra en la fecha de la solicitud.",
+   "Acreditar la conveniencia de acudir a la actividad educativa por un profesional cualificado."
+  ],
+  "tags": [
+   "educación",
+   "navarra",
+   "discapacidad",
+   "ayudas escolares",
+   "conciliación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:31.873Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:42.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Lugo para asociaciones y entidades privadas sin ánimo de lucro en el campo de la cultura. Financia programas y actividades culturales gratuitas de interés general durante 2026. El presupuesto total asciende a 15.000 euros.",
+  "paraQuien": "Asociaciones culturales y personas jurídico-privadas sin ánimo de lucro en Lugo.",
+  "cuantia": "15.000,00 € en total para la convocatoria.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación oficial en el Boletín Oficial de la Provincia de Lugo.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y domiciliadas en el ayuntamiento de Lugo.",
+   "Estar inscritas en el Registro Municipal de Asociaciones o registro público correspondiente en el campo de servicios culturales.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Desarrollar actividades y/o programas gratuitos que beneficien a personas en el campo de la cultura."
+  ],
+  "tags": [
+   "cultura",
+   "lugo",
+   "subvencion",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:35:25.359Z"
+ },
  "iaIntentos": 0
 }

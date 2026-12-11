@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:39.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Teulada ofrece subvenciones a fondo perdido para apoyar los gastos de constitución e inicio de actividad de nuevos emprendedores y microempresas en el municipio. La ayuda está dotada con un total de 1.500 euros, otorgando 500 euros por empresa beneficiaria.",
+  "paraQuien": "Personas físicas, jurídicas, autónomos o comunidades de bienes que inicien su actividad en Teulada.",
+  "cuantia": "500,00 euros por empresa, con un presupuesto total de la convocatoria de 1.500,00 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación de las bases.",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Iniciar la actividad en un establecimiento abierto al público en Teulada entre el 1 de octubre de 2025 y el 10 de octubre de 2026.",
+   "Tener la consideración de microempresa según la normativa europea.",
+   "Comprometerse a mantener la actividad hasta al menos el 31 de diciembre de 2026.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento de teulada",
+   "cheque emprendedor",
+   "autónomos",
+   "micropymes",
+   "emprendimiento",
+   "comunidad valenciana"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:20.329Z"
+ },
  "iaIntentos": 0
 }

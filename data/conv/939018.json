@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:23.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "El XV Certamen Literario de Relato Corto Beatriz Galindo financia premios culturales en el Distrito de Latina de Madrid dirigidos a centros educativos y su alumnado. El presupuesto total asciende a 5.650,00 euros distribuidos en diferentes galardones económicos y en especie.",
+  "paraQuien": "Centros educativos públicos, concertados y privados que impartan Primaria y ESO en el Distrito de Latina.",
+  "cuantia": "5.650,00 euros en total, con premios por categoría que incluyen hasta 850,00 euros y placa para el centro, y una tableta y trofeo para el alumnado ganador.",
+  "plazo": "Desde el día siguiente a la publicación en el BOCAM hasta el 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Pertenecer a centros educativos del Distrito de Latina que impartan Primaria o ESO.",
+   "Presentar un máximo de 3 relatos por categoría por cada centro escolar.",
+   "Los relatos deben ser originales, inéditos y de carácter individual.",
+   "El contenido debe ajustarse a la temática y valores indicados en la convocatoria."
+  ],
+  "tags": [
+   "educacion",
+   "premios",
+   "literatura",
+   "madrid",
+   "concurso",
+   "escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:16:20.061Z"
+ },
  "iaIntentos": 0
 }

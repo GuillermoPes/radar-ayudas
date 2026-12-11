@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:30.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona los gastos de consultoría externa para que los ayuntamientos de la Región de Murcia redacten y presenten propuestas en proyectos europeos. El presupuesto máximo es de 100.000 euros, ofreciendo cuantías diferenciadas según el rol de socio líder o no líder.",
+  "paraQuien": "Ayuntamientos de los municipios de la Región de Murcia.",
+  "cuantia": "Máximo de 9.000 euros como socio líder y de 5.000 euros como socio no líder.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación del extracto en el BORM.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "No estar incurso en las circunstancias del artículo 13.2 de la Ley 38/2003, General de Subvenciones.",
+   "No tener deudas en periodo ejecutivo de pago con la Administración de la Comunidad Autónoma de la Región de Murcia.",
+   "Contratar el servicio de consultoría con una empresa o persona autónoma con una antigüedad mínima de tres años en asesoramiento de proyectos europeos."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "proyectos europeos",
+   "murcia",
+   "asistencia técnica",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:43.633Z"
+ },
  "iaIntentos": 0
 }

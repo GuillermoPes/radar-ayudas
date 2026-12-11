@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:55.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Consellería de Educación, Ciencia, Universidades e Formación Profesional financia ayudas de movilidad Erasmus+ para el alumnado de ciclos formativos de grado básico y grado medio en centros públicos de Galicia. El presupuesto total asciende a 642.768 euros para el curso 2026-2027.",
+  "paraQuien": "Alumnado matriculado en ciclos formativos de grado básico o medio en centros educativos públicos de Galicia incluidos en el consorcio.",
+  "cuantia": "Ayudas de viaje calculadas según la distancia, apoyo individual diario y cobertura del 100% de costes de inclusión si procede.",
+  "plazo": "1 mes a partir del día siguiente al de la publicación de la convocatoria en el Diario Oficial de Galicia.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Estar matriculado durante el curso 2026-2027 en un ciclo formativo de grado básico o grado medio en uno de los centros del anexo I.",
+   "Estar en condiciones de realizar un periodo de formación en empresa antes de que comience la movilidad.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en ninguna de las circunstancias de prohibición previstas en la Ley de subvenciones de Galicia."
+  ],
+  "tags": [
+   "erasmus",
+   "movilidad",
+   "formacion profesional",
+   "galicia",
+   "becas",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:11.202Z"
+ },
  "iaIntentos": 0
 }

@@ -58,6 +58,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:17.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bigastro financia la práctica deportiva individual y la asistencia a campeonatos de deportistas de élite de la temporada 2026. Está dirigida a personas físicas empadronadas en el municipio y cuenta con un presupuesto total de 3.610 euros, estableciendo un mínimo de 250 euros por beneficiario según baremación.",
+  "paraQuien": "Deportistas individuales empadronados en Bigastro con licencia federativa.",
+  "cuantia": "3.610 euros en total, con un mínimo de 250 euros por solicitante y un máximo de 3.000 euros.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación del extracto en el BOP de Alicante.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Estar empadronado en el municipio de Bigastro desde al menos el 1 de enero de 2024.",
+   "Poseer licencia federativa durante la temporada objeto de baremación (2026).",
+   "No haber recibido sanciones firmes por infracciones disciplinarias o administrativas graves o muy graves en materia deportiva.",
+   "Presentar la solicitud en el Registro General del Ayuntamiento o sede electrónica."
+  ],
+  "tags": [
+   "deportes",
+   "deportistas",
+   "subvencion",
+   "bigastro",
+   "alicante",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:07:49.842Z"
+ },
  "iaIntentos": 0
 }

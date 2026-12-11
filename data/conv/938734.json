@@ -42,6 +42,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:40.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Jimena de la Frontera convoca subvenciones para asociaciones sin ánimo de lucro y clubes deportivos locales. Su objetivo es financiar su funcionamiento y la realización de proyectos culturales, deportivos, sociales o de ocio. La cuantía total asciende a 25.000 euros, con un límite máximo de 2.000 euros por entidad.",
+  "paraQuien": "Asociaciones sin ánimo de lucro y clubes deportivos con sede en Jimena de la Frontera.",
+  "cuantia": "Máximo de 2.000 euros por asociación, dentro de un presupuesto total de 25.000 euros.",
+  "plazo": "15 días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Cádiz.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Asociaciones del Ayuntamiento de Jimena de la Frontera.",
+   "Tener como fin estatutario principal actividades sociales, asistenciales, culturales, deportivas, educativas, juveniles, medioambientales, patrimoniales, turísticas, recreativas o de ocio, o ser hermandades y cofradías.",
+   "Presentar copia de la tarjeta de identificación fiscal y de los estatutos.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "asociaciones",
+   "subvencion",
+   "jimena de la frontera",
+   "cultura",
+   "deporte",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:34:45.287Z"
+ },
  "iaIntentos": 0
 }

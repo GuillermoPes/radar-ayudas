@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:43.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Camargo subvenciona los gastos derivados de la obtención de permisos o licencias oficiales de conducción para la población joven del municipio. La ayuda está destinada a personas físicas jóvenes que hayan obtenido el carné en autoescuelas radicadas en Camargo entre el 1 de agosto de 2025 y el 31 de julio de 2026. La cuantía fija es de 300 euros por solicitud con un presupuesto total de 55.000 euros.",
+  "paraQuien": "Personas físicas jóvenes empadronadas en Camargo que hayan obtenido un permiso de conducir.",
+  "cuantia": "Cuantía fija de 300 € por solicitud.",
+  "plazo": "Un mes a contar desde la publicación del extracto de la convocatoria en el BOC.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Estar empadronadas en el municipio de Camargo con una antigüedad mínima de un año inmediatamente anterior a la solicitud.",
+   "No superar la edad de 30 años en el momento de la solicitud.",
+   "No haber obtenido con anterioridad una ayuda del Ayuntamiento de Camargo para la obtención de cualquier tipo de permiso o licencia de conducción.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias, frente a la Seguridad Social y con el Ayuntamiento de Camargo."
+  ],
+  "tags": [
+   "camargo",
+   "carnet de conducir",
+   "jovenes",
+   "autoescuelas",
+   "empleabilidad",
+   "ayudas municipales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:26.111Z"
+ },
  "iaIntentos": 0
 }

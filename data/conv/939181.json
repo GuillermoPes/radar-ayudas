@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:48.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas individuales del Ayuntamiento de Dénia para sufragar los gastos de transporte del curso 2025-2026 destinadas a estudiantes de enseñanzas universitarias y ciclos formativos sin oferta en el municipio. La cuantía máxima varía entre 180 € y 300 € según la renta familiar.",
+  "paraQuien": "Estudiantes universitarios y de ciclos formativos de grado medio o superior empadronados en Dénia.",
+  "cuantia": "Entre 180 € y 300 € según la puntuación obtenida por renta familiar.",
+  "plazo": "10 días a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP de Alicante.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Haber estado cursando enseñanzas universitarias oficiales o ciclos formativos de grado medio o superior sin oferta en Dénia en modalidad presencial fuera de la localidad.",
+   "Tener al menos 16 años y no superar los 30 años en el momento de la publicación.",
+   "Estar empadronado/a en Dénia con una antigüedad mínima de un año.",
+   "Estar al corriente de las obligaciones tributarias y con la seguridad social."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "ayuntamiento de dénia",
+   "universidad",
+   "ciclos formativos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:33.841Z"
+ },
  "iaIntentos": 0
 }

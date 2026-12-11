@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:13.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Zaragoza Deporte Municipal convoca ayudas económicas para proyectos de la temporada 2026/2027 dirigidos a la integración de colectivos desfavorecidos o con necesidades especiales mediante la actividad física y el deporte. La dotación presupuestaria máxima asciende a 100.000,00 € y cubre hasta el 80% del coste total del proyecto o del transporte específico.",
+  "paraQuien": "Entidades sin ánimo de lucro legalmente constituidas y colegios públicos o concertados de educación especial.",
+  "cuantia": "Hasta un máximo del 80% del coste total del proyecto, con un presupuesto total de convocatoria de 100.000,00 €.",
+  "plazo": "Del 16 de noviembre al 23 de noviembre de 2026, ambos inclusive.",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente y con domicilio social en Zaragoza.",
+   "Desarrollar el proyecto en el término municipal de Zaragoza entre el 1 de septiembre de 2026 y el 30 de junio de 2027.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Zaragoza.",
+   "Contar con un Plan de Prevención de Riesgos Laborales vigente y actualizado."
+  ],
+  "tags": [
+   "deporte",
+   "zaragoza",
+   "subvencion",
+   "inclusocion",
+   "social",
+   "asociacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:18.984Z"
+ },
  "iaIntentos": 0
 }

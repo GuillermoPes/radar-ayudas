@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:30.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Langreo convoca subvenciones destinadas a financiar proyectos y gastos de funcionamiento de asociaciones y entidades ciudadanas para el ejercicio 2026. La cuantía total máxima asciende a 20.500 euros y las ayudas se otorgan en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones y entidades del concejo de Langreo que fomenten la participación ciudadana.",
+  "cuantia": "20.500 euros de presupuesto total máximo.",
+  "plazo": "20 días hábiles a contar desde el día siguiente hábil a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro de Entidades Ciudadanas del Ayuntamiento de Langreo.",
+   "Estar al corriente de las obligaciones tributarias con la Seguridad Social y la Agencia Tributaria.",
+   "Tener debidamente justificados los gastos de subvenciones anteriores concedidas por el ayuntamiento.",
+   "No ser deudor de la hacienda municipal."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "langreo",
+   "subvencion",
+   "participacion",
+   "asociaciones",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:17:26.077Z"
+ },
  "iaIntentos": 0
 }

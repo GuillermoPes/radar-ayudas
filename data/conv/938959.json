@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:42.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia a las Organizaciones Profesionales Agrarias (OPAS) más representativas de Castilla y León para colaborar en el mantenimiento de sus actividades sindicales y mejorar el servicio al sector agrario. Cuenta con un presupuesto total de 1.500.000 euros repartido entre las anualidades 2026 y 2027, permitiendo solicitar un anticipo del 50 por ciento.",
+  "paraQuien": "Organizaciones profesionales agrarias más representativas de Castilla y León.",
+  "cuantia": "1.500.000 euros en total (750.000 euros para 2026 y 750.000 euros para 2027)",
+  "plazo": "Veinte días naturales a partir del día siguiente al de la publicación del extracto de la orden en el Boletín Oficial de Castilla y León.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Tener la consideración de organización profesional agraria más representativa en la Comunidad de Castilla y León.",
+   "No incurrir en las prohibiciones del artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Acreditar el cumplimiento de la normativa de integración laboral de personas con discapacidad, en su caso."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "castilla y león",
+   "subvención",
+   "opas",
+   "sindicatos agrarios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:18:40.020Z"
+ },
  "iaIntentos": 0
 }

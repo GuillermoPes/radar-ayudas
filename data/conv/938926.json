@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:49.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Santiago del Teide destina 20.000 euros para sufragar los gastos de deportistas individuales locales que participan en competiciones oficiales de ámbito regional, autonómico, nacional o internacional. Las ayudas se otorgan en régimen de concurrencia competitiva.",
+  "paraQuien": "Deportistas locales que participan en competiciones oficiales.",
+  "cuantia": "20.000,00 euros en total, con el importe individual determinado según los criterios de las bases reguladoras.",
+  "plazo": "15 días hábiles desde el día siguiente de la publicación del extracto de la convocatoria en el BOP de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir las circunstancias previstas en la Base Cuarta de las Bases reguladoras.",
+   "Participar en competiciones oficiales de ámbito regional, autonómico, nacional o internacional.",
+   "Estar la competición recogida en el calendario anual de la federación correspondiente."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "santiago del teide",
+   "deportistas",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:19:45.148Z"
+ },
  "iaIntentos": 0
 }

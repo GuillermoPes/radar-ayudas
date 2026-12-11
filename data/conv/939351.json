@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:10.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas directas destinadas a familias o unidades de convivencia con menores a cargo en situación de privación material severa. Financia necesidades básicas como alimentación, higiene, vestido, salud, educación y vivienda con una cuantía total de 45.500 euros.",
+  "paraQuien": "Familias o unidades de convivencia con hijos menores a cargo en situación de privación material severa y convivencia efectiva.",
+  "cuantia": "45.500 euros en total.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial del Principado de Asturias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Formar parte de una unidad de convivencia con hijos menores a cargo.",
+   "Estar en situación de privación material severa y carencia de recursos económicos.",
+   "Existencia de convivencia efectiva y progenitores con patria potestad vigente.",
+   "Presentar la solicitud normalizada firmada y la documentación económica y personal requerida."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "familias",
+   "menores",
+   "vulnerabilidad",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:06.250Z"
+ },
  "iaIntentos": 0
 }

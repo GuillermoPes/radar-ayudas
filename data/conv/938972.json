@@ -50,6 +50,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:35.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria ofrece una compensación económica a las empresas que hayan posibilitado la realización de prácticas profesionales no laborales a participantes en acciones formativas de formación profesional para el empleo. Financia hasta tres euros por alumno y hora de prácticas realizadas. El presupuesto total asciende a 500.000 euros.",
+  "paraQuien": "Empresas y entidades sin ánimo de lucro que hayan posibilitado prácticas profesionales no laborales en Andalucía.",
+  "cuantia": "3 euros por alumno/a y hora de prácticas profesionales no laborales realizadas.",
+  "plazo": "Del 6 de noviembre de 2026 al 19 de noviembre de 2026, inclusive.",
+  "finSolicitud": "2026-11-19",
+  "requisitos": [
+   "Haber suscrito un acuerdo con la entidad de formación para la realización de las prácticas profesionales no laborales.",
+   "Haber obtenido autorización de la Delegación Territorial competente en el supuesto de prácticas no programadas inicialmente.",
+   "Haber llevado a cabo y gestionado las prácticas profesionales no laborales conforme al contenido establecido en la normativa.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "andalucia",
+   "empleo",
+   "formacion",
+   "practicas",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:17:53.140Z"
+ },
  "iaIntentos": 0
 }

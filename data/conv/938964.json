@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:37.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Deltebre dirigidas a entidades y asociaciones deportivas sin ánimo de lucro para incentivar la participación en competiciones deportivas internacionales, estatales y nacionales catalanas. Financia los costes directos derivados del desplazamiento de los atletas según baremos de distancia y número de participantes. El presupuesto total de la convocatoria es de 11.000 euros.",
+  "paraQuien": "Entidades y asociaciones deportivas sin ánimo de lucro del municipio de Deltebre.",
+  "cuantia": "11.000,00 euros en total, calculada de forma objetiva según el número de atletes y la distancia a la competición.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar legalmente constituidas e activas con sede social o delegación en Deltebre.",
+   "Estar inscritas en el Registro de Entidades del Municipio de Deltebre.",
+   "Estar al corriente de obligaciones tributarias, fiscales y con la Seguridad Social.",
+   "No ser clubs ni escuelas de fútbol."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "deltebre",
+   "competicion",
+   "entidades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:18:02.091Z"
+ },
  "iaIntentos": 0
 }

@@ -58,6 +58,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:31.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Ondara destinadas a deportistas de pilota valenciana para la temporada 2026/2027. La subvención asciende a un total presupuestario de 3.200 euros y está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Deportistas de pilota valenciana que no desarrollan actividad económica.",
+  "cuantia": "3.200 euros en total (ayuda individual de 200 euros por beneficiario)",
+  "plazo": "Quince días desde el día siguiente a la publicación en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de licencia federativa y pertenecer al Club o Escuela de Pilota Valenciana d'Ondara, o figurar como deportista d'elit",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias con la Agencia Tributaria y con la Seguridad Social",
+   "No tener deudas pendientes con el Ayuntamiento d'Ondara",
+   "Aportar la documentación requerida incluyendo copia del NIF/NIE y datos bancarios"
+  ],
+  "tags": [
+   "pilota valenciana",
+   "deportes",
+   "ondara",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:08:56.966Z"
+ },
  "iaIntentos": 0
 }

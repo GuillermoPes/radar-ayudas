@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:00.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de inversión para la transformación y comercialización de productos agrarios, silvícolas y de la alimentación en Castilla y León. Está dirigida a grandes empresas, pymes y personas físicas que desarrollen una actividad económica en el sector. Cuenta con un presupuesto total de 35.000.000 euros.",
+  "paraQuien": "Grandes empresas, pymes y personas físicas que desarrollan actividad económica en Castilla y León.",
+  "cuantia": "35.000.000,00 euros",
+  "plazo": "Del 6 de noviembre de 2026 hasta las 14:00 horas del 13 de noviembre de 2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Presentar la solicitud de forma telemática a través de la aplicación informática SIEX.",
+   "Acreditar el no inicio de los trabajos de las inversiones con anterioridad al registro de la solicitud.",
+   "Aportar al menos tres ofertas para cada elemento constitutivo de la inversión auxiliable (ECI).",
+   "Cumplir con las obligaciones generales y específicas previstas en las bases reguladoras de la PAC 2023-2027."
+  ],
+  "tags": [
+   "agroalimentaria",
+   "castilla y leon",
+   "subvencion",
+   "pac",
+   "inversion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:34.641Z"
+ },
  "iaIntentos": 0
 }

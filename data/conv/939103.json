@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:04.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la mejor decoración navideña de escaparates para fomentar las compras en el comercio local de Valencia. Está dirigido a autónomos y pequeñas empresas del sector comercial con establecimiento permanente. Se reparten un total de 10.000 euros divididos en 7 premios.",
+  "paraQuien": "Autónomos y pequeñas empresas titulares de establecimientos comerciales de proximidad en Valencia.",
+  "cuantia": "10.000,00 € en total, divididos en 7 premios: 1er premio de 3.000 €, 2º premio de 2.000 € y 5 accésits de 1.000 € cada uno.",
+  "plazo": "20 días naturales a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia (BOP).",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Ser titular de un establecimiento comercial permanente situado al menos en planta baja con actividad principal de venta al por menor o de servicios.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones según la Ley General de Subvenciones.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social, así como no tener deudas o sanciones tributarias municipales.",
+   "Enviar tres fotografías con una resolución máxima de 500Kb cada una del escaparate decorado con motivo navideño junto con la solicitud."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "escaparates",
+   "valencia",
+   "premios",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:49.893Z"
+ },
  "iaIntentos": 0
 }

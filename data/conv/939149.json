@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:56.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Fuente Álamo de Murcia financia actividades culturales, de animación sociocultural y eventos tradicionales en el municipio. Está dirigida a entidades, asociaciones y cofradías del ámbito socio-cultural. El presupuesto total asciende a 30.000 euros.",
+  "paraQuien": "Entidades, asociaciones y cofradías del ámbito socio-cultural con sede y ámbito de actuación en Fuente Álamo.",
+  "cuantia": "30.000,00 euros en total, con cuantías fijas según el tipo de asociación (de 750 € a 2.000 €) y puntuación por eventos.",
+  "plazo": "15 días hábiles contados desde el día siguiente a la publicación de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede en el municipio de Fuente Álamo y que el ámbito de actuación comprenda el término municipal.",
+   "No haber recibido otra subvención del Ayuntamiento para la misma actividad y periodo solicitados.",
+   "Estar al corriente en el cumplimiento de las obligaciones con la Seguridad Social y Hacienda.",
+   "Presentar un proyecto descriptivo y/o explicativo de las actividades a subvencionar."
+  ],
+  "tags": [
+   "cultura",
+   "ayudas",
+   "asociaciones",
+   "murcia",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:16.705Z"
+ },
  "iaIntentos": 0
 }

@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:06.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Premio Alimentos de España Mejores Aceites de Oliva Virgen Extra para la campaña 2026-2027. Tiene como finalidad promocionar los aceites de oliva virgen extra españoles de mayor calidad y estimular a los productores. El premio consiste en un distintivo de excelencia y/o diploma acreditativo, sin aportación económica.",
+  "paraQuien": "Almazaras autorizadas con sede social en España que produzcan aceites de oliva virgen extra de la campaña 2026-2027.",
+  "cuantia": "Sin aportación económica (consiste en un distintivo de excelencia y/o diploma acreditativo).",
+  "plazo": "Desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial del Estado hasta el 3 de diciembre de 2026, inclusive.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Estar en posesión de la autorización como almazara y tener sede social en España.",
+   "Presentar aceites de oliva virgen extra a granel procedentes de la campaña 2026-2027 obtenidos de aceitunas recolectadas en territorio nacional.",
+   "Las muestras deben proceder de un lote homogéneo de al menos 10.000 kg contenido en depósitos estancos que puedan ser precintados.",
+   "No haber sido sancionado en firme en los dos años anteriores por infracción de la legislación agroalimentaria."
+  ],
+  "tags": [
+   "aceite",
+   "oliva",
+   "premio",
+   "almazara",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:58.213Z"
+ },
  "iaIntentos": 0
 }

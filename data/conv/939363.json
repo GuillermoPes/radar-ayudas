@@ -84,6 +84,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:02.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar la realización de actividades, el mantenimiento y el alquiler de sedes sociales para asociaciones de vecinos en Ponferrada. Cuenta con un presupuesto total de 25.574 euros asignado por el Ayuntamiento. Está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Asociaciones de vecinos y personas jurídicas sin actividad económica de Ponferrada.",
+  "cuantia": "25.574 euros en total",
+  "plazo": "Del 9 de noviembre de 2026 al 23 de noviembre de 2026",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Realizar actividades asociativas o gestionar sedes sociales en Ponferrada",
+   "Presentar la declaración de ausencia de conflicto de intereses (DACI)"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "ponferrada",
+   "asociaciones",
+   "subvencion",
+   "vecinos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:41.387Z"
+ },
  "iaIntentos": 0
 }

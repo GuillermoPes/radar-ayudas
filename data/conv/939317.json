@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:17.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para el III Concurso Nacional de Fotografía de Úbeda, con el fin de promover su patrimonio histórico-artístico. Está dirigida a personas físicas y reparte un total de 2.800 euros distribuidos en tres premios principales.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "2.800 euros en total, con un primer premio de 1.500 euros, un segundo de 800 euros y un tercero de 500 euros.",
+  "plazo": "Desde la publicación del anuncio de la convocatoria en el BOP hasta el 24 de noviembre de 2026.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Presentar solicitud según el modelo del Anexo II junto con las fotografías.",
+   "No estar incurso en prohibiciones para percibir subvenciones según el artículo 13 de la Ley 38/2003.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener obligaciones por reintegro de otros premios o subvenciones."
+  ],
+  "tags": [
+   "fotografia",
+   "ubeda",
+   "patrimonio",
+   "premios",
+   "cultura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:34.109Z"
+ },
  "iaIntentos": 0
 }

@@ -125,6 +125,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:40.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas LEADER dirigidas a financiar inversiones productivas y de mejora en la Sierra Oeste de Madrid, abarcando sectores como agroindustria, turismo y tejido empresarial. Ofrecen una subvención de hasta el 65% de la inversión con un límite máximo por proyecto de 100.000 euros.",
+  "paraQuien": "Autónomos, microempresas, pequeñas y medianas empresas que desarrollan su actividad en la Comunidad de Madrid.",
+  "cuantia": "Hasta el 65% de la inversión subvencionable, con un máximo de 100.000 euros por proyecto.",
+  "plazo": "20 días hábiles desde publicación",
+  "finSolicitud": null,
+  "requisitos": [
+   "Inversión mínima del proyecto de 10.000 €.",
+   "Demostrar solvencia económica y financiera y capacitación empresarial.",
+   "Aportar plan de empresa o viabilidad técnico-económica y financiera.",
+   "Alcanzar la puntuación mínima requerida en los criterios de selección."
+  ],
+  "tags": [
+   "madrid",
+   "ayudas",
+   "pymes",
+   "autonomos",
+   "turismo",
+   "agroindustria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:18:28.503Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:08.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Mollet del Vallès financia proyectos para mejorar la competitividad y funcionalidad de negocios, abarcando actuaciones como renovación, nuevas tecnologías, accesibilidad y eficiencia energética. Va dirigida a autónomos y empresas. El presupuesto total de la convocatoria es de 85.000 euros.",
+  "paraQuien": "Empresarios, personas físicas o jurídicas, con o sin ánimo de lucro, titulares de la actividad empresarial.",
+  "cuantia": "Dotación máxima total de la convocatoria de 85.000 euros.",
+  "plazo": "20 días naturales a contar desde el día siguiente de la publicación en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de la actividad empresarial como persona física o jurídica.",
+   "Desarrollar actuaciones de renovación exterior o interior, nuevas tecnologías, accesibilidad o eficiencia energética.",
+   "Presentar una memoria del proyecto con antecedentes, justificación, objetivos, programa, calendario y coste total.",
+   "Aportar la documentación requerida en el punto 8 de la convocatoria."
+  ],
+  "tags": [
+   "mollet del vallès",
+   "comercio",
+   "competitividad",
+   "eficiencia energética",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:23:35.401Z"
+ },
  "iaIntentos": 0
 }

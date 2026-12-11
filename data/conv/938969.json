@@ -69,6 +69,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:36.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Eibar financia obras de instalación o sustitución de ascensores, mejora de accesibilidad a portales y restauración de fachadas. Está dirigida a comunidades de propietarios, personas físicas o jurídicas propietarias de edificios. El presupuesto total de la convocatoria es de 150.000 euros.",
+  "paraQuien": "Comunidades de propietarios, personas físicas o jurídicas propietarias de edificios en Eibar.",
+  "cuantia": "150000 euros en total",
+  "plazo": "Del 9 de noviembre de 2026 al 20 de noviembre de 2026",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones para ser beneficiario previstas en la Ley General de Subvenciones.",
+   "Presentar la solicitud en modelo oficial junto con la documentación requerida de las obras y gastos.",
+   "Aportar el certificado de Inspección Técnica del Edificio (ITE) cuando corresponda."
+  ],
+  "tags": [
+   "eibar",
+   "ascensores",
+   "fachadas",
+   "accesibilidad",
+   "obras",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:17:58.679Z"
+ },
  "iaIntentos": 0
 }

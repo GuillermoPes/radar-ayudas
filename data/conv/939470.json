@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:23.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de la Diputación Provincial de Albacete dirigidas a deportistas destacados de la provincia para financiar su actividad competitiva y preparatoria durante la temporada 2025/2026. El presupuesto total asciende a 60.000 euros, distribuidos en régimen de concurrencia competitiva.",
+  "paraQuien": "Deportistas federados nacidos entre 1975 y 2018 que estén empadronados en la provincia de Albacete.",
+  "cuantia": "60.000,00 euros de presupuesto global máximo.",
+  "plazo": "Quince días naturales desde el día siguiente a la publicación del extracto en el B.O.P.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber nacido entre los años 1975 y 2018 y estar empadronado en la provincia de Albacete.",
+   "Estar federado durante los años 2025 y 2026 en deportes y modalidades individuales o dobles reconocidas por el CSD.",
+   "Participar en un Campeonato de España federado obteniendo un resultado entre los 10 primeros, o tener participación en Campeonatos Europeos, Mundiales o competiciones internacionales.",
+   "Presentar obligatoriamente la autobaremación (Anexo I) junto con la documentación acreditativa correspondiente."
+  ],
+  "tags": [
+   "deportes",
+   "albacete",
+   "subvencion",
+   "deportistas",
+   "competicion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:08:14.591Z"
+ },
  "iaIntentos": 0
 }

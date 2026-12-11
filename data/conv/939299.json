@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:22.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del XXVII Premio de Investigación Concello de Pontedeume para trabajos inéditos sobre etnografía, antropología social y cultural o etnohistoria de Pontedeume y su comarca. Se otorga un único premio en metálico dirigido a personas físicas o jurídicas de forma individual o colectiva.",
+  "paraQuien": "Personas físicas o jurídicas, de forma individual o colectiva.",
+  "cuantia": "Un único premio dotado con 1.200 euros.",
+  "plazo": "El plazo de presentación remata el 1 de diciembre de 2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Presentar un trabajo de investigación inédito sobre Pontedeume y su comarca.",
+   "El trabajo debe estar redactado en lengua gallega.",
+   "Extensión mínima de 50 folios y máxima de 100, presentados en original y cuatro copias.",
+   "Entregar la documentación en sobre cerrado en el Registro General del Ayuntamiento o por correo certificado."
+  ],
+  "tags": [
+   "premio",
+   "investigacion",
+   "cultura",
+   "etnografia",
+   "pontedeume",
+   "galicia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:01.797Z"
+ },
  "iaIntentos": 0
 }

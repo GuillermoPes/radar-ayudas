@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:48.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad Rey Juan Carlos convoca plazas y ayudas Erasmus+ para participar en el Programa Intensivo Combinado (BIP) \"Green Nudge\" en Lyon. Financia gastos de estancia y desplazamiento para estudiantes de grado en titulaciones ambientales. El presupuesto total de la convocatoria asciende a 4.560 euros.",
+  "paraQuien": "Estudiantes de grado de titulaciones de Ciencias Ambientales o Ingeniería Ambiental de la Universidad Rey Juan Carlos.",
+  "cuantia": "Hasta 79 euros diarios para la estancia y ayudas variables por desplazamiento según distancia y modalidad (estándar o ecológica).",
+  "plazo": "5 días hábiles a partir del día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Estar matriculado en Ciencias Ambientales, Ingeniería Ambiental o dobles grados afines en la URJC.",
+   "Contar con nivel de inglés B1.",
+   "Tener nacionalidad española, de un país de la UE, Estado participante en Erasmus+ o estatus de refugiado/residente.",
+   "Aportar certificado oficial de inglés y la documentación justificativa en caso de pertenecer a colectivos con menos oportunidades."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "universidad",
+   "movilidad",
+   "medio ambiente",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:09:47.106Z"
+ },
  "iaIntentos": 0
 }

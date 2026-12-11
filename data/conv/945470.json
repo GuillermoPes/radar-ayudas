@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T14:45:52.544Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de minimis destinadas a reparar las pérdidas y los daños causados por las inclemencias climáticas al cultivo de la patata en la isla de Mallorca entre febrero y abril de 2026. Van dirigidas a titulares de explotaciones agrarias que disponían de seguro agrario y se calculan mediante un sistema de módulos descontando la indemnización previa. El presupuesto total de la convocatoria es de 750.000 euros.",
+  "paraQuien": "Titulares de explotaciones agrarias productoras de patata en la isla de Mallorca afectados por el temporal entre febrero y abril de 2026.",
+  "cuantia": "Importe máximo de 50.000 euros por beneficiario, requiriéndose un conjunto de actuaciones subvencionables igual o superior a 200,00 euros.",
+  "plazo": "Del 11 de diciembre de 2026 al 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar inscrito en el Registro Autonómico de Explotaciones Agrícolas (REA).",
+   "Tener patata cultivada y asegurada mediante póliza de seguro agrario combinada entre febrero y abril de 2026.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "patata",
+   "mallorca",
+   "ayudas",
+   "minimiss",
+   "daños climaticos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:05:01.922Z"
+ },
  "iaIntentos": 1
 }

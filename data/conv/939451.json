@@ -73,6 +73,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:28.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar la organización de pruebas de bicicleta de montaña (BTT) por parte de clubes, asociaciones y empresas en la Comarca del Bajo Aragón durante el año 2026. El presupuesto total de la convocatoria es de 5.000 euros.",
+  "paraQuien": "Clubes, asociaciones deportivas, pymes y autónomos de la comarca.",
+  "cuantia": "5.000 euros de presupuesto total",
+  "plazo": "10 días hábiles tras la publicación en el BOPTE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Organizar pruebas de bicicleta de montaña en la Comarca del Bajo Aragón.",
+   "Pertenecer a clubes y asociaciones deportivas, o ser pyme/persona física con actividad económica.",
+   "Desarrollar la actividad en Teruel (ES242)."
+  ],
+  "tags": [
+   "deportes",
+   "btt",
+   "bajo aragón",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:08:43.045Z"
+ },
  "iaIntentos": 0
 }

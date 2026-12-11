@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:31.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la realización de Trabajos de Final de Grado y prácticas externas asociadas en el Grado en Ingeniería Química en colaboración con Porcelanosa Grupo. Está dirigida a estudiantes matriculados en dicha asignatura en la Universitat Jaume I durante el curso 2026-2027. La cuantía total es de 1.350 euros.",
+  "paraQuien": "Estudiantes del Grado en Ingeniería Química de la Universitat Jaume I.",
+  "cuantia": "1.350 euros",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el DOGV",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en la asignatura \"Treball Final de Grau\" en el Grado en Ingeniería Química en el curso 2026-2027.",
+   "Obtener una nota mínima de 30 puntos en el baremo de valoración.",
+   "Acreditar la formación complementaria o expediente académico requerido."
+  ],
+  "tags": [
+   "universitat jaume i",
+   "porcelanosa",
+   "ingeniería química",
+   "trabajo de final de grado",
+   "becas universitarias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:48.859Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:57.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Móstoles financia ayudas económicas destinadas a familias para el fomento de la natalidad por nacimiento o adopción. Cuenta con un presupuesto total de 85.000 euros para compensar los gastos iniciales de los recién nacidos o menores adoptados.",
+  "paraQuien": "Familias del municipio de Móstoles por nacimiento o adopción.",
+  "cuantia": "Pago único de 1.000 euros por nacimiento o adopción.",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente al de la publicación del anuncio de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronadas y residentes en Móstoles.",
+   "Haber tenido un hijo/a o adoptado a un/a menor en el periodo establecido.",
+   "Presentar la solicitud en el plazo establecido de veinte días hábiles desde la publicación en el BOCM."
+  ],
+  "tags": [
+   "natalidad",
+   "ayudas",
+   "móstoles",
+   "nacimiento",
+   "adopción",
+   "familia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:20:48.956Z"
+ },
  "iaIntentos": 0
 }

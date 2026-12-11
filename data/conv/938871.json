@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:55.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Móstoles ofrece una prestación económica en pago único para familias numerosas del municipio. Su objetivo es mejorar la calidad de vida y facilitar el acceso a servicios sociales y educativos.",
+  "paraQuien": "Familias numerosas residentes en el municipio de Móstoles.",
+  "cuantia": "500 euros en pago único por familia numerosa.",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente al de la publicación del anuncio de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y ser residente en el municipio de Móstoles.",
+   "Tener la condición legal de familia numerosa.",
+   "Cumplir con los criterios de valoración basados en las rentas de las familias solicitantes.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "familias numerosas",
+   "móstoles",
+   "ayudas sociales",
+   "subvención municipal",
+   "prestación económica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:20:38.089Z"
+ },
  "iaIntentos": 0
 }

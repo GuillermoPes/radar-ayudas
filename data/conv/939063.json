@@ -144,6 +144,24 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:14.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria anulada por falta de inscritos. Se trataba de una misión comercial a Cabo Verde destinada a empresas de Gran Canaria entre el 14 y el 16 de diciembre de 2026.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Gran Canaria.",
+  "cuantia": "9651.4 euros",
+  "plazo": "Convocatoria anulada",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "La convocatoria ha sido anulada por falta de inscritos."
+  ],
+  "tags": [
+   "gran canaria",
+   "internacionalizacion",
+   "mision comercial",
+   "anulada"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:35.439Z"
+ },
  "iaIntentos": 0
 }

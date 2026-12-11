@@ -79,6 +79,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:21.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia las labores de limpieza y gestión de lodos de fosas sépticas para ayuntamientos y juntas vecinales de la provincia de León. Cubre hasta el 90% del coste con un máximo de 600 euros por solicitante. Cuenta con un presupuesto total de 150.000 euros distribuido en varios plazos hasta octubre de 2027.",
+  "paraQuien": "Ayuntamientos de la provincia de León de menos de 20.000 habitantes y sus juntas vecinales.",
+  "cuantia": "Hasta el 90% de la factura (excluido el IVA) con un máximo de 600 euros por solicitante.",
+  "plazo": "Del día siguiente a la publicación en el BOP hasta el 31 de octubre de 2027, dividido en tres plazos específicos.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Pertenecer a un ayuntamiento de la provincia de León de menos de 20.000 habitantes o ser junta vecinal con la gestión delegada.",
+   "Realizar el servicio de limpieza en fosas sépticas que no posibiliten la estabilización ni secado de fangos.",
+   "Acreditar la correcta gestión del residuo extraído a través de una empresa autorizada.",
+   "Presentar la solicitud de forma electrónica en la sede de la Diputación de León aportando factura y documentación requerida."
+  ],
+  "tags": [
+   "fosas sépticas",
+   "diputación de león",
+   "ayuntamientos",
+   "medio ambiente",
+   "residuos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:56.108Z"
+ },
  "iaIntentos": 0
 }

@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:03.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones destinadas a comisiones de fiestas en barrios y partidas de la ciudad de Alicante para financiar fiestas patronales y contratación de orquestas. La convocatoria cuenta con un presupuesto total de 128.000 euros dividido en dos líneas de actuación. Va dirigida a entidades y personas que desarrollan actividad económica o jurídica vinculada al sector.",
+  "paraQuien": "PYME, personas físicas y jurídicas que desarrollan actividad económica y entidades festeras en Alicante.",
+  "cuantia": "128.000 euros en total (hasta 104.000€ para la línea 1 y hasta 24.000€ para la línea 2).",
+  "plazo": "Quince días naturales desde el día siguiente de la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No tener fondos pendientes de justificación de subvenciones anteriores concedidas por el Ayuntamiento de Alicante.",
+   "Realizar la actividad y justificar los gastos antes del 15 de noviembre de 2026.",
+   "Cumplir con las obligaciones en materia de transparencia y difusión."
+  ],
+  "tags": [
+   "ayudas",
+   "fiestas",
+   "alicante",
+   "subvenciones",
+   "autónomos",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:43.475Z"
+ },
  "iaIntentos": 0
 }

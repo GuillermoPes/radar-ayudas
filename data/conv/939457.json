@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:27.889Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Berlanga de Duero dirigidas a financiar actividades culturales o recreativas organizadas por asociaciones locales sin ánimo de lucro. La ayuda cubre hasta el 50% del coste de la actividad con un límite máximo de 1.000 euros, contando con un presupuesto total de 6.000 euros.",
+  "paraQuien": "Asociaciones legalmente constituidas de carácter cultural, sin ánimo de lucro y con sede en Berlanga de Duero.",
+  "cuantia": "Máximo de 1.000 euros por asociación, limitadas al 50% del coste de la actividad (ampliable hasta el 75% en supuestos específicos).",
+  "plazo": "20 días naturales a partir del día siguiente de la publicación del extracto en el Boletín Oficial de la Provincia de Soria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como asociación de carácter cultural y sin ánimo de lucro.",
+   "Tener la sede en el municipio de Berlanga de Duero.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la memoria explicativa de la actividad y la documentación justificativa requerida."
+  ],
+  "tags": [
+   "cultura",
+   "asociaciones",
+   "berlanga de duero",
+   "subvencion",
+   "actividades recreativas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:08:41.985Z"
+ },
  "iaIntentos": 0
 }

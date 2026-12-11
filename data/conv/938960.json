@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:41.898Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la actividad corriente de entidades deportivas de Badajoz sin ánimo de lucro en categorías absolutas durante el año 2026. El presupuesto total asciende a 203.000 euros distribuidos en diferentes programas deportivos.",
+  "paraQuien": "Entidades deportivas sin ánimo de lucro y sociedades anónimas deportivas con sede en Badajoz.",
+  "cuantia": "203.000,00 euros en total, con límites específicos por programa y categoría deportiva.",
+  "plazo": "Cinco días hábiles a contar desde el siguiente a la publicación del extracto en el BOP de Badajoz.",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "Estar constituidas e inscritas en el Registro General de Entidades Deportivas de Extremadura antes de la publicación.",
+   "Tener la sede social en el término municipal de Badajoz.",
+   "Participar o haber participado en la competición y categoría para la que se solicita la ayuda en la temporada 2025/26 o 2026.",
+   "Presentar la cuenta justificativa junto con la solicitud de subvención."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "badajoz",
+   "entidades",
+   "absolutas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:18:35.611Z"
+ },
  "iaIntentos": 0
 }

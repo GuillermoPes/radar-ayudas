@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:51.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades dirigidas a la formación de alumnos y al sostenimiento y funcionamiento de centros educativos de infantil, primaria y AMPAS en Fuente Álamo de Murcia. El presupuesto total asciende a 37.000 euros distribuidos entre centros educativos y AMPAS según criterios específicos.",
+  "paraQuien": "Centros educativos de infantil y primaria y AMPAS con sede y ámbito de actuación en Fuente Álamo de Murcia.",
+  "cuantia": "Máximo de 20.000,00 € para centros educativos y máximo de 17.000,00 € para AMPAS.",
+  "plazo": "15 días hábiles contados desde el día de la publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede en el municipio de Fuente Álamo.",
+   "Que su ámbito de actuación comprenda el término municipal.",
+   "No haber recibido subvención del Ayuntamiento para la misma actividad y período solicitados.",
+   "Estar al corriente en el cumplimiento de obligaciones con la Seguridad Social y Hacienda."
+  ],
+  "tags": [
+   "educación",
+   "ampas",
+   "colegios",
+   "subvenciones",
+   "fuente álamo",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:13:45.732Z"
+ },
  "iaIntentos": 0
 }

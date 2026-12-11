@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:04.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia obras de reparación, conservación y mejora en centros escolares de educación infantil y primaria en el medio rural. Está dirigida a entidades locales de la provincia de Zamora con menos de 5.000 habitantes. El importe máximo de la subvención es de 16.000 euros, cubriendo hasta el 80 por ciento del coste total.",
+  "paraQuien": "Entidades locales de la provincia de Zamora con población inferior a 5.000 habitantes.",
+  "cuantia": "Máximo de 16.000,00 euros, sin superar el 80% del coste total de la actuación.",
+  "plazo": "Quince días hábiles contados a partir del día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Pertenecer a un municipio de la provincia de Zamora con población inferior a 5.000 habitantes.",
+   "Disponer de Centros Escolares de Educación Infantil y Primaria titulares del ayuntamiento.",
+   "Estar al corriente en las obligaciones tributarias, frente a la Seguridad Social y con la Diputación Provincial de Zamora.",
+   "Aportar el porcentaje restante del coste de la obra no financiado por la subvención."
+  ],
+  "tags": [
+   "zamora",
+   "colegios",
+   "reparación",
+   "educación",
+   "ayuntamientos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:21:50.309Z"
+ },
  "iaIntentos": 0
 }

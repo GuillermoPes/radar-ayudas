@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:21.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a personas físicas para financiar la formación y obtención de la certificación de maquinistas que conducen unidades tractoras ferroviarias. El importe cubre hasta el 50% del coste total de la formación, con un límite máximo de 5.000 euros por persona beneficiaria.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "El 50% del coste total de la formación, con un límite máximo de 5.000 euros por persona beneficiaria. Presupuesto total de la convocatoria de 350.000 €.",
+  "plazo": "Un mes a contar desde el día siguiente a la publicación de la resolución en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haberse matriculado en un centro de formación homologat entre l’1 de gener de 2025 i el 31 de desembre de 2025.",
+   "No haber desistit de realitzar la formació un cop feta la matricula."
+  ],
+  "tags": [
+   "maquinistas",
+   "formación",
+   "transporte",
+   "ferrocarril",
+   "cataluña",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:11:57.944Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:29.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "XVII Certamen de Arte Joven dirigido a centros educativos y entidades sin ánimo de lucro del Distrito de Latina en Madrid. Financia premios en metálico y material de pintura para las obras seleccionadas bajo la temática 'Naturaleza y Vida'. El presupuesto total asciende a 5.530,00 euros.",
+  "paraQuien": "Centros educativos y entidades sin ánimo de lucro del Distrito de Latina.",
+  "cuantia": "Premios de 850, 650 y 425 euros para los centros ganadores, más maletines de pintura para los participantes premiados.",
+  "plazo": "Desde el día siguiente a la publicación en el BOCAM hasta el 18 de marzo de 2027.",
+  "finSolicitud": "2027-03-18",
+  "requisitos": [
+   "Pertenecer a centros educativos o entidades del Distrito de Latina.",
+   "Presentar un máximo de 3 obras por categoría.",
+   "Obras en soporte liso y rígido entre 40 y 60 cm.",
+   "Formulario y documentación presentados electrónicamente en la sede del Ayuntamiento de Madrid."
+  ],
+  "tags": [
+   "arte joven",
+   "distrito latina",
+   "madrid",
+   "certamen escolar",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:17:18.092Z"
+ },
  "iaIntentos": 0
 }

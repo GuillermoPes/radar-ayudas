@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:11:56.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los Premios Alberto Sols en el marco de las Ciencias de la Salud en la Comunidad Valenciana, distinguiendo la mejor labor investigadora y el mejor trabajo científico. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 30.000 euros.",
+  "paraQuien": "Personas físicas vinculadas a la investigación en Ciencias de la Salud en la Comunidad Valenciana.",
+  "cuantia": "30.000 euros en total, divididos en 8.000 euros para el premio al mejor trabajo científico y 22.000 euros para el premio a la mejor labor investigadora.",
+  "plazo": "Hasta el 11 de noviembre de 2026, a partir del día siguiente de la publicación en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "Estar relacionado con la Comunidad Valenciana por nacimiento, residencia o labor científica en el caso de la labor investigadora.",
+   "El trabajo científico debe haber sido publicado en las anualidades 2024 o 2025.",
+   "El trabajo científico debe haberse realizado en una Universidad o Centro de Investigación de la Comunidad Valenciana.",
+   "La propuesta de candidatos debe presentarse y ser avalada por una institución pública o privada relacionada con las Ciencias de la Salud."
+  ],
+  "tags": [
+   "premios",
+   "investigación",
+   "salud",
+   "comunidad valenciana",
+   "ciencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:26.240Z"
+ },
  "iaIntentos": 0
 }

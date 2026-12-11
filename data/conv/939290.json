@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:25.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el desarrollo y ejecución del programa de tecnificación \"Talento Deportivo\" para la temporada 2026/2027. Está dirigida a las federaciones deportivas olímpicas de la Región de Murcia y cuenta con un presupuesto total de 200.000 euros, estableciendo un límite máximo de 20.000 euros por beneficiario.",
+  "paraQuien": "Federaciones deportivas olímpicas de la Región de Murcia.",
+  "cuantia": "Un máximo de 200.000,00 euros en total, sin que ningún beneficiario pueda superar la cuantía de 20.000,00 euros.",
+  "plazo": "10 días, contados a partir del día siguiente al de la publicación del extracto en el B.O.R.M.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No tener deudas tributarias en periodo ejecutivo de pago con la Administración de la Comunidad Autónoma.",
+   "Hallarse al corriente en el cumplimiento de sus obligaciones tributarias con el Estado.",
+   "Hallarse al corriente en el cumplimiento de sus obligaciones frente a la Seguridad Social.",
+   "No estar incursa en las circunstancias previstas en el artículo 13.2 de la Ley 38/2003."
+  ],
+  "tags": [
+   "deporte",
+   "murcia",
+   "subvencion",
+   "tecnificacion",
+   "federaciones",
+   "olimpicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:17.174Z"
+ },
  "iaIntentos": 0
 }

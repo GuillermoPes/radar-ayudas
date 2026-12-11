@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:31.896Z",
- "ia": null,
+ "ia": {
+  "resumen": "Campaña de animación al consumo local en Cártama mediante un sorteo de premios y bonos para personas físicas. Financia viajes, entradas y experiencias en establecimientos locales sin contraprestación. El presupuesto total asciende a 1.990 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Premios diversos valorados hasta un total de 1.990 euros y bonos de 30 euros.",
+  "plazo": "Del 15/10/2026 al 06/11/2026",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica",
+   "Participar en la campaña de Navidad 2026"
+  ],
+  "tags": [
+   "cártama",
+   "comercio local",
+   "navidad",
+   "sorteo",
+   "bonos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:17:30.039Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:11.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia actividades culturales de animación a la lectura promovidas por los ayuntamientos de la Comarca Cuencas Mineras. El importe total destinado es de 5.000 euros, cubriendo hasta el 50% del coste de la actividad con un máximo de 500 euros por beneficiario.",
+  "paraQuien": "Ayuntamientos de la Comarca Cuencas Mineras.",
+  "cuantia": "Hasta el 50% del presupuesto de la actividad con un máximo de 500 euros, con un presupuesto total de la convocatoria de 5.000 euros.",
+  "plazo": "10 días desde la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un ayuntamiento perteneciente a la Comarca Cuencas Mineras.",
+   "Presentar un único proyecto con actividades de carácter público y gratuito.",
+   "Hallarse al corriente de las obligaciones tributarias, con la Seguridad Social y de reintegro de subvenciones.",
+   "Estar al día en la obligación de rendir cuentas a la Cámara de Cuentas de Aragón."
+  ],
+  "tags": [
+   "cultura",
+   "lectura",
+   "ayuntamientos",
+   "teruel",
+   "animación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:20.168Z"
+ },
  "iaIntentos": 0
 }

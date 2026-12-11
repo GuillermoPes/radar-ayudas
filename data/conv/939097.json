@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:07.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Llíria convoca el XXIV Concurso de Engalanamiento de Escaparates Comerciales y el VII de Fachadas y Balcones para Navidad de 2026. Está dirigido a pymes y personas físicas con actividad económica del sector comercio, repartiendo un presupuesto total de 1.300 euros en premios mediante concurrencia competitiva.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el comercio al por menor.",
+  "cuantia": "1300 euros en total para la convocatoria",
+  "plazo": "Hasta el 09 de diciembre de 2026",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Desarrollar actividad económica en el sector de comercio al por menor no especializado",
+   "Participar en el concurso de engalanamiento de escaparates, fachadas o balcones"
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "llíria",
+   "escaparates",
+   "premios"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:15:00.215Z"
+ },
  "iaIntentos": 0
 }

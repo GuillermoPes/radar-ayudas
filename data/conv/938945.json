@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:46.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar la realización de fiestas parroquiales y de barrio en el municipio de As Pontes de García Rodríguez durante el año 2026. Está dirigida a comisiones de fiestas y asociaciones de vecinos legalmente constituidas. El presupuesto total de la convocatoria es de 37.500 euros.",
+  "paraQuien": "Comisiones de fiestas y asociaciones de vecinos de As Pontes de García Rodríguez.",
+  "cuantia": "37.500,00 euros en total para la convocatoria.",
+  "plazo": "Diez días hábiles desde el siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser Comisión de Festas en parroquia o barrio de carácter tradicional o asociación de veciños rexistrada no censo municipal.",
+   "Cumprir os requisitos establecidos no artigo 13 da Lei 38/2003.",
+   "Presentar a solicitude exclusivamente en formato electrónico a través da sede electrónica do Concello.",
+   "Aportar a documentación xustificativa no mesmo momento da solicitude."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "fiestas",
+   "as pontes",
+   "subvencion",
+   "a coruña"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:19:29.005Z"
+ },
  "iaIntentos": 0
 }

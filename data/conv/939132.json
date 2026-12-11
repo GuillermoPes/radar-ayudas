@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:00.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la reducción de capital vivo de operaciones de endeudamiento financiero a largo plazo en ayuntamientos de la Comunitat Valenciana. Está destinada a entidades locales con especial dificultad económico-financiera y un nivel de endeudamiento superior al 110 %. El importe global máximo de las ayudas es de 500.000,00 euros.",
+  "paraQuien": "Ayuntamientos de la Comunitat Valenciana con especial dificultad económico-financiera.",
+  "cuantia": "Importe global máximo de 500.000,00 euros, determinado según baremo de puntos por deuda y población.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación en el DOGV.",
+  "finSolicitud": "2026-11-19",
+  "requisitos": [
+   "Nivel de endeudamiento vivo superior al 110 % de los ingresos corrientes liquidados en 2025.",
+   "Estar al corriente en el cumplimiento de la obligación de rendición de cuentas anuales ante la Sindicatura de Comptes.",
+   "Estar al corriente en obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de certificado digital para la tramitación telemática."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "saneamiento",
+   "comunitat valenciana",
+   "deuda",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:35.093Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,25 @@
   }
  ],
  "ingestadoEn": "2026-12-10T21:07:27.803Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Argentona financia la 43ª Mostra Literària d'Argentona 2026. Está dirigida a personas físicas que no desarrollan actividad económica en el sector de actividades artísticas, deportivas y de entretenimiento. El presupuesto total asignado es de 1440 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica",
+  "cuantia": "1440 euros",
+  "plazo": "Del 2026-04-14 al 2026-06-19",
+  "finSolicitud": "2026-06-19",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Pertenecer al sector de actividades artísticas, deportivas y de entretenimiento"
+  ],
+  "tags": [
+   "cultura",
+   "literatura",
+   "argentona",
+   "premios"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:05:07.050Z"
+ },
  "iaIntentos": 1
 }

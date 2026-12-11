@@ -69,6 +69,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:54.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones individuales destinada a deportistas del Ayuntamiento de Zumaia para financiar actividades deportivas. El presupuesto total es de 4.000 euros.",
+  "paraQuien": "Deportistas individuales que no desarrollan actividad económica.",
+  "cuantia": "4000 euros en total",
+  "plazo": "15 días naturales desde su publicación en el BOG",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Ser deportista individual",
+   "Haber obtenido resultados en campeonatos oficiales"
+  ],
+  "tags": [
+   "deportistas",
+   "zumaia",
+   "subvencion",
+   "gipuzkoa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:14:01.676Z"
+ },
  "iaIntentos": 0
 }

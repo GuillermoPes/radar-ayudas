@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:39.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la selección de participantes en el proyecto europeo Erasmus+ KA1 'Consumerism. Decisions Outsourced 2027'. Financia la participación en un intercambio juvenil internacional en Italia, incluyendo desplazamiento, alojamiento, manutención y actividades. Dirigido a jóvenes de entre 18 y 30 años.",
+  "paraQuien": "Jóvenes de entre 18 y 30 años.",
+  "cuantia": "Participación en el intercambio juvenil y financiación de hasta 309 euros para el desplazamiento internacional.",
+  "plazo": "Durante los cinco días hábiles siguientes a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener entre 18 y 30 años de edad.",
+   "Cumplir con los requisitos establecidos en la Base Tercera de las bases reguladoras del Ayuntamiento de Bétera."
+  ],
+  "tags": [
+   "erasmus+",
+   "juventud",
+   "beca",
+   "internacional",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:34:37.588Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:33.892Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios y una ayuda fija de participación para los belenes tradicionales instalados en el municipio de Antequera. Va dirigida a entidades, asociaciones y particulares que cumplan con los requisitos establecidos en las bases. El presupuesto total destinado a los premios asciende a 2.500 euros.",
+  "paraQuien": "Entidades, asociaciones y particulares del término municipal de Antequera que instalen un belén tradicional.",
+  "cuantia": "30 euros de participación para todos los inscritos, más premios que oscilan entre 50 y 400 euros según la categoría.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP de Málaga hasta el 9 de diciembre de 2026.",
+  "finSolicitud": "2026-12-09",
+  "requisitos": [
+   "Instalar un belén tradicional o escenas relacionadas con el nacimiento y la infancia de Jesús.",
+   "Pertenecer al término municipal de Antequera.",
+   "Presentar la solicitud de inscripción en el registro general o telemático del Ayuntamiento.",
+   "Disponer de cuenta bancaria y acreditar su titularidad mediante certificado."
+  ],
+  "tags": [
+   "belenes",
+   "navidad",
+   "cultura",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:31:46.544Z"
+ },
  "iaIntentos": 0
 }

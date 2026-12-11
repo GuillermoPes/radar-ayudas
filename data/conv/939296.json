@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:23.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de O Pino convoca el III Concurso de Decoración Navideña para premiar iniciativas de creación artística y decoración. El presupuesto total de la convocatoria es de 1.500 euros y se otorga mediante subvención sin contraprestación.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica dedicadas a actividades de creación artística.",
+  "cuantia": "1.500 euros de presupuesto total",
+  "plazo": "Del 04/12/2026 al 18/12/2026",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Participar en el concurso de decoración navideña",
+   "Desarrollar actividades de creación artística"
+  ],
+  "tags": [
+   "navidad",
+   "ayuntamiento",
+   "o pino",
+   "concurso",
+   "arte"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:12:05.003Z"
+ },
  "iaIntentos": 0
 }

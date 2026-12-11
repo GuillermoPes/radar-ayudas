@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:12:03.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Valls concede becas individuales destinadas a sufragar el coste mensual del aprendizaje musical del alumnado de la Escuela Municipal de Música Robert Gerhard para el curso 2026/2027. El presupuesto total asignado asciende a 9.500 euros y está dirigido a personas físicas que no desarrollan actividad económica. Las solicitudes deben presentarse dentro del plazo establecido tras su publicación oficial.",
+  "paraQuien": "Alumnat de l'Escola Municipal de Música Robert Gerhard (personas físicas sin actividad económica).",
+  "cuantia": "9.500 euros en total para el presupuesto de la convocatoria.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación en el BOPT.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Ser alumno de la Escuela Municipal de Música Robert Gerhard de Valls para el curso 2026/2027.",
+   "No desarrollar actividad económica.",
+   "Cumplir con los plazos y la forma de presentación de solicitudes establecidos en la convocatoria."
+  ],
+  "tags": [
+   "becas",
+   "musica",
+   "educacion",
+   "ayuntamiento de valls",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:10:46.046Z"
+ },
  "iaIntentos": 0
 }

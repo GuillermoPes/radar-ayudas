@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:53.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la organización, participación y desarrollo de actividades culturales en el municipio de Olot. Está dirigida a entidades y asociaciones sin actividad económica, contando con un presupuesto total de 7.600 euros para esta ampliación de convocatoria.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "7.600,00 euros",
+  "plazo": "20 días hábiles a partir del día siguiente de la publicación en el BOP de Girona",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar la instancia y solicitud firmadas por el representante legal",
+   "Aportar el certificado de composición de la Junta directiva",
+   "Presentar el documento SEPA en caso de cambio de cuenta o primera solicitud",
+   "Presentar la solicitud por vía telemática"
+  ],
+  "tags": [
+   "cultura",
+   "subvencion",
+   "olot",
+   "ayuntamiento",
+   "actividades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:19:57.454Z"
+ },
  "iaIntentos": 0
 }

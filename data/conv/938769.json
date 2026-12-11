@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:26.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas subvenciones del Ayuntamiento de Frigiliana financian actuaciones y programas deportivos desarrollados en el municipio. Están dirigidas a entidades, clubes y particulares sin ánimo de lucro con domicilio social en la localidad. El presupuesto total de la convocatoria asciende a 10.000 euros.",
+  "paraQuien": "Entidades, clubes y particulares con domicilio social en Frigiliana que realicen actividades deportivas.",
+  "cuantia": "10.000 euros de presupuesto total",
+  "plazo": "15 días desde la publicación en BOPMA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidos e inscritos en el Registro de Asociaciones Deportivas de la Junta de Andalucía.",
+   "No tener ánimo de lucro.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber cumplido las obligaciones de subvenciones anteriores concedidas por el Ayuntamiento de Frigiliana."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "frigiliana",
+   "malaga",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T06:28:56.693Z"
+ },
  "iaIntentos": 0
 }
