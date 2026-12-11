@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:10.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Paracuellos de Jarama para apoyar la organización y realización de actos para la Cabalgata de Reyes de 2027. El importe total máximo destinado a estas ayudas asciende a 15.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro, peñas, AMPAs y colectivos de personas físicas del municipio de Paracuellos de Jarama.",
+  "cuantia": "15.000 euros (importe total máximo de la convocatoria)",
+  "plazo": "15 días hábiles desde la publicación en el BOCM",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede en el término municipal de Paracuellos de Jarama.",
+   "Tener objetivos y finalidades adecuados al objeto de la convocatoria.",
+   "Haber justificado correctamente subvenciones concedidas en años anteriores por el Ayuntamiento.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "cultura",
+   "navidad",
+   "subvencion",
+   "paracuellos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:35:16.768Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,78 @@
+{
+ "id": "948036",
+ "slug": "orden-de-1-de-diciembre-de-2026-por-la-que-se-establecen-las-bases-reguladoras-948036",
+ "titulo": "Orden de 1 de diciembre de 2026 por la que se establecen las bases reguladoras del programa de incentivos a las empresas de inserción (EI) y a sus entidades promotoras, y se procede a su convocatoria para el año 2026 (códigos  TR356A Y TR356C)",
+ "organo": "CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-29",
+ "finSolicitud": "2027-08-31",
+ "textoInicio": "El octavo día hábil siguiente al de la publicación en el DOG a las 9:horas n el D",
+ "textoFin": "El 31 de agosto de 2027 a las 20:00 horas.",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 1945000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/mostrarContenido.do?paginaCompleta=false&idEstado=5&rutaRelativa=true&ruta=/2026/20261211/Secciones1_es.html",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948036",
+ "documentos": [
+  {
+   "id": "1574599",
+   "nombre": "DOG_Texto Orde de Empresas Inserción 2027_vd_gal_asda_20261211_103401.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574599"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:44.455Z",
+ "ia": {
+  "resumen": "Este programa financia parcialmente los costes salariales y otros gastos adicionales para empresas de inserción y entidades promotoras en Galicia. Está dirigido a fomentar la inserción sociolaboral de personas en situación o riesgo de exclusión social con un presupuesto total de 1.945.000 euros.",
+  "paraQuien": "Empresas de inserción y sus entidades promotoras en la Comunidad Autónoma de Galicia.",
+  "cuantia": "Variable según el programa: incluye el 100% del SMI para costes salariales (Programa I) y diversos porcentajes e incentivos para los costes adicionales y de inserción (Programa II), como hasta 12.000 € por creación de puestos de trabajo o 6.000 € por mediación laboral.",
+  "plazo": "Desde el octavo día hábil siguiente al de la publicación en el DOG hasta el 31 de agosto de 2027 a las 20:00 horas.",
+  "finSolicitud": "2027-08-31",
+  "requisitos": [
+   "Tener centros de trabajo en la Comunidad Autónoma de Galicia.",
+   "Estar inscritas como empresas de inserción en el Rexistro Administrativo das Empresas de Inserción de Galicia o contar con cualificación provisional.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Formalizar contratos por escrito que cumplan los requisitos de duración y jornada mínima establecidos para cada programa."
+  ],
+  "tags": [
+   "empleo",
+   "insercion social",
+   "galicia",
+   "autonomos",
+   "subvencion",
+   "economia social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:19:16.986Z"
+ },
+ "iaIntentos": 0
+}

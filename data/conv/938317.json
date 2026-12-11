@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:46.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a clubes deportivos del municipio de Arona para apoyar el desarrollo de deportistas mayores de edad en categorías federadas durante la temporada 2026-2027. La dotación presupuestaria total asciende a 89.300,00 euros y se otorga en régimen de concurrencia competitiva.",
+  "paraQuien": "Clubes deportivos representativos del municipio de Arona con sede oficial en el municipio.",
+  "cuantia": "89.300,00 euros",
+  "plazo": "10 días hábiles a partir de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede oficial en el municipio de Arona con una antigüedad superior a 2 años.",
+   "Que el equipo juegue como local en el municipio de Arona.",
+   "Pertenecer o permanecer en las competiciones de liga por logros directos y no por compra de plazas.",
+   "Estar al corriente en las obligaciones tributarias y de la Seguridad Social y no tener pendiente la justificación de subvenciones anteriores."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "arona",
+   "clubes",
+   "2026",
+   "tenerife"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:10.873Z"
+ },
  "iaIntentos": 0
 }

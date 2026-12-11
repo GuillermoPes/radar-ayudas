@@ -63,6 +63,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:35.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a jóvenes deportistas de alto rendimiento para financiar gastos de material deportivo, desplazamientos, dietas, inscripciones y cuotas federativas. El presupuesto total asciende a 3.000 euros y las ayudas se otorgan en régimen de concurrencia no competitiva.",
+  "paraQuien": "Jóvenes deportistas de alto rendimiento empadronados en Forallac con edades entre 10 y 22 años.",
+  "cuantia": "Ayuda máxima de 600 € para campeonatos internacionales, 500 € para estatales, 350 € para autonómicos y 200 € para provinciales.",
+  "plazo": "20 días hábiles posteriores a la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en el Ayuntamiento de Forallac con una antigüedad mínima de dos años.",
+   "Tener una edad entre 10 y 22 años en el momento de publicar la convocatoria.",
+   "Estar en posesión de la licencia federativa en vigor.",
+   "Haber participado en campeonatos autonómicos, provinciales o nacionales durante 2025."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "jovenes",
+   "forallac",
+   "girona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:31:39.274Z"
+ },
  "iaIntentos": 0
 }

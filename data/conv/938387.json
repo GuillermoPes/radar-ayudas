@@ -47,6 +47,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:25.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica directa concedida por el Ayuntamiento de Puente Genil al Club Balonmano Puente Genil para financiar las actividades deportivas del ejercicio 2026. Está destinada a sufragar gastos de transporte y material de actividades lúdicas del club por un importe total de 62.000 euros.",
+  "paraQuien": "Club Balonmano Puente Genil",
+  "cuantia": "62.000,00 €",
+  "plazo": "Del 1 de enero al 31 de diciembre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Realizar la actividad sujeta a convenio durante el ejercicio 2026.",
+   "Presentar la cuenta justificativa en el plazo máximo de tres meses desde la finalización de las actividades y como máximo hasta el 31-03-2027.",
+   "Cumplir con las obligaciones de publicidad institucional especificadas en el convenio."
+  ],
+  "tags": [
+   "subvencion nominativa",
+   "deportes",
+   "puente genil",
+   "balonmano",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:25.870Z"
+ },
  "iaIntentos": 0
 }

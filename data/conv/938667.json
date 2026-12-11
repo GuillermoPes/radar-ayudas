@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:04.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Dueñas convoca ayudas económicas dirigidas a entidades sin ánimo de lucro para financiar actividades en áreas como deportes, cultura, juventud, educación, medio ambiente y servicios sociales durante la temporada 2026/27. El presupuesto total de la convocatoria asciende a 37.000 euros, con un tope máximo general de 2.700 euros por club o asociación.",
+  "paraQuien": "Entidades sin ánimo de lucro domiciliadas en el Municipio, legalmente constituidas e inscritas en el Registro Municipal de Asociaciones.",
+  "cuantia": "37.000 euros en total, con un tope máximo de 2.700 euros por club o asociación.",
+  "plazo": "Un mes a contar desde el día siguiente de la publicación de la Convocatoria en el Boletín Oficial de la Provincia de Palencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar domiciliada en el Municipio, legalmente constituida e inscrita en el Registro Municipal de Asociaciones.",
+   "Realizar actividades programadas dentro de la temporada en el ámbito territorial del municipio en áreas subvencionables.",
+   "Presentar la instancia oficial de solicitud junto con la programación de actividades y la documentación requerida.",
+   "La actividad para la que se solicita la subvención debe estar consignada en el presupuesto anual de la entidad."
+  ],
+  "tags": [
+   "ayuntamiento de dueñas",
+   "subvenciones",
+   "asociaciones",
+   "actividades culturales",
+   "deportes",
+   "palencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:29:27.442Z"
+ },
  "iaIntentos": 0
 }

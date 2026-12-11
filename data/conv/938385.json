@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:26.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Sevilla convoca premios para reconocer los mejores aceites de oliva virgen extra de la provincia, incluyendo categorías generales, de las sierras y ecológicas. La subvención financia cantidades en metálico de 50.000 euros por categoría y campañas especiales de promoción para las almazaras ganadoras. Está dirigida a titulares de almazaras autorizadas en la provincia de Sevilla.",
+  "paraQuien": "Titulares de almazaras, bodegas y personas físicas con actividad económica y domicilio social en la provincia de Sevilla.",
+  "cuantia": "50.000 euros por cada categoría premiada.",
+  "plazo": "Diez días hábiles a partir de la publicación en el BOP del extracto de la convocatoria por la BDNS.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Tener la almazara, bodega y domicilio social en la provincia de Sevilla.",
+   "Presentar aceites de oliva virgen extra a granel de la campaña 2026-2027 procedentes de un lote homogéneo mínimo de 8.000 litros (o 2.500 litros para la categoría ecológica).",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en ninguna de las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "aceite",
+   "sevilla",
+   "agricultura",
+   "premio",
+   "almazara",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:31.421Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,72 @@
+{
+ "id": "948116",
+ "slug": "gc-convocatoria-anticipada-de-subvenciones-para-el-fomento-de-la-agricultura-de-948116",
+ "titulo": "GC CONVOCATORIA\tANTICIPADA DE SUBVENCIONES PARA EL\tFOMENTO\tDE LA AGRICULTURA DE GRAN CANARIA 2027-2028.",
+ "organo": "CABILDO INSULAR DE GRAN CANARIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-17",
+ "finSolicitud": "2027-11-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES705 - Gran Canaria"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 1770000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://cabildogc.grancanaria.com/documents/10180/11297340/Ordenanza+General+de+Subvenciones+del+Cabildo+de+Gran+Canaria/33077d88-3822-4049-bca7-af8199d49ef4",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948116",
+ "documentos": [
+  {
+   "id": "1574794",
+   "nombre": "FOMENTO AGRICULTURA 27-28 16 octubre DEFINITIVO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574794"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:23.466Z",
+ "ia": {
+  "resumen": "Subvenciones del Cabildo de Gran Canaria dirigidas a fomentar la agricultura insular a través de tres líneas: mejoras en instalaciones y maquinaria, recuperación de tierras en desuso y apoyo a la incorporación y mantenimiento inicial de la actividad agraria. El presupuesto total asciende a 1.770.000,00 euros distribuidos en las anualidades 2027 y 2028. Está destinado a PYMEs y personas físicas titulares de explotaciones agrícolas en la isla.",
+  "paraQuien": "Titulares de explotaciones agrícolas (personas físicas o jurídicas y PYMEs) en Gran Canaria.",
+  "cuantia": "Máximo de 1.770.000,00 euros en total (885.000,00 euros por cada anualidad 2027 y 2028).",
+  "plazo": "Para 2027, dos meses desde el día siguiente a la publicación del extracto; para 2028, del 1 de octubre de 2027 al 30 de noviembre de 2027.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Estar al corriente de obligaciones fiscales y con la Seguridad Social.",
+   "Tener inscrita la explotación en el REAC (o haber tramitado la inscripción).",
+   "No incurrir en las prohibiciones de la Ley General de Subvenciones.",
+   "Cumplir con los requisitos específicos según la acción solicitada (superficie, fechas de inicio de actividad o recuperación de tierras)."
+  ],
+  "tags": [
+   "agricultura",
+   "gran canaria",
+   "subvenciones",
+   "ayudas agrarias",
+   "cabildo",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:18:04.204Z"
+ },
+ "iaIntentos": 0
+}

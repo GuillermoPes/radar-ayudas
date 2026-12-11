@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:01.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia a la entidad Amigos de las Alfombres de Bellvei para la organización de la fiesta del Corpus Christi 2026. La cuantía total asignada es de 400 euros. Está destinada exclusivamente a entidades sin actividad económica.",
+  "paraQuien": "Entidades sin actividad económica, específicamente la entidad Amigos de las Alfombres de Bellvei.",
+  "cuantia": "400 euros",
+  "plazo": "Del 2026-05-01 al 2026-07-31",
+  "finSolicitud": "2026-07-31",
+  "requisitos": [
+   "Ser la entidad Amigos de las Alfombres de Bellvei",
+   "Organizar la fiesta del Corpus Christi 2026",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "subvencion",
+   "cultura",
+   "corpus christi",
+   "castellet i la gornal",
+   "tarragona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:08.358Z"
+ },
  "iaIntentos": 0
 }

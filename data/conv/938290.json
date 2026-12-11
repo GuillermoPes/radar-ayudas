@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:58.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia programas de integración y acción comunitaria a través de actividades deportivas en centros educativos públicos de Arona para el curso 2026-2027. Está dirigida a centros educativos de secundaria y asociaciones de madres y padres autorizadas, con una cuantía total de 25.000 euros.",
+  "paraQuien": "Centros educativos públicos de secundaria de Arona y AMPAs autorizadas.",
+  "cuantia": "25.000,00 euros en total para la convocatoria.",
+  "plazo": "10 días hábiles a partir de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser centro educativo público de secundaria en el municipio de Arona o AMPA autorizada por el equipo directivo.",
+   "Estar al corriente de las obligaciones fiscales y tributarias y con la Seguridad Social.",
+   "No tener pendiente la justificación de otras subvenciones fuera de plazo.",
+   "Presentar la solicitud y la documentación telemáticamente a través de la sede electrónica del Ayuntamiento de Arona."
+  ],
+  "tags": [
+   "deportes",
+   "arona",
+   "educacion",
+   "integracion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:56.838Z"
+ },
  "iaIntentos": 0
 }

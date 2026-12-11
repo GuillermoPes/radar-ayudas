@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:44.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica destinada al fomento y la consolidación de los museos y equipamientos patrimoniales en el ámbito de l'Alt Pirineu i Aran. Cuenta con un presupuesto total de 63.000 euros y se otorga en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades del sector de actividades asociativas en Cataluña.",
+  "cuantia": "63000 euros",
+  "plazo": "20 días naturales a partir del día siguiente de la publicación en el diario oficial",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer al sector de actividades asociativas",
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Ubicarse en la región de Cataluña (Alt Pirineu i Aran)",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "museos",
+   "patrimonio",
+   "pirineu",
+   "aran",
+   "subvencion",
+   "cultura"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:32:21.395Z"
+ },
  "iaIntentos": 0
 }

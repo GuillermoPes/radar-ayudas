@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:48.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Cubelles financia la participación en la Rua del Carnaval 2027 mediante subvenciones dirigidas a carrosses y comparses. Cuenta con un presupuesto máximo total de 8.000 euros, ofreciendo cuantías fijas por modalidad.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica y participan con carrosses o comparses en el Carnaval de Cubelles 2027.",
+  "cuantia": "250,00 euros por carrossa y 100,00 euros por comparsa, dentro del límite presupuestario global de 8.000,00 euros.",
+  "plazo": "Preinscripción del 16 de noviembre de 2026 al 22 de noviembre de 2026.",
+  "finSolicitud": "2026-11-22",
+  "requisitos": [
+   "Estar debidamente preinscrito, inscrito y admitido.",
+   "Participar efectivas en la Rua del Carnaval de Cubelles 2027.",
+   "No hallarse incurso en las prohibiciones de la Ley General de Subvenciones.",
+   "Justificar gastos vinculados por un importe igual o superior a la subvención."
+  ],
+  "tags": [
+   "carnaval",
+   "cubelles",
+   "cultura",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:33:04.432Z"
+ },
  "iaIntentos": 0
 }

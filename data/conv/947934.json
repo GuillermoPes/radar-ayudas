@@ -1,0 +1,86 @@
+{
+ "id": "947934",
+ "slug": "resolucion-de-25-de-noviembre-de-2026-por-la-que-se-establecen-las-bases-947934",
+ "titulo": "RESOLUCIÓN de 25 de noviembre de 2026, por la que se establecen las bases reguladoras para la concesión de subvenciones del Programa de ayudas al alquiler de viviendas del Plan estatal de vivienda 2026-2030, correspondientes al ejercicio 2026.",
+ "organo": "SECRETARÍA AUTONÓMICA DE VIVIENDA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-10-22",
+ "finSolicitud": "2026-11-04",
+ "textoInicio": "A partir del día siguiente a la publicación en el DOGV",
+ "textoFin": "10 dias habiles",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "77",
+   "nombre": "Actividades de alquiler"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 67000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/datos/2026/12/04/pdf/2026_38253_es.pdf",
+ "urlSede": "https://sede.gva.es/es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947934",
+ "documentos": [
+  {
+   "id": "1574349",
+   "nombre": "20261125_convocatoria_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574349"
+  },
+  {
+   "id": "1574352",
+   "nombre": "20261023_bbrr dp intervencin_26-009913_trad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574352"
+  },
+  {
+   "id": "1574351",
+   "nombre": "20261023_bbrr dp intervención_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574351"
+  },
+  {
+   "id": "1574350",
+   "nombre": "20261125_convocatoria_26-011263_trad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574350"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:14:00.466Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Programa de ayudas al alquiler de viviendas del Plan Estatal de Vivienda 2026-2030 financia el alquiler o cesión de uso de viviendas o habitaciones para sectores con escasos medios económicos. Va dirigida a personas físicas en la Comunitat Valenciana y cuenta con un presupuesto total de 67.000.000,00 euros distribuidos en varias anualidades.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y sectores de población con escasos medios económicos.",
+  "cuantia": "Entre 50 y 250 euros mensuales según la puntuación obtenida y el tipo de arrendamiento (vivienda habitual o habitación), para un periodo de 24 mensualidades.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": "2026-11-04",
+  "requisitos": [
+   "No ser propietaria o usufructuaria de alguna vivienda en España.",
+   "Que la vivienda arrendada constituya la residencia habitual y permanente durante todo el periodo subvencionado.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener parentesco en primer o segundo grado con la persona arrendadora."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "subvención",
+   "comunitat valenciana",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:24:02.512Z"
+ },
+ "iaIntentos": 0
+}

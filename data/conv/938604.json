@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:18.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda dirigida a explotaciones agrarias y ganaderas del Principado de Asturias para paliar los daños en medios de producción causados por incendios forestales en agosto de 2025. Financia mediante baremos objetivos la reposición de elementos como bolas de silo, colmenas y cierres. Cuenta con un presupuesto total de 500.000 euros.",
+  "paraQuien": "Titulares de explotaciones agrarias y ganaderas en Asturias que hayan sufrido daños por incendios forestales.",
+  "cuantia": "Máximo de 30.000 euros por beneficiario, calculado según baremos específicos por tipos de daños.",
+  "plazo": "20 días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ejercer la actividad agraria (agricultura y/o ganadería).",
+   "Tener radicada la actividad empresarial en el territorio del Principado de Asturias.",
+   "Haber sufrido daños en los medios de producción por los incendios forestales indicados en la convocatoria.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "incendios",
+   "asturias",
+   "subvención",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:30:23.264Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:30.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Premios dirigidos al alumnado que ha cursado y finalizado enseñanzas de bachillerato, música, FP básica o ciclos formativos en Requena. Financiado por el Ayuntamiento de Requena para reconocer el esfuerzo académico con una dotación total de 15.840 euros.",
+  "paraQuien": "Alumnado que ha cursado y finalizado estudios en Requena",
+  "cuantia": "15.840 euros (presupuesto total de la convocatoria)",
+  "plazo": "Diez días naturales a contar desde el día siguiente al de la publicación del extracto de las bases en el BOP de Valencia",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber cursado y finalizado enseñanzas de bachillerato, enseñanzas elementales y profesionales de música, de FP básica, de ciclo de grado medio o de ciclo de grado superior en Requena durante los cursos académicos 24-25 y 25-26",
+   "Hallarse al corriente en las obligaciones tributarias y con la seguridad social",
+   "Cumplir con los requisitos exigidos para obtener la condición de persona beneficiaria"
+  ],
+  "tags": [
+   "educación",
+   "premios",
+   "requena",
+   "estudiantes",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:26:50.878Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:40.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica de hasta 60.000 euros en régimen de concurrencia competitiva para apoyar la creación y consolidación de empresas y proyectos innovadores relacionados con el sector espacial en Euskadi. Financia actividades de I+D en tecnología espacial, prototipos, software y hardware específico, y servicios de asesoramiento técnico y empresarial dentro del programa ESA BIC Euskadi.",
+  "paraQuien": "Pyymes y personas físicas con actividad económica (con menos de 5 años de antigüedad en el momento de solicitar).",
+  "cuantia": "Hasta 60.000 euros por proyecto (financiación del 100% de los gastos elegibles).",
+  "plazo": "Del 28 de octubre de 2026 al 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Disponer de un centro de actividad en la Comunidad Autónoma del Euskadi (EAEn) o comprometerse a tenerlo antes de firmar el acuerdo de incubación.",
+   "Obtener la inoritinia de un Business Innovation Center (BIC) y la aprobación del comité de evaluación TEB.",
+   "Tener una vinculación demostrable con el sector espacial o el uso de tecnologías espaciales.",
+   "No encontrarse en ninguna de las prohibiciones o causas de exclusión establecidas en la normativa aplicable (estar al corriente de obligaciones tributarias y de Seguridad Social, etc.)."
+  ],
+  "tags": [
+   "espacio",
+   "startup",
+   "innovacion",
+   "euskadi",
+   "subvencion",
+   "tecnologia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:37:29.803Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:48.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona a organizaciones profesionales agrarias y entidades de asesoramiento en La Rioja para actuaciones de apoyo al mantenimiento del Registro Autonómico de Explotaciones Agrícolas y la presentación de la Solicitud Única de la PAC. El presupuesto total asciende a 143.500 euros para entidades sin fin de lucro y 52.500 euros para entidades colaboradoras. Las ayudas varían según tramos basados en la complejidad de la explotación.",
+  "paraQuien": "Organizaciones profesionales agrarias y entidades de asesoramiento agrario de La Rioja.",
+  "cuantia": "Importe variable por tramo de ayuda: entre 35 y 75 euros por Solicitud Única presentada según líneas de declaración gráfica, y 20 euros por explotación actualizada en el REA que no solicita ayudas PAC.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar operando en el ámbito de la Comunidad Autónoma de La Rioja con representatividad regional o haber sido seleccionado para el periodo PEPAC 2024-2027.",
+   "Haber presentado más de 50 Solicitudes Únicas en la campaña PAC 2026 o haber actualizado en el REA más de 5 explotaciones que no solicitan ayudas PAC.",
+   "Obtener una puntuación mínima de 5 puntos según los criterios de concesión establecidos.",
+   "Presentar la solicitud de forma electrónica en el modelo oficial disponible en la sede electrónica de La Rioja."
+  ],
+  "tags": [
+   "agricultura",
+   "la rioja",
+   "pac",
+   "subvencion",
+   "explotaciones agrarias",
+   "asesoramiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:18.980Z"
+ },
  "iaIntentos": 0
 }

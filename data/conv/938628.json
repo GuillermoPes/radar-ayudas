@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:14.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Móstoles ofrece una prestación económica para colaborar en los gastos de crianza en familias acogedoras del municipio. Está dirigida a personas físicas que acojan a menores en situación de vulnerabilidad. El presupuesto total es de 20.000 euros.",
+  "paraQuien": "Familias acogedoras en el municipio de Móstoles que no desarrollan actividad económica.",
+  "cuantia": "Pago único de 500 euros por cada acogimiento familiar.",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente al de la publicación del anuncio de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronadas y residentes en Móstoles.",
+   "Haber recibido en acogimiento a un/a menor cuya situación sea vulnerable y haya pasado a ser tutelado/a por una administración.",
+   "Presentar la solicitud dentro del plazo establecido de 20 días hábiles desde la publicación en el BOCM."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "mostoles",
+   "acogimiento",
+   "familia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:30:06.306Z"
+ },
  "iaIntentos": 0
 }

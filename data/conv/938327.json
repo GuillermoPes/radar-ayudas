@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:42.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en concurrencia competitiva del Ayuntamiento d'Olesa de Montserrat para financiar proyectos de ocio, asociacionismo y lleure juvenil realizados por y para jóvenes. El presupuesto total de la convocatoria es de 1.400,00 euros.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro con sede o delegación en Olesa de Montserrat e inscritas en el registro municipal.",
+  "cuantia": "1.400,00 euros en total",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el BOP de Barcelona",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida y disponer de sede o delegación en Olesa de Montserrat",
+   "Estar inscrita en los registros públicos correspondientes y en el Registro Municipal d'Entitats",
+   "No estar afectada por las prohibiciones del artículo 13 de la Ley General de Subvenciones",
+   "Presentar un proyecto de ocio, asociacionismo y lleure juvenil realizado por y para jóvenes"
+  ],
+  "tags": [
+   "juventud",
+   "olesa de montserrat",
+   "asociaciones",
+   "subvencion",
+   "ocio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:37:40.073Z"
+ },
  "iaIntentos": 0
 }

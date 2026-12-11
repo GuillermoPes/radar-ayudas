@@ -50,6 +50,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:41.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Navarrete convoca el IV Concurso de Decoración Navideña para premiar las mejores decoraciones en balcones, ventanas y otros elementos arquitectónicos visibles desde la vía pública. Está dirigido tanto a particulares como a empresas y entidades, con un presupuesto total de 350 euros repartido en dos categorías de premios.",
+  "paraQuien": "Personas físicas mayores de edad propietarias o arrendatarias, así como empresas, sociedades o entidades con sede o viviendas en Navarrete.",
+  "cuantia": "200 euros para la intervención más navideña y 150 euros para la intervención más sostenible.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOR hasta las 13:00 h del 16 de diciembre de 2026.",
+  "finSolicitud": "2026-12-16",
+  "requisitos": [
+   "Ser mayor de edad y propietario o arrendatario de una vivienda en Navarrete.",
+   "La decoración debe ser visible desde la vía pública o espacios comunes.",
+   "Conservar y mantener la decoración del 16 de diciembre de 2026 al 6 de enero de 2027.",
+   "Presentar la inscripción mediante formulario online adjuntando una imagen fotográfica en formato JPG (máximo 8 MB)."
+  ],
+  "tags": [
+   "navidad",
+   "concurso",
+   "navarrete",
+   "balcones",
+   "decoracion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:19.969Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,79 @@
+{
+ "id": "948057",
+ "slug": "resolucion-de-2-de-diciembre-de-2026-del-instituto-andaluz-de-la-mujer-por-la-948057",
+ "titulo": "Resolución de 2 de diciembre de 2026, del Instituto Andaluz de la Mujer, por la que se convocan ayudas económicas, en régimen de concurrencia no competitiva, Línea 2 yudas económicas a víctimas de violencia de género con insuficiencia de recursos",
+ "organo": "INSTITUTO ANDALUZ DE LA MUJER",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 2000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2021/42/BOJA21-042-00026-3462-01_00187376.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948057",
+ "documentos": [
+  {
+   "id": "1574645",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574645"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:38.456Z",
+ "ia": {
+  "resumen": "Ayudas económicas convocadas por el Instituto Andaluz de la Mujer para mujeres víctimas de violencia de género. Su objetivo es asegurar recursos económicos, facilitar la recuperación psicosocial y potenciar la autonomía personal y familiar.",
+  "paraQuien": "Mujeres víctimas de violencia de género que cumplan los requisitos específicos de las líneas de subvención.",
+  "cuantia": "Línea 1: 250.000 euros. Línea 2: 2.000.000 euros (cuantías máximas globales de la convocatoria).",
+  "plazo": "Del 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Ser mujer víctima de violencia de género.",
+   "Estar acogida en el Servicio Integral de Atención y Acogida (Línea 1) o acreditar insuficiencia de recursos y especiales dificultades para obtener empleo (Línea 2).",
+   "Cumplir los límites temporales establecidos según cada línea.",
+   "Aportar la documentación acreditativa de la condición de víctima y la solicitud correspondiente."
+  ],
+  "tags": [
+   "violencia de género",
+   "andalucia",
+   "instituto andaluz de la mujer",
+   "ayudas sociales",
+   "mujeres"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:18:42.143Z"
+ },
+ "iaIntentos": 0
+}

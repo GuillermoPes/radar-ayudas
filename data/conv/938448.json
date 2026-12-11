@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:03.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Orihuela dirigidas a centros educativos y entidades sin ánimo de lucro para financiar la participación en los Juegos Deportivos Municipales y proyectos de deporte escolar. La cuantía total máxima de la convocatoria asciende a 23.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Centros educativos y entidades sin ánimo de lucro de Orihuela con la práctica deportiva en su objeto social.",
+  "cuantia": "23.000,00 € (importe máximo por beneficiario: hasta 6.000 € para deporte escolar y hasta 500 € para proyectos de deporte, actividad física y salud).",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social y Tesorería Municipal.",
+   "Tener domicilio social y sede territorial en el municipio de Orihuela.",
+   "Participar en el programa de los Juegos Deportivos Municipales y cumplir con su normativa específica.",
+   "Inscribir al alumnado participante en la plataforma JOCSE de la Conselleria de Cultura y Deporte."
+  ],
+  "tags": [
+   "deporte escolar",
+   "orihuela",
+   "subvencion",
+   "educacion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:34:37.617Z"
+ },
  "iaIntentos": 0
 }

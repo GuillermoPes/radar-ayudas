@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:08.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcalá de Henares convoca subvenciones destinadas a asociaciones de madres y padres de alumnos (AMPAS) y federaciones para financiar actividades educativas, culturales y de participación durante el curso 2026-2027. El presupuesto total asciende a 40.000 euros con una cuantía máxima de 1.500 euros por beneficiario.",
+  "paraQuien": "Asociaciones de madres y padres de alumnos y federaciones de centros escolares sostenidos con fondos públicos en Alcalá de Henares.",
+  "cuantia": "Importe máximo de 1.500 euros por beneficiario y hasta el 100% de la cantidad solicitada, dentro de un presupuesto total de 40.000 euros.",
+  "plazo": "Del 10 de noviembre de 2026 al 30 de noviembre de 2026",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar constituidas legalmente por centros escolares sostenidos con fondos públicos en Alcalá de Henares.",
+   "Estar inscritas en el Registro Municipal de Asociaciones del Ayuntamiento de Alcalá de Henares.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber sido condenadas mediante sentencia firme a la pérdida de la posibilidad de obtener subvenciones públicas."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "alcala de henares",
+   "subvencion",
+   "madres y padres"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:35:10.129Z"
+ },
  "iaIntentos": 0
 }

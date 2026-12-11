@@ -1,0 +1,72 @@
+{
+ "id": "948049",
+ "slug": "bases-para-la-concesion-de-ayudas-economicas-destinadas-al-pago-de-suministros-948049",
+ "titulo": "Bases para la concesión de ayudas económicas destinadas al pago de suministros de la vivienda habitual: agua potable y alcantarillado ejercicios 2025 y 2026",
+ "organo": "AYUNTAMIENTO DE NUCIA, LA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2027-01-08",
+ "finSolicitud": "2027-02-08",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://lanucia.sedelectronica.es/preview-document/fd297832-3d86-4d40-9210-6dcc1c30ca3c/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948049",
+ "documentos": [
+  {
+   "id": "1574625",
+   "nombre": "20261209_Otros_Bases de convocatoria_Bases para la concesión de ayudas económicas pago de suministros de la vivienda habitual agua y alcantarillado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574625"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:41.462Z",
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de La Nucía destinadas a sufragar los gastos de agua potable y alcantarillado de la vivienda habitual correspondientes a los ejercicios 2025 y 2026. Están dirigidas a personas en situación de vulnerabilidad, desempleo, pensionistas, familias numerosas o mayores de 65 años. La cuantía es de hasta 150 euros por cada ejercicio.",
+  "paraQuien": "Personas mayores de 65 años, pensionistas, desempleados o familias numerosas en situación de vulnerabilidad económica.",
+  "cuantia": "Hasta 150,00 euros por cada ejercicio (2025 y 2026)",
+  "plazo": "Del 8 de enero al 8 de febrero de 2027",
+  "finSolicitud": "2027-02-08",
+  "requisitos": [
+   "Estar empadronado en la vivienda objeto de la ayuda y ser sujeto pasivo de la tasa o acreditar su pago.",
+   "Estar al corriente de pago de las obligaciones tributarias con el Ayuntamiento de La Nucía.",
+   "Tener una renta bruta anual de la unidad de convivencia inferior a 2 veces el IPREM.",
+   "Presentar la solicitud y la documentación requerida dentro del plazo establecido."
+  ],
+  "tags": [
+   "agua",
+   "suministros",
+   "la nucía",
+   "vivienda",
+   "ayudas sociales",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:18:49.889Z"
+ },
+ "iaIntentos": 0
+}

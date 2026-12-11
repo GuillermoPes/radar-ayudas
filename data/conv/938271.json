@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:02.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el I Certamen Literario Integridad en las Aulas organizado por el Consello de Contas de Galicia. Cuenta con un presupuesto total de 600 euros destinado a premiar obras literarias con enfoque educativo. El plazo de solicitud finaliza el 15 de noviembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "600 euros de presupuesto total",
+  "plazo": "Desde el 31 de octubre de 2026 hasta el 15 de noviembre de 2026",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica",
+   "Participar en el I Certamen Literario Integridad en las Aulas",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "galicia",
+   "educacion",
+   "premios",
+   "literatura",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:12.083Z"
+ },
  "iaIntentos": 0
 }

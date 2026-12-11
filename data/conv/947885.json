@@ -36,7 +36,33 @@
  "urlBases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25393",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947885",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1573687",
+   "nombre": "ANEXO_I-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573687"
+  },
+  {
+   "id": "1573688",
+   "nombre": "ANEXO_II_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573688"
+  },
+  {
+   "id": "1573675",
+   "nombre": "CONVOCATORIA AYUDA ASOCIACIONES 2027 VF.report.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573675"
+  },
+  {
+   "id": "1573690",
+   "nombre": "ANEXO_IV-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573690"
+  },
+  {
+   "id": "1573689",
+   "nombre": "ANEXO_III-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573689"
+  }
+ ],
  "ingestadoEn": "2026-12-10T21:07:03.801Z",
  "ia": {
   "resumen": "Ayudas dirigidas a asociaciones de ganaderos en Cantabria para el fomento de las razas autóctonas españolas durante el año 2027. La convocatoria cuenta con un presupuesto total de 121.000 euros gestionado por la Consejería de Desarrollo Rural, Ganadería, Pesca y Alimentación.",

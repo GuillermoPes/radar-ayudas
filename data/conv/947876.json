@@ -6,7 +6,7 @@
  "nivel": "OTROS",
  "fechaPublicacion": "2026-12-10",
  "inicioSolicitud": "2026-11-05",
- "finSolicitud": "2026-12-11",
+ "finSolicitud": "2027-01-07",
  "textoInicio": null,
  "textoFin": null,
  "abierto": false,
@@ -38,6 +38,11 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947876",
  "documentos": [
   {
+   "id": "1574831",
+   "nombre": "Modificacn-plazo-solicitud-concurso-buenas-practcs-UCLM-Glbcja-26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574831"
+  },
+  {
    "id": "1573670",
    "nombre": "Convocatoria-concurso-buenas_practicas_UCLM-Glblcj-26.pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573670"
@@ -45,28 +50,25 @@
  ],
  "ingestadoEn": "2026-12-10T21:07:08.794Z",
  "ia": {
-  "resumen": "Este concurso premia los mejores vídeos individuales sobre el desarrollo de prácticas curriculares en la Universidad de Castilla-La Mancha. Está dirigido a estudiantes y se otorgan premios de 600 euros brutos por rama de conocimiento.",
-  "paraQuien": "Estudiantes universitarios matriculados en la Universidad de Castilla-La Mancha que hayan realizado prácticas curriculares.",
-  "cuantia": "600 euros brutos por cada rama de conocimiento, con un presupuesto total de 3.000 euros.",
-  "plazo": "Del 5 de noviembre de 2026 al 11 de diciembre de 2026 a las 23:59.",
-  "finSolicitud": "2026-12-11",
+  "resumen": "Esta convocatoria financia el I Concurso de Buenas Prácticas UCLM-Globalcaja 2026 promovido por la Universidad de Castilla-La Mancha. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 3.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3000 euros en total.",
+  "plazo": "Hasta el 7 de enero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-01-07",
   "requisitos": [
-   "Estar matriculado en el curso 2025/2026 en grados, doble titulación o máster de la UCLM.",
-   "Haber superado la asignatura de prácticas externas en el curso 2025/2026.",
-   "Tener una nota media igual o superior a 7,00 en grado o en la titulación de acceso a máster.",
-   "Obtener una nota igual o superior a 9,00 en la asignatura de prácticas."
+   "Ser persona física que no desarrolla actividad económica."
   ],
   "tags": [
+   "uclm",
+   "globalcaja",
    "concurso",
-   "universidad",
+   "buenas prácticas",
    "castilla la mancha",
-   "estudiantes",
-   "practicas",
-   "premios"
+   "educación"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-10T21:18:41.526Z"
+  "generadoEn": "2026-12-11T22:20:04.303Z"
  },
  "iaIntentos": 0
 }

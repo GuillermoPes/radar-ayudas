@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:37.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de los VI Premios Locales a la Innovación Educativa y Buenas Prácticas del Ayuntamiento de Albacete 2026. Financia proyectos pedagógicos y didácticos innovadores desarrollados en centros educativos de la ciudad. El presupuesto total es de 7.200 euros repartidos en cuatro categorías.",
+  "paraQuien": "Centros educativos, asociaciones de padres y madres, entidades y docentes de Albacete.",
+  "cuantia": "7.200 euros en total, con primeros premios de 1.200 euros y menciones de 600 euros por categoría.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto en el BOP Albacete.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Los proyectos deben contribuir a la mejora de la calidad educativa mediante iniciativas innovadoras.",
+   "Deben aplicarse en centros educativos ubicados en la ciudad de Albacete y sus pedanías.",
+   "Aportar la memoria de ejecución y un vídeo explicativo del proyecto de máximo 5 minutos.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "innovación educativa",
+   "premios",
+   "albacete",
+   "educación",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:31:53.416Z"
+ },
  "iaIntentos": 0
 }

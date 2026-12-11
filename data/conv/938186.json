@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:24.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas subvenciones del Ayuntamiento de Redondela financian actividades culturales puntuales o de carácter anual realizadas durante el año 2026. Están dirigidas a asociaciones y entidades sin fin de lucro domiciliadas en el municipio. La cuantía máxima es de 3.000 euros por entidad solicitante.",
+  "paraQuien": "Asociaciones y entidades culturales sin fin de lucro en Redondela.",
+  "cuantia": "Máximo 3.000,00 euros por entidad solicitante (con un crédito global de 10.000 euros).",
+  "plazo": "Hasta el 10 de noviembre de 2026.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Carecer de fines de lucro y domicilio social en el Ayuntamiento de Redondela.",
+   "Estar inscritas en el Registro Municipal de Asociaciones con un mínimo de un año previo.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No tener pendientes de justificación subvenciones anteriores para el mismo objeto."
+  ],
+  "tags": [
+   "cultura",
+   "redondela",
+   "subvencion",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:40:35.223Z"
+ },
  "iaIntentos": 0
 }

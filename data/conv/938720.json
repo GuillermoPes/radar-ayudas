@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:47.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Cuenca ofrece subvenciones en especie destinadas a financiar servicios de restauración de patrimonio documental para entidades locales de la provincia. Cuenta con un presupuesto máximo de 40 000 euros distribuidos en los ejercicios de 2026 a 2029.",
+  "paraQuien": "Entidades locales de la provincia de Cuenca.",
+  "cuantia": "40 000 euros en total (10 000 euros por año entre 2026 y 2029) en forma de subvención en especie.",
+  "plazo": "Veinte días hábiles contados desde el siguiente a la publicación en el Boletín Oficial de la Provincia de Cuenca.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad local de la provincia de Cuenca.",
+   "No estar afectada por las prohibiciones del artículo 13.2 de la Ley General de Subvenciones.",
+   "No tener pendiente de justificación fuera de plazo subvenciones otorgadas por la Diputación de Cuenca."
+  ],
+  "tags": [
+   "patrimonio",
+   "documental",
+   "restauración",
+   "cuenca",
+   "diputación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:38.359Z"
+ },
  "iaIntentos": 0
 }

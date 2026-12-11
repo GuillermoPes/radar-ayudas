@@ -1,0 +1,72 @@
+{
+ "id": "948040",
+ "slug": "decreto-n-2406-2026-convocatoria-unica-de-ayudas-a-explotaciones-ganaderas-en-el-948040",
+ "titulo": "DECRETO  Nº: 2406/2026 - CONVOCATORIA ÚNICA DE AYUDAS A EXPLOTACIONES GANADERAS EN EL EJERCICIO 2026",
+ "organo": "AYUNTAMIENTO DE PASO, EL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "10 días hábiles, contados desde el día siguiente a la publicación del extracto en el Boletín Oficial",
+ "textoFin": "Último día hábil dentro del periodo de los 10 días hábiles establecidos para la presentación de soli",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  }
+ ],
+ "regiones": [
+  "ES707 - La Palma"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.elpaso.es/",
+ "urlSede": "https://sede.elpaso.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948040",
+ "documentos": [
+  {
+   "id": "1574601",
+   "nombre": "DECRETO FIRMADO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574601"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:43.463Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de El Paso apoya la continuidad y viabilidad de las explotaciones ganaderas de ganado bovino, ovino y caprino en el municipio. La cuantía máxima destinada al conjunto de las ayudas es de 20.000 euros y se distribuye en función del número de cabezas de ganado acreditadas.",
+  "paraQuien": "Personas titulares de explotaciones ganaderas de bovino, ovino y caprino registradas en El Paso.",
+  "cuantia": "20.000 euros de presupuesto total; la ayuda individual se calcula en base al número de cabezas de ganado acreditadas.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación del extracto en el Boletín Oficial.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias, de Seguridad Social y de reintegro.",
+   "No incurrir en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Cumplir el régimen de minimis.",
+   "Tener explotaciones de ganado bovino, ovino y caprino registradas en El Paso."
+  ],
+  "tags": [
+   "ganadería",
+   "bovino",
+   "ovino",
+   "caprino",
+   "ayudas",
+   "el paso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:23:08.226Z"
+ },
+ "iaIntentos": 0
+}

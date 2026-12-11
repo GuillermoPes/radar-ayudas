@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:51.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios para el XI Concurso de Escaparates Navideños en el Distrito de Churriana, organizado por el Ayuntamiento de Málaga. El presupuesto total es de 700 euros destinados a reconocer la decoración navideña.",
+  "paraQuien": "Participantes en el concurso de escaparates de Churriana en Málaga.",
+  "cuantia": "700 euros de presupuesto total",
+  "plazo": "Hasta el 24 de noviembre de 2026",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Participar en el XI Concurso de Escaparates Navideños Churriana 2026",
+   "Cumplir con las bases de la convocatoria del Ayuntamiento de Málaga"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "malaga",
+   "escaparates",
+   "navidad",
+   "concurso",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:54.866Z"
+ },
  "iaIntentos": 0
 }

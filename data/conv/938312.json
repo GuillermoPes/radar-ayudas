@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:50.894Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos para el desarrollo de equipos federados de fútbol base y fútbol femenino base en el municipio de Arona. Está dirigida a clubes deportivos locales y cuenta con un presupuesto total de 372.700,00 euros.",
+  "paraQuien": "Clubes deportivos con sede oficial en el municipio de Arona y antigüedad superior a dos años.",
+  "cuantia": "372.700,00 euros",
+  "plazo": "10 días hábiles a partir de la publicación de la convocatoria en el Boletín Oficial de la Provincia",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede oficial (domicilio fiscal y sede social) en el municipio de Arona.",
+   "Contar con una antigüedad superior a dos años con sede oficial en Arona.",
+   "Disponer de equipos de base de fútbol federado o fútbol femenino de base.",
+   "Estar al corriente en las obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "fútbol base",
+   "arona",
+   "subvención",
+   "clubes deportivos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:27.997Z"
+ },
  "iaIntentos": 0
 }

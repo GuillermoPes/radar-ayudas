@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:00.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Ciudad Real destinadas a sufragar el sobrecoste por la adquisición de alimentos y productos específicos sin gluten para el año 2026. Están dirigidas a personas físicas diagnosticadas de enfermedad celíaca o intolerancia al gluten residentes en el municipio. Cuentan con un importe máximo de 500 euros por beneficiario y un presupuesto total de 20.000 euros.",
+  "paraQuien": "Personas físicas residentes en Ciudad Real diagnosticadas de enfermedad celíaca o intolerancia al gluten.",
+  "cuantia": "500 euros por persona beneficiaria en un único pago (40 ayudas en total).",
+  "plazo": "15 días naturales a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Ciudad Real.",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "Estar empadronado y residir en Ciudad Real con una antigüedad mínima e ininterrumpida de un año anterior a la solicitud.",
+   "Acreditar diagnóstico médico de enfermedad celíaca o intolerancia al gluten mediante informe o certificado oficial.",
+   "No gozar de ayudas, subvenciones o prestaciones con finalidad similar de otras instituciones u organismos públicos.",
+   "Estar al corriente de obligaciones tributarias con la AEAT, la TGSS y el Ayuntamiento de Ciudad Real."
+  ],
+  "tags": [
+   "celiaquia",
+   "ayudas sociales",
+   "ciudad real",
+   "alimentacion",
+   "gluten",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:05.274Z"
+ },
  "iaIntentos": 0
 }

@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:41.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Málaga convoca la XVII edición de los Premios de Periodismo 'Ciudad de Málaga' para reconocer trabajos periodísticos y trayectorias profesionales en tres modalidades. La dotación total asciende a 11.000 euros financiados con presupuestos municipales.",
+  "paraQuien": "Periodistas, personas físicas y entidades que presenten candidaturas o trabajos periodísticos publicados.",
+  "cuantia": "11.000 euros en total, divididos en 5.000 euros para trayectoria profesional, 3.000 euros para trabajos del plan estratégico y 3.000 euros para proyección de Málaga.",
+  "plazo": "20 días naturales, a contar desde el siguiente día hábil a su publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar propuesta escrita acompañada de memoria en la modalidad de trayectoria profesional.",
+   "Aportar trabajos periodísticos publicados en medios de comunicación (prensa, radio, televisión o soportes digitales).",
+   "Los trabajos deben estar vinculados a Málaga, su Plan Estratégico o su proyección.",
+   "Cumplir con las bases de la convocatoria aprobadas por la Junta de Gobierno Local."
+  ],
+  "tags": [
+   "premios",
+   "periodismo",
+   "málaga",
+   "subvención",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:37:32.941Z"
+ },
  "iaIntentos": 0
 }

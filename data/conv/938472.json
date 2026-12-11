@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:57.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Zalla convoca un concurso para financiar el desarrollo de proyectos culturales y juveniles que pongan en valor algún aspecto del municipio. Está dirigido a personas jóvenes empadronadas en la localidad y ofrece un premio único de 2.000 euros para la ejecución de la propuesta.",
+  "paraQuien": "Personas jóvenes empadronadas en Zalla de entre 18 y 30 años, de forma individual o en grupos de hasta 4 personas.",
+  "cuantia": "2.000 euros",
+  "plazo": "Del 1 al 30 de noviembre de 2026",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar empadronado o empadronada en Zalla.",
+   "Tener entre 18 y 30 años de edad.",
+   "Presentar una propuesta viable técnica y económicamente con inclusión de euskera.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento de zalla",
+   "concurso",
+   "juventud",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:34:09.771Z"
+ },
  "iaIntentos": 0
 }

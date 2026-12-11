@@ -1,0 +1,72 @@
+{
+ "id": "948137",
+ "slug": "gc-convocatoria-de-subvenciones-destinada-al-sector-del-taxi-948137",
+ "titulo": "GC Convocatoria de subvenciones destinada al Sector del Taxi.",
+ "organo": "CABILDO INSULAR DE GRAN CANARIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-17",
+ "finSolicitud": "2027-01-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "49",
+   "nombre": "Transporte terrestre y por tubería"
+  }
+ ],
+ "regiones": [
+  "ES705 - Gran Canaria"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://cabildogc.grancanaria.com/documents/10180/11297340/Ordenanza+General+de+Subvenciones+del+Cabildo+de+Gran+Canaria/33077d88-3822-4049-bca7-af8199d49ef4",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948137",
+ "documentos": [
+  {
+   "id": "1574847",
+   "nombre": "Convocatoria Taxi 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574847"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:20.465Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Cabildo de Gran Canaria subvenciona los gastos de la póliza de seguro obligatorio del taxi y un mes de cotización a la Seguridad Social. Está destinada a titulares de licencias de autotaxi en la isla que cumplan los requisitos de alta en RETA o como autónomo colaborador. El importe máximo de la ayuda es de 600 euros por vehículo y persona beneficiaria.",
+  "paraQuien": "Personas físicas titulares de licencias municipales de transporte público en autotaxi en Gran Canaria.",
+  "cuantia": "Importe máximo de 600 euros por vehículo y persona beneficiaria.",
+  "plazo": "20 días hábiles a partir del día siguiente a la publicación del anuncio de la Adenda.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Ser titular de licencia municipal de autotaxi en cualquier municipio de Gran Canaria.",
+   "Estar dado de alta en el RETA o como autónomo colaborador.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber recibido ayudas incompatibles con el mismo objeto."
+  ],
+  "tags": [
+   "taxi",
+   "transporte",
+   "gran canaria",
+   "autónomos",
+   "seguridad social",
+   "seguros"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:17:56.377Z"
+ },
+ "iaIntentos": 0
+}

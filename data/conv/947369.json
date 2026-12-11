@@ -1,0 +1,76 @@
+{
+ "id": "947369",
+ "slug": "resolucion-de-26-de-noviembre-de-2026-de-la-secretaria-de-estado-de-vivienda-y-947369",
+ "titulo": "Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Vivienda y Agenda Urbana, por la que se convocan ayudas para actividades de impulso de la construcción industrializada de la vivienda correspondientes al año 2027.",
+ "organo": "DIRECCIÓN GENERAL DE AGENDA URBANA Y ARQUITECTURA",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-09",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al de la publicación del extracto en el BOE. ",
+ "textoFin": "Dos meses desde el día siguiente al de la publicación del extracto en el BOE.",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 42000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/boe/dias/2026/11/10/pdfs/BOE-A-2026-23591.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947369",
+ "documentos": [
+  {
+   "id": "1572401",
+   "nombre": "CONVOCATORIA PERTE L1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572401"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:14:10.463Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades destinadas al impulso de la construcción industrializada de vivienda mediante dos líneas: innovación en procesos y organización, y evaluación y validación técnica de productos innovadores. Está dirigida a autónomos, pymes y personas físicas que desarrollan actividad económica vinculada al sector, con un presupuesto total de 45 millones de euros en forma de subvención anticipada.",
+  "paraQuien": "Sociedades mercantiles, pymes, microempresas y personas físicas con actividad económica vinculada a la construcción industrializada.",
+  "cuantia": "Hasta 5.000.000 € por proyecto para la Línea 1 y hasta 50.000 € por proyecto para la Línea 3.",
+  "plazo": "Dos meses desde el día siguiente al de la publicación del extracto en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas en España y debidamente inscritas en el registro correspondiente.",
+   "Haber desarrollado actividad económica vinculada a la construcción industrializada de vivienda durante un período mínimo de dos años.",
+   "Haber efectuado el depósito de las cuentas anuales de los dos últimos ejercicios cerrados en el Registro Mercantil.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "vivienda",
+   "construcción",
+   "industrialización",
+   "innovación",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:24:27.951Z"
+ },
+ "iaIntentos": 0
+}

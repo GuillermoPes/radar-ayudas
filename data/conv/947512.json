@@ -6,9 +6,9 @@
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-09",
  "inicioSolicitud": "2026-12-12",
- "finSolicitud": "2027-01-12",
+ "finSolicitud": "2027-01-11",
  "textoInicio": "Será de 1 mes contado a partir del día siguiente de la publicación de la orden en el Diario Oficial ",
- "textoFin": "12 de enero de 2027",
+ "textoFin": "11 de enero de 2027",
  "abierto": false,
  "beneficiarios": [
   "grandes-empresas",
@@ -39,45 +39,44 @@
  "instrumentos": [
   "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
  ],
- "urlBases": "https://www.xunta.gal/diario-oficial-galicia/",
+ "urlBases": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0760-271126-0003_es.html",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947512",
  "documentos": [
   {
-   "id": "1572858",
-   "nombre": "orde_e_anexos_2026_MT804C_gal_20261209_140729.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572858"
+   "id": "1574623",
+   "nombre": "orden_DOG_y_anexos_2026_MT804C_cas_20261211_112137.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574623"
   },
   {
-   "id": "1572857",
-   "nombre": "orden_y_anexos_2026_MT804C_cas_20261209_140708.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572857"
+   "id": "1574624",
+   "nombre": "orde_DOG_e_anexos_2026_MT804C_gal_20261211_112158.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574624"
   }
  ],
  "ingestadoEn": "2026-12-09T19:12:59.791Z",
  "ia": {
-  "resumen": "Estas ayudas financian actuaciones para la conservación, protección y mejora de árboles y formaciones incluidos en el Catálogo gallego de árboles senlleiras. Están dirigidas a propietarios de estos elementos y cubren hasta el 100% de los gastos con límites por ejemplar o formación. El presupuesto total de la convocatoria es de 60.000 euros.",
-  "paraQuien": "Personas físicas o jurídicas, distintas de entidades locales, propietarias de elementos incluidos en el Catálogo gallego de árboles senlleiras.",
-  "cuantia": "Hasta el 100% de los gastos subvencionables, con un importe máximo de 4.500 euros por árbol y 8.000 euros por formación.",
-  "plazo": "1 mes contado a partir del día siguiente de la publicación de la orden en el Diario Oficial.",
-  "finSolicitud": "2027-01-12",
+  "resumen": "Esta convocatoria financia actuaciones de conservación, protección y mejora de árboles y formaciones incluidos en el Catálogo gallego de árboles singulares. Está dirigida a propietarios de dichos elementos, como personas físicas, jurídicas o PYMEs, y cubre hasta el 100% de los gastos con límites máximos de 4.500 euros por árbol y 8.000 euros por formación.",
+  "paraQuien": "Propietarios de árboles y formaciones incluidos en el Catálogo gallego de árboles singulares (personas físicas o jurídicas, PYMEs y entidades sin fines de lucro).",
+  "cuantia": "Hasta el 100% de los gastos subvencionables, con un máximo de 4.500 euros por árbol y 8.000 euros por formación. Presupuesto total de la convocatoria: 60.000 euros.",
+  "plazo": "1 mes contado a partir del día siguiente de la publicación de la orden (del 12 de diciembre de 2026 al 11 de enero de 2027).",
+  "finSolicitud": "2027-01-11",
   "requisitos": [
-   "Ser propietario de elementos incluidos en el Catálogo gallego de árboles senlleiras en la fecha de publicación de la orden.",
-   "Cumplir las obligaciones tributarias y con la Seguridad Social, así como no estar incurso en prohibiciones para obtener subvenciones.",
-   "No tener sanciones firmes en vía administrativa pendientes de pago por infracciones de la normativa de patrimonio natural de Galicia.",
-   "Obtener la certificación de non inicio o validación previa del Servizo de Patrimonio Natural antes de iniciar las actuaciones cuando sea preceptivo."
+   "Ser propietario de elementos incluidos en el Catálogo gallego de árboles singulares en la fecha de publicación de la orden.",
+   "No tener sanciones firmes en vía administrativa pendientes de pago por infracciones de la Ley 5/2019 de patrimonio natural y biodiversidad de Galicia.",
+   "Obtener la certificación de no inicio con anterioridad al comienzo de las actuaciones subvencionables.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
   ],
   "tags": [
-   "medio ambiente",
    "galicia",
-   "arboles senlleiras",
+   "medio ambiente",
+   "arboles singulares",
    "silvicultura",
-   "conservacion",
    "subvencion"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-09T19:24:16.474Z"
+  "generadoEn": "2026-12-11T22:21:11.700Z"
  },
  "iaIntentos": 0
 }

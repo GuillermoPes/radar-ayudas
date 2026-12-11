@@ -1,0 +1,75 @@
+{
+ "id": "947911",
+ "slug": "subvencion-a-la-feddracion-provincial-de-penas-flamencas-para-diversas-947911",
+ "titulo": "SUBVENCION A LA FEDDRACIÓN PROVINCIAL DE PEÑAS FLAMENCAS PARA DIVERSAS ACTIVIDADES CULTURALES 2026",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CÁDIZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES612 - Cádiz"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 55000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bopcadiz.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947911",
+ "documentos": [
+  {
+   "id": "1574200",
+   "nombre": "26.cONVENIO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574200"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:14:04.463Z",
+ "ia": {
+  "resumen": "Esta subvención financia actividades culturales de la Federación Provincial de Peñas Flamencas de Cádiz, específicamente los proyectos 'Los Colores del Flamenco', el Día del Flamenco y el Encuentro Provincial. Va dirigida a la mencionada federación para cubrir parte de sus gastos corrientes. La cuantía total asciende a 55.000 euros.",
+  "paraQuien": "Federación Provincial de Peñas Flamencas de Cádiz.",
+  "cuantia": "55.000,00 euros",
+  "plazo": "Del 1 de enero de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Destinar el importe a los proyectos aprobados de fomento del flamenco",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "Justificar el 100% de los gastos realizados antes del 31 de enero de 2027",
+   "Cumplir con las obligaciones de publicidad y estampillado de facturas"
+  ],
+  "tags": [
+   "flamenco",
+   "cultura",
+   "cádiz",
+   "subvención",
+   "peñas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:19:58.200Z"
+ },
+ "iaIntentos": 0
+}

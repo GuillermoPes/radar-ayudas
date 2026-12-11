@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:12.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Bergara para fomentar la obtención del título de Monitor o Director de Actividades de Tiempo Libre Infantil y Juvenil en euskera. Va dirigido a personas empadronadas en Bergara que hayan obtenido el título en 2026 y cumplan requisitos de estudios o desempleo. Financia hasta el 50% del coste de la matrícula con un presupuesto total de 5.500 euros.",
+  "paraQuien": "Personas físicas empadronadas en Bergara que obtengan el título en euskera y sean estudiantes o estén en desempleo.",
+  "cuantia": "Hasta el 50% del coste de la matrícula del curso.",
+  "plazo": "Un mes a partir de la publicación del anuncio en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Bergara durante el periodo del curso.",
+   "Obtener en 2026 el título de Monitor o Director de Actividades de Tiempo Libre Infantil y Juvenil en euskera.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y sin deudas con el Ayuntamiento de Bergara.",
+   "Ser estudiante o encontrarse en situación de desempleo durante todo el periodo del curso."
+  ],
+  "tags": [
+   "ayuntamiento de bergara",
+   "tiempo libre",
+   "euskera",
+   "formación",
+   "subvención",
+   "gipuzkoa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:35:25.326Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:44.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia la movilidad docente e investigadora dentro del proyecto Erasmus KA-171 con destino a Ruanda. Está dirigida a personal docente e investigador de la Universidad de Salamanca y cuenta con un presupuesto total de 2.518 euros.",
+  "paraQuien": "Personal docente e investigador de la Universidad de Salamanca.",
+  "cuantia": "2.518 euros en total.",
+  "plazo": "Del 02/11/2026 al 09/11/2026.",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Ser personal docente e investigador de la Universidad de Salamanca.",
+   "Presentar la solicitud en la sede electrónica de la Universidad de Salamanca.",
+   "Aportar la documentación especificada en la convocatoria."
+  ],
+  "tags": [
+   "educación",
+   "erasmus",
+   "movilidad",
+   "universidad",
+   "investigación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:23.593Z"
+ },
  "iaIntentos": 0
 }

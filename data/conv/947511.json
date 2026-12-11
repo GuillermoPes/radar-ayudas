@@ -6,9 +6,9 @@
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-09",
  "inicioSolicitud": "2026-12-12",
- "finSolicitud": "2027-01-12",
+ "finSolicitud": "2027-01-11",
  "textoInicio": "Será de 1 mes contado a partir del día siguiente de la publicación de la orden en el Diario Oficial ",
- "textoFin": "12 de enero de 2027",
+ "textoFin": "11 de enero de 2027",
  "abierto": false,
  "beneficiarios": [
   "entidades-sin-animo-de-lucro"
@@ -33,44 +33,45 @@
  "instrumentos": [
   "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
  ],
- "urlBases": "https://www.xunta.gal/diario-oficial-galicia/",
+ "urlBases": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0760-271126-0001_es.html",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947511",
  "documentos": [
   {
-   "id": "1572862",
-   "nombre": "orde_e_anexos_2026_MT804B_gal_20261209_135637.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572862"
+   "id": "1574621",
+   "nombre": "orde_DOG_e_anexos_2026_MT804B_gal_20261211_112024.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574621"
   },
   {
-   "id": "1572861",
-   "nombre": "orden_y_anexos_2026_MT804B_cas_20261209_135602.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572861"
+   "id": "1574620",
+   "nombre": "orden_DOG_y_anexos_2026_MT804B_cas_20261211_112004.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574620"
   }
  ],
  "ingestadoEn": "2026-12-09T19:13:00.805Z",
  "ia": {
-  "resumen": "Estas ayudas financian la conservación, protección y mejora de árboles y formaciones incluidos en el Catálogo gallego de árboles singulares. Van destinadas a entidades locales propietarias de dichos elementos en régimen de concurrencia competitiva. La cuantía máxima es de 4.500 euros por árbol y 8.000 euros por formación.",
-  "paraQuien": "Entidades locales propietarias de elementos incluidos en el Catálogo gallego de árboles singulares.",
+  "resumen": "Esta convocatoria financia actuaciones dirigidas a la conservación, protección y mejora de árboles y formaciones del Catálogo gallego de árboles singulares. Está destinada a entidades locales en Galicia y ofrece una cuantía de hasta 4.500 euros por árbol y 8.000 euros por formación, con un presupuesto total de 30.000 euros.",
+  "paraQuien": "Entidades locales en Galicia propietarias de elementos incluidos en el Catálogo gallego de árboles singulares.",
   "cuantia": "Hasta el 100% de los gastos subvencionables, con un máximo de 4.500 euros por árbol y 8.000 euros por formación.",
-  "plazo": "1 mes contado a partir del día siguiente de la publicación de la orden en el Diario Oficial de Galicia.",
-  "finSolicitud": "2027-01-12",
+  "plazo": "Un mes contado a partir del día siguiente al de la publicación de la orden en el Diario Oficial de Galicia.",
+  "finSolicitud": "2027-01-11",
   "requisitos": [
-   "Ser entidad local propietaria de elementos incluidos en el Catálogo galego de árbores senlleiras.",
-   "Cumplir las obligaciones tributarias, con la Seguridad Social y no tener deudas pendientes.",
-   "Estar al corriente en la remisión de las cuentas al Consello de Contas.",
-   "No tener sanciones firmes pendientes de pago por infracciones de la normativa de patrimonio natural."
+   "Ser entidad local propietaria de elementos incluidos en el Catálogo galego de árbores senlleiras en la fecha de publicación.",
+   "Cumplir las obligaciones tributarias, con la Seguridad Social y las de reintegro de subvenciones.",
+   "No tener sanciones firmes en vía administrativa pendientes de pago por infracciones de la Ley 5/2019 de patrimonio natural.",
+   "Disponer de la certificación de non inicio o validación previa del Servizo de Patrimonio Natural antes de comenzar las actuaciones."
   ],
   "tags": [
    "medio ambiente",
+   "árboles singulares",
    "galicia",
-   "arboles singulares",
    "entidades locales",
-   "subvencion"
+   "subvención",
+   "silvicultura"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-09T19:24:26.697Z"
+  "generadoEn": "2026-12-11T22:21:18.682Z"
  },
  "iaIntentos": 0
 }

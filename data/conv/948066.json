@@ -1,0 +1,76 @@
+{
+ "id": "948066",
+ "slug": "resolucion-de-2-de-diciembre-de-2026-del-iam-por-la-que-se-conv-subven-reg-de-948066",
+ "titulo": "Resolución de 2 de diciembre de 2026, del IAM por la que se conv.subven. rég.de conc.comp.a entidades sin ánimo de lucro para la atención a mujeres en situación de riesgo de exclusión social y especialmente vulnerables ante la Violencia de Género 2027",
+ "organo": "INSTITUTO ANDALUZ DE LA MUJER",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2027-02-01",
+ "finSolicitud": "2027-02-22",
+ "textoInicio": "Desde el día 1 de febrero de 2027",
+ "textoFin": "15 días hábiles a contar desde el día 1 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 3000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2020/190/BOJA20-190-00016-11003-01_00178302.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948066",
+ "documentos": [
+  {
+   "id": "1574669",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574669"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:35.455Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia programas dirigidos a la atención de mujeres en situación de riesgo de exclusión social y especialmente vulnerables ante la violencia de género. Está destinada a entidades privadas sin ánimo de lucro en Andalucía. Cuenta con un presupuesto total máximo de 3.000.000 de euros para cubrir hasta el 100% de los proyectos.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro.",
+  "cuantia": "Hasta el 100% del presupuesto aprobado, con un presupuesto total máximo de 3.000.000 de euros.",
+  "plazo": "15 días hábiles a contar desde el día 1 de febrero de 2027.",
+  "finSolicitud": "2027-02-22",
+  "requisitos": [
+   "Estar legalmente constituidas.",
+   "Cumplir las obligaciones previstas en la normativa vigente en materia de autorización, registro, acreditación e inspección de los Servicios Sociales de Andalucía.",
+   "No estar incursas en ninguna de las circunstancias previstas en el artículo 13 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones.",
+   "Disponer de estatutos inscritos o en proceso de inscripción, certificado de junta directiva, tarjeta NIF y certificado bancario."
+  ],
+  "tags": [
+   "violencia de género",
+   "exclusión social",
+   "subvención",
+   "andalucía",
+   "tercer sector",
+   "mujeres"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:18:29.466Z"
+ },
+ "iaIntentos": 0
+}

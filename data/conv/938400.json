@@ -62,6 +62,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:19.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas al estudio convocadas por la Consejería de Educación de Castilla y León dirigidas a alumnos que cursen enseñanzas artísticas superiores durante el curso académico 2026-2027. Cuenta con un presupuesto total de 170.000 euros para financiar estas becas formativas.",
+  "paraQuien": "Alumnado que curse enseñanzas artísticas superiores en Castilla y León.",
+  "cuantia": "170000 euros en total",
+  "plazo": "Del 31 de octubre de 2026 al 30 de noviembre de 2026",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar cursando enseñanzas artísticas superiores en centros públicos o privados de Castilla y León",
+   "Estar matriculado en el curso académico 2026-2027",
+   "Estar empadronado en un municipio de Castilla y León",
+   "Aportar la documentación requerida sobre matrícula y renta familiar"
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "artes",
+   "castilla y leon",
+   "estudios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:00.336Z"
+ },
  "iaIntentos": 0
 }

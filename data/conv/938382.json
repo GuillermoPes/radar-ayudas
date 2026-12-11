@@ -42,6 +42,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:28.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convenio de colaboración entre el Ayuntamiento de Puente Genil y el Club de Fútbol Salerm Cosmetics Puente Genil para financiar las actividades deportivas del club durante el año 2026. La ayuda está destinada a cubrir gastos de transporte y material para la práctica del fútbol. Cuenta con un presupuesto total de 55.080,00 euros.",
+  "paraQuien": "Club de Fútbol Salerm Cosmetics Puente Genil.",
+  "cuantia": "55.080,00 euros",
+  "plazo": "Desde el 1 de enero hasta el 31 de diciembre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Cumplir con la realización de la actividad objeto del convenio durante el ejercicio 2026.",
+   "Presentar la cuenta justificativa en el plazo máximo de tres meses desde la finalización de las actividades y como máximo el 31-03-2027.",
+   "Hacer constar la colaboración del Ayuntamiento de Puente Genil en toda la información, publicidad y equipaciones."
+  ],
+  "tags": [
+   "deporte",
+   "fútbol",
+   "subvención",
+   "puente genil",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:39.366Z"
+ },
  "iaIntentos": 0
 }

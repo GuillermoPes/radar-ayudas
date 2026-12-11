@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:15.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Ondara destinadas a sufragar parcialmente el pago del alquiler de la vivienda habitual y permanente durante el ejercicio 2026. Van dirigidas a personas físicas residentes que cumplan los requisitos de renta y empadronamiento, con una cuantía máxima individual de 600 euros. El presupuesto total de la convocatoria asciende a 30.000 euros.",
+  "paraQuien": "Personas físicas mayores de edad o legalmente emancipadas que sean titulares de un contrato de alquiler de vivienda habitual en Ondara.",
+  "cuantia": "Máximo 600,00 euros por vivienda y unidad de convivencia beneficiaria.",
+  "plazo": "15 días hábiles desde el día siguiente de la publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronadas en el municipio de Ondara con una antigüedad mínima de dos años.",
+   "Ser titular de un contrato de arrendamiento formalizado conforme a la LAU para la vivienda habitual en Ondara.",
+   "Que la renta mensual de alquiler no supere los 800 euros.",
+   "Que los ingresos anuales de la unidad de convivencia no superen los límites máximos establecidos según el número de miembros."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "ayuntamiento",
+   "ondara",
+   "subvencion",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:30:09.623Z"
+ },
  "iaIntentos": 0
 }

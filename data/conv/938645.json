@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:08.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda directa del Ayuntamiento de Yecla para financiar gastos corrientes en bienes y servicios de explotaciones agrarias y ganaderas. Destinada a autónomos del sector que afrontan un incremento en los costes de producción. El presupuesto total asciende a 50.000 euros.",
+  "paraQuien": "Titulares de explotaciones agrícolas y ganaderas de Yecla a tiempo completo.",
+  "cuantia": "Máximo de 1.000 euros por beneficiario.",
+  "plazo": "7 días naturales posteriores a la publicación del anuncio en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Sistema Especial para Trabajadores por Cuenta Propia Agrarios o ganaderos a tiempo completo de forma ininterrumpida.",
+   "Tener la explotación agraria en el término municipal de Yecla.",
+   "Estar empadronado en el municipio de Yecla al menos 5 años."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "ayudas",
+   "yecla",
+   "murcia",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:29:45.231Z"
+ },
  "iaIntentos": 0
 }

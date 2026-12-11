@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:49.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actuaciones de apoyo a las explotaciones agrarias en La Rioja relacionadas con el mantenimiento del Registro Autonómico de Explotaciones Agrícolas y la presentación de la Solicitud Única de la PAC. Va dirigida a organizaciones profesionales agrarias y entidades de asesoramiento agrario seleccionadas para el periodo PEPAC 2024-2027. Cuenta con un presupuesto total de 52.500 euros y se estructura en tramos según la complejidad de cada explotación.",
+  "paraQuien": "Organizaciones profesionales agrarias y entidades de asesoramiento agrario de La Rioja.",
+  "cuantia": "Importes variables por tramo: entre 35 y 75 euros por Solicitud Única según líneas de declaración gráfica, y 20 euros por explotación actualizada en el REA.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber alcanzado representatividad regional en el caso de las organizaciones profesionales agrarias o haber sido seleccionada para el periodo PEPAC 2024-2027 en el caso de entidades de asesoramiento.",
+   "Obtener una puntuación mínima de 5 puntos conforme a los criterios de concesión de la convocatoria.",
+   "Haber presentado más de 50 Solicitudes Únicas en la campaña PAC 2026 o haber actualizado en el REA más de 5 explotaciones no incluidas en la Solicitud Única.",
+   "Presentar la solicitud de forma electrónica en el modelo oficial de la sede electrónica del Gobierno de La Rioja."
+  ],
+  "tags": [
+   "agricultura",
+   "la rioja",
+   "subvencion",
+   "pac",
+   "asesoramiento",
+   "explotaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:22.830Z"
+ },
  "iaIntentos": 0
 }

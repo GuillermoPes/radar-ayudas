@@ -63,6 +63,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:51.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Muskiz para la rehabilitación de fachadas de vivienda colectiva y la instalación de ascensores en inmuebles residenciales. El presupuesto total de la convocatoria es de 50.000 euros. Está destinada a entidades y personas titulares de edificios privados.",
+  "paraQuien": "Entidades y personas titulares de edificios privados de vivienda colectiva en Muskiz.",
+  "cuantia": "50.000 € en total para la convocatoria.",
+  "plazo": "10 días a contar desde la fecha de publicación de la convocatoria en el Boletín Oficial de Bizkaia.",
+  "finSolicitud": "2026-10-21",
+  "requisitos": [
+   "Ser titular de un edificio privado de vivienda colectiva.",
+   "El inmueble residencial debe estar situado en Suelo Urbano del Municipio de Muskiz.",
+   "Realizar obras de rehabilitación de fachadas o instalación de ascensores."
+  ],
+  "tags": [
+   "ayudas",
+   "rehabilitacion",
+   "ascensores",
+   "muskiz",
+   "vivienda",
+   "obras"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:30.896Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:53.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Jaén financia gastos corrientes para la difusión y promoción de actividades de oleoturismo en almazaras de la provincia. Está dirigida a empresas que realicen la actividad de fabricación de aceite de oliva en Jaén, con un presupuesto total de 25.000 euros para esta línea.",
+  "paraQuien": "Empresas con actividad de fabricación de aceite de oliva en municipios de la provincia de Jaén.",
+  "cuantia": "Hasta el 50% del coste de los gastos subvencionables, con un límite máximo de 4.000 euros por proyecto.",
+  "plazo": "Desde el día siguiente de la publicación del extracto en el BOP hasta el 15 de noviembre de 2026.",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "Estar dado de alta en el Censo de Actividades Económicas de la AEAT en la actividad de fabricación de aceite de oliva.",
+   "Desarrollar la actividad en un municipio de la provincia de Jaén.",
+   "Cumplir con los límites de ayudas de minimis establecidos.",
+   "Presentar la solicitud de forma telemática a través de la Sede Electrónica de la Diputación de Jaén."
+  ],
+  "tags": [
+   "oleoturismo",
+   "jaén",
+   "almazaras",
+   "gasto corriente",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:37.688Z"
+ },
  "iaIntentos": 0
 }

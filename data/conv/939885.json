@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:09:32.917Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Redondela destinadas a financiar el desarrollo de programas de servicios sociales durante el año 2026. Van dirigidas a entidades sin ánimo de lucro y cuentan con un presupuesto global de 10.000 euros.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro inscritas en el Registro Municipal de Asociaciones de Redondela.",
+  "cuantia": "10.000 euros en total para el conjunto de la convocatoria.",
+  "plazo": "Hasta el 13 de noviembre de 2026 o 5 días hábiles desde la publicación del extracto en el BOP.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Ser una entidad sin ánimo de lucro legalmente constituida.",
+   "Estar inscrita previamente en el Registro Municipal de Asociaciones del Concello de Redondela.",
+   "Estar al corriente de las obligaciones fiscales con el Ayuntamiento y con la Seguridad Social.",
+   "Tener debidamente justificadas subvenciones de anteriores convocatorias."
+  ],
+  "tags": [
+   "servicios sociales",
+   "redondela",
+   "ayudas",
+   "asociaciones",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:25:10.127Z"
+ },
  "iaIntentos": 2
 }

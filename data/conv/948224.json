@@ -1,0 +1,91 @@
+{
+ "id": "948224",
+ "slug": "convocatoria-del-programa-de-formacion-de-practicas-academicas-extracurriculares-948224",
+ "titulo": "Convocatoria del Programa de Formación de Prácticas Académicas Extracurriculares remuneradas en la Universidad de León. 2026/2027.",
+ "organo": "UNIVERSIDAD DE LEÓN",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-14",
+ "finSolicitud": "2027-01-11",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.3",
+   "nombre": "Educación secundaria y educación postsecundaria no terciaria"
+  },
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES413 - León"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 53200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.unileon.es/becas/convocatoria-del-programa-de-formacion-de-practicas-academicas-extracurriculares-0",
+ "urlSede": "https://sede.unileon.es/Sobre_la_Sede/Registro_Electronico",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948224",
+ "documentos": [
+  {
+   "id": "1575012",
+   "nombre": "Convocatoria_practicas_formacion_ule2026_27.report.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575012"
+  },
+  {
+   "id": "1575040",
+   "nombre": "ANEXO_III.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575040"
+  },
+  {
+   "id": "1575035",
+   "nombre": "ANEXO_II.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575035"
+  },
+  {
+   "id": "1575032",
+   "nombre": "ANEXO_I.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575032"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:02.726Z",
+ "ia": {
+  "resumen": "Programa de formación de prácticas académicas extracurriculares remuneradas en dependencias de la Universidad de León. Financia ayudas de hasta 320 euros mensuales durante un máximo de cuatro meses para estudiantes matriculados en grados o másteres de la institución.",
+  "paraQuien": "Estudiantes matriculados en Grado o Máster en la Universidad de León.",
+  "cuantia": "Máximo de 320 € mensuales por estudiante.",
+  "plazo": "Del 14 de diciembre de 2026 al 11 de enero de 2027.",
+  "finSolicitud": "2027-01-11",
+  "requisitos": [
+   "Estar matriculado en Grado o Máster en la Universidad de León durante el curso académico 2026/27.",
+   "Estar al corriente del abono de los precios públicos correspondientes.",
+   "Para estudiantes de Grado, haber superado al menos el 50% de los créditos ECTS y no tener superada la totalidad de los créditos de la titulación al iniciar las prácticas.",
+   "No mantener relación contractual de tipo laboral, de prestación de servicios o asimilable con la Universidad de León."
+  ],
+  "tags": [
+   "universidad",
+   "leon",
+   "practicas",
+   "becas",
+   "empleabilidad",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:17:08.444Z"
+ },
+ "iaIntentos": 0
+}

@@ -53,6 +53,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:05.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Vilanova de Sau ofrece subvenciones para el fomento de la natalidad. Cuenta con un presupuesto total de 510 euros. Está destinada a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "510 euros en total",
+  "plazo": "Desde la publicación en el BOP hasta el último día del año",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con los requisitos establecidos por el Ayuntamiento de Vilanova de Sau"
+  ],
+  "tags": [
+   "natalidad",
+   "ayuntamiento",
+   "barcelona",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:34:47.975Z"
+ },
  "iaIntentos": 0
 }

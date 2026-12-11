@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:13:25.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Zas financia becas de ayuda al estudio para el curso 2026-2027 destinadas a familias con menores recursos económicos del municipio. Se conceden un total de 180 bolsas con cuantías que varían entre los 120 y los 360 euros según el nivel educativo.",
+  "paraQuien": "Personas empadronadas en el Ayuntamiento de Zas que cursen estudios reglados desde primaria hasta la universidad.",
+  "cuantia": "Un total de 29.100 euros repartidos en 180 bolsas: 360 euros para universidad, 180 euros para bachillerato y ciclos superiores, 150 euros para ESO, FP básica y ciclos medios, y 120 euros para primaria.",
+  "plazo": "10 días hábiles desde la publicación del extracto de las bases en el BOP de A Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el Ayuntamiento de Zas, incluida toda la unidad familiar.",
+   "Estar matriculado en el curso escolar 2026-2027 en los niveles educativos subvencionados.",
+   "Cumplir con los requisitos establecidos en el artículo 10 de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "ayudas estudio",
+   "zas",
+   "a coruña"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:25:48.389Z"
+ },
  "iaIntentos": 0
 }

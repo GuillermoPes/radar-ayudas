@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:07.887Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de los Premios Institut d'Estudis de l'Autogovern 2026 para distinguir el mejor artículo en ciencia política y el mejor artículo en derecho público publicados en revistas académicas. Financia dos premios con una dotación económica de 4.000 euros cada uno para personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica autores de artículos académicos en ciencia política o derecho público.",
+  "cuantia": "4.000,00 euros por categoría (8.000,00 euros de presupuesto total máximo)",
+  "plazo": "15 días naturales a partir del día siguiente de la publicación en el DOGC",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de los requisitos para obtener la condición de persona beneficiaria según la Orden PRE/153/2026.",
+   "Presentar un artículo en la categoría de ciencia política o en la de derecho público publicado en revista académica.",
+   "No presentar el mismo artículo a ambas categorías de la convocatoria.",
+   "Aportar el artículo en formato PDF o URL de acceso abierto y, en caso de coautoría, un documento firmado por todos los coautores."
+  ],
+  "tags": [
+   "premios",
+   "investigación",
+   "ciencia política",
+   "derecho público",
+   "cataluña",
+   "universidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:29.980Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:10.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a asociaciones sin ánimo de lucro para financiar programas de protección y adopción de animales abandonados y perdidos en el municipio de Almería durante el año 2026. La cuantía total máxima destinada a esta convocatoria asciende a 20.000 euros, distribuyéndose en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones sin ánimo de lucro de protección animal en Almería.",
+  "cuantia": "20.000,00 euros en total para la convocatoria.",
+  "plazo": "10 días hábiles desde el siguiente a la publicación del extracto de la convocatoria en el BOP de Almería.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida, domiciliada en Almería e inscrita en el Registro de Asociaciones y el Registro Municipal de Entidades Ciudadanas.",
+   "Tener como finalidad estatutaria principal la defensa y protección de los animales.",
+   "Desarrollar la actividad subvencionada en el municipio de Almería.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "almería",
+   "animales",
+   "subvención",
+   "protección animal",
+   "asociaciones",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:48.799Z"
+ },
  "iaIntentos": 0
 }

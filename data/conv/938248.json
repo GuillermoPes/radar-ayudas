@@ -50,6 +50,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:06.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones para la realización de programas de formación profesional en el ámbito laboral dirigidos a trabajadores ocupados en Castilla-La Mancha (Modalidad I). Financia acciones formativas sectoriales, transversales y de cualificación profesional para mejorar la empleabilidad. El presupuesto total asciende a 10.911.000 euros.",
+  "paraQuien": "Entidades de formación públicas o privadas acreditadas y/o inscritas en el Registro Estatal con presencia en Castilla-La Mancha.",
+  "cuantia": "10.911.000,00 euros",
+  "plazo": "Diez días a contar desde el día siguiente al de la publicación de la resolución y extracto en el DOCM.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar acreditado y/o inscrito en el Registro Estatal de Entidades de Formación para las especialidades a impartir con instalaciones en Castilla-La Mancha.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, estatales y regionales, y frente a la Seguridad Social.",
+   "Disponer de instalaciones y recursos humanos suficientes que garanticen la solvencia técnica.",
+   "Haber comunicado e iniciado más del 60 por ciento de las plazas financiadas en los dos años precedentes."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "castilla-la mancha",
+   "subvención",
+   "autónomos",
+   "empresas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:26.202Z"
+ },
  "iaIntentos": 0
 }

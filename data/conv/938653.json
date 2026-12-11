@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:07.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a las Asociaciones de Familias de Alumnos (AFA's) de los centros educativos de Altafulla para financiar proyectos de actividades orientados al fomento de la actividad educativa. El presupuesto total de la convocatoria es de 18.000 euros distribuidos en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones de Familias de Alumnos (AFA's) legalmente constituidas de Altafulla.",
+  "cuantia": "Presupuesto total de 18.000 euros, calculado mediante un reparto mixto a partes iguales y por número de alumnos.",
+  "plazo": "10 días naturales a contar desde el día siguiente de la publicación de la convocatoria en el BOPT.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como entidad sin ánimo de lucro con presencia y base social en Altafulla.",
+   "Presentar el proyecto de la actividad subvencionable y el correspondiente compte justificatiu.",
+   "Estar al corriente de pago de las obligaciones fiscales y tributarias con el Ayuntamiento, Hacienda Estatal y Seguridad Social.",
+   "Ejecutar las actividades objeto de la subvención y justificar su realización."
+  ],
+  "tags": [
+   "educación",
+   "ayudas",
+   "altafulla",
+   "afas",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:29:41.560Z"
+ },
  "iaIntentos": 0
 }

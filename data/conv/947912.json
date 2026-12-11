@@ -1,0 +1,78 @@
+{
+ "id": "947912",
+ "slug": "alcances-2026-subvencion-nominativa-947912",
+ "titulo": "ALCANCES 2026 SUBVENCIÓN NOMINATIVA",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CÁDIZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES612 - Cádiz"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 7000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bopcadiz.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947912",
+ "documentos": [
+  {
+   "id": "1574201",
+   "nombre": "18._DECRETO_FPCUL-00747-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574201"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:14:03.467Z",
+ "ia": {
+  "resumen": "Esta subvención nominativa de la Diputación Provincial de Cádiz financia los premios a la Mejor Dirección de Cortometraje Documental y a la Mejor Dirección de Largometraje Documental en la 58ª edición del Festival de Cine Documental de Cádiz ALCANCES 2026. El importe total asciende a 7.000 euros, repartidos en dos premios de 3.500 euros cada uno.",
+  "paraQuien": "Fundación Municipal de Cultura del Excmo. Ayuntamiento de Cádiz.",
+  "cuantia": "7.000,00 euros en total (3.500 euros por cada uno de los dos premios).",
+  "plazo": "Del 1 de enero de 2026 al 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Cumplir los requisitos de beneficiario previstos en la Ley General de Subvenciones.",
+   "Destinar el importe íntegro de la subvención a financiar los premios indicados del festival ALCANCES 2026.",
+   "Presentar la justificación de los gastos realizados antes del 30 de noviembre de 2026.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cultura",
+   "cine",
+   "cádiz",
+   "premios",
+   "subvención",
+   "documental"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:19:53.041Z"
+ },
+ "iaIntentos": 0
+}

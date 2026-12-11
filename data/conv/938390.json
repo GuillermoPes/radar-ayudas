@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:24.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Alicante convoca cuatro becas de formación en museografía y restauración en el Museo de Bellas Artes de Alicante (MUBAG) para la anualidad 2027. La ayuda financia una beca mensual dirigida a personas tituladas sin actividad económica, con una cuantía de 800 euros mensuales.",
+  "paraQuien": "Personas físicas tituladas universitarias que no desarrollan actividad económica.",
+  "cuantia": "800 euros brutos mensuales por cada beca.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener nacionalidad española o cumplir el Estatuto Básico del Empleado Público y residir en la provincia de Alicante.",
+   "Estar en posesión del Grado en Historia del Arte o del Grado en Conservación y Restauración de Bienes Culturales obtenido a partir del 1 de enero de 2022.",
+   "No haber disfrutado con anterioridad de la misma modalidad de beca en el MUBAG.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "becas",
+   "museografía",
+   "restauración",
+   "alicante",
+   "cultura",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:21.462Z"
+ },
  "iaIntentos": 0
 }

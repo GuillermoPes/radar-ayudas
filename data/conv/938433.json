@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:09.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria regula los premios del concurso infantil de disfraces de Halloween 2026 organizado por el Ayuntamiento de Los Santos de Maimona. Financia con lotes de material escolar a los menores participantes en modalidades individual, pareja o grupo, con una cuantía total de 200,00 euros.",
+  "paraQuien": "Menores escolarizados en los centros educativos de la localidad que participen en el desfile de Halloween.",
+  "cuantia": "200,00 euros en total, repartidos en premios de entre 20,00 y 60,00 euros en lotes de material escolar según modalidad.",
+  "plazo": "Del 29 de octubre de 2026 al 30 de octubre de 2026.",
+  "finSolicitud": "2026-10-30",
+  "requisitos": [
+   "Estar escolarizado en los centros educativos de la localidad.",
+   "Participar en el desfile de Halloween completo, desde su inicio hasta su fin.",
+   "Cumplimentar el formulario de inscripción y el formulario de autorización."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "premios",
+   "infantil",
+   "halloween",
+   "material escolar"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:35:13.066Z"
+ },
  "iaIntentos": 0
 }

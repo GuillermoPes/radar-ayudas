@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:51.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la realización y presentación de una fotografía representativa de Benirredrà para ilustrar el Llibre de Festes de 2026. Está dirigido a personas físicas que no desarrollan actividad económica y ofrece tres premios económicos combinados con la publicación de la imagen.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "300 euros en total repartidos en tres premios: 150 euros para el primer puesto, 100 euros para el segundo y 50 euros para el tercero.",
+  "plazo": "Del 11 de mayo de 2026 al 15 de junio de 2026.",
+  "finSolicitud": "2026-06-15",
+  "requisitos": [
+   "Presentar una única fotografía en formato digital JPG en formato cuadrado o vertical.",
+   "Aportar el título de la obra y la solicitud de inscripción.",
+   "Incluir autorización del padre, madre o tutor legal en caso de menores de edad."
+  ],
+  "tags": [
+   "fotografia",
+   "concurso",
+   "benirredra",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:33:32.663Z"
+ },
  "iaIntentos": 0
 }

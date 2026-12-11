@@ -1,0 +1,76 @@
+{
+ "id": "947826",
+ "slug": "convocatoria-subvenciones-y-bases-especificas-de-premios-para-la-realizacion-de-947826",
+ "titulo": "CONVOCATORIA SUBVENCIONES Y BASES ESPECIFICAS DE PREMIOS PARA LA REALIZACION DE LA 39ª CONVOCATORIA DEL CERTAMEN CULTURAL DE FOROGRAFIA \" JESÚS Y ADAN, 2027\"",
+ "organo": "AYUNTAMIENTO DE ROZAS DE MADRID, LAS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2026-12-11",
+ "finSolicitud": "2027-01-20",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 1400,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.lasrozas.es/juventud/concursos-rozasjooven",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947826",
+ "documentos": [
+  {
+   "id": "1573569",
+   "nombre": "ACUERDO JUNTA GOBIERNO APROBACION BASES OFERTA SIN GLUTEN.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573569"
+  },
+  {
+   "id": "1573568",
+   "nombre": "CONVOCATORIA Y BASES CERTAMEN JESUS Y ADAN 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573568"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:14:07.458Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a establecimientos de restauración en el municipio de Las Rozas de Madrid para la implantación, ampliación o mejora de su oferta sin gluten. El presupuesto total de la convocatoria es de 1.400 euros. Financia actuaciones como formación específica, adquisición de equipamiento y adaptación de procesos.",
+  "paraQuien": "Titulares de establecimientos de restauración abiertos al público ubicados en Las Rozas de Madrid.",
+  "cuantia": "1400 euros",
+  "plazo": "Del 2026-12-11 al 2027-01-20",
+  "finSolicitud": "2027-01-20",
+  "requisitos": [
+   "Disponer de título habilitante para el funcionamiento del establecimiento.",
+   "Tener domicilio fiscal o desarrollar la actividad en Las Rozas de Madrid.",
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar un proyecto de implantación, ampliación o mejora de la oferta sin gluten."
+  ],
+  "tags": [
+   "restauración",
+   "sin gluten",
+   "las rozas",
+   "hostelería",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:20:15.033Z"
+ },
+ "iaIntentos": 0
+}

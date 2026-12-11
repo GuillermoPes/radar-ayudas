@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:36.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Miranda de Ebro financian los estudios para el alumnado matriculado en el Conservatorio y Escuela Municipal de Música durante el curso 2026/2027. Están destinadas a personas físicas que no desarrollan actividad económica y cuentan con un presupuesto total de 5.745 euros.",
+  "paraQuien": "Alumnado matriculado en el Conservatorio y Escuela Municipal de Música de Miranda de Ebro.",
+  "cuantia": "5.745 euros en total para la convocatoria.",
+  "plazo": "Quince días a partir del día siguiente de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado o inscrito en el Curso Académico 2026/2027 del Conservatorio y Escuela Municipal de Música.",
+   "Hallarse al corriente de las obligaciones tributarias y frente a la Seguridad Social y con el Ayuntamiento.",
+   "No haber solicitado ni recibido otras ayudas para la misma finalidad.",
+   "Que el número de viviendas propiedad de la unidad familiar no exceda de la vivienda habitual."
+  ],
+  "tags": [
+   "educación",
+   "música",
+   "ayudas",
+   "becas",
+   "miranda de ebro"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:15.721Z"
+ },
  "iaIntentos": 0
 }

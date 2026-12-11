@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:12.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Castellón convoca las ayudas de la campaña Bono DipuComerç para financiar acciones de promoción del comercio local y de proximidad. El importe total de la convocatoria asciende a 1.973.286,00 euros.",
+  "paraQuien": "Ayuntamientos y Entidades Locales Menores de la provincia de Castellón.",
+  "cuantia": "1.973.286,00 euros de importe total para la convocatoria.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Castellón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser Ayuntamiento o Entidad Local Menor de la provincia de Castellón",
+   "Presentar la solicitud acompañada de la documentación exigida en las bases dentro de plazo"
+  ],
+  "tags": [
+   "castellón",
+   "comercio",
+   "ayuntamiento",
+   "subvención",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:29:56.404Z"
+ },
  "iaIntentos": 0
 }

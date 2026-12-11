@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:13.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención directa concedida por el Ayuntamiento de Benalmádena para financiar la realización del Campeonato de España Cadete Femenino de Hockey. Está destinada a un club deportivo local sin ánimo de lucro y cuenta con un presupuesto de 5.600 euros.",
+  "paraQuien": "Club Hockey Polideportivo Benalmádena",
+  "cuantia": "5.600,00 euros",
+  "plazo": "Del 27 de mayo de 2026 al 28 de mayo de 2026",
+  "finSolicitud": "2026-05-28",
+  "requisitos": [
+   "Presentar solicitud y modelo de declaración jurada de cumplimiento de requisitos",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "Aportar la documentación de la entidad (CIF, estatutos y certificado bancario)",
+   "Presentar memoria detallada del objeto de la subvención"
+  ],
+  "tags": [
+   "deportes",
+   "subvencion directa",
+   "benalmadena",
+   "hockey"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:56.426Z"
+ },
  "iaIntentos": 0
 }

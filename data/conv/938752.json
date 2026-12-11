@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:34.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de San Roque destinada a jóvenes que alcanzan la mayoría de edad para la adquisición de equipos tecnológicos con fines educativos y sociales. Se financia la compra de ordenadores, tablets, impresoras y otros dispositivos TIC con un importe máximo de 500 euros.",
+  "paraQuien": "Jóvenes nacidos en 2008 o 2007 empadronados en San Roque que cursen estudios oficiales.",
+  "cuantia": "Máximo de 500 euros por beneficiario.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación en el BOP de Cádiz.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Obtener la mayoría de edad en 2026 (nacidos en 2008) o haberla obtenido en 2025 (nacidos en 2007) sin haber sido beneficiario anterior.",
+   "Estar empadronado en San Roque con una antigüedad mínima de 12 meses.",
+   "Estar matriculado en organismo público o privado en estudios oficiales.",
+   "No tener deudas tributarias con el Ayuntamiento de San Roque."
+  ],
+  "tags": [
+   "ayudas tic",
+   "jovenes",
+   "san roque",
+   "tecnologia",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:03.399Z"
+ },
  "iaIntentos": 0
 }

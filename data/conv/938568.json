@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:26.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Villena convoca subvenciones destinadas a financiar actividades extraescolares programadas y realizadas por las Asociaciones de Madres y Padres de Alumnos (AMPAS) de centros educativos públicos y concertados durante el curso escolar 2025-2026. La cuantía total del crédito asciende a 21.000 euros, que se distribuirán en función de la puntuación obtenida por los proyectos presentados.",
+  "paraQuien": "Asociaciones de Madres y Padres de Alumnos (AMPAS) de centros educativos públicos y concertados de Villena.",
+  "cuantia": "21.000 euros en total, calculándose la ayuda individual en función de la puntuación obtenida por cada proyecto.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Carecer de ánimo de lucro.",
+   "Estar inscritas en el Registro Municipal de Asociaciones actualizado como AMPAS de centros educativos de Villena.",
+   "Realizar actividades extraescolares entre el 1 de septiembre de 2025 y el 31 de agosto de 2026.",
+   "Presentar la solicitud y la documentación telemáticamente en la sede electrónica del Ayuntamiento de Villena."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "villena",
+   "subvencion",
+   "extraescolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:30:56.155Z"
+ },
  "iaIntentos": 0
 }

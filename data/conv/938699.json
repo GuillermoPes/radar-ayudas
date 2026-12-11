@@ -42,6 +42,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:53.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Manzanares financia actuaciones de cooperación internacional al desarrollo en países en vías de desarrollo. Está dirigida a entidades españolas sin ánimo de lucro y cuenta con un presupuesto global de 26.120,00 euros.",
+  "paraQuien": "Entidades españolas sin ánimo de lucro.",
+  "cuantia": "26.120,00 euros.",
+  "plazo": "Hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones.",
+   "Presentar la solicitud mediante certificado digital en el Registro Telemático del Ayuntamiento."
+  ],
+  "tags": [
+   "cooperación",
+   "desarrollo",
+   "ayuntamiento",
+   "manzanares",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:28:03.469Z"
+ },
  "iaIntentos": 0
 }

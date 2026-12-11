@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:18.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia dos residencias artísticas en Madrid y Bruxelas para creadores durante 2027. Otorga una bolsa económica de 9.500 euros a cada beneficiario para gastos de estancia, transporte y manutención del proyecto.",
+  "paraQuien": "Artistas, comisarios e investigadores de proyectos artísticos mayores de edad vinculados a Pontevedra.",
+  "cuantia": "9.500,00 euros por beneficiario.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación en la BDNS y extracto en el BOPPO.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Tener un mínimo de 18 años.",
+   "Ser comisarios, artistas creadores o investigadores de proyectos artísticos.",
+   "Nacer en la provincia de Pontevedra o tener en ella la residencia habitual.",
+   "Presentar un proyecto artístico original, inédito y redactado en gallego o castellano."
+  ],
+  "tags": [
+   "arte",
+   "cultura",
+   "residencia artistica",
+   "pontevedra",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:40:17.710Z"
+ },
  "iaIntentos": 0
 }

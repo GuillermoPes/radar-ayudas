@@ -1,0 +1,71 @@
+{
+ "id": "947961",
+ "slug": "ayudas-2027-a-titulares-de-cotos-sociales-de-caza-que-realicen-actuaciones-de-947961",
+ "titulo": "Ayudas 2027 a titulares de cotos sociales de caza que realicen actuaciones de mantenimiento, conservación y mejora de los recursos cinegéticos en la CA de Extremadura convocadas por Resolución de 30 de noviembre de 2026",
+ "organo": "DIRECCIÓN GENERAL DE CAZA, PESCA, ACUICULTURA, TAUROMAQUIA Y MEDIO NATURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a publicación en doe",
+ "textoFin": "20 días hábiles desde siguiente a publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.7",
+   "nombre": "Caza, captura de animales y servicios relacionados"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2025/1410o/25040096.pdf",
+ "urlSede": "https://www.juntaex.es/w/0667723",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947961",
+ "documentos": [
+  {
+   "id": "1574418",
+   "nombre": "Segunda convocatoria de ayudas a cotos de caza en Extremadura Resolución  de 30 de noviembre de 2026.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574418"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:59.469Z",
+ "ia": {
+  "resumen": "Ayudas para financiar actuaciones de mantenimiento, conservación y mejora de los recursos cinegéticos en cotos de caza de Extremadura. Dirigidas a sociedades locales de cazadores y titulares de cotos privados. Cuentan con un presupuesto total de 300.000 euros.",
+  "paraQuien": "Sociedades locales de cazadores y titulares de cotos privados de caza en Extremadura.",
+  "cuantia": "300.000 euros",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación en el DOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social",
+   "El coto de caza debe tener autorización en vigor y no tener suspendidos sus aprovechamientos cinegéticos",
+   "Las sociedades locales de cazadores deben estar inscritas en su registro correspondiente",
+   "Aportar plano con cartografía SIGPAC del lugar de ejecución"
+  ],
+  "tags": [
+   "caza",
+   "extremadura",
+   "subvencion",
+   "medio natural",
+   "cotos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:23:58.690Z"
+ },
+ "iaIntentos": 0
+}

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:35.884Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva del Ayuntamiento de Jumilla para fomentar actividades de asociaciones sin ánimo de lucro con fines sociales y sociosanitarios. El presupuesto total asciende a 45.000 euros divididos en dos líneas de ayuda para proyectos en el municipio.",
+  "paraQuien": "Asociaciones sin ánimo de lucro con fines sociales y sociosanitarios inscritas en el Registro Municipal de Asociaciones de Jumilla.",
+  "cuantia": "Línea A: hasta 3.000 euros. Línea B: hasta 7.000 euros.",
+  "plazo": "Cinco días hábiles desde su publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituida como persona jurídica sin ánimo de lucro con fines sociales.",
+   "Estar inscrita en el Registro Municipal de Asociaciones y colectivos del Ayuntamiento de Jumilla.",
+   "Desarrollar los proyectos o actividades exclusivamente en el municipio de Jumilla.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "social",
+   "sociosanitario",
+   "asociaciones",
+   "jumilla",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:37:07.109Z"
+ },
  "iaIntentos": 0
 }

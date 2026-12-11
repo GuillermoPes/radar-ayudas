@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:04.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la contratación de servicios de asistencia técnica para la actualización de la contabilidad municipal en pequeños ayuntamientos y EATIM de la provincia de Toledo. Está dirigida a entidades locales con menos de 3.000 habitantes que presenten retrasos contables. Las ayudas cubren hasta el 100% del presupuesto con límites según población dentro de una dotación total de 120.000 euros.",
+  "paraQuien": "Ayuntamientos y Entidades Locales Menores de la provincia de Toledo con menos de 3.000 habitantes.",
+  "cuantia": "Hasta el 100% del presupuesto presentado, con importes máximos según tramos de población que van desde 1.980,00 euros para menos de 100 habitantes hasta 7.632,00 euros para poblaciones entre 1.001 y 3.000 habitantes.",
+  "plazo": "Ocho días hábiles contados desde el día siguiente a la publicación del extracto de las Bases en el Boletín Oficial de la Provincia de Toledo.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Acreditar no tener actualizada la contabilidad municipal a la fecha de publicación de la convocatoria en el BOP de Toledo.",
+   "Haber justificado debidamente subvenciones anteriores de la misma finalidad o haber formalizado su renuncia.",
+   "No cambiar de programa o herramienta tecnológica de gestión contable durante el periodo de ejecución, salvo el facilitado gratuitamente por la Diputación de Toledo.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y de obligaciones por reintegro de subvenciones."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "contabilidad",
+   "toledo",
+   "subvencion",
+   "asistencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:18.400Z"
+ },
  "iaIntentos": 0
 }

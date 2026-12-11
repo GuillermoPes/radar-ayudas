@@ -53,6 +53,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:58.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Vilanova de Sau para sufragar gastos de sepelio, destinada a personas físicas que no desarrollan actividad económica. El presupuesto total de la convocatoria es de 1.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1.000 euros de presupuesto total.",
+  "plazo": "Desde la publicación en el BOP hasta el último día del año.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Pertenecer al colectivo de personas físicas beneficiarias"
+  ],
+  "tags": [
+   "sepelio",
+   "ayuntamiento",
+   "vilanova de sau",
+   "social"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:34:12.961Z"
+ },
  "iaIntentos": 0
 }

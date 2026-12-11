@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:19.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Tobarra financia actividades culturales realizadas entre el 1 de septiembre de 2025 y el 31 de agosto de 2026. Está dirigida a asociaciones, entidades culturales, hermandades y cofradías del municipio. El presupuesto total asciende a 10.000 euros.",
+  "paraQuien": "Asociaciones y entidades culturales, hermandades y cofradías del municipio de Tobarra.",
+  "cuantia": "10.000,00 €",
+  "plazo": "Diez días desde la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a asociaciones y entidades culturales, hermandades y cofradías del municipio de Tobarra.",
+   "Haber realizado actividades culturales entre el 1 de septiembre de 2025 y el 31 de agosto de 2026."
+  ],
+  "tags": [
+   "cultura",
+   "tobarra",
+   "subvencion",
+   "ayuntamiento",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:30:26.483Z"
+ },
  "iaIntentos": 0
 }

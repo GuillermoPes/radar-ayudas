@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:59.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Cornellà de Llobregat financia la contratación de personas en paro dentro del proyecto Ocúpame 6+6 para el ejercicio 2027. Está dirigida a pymes y personas físicas que desarrollen actividad económica y cuenta con un presupuesto total de 142.500 euros.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica.",
+  "cuantia": "142.500 euros de presupuesto total para la convocatoria.",
+  "plazo": "Depende de la fecha de inicio del contrato, siendo como máximo de 20 o 30 días naturales según el caso tras la publicación o contratación.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos establecidos en las bases reguladoras aprobadas al efecto.",
+   "Contratos iniciados entre el 1 de octubre de 2026 y el 30 de septiembre de 2027."
+  ],
+  "tags": [
+   "subvencion",
+   "empleo",
+   "cornellano",
+   "pymes",
+   "contratacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:00.089Z"
+ },
  "iaIntentos": 0
 }

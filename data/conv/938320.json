@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:44.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a clubes deportivos representativos de Arona con equipos séniors en competición federada de fútbol para la temporada 2026-2027. Financia actividades deportivas oficiales con un presupuesto total de 89.300 euros.",
+  "paraQuien": "Clubes deportivos representativos de Arona con equipos séniors en competición federada de fútbol.",
+  "cuantia": "89.300,00 euros en total.",
+  "plazo": "10 días hábiles a partir de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede oficial en el municipio de Arona con una antigüedad superior a 2 años.",
+   "Que el equipo juegue como local y posea su sede social en Arona.",
+   "Pertenecer o permanecer en las competiciones de liga por logros directos y no por compras o fusiones.",
+   "Estar al corriente en las obligaciones fiscales y con la seguridad social."
+  ],
+  "tags": [
+   "deportes",
+   "fútbol",
+   "subvención",
+   "arona",
+   "clubes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:37:50.956Z"
+ },
  "iaIntentos": 0
 }

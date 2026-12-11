@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:30.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de 14 becas de alojamiento y 14 becas de transporte para jóvenes universitarios empadronados en Alcázar de San Juan. Financia los gastos de alquiler de vivienda (170 euros mensuales durante 9 meses) o el transporte público para estudios de grado durante el curso 2026-2027.",
+  "paraQuien": "Jóvenes universitarios empadronados en Alcázar de San Juan que cursan estudios de grado fuera de la localidad.",
+  "cuantia": "1.530 € por beca de alojamiento (170 €/mes durante 9 meses) y 200 € en pago único para las becas de transporte.",
+  "plazo": "20 días naturales a partir del día siguiente a la publicación en el B.O.P. de Ciudad Real.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Alcázar de San Juan o EATIM de Cinco Casas junto con al menos uno de los progenitores con una antigüedad mínima de dos años.",
+   "Tener cumplidos 18 años de edad a 31 de diciembre de 2026.",
+   "Estar matriculado con un mínimo de 50 créditos en enseñanzas universitarias de grado.",
+   "Cumplir con los umbrales de ingresos económicos de la unidad familiar establecidos en la convocatoria."
+  ],
+  "tags": [
+   "becas",
+   "universitarios",
+   "alojamiento",
+   "transporte",
+   "alcázar de san juan",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:46.953Z"
+ },
  "iaIntentos": 0
 }

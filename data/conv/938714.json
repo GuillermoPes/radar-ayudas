@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:49.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Campaña de dinamización del comercio local de Muro que sortea 20 premios por el valor del tiquet de compra con un máximo de 50 euros cada uno. Está dirigida a clientes que realicen compras superiores a 20 euros en los establecimientos adheridos durante el periodo establecido. El presupuesto total destinado a los premios asciende a 1.000 euros.",
+  "paraQuien": "Personas físicas que realizan compras en los comercios locales adheridos de Muro.",
+  "cuantia": "20 premios por el valor del tiquet de compra con una cuantía máxima de 50 euros cada uno, hasta un total de 1.000 euros.",
+  "plazo": "Del 9 al 22 de noviembre de 2026 para depositar las butlletas.",
+  "finSolicitud": "2026-11-22",
+  "requisitos": [
+   "Realizar compras superiores a 20 euros en los comercios adheridos.",
+   "Entregar la butlleta en buen estado con el tiquet de compra grapat y las datos solicitados.",
+   "Depositar la butlleta en la urna habilitada en el Ayuntamiento antes del 23 de noviembre a las 9:59 horas."
+  ],
+  "tags": [
+   "comercio local",
+   "muro",
+   "mallorca",
+   "sorteo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:47.472Z"
+ },
  "iaIntentos": 0
 }

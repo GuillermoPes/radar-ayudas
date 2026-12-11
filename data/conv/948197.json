@@ -1,0 +1,72 @@
+{
+ "id": "948197",
+ "slug": "bases-especificas-reguladoras-de-subvenciones-gastos-en-servicios-veterinarios-948197",
+ "titulo": "BASES ESPECÍFICAS REGULADORAS DE SUBVENCIONES: GASTOS EN SERVICIOS VETERINARIOS EN EXPLOTACIONES GANADERAS 2026",
+ "organo": "CABILDO INSULAR DE HIERRO, EL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES703 - El Hierro"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 10000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "elhierro.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948197",
+ "documentos": [
+  {
+   "id": "1575005",
+   "nombre": "20261209_Otros_Anuncio Aprobación Bases específicas reguladoras de subvenciones gastos en servicios veterinarios en explotaciones ganaderas 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575005"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:06.478Z",
+ "ia": {
+  "resumen": "Esta subvención financia los gastos en servicios veterinarios, tratamientos y urgencias en explotaciones ganaderas de El Hierro. Está dirigida a autónomos y empresas titulares de explotaciones en la isla. La cuantía cubre hasta el 100% de los costes subvencionables con un límite de 1.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas titulares de explotaciones ganaderas en la isla de El Hierro.",
+  "cuantia": "Hasta el 100% de los gastos subvencionables con un límite máximo de 1.000,00 euros por beneficiario y unidad productiva.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación de las bases específicas en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta y actualizado en el Registro de Explotaciones Ganaderas (REGA).",
+   "Tener los animales correctamente identificados e inscritos en el RIIA.",
+   "Disponer de facturas de servicios veterinarios colegiados con desglose pormenorizado.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ganaderia",
+   "veterinaria",
+   "el hierro",
+   "subvencion",
+   "ayudas",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:17:12.533Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "948018",
+ "slug": "gc-convocatoria-anticipada-de-subvenciones-para-minimizar-las-perdidas-debidas-a-948018",
+ "titulo": "GC CONVOCATORIA ANTICIPADA DE SUBVENCIONES PARA MINIMIZAR LAS PÉRDIDAS DEBIDAS A LA AFECTACIÓN DE PAPA POR POLILLA\tGUATEMALTECA (Tecia solanivora) Y PARA LA ADOPCIÓN DE MEDIDAS PARA EL CONTROL\tDE DICHA\tPLAGA EN\tGRAN CANARIA 2027.",
+ "organo": "CABILDO INSULAR DE GRAN CANARIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-17",
+ "finSolicitud": "2027-01-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES705 - Gran Canaria"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 340000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://cabildogc.grancanaria.com/documents/10180/11297340/Ordenanza+General+de+Subvenciones+del+Cabildo+de+Gran+Canaria/33077d88-3822-4049-bca7-af8199d49ef4",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948018",
+ "documentos": [
+  {
+   "id": "1574561",
+   "nombre": "CONVOCATORIA POLILLA 2027 DEFINITIVA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574561"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:48.454Z",
+ "ia": {
+  "resumen": "Esta subvención del Cabildo de Gran Canaria financia medidas para minimizar las pérdidas por la polilla guatemalteca en el cultivo de papa, incluyendo la retirada de producto afectado, la rotación de cultivos y la adquisición de trampas y feromonas. Está dirigida a titulares de explotaciones agrícolas en la isla y cuenta con un presupuesto total de 340.000 euros.",
+  "paraQuien": "Titulares de explotaciones agrícolas en Gran Canaria que cultiven papas.",
+  "cuantia": "340.000,00 euros con importes máximos según línea (hasta 15.000 euros por beneficiario en Línea A, 100% de coste en Línea B y 75% en Línea C).",
+  "plazo": "Dos meses contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP de Las Palmas.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Ser titular en régimen de propiedad o arrendamiento de una explotación agrícola en Gran Canaria.",
+   "Estar al corriente de obligaciones fiscales y con la Seguridad Social, así como con el Cabildo.",
+   "Tener una superficie total dedicada al cultivo de papas igual o superior a 1.000 metros cuadrados para las líneas B y C.",
+   "Disponer de inscripción en el REAC o haber solicitado las ayudas por superficie de papa de mesa."
+  ],
+  "tags": [
+   "agricultura",
+   "gran canaria",
+   "subvencion",
+   "polilla guatemalteca",
+   "papa",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:19:34.170Z"
+ },
+ "iaIntentos": 0
+}

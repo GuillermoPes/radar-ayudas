@@ -1,0 +1,75 @@
+{
+ "id": "948203",
+ "slug": "resolucion-de-9-12-2026-de-convocatoria-de-premios-para-la-promocion-de-la-948203",
+ "titulo": "Resolución de 9/12/2026, de convocatoria de premios para la promoción de la excelencia académica de estudios de grado, curso 2025-2026.",
+ "organo": "SECRETARÍA AUTONÓMICA DE UNIVERSIDADES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-07-31",
+ "finSolicitud": "2026-08-31",
+ "textoInicio": "Día siguiente a su publicación en el DOGV",
+ "textoFin": "10 días hábiles contados a partir des día siguiente a la publicación en el DOGV",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 800000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/datos/2022/09/06/pdf/2022_7850.pdf",
+ "urlSede": "https://www.gva.es/va/inicio/procedimientos?id_proc=116337&version=amp",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948203",
+ "documentos": [
+  {
+   "id": "1575022",
+   "nombre": "RESOLUCION PREMIOS_25-26_rev_26-010260_trad_id_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575022"
+  },
+  {
+   "id": "1575021",
+   "nombre": "RESOLUCION PREMIOS_25-26_rev_id_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575021"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:05.457Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia premios destinados a promover la excelencia académica de los mejores expedientes de grado en universidades públicas y centros de enseñanzas artísticas superiores de la Comunitat Valenciana. Otorga una dotación individualizada de 3.000 euros por beneficiario junto con un diploma acreditativo. El presupuesto global máximo asciende a 800.000 euros.",
+  "paraQuien": "Estudiantes que han concluido estudios de grado en universidades públicas de la Comunitat Valenciana o en centros adscritos a la ISEACV durante el curso académico 2025-2026.",
+  "cuantia": "3.000 euros por premio con una cuantía individualizada.",
+  "plazo": "10 días hábiles contados a partir del día siguiente a la publicación en el DOGV.",
+  "finSolicitud": "2026-08-31",
+  "requisitos": [
+   "Haber finalizado los estudios de grado en las universidades públicas de la Comunitat Valenciana o centros adscritos a la ISEACV en el curso académico 2025-2026.",
+   "Haber cursado los estudios dentro de los años establecidos en el plan de estudios correspondiente.",
+   "No estar en posesión previa de una titulación universitaria oficial o título correspondiente a enseñanzas artísticas superiores."
+  ],
+  "tags": [
+   "educacion",
+   "premios",
+   "universidad",
+   "excelencia",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:21:46.348Z"
+ },
+ "iaIntentos": 0
+}

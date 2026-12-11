@@ -127,6 +127,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:09.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian inversiones destinadas a paliar los efectos de los incendios y fomentar la reactivación económica en la Sierra Oeste de la Comunidad de Madrid. Van dirigidas a autónomos y empresas que desarrollan su actividad en la zona afectada. La cuantía cubre el 100 por cien de los gastos subvencionables hasta un máximo de 100.000 euros por beneficiario.",
+  "paraQuien": "Personas físicas, jurídicas y otras entidades sin personalidad jurídica que desarrollen una actividad económica en los municipios afectados de la Sierra Oeste de Madrid.",
+  "cuantia": "El 100% de los gastos subvencionables con un límite máximo de 100.000 euros por beneficiario.",
+  "plazo": "Veinte días hábiles a partir del día hábil siguiente al de la publicación del extracto en el BOCM.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Desarrollar una actividad económica en alguno de los municipios relacionados en el Anexo de las normas reguladoras.",
+   "Haber iniciado la actividad con anterioridad al 23 de julio de 2026.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social y no tener deudas en período ejecutivo con la Hacienda de la Comunidad de Madrid.",
+   "No encontrarse incurso en las prohibiciones del artículo 13.2 de la Ley 38/2003, General de Subvenciones."
+  ],
+  "tags": [
+   "incendios",
+   "sierra oeste",
+   "madrid",
+   "autónomos",
+   "pymes",
+   "inversión"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:44.255Z"
+ },
  "iaIntentos": 0
 }

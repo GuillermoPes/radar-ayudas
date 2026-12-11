@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:20.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Formentera financia programas de deportes para el año 2026 con un presupuesto total de 80.000 euros. Está destinada a clubs y asociaciones sin ánimo de lucre para fomentar la actividad federada y las escuelas deportivas.",
+  "paraQuien": "Clubs y asociaciones deportivas sin ánimo de lucre de Formentera.",
+  "cuantia": "80.000 euros en total (65.000 euros para la Línia 1 y 15.000 euros para la Línia 2).",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidos e inscritos en el Registro de Entidades Deportivas del Govern Balear.",
+   "Tener su domicilio social y realizar las actividades en Formentera.",
+   "Haber justificado debidamente ayudas anteriores concedidas por el Consell Insular de Formentera.",
+   "No tener abierto ningún expediente sancionador en trámite con el Consell de Formentera o la federación correspondiente."
+  ],
+  "tags": [
+   "deportes",
+   "formentera",
+   "subvencion",
+   "clubs deportivos",
+   "asociaciones",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:40:22.658Z"
+ },
  "iaIntentos": 0
 }

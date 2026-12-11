@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:53.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la ejecución de Talleres Mixtos de Empleo y Formación en Ceuta para mejorar la empleabilidad de personas desempleadas. Está dirigida a entidades sin ánimo de lucro y cubre costes salariales, de formación y funcionamiento mediante una aportación total de 482.000 euros.",
+  "paraQuien": "Asociaciones, fundaciones y otras entidades sin ánimo de lucro con domicilio en Ceuta.",
+  "cuantia": "482.000 euros (presupuesto total de la convocatoria).",
+  "plazo": "15 días naturales a partir del día siguiente al de la publicación de la convocatoria en el BOCCE.",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Estar válidamente constituida, inscrita en el registro correspondiente y tener domicilio en Ceuta.",
+   "Estar inscrita como centro de formación y tener capacidad para formalizar contratos de formación en alternancia.",
+   "No hallarse incursa en las prohibiciones para obtener la condición de beneficiario de subvenciones."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "ceuta",
+   "fse+",
+   "subvención",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:33:49.058Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:16.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de cinco premios para pósteres científicos sobre investigación en violencia de género realizada en la Universidad de Castilla-La Mancha. Va dirigida a personal docente, investigador o de investigación de la UCLM. Cada premio cuenta con una dotación de 250 euros brutos.",
+  "paraQuien": "Personal docente e investigador (PDI) o personal de investigación (PI) de la UCLM.",
+  "cuantia": "250 euros brutos por cada uno de los cinco premios.",
+  "plazo": "Desde el 27 de octubre de 2026 hasta las 23:59 h del 10 de noviembre de 2026.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Ser personal docente e investigador (PDI) o personal de investigación (PI) de la UCLM en activo al cierre del plazo.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones legales, tributarias y con la Seguridad Social.",
+   "Presentar un póster científico en formato DIN A0 vertical sobre la investigación de la tesis doctoral."
+  ],
+  "tags": [
+   "violencia de género",
+   "investigación",
+   "uclm",
+   "premios",
+   "póster científico",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:40:08.803Z"
+ },
  "iaIntentos": 0
 }

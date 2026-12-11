@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:22.910Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Santa Úrsula financia los gastos derivados de la preparación y participación en competiciones oficiales de deportistas locales. Va dirigida a personas físicas empadronadas y federadas en el municipio. El presupuesto total de la convocatoria es de 16.000 euros.",
+  "paraQuien": "Deportistas federados empadronados en el municipio de Santa Úrsula.",
+  "cuantia": "16.000 euros en total para la convocatoria.",
+  "plazo": "20 días naturales a partir del día siguiente al de la publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar federado en cualquier disciplina deportiva y haber participado en competiciones oficiales entre el 1 de septiembre de 2025 y el 31 de agosto de 2026.",
+   "Ser residente y estar empadronado en el municipio de Santa Úrsula con una antigüedad mínima de 1 año.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social o regímenes alternativos, así como con el Ayuntamiento.",
+   "Haber justificado en su totalidad las subvenciones anteriores concedidas por el Ayuntamiento de Santa Úrsula."
+  ],
+  "tags": [
+   "deportes",
+   "santa úrsula",
+   "subvención",
+   "competición",
+   "deportista",
+   "tenerife"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:26:36.117Z"
+ },
  "iaIntentos": 0
 }

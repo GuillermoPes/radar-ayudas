@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:34.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Los Llanos de Aridane financia a deportistas locales con resultados relevantes en competiciones oficiales. El presupuesto total es de 25.000 euros y la cuantía individual se calcula según una fórmula basada en los puntos obtenidos en competiciones regionales, nacionales e internacionales.",
+  "paraQuien": "Deportistas personas físicas residentes empadronadas en Los Llanos de Aridane.",
+  "cuantia": "Importe total máximo de 25.000 euros, distribuido según puntuación obtenida en competiciones.",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener vecindad administrativa en Los Llanos de Aridane a la fecha de inicio del plazo de solicitudes.",
+   "Estar en posesión de la licencia federativa en el año inmediatamente anterior.",
+   "Haber participado en competiciones oficiales de carácter individual o por parejas obteniendo resultados puntuables.",
+   "Obtener una puntuación total igual o superior a 10 puntos."
+  ],
+  "tags": [
+   "deportistas",
+   "subvencion",
+   "los llanos de aridane",
+   "competicion",
+   "deporte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:37:03.200Z"
+ },
  "iaIntentos": 0
 }

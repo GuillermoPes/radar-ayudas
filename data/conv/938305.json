@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:54.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el desarrollo de deporte federado de base en especialidades polideportivas para la temporada 2026-2027. Está dirigida a clubes deportivos del municipio de Arona con una antigüedad superior a dos años. Cuenta con un presupuesto total de 416.700 euros.",
+  "paraQuien": "Clubes deportivos con sede oficial en Arona y más de dos años de antigüedad.",
+  "cuantia": "416.700,00 €",
+  "plazo": "10 días hábiles a partir de la publicación de la convocatoria en el Boletín Oficial de la Provincia",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede oficial en el municipio de Arona con una antigüedad superior a dos años.",
+   "Poseer deporte federado de base en especialidades polideportivas distintas a lucha canaria y modalidades de fútbol especificadas.",
+   "No tener pendiente la justificación de otras subvenciones vencidas.",
+   "No estar afectado por suspensión o inhabilitación debido a sanción disciplinaria firme."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "arona",
+   "clubes",
+   "base",
+   "tenerife"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:42.317Z"
+ },
  "iaIntentos": 0
 }

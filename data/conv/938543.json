@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:34.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Jumilla convoca subvenciones en régimen de concurrencia competitiva dirigidas a asociaciones de vecinos para financiar proyectos de participación ciudadana, actividades y la adquisición de bienes inventariables. El presupuesto total de la convocatoria asciende a 25.000 euros, con límites específicos por ayuda según la línea solicitada.",
+  "paraQuien": "Asociaciones de vecinos del municipio de Jumilla.",
+  "cuantia": "Hasta 3.000 euros para la línea A y hasta 1.000 euros para la línea B, con un límite máximo por beneficiario de 4.000 euros.",
+  "plazo": "Cinco días hábiles desde su publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro de Asociaciones de vecinos de la Región de Murcia.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar el modelo normalizado de solicitud acompañado del proyecto de actividades o de la documentación específica requerida.",
+   "No estar incursas en ninguna de las prohibiciones para obtener la condición de beneficiarias de subvenciones públicas."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "jumilla",
+   "asociaciones",
+   "vecinos",
+   "subvencion",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:31:24.648Z"
+ },
  "iaIntentos": 0
 }

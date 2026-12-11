@@ -125,6 +125,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:17.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de inversión empresarial para la puesta en marcha, mejora o ampliación de actividades económicas en la provincia de Soria. Va dirigida a autónomos y pequeñas empresas con centro de trabajo en municipios sorianos (excluida la capital). La ayuda cubre el 35% de la inversión subvencionable, calculada sobre un máximo de 20.000 euros.",
+  "paraQuien": "Autónomos y pequeñas empresas con centro de trabajo en la provincia de Soria (excluida la capital).",
+  "cuantia": "Subvención del 35% de la inversión subvencionable, tomando como máximo los primeros 20.000 euros de inversión (el monto total no puede ser inferior a 4.000 euros IVA incluido).",
+  "plazo": "Un mes a contar desde el día siguiente a la publicación del extracto de las bases en el BOP de Soria.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Tener el centro de trabajo ubicado en la provincia de Soria, excluida la capital.",
+   "Realizar una inversión total no inferior a 4.000 euros (IVA incluido), considerándose subvencionables los primeros 20.000 euros.",
+   "Iniciar las inversiones subvencionables entre el 1 de enero de 2026 y el 31 de marzo de 2027.",
+   "Mantener en funcionamiento la inversión durante cinco años como mínimo desde el momento de la puesta en marcha."
+  ],
+  "tags": [
+   "soria",
+   "autónomos",
+   "pymes",
+   "inversión",
+   "emprendimiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:35:57.445Z"
+ },
  "iaIntentos": 0
 }

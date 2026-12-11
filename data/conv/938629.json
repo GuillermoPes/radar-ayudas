@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:13.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ondara ofrece ayudas económicas individuales para fomentar la práctica deportiva de personas de 18 años o menos durante la temporada 2026/2027. La subvención financia gastos de inscripción, cuotas periódicas y licencias deportivas en clubes locales adheridos. El presupuesto total asciende a 5.000,00 euros.",
+  "paraQuien": "Familias con personas de 18 años o menos inscritas en asociaciones o clubes deportivos de Ondara para la temporada 2026/2027.",
+  "cuantia": "50,00 euros por cada persona deportista, con posibilidad de prorrateo si el crédito total es insuficiente.",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación del extracto en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener 18 años o menos en la fecha de finalización del plazo de presentación de solicitudes.",
+   "Estar empadronadas y tener la residencia habitual en el municipio de Ondara.",
+   "No superar los límites de ingresos brutos anuales de la unidad familiar en función del IPREM de 2025.",
+   "Estar inscritas en una asociación o club deportivo con domicilio social en Ondara y convenio vigente con el Ayuntamiento para la temporada 2026/2027."
+  ],
+  "tags": [
+   "deporte",
+   "ayudas familiares",
+   "ondara",
+   "subvencion",
+   "infancia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:30:01.733Z"
+ },
  "iaIntentos": 0
 }

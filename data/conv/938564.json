@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:28.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alguazas convoca subvenciones dirigidas a jóvenes deportistas de la localidad para financiar gastos derivados de su actividad deportiva durante 2026. El presupuesto total de la convocatoria asciende a 2.500 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Jóvenes deportistas del municipio de Alguazas de categoría sub-23 (nacidos en 2003 o años posteriores).",
+  "cuantia": "Importe máximo total de la convocatoria de 2.500,00 euros.",
+  "plazo": "10 días naturales a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Región de Murcia (BORM).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de licencia federativa correspondiente a la actividad deportiva.",
+   "Estar al corriente de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Estar empadronado en Alguazas con una antigüedad mínima de un año.",
+   "No haber recibido en el año anterior otra subvención del Ayuntamiento de Alguazas en supuestos de incompatibilidad."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "alguazas",
+   "jovenes",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:31:00.134Z"
+ },
  "iaIntentos": 0
 }

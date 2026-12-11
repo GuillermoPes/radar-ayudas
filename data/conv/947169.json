@@ -5,8 +5,8 @@
  "organo": "SECRETARÍA AUTONÓMICA DE CULTURA",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-07",
- "inicioSolicitud": "2026-12-14",
- "finSolicitud": "2026-12-28",
+ "inicioSolicitud": "2026-12-15",
+ "finSolicitud": "2026-12-29",
  "textoInicio": "Día siguiente a la publicación en el DOGV",
  "textoFin": null,
  "abierto": false,
@@ -38,39 +38,40 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947169",
  "documentos": [
   {
-   "id": "1571279",
+   "id": "1574790",
    "nombre": "22. DOGV núm. 10161 de 29.07.25 Resolución de 24 jul. BBRR.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571279"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574790"
   },
   {
-   "id": "1571278",
+   "id": "1574789",
    "nombre": "22. DOGV núm. 10161 de 29.07.25 Resolución de 24 jul. BBRR.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571278"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574789"
   }
  ],
  "ingestadoEn": "2026-12-07T17:22:12.275Z",
  "ia": {
-  "resumen": "Esta convocatoria financia la organización de proyectos culturales y artísticos, así como la preservación de tradiciones populares en la Comunitat Valenciana. Va dirigida a personas jurídicas sin ánimo de lucro y cuenta con un presupuesto total de 1.004.000 euros para apoyar la cultura y el patrimonio local.",
+  "resumen": "Esta convocatoria financia la organización de proyectos culturales y artísticos, así como la preservación de las tradiciones populares en la Comunidad Valenciana. Va dirigida a personas jurídicas sin ánimo de lucro y entidades que cumplan los requisitos específicos. Cuenta con un presupuesto total de 1.004.000 euros.",
   "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades sin ánimo de lucro.",
-  "cuantia": "1.004.000 euros de presupuesto global, con un importe máximo individualizado a determinar en la convocatoria.",
-  "plazo": "Del 14 de diciembre de 2026 al 28 de diciembre de 2026.",
-  "finSolicitud": "2026-12-28",
+  "cuantia": "1.004.000 euros de presupuesto total, con importe máximo individualizado según convocatoria.",
+  "plazo": "Del 15 de diciembre de 2026 al 29 de diciembre de 2026.",
+  "finSolicitud": "2026-12-29",
   "requisitos": [
    "Estar legalmente constituidas y tener domicilio fiscal o sede en la Comunitat Valenciana.",
-   "Estar al corriente en las obligaciones tributarias y frente a la Seguridad Social.",
-   "Estar al corriente en el pago de obligaciones por reintegro de subvenciones.",
-   "No incurrir en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No incurrir en las prohibiciones para obtener la condición de beneficiario de la Ley General de Subvenciones.",
+   "Obtener una puntuación mínima de 12 puntos según los criterios de baremación establecidos."
   ],
   "tags": [
    "cultura",
    "tradiciones",
-   "valencia",
    "subvencion",
+   "comunidad valenciana",
+   "asociaciones",
    "arte"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-07T17:35:06.281Z"
+  "generadoEn": "2026-12-11T22:21:30.144Z"
  },
  "iaIntentos": 0
 }

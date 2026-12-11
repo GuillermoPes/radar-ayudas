@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:38.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Ávila convoca subvenciones dirigidas a ayuntamientos para financiar el suministro de agua potable con cisternas ante problemas de abastecimiento. Se financia el 80% del gasto realizado entre octubre de 2025 y agosto de 2026, con un presupuesto total de 50.000 euros.",
+  "paraQuien": "Ayuntamientos de menos de 20.000 habitantes de la provincia de Ávila que sufran problemas de abastecimiento de agua.",
+  "cuantia": "El 80% del gasto subvencionable, hasta un precio máximo de 16,50 euros por metro cúbico IVA incluido.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un ayuntamiento de menos de 20.000 habitantes en la provincia de Ávila.",
+   "Sufrir problemas de abastecimiento de agua para consumo humano por falta de caudal, averías u otras causas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud y la documentación requerida a través de la sede electrónica de la Diputación de Ávila."
+  ],
+  "tags": [
+   "agua",
+   "ayuntamientos",
+   "avila",
+   "subvencion",
+   "sequia",
+   "suministro"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:37:20.858Z"
+ },
  "iaIntentos": 0
 }

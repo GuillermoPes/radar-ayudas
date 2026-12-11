@@ -1,0 +1,87 @@
+{
+ "id": "947969",
+ "slug": "bases-reguladoras-y-convocatoria-de-los-bonos-para-la-compra-en-los-947969",
+ "titulo": "Bases reguladoras y convocatoria de los bonos para la compra en los establecimientos comerciales, hosteleros y de servicios de la localidad de Irura.",
+ "organo": "AYUNTAMIENTO DE IRURA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Argitaratu eta hurrengo egunetik hasita / Desde el dia siguiente de la fecha de publicación",
+ "textoFin": "5 lanegun / 5 dias habiles",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 5000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.irura.eus/eu/hasiera",
+ "urlSede": "https://www.irura.eus/eu",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947969",
+ "documentos": [
+  {
+   "id": "1574427",
+   "nombre": "Erosketa bonoen oinarriak GAZTELANIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574427"
+  },
+  {
+   "id": "1574429",
+   "nombre": "Eranskinak batera CAST.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574429"
+  },
+  {
+   "id": "1574430",
+   "nombre": "Eranskinak batera.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574430"
+  },
+  {
+   "id": "1574428",
+   "nombre": "Erosketa bonoen oinarriak.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574428"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:56.458Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Irura convoca ayudas para establecimientos comerciales, hosteleros y de servicios locales mediante una campaña de bonos de compra. La iniciativa busca fomentar el consumo local abonando a los negocios el valor de los bonos canjeados. El presupuesto total de la convocatoria asciende a 5.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas titulares de establecimientos comerciales, hosteleros y de pequeños servicios de Irura.",
+  "cuantia": "5.000 euros de presupuesto total para la convocatoria, abonando el 100% del valor de los bonos en la cuenta del establecimiento.",
+  "plazo": "5 días hábiles desde la publicación de las bases en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Mantener abierto un establecimiento de comercio local, hostelería y pequeños servicios en Irura.",
+   "Estar dado de alta en el Impuesto de Actividades Económicas.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Irura.",
+   "Presentar el impreso de solicitud, declaración responsable y datos bancarios."
+  ],
+  "tags": [
+   "comercio local",
+   "bonos de compra",
+   "irura",
+   "hostelería",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:23:45.186Z"
+ },
+ "iaIntentos": 0
+}

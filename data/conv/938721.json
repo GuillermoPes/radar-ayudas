@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:46.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto de Promoción Exterior de Castilla-La Mancha financia la participación agrupada de empresas en acciones de internacionalización como la Feria Marca. Está dirigida a autónomos, pymes y grandes empresas que desarrollan su actividad económica en la región. El presupuesto total asignado asciende a 37.440 euros.",
+  "paraQuien": "Autónomos, pymes y grandes empresas que desarrollan su actividad económica en Castilla-La Mancha.",
+  "cuantia": "37.440 euros de presupuesto total.",
+  "plazo": "Del 5 de noviembre de 2026 al 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones tributarias con la Agencia Tributaria Estatal y la Junta de Comunidades de Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones con la Seguridad Social y en el cumplimiento de obligaciones por reintegro de subvenciones.",
+   "Cumplir con la normativa de prevención de riesgos laborales y disponer de plan de prevención cuando proceda."
+  ],
+  "tags": [
+   "internacionalizacion",
+   "exportacion",
+   "castilla la mancha",
+   "feria",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:33.840Z"
+ },
  "iaIntentos": 0
 }

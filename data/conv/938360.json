@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:33.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia con un único galardón de 600 euros la creación del cartel oficial para el Carnaval de Bornos 2027. Está dirigida a personas físicas que presenten una obra original e inédita sobre la festividad.",
+  "paraQuien": "Personas físicas españolas o extranjeras residentes en España que no desarrollen actividad económica.",
+  "cuantia": "600 euros para el único premio.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Presentar una obra original e inédita.",
+   "El cartel debe tener unas dimensiones de 50x70 centímetros.",
+   "No se admiten obras generadas mediante herramientas de inteligencia artificial generativa.",
+   "Incluir la leyenda específica indicada en las bases."
+  ],
+  "tags": [
+   "concurso",
+   "cartel",
+   "carnaval",
+   "bornos",
+   "arte",
+   "premio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:58.474Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:32.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Paterna convoca premios de escaparatismo dirigidos a comercios locales con motivo de la campaña de Navidad 2026. Financia la entrega de tres premios tras la valoración de los escaparates por un jurado. El presupuesto total de la convocatoria es de 2.400 euros.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica de comercio al por menor en Paterna.",
+  "cuantia": "2.400 euros en total para repartir entre los ganadores de los tres premios.",
+  "plazo": "Desde el 19 de noviembre de 2026 hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Desarrollar actividad económica en el sector de comercio al por menor.",
+   "Participar en el concurso de escaparatismo de la campaña comercial de navidad 2026.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "escaparatismo",
+   "comercio",
+   "paterna",
+   "navidad",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:26:58.660Z"
+ },
  "iaIntentos": 0
 }

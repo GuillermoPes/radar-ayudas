@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:59.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la contratación de personal técnico de apoyo a la ocupación juvenil para fomentar la orientación profesional y la inserción laboral de jóvenes en Cataluña. Está dirigida a entidades locales como ayuntamientos y consejos comarcales, con una cuantía máxima de 7.700.000 euros para el conjunto de la convocatoria.",
+  "paraQuien": "Ayuntamientos, consejos comarcales y sus organismos autónomos o entidades dependientes en Cataluña.",
+  "cuantia": "7.700.000 euros en total, con un máximo subvencionable de 4.027,39 euros por mes de ejecución y persona técnica.",
+  "plazo": "8 días hábiles a contar desde el día siguiente de la publicación de la resolución en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser ayuntamiento, consejo comarcal o entidad dependiente en Cataluña relacionada en la distribución territorial.",
+   "Cumplir los requisitos establecidos en la base 4 de la Orden EMT/211/2023.",
+   "Presentar la solicitud formalizada por EACAT junto con la declaración responsable de ausencia de conflicto de interés."
+  ],
+  "tags": [
+   "empleo juvenil",
+   "cataluña",
+   "subvención",
+   "orientación profesional",
+   "entidades locales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:34:18.762Z"
+ },
  "iaIntentos": 0
 }

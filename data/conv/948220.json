@@ -1,0 +1,76 @@
+{
+ "id": "948220",
+ "slug": "convocatoria-premios-y-distinciones-a-la-excelencia-academica-2025-2026-948220",
+ "titulo": "Convocatoria premios y distinciones a la excelencia académica 2025/2026",
+ "organo": "UNIVERSIDAD JAUME I DE CASTELLÓN",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Periodo de entrega de solicitudes abierto desde  hasta .",
+ "textoFin": "Periodo de de entrega de solicitudes cerrado el dia .",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 35000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "ujiapps.uji.es/seu/info-adm/tao/convocatoriesRH?pArId=91415",
+ "urlSede": "ujiapps.uji.es/seu/info-adm/tao/convocatoriesRH?pArId=91415",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948220",
+ "documentos": [
+  {
+   "id": "1575057",
+   "nombre": "Bases per a la concessio de premis i distincions 2025_26 V2 VAL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575057"
+  },
+  {
+   "id": "1575056",
+   "nombre": "Bases para la concession de premios y distinciones 2025-26 V2 ESP.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575056"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:04.464Z",
+ "ia": {
+  "resumen": "La Universitat Jaume I convoca premios y distinciones a la excelencia académica para el curso 2025/2026. Su objetivo es premiar el esfuerzo de los estudiantes y reconocer el rendimiento universitario con ayudas económicas de entre 250 y 500 euros, con un presupuesto global de 35.000 euros.",
+  "paraQuien": "Estudiantes universitarios de la Universitat Jaume I con expedientes académicos excelentes.",
+  "cuantia": "250 euros para distinciones Ernest Breva, 300 euros para premios de grado (ampliable a 500 euros) y el importe equivalente a la matrícula de doctorado para máster.",
+  "plazo": "No especificado",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber finalizado los estudios correspondientes hasta el 31 de octubre.",
+   "Tener una nota media de expediente igual o superior a 9,00 (o 8,00 en ámbitos específicos).",
+   "Haber superado los créditos requeridos según la categoría de los estudios universitarios."
+  ],
+  "tags": [
+   "universidad",
+   "premios",
+   "excelencia",
+   "castellón",
+   "becas",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:21:42.725Z"
+ },
+ "iaIntentos": 0
+}

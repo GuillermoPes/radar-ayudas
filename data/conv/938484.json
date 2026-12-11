@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:52.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas dirigidas a clubes y entidades deportivas sin fin de lucro de Callosa de Segura para financiar la organización de actividades deportivas puntuales o la participación en competiciones oficiales. El importe total de la convocatoria asciende a 5.000,00 euros, estableciéndose un máximo de 800,00 euros por entidad.",
+  "paraQuien": "Clubes y entidades deportivas sin fin de lucro con sede social estable en Callosa de Segura.",
+  "cuantia": "Importe total de 5.000,00 euros, con un máximo de 800,00 euros por entidad beneficiaria.",
+  "plazo": "Diez días naturales a partir del día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tratarse de una entidad deportiva sin fin de lucro legalmente constituida.",
+   "Estar inscrito en el Registro Municipal de Asociaciones y Entidades de Interés Local de Callosa de Segura y en el Registro de Clubs o Federaciones de la Comunidad Valenciana.",
+   "Organizar una actividad deportiva en Callosa de Segura durante 2026 o participar en una competición oficial en la temporada 2025/2026.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Callosa de Segura."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "callosa de segura",
+   "clubes deportivos",
+   "ayudas locales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:33:41.308Z"
+ },
  "iaIntentos": 0
 }

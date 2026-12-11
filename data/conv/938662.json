@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:05.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de desarrollo sostenible, infraestructuras y conservación en el Área de Influencia Socioeconómica del Parque Nacional de Monfragüe. Está dirigida exclusivamente a ayuntamientos de la zona. El presupuesto total asciende a 261.440 euros.",
+  "paraQuien": "Ayuntamientos de los municipios situados en el Área de Influencia Socioeconómica del Parque Nacional de Monfragüe.",
+  "cuantia": "Máximo de 200.000 euros por proyecto, dentro de un presupuesto total de convocatoria de 261.440 euros.",
+  "plazo": "Hasta el 15 de noviembre de 2026.",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "Ser ayuntamiento de un municipio del Área de Influencia Socioeconómica de Monfragüe.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No haber renunciado o dejado de justificar el 50% o más de ayudas anteriores similares.",
+   "No haber sido sancionado por infracción medioambiental en los últimos 5 años."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "medio ambiente",
+   "monfrague",
+   "extremadura",
+   "desarrollo sostenible",
+   "infraestructuras"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:29:33.917Z"
+ },
  "iaIntentos": 0
 }

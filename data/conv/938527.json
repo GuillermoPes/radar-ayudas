@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:39.919Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Málaga financia la organización de eventos deportivos realizados entre el 1 de enero y el 30 de noviembre de 2026. Está dirigida a entidades sin actividad económica inscritas en registros específicos y cuenta con un presupuesto total de 40.500 euros.",
+  "paraQuien": "Clubes, asociaciones y entidades inscritas en el Registro Andaluz de Entidades Deportivas y en el Registro Municipal de Asociaciones y Entidades.",
+  "cuantia": "40.500,00 euros en total para la convocatoria.",
+  "plazo": "20 días naturales a contar desde el día siguiente hábil a su publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro Andaluz de Entidades Deportivas.",
+   "Estar inscrito en el Registro Municipal de Asociaciones y Entidades (RMAE).",
+   "No desarrollar actividad económica.",
+   "Organizar eventos deportivos dentro del periodo comprendido entre el 1 de enero y el 30 de noviembre de 2026."
+  ],
+  "tags": [
+   "deporte",
+   "eventos",
+   "malaga",
+   "subvencion",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:32:01.139Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:55.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades promotoras para financiar costes salariales y de funcionamiento de las Unidades de Promoción y Desarrollo en Extremadura. El presupuesto global asciende a 360.000 euros distribuidos en varias anualidades. La ayuda se tramita en régimen de concurrencia competitiva.",
+  "paraQuien": "Diputaciones Provinciales, sus organismos autónomos y dependientes o asimilados cuya titularidad corresponda íntegramente a las Entidades Locales.",
+  "cuantia": "360.000 euros en total, con estimaciones por componente para costes salariales de personal técnico (38.268,54 euros), dirección (incremento del 20%) y apoyo (20.798,12 euros), además de 3.827,42 euros para gastos de funcionamiento.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación de la convocatoria y su extracto en el Diario Oficial de Extremadura.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social mediante declaración responsable.",
+   "Presentar la solicitud y la memoria-proyecto mediante medios electrónicos a través de la Sede Electrónica Asociada.",
+   "Acreditar competencias en materia de promoción de empleo en el caso de organismos autónomos u otras entidades dependientes.",
+   "Aportar certificación acreditativa de la financiación de aquella parte del proyecto que no financie el Servicio Extremeño Público de Empleo."
+  ],
+  "tags": [
+   "empleo",
+   "extremadura",
+   "subvencion",
+   "unidades de promocion",
+   "formacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:49.009Z"
+ },
  "iaIntentos": 0
 }

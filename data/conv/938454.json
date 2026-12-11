@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:01.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de La Orotava financia gastos relacionados con la actividad de deportistas profesionales individuales federados. Ofrece un importe máximo de 1.200 euros por beneficiario hasta agotar un presupuesto total de 20.000 euros.",
+  "paraQuien": "Deportistas residentes y federados en disciplinas individuales en La Orotava.",
+  "cuantia": "Importe máximo de 1.200,00 euros por beneficiario, dentro de un presupuesto total de 20.000,00 euros.",
+  "plazo": "15 días naturales desde el día siguiente de la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de La Orotava con una antigüedad mínima de un año.",
+   "Estar federado en disciplinas o modalidades deportivas individuales y competir de manera profesional.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber percibido subvenciones del Ayuntamiento por el mismo proyecto y categoría deportiva en 2025."
+  ],
+  "tags": [
+   "deportistas",
+   "subvencion",
+   "la orotava",
+   "federados",
+   "ayudas",
+   "deporte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:34:22.700Z"
+ },
  "iaIntentos": 0
 }

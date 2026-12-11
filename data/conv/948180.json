@@ -1,0 +1,86 @@
+{
+ "id": "948180",
+ "slug": "convocatoria-de-subvenciones-en-regimen-de-evaluacion-individualizada-ayudas-de-948180",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES EN RÉGIMEN DE EVALUACIÓN INDIVIDUALIZADA AYUDAS DE EMERGENCIA 2027",
+ "organo": "AYUNTAMIENTO DE PAMPLONA/IRUÑA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-12-31",
+ "textoInicio": "A PARTIR DEL DÍA SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO DE LA CONVOCATORIA EN EL BON",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES220 - Navarra"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 700000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sedeelectronica.pamplona.es/buscadortramites.aspx?cat=3&subcat=2&pagina=0&enlace=LiConcAyudasSubvenciones",
+ "urlSede": "https://sedeelectronica.pamplona.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948180",
+ "documentos": [
+  {
+   "id": "1574956",
+   "nombre": "Bases castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574956"
+  },
+  {
+   "id": "1574959",
+   "nombre": "Anexos euskera.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574959"
+  },
+  {
+   "id": "1574958",
+   "nombre": "Anexos castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574958"
+  },
+  {
+   "id": "1574957",
+   "nombre": "Bases euskera.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574957"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:11.464Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Pamplona convoca ayudas de emergencia social para el año 2027 destinadas a cubrir necesidades básicas como alojamiento, suministros, nutrición y formación. Va dirigido a personas y familias empadronadas en Pamplona con carencias económicas y en proceso de intervención social. La cuantía máxima anual varía entre 1.080 y 1.480 euros según los miembros de la unidad familiar.",
+  "paraQuien": "Personas y familias vecinas de Pamplona en situación de emergencia social y carencia económica.",
+  "cuantia": "Entre 1.080 y 1.480 euros anuales según los miembros de la unidad familiar (con excepciones puntuales).",
+  "plazo": "Durante todo el año natural 2027, a partir del día siguiente al de la publicación del extracto en el BON.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Ser mayor de 18 años o menor emancipado.",
+   "Estar empadronado y residir efectivamente en Pamplona con al menos seis meses de antigüedad (salvo extrema necesidad).",
+   "Estar participando en un proceso de intervención social a través de los servicios del Área de Acción Social.",
+   "Que los recursos económicos de la unidad familiar no superen los límites de acceso a la Renta Garantizada."
+  ],
+  "tags": [
+   "emergencia social",
+   "ayudas pamplona",
+   "servicios sociales",
+   "prestaciones económicas",
+   "ayuntamiento de pamplona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:17:28.973Z"
+ },
+ "iaIntentos": 0
+}

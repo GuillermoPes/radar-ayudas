@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:25.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Olesa de Montserrat convoca subvenciones para personas titulares de vivienda habitual con título de familia monoparental. Financia el 50% de la cuota líquida del IBI en función de la capacidad económica de la unidad de convivencia. El presupuesto total es de 15.000 euros.",
+  "paraQuien": "Personas físicas titulares de vivienda habitual con título de familia monoparental y determinados límites de renta.",
+  "cuantia": "El 50% de la cuota líquida del impuesto sobre bienes inmuebles (IBI) de la vivienda habitual.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Barcelona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser sujeto pasivo del IBI del domicilio habitual y constar en el Catastro como titular.",
+   "Disponer del título de familia monoparental expedido por la Generalitat.",
+   "Tener una renta de la unidad de convivencia inferior a 4 veces el IRSC vigente.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "familia monoparental",
+   "vivienda",
+   "ibi",
+   "ayuntamiento",
+   "olesa de montserrat",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:30:51.330Z"
+ },
  "iaIntentos": 0
 }

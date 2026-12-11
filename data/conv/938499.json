@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:50.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Loja convoca subvenciones destinadas a asociaciones de vecinos de sus pedanías para financiar actividades de utilidad pública, interés social, fomento del turismo y ocupación del tiempo libre. El presupuesto global asciende a 30.000 euros distribuidos en una cantidad fija por pedanía más una variable según población.",
+  "paraQuien": "Asociaciones de vecinos de las pedanías de Loja y personas físicas o jurídicas vinculadas en ausencia de las primeras.",
+  "cuantia": "30.000,00 euros en total, calculados mediante una cantidad fija de 1.676,66 euros por pedanía más una variable de 260,00 euros por cada cien habitantes.",
+  "plazo": "20 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Granada.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio en la respectiva pedanía e estar inscritas en el Registro Municipal de Asociaciones Vecinales del Ayuntamiento de Loja.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias con la AEAT, la Comunidad Autónoma y el Ayuntamiento de Loja, así como con la Seguridad Social.",
+   "Presentar el proyecto de las actividades a realizar junto con la solicitud y la declaración responsable.",
+   "No hallarse incurso en ninguna de las circunstancias que impidan obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "loja",
+   "asociaciones",
+   "vecinos",
+   "subvencion",
+   "pedanias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:33:25.735Z"
+ },
  "iaIntentos": 0
 }

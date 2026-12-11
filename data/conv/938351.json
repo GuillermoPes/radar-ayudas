@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:36.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas del Ayuntamiento de Alcalá de Henares dirigida al sector del taxi para tres líneas: adaptación de vehículos para personas con movilidad reducida (hasta 9.000 €), gastos de mantenimiento (hasta 1.500 €) y medidas de seguridad como videovigilancia o mamparas (hasta 350 €). El presupuesto total es de 40.000 €.",
+  "paraQuien": "Titulares de licencia municipal de taxi en Alcalá de Henares dados de alta en autónomos.",
+  "cuantia": "Hasta 9.000 € para la Línea 1, hasta 1.500 € para la Línea 2 y hasta 350 € para la Línea 3.",
+  "plazo": "Diez días hábiles a partir del día siguiente al registro de la convocatoria en la BDNS.",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "Ser titular de licencia municipal para el ejercicio de taxi en Alcalá de Henares.",
+   "Estar dado de alta en el Régimen Especial de Trabajadores Autónomos.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir los requisitos específicos de cada línea de ayuda."
+  ],
+  "tags": [
+   "taxi",
+   "alcalá de henares",
+   "autónomos",
+   "movilidad reducida",
+   "transporte",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:37:11.742Z"
+ },
  "iaIntentos": 0
 }

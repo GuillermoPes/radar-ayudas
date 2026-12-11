@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:45.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Sevilla destinadas a sufragar los gastos de funcionamiento de las formaciones de música procesional durante 2026. El presupuesto total asciende a 90.200 euros y se reparte mediante prorrateo proporcional entre todas las entidades beneficiarias que cumplan los requisitos.",
+  "paraQuien": "Entidades ciudadanas con sede en Sevilla inscritas en el Registro de Entidades Ciudadanas que realicen actividad de música procesional.",
+  "cuantia": "90.200,00 euros en total, repartidos de forma proporcional al gasto fijo subvencionable justificado por cada entidad.",
+  "plazo": "Quince días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede social en el término municipal de Sevilla.",
+   "Estar inscritas en el Registro de Entidades Ciudadanas al día de la convocatoria y durante el ejercicio 2026.",
+   "Desarrollar actividad regular de música procesional y estar radicadas en Sevilla.",
+   "Hallarse al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "música procesional",
+   "sevilla",
+   "ayuntamiento",
+   "subvención",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:30.121Z"
+ },
  "iaIntentos": 0
 }

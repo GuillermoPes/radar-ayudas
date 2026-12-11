@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:57.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Puerto Real financia con un premio de 295 euros al autor del cartel ganador del Carnaval 2027. Está dirigida a personas físicas que no desarrollan actividad económica y busca potenciar la festividad mediante una obra original.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "295,00 euros",
+  "plazo": "10 días naturales a partir del día siguiente de la publicación en el Diario Oficial de la Provincia (del 11 de noviembre de 2026 al 20 de noviembre de 2026)",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Presentar una obra original e inédita impresa en tamaño A4.",
+   "Incluir la leyenda Puerto Real. Carnaval de Puerto Real 2027, del 8 al 14 de febrero y dejar espacio libre para el escudo.",
+   "Prohibido el uso de herramientas de apoyo basadas en inteligencia artificial, debiendo aportar imágenes del proceso creativo.",
+   "Adjuntar un sobre con los datos personales, currículo artístico y contacto."
+  ],
+  "tags": [
+   "cartel",
+   "carnaval",
+   "puerto real",
+   "premio",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:52.461Z"
+ },
  "iaIntentos": 0
 }

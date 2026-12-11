@@ -1,0 +1,77 @@
+{
+ "id": "948168",
+ "slug": "resolucion-del-director-de-la-agencia-valenciana-de-fomento-y-garantia-agraria-948168",
+ "titulo": "Resolución  del director de la Agencia Valenciana de Fomento y Garantía Agraria (AVFGA), por la que se convocan las ayudas para inversiones en modernización de infraestructuras y sistemas de riego en comunidades de regantes y comuni",
+ "organo": "AGENCIA VALENCIANA DE FOMENTO Y GARANTÍA AGRARIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-18",
+ "finSolicitud": "2027-03-17",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.6",
+   "nombre": "Actividades de apoyo a la agricultura, a la ganadería y de preparación posterior a la cosecha"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 10000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/es/resultat-dogv?signatura=2024/7804",
+ "urlSede": "http://www.gva.es/proc18548",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948168",
+ "documentos": [
+  {
+   "id": "1574937",
+   "nombre": "2026-11-17 Convocatoria 2026_SOTG_AVFGA_26-010864_trad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574937"
+  },
+  {
+   "id": "1574936",
+   "nombre": "Convocatoria 2026_SOTG_AVFGA_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574936"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:16.458Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar inversiones en modernización de infraestructuras y sistemas de regadío para lograr una gestión eficiente del agua y de la energía. La cuantía general de la subvención es del 60%, pudiendo alcanzar hasta el 70% en zonas de montaña o regadío tradicional con limitaciones. Cuenta con un presupuesto total de 10.000.000 euros.",
+  "paraQuien": "Comunidades de regantes y comunidades generales de regantes legalmente constituidas en la Comunitat Valenciana.",
+  "cuantia": "Con carácter general el 60% de los gastos subvencionables (40% para capítulos de energías renovables) y hasta el 70% en zonas de montaña o regadío tradicional con limitaciones. Máximo de 3.000.000 de euros por operación.",
+  "plazo": "3 meses a contar desde el día siguiente a la publicación del extracto de la resolución en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": "2027-03-17",
+  "requisitos": [
+   "Estar legalmente constituida con domicilio fiscal y superficie regable ubicada en la Comunitat Valenciana.",
+   "Tener reconquistados los derechos de reg por la confederación hidrográfica correspondiente.",
+   "Presentar un proyecto técnico visado y firmado por un técnico competente.",
+   "Alcanzar una puntuación mínima de 30 puntos en los criterios de priorización."
+  ],
+  "tags": [
+   "regadío",
+   "agricultura",
+   "comunidad valenciana",
+   "eficiencia energética",
+   "subvención",
+   "agua"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:17:52.193Z"
+ },
+ "iaIntentos": 0
+}

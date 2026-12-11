@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:37.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la contratación de personal investigador en formación y tesis doctorales en las Illes Balears mediante un presupuesto total de 3.349.281,84 euros. Va dirigida a centros de I+D y empresas ubicadas en la región para impulsar la investigación científica y técnica. Los contratos predoctorales cuentan con una aportación máxima de 33.673,13 euros brutos anuales más cuota patronal.",
+  "paraQuien": "Centros de I+D y empresas ubicadas en las Illes Balears que contraten a personal investigador para realizar tesis doctorales.",
+  "cuantia": "33.673,13 euros anuales por cada una de las cuatro anualidades para costes salariales y de Seguridad Social, además de hasta 3.424,89 euros para indemnización por final de contrato.",
+  "plazo": "Del 21 de noviembre de 2025 al 22 de diciembre de 2025.",
+  "finSolicitud": "2025-12-22",
+  "requisitos": [
+   "Estar ubicado en las Illes Balears y disponer de capacidad administrativa, financiera y operativa.",
+   "Presentar un proyecto de I+D o de desarrollo experimental que sirva de marco para la tesis doctoral.",
+   "Los candidatos deben poseer la nacionalidad española, de la UE o permiso de residencia vigente, y nota media de grado igual o superior a 7,00.",
+   "El candidato debe matricularse en un programa oficial de doctorado para el curso 2026-2027."
+  ],
+  "tags": [
+   "investigación",
+   "doctorado",
+   "illes balears",
+   "fse+",
+   "personal investigador",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:37:17.571Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:05.893Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Puerto del Rosario subvenciona el pago del alquiler de vivienda habitual para personas físicas que no desarrollan actividad económica. Ofrece un máximo de 125 euros mensuales durante un período de hasta 6 meses.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y residen en Puerto del Rosario.",
+  "cuantia": "Hasta el 75% de la renta mensual, con un límite máximo de 125 euros mensuales durante 6 meses.",
+  "plazo": "15 días hábiles desde la publicación de la convocatoria en el BOP de Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y ser residente en Puerto del Rosario con una antelación mínima ininterrumpida de 24 meses.",
+   "Que los ingresos totales de la unidad familiar no superen el límite establecido según el IPREM (generalmente 3 veces el IPREM).",
+   "La renta de alquiler del contrato no puede ser superior a 750 euros mensuales.",
+   "No disponer de otra vivienda en propiedad o usufructo ni tener parentesco directo con el arrendador."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "puerto del rosario",
+   "fuerteventura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:39:22.217Z"
+ },
  "iaIntentos": 0
 }

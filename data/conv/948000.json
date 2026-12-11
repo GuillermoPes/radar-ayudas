@@ -1,0 +1,82 @@
+{
+ "id": "948000",
+ "slug": "decreto-de-4-de-diciembre-de-2026-de-la-concejal-presidenta-del-distrito-de-948000",
+ "titulo": "Decreto de 4 de diciembre de 2026 de la Concejal Presidenta del Distrito de Retiro, por el que se acuerda la aprobación de la convocatoria ordinaria de subvenciones de fomento del asociacionismo para la anualidad 2027.",
+ "organo": "DISTRITO DE RETIRO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DESDE EL DÍA SIGUIENTE AL DE LA PUBLICACIÓN DEL EXTRACTO DE LA CONVOCATORIA",
+ "textoFin": "15 DÍAS HÁBILES CONTADOS DESDE EL SIGUIENTE AL DE LA PUBLICACIÓN DEL EXTRACTO DE LA CONVOCATORIA",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948000",
+ "documentos": [
+  {
+   "id": "1574506",
+   "nombre": "BASES DE LA CONVOCATORIA Convoc.Subv.Foment.Asoc.Retiro 2027.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574506"
+  },
+  {
+   "id": "1574508",
+   "nombre": "Extracto publicación BDNS.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574508"
+  },
+  {
+   "id": "1574507",
+   "nombre": "Decreto Convocatoria.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574507"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:52.464Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Distrito de Retiro financia proyectos de fomento del asociacionismo y gastos de funcionamiento de sedes sociales para asociaciones sin ánimo de lucro. El presupuesto total asciende a 100.000 euros distribuidos entre las diferentes modalidades de la ayuda.",
+  "paraQuien": "Asociaciones de base con sede social en el Distrito de Retiro inscritas en el Censo Municipal.",
+  "cuantia": "Hasta 3.000 euros para la modalidad de proyectos y hasta 1.000 euros para gastos de funcionamiento.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en la sección 1ª del Censo Municipal de Entidades y Colectivos Ciudadanos del Ayuntamiento de Madrid y tener sede social en el distrito de Retiro.",
+   "Estar al corriente de pago en obligaciones tributarias y de Seguridad Social, así como con el Ayuntamiento de Madrid.",
+   "Hallarse al corriente de pago de obligaciones por reintegro de subvenciones.",
+   "Haber presentado las cuentas justificativas en plazo de subvenciones anteriores otorgadas por el Ayuntamiento de Madrid."
+  ],
+  "tags": [
+   "asociaciones",
+   "madrid",
+   "retiro",
+   "subvencion",
+   "participacion",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:23:29.583Z"
+ },
+ "iaIntentos": 0
+}

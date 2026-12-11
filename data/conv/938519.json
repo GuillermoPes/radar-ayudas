@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:43.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia becas de colaboración para el desarrollo de actividades formativas asociadas a Trabajos Fin de Grado en la Universidad de Castilla-La Mancha. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 11.519,98 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "320,00 euros mensuales por beca.",
+  "plazo": "Del 28/10/2026 al 13/11/2026",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con los requisitos establecidos en las bases de la convocatoria de la UCLM"
+  ],
+  "tags": [
+   "becas",
+   "uclm",
+   "educacion",
+   "investigacion",
+   "castilla la mancha"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:32:18.234Z"
+ },
  "iaIntentos": 0
 }

@@ -82,6 +82,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:15.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Campaña de fomento del consumo local en Granja de Rocamora mediante la emisión de bonos de comercio para impulsar las ventas en establecimientos adheridos. Dirigida a autónomos, microempresas y pymes del municipio, con un presupuesto total de 75.322 euros.",
+  "paraQuien": "Titulares de establecimientos comerciales, autónomos, microempresas y pymes con domicilio fiscal o establecimiento en Granja de Rocamora.",
+  "cuantia": "75.322 euros (presupuesto total de la convocatoria)",
+  "plazo": "10 días naturales a partir del día siguiente de la publicación del anuncio",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio fiscal o establecimiento físico afectado a la actividad en el municipio de Granja de Rocamora.",
+   "Estar al corriente en las obligaciones tributarias con la AEAT, la Seguridad Social y el Ayuntamiento.",
+   "Ejercer una actividad económica incluida en los epígrafes del IAE admitidos en las bases.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "bono consumo",
+   "comercio local",
+   "granja de rocamora",
+   "autónomos",
+   "pymes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:40:04.489Z"
+ },
  "iaIntentos": 0
 }

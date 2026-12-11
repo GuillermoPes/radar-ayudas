@@ -52,6 +52,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:07.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "El programa Bono Consumo Cocentaina 2026 financia una campaña de apoyo al comercio local y fomento del consumo en el municipio. Cuenta con un presupuesto total de 202.475,00 euros destinado a establecimientos ubicados en Cocentaina. Las ayudas se adjudican por orden de solicitud hasta agotar el crédito disponible.",
+  "paraQuien": "Personas físicas mayores de 18 años, pymes y autónomos con actividad económica en Cocentaina.",
+  "cuantia": "202.475,00 euros en total.",
+  "plazo": "Del 2 de noviembre de 2026 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Ser mayor de 18 años.",
+   "Desarrollar la actividad económica en establecimientos ubicados en el término municipal de Cocentaina.",
+   "Cumplir con los requisitos establecidos en las bases específicas."
+  ],
+  "tags": [
+   "comercio local",
+   "cocentaina",
+   "bono consumo",
+   "subvencion",
+   "autonomos",
+   "hosteleria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:26:16.149Z"
+ },
  "iaIntentos": 0
 }

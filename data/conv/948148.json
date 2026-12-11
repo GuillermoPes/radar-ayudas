@@ -1,0 +1,71 @@
+{
+ "id": "948148",
+ "slug": "decreto-n-2401-2026-convocatoria-unica-de-ayudas-erasmus-no-universitarias-para-948148",
+ "titulo": "DECRETO Nº: 2401/2026 - CONVOCATORIA ÚNICA DE AYUDAS ERASMUS+ NO UNIVERSITARIAS PARA EL CURSO 2025/2026",
+ "organo": "AYUNTAMIENTO DE PASO, EL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "10 días hábiles, contados desde el día siguiente a la publicación del extracto en el Boletín Oficial",
+ "textoFin": "Último día hábil dentro del periodo de los 10 días hábiles establecidos para la presentación de soli",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.3",
+   "nombre": "Educación secundaria y educación postsecundaria no terciaria"
+  }
+ ],
+ "regiones": [
+  "ES707 - La Palma"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 4800,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.elpaso.es/",
+ "urlSede": "https://sede.elpaso.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948148",
+ "documentos": [
+  {
+   "id": "1574849",
+   "nombre": "DECRETO FIRMADO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574849"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:19.490Z",
+ "ia": {
+  "resumen": "Convocatoria de ayudas municipales destinada a estudiantes del municipio participantes en movilidades Erasmus+ no universitarias ya finalizadas del curso 2025/2026. Financia con una cuantía fija de 500 euros por beneficiario las acciones KA121-VET, KA122-VET y KA131-HED exclusivamente no universitaria. El presupuesto total asciende a 4.800 euros.",
+  "paraQuien": "Estudiantes de doce a treinta años de El Paso que hayan participado en movilidades Erasmus+ no universitarias.",
+  "cuantia": "500 euros por ayuda individual.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación del extracto.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener entre doce y treinta años.",
+   "Haber participado en movilidades Erasmus+ no universitarias ya finalizadas (KA121-VET, KA122-VET y KA131-HED).",
+   "Cumplir los requisitos establecidos en las bases específicas en los momentos previstos.",
+   "Presentar la solicitud mediante el Anexo I y la documentación requerida por la sede electrónica."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "educacion",
+   "ayuntamiento de el paso",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:22:11.626Z"
+ },
+ "iaIntentos": 0
+}

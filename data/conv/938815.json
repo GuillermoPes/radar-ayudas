@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:09.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la realización de actuaciones del XXIII Festival Internacional León Vive la Magia 2026-2027 en municipios y entidades locales de la provincia de León. Va dirigida a ayuntamientos y juntas vecinales de menos de 20.000 habitantes. La cuantía es de 400 euros por entidad solicitante.",
+  "paraQuien": "Ayuntamientos y juntas vecinales de municipios de menos de 20.000 habitantes en León.",
+  "cuantia": "400,00 euros por ayuntamiento o junta vecinal solicitante.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a un municipio de menos de 20.000 habitantes en la provincia de León.",
+   "No encontrarse incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud obligatoriamente a través de la Sede Electrónica del Instituto Leonés de Cultura."
+  ],
+  "tags": [
+   "cultura",
+   "magia",
+   "ayuntamientos",
+   "leon",
+   "festival"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:26:21.150Z"
+ },
  "iaIntentos": 0
 }

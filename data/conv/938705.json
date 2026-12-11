@@ -65,6 +65,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:52.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios para el concurso de decoración navideña 'Ilumina Monforte' dirigida a comercios, asociaciones y particulares del municipio. Financia con premios económicos los mejores escaparates y decoraciones para dinamizar el ambiente navideño local.",
+  "paraQuien": "Comercios, hostelería, colectivos y particulares ubicados en Monforte del Cid.",
+  "cuantia": "Premios de hasta 500 euros según la categoría (Familiar/Grupal, Colectiva o Comercio/Hostelería).",
+  "plazo": "Hasta las 14:00 horas del día 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Estar de alta y con permisos pertinentes para la actividad comercial en la categoría de comercio/hostelería.",
+   "Estar al corriente de obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento.",
+   "Mantener la decoración expuesta desde el 21 de diciembre de 2026 hasta el 10 de enero de 2027.",
+   "Presentar la solicitud mediante los modelos oficiales Anexo I y Anexo II."
+  ],
+  "tags": [
+   "navidad",
+   "comercio",
+   "hostelería",
+   "monforte del cid",
+   "premios",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:28:00.112Z"
+ },
  "iaIntentos": 0
 }

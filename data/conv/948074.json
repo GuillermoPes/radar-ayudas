@@ -1,0 +1,86 @@
+{
+ "id": "948074",
+ "slug": "concurso-de-disfraces-de-carnaval-2027-948074",
+ "titulo": "CONCURSO DE DISFRACES DE CARNAVAL 2027",
+ "organo": "AYUNTAMIENTO DE BEGUES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2027-02-02",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 700,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://tauler.seu-e.cat/detall?idEns=802070005&idEdicte=ANU20261204013013",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948074",
+ "documentos": [
+  {
+   "id": "1574666",
+   "nombre": "català.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574666"
+  },
+  {
+   "id": "1574663",
+   "nombre": "castella.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574663"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:33.456Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Begues subvenciona la confección de comparsas para el Concurso de Disfraces de Carnestoltes 2027. Está dirigida a personas físicas y jurídicas, incluyendo autónomos y pymes, con un presupuesto total de 700 euros. Las ayudas buscan potenciar la participación en el evento tradicional con comparsas sostenibles.",
+  "paraQuien": "Personas físicas y jurídicas, entidades y autónomos que formen parte de una comparsa en Begues.",
+  "cuantia": "Un máximo de 700,00 euros en total, sin superar los 100,00 euros por comparsa.",
+  "plazo": "Del 1 de diciembre de 2026 hasta el 3 de febrero de 2027.",
+  "finSolicitud": "2027-02-02",
+  "requisitos": [
+   "Formar parte de una comparsa de Begues de al menos 6 personas con elementos de Carnaval y sostenibles.",
+   "Presentar solicitud genérica y de subvención a través de la sede electrónica u Oficina de Atención al Ciudadano.",
+   "Indicar nombre del representante, NIF, teléfono y número de cuenta corriente.",
+   "Aportar el número de participantes en la comparsa."
+  ],
+  "tags": [
+   "carnaval",
+   "subvencion",
+   "begues",
+   "comparsas",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:18:20.597Z"
+ },
+ "iaIntentos": 0
+}

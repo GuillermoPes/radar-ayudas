@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:26.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia el IX Concurso Insular de Aceites de Oliva Virgen Extra de Gran Canaria 2025/2026. Está dirigida a productores, elaboradores y envasadores de aceite de oliva en la isla. El presupuesto total es de 2.800 euros distribuidos en premios económicos y menciones honoríficas.",
+  "paraQuien": "PYMEs y personas físicas que produzcan, elaboren y/o envasen aceite de oliva virgen extra en Gran Canaria.",
+  "cuantia": "2.800 euros en total (2.000 euros para el 1º premio, 500 euros para el 2º, 300 euros para el 3º y distinción para la mejor imagen y presentación).",
+  "plazo": "Desde el 2 de noviembre de 2026 hasta el 12 de noviembre de 2026.",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "Estar inscrito o haber solicitado la inscripción en el Registro General Sanitario de Empresas Alimentarias y Alimentos o en el Registro Autonómico Sanitario de Comercio al por Menor en la actividad de aceite, categoría minorista elaborador.",
+   "Presentar muestras procedentes de un lote homogéneo de al menos 100 litros elaborados en Gran Canaria durante la campaña 2025/2026.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "aceite de oliva",
+   "gran canaria",
+   "concurso",
+   "agricultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:40:43.675Z"
+ },
  "iaIntentos": 0
 }

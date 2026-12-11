@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:31.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones en Castilla-La Mancha para el año 2027 destinadas a entidades privadas sin ánimo de lucro para el mantenimiento de centros, servicios y desarrollo de programas de atención a personas con discapacidad. El presupuesto total asciende a 78.138.890 euros.",
+  "paraQuien": "Entidades privadas de iniciativa social sin ánimo de lucro en Castilla-La Mancha.",
+  "cuantia": "Máximo de 78.138.890 euros en total (hasta 5.000.000 euros por programa regional y 150.000 euros por programa provincial).",
+  "plazo": "20 días a partir del día siguiente al de la publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Carecer de fin de lucro.",
+   "Estar legalmente constituidas e inscritas en el Registro de Servicios Sociales de Castilla-La Mancha.",
+   "Hallarse al corriente de obligaciones tributarias y frente a la Seguridad Social.",
+   "Disponer de estructura y solvencia técnica y económica suficiente."
+  ],
+  "tags": [
+   "discapacidad",
+   "castilla-la mancha",
+   "subvenciones",
+   "servicios sociales",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:51.151Z"
+ },
  "iaIntentos": 0
 }

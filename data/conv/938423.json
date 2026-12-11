@@ -72,6 +72,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:11.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Soria financia cuotas a la Seguridad Social (RETA o cuota empresarial) para el mantenimiento de bares y centros de ocio en pequeños municipios. Está dirigida a autónomos y pymes con establecimientos en localidades de hasta 300 habitantes. La cuantía máxima es de 2.500 euros por solicitud.",
+  "paraQuien": "Autónomos y pymes titulares de bares o centros de ocio en municipios de Soria de hasta 300 habitantes.",
+  "cuantia": "Hasta el 100% de las cuotas satisfechas a la Seguridad Social, con un límite máximo de 2.500 euros por solicitud.",
+  "plazo": "Un mes a contar desde el día de la publicación del extracto de la convocatoria en el BOP de Soria.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar dado de alta en los epígrafes CNAE 5630, 5611, 5612 o 9329.",
+   "El establecimiento debe estar ubicado en un municipio de Soria con población inferior o igual a 300 habitantes.",
+   "Tener domicilio fiscal, social o centro de trabajo en la provincia de Soria excepto la capital.",
+   "Mantener el establecimiento abierto como mínimo 9 meses, 4 horas al día y 4 días a la semana."
+  ],
+  "tags": [
+   "hostelería",
+   "autónomos",
+   "soria",
+   "despoblación",
+   "ayudas",
+   "seguridad social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:35:22.402Z"
+ },
  "iaIntentos": 0
 }

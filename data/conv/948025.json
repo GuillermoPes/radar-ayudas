@@ -1,0 +1,82 @@
+{
+ "id": "948025",
+ "slug": "subvencion-gastos-suministro-electrico-948025",
+ "titulo": "SUBVENCIÓN GASTOS SUMINISTRO ELÉCTRICO",
+ "organo": "AYUNTAMIENTO DE FUENDETODOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-11",
+ "finSolicitud": "2026-12-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  }
+ ],
+ "regiones": [
+  "ES243 - Zaragoza"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://fuendetodos.sedelectronica.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948025",
+ "documentos": [
+  {
+   "id": "1574566",
+   "nombre": "20261211_Otros_BASES_SIMPLIFICADAS_SUBVENCION_SUMINISTRO_ELECTRICO(validado).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574566"
+  },
+  {
+   "id": "1574569",
+   "nombre": "20261211_Otros_Anexo a convocatoria(VALIDADO).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574569"
+  },
+  {
+   "id": "1574567",
+   "nombre": "20261204_Resolución_Decreto de Alcaldía _ Decreto de Presidencia_DECRETO 2026-0286 [Resolucion alcaldia].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574567"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:46.470Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Fuendetodos financia los gastos de suministro de energía eléctrica de la vivienda habitual incurridos entre el 1 de enero y el 31 de diciembre de 2025. Está dirigida a unidades familiares en situación o riesgo de exclusión social, jubilados, familias con menores a cargo y parados de larga duración. El presupuesto total es de 50.000 euros.",
+  "paraQuien": "Personas físicas en situación de vulnerabilidad, jubilados, familias con menores y parados de larga duración en Fuendetodos.",
+  "cuantia": "Máximo de 1.800 euros por unidad familiar.",
+  "plazo": "15 días naturales a partir de la publicación del extracto en el BOPZ.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Ser mayor de 18 años o menor emancipado y estar empadronado en Fuendetodos con al menos seis meses de antelación.",
+   "Que la vivienda objeto del suministro radique en Fuendetodos y coincida con el padrón.",
+   "No superar los límites de ingresos netos mensuales establecidos según el número de miembros de la unidad familiar.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuda social",
+   "luz",
+   "fuendetodos",
+   "energia",
+   "vulnerabilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:19:24.946Z"
+ },
+ "iaIntentos": 0
+}

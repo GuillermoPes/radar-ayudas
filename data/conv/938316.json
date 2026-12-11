@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:47.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la participación de empresas y entidades sin ánimo de lucro de La Rioja en misiones empresariales y ferias internacionales para facilitar la apertura de nuevos mercados. Las ayudas cubren gastos de asistencia externa, intérpretes, alquiler de espacios, viajes, alojamiento y seguros. El presupuesto total es de 174.500 euros.",
+  "paraQuien": "Empresas y entidades sin ánimo de lucro con domicilio social o centro de trabajo en La Rioja.",
+  "cuantia": "Variables según la actuación y feria (desde 1.000 € hasta 4.500 € por entidad beneficiaria).",
+  "plazo": "30 días naturales a contar desde el día siguiente a la fecha de publicación de esta convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio social o centro de trabajo en la Comunidad Autónoma de La Rioja.",
+   "Desarrollar la actividad principal en el sector al que se dirige el evento o feria internacional correspondiente.",
+   "Presentar la solicitud junto con la documentación requerida y el documento de compromiso de participación firmado.",
+   "Cumplir con el régimen de ayudas de minimis."
+  ],
+  "tags": [
+   "internacionalizacion",
+   "la rioja",
+   "misiones comerciales",
+   "ferias",
+   "exportacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:38:15.388Z"
+ },
  "iaIntentos": 0
 }

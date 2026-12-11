@@ -1,0 +1,89 @@
+{
+ "id": "948063",
+ "slug": "convocatoria-de-subvenciones-municipales-para-la-rehabilitacion-de-viviendas-al-948063",
+ "titulo": "Convocatoria de subvenciones municipales para la rehabilitación de viviendas al municipio de Ulldecona. Convocatoria 2026.",
+ "organo": "AYUNTAMIENTO DE ULLDECONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-01",
+ "textoInicio": "A partir de la publicación de la convocatoria",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 25000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/ebop/index.php?op=dwn&tipus=i&data=20220728&anyp=2022&num=06544&1700474083&v=i",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948063",
+ "documentos": [
+  {
+   "id": "1574650",
+   "nombre": "01_DecretConvocatoria_castella.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574650"
+  },
+  {
+   "id": "1574651",
+   "nombre": "01_DecretConvocatoria_catala.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574651"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:36.456Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia obras de rehabilitación y mejora en viviendas ubicadas en los núcleos urbanos y barrios de Ulldecona. Está destinada a propietarios, arrendatarios, usufructuarios y comunidades de propietarios, cubriendo el 20% de los gastos subvencionables (hasta un máximo de 10.000 euros) o el 40% para inmuebles en el ámbito geográfico prioritario. El presupuesto global máximo de la convocatoria es de 25.000 euros.",
+  "paraQuien": "Propietarios, arrendatarios, usufructuarios y comunidades de propietarios de viviendas en Ulldecona.",
+  "cuantia": "El 20% de los gastos subvencionables justificados con un máximo de 10.000 euros, o el 40% en el ámbito geográfico prioritario.",
+  "plazo": "Desde el día siguiente de la publicación en el BOPT hasta el 31 de enero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Ser persona física, jurídica, agrupación sin personalidad jurídica o comunidad de propietarios.",
+   "Ser propietario, arrendatario, usufructuario o titular de un título jurídico admisible del inmueble.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social.",
+   "No haber iniciado las obras antes de la concesión de la licencia ni contar con licencia concedida antes del 1 de diciembre de 2025."
+  ],
+  "tags": [
+   "rehabilitación",
+   "vivienda",
+   "ulldecona",
+   "ayudas",
+   "obras",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:18:33.764Z"
+ },
+ "iaIntentos": 0
+}

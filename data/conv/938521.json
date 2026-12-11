@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:42.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Langreo financia gastos de hipoteca y comunidad de la vivienda habitual para personas en riesgo de exclusión social. La cuantía máxima es de 400 euros según baremo de ingresos y circunstancias familiares. Se dirige a personas físicas propietarias que cumplan los requisitos económicos establecidos.",
+  "paraQuien": "Personas físicas propietarias de su vivienda habitual en riesgo de exclusión social en Langreo.",
+  "cuantia": "Máximo de 400 euros en función del baremo de ingresos y situación familiar.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Langreo y ser titular en régimen de propiedad de la vivienda habitual.",
+   "No superar los umbrales de renta y patrimonio establecidos para la unidad de convivencia.",
+   "La vivienda debe tener un valor catastral no superior a 70.000 euros.",
+   "No ser titular de otra vivienda en pleno dominio que supere el 50% de cuota de participación en el territorio nacional."
+  ],
+  "tags": [
+   "vivienda",
+   "hipoteca",
+   "comunidad",
+   "langreo",
+   "ayudas sociales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:32:15.502Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,77 @@
+{
+ "id": "948176",
+ "slug": "ayudas-de-minimis-para-el-ano-2026-destinadas-a-compensar-el-sobrecoste-del-948176",
+ "titulo": "Ayudas de minimis, para el año 2026, destinadas a compensar el sobrecoste del transporte de insumos y productos del sector agrario derivado de la guerra en Oriente Medio – MINIMIS GENERAL",
+ "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-29",
+ "textoInicio": "Desde el día siguiente a la publicación de la resolución en el BOIB.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://boib.caib.es/pdf/2005043/mp15.pdf",
+ "urlSede": "http://www.caib.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948176",
+ "documentos": [
+  {
+   "id": "1574943",
+   "nombre": "AJ_53.26_-_AJUDES_TRANSPORT_D'INSUMS_I_PRODUCCIÓ_AGRÍCOLES_2026_v.8_def_REV_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574943"
+  },
+  {
+   "id": "1574942",
+   "nombre": "AJ_53.26_-_AJUDES_TRANSPORT_D'INSUMS_I_PRODUCCIÓ_AGRÍCOLES_2026_v.8_def_ES_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574942"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:12.455Z",
+ "ia": {
+  "resumen": "Estas ayudas están destinadas a compensar el sobrecoste del transporte de insumos y productos del sector agrario en las Illes Balears derivado de la guerra en Oriente Medio. Financian el transporte de materias primas agrarias y la comercialización de determinados productos locales mediante un presupuesto máximo de 1.000.000 euros.",
+  "paraQuien": "Titulares de explotaciones agrarias y comercializadores del sector agrario en las Illes Balears.",
+  "cuantia": "Importe máximo de 1.000.000,00 euros para la convocatoria, con un mínimo de 500 euros por beneficiario y límites según el tipo de ayuda (hasta 50.000 o 300.000 euros).",
+  "plazo": "Desde el día siguiente a la publicación en el BOIB hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Ser titular de una explotación agraria inscrita en el Registro Autonómico d'Explotacions Agrícoles (REA).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Para comercializadores, ser persona jurídica comercializadora de garrova o leche de vaca producidas en las Illes Balears en 2026.",
+   "Cumplir con los límites de las ayudas de minimis."
+  ],
+  "tags": [
+   "agricultura",
+   "transporte",
+   "illes balears",
+   "subvencion",
+   "minimis",
+   "ganaderia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:17:34.486Z"
+ },
+ "iaIntentos": 0
+}

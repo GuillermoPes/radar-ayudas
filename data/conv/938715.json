@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:48.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Benidorm financia a clubes deportivos locales con equipos en categoría sénior absoluta masculina que compiten a nivel nacional no profesional durante 2026. El presupuesto total de la convocatoria asciende a 60.000 euros, con un límite máximo de 30.000 euros por entidad beneficiaria.",
+  "paraQuien": "Clubes deportivos de Benidorm con equipos sénior masculinos en competición nacional no profesional.",
+  "cuantia": "60.000,00 € en total, con un máximo de 30.000 € por entidad.",
+  "plazo": "Siete días naturales a contar del día siguiente de la publicación en el BOP de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidos e inscritos en el Registro de Entidades Deportivas de la Comunidad Valenciana y del Ayuntamiento de Benidorm con al menos 2 años de antigüedad.",
+   "Carecer de ánimo de lucro.",
+   "Estar al corriente de pago de obligaciones tributarias con Hacienda y la Seguridad Social.",
+   "Haber justificado debidamente las subvenciones recibidas en años anteriores."
+  ],
+  "tags": [
+   "deporte",
+   "benidorm",
+   "subvencion",
+   "clubes",
+   "senior",
+   "masculino"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:44.182Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:22.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a compensar los gastos de estancia y estudios de estudiantes del Máster Erasmus Mundus en Estudios de las Mujeres y de Género (GEMMA) que cursaron su primer año en la Universidad de Granada durante el curso 2025/2026 y realizarán su movilidad en la Universidad de Bolonia. La convocatoria cuenta con un presupuesto total de 20.000 euros para un máximo de cuatro ayudas.",
+  "paraQuien": "Estudiantes del máster GEMMA matriculados en primer curso en la Universidad de Granada con movilidad en Bolonia.",
+  "cuantia": "Máximo de 5.000 euros por beneficiario según gastos justificados.",
+  "plazo": "Del 29 de octubre de 2026 al 9 de noviembre de 2026.",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Haber estado matriculado en el primer curso del máster GEMMA en la Universidad de Granada en el curso 2025/2026.",
+   "Tener asignada la Universidad de Bolonia como destino de movilidad para el curso 2026/2027.",
+   "Haber superado la totalidad de los créditos matriculados en el curso 2025/2026.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social y no ser deudor por reintegro de subvenciones."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "erasmus",
+   "granada",
+   "estudiantes",
+   "genero"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:40:29.375Z"
+ },
  "iaIntentos": 0
 }

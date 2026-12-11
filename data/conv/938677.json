@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:01.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Granada convoca ayudas de carácter social y becas de comedor para su estudiantado en situación de vulnerabilidad económica, social o familiar durante el curso académico 2026-2027. Tienen un presupuesto total de 600.000 euros y buscan facilitar la continuidad de los estudios universitarios mediante un pago único o el acceso a los comedores.",
+  "paraQuien": "Estudiantado matriculado en grados o másteres oficiales en la Universidad de Granada que atraviese dificultades económicas o sociales.",
+  "cuantia": "Hasta un máximo de 2.000 euros (ampliable hasta 2.500 euros en situaciones excepcionales) para las ayudas sociales, además de la beca extraordinaria de comedor.",
+  "plazo": "Hasta el 15 de enero de 2027 para ayudas sociales; para comedor, el primer semestre hasta el 30 de noviembre de 2026 y el segundo del 8 de enero al 31 de marzo de 2027.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar matriculado en el curso 2026-2027 en una titulación oficial de Grado o Máster en la Universidad de Granada de al menos 24 créditos.",
+   "Cumplir con los umbrales de renta y patrimonio familiar establecidos en la convocatoria.",
+   "No ser beneficiario de otra beca o ayuda incompatible del Ministerio, Erasmus+ u otros organismos.",
+   "Haber superado al menos el 30% de los créditos matriculados en el último curso (Grado) o el 75% en el primer curso (Máster de dos años)."
+  ],
+  "tags": [
+   "universidad",
+   "estudiantes",
+   "ayudas sociales",
+   "granada",
+   "becas comedor"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:29:15.438Z"
+ },
  "iaIntentos": 0
 }

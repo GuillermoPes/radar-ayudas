@@ -58,6 +58,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:21.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la adquisición de libros de texto y material didáctico y deportivo para familias con alumnos matriculados en el Colegio Público de Navalvillar de Ibor. La ayuda ofrece un importe máximo de 500 euros por alumno para cubrir estos gastos escolares.",
+  "paraQuien": "Padres, madres o tutores legales de alumnos residentes en Navalvillar de Ibor y escolarizados en Educación Infantil o Primaria.",
+  "cuantia": "Máximo de 500,00 euros por alumno/a.",
+  "plazo": "Diez días naturales a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Residir en el municipio de Navalvillar de Ibor junto con el alumno en el momento de la solicitud y mantenerse hasta el 30 de junio de 2027.",
+   "Estar matriculado en el Colegio Público de la localidad cursando Educación Infantil (segundo ciclo) o Educación Primaria.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Navalvillar de Ibor.",
+   "Presentar la solicitud acompañada de las facturas originales de compra y la documentación requerida."
+  ],
+  "tags": [
+   "ayudas escolares",
+   "navalvillar de ibor",
+   "libros de texto",
+   "material escolar",
+   "educacion infantil",
+   "educacion primaria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:40:25.069Z"
+ },
  "iaIntentos": 0
 }

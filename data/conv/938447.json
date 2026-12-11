@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:04.889Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Conselleria de Educación, Cultura y Universidades financia parcialmente los gastos de personal docente y gastos corrents de entidades locales y entidades privadas sin ánimo de lucro que desarrollan la educación de personas adultas en la Comunitat Valenciana para el ejercicio 2026. El presupuesto global máximo destinado asciende a 2.700.079,46 euros.",
+  "paraQuien": "Entidades locales y entidades privadas sin ánimo de lucro que desarrollan la educación de personas adultas en la Comunitat Valenciana.",
+  "cuantia": "Importe global máximo de 2.700.079,46 euros, con un límite máximo por entidad de 67.000 euros para la totalidad de los apartados previstos o según los módulos específicos establecidos para personal docente y gastos corrents.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación de la resolución en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Las entidades locales deben estar al corriente en la rendición de cuentas anuales ante la Sindicatura de Comptes.",
+   "Disponer de los centros docentes de formación de personas adultas debidamente autorizados por la Generalitat o cumplir con los requisitos específicos según la tipología de entidad.",
+   "Presentar la solicitud y la documentación por vía telemática utilizando los modelos normalizados."
+  ],
+  "tags": [
+   "educacion",
+   "adultos",
+   "comunitat valenciana",
+   "subvencion",
+   "formacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:34:45.432Z"
+ },
  "iaIntentos": 0
 }

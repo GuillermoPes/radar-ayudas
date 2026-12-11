@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:17.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso dinamiza y premia la hostelería local de Trapagaran mediante la VI edición del concurso de gildas. Va dirigido a establecimientos de hostelería del municipio y otorga premios en efectivo y promoción, con un presupuesto total de 550 euros.",
+  "paraQuien": "Establecimientos de hostelería ubicados en el municipio de Valle de Trápaga-Trapagaran.",
+  "cuantia": "550 euros en total para los premios del concurso.",
+  "plazo": "Del 26 de octubre de 2026 al 23 de noviembre de 2026.",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Estar ubicado en el municipio de Valle de Trápaga-Trapagaran.",
+   "Estar en activo y tener como actividad principal bar o restaurante.",
+   "Presentar una única gilda que se mantenga con los mismos ingredientes y presentación.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "hostelería",
+   "concurso",
+   "gilda",
+   "trapagaran",
+   "comercio",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:40:12.460Z"
+ },
  "iaIntentos": 0
 }

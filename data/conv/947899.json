@@ -1,0 +1,79 @@
+{
+ "id": "947899",
+ "slug": "proyecto-de-equipamientos-complementarios-y-otras-actuaciones-para-el-desarrollo-947899",
+ "titulo": "PROYECTO DE EQUIPAMIENTOS COMPLEMENTARIOS Y OTRAS ACTUACIONES PARA EL DESARROLLO DE LAS ZCA DE CANARIAS",
+ "organo": "CONSEJERÍA DE ECONOMÍA, INDUSTRIA, COMERCIO Y AUTÓNOMOS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2026-04-11",
+ "finSolicitud": "2026-05-11",
+ "textoInicio": "El plazo de presentación de solicitudes se inicia al día siguiente publica extracto convocato",
+ "textoFin": "El plazo de presentación de solicitudes finaliza transcurrido un mes desde la fecha de inicio",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 900000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.gobiernodecanarias.es/sede/tramites/7714",
+ "urlSede": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/10857",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947899",
+ "documentos": [
+  {
+   "id": "1574110",
+   "nombre": "Documento convocatoria castellano.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574110"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:14:05.462Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de equipamientos complementarios y otras actuaciones orientadas al desarrollo de las Zonas Comerciales Abiertas de Canarias. El presupuesto total asciende a 900.000 euros distribuidos de forma plurianual entre los ejercicios 2026 y 2027. Las solicitudes se tramitan de forma telemática a través de la sede electrónica del Gobierno de Canarias.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en el ámbito de las Zonas Comerciales Abiertas de Canarias.",
+  "cuantia": "900.000 euros (700.000 euros para el año 2026 y 200.000 euros para el año 2027).",
+  "plazo": "Un mes contado a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Canarias.",
+  "finSolicitud": "2026-05-11",
+  "requisitos": [
+   "Presentar la solicitud de forma telemática a través de la sede electrónica de la Administración Pública de la Comunidad Autónoma de Canarias.",
+   "Aportar los modelos normalizados correspondientes según la convocatoria.",
+   "Cumplir con las bases reguladoras establecidas para la concesión de subvenciones en las ZCA de Canarias."
+  ],
+  "tags": [
+   "subvención",
+   "canarias",
+   "comercio",
+   "equipamientos",
+   "autónomos",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:24:16.397Z"
+ },
+ "iaIntentos": 0
+}

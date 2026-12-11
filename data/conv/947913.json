@@ -1,0 +1,77 @@
+{
+ "id": "947913",
+ "slug": "regular-la-concesion-de-la-subvencion-prevista-nominativamente-en-los-947913",
+ "titulo": "Regular la concesión de la subvención, prevista nominativamente en los Presupuestos de la Fundación Provincial de Cultura de 2026, a la Fundación Municipal de Cultura del Ayuntamiento de Cádiz, que se comprometerá en el mismo a financiar los espectáculos",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CÁDIZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-10",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-10-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES612 - Cádiz"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 7000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bopcadiz.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947913",
+ "documentos": [
+  {
+   "id": "1574202",
+   "nombre": "18.2_CONVENIO_CG_CT_v03.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574202"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:14:02.469Z",
+ "ia": {
+  "resumen": "Esta subvención financia los espectáculos de artes escénicas 'Flotados' y 'Refugi' dentro del Festival Iberoamericano de Teatro de Cádiz de 2026. Está dirigida a la Fundación Municipal de Cultura del Ayuntamiento de Cádiz y cuenta con un importe total de 7.000 euros.",
+  "paraQuien": "Fundación Municipal de Cultura del Ayuntamiento de Cádiz.",
+  "cuantia": "7.000,00 euros.",
+  "plazo": "Del 1 de enero de 2026 al 31 de octubre de 2026.",
+  "finSolicitud": "2026-10-31",
+  "requisitos": [
+   "Destinar el importe íntegro a financiar los espectáculos 'Flotados' y 'Refugi'.",
+   "Celebrar las actuaciones dentro de la 41ª edición del Festival Iberoamericano de Teatro de Cádiz en 2026.",
+   "Justificar el 100% del coste total del proyecto y los gastos realizados antes del 30 de noviembre de 2026.",
+   "Cumplir con las obligaciones de publicidad haciendo constar la colaboración de la Fundación Provincial de Cultura de la Diputación de Cádiz."
+  ],
+  "tags": [
+   "cultura",
+   "teatro",
+   "cadiz",
+   "subvencion",
+   "espectaculos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:24:12.728Z"
+ },
+ "iaIntentos": 0
+}

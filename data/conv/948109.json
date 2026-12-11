@@ -1,0 +1,71 @@
+{
+ "id": "948109",
+ "slug": "ayudas-a-personas-con-discapacidad-o-necesidades-especiales-2026-948109",
+ "titulo": "Ayudas a personas con discapacidad o necesidades especiales 2026",
+ "organo": "AYUNTAMIENTO DE SAUCEDILLA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente al de la publicación del extracto de la convocatoria en el BOP de Cáceres",
+ "textoFin": "Diez días hábiles contados desde el día siguiente al de la publicación en el BOP de Cáceres",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "U",
+   "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dip-caceres.es/bop/sumario.html?busqueda=numBop&id=4501",
+ "urlSede": "https://saucedilla.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948109",
+ "documentos": [
+  {
+   "id": "1574728",
+   "nombre": "LIBRO DE RESOLUCIONES 2026-0597 [Decreto de aprobación de las Bases Reguladoras y de la Convocatoria].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574728"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:26.466Z",
+ "ia": {
+  "resumen": "Ayuda económica municipal de pago único destinada a personas con discapacidad o necesidades especiales empadronadas en Saucedilla. Su objetivo es colaborar en los gastos de tratamientos, terapias o desplazamientos. La cuantía general es de 750 euros por beneficiario.",
+  "paraQuien": "Personas físicas empadronadas y residentes en Saucedilla con discapacidad o necesidades especiales.",
+  "cuantia": "750 euros por beneficiario.",
+  "plazo": "Diez días hábiles contados desde el día siguiente al de la publicación en el BOP de Cáceres.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronadas y residir en Saucedilla con una antigüedad mínima de seis meses.",
+   "Tener reconocida una discapacidad igual o superior al 65% o acreditar necesidad especial.",
+   "Estar al corriente de pago de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud en modelo normalizado junto con la documentación requerida."
+  ],
+  "tags": [
+   "discapacidad",
+   "ayuda social",
+   "saucedilla",
+   "terapias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:22:36.617Z"
+ },
+ "iaIntentos": 0
+}

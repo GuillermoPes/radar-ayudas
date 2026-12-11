@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:25.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Institut Mallorquí d'Afers Socials (IMAS) dirigidas a entidades privadas sin ánimo de lucro para fomentar proyectos y actividades de servicios socials realizados durante el año 2025 en los municipios de Mallorca. El presupuesto total de la convocatoria asciende a 516.000 euros, estableciéndose un importe máximo subvencionable de 30.000 euros por proyecto.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro, asociaciones y fundaciones que realicen actividades en materia de servicios sociales en Mallorca.",
+  "cuantia": "Importe máximo subvencionable de 30.000 euros por proyecto, dentro de un presupuesto total de 516.000 euros.",
+  "plazo": "Del 13 de noviembre de 2026 al 3 de diciembre de 2026.",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Estar constituida como entidad privada sin ánimo de lucro con forma jurídica de asociación, fundación u otras y disponer de sede o delegación en Mallorca.",
+   "Estar legalmente constituida e inscrita en el Registro Unificado de Servicios Sociales de las Illes Balears o equivalente.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incursa en ninguna de las prohibiciones para ser beneficiario establecidas en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "servicios sociales",
+   "mallorca",
+   "subvencion",
+   "tercer sector",
+   "bienestar social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:26:47.658Z"
+ },
  "iaIntentos": 0
 }

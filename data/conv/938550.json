@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:33.890Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Puerto del Rosario financia proyectos y actividades de bienestar animal desarrollados por asociaciones y entidades sin ánimo de lucro durante 2026. El presupuesto total asciende a 20.000 euros para sufragar costes veterinarios, de alimentación, seguros, mantenimiento de instalaciones y sedes.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro del ámbito del bienestar animal con domicilio social en Puerto del Rosario.",
+  "cuantia": "20.000 euros en total, con un límite máximo por entidad del 25% del crédito total consignado.",
+  "plazo": "15 días naturales desde la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y con domicilio social en el municipio de Puerto del Rosario.",
+   "Carecer de ánimo de lucro y estar inscritas en el Registro Canario de Asociaciones y en el Registro Municipal de Entidades Ciudadanas.",
+   "Haber permanecido legalmente constituidas durante un período mínimo de seis meses anteriores a la fecha de publicación.",
+   "Estar al corriente en las obligaciones tributarias con la AEAT, la ATC, la Tesorería General de la Seguridad Social y el Ayuntamiento."
+  ],
+  "tags": [
+   "bienestar animal",
+   "puerto del rosario",
+   "subvencion",
+   "asociaciones",
+   "fuerteventura",
+   "proteccion animal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:31:18.386Z"
+ },
  "iaIntentos": 0
 }

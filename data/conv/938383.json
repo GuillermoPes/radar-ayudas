@@ -51,6 +51,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:27.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas económicas destinadas a financiar los gastos derivados del transporte adaptado individual o colectivo en la comarca del Moianès. El presupuesto total asciende a 20.000 euros para cubrir los gastos generados entre el 16 de noviembre de 2025 y el 31 de octubre de 2026.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollan actividad económica.",
+  "cuantia": "20.000,00 euros en total.",
+  "plazo": "10 días hábiles a partir de la publicación en el Butlletí Oficial de la Província de Barcelona.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Cumplir con los criterios establecidos en las bases reguladoras de la subvención.",
+   "Presentar la solicitud junto con los anexos correspondientes dentro del plazo establecido.",
+   "Acreditar los gastos producidos por el transporte individual o colectivo entre el 16 de noviembre de 2025 y el 31 de octubre de 2026."
+  ],
+  "tags": [
+   "transporte adaptado",
+   "moianès",
+   "ayudas sociales",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:34.297Z"
+ },
  "iaIntentos": 0
 }

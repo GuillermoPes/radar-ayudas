@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:02.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones destinadas a facilitar a las personas jóvenes la compra de una vivienda habitual y en propiedad en municipios de hasta 10.000 habitantes en la Comunitat Valenciana. La ayuda cubre un máximo de 15.000 euros por vivienda, con el límite del 20 % del coste de adquisición.",
+  "paraQuien": "Personas físicas mayores de edad con menos de 36 años y recursos económicos limitados.",
+  "cuantia": "Máximo de 15.000 euros por vivienda, limitado al 20 % del coste de adquisición.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación de la resolución en el DOGV.",
+  "finSolicitud": "2026-11-04",
+  "requisitos": [
+   "Tener menos de 36 años en el momento de solicitar la ayuda o de suscribir el contrato.",
+   "Destinar la vivienda a residencia habitual y permanentemente durante al menos cinco años.",
+   "Estar situada en un municipio de hasta 10.000 habitantes en la Comunitat Valenciana y con un precio igual o inferior a 250.000 euros.",
+   "Disponer de rentas anuales iguales o inferiores a 5 veces el IPREM de 2026."
+  ],
+  "tags": [
+   "vivienda",
+   "jovenes",
+   "emancipacion",
+   "comunitat valenciana",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:34:26.996Z"
+ },
  "iaIntentos": 0
 }

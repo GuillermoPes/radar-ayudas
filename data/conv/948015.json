@@ -1,0 +1,72 @@
+{
+ "id": "948015",
+ "slug": "convocatoria-de-subvenciones-plan-de-conciliacion-vida-familiar-en-municipios-de-948015",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES PLAN DE CONCILIACION VIDA FAMILIAR EN MUNICIPIOS DE LA PROVINCIA DE ZARAGOZA EJERCICIO 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE ZARAGOZA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2027-01-15",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": "DESDE EL 15  DE ENERO DE 2027",
+ "textoFin": "HASTA 15 DE FEBRERO DE 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88",
+   "nombre": "Actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES243 - Zaragoza"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 400000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dpz.es/BOPZ/obtenerContenidoEdicto.do?idEdicto=834288&numBop=128&fechaPub=jueves 6 de junio de 2024",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948015",
+ "documentos": [
+  {
+   "id": "1574555",
+   "nombre": "NORMAS_Y_ANEXOS_CONCILIACIÓN_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574555"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:49.453Z",
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Zaragoza financia actividades de ocupación del tiempo libre para menores durante periodos no escolares, facilitando la conciliación familiar en municipios de la provincia (excepto Zaragoza capital). El presupuesto total es de 400.000 euros, con un límite máximo de 10.000 euros por solicitante.",
+  "paraQuien": "Ayuntamientos y Entidades Locales Menores de la provincia de Zaragoza (excluida Zaragoza capital).",
+  "cuantia": "Hasta 400.000 euros de presupuesto total, con un límite máximo de 10.000 euros por solicitante.",
+  "plazo": "Del 15 de enero de 2027 a 15 de febrero de 2027, ambos incluidos.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Ser un Ayuntamiento o Entidad Local Menor de la provincia de Zaragoza (excluida Zaragoza capital).",
+   "Estar al corriente en la obligación de rendir cuentas a la Cámara de Cuentas de Aragón.",
+   "No encontrarse en ninguna de las causas de prohibición del artículo 13 de la Ley General de Subvenciones.",
+   "Presentar la solicitud y la documentación requerida dentro del plazo establecido."
+  ],
+  "tags": [
+   "conciliación",
+   "zaragoza",
+   "ayuntamientos",
+   "infancia",
+   "subvención",
+   "diputación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:19:39.016Z"
+ },
+ "iaIntentos": 0
+}

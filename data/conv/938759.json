@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:31.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas para deportistas y personal técnico deportivo de alto rendimiento en Extremadura dentro del programa 'Pódium'. El presupuesto total asciende a 840.000 euros y se dirige a personas físicas sin actividad económica según las calificaciones obtenidas.",
+  "paraQuien": "Deportistas y personal técnico deportivo de alto rendimiento en Extremadura.",
+  "cuantia": "Calculada como el nivel deportivo en cifras multiplicado por 100.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación de la convocatoria y su extracto en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Poseer la calificación de deportista o personal técnico deportivo extremeño de alto rendimiento según el Decreto 81/2024.",
+   "Estar al corriente de las obligaciones tributarias con la Hacienda Estatal, Autonómica y frente a la Seguridad Social.",
+   "Contar con una cuenta bancaria dada de alta en el registro de altas de terceros de la Junta de Extremadura."
+  ],
+  "tags": [
+   "deportes",
+   "extremadura",
+   "subvencion",
+   "deportistas",
+   "alto rendimiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:26:55.054Z"
+ },
  "iaIntentos": 0
 }

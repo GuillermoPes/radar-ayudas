@@ -1,0 +1,81 @@
+{
+ "id": "948099",
+ "slug": "ayudas-a-proyectos-de-desarrollo-y-solidaridad-internacional-anualidad-2026-948099",
+ "titulo": "AYUDAS A PROYECTOS DE DESARROLLO Y SOLIDARIDAD INTERNACIONAL, ANUALIDAD 2026",
+ "organo": "AYUNTAMIENTO DE CARIÑENA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación de las bases en el BOPZ",
+ "textoFin": "20 DÍAS HÁBILES SIGUIENTES A LA PUBLICACIÓN BOPZ",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "U",
+   "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [],
+ "presupuesto": 30000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://carinena.sedelectronica.es/transparency",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948099",
+ "documentos": [
+  {
+   "id": "1574731",
+   "nombre": "20261211_Resolución_Decreto_DECRETO 2026-0890 [05. Decreto aprobación ayudas cooperación internacional 2026].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574731"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:31.458Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Cariñena convoca ayudas para financiar proyectos de desarrollo y solidaridad internacional, divididos en dos modalidades (proyectos continuados y nuevos proyectos). La subvención cubre hasta el 80% del coste de la actividad con un límite máximo de 15.000 euros por beneficiario.",
+  "paraQuien": "Entidades sin ánimo de lucro, ONGDs y organizaciones internacionales.",
+  "cuantia": "Hasta 15.000 euros por beneficiario (máximo el 80% del coste del proyecto).",
+  "plazo": "20 días hábiles contados a partir del siguiente a la publicación del extracto en el Boletín Oficial de la Provincia (BOPZ).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y gozar de capacidad jurídica y de obrar.",
+   "Carecer de fines lucrativos y no depender de entidades lucrativas.",
+   "Estar inscritas en el Registro de la Administración de la Comunidad Autónoma si se trata de ONGD.",
+   "Acreditar experiencia de intervención en el campo de la cooperación y desarrollo."
+  ],
+  "tags": [
+   "cooperación internacional",
+   "desarrollo",
+   "solidaridad",
+   "cariñena",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:22:55.928Z"
+ },
+ "iaIntentos": 0
+}

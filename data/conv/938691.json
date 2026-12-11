@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:55.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia inversiones municipales en la provincia de Cuenca para el año 2027. Va dirigida a entidades locales y municipios de la región. Cuenta con un presupuesto total de 12.335.000 euros.",
+  "paraQuien": "Municipios y entidades locales de la provincia de Cuenca.",
+  "cuantia": "12.335.000,00 euros con financiación provincial de hasta el 100 % del gasto subvencionable.",
+  "plazo": "Veinte días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Ser municipio o entidad local de ámbito territorial inferior al municipio en la provincia de Cuenca.",
+   "Presentar la solicitud de participación y la documentación requerida dentro del plazo establecido.",
+   "Cumplir con las normas específicas del Plan Provincial de Cooperación a las Inversiones Municipales."
+  ],
+  "tags": [
+   "cuenca",
+   "diputacion",
+   "inversiones",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:28:15.328Z"
+ },
  "iaIntentos": 0
 }

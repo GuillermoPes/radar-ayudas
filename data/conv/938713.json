@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:50.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Santa Maria de Palautordera financia la adquisición de bienes de inversión destinados a proyectos culturales y de ocio. Está dirigida a personas jurídicas sin ánimo de lucro del municipio. El presupuesto específico para esta línea de inversión es de 3.500 euros.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro del municipio.",
+  "cuantia": "3.500 euros",
+  "plazo": "Del 21 de septiembre de 2026 al 21 de octubre de 2026",
+  "finSolicitud": "2026-10-21",
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Entidades",
+   "Ser una entidad sin ánimo de lucro",
+   "Realizar actividades en el municipio de Santa Maria de Palautordera",
+   "Destinar la ayuda a la adquisición de bienes de inversión"
+  ],
+  "tags": [
+   "cultura",
+   "inversion",
+   "ayuntamiento",
+   "subvencion",
+   "ocio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:27:51.045Z"
+ },
  "iaIntentos": 0
 }

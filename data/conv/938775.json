@@ -55,6 +55,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:23.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la participación agrupada de autónomos y empresas en la visita a la feria CIFF en Copenhague. Está dirigida a pymes, grandes empresas y personas físicas que desarrollan actividad económica en Castilla-La Mancha. El presupuesto total es de 4.160 euros.",
+  "paraQuien": "Autónomos, pymes, grandes empresas y cooperativas con actividad económica en Castilla-La Mancha.",
+  "cuantia": "4.160 euros",
+  "plazo": "Del 06/11/2026 al 04/12/2026",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones tributarias con la Agencia Estatal de Administración Tributaria y con la Junta de Comunidades de Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones con la Seguridad Social.",
+   "Estar al corriente en el cumplimiento de las obligaciones por reintegro de subvenciones."
+  ],
+  "tags": [
+   "internacionalizacion",
+   "feria",
+   "copenhague",
+   "castilla la mancha",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:26:41.702Z"
+ },
  "iaIntentos": 0
 }

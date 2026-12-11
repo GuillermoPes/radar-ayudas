@@ -40,7 +40,13 @@
  "urlBases": "https://boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25626.pdf",
  "urlSede": "https://sede.mscbs.gob.es/registroElectronico/formularios.htm#idTRAM_TARDESCONPLAN",
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947883",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1573673",
+   "nombre": "BOE-A-2026-25626.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573673"
+  }
+ ],
  "ingestadoEn": "2026-12-10T21:07:05.789Z",
  "ia": {
   "resumen": "Esta subvención de concurrencia competitiva financia operaciones destinadas a entidades locales en el marco del programa Tardes con Plan. Cuenta con un presupuesto total de 53894499 euros y está dirigida a personas jurídicas que no desarrollan actividad económica.",

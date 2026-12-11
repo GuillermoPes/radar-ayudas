@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:31.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Palma convoca subvenciones para financiar proyectos y actividades de apoyo a personas en entornos de prostitución. El presupuesto global es de 195.000 euros destinados a entidades sin ánimo de lucro que cumplan con los requisitos de la convocatoria.",
+  "paraQuien": "Entidades sin ánimo de lucro inscritas en el cens público del tercer sector de las Illes Balears.",
+  "cuantia": "Hasta un 80% del coste total del proyecto, con un presupuesto global de la convocatoria de 195.000,00 euros.",
+  "plazo": "15 días naturales desde el día siguiente a la publicación en el BOIB.",
+  "finSolicitud": "2026-11-05",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en los registros correspondientes.",
+   "Disponer de al menos una sede física en Palma para la atención presencial.",
+   "Acreditar una estabilidad temporal mínima de 10 años en proyectos de atención específica en Palma.",
+   "Contar con un equipo profesional interdisciplinario con un mínimo de 50 horas semanales."
+  ],
+  "tags": [
+   "ayuntamiento de palma",
+   "subvenciones sociales",
+   "prostitución",
+   "tercer sector",
+   "igualdad",
+   "mallorca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:31:13.155Z"
+ },
  "iaIntentos": 0
 }

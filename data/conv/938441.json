@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:06.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Humanes de Madrid financia la construcción, decoración y participación en la Cabalgata de Reyes 2027. Está dirigida a asociaciones y grupos ciudadanos para fomentar actividades socio-comunitarias. Las cuantías máximas son de hasta 1.300 euros si no se concede plataforma municipal y hasta 1.080 euros si se concede.",
+  "paraQuien": "Asociaciones legalmente constituidas y grupos ciudadanos de Humanes de Madrid.",
+  "cuantia": "Hasta 1.300,00 € para solicitantes sin plataforma municipal y hasta 1.080,00 € para solicitantes con plataforma municipal.",
+  "plazo": "10 días hábiles a partir del día siguiente de su publicación en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar registrados en el Registro de Asociaciones del Ayuntamiento antes del 1 de noviembre de 2026 (para asociaciones) o estar representados por un mayor de edad (para grupos ciudadanos).",
+   "Participar con un mínimo de 15 personas con atuendo específico en la carroza.",
+   "Acreditar un gasto mínimo de 300 euros en conceptos directamente derivados de la construcción, decoración y/o iluminación de la carroza.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Humanes de Madrid."
+  ],
+  "tags": [
+   "subvención",
+   "cabalgata",
+   "reyes magos",
+   "humanes de madrid",
+   "asociaciones",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:34:54.448Z"
+ },
  "iaIntentos": 0
 }

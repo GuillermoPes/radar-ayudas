@@ -6,7 +6,7 @@
  "nivel": "OTROS",
  "fechaPublicacion": "2026-12-10",
  "inicioSolicitud": "2026-11-05",
- "finSolicitud": "2026-12-11",
+ "finSolicitud": "2027-01-07",
  "textoInicio": null,
  "textoFin": null,
  "abierto": false,
@@ -38,6 +38,11 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947869",
  "documentos": [
   {
+   "id": "1574820",
+   "nombre": "Modificacn-plazo-solicitud-premio-IDEAS-26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574820"
+  },
+  {
    "id": "1573654",
    "nombre": "Convocatoria-Premio_IDEAS_UCLM-EMPRENDE-26.pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573654"
@@ -45,28 +50,25 @@
  ],
  "ingestadoEn": "2026-12-10T21:07:09.793Z",
  "ia": {
-  "resumen": "La Universidad de Castilla-La Mancha convoca la III edición de los premios Ideas UCLMemprende-Globalcaja 2026 para promover ideas emprendedoras con impacto positivo entre su estudiantado. Financia proyectos en fase de detección de necesidades que contribuyan a retos sociales y medioambientales mediante premios por área de conocimiento y una fase final. La cuantía total máxima de la convocatoria asciende a 3.500 euros con premios específicos de 500 o 1.000 euros brutos.",
-  "paraQuien": "Estudiantado matriculado en titulaciones oficiales o estudios propios de la UCLM en el curso 2026/2027.",
-  "cuantia": "3.500 euros de presupuesto máximo; premios de 500 euros brutos por categoría y hasta 1.000 euros brutos para el ganador final.",
-  "plazo": "Del 5 de noviembre de 2026 al 11 de diciembre de 2026 a las 23:59 horas.",
-  "finSolicitud": "2026-12-11",
+  "resumen": "Esta convocatoria financia la III edición de los premios Ideas UCLMEmprende-Globalcaja 2026 mediante una subvención y entrega dineraria sin contraprestación. Está dirigida a personas físicas que no desarrollan actividad económica en Castilla-La Mancha. El presupuesto total es de 3500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3500 euros en total",
+  "plazo": "Hasta las 14:00 horas del 7 de enero de 2027",
+  "finSolicitud": "2027-01-07",
   "requisitos": [
-   "Estar matriculado en alguna titulación oficial o estudios propios de la UCLM en el curso 2026/2027.",
-   "Presentar una idea de negocio en fase de detección de necesidad o problema que no haya llegado a la validación de mercado.",
-   "Participar de forma individual o en equipos de entre dos y cinco personas.",
-   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social."
+   "No desarrollar actividad económica",
+   "Presentar solicitud dentro del plazo establecido"
   ],
   "tags": [
-   "uclm",
-   "emprendimiento",
    "premios",
-   "universidad",
-   "castilla la mancha",
-   "estudiantes"
+   "emprendimiento",
+   "uclm",
+   "castilla-la mancha",
+   "educación"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-10T21:18:46.788Z"
+  "generadoEn": "2026-12-11T22:20:08.423Z"
  },
  "iaIntentos": 0
 }

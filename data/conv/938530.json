@@ -57,6 +57,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:38.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Cox lanza una campaña de bonos consumo para incentivar la actividad comercial local, subvencionando el 50% de las compras realizadas por la ciudadanía en establecimientos adheridos. La cuantía total destinada asciende a 151.474,00 euros.",
+  "paraQuien": "Comercios, establecimientos de hostelería y de servicios con un local permanentemente abierto al público en el municipio de Cox.",
+  "cuantia": "Hasta 151.474,00 euros de presupuesto global para la campaña de bonos consumo (subvención del 50% por bono).",
+  "plazo": "Del 2 de noviembre de 2026 al 2 de diciembre de 2026.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Disponer de un local permanente obert al público en el término municipal de Cox.",
+   "Aportar el Certificado de situación en el censo de actividades económicas de la AEAT.",
+   "Formalizar la adhesión telemáticamente en la plataforma de la campaña.",
+   "No estar incluido en las actividades excluidas de las bases (como grandes superficies, estancos o juegos de azar)."
+  ],
+  "tags": [
+   "bonoconsumo",
+   "cox",
+   "comercio",
+   "hosteleria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:31:56.808Z"
+ },
  "iaIntentos": 0
 }

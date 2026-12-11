@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:06.884Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas sociales extraordinarias convocadas por el Ayuntamiento de Arganda del Rey para colaborar en los gastos por vivienda habitual de personas físicas que no desarrollan actividad económica. El presupuesto total de la convocatoria asciende a 42.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en Arganda del Rey.",
+  "cuantia": "42000 euros",
+  "plazo": "15 días desde su publicación en BOCM",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y de Seguridad Social.",
+   "No ser titular catastral en el presente año de ningún otro inmueble de uso residencial en territorio español.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "vivienda habitual",
+   "arganda del rey",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:26:12.039Z"
+ },
  "iaIntentos": 0
 }

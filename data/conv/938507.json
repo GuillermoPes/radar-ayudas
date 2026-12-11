@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:49.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Santanyí convoca subvenciones dirigidas a entidades y clubs deportivos sin ánimo de lucro para financiar su actividad general y gastos relacionados con el deporte. El importe máximo destinado a esta convocatoria es de 110.000,00 €.",
+  "paraQuien": "Entidades, asociaciones y clubs deportivos sin ánimo de lucro con domicilio en Santanyí.",
+  "cuantia": "Importe máximo total de la convocatoria de 110.000,00 €.",
+  "plazo": "10 días hábiles desde la publicación del extracto en el BOIB",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio en el término municipal de Santanyí.",
+   "Estar legalmente constituida como entidad sin ánimo de lucro.",
+   "No incurrir en las prohibiciones de la Ley General de Subvenciones.",
+   "Presentar la solicitud y la cuenta justificativa de la actividad de forma telemática."
+  ],
+  "tags": [
+   "deportes",
+   "santanyí",
+   "subvención",
+   "asociaciones",
+   "mallorca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:33:12.310Z"
+ },
  "iaIntentos": 0
 }

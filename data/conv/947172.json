@@ -5,8 +5,8 @@
  "organo": "SECRETARÍA AUTONÓMICA DE CULTURA",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-07",
- "inicioSolicitud": "2026-12-14",
- "finSolicitud": "2026-12-28",
+ "inicioSolicitud": "2026-12-15",
+ "finSolicitud": "2026-12-29",
  "textoInicio": "Día siguiente a la publicación en el DOGV",
  "textoFin": null,
  "abierto": false,
@@ -38,40 +38,39 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947172",
  "documentos": [
   {
-   "id": "1571290",
+   "id": "1574797",
    "nombre": "22. DOGV núm. 10161 de 29.07.25 Resolución de 24 jul. BBRR.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571290"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574797"
   },
   {
-   "id": "1571289",
+   "id": "1574796",
    "nombre": "22. DOGV núm. 10161 de 29.07.25 Resolución de 24 jul. BBRR.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1571289"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574796"
   }
  ],
  "ingestadoEn": "2026-12-07T17:22:10.271Z",
  "ia": {
-  "resumen": "Subvenciones para financiar la organización de proyectos culturales y artísticos, así como la preservación de tradiciones populares en la Comunitat Valenciana. Van dirigidas a entidades sin ánimo de lucro y cuentan con un presupuesto total de 125.000 euros para apoyar actividades que fomenten la cultura y el patrimonio local.",
-  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, como asociaciones y fundaciones sin ánimo de lucro.",
+  "resumen": "Esta convocatoria financia la organización de proyectos culturales y artísticos, así como la preservación de tradiciones populares en la Comunidad Valenciana. Está dirigida a entidades sin ánimo de lucro y cuenta con un presupuesto total de 125.000 euros para cubrir los gastos de estas actividades.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
   "cuantia": "125.000 euros",
-  "plazo": "Desde el 14 de diciembre de 2026 hasta el 28 de diciembre de 2026",
-  "finSolicitud": "2026-12-28",
+  "plazo": "Del 15 de diciembre de 2026 al 29 de diciembre de 2026",
+  "finSolicitud": "2026-12-29",
   "requisitos": [
    "Estar legalmente constituidas y tener domicilio fiscal o sede en la Comunitat Valenciana.",
-   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
-   "No incurrir en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
-   "Alcanzar una puntuación mínima de 12 puntos en los criterios de baremación."
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No incurrir en las prohibiciones para obtener la condición de beneficiario de la Ley General de Subvenciones.",
+   "Realizar las actividades subvencionadas de carácter público y gratuito dentro del territorio de la Comunitat Valenciana."
   ],
   "tags": [
    "cultura",
    "tradiciones",
    "valencia",
    "subvencion",
-   "asociaciones",
    "arte"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-07T17:34:44.615Z"
+  "generadoEn": "2026-12-11T22:21:23.118Z"
  },
  "iaIntentos": 0
 }

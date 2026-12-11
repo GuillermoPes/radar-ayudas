@@ -42,6 +42,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:29.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de ayuda humanitaria en países receptores de Ayuda Oficial al Desarrollo de la OCDE. Está destinada a agentes de cooperación internacional sin ánimo de lucro en la Región de Murcia. La cuantía máxima es de 30.000 euros por proyecto, sin superar el 80% del coste total.",
+  "paraQuien": "Agentes de la cooperación internacional para el desarrollo en la Región de Murcia.",
+  "cuantia": "Máximo de 30.000,00 euros por proyecto y entidad, sin superar el 80% del presupuesto total.",
+  "plazo": "20 días hábiles desde el siguiente al de la publicación del extracto en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener personalidad jurídica y carecer de fin de lucro.",
+   "Estar inscritas al menos dos años antes en el registro correspondiente.",
+   "Disponer de un socio o contraparte local en la zona del proyecto.",
+   "Acreditar dos años de experiencia en la ejecución de proyectos de ayuda humanitaria."
+  ],
+  "tags": [
+   "ayuda humanitaria",
+   "cooperación",
+   "murcia",
+   "ongd",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:31:06.527Z"
+ },
  "iaIntentos": 0
 }

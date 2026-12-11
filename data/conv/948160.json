@@ -1,0 +1,76 @@
+{
+ "id": "948160",
+ "slug": "pr-2026-2254-relativa-a-la-concesion-de-subvenciones-a-las-asociaciones-en-2026-948160",
+ "titulo": "PR/2026/2254 relativa a la concesión de subvenciones a las asociaciones en 2026 aprobada por la Junta de Gobierno Local",
+ "organo": "AYUNTAMIENTO DE ALHAURÍN EL GRANDE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-08-03",
+ "finSolicitud": "2026-09-29",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES617 - Málaga"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 202100,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://alhaurinelgrande.sedelectronica.es/preview-document/c61cb3ea-3438-4a92-8a85-a816cda845bb/",
+ "urlSede": "https://alhaurinelgrande.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948160",
+ "documentos": [
+  {
+   "id": "1574912",
+   "nombre": "20261210_Certificado_Certificado de acuerdos_Certificado de acuerdo JGL 10-12-2026 PTO 4.1 ASUNT URG RESOLUC SOLICIT CONVOCAT SUBVENC REGIM CONCURR COMPETIT ASOCIAC 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574912"
+  },
+  {
+   "id": "1574914",
+   "nombre": "20260723_publicación_oficio remisión y anuncio convocatoria para el bopma (3).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574914"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:17.463Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Alhaurín el Grande dirigida a asociaciones y entidades sin ánimo de lucro para financiar diversos proyectos en régimen de concurrencia competitiva. El presupuesto total asciende a 202.100 euros repartidos en varias líneas de actuación.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro del municipio.",
+  "cuantia": "202.100 euros",
+  "plazo": "Del 2026-08-03 al 2026-09-29",
+  "finSolicitud": "2026-09-29",
+  "requisitos": [
+   "Estar constituido como asociación o entidad sin ánimo de lucro.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber justificado subvenciones anteriores del Ayuntamiento si procede.",
+   "Aportar la documentación requerida en los plazos establecidos."
+  ],
+  "tags": [
+   "subvenciones",
+   "asociaciones",
+   "alhaurín el grande",
+   "ayuntamiento",
+   "concurrencia competitiva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:22:03.700Z"
+ },
+ "iaIntentos": 0
+}

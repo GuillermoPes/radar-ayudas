@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:16.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Ondara destinadas a personas físicas con nivel de renta bajo para colaborar en el pago de los gastos de la vivienda habitual, concretamente el IBI y la tasa de residuos del ejercicio 2026. La cuantía máxima es de 200 euros por unidad familiar, con un presupuesto total de 64.000 euros.",
+  "paraQuien": "Personas físicas residentes en Ondara que no desarrollan actividad económica y cumplen requisitos de renta baja.",
+  "cuantia": "Máximo de 200,00 euros por unidad familiar (hasta 170,00 euros para el IBI y 30,00 euros para la tasa de residuos).",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser propietario de la vivienda habitual y titular del recibo del IBI de 2026.",
+   "Estar empadronado y mantener residencia efectiva en la vivienda.",
+   "Valor catastral de la vivienda igual o inferior a 90.000,00 euros.",
+   "No superar los límites de ingresos brutos anuales de la unidad familiar según el IPREM."
+  ],
+  "tags": [
+   "ayuntamiento de ondara",
+   "ibi",
+   "tasa de residuos",
+   "ayudas sociales",
+   "vivienda habitual"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:30:14.411Z"
+ },
  "iaIntentos": 0
 }

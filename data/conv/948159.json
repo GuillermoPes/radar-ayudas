@@ -1,0 +1,80 @@
+{
+ "id": "948159",
+ "slug": "muestra-de-teatro-amateur-2027-948159",
+ "titulo": "MUESTRA DE TEATRO AMATEUR 2027",
+ "organo": "AYUNTAMIENTO DE ANDRATX",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de la publicación de las presentes bases en el BOIB",
+ "textoFin": "Hasta 7 de enero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES532 - Mallorca"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 7200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/boe/dias/2003/11/18/pdfs/A40505-40532.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948159",
+ "documentos": [
+  {
+   "id": "1574897",
+   "nombre": "Bases de la convocatoria de la Muestra de Teatro Amateur 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574897"
+  },
+  {
+   "id": "1574899",
+   "nombre": "Bases de la convocatoria de la Mostra de Teatre Amateur d'Andratx 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574899"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:18.455Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de compañías teatrales amateurs para participar en la Muestra de Teatro Amateur de Andratx 2027. Va dirigida a compañías de Mallorca o fuera de ella con espectáculos en catalán o castellano. Se conceden 4 premios de 1.800 euros cada uno.",
+  "paraQuien": "Compañías teatrales amateur de Mallorca o de fuera con espectáculos en catalán o castellano.",
+  "cuantia": "4 premios de 1.800 euros cada uno.",
+  "plazo": "Hasta el 7 de enero de 2027.",
+  "finSolicitud": "2027-01-07",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar un dossier completo de la obra.",
+   "Aportar documento acreditativo del permiso de la SGAE o declaración de no estar inscrita.",
+   "Disponer de medios de identificación electrónica para la presentación telemática."
+  ],
+  "tags": [
+   "teatro",
+   "cultura",
+   "subvencion",
+   "mallorca",
+   "artes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:22:08.486Z"
+ },
+ "iaIntentos": 0
+}

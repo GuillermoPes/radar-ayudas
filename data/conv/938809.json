@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:10.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a estudiantes matriculados en una universidad catalana para financiar cursos de terceras lenguas durante el curso 2026-2027. La subvención cubre un importe máximo de 600 euros por solicitud. El presupuesto total de la convocatoria asciende a 450.000 euros.",
+  "paraQuien": "Estudiantes matriculados en una universidad catalana con beca general o beca Equitat.",
+  "cuantia": "Un máximo de 600,00 € por solicitud de curso de idioma.",
+  "plazo": "Presentación en tres periodos parciales: primer plazo de un mes desde el día siguiente a la publicación; segundo plazo del 1 de febrero al 1 de marzo de 2027; tercer plazo del 31 de mayo al 20 de junio de 2027.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en una universidad catalana en el curso 2026-2027.",
+   "Haber tenido concedida una beca de carácter general para estudios postobligatorios o una beca Equitat en el curso 2025-2026.",
+   "Matricularse y superar un curso de terceras lenguas de un nivel o subnivell del MECR u equivalente.",
+   "Presentar el justificant de la matrícula universitària y del curso de lenguas de forma telemática."
+  ],
+  "tags": [
+   "universidad",
+   "idiomas",
+   "becas",
+   "cataluña",
+   "estudiantes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:26:25.021Z"
+ },
  "iaIntentos": 0
 }

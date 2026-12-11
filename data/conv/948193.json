@@ -1,0 +1,76 @@
+{
+ "id": "948193",
+ "slug": "resolucion-de-la-vicepresidencia-segunda-y-conselleria-de-presidencia-por-la-que-948193",
+ "titulo": "Resolución de la Vicepresidencia Segunda y Conselleria de Presidencia, por la que se aprueban las bases  reguladoras y se convocan subvenciones para financiar los gastos corrientes de los trayectos en transporte  público individualizado entre los municipi",
+ "organo": "SECRETARÍA AUTONÓMICA DE POLÍTICA INSTITUCIONAL Y COHESIÓN TERRITORIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-15",
+ "finSolicitud": "2026-12-21",
+ "textoInicio": "Dia siguiente publicación en el DOGV",
+ "textoFin": "5 días hábiles desde el día siguiente a la publicación en el DOGV",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/datos/2026/08/10/pdf/2026_25581_es.pdf",
+ "urlSede": "generalitat_en_red@gva.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948193",
+ "documentos": [
+  {
+   "id": "1574999",
+   "nombre": "Resolucin Bases y Convocatoria Ayudas transporte Rincon de Ademuz  firma_26-011512_trad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574999"
+  },
+  {
+   "id": "1574998",
+   "nombre": "Resolución Bases y Convocatoria Ayudas transporte Rincon de Ademuz  (firma)_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574998"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:07.457Z",
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona los gastos corrientes de los trayectos en transporte público individualizado entre los municipios y aldeas del Racó d'Ademús. Está destinada principalmente a los ayuntamientos de la zona para financiar servicios de taxi y reducciones en tarifas de transporte regular. El presupuesto total disponible es de 100.000 euros.",
+  "paraQuien": "Ayuntamientos de los municipios del Racó d'Ademús.",
+  "cuantia": "Importe global máximo disponible de 100.000,00 euros, calculado en función de criterios de población, presupuesto municipal y riesgo de despoblament.",
+  "plazo": "5 días hábiles desde el día siguiente a la publicación en el DOGV",
+  "finSolicitud": "2026-12-21",
+  "requisitos": [
+   "Presentar la solicitud de forma telemática con firma electrónica.",
+   "Aportar una declaración responsable sobre el cumplimiento de las obligaciones de la Ley General de Subvenciones.",
+   "Incluir cláusulas de responsabilidad social en los plecs de contractació para municipios de 500 o más habitantes.",
+   "Identificar el servicio de transportes a realizar y una estimación de su coste económico."
+  ],
+  "tags": [
+   "transporte",
+   "comunidad valenciana",
+   "despoblamiento",
+   "ayuntamientos",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:17:16.302Z"
+ },
+ "iaIntentos": 0
+}

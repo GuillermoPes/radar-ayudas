@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:40.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia la decoración navideña de escaparates en comercios locales del distrito de Patraix en Valencia. Va dirigido a personas físicas y jurídicas titulares de comercios locales. Se conceden tres premios por un importe total de 900 euros.",
+  "paraQuien": "Personas físicas y jurídicas titulares de un comercio local en la demarcación de la Junta Municipal de Patraix.",
+  "cuantia": "Tres premios por importe de 300 € cada uno (900 € en total).",
+  "plazo": "A partir del día siguiente de la publicación de la convocatoria en el BOP y hasta el 10 de diciembre de 2026, ambos inclusive.",
+  "finSolicitud": "2026-12-10",
+  "requisitos": [
+   "Ser titular de un comercio local de la demarcación de la Junta Municipal de Patraix.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar una propuesta de decoración de escaparate original, inédita y con temática navideña.",
+   "Mantener la decoración expuesta al menos entre el 20 y el 24 de diciembre de 2026."
+  ],
+  "tags": [
+   "valencia",
+   "comercio local",
+   "navidad",
+   "concurso",
+   "escaparates",
+   "patraix"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:32:06.352Z"
+ },
  "iaIntentos": 0
 }

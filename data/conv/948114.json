@@ -1,0 +1,71 @@
+{
+ "id": "948114",
+ "slug": "jg-de-09-12-2026-que-acuerda-la-convocatoria-anticipada-de-subvenciones-948114",
+ "titulo": "JG DE 09/12/2026 QUE ACUERDA LA CONVOCATORIA ANTICIPADA DE SUBVENCIONES DIRIGIDAS A ENTIDADES LOCALES Y ASOCIACIONES DEL SECTOR PRIMARIO DE LA PROVINCIA DE GUADALAJARA, PARA REALIZAR INVERSIONES EN INFRAESTRUCTURAS AGRARIAS DE USO COMÚN, AÑO 2027.",
+ "organo": "DIPUTACIÓN PROVINCIAL DE GUADALAJARA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DÍA SIGUIENTE AL DE PUBLICACIÓN EN EL BOP",
+ "textoFin": "20 DÍAS HÁBILES DESDE EL DÍA SIGUIENTE A LA PUBLICACIÓN EN EL BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES424 - Guadalajara"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://boletin.dguadalajara.es/boletin/index.php/2-anuncios/60080-ORDENANZA-GENERAL-DE-SUBVENCIONES",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948114",
+ "documentos": [
+  {
+   "id": "1574787",
+   "nombre": "20261210_Certificado_Certificado acuerdo JG 09_12_2026_Ord_punto 5_Exp 5320_2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574787"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:24.464Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades locales y asociaciones del sector primario de la provincia de Guadalajara para la realización de inversiones en infraestructuras agrarias de uso común. Cuenta con un presupuesto total de 300.000 euros dividido en dos líneas de ayuda.",
+  "paraQuien": "Entidades locales y asociaciones del sector primario de la provincia de Guadalajara.",
+  "cuantia": "300.000,00 euros en total (250.000,00 euros para entidades locales y 50.000,00 euros para asociaciones del sector primario).",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a la provincia de Guadalajara.",
+   "Ser entidad local o asociación del sector primario.",
+   "Realizar inversiones en infraestructuras agrarias de uso común."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "infraestructuras",
+   "guadalajara",
+   "ayudas",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:22:32.046Z"
+ },
+ "iaIntentos": 0
+}

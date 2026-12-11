@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:32.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Los Llanos de Aridane dirigida a titulares de explotaciones ganaderas para garantizar su liquidez y mantenimiento. Cuenta con un presupuesto total de 30.000 euros a repartir en concurrencia competitiva.",
+  "paraQuien": "Titulares de explotaciones ganaderas radicadas en el municipio de Los Llanos de Aridane.",
+  "cuantia": "30.000,00 euros en total, calculada en función de las Unidades de Ganado Mayor (UGM) de cada solicitante.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de una explotación ganadera en Los Llanos de Aridane, inscrita y actualizada en el REGAC en 2026.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "Presentar el modelo normalizado de solicitud junto con la documentación requerida.",
+   "Mantener la actividad durante un plazo de al menos un año desde la resolución de concesión."
+  ],
+  "tags": [
+   "ganadería",
+   "subvención",
+   "los llanos de aridane",
+   "la palma",
+   "sector primario",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:55.271Z"
+ },
  "iaIntentos": 0
 }

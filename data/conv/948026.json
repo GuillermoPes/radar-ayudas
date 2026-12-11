@@ -1,0 +1,77 @@
+{
+ "id": "948026",
+ "slug": "becas-a-mujeres-investigadoras-originarias-de-paises-de-africa-subsahariana-para-948026",
+ "titulo": "BECAS A MUJERES INVESTIGADORAS ORIGINARIAS DE PAÍSES DE ÁFRICA SUBSAHARIANA PARA FINANCIAR ESTANCIAS DE INVESTIGACIÓN VINCULADAS A LA COOPERACIÓN PARA EL DESARROLLO",
+ "organo": "UNIVERSIDAD DE ALICANTE",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-21",
+ "finSolicitud": "2027-01-20",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 56000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boua.ua.es/Acuerdos/DescargarAcuerdo/71222",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948026",
+ "documentos": [
+  {
+   "id": "1574576",
+   "nombre": "2027SBV031_conv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574576"
+  },
+  {
+   "id": "1574575",
+   "nombre": "2027SBV031_conv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574575"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:45.468Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia estancias de investigación en la Universidad de Alicante para mujeres investigadoras de países de África Subsahariana en etapa predoctoral o postdoctoral. Se conceden 8 becas con una cuantía de 7.000 euros cada una para una duración de 4 meses.",
+  "paraQuien": "Mujeres investigadoras originarias de países de África Subsahariana en etapa predoctoral o postdoctoral.",
+  "cuantia": "7.000 euros por beca (presupuesto total de la convocatoria de 56.000 euros)",
+  "plazo": "Del 21 de diciembre de 2026 al 20 de enero de 2027",
+  "finSolicitud": "2027-01-20",
+  "requisitos": [
+   "Ser mujer investigadora originaria de algún país de África subsahariana establecido en el listado oficial.",
+   "Haber obtenido la aprobación del proyecto de investigación presentado a un grupo de investigación de la Universidad de Alicante.",
+   "Estar matriculada en un programa de postgrado (máster o doctorado) o estar en posesión del grado académico de doctora.",
+   "No percibir otras ayudas de naturaleza similar para realizar la estancia en la UA en el periodo solicitado."
+  ],
+  "tags": [
+   "becas",
+   "investigación",
+   "universidad de alicante",
+   "áfrica subsahariana",
+   "mujeres investigadoras",
+   "cooperación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:19:20.999Z"
+ },
+ "iaIntentos": 0
+}

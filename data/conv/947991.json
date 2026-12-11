@@ -1,0 +1,86 @@
+{
+ "id": "947991",
+ "slug": "acuerdo-de-la-jgl-de-fecha-9-de-diciembre-de-2026-por-el-que-se-aprueba-la-947991",
+ "titulo": "Acuerdo de la JGL de fecha 9 de diciembre de 2026, por el que se aprueba la convocatoria y bases reguladoras de ayudas económicas de 2027 para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros hosteleros",
+ "organo": "AYUNTAMIENTO DE DONOSTIA/SAN SEBASTIÁN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 970872.63,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.donostia.eus/es/tramites/seleccion-de-centros-hosteleros-para-ayudas-de-alimentacion",
+ "urlSede": "https://www.donostia.eus/es/tramites/seleccion-de-centros-hosteleros-para-ayudas-de-alimentacion",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947991",
+ "documentos": [
+  {
+   "id": "1574473",
+   "nombre": "D-26035_DIL_INT_OTORDUAK_II_oinarriak_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574473"
+  },
+  {
+   "id": "1574477",
+   "nombre": "DIL_D-26035 II ERANSKINA LAGUNTZEN OINARRIAK.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574477"
+  },
+  {
+   "id": "1574476",
+   "nombre": "DIL_D-26035 I ERANSKINA LAGUNTZEN OINARRIAK.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574476"
+  },
+  {
+   "id": "1574475",
+   "nombre": "D-26035_DIL_INT_OTORDUAK_II_oinarriak_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574475"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:55.463Z",
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Donostia/San Sebastián destinada a facilitar el acceso de personas sin hogar a centros hosteleros colaboradores para asegurar su alimentación diaria. El presupuesto inicial es de 970.872,63 euros y abarca el año 2027.",
+  "paraQuien": "Personas físicas sin hogar que no desarrollan actividad económica.",
+  "cuantia": "970.872,63 euros de presupuesto inicial.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar en situación de exclusión o ser persona sin hogar.",
+   "Contar con habilidades sociales suficientes para compartir un espacio normalizado."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "hostelería",
+   "donostia",
+   "san sebastián",
+   "exclusión social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:19:47.861Z"
+ },
+ "iaIntentos": 0
+}

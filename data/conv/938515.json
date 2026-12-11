@@ -61,6 +61,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:45.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Vilanova de Sau financia actuaciones de rehabilitación y construcción de nuevos edificios. Cuenta con un presupuesto total de 1.500 euros y está dirigida a personas físicas que no desarrollan actividad económica. El plazo de solicitud está abierto desde la publicación en el BOP hasta el último día del año.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1500 euros",
+  "plazo": "Desde la publicación en el BOP hasta el último día del año 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con los requisitos establecidos para la rehabilitación o construcción de edificios"
+  ],
+  "tags": [
+   "rehabilitacion",
+   "construccion",
+   "ayuntamiento",
+   "barcelona",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:32:25.174Z"
+ },
  "iaIntentos": 0
 }

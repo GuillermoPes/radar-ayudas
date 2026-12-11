@@ -53,6 +53,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:41.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Polanco financia el fomento del deporte mediante ayudas destinadas a personas físicas que no desarrollan actividad económica. El presupuesto total es de 5.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "5.000 euros en total",
+  "plazo": "15 días naturales desde el siguiente a la publicación del extracto en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de un abono deportivo en el municipio de Polanco.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la instancia oficial y el certificado acreditativo de la titularidad de la cuenta bancaria."
+  ],
+  "tags": [
+   "deporte",
+   "polanco",
+   "cantabria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:32:10.151Z"
+ },
  "iaIntentos": 0
 }

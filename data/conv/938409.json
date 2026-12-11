@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:16.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia parte de los costes de participación agrupada de empresas en la feria Prowein 2027 en Dusseldorf. Está dirigida a empresas y autónomos del sector del vino en Castilla-La Mancha. La subvención cubre el 25% del coste máximo subvencionable para el alquiler y acondicionamiento del espacio expositivo.",
+  "paraQuien": "Empresas y autónomos del sector vitivinícola con actividad económica en Castilla-La Mancha.",
+  "cuantia": "25% del coste subvencionable, con un importe máximo de ayuda IPEX de 1.833,75 euros sobre un coste máximo de 7.335 euros.",
+  "plazo": "Desde el 4 de noviembre de 2026 hasta el 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Estar en alta en el RETA o ser empresa del sector del vino.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y de pago de obligaciones por reintegro de subvenciones.",
+   "Disponer de un plan de prevención de riesgos laborales si estuviera obligado a ello."
+  ],
+  "tags": [
+   "prowein",
+   "vino",
+   "internacionalizacion",
+   "castilla la mancha",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:35:49.966Z"
+ },
  "iaIntentos": 0
 }

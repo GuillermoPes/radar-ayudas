@@ -59,6 +59,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:23.906Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Santa Coloma de Gramenet financian la mejora del grado de digitalización de pequeñas empresas, microempresas y personas autoempleadas. La subvención cubre el 50% de los gastos subvencionables con un límite máximo de 2.500 euros por beneficiario.",
+  "paraQuien": "Empresas de menos de 50 trabajadores, microempresas y personas autoempleadas de Santa Coloma de Gramenet.",
+  "cuantia": "Importe máximo de 2.500 euros por persona beneficiaria, cubriendo hasta el 50% de los gastos subvencionables.",
+  "plazo": "Desde el 30 de septiembre de 2026 hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Disponer de menos de 50 personas trabajadoras.",
+   "Contar con un mínimo de 6 meses de antigüedad.",
+   "Cumplir con los requisitos establecidos en el punto 5 de las Bases."
+  ],
+  "tags": [
+   "digitalizacion",
+   "autonomos",
+   "pymes",
+   "santa coloma",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:16.299Z"
+ },
  "iaIntentos": 0
 }

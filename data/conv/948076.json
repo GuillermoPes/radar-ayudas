@@ -1,0 +1,71 @@
+{
+ "id": "948076",
+ "slug": "convocatoria-de-becas-para-estudiantes-de-estudios-oficiales-de-master-de-la-948076",
+ "titulo": "Convocatoria de becas para estudiantes de estudios oficiales de máster de la Universidad de Murcia para el curso académico 2026-2027.",
+ "organo": "UNIVERSIDAD DE MURCIA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al de la publicación",
+ "textoFin": "Veinte días hábiles",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 45000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.um.es/documents/d/academic/convocatoria-1-pdf-1",
+ "urlSede": "https://sede.um.es/registro2/PR-SG-002/acceso.seam?from=default&cid=262",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948076",
+ "documentos": [
+  {
+   "id": "1574691",
+   "nombre": "R_1620.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574691"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:32.457Z",
+ "ia": {
+  "resumen": "La Universidad de Murcia convoca 45 becas para estudiantes de máster oficial en el curso 2026-2027. Cada ayuda asciende a 1.000 euros para financiar los estudios de primer ingreso con al menos 60 créditos. El presupuesto total de la convocatoria es de 45.000 euros.",
+  "paraQuien": "Estudiantes de nuevo ingreso matriculados en másteres oficiales de la Universidad de Murcia.",
+  "cuantia": "1.000 euros por ayuda.",
+  "plazo": "Veinte días hábiles a partir del día siguiente al de la publicación del anuncio en el Boletín Oficial de la Región de Murcia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado por primera vez en el curso 2026-2027 en el primer curso completo de un máster oficial de la Universidad de Murcia de al menos 60 créditos.",
+   "Haber obtenido una nota media mínima de 5,00 puntos en los estudios de acceso.",
+   "No ser beneficiario de becas del Ministerio de Educación o de otra entidad pública o privada para el mismo período.",
+   "No superar los umbrales de renta y patrimonio familiar establecidos en la convocatoria."
+  ],
+  "tags": [
+   "becas",
+   "universidad de murcia",
+   "máster",
+   "educación",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:23:01.437Z"
+ },
+ "iaIntentos": 0
+}

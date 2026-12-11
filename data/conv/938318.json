@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:45.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia prestaciones y tratamientos bucodentales, como prótesis dentales, para personas mayores en el Principado de Asturias. Está destinada a personas físicas con recursos económicos limitados. El importe máximo de la ayuda es de 4.000 euros en total.",
+  "paraQuien": "Personas mayores de 65 años residentes en el Principado de Asturias con recursos económicos limitados.",
+  "cuantia": "Hasta un máximo de 4.000 euros por solicitante.",
+  "plazo": "Del 3 de noviembre de 2026 al 24 de noviembre de 2026.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Residir en el Principado de Asturias y estar empadronado en uno de sus concejos.",
+   "Tener cumplidos 65 años en el último día de plazo de presentación de solicitudes.",
+   "Tener unos ingresos en la unidad familiar inferiores a la cuantía máxima anual establecida.",
+   "Contar con informe médico acreditativo de la necesidad del tratamiento o prótesis bucodental."
+  ],
+  "tags": [
+   "asturias",
+   "bucodental",
+   "mayores",
+   "ayudas sociales",
+   "prótesis",
+   "salud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:37:57.941Z"
+ },
  "iaIntentos": 0
 }

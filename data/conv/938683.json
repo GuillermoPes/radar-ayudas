@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:59.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar a clubes provinciales y no federados en la provincia de Cuenca para actividades deportivas. Cuenta con un presupuesto total de 60000 euros y se tramita en concurrencia competitiva.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en el sector de actividades deportivas.",
+  "cuantia": "60000 euros de presupuesto total",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación en el BOP",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Pertenecer al ámbito territorial de Cuenca",
+   "Desarrollar actividades deportivas"
+  ],
+  "tags": [
+   "deportes",
+   "cuenca",
+   "subvencion",
+   "clubes"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:28:35.012Z"
+ },
  "iaIntentos": 0
 }

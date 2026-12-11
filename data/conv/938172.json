@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:28.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a reducir el gasto en transporte público para estudiantes que cursan estudios postobligatorios fuera del municipio. El presupuesto máximo global es de 1.500 euros, a repartir mediante prorrateo entre los beneficiarios.",
+  "paraQuien": "Jóvenes de entre 16 y 24 años empadronados en Castellví de la Marca que cursan estudios postobligatorios fuera del municipio.",
+  "cuantia": "1.500,00 € (importe máximo global a prorratear entre los beneficiarios)",
+  "plazo": "Del 27 de octubre de 2026 a las 9:00 h hasta el 10 de noviembre de 2026 a las 15:00 h",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Tener entre 16 y 24 años y estar empadronado en Castellví de la Marca.",
+   "Cursar estudios reglados de carácter postobligatorio fuera del municipio.",
+   "Utilizar transporte público con títulos personales e intransferibles o transporte escolar del Consell Comarcal.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "becas",
+   "ayuntamiento",
+   "castellvi"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:40:47.458Z"
+ },
  "iaIntentos": 0
 }

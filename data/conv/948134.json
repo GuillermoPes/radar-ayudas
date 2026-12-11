@@ -1,0 +1,71 @@
+{
+ "id": "948134",
+ "slug": "convocatoria-de-ayudas-al-alojamiento-en-colegios-mayores-y-residencia-948134",
+ "titulo": "CONVOCATORIA DE AYUDAS AL ALOJAMIENTO EN COLEGIOS MAYORES Y RESIDENCIA UNIVERSITARIA DE LA UNIVERSIDAD DE LA LAGUNA PARA EL CURSO ACADÉMICO 2026/2027.",
+ "organo": "EXCMO. CABILDO INSULAR DE LA PALMA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "el día siguiente al de la publicación de un extracto de la correspondiente convocatoria en el BOP",
+ "textoFin": "30 días naturales, a contar desde el día siguiente al de la publicación en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES707 - La Palma"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 66959.94,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bopsantacruzdetenerife.org/2016/11/142/",
+ "urlSede": "https://sedeelectronica.cabildodelapalma.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948134",
+ "documentos": [
+  {
+   "id": "1574854",
+   "nombre": "Resolución Consejero/a de Educación.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574854"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:21.482Z",
+ "ia": {
+  "resumen": "Ayudas en especie destinadas a sufragar el coste de alojamiento de estudiantes residentes en La Palma en colegios mayores o residencias de la Universidad de La Laguna. El presupuesto total asciende a 66.959,94 euros para el curso académico 2026/2027.",
+  "paraQuien": "Estudiantes universitarios residentes en la isla de La Palma alojados en centros de la Universidad de La Laguna.",
+  "cuantia": "El precio público de alojamiento de los meses de abril, mayo y junio de los Centros de Alojamiento de la ULL.",
+  "plazo": "30 días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber obtenido plaza en un colegio mayor o residencia de la Universidad de La Laguna para el curso académico 2026/2027.",
+   "Tener residencia habitual e ininterrumpida en La Palma durante los dos últimos años.",
+   "Cumplir con los umbrales de renta familiar establecidos según el número de miembros.",
+   "Estar matriculado oficialmente en el curso académico correspondiente cumpliendo los requisitos de expediente académico."
+  ],
+  "tags": [
+   "ayudas",
+   "universidad",
+   "alojamiento",
+   "la palma",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:22:16.303Z"
+ },
+ "iaIntentos": 0
+}

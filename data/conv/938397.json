@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:20.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de San Fernando de Henares convoca ayudas destinadas a financiar el gasto corriente de entidades sin ánimo de lucro para el fomento y fortalecimiento del tejido social. El presupuesto total asciende a 12.500 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro inscritas en el Registro Municipal de Entidades Ciudadanas de San Fernando de Henares.",
+  "cuantia": "12.500 euros de presupuesto total",
+  "plazo": "Diez días naturales a partir de su publicación",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro de Entidades Ciudadanas con al menos un año de antigüedad y datos actualizados.",
+   "Haber justificado debidamente subvenciones anteriores de la concejalía de Participación Ciudadana.",
+   "Tener el ámbito de actuación dentro del municipio de San Fernando de Henares.",
+   "Estar al corriente de pago en obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas",
+   "asociaciones",
+   "gasto corriente",
+   "san fernando de henares",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:36:04.719Z"
+ },
  "iaIntentos": 0
 }

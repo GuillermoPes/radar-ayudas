@@ -1,0 +1,82 @@
+{
+ "id": "948108",
+ "slug": "convocatoria-de-subvenciones-a-entidades-locales-para-la-construccion-o-948108",
+ "titulo": "Convocatoria de subvenciones a Entidades Locales para la construcción o adecuación de tomas de agua y tanques elevados para usos agropecuarios, en el año 2027 (TA/2027)",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BURGOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Burgos",
+ "textoFin": "1 mes desde el día siguiente a  la publicación del extracto en el Boletín Oficial de la Provincia ",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 70000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https: //www.burgos.es/diputacion/informacion/documentos/ordenanza-general-de-subvenciones",
+ "urlSede": " https://sede.diputaciondeburgos.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948108",
+ "documentos": [
+  {
+   "id": "1574739",
+   "nombre": "02 TA2027_BASES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574739"
+  },
+  {
+   "id": "1574749",
+   "nombre": "02_TA2027_ANEXO II_CUENTA JUSTIFICATIVA_ TA2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574749"
+  },
+  {
+   "id": "1574740",
+   "nombre": "02_TA2027_ANEXO I_SOLICITUD_ TA2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574740"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:27.459Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones de la Diputación Provincial de Burgos para la construcción, instalación y adecuación de tanques de agua elevados y tomas de agua para usos agropecuarios. Está dirigida a entidades locales de la provincia con menos de 20.000 habitantes. La cuantía máxima es de hasta el 70% del coste subvencionable, con un límite de 5.000 euros por beneficiario.",
+  "paraQuien": "Entidades locales de la provincia de Burgos con población inferior a 20.000 habitantes.",
+  "cuantia": "Entre el 50% y el 70% del coste presupuestado según la población, con un límite máximo de 5.000 euros y un presupuesto mínimo de obra de 500 euros.",
+  "plazo": "1 mes desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Burgos.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad local de la provincia de Burgos con población inferior a 20.000 habitantes.",
+   "Realizar las actuaciones en terrenos de titularidad municipal.",
+   "Presentar la solicitud y la memoria valorada exclusivamente a través de la Sede Electrónica de la Diputación Provincial de Burgos.",
+   "Estar al corriente con las obligaciones tributarias y de Seguridad Social."
+  ],
+  "tags": [
+   "burgos",
+   "agropecuario",
+   "agua",
+   "infraestructuras",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:22:41.139Z"
+ },
+ "iaIntentos": 0
+}

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:16:07.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financiera de emergencia de la Xunta de Galicia está destinada a compensar el sobrecoste en fertilizantes y gasóleo agrícola soportado por las explotaciones agrarias gallegas como consecuencia de la crisis en Oriente Próximo. Va dirigida a agricultores y entidades agrarias que cumplan los requisitos de actividad y superficie. El presupuesto total asciende a 3.652.583,30 euros.",
+  "paraQuien": "Personas agricultoras, titulares de explotaciones agrarias en Galicia, PYMEs y entidades sin personalidad jurídica.",
+  "cuantia": "Entre 55,32 y 145,51 euros por hectárea según sea secano o regadío para fertilizantes, más una compensación adicional de 12 euros por hectárea para gasóleo agrícola. El importe mínimo es de 100 euros y el máximo de 6.010 euros por beneficiario.",
+  "plazo": "10 días hábiles contados a partir del día siguiente al de la publicación en el Diario Oficial de Galicia.",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "Ser titular de una explotación agraria situada total o parcialmente en Galicia y haber presentado la Solicitud Única de la PAC 2026.",
+   "Estar dado de alta en el RETA o SETA en la rama agraria (para personas físicas), o cumplir los requisitos equivalentes según la tipología de entidad.",
+   "Obtener al menos el 25% de los ingresos totales procedentes de la actividad agraria en el período impositivo 2025 (salvo excepciones para incorporaciones recientes).",
+   "Disponer o comprometerse a aportar las facturas u otros documentos justificativos de la adquisición de fertilizantes y gasóleo agrícola desde el 1 de marzo de 2026."
+  ],
+  "tags": [
+   "agricultura",
+   "galicia",
+   "ayuda directa",
+   "fertilizantes",
+   "gasoleo",
+   "pac"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:35:05.277Z"
+ },
  "iaIntentos": 0
 }

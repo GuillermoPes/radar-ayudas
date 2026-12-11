@@ -1,0 +1,79 @@
+{
+ "id": "948125",
+ "slug": "convocatoria-subvencions-para-imparticion-de-cursos-step-programa-fse-galicia-948125",
+ "titulo": "Convocatoria subvencións para impartición de cursos STEP Programa FSE+ Galicia 2021-2027 (código de procedemento TR301Z)",
+ "organo": "CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "desde la fecha de entrada en vigor de la convocatoria (7 días naturales de su publicación en el Diar",
+ "textoFin": "Un mes desde la entrada en vigor",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 6500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/mostrarContenido.do?ruta=/2026/20261202/Secciones1_es.html&paginaCompleta=false&fecha=02/12/2026&compMenu=10102&lang=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948125",
+ "documentos": [
+  {
+   "id": "1574830",
+   "nombre": "Bases e primeira convocatoria Formacion STEP_gal_20261202_082535.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574830"
+  },
+  {
+   "id": "1574829",
+   "nombre": "Bases e primeira convocatoria Formacion STEP_es_20261202_082612.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574829"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:22.455Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia planes de formación vinculados a la Plataforma de Tecnologías Estratégicas para Europa (STEP) en Galicia para la cualificación y recualificación de la población activa. Está dirigida a entidades sin ánimo de lucro y cuenta con un presupuesto total de 6.500.000 euros financiados al 100% por el FSE+.",
+  "paraQuien": "Entidades sin ánimo de lucro (clústeres, entidades aglutinadoras y de formación) con domicilio social o centro de trabajo en Galicia.",
+  "cuantia": "6.500.000 euros en total. Costes unitarios: 2.828,67 euros por participante para cualificación y 18,71 euros por hora de formación y participante para recualificación.",
+  "plazo": "Un mes desde la entrada en vigor de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio social o centro de trabajo en la Comunidad Autónoma de Galicia.",
+   "Estar inscritas en el Registro de Centros y Entidades de Formación para el Empleo cuando proceda.",
+   "Presentar la solicitud acompañada de la ficha de cada acción formativa y la documentación complementaria requerida.",
+   "Garantizar que las acciones formativas se encuadren en los ámbitos STEP y cuenten con un componente innovador."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "galicia",
+   "step",
+   "subvención",
+   "fse"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:22:29.273Z"
+ },
+ "iaIntentos": 0
+}

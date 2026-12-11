@@ -1,0 +1,79 @@
+{
+ "id": "948073",
+ "slug": "resolucion-de-2-de-diciembre-de-2026-por-la-que-se-convoca-para-2027-en-regimen-948073",
+ "titulo": "Resolución de 2 de diciembre de 2026, por la que se convoca para 2027, en régimen de concurrencia no competitiva, por el Instituto Andaluz de la Mujer, subvenciones para la promoción de la igualdad de género a Universidades Públicas , Línea 1.",
+ "organo": "INSTITUTO ANDALUZ DE LA MUJER",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2027-09-01",
+ "finSolicitud": "2027-09-22",
+ "textoInicio": "Desde el día 1 de septiembre de 2027",
+ "textoFin": "15 días hábiles desde el día 1 de septiembre de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2021/119/BOJA21-119-00024-10488-01_00194351.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948073",
+ "documentos": [
+  {
+   "id": "1574689",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574689"
+  }
+ ],
+ "ingestadoEn": "2026-12-11T22:13:34.478Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto Andaluz de la Mujer financia actuaciones y estudios para la promoción de la igualdad de género en las Universidades Públicas de Andalucía. El presupuesto total asciende a 300.000 euros distribuidos en dos anualidades para apoyar proyectos universitarios en esta materia.",
+  "paraQuien": "Universidades Públicas de Andalucía.",
+  "cuantia": "300.000 euros en total (150.000 euros para 2027 y 150.000 euros para 2028).",
+  "plazo": "15 días hábiles a contar desde el 1 de septiembre de 2027.",
+  "finSolicitud": "2027-09-22",
+  "requisitos": [
+   "Contar con un plan de igualdad conforme a la normativa autonómica.",
+   "Presentar el formulario Anexo I junto con la solicitud.",
+   "Aportar un proyecto de la actuación para cada concepto subvencionable.",
+   "Acreditar el cumplimiento de los requisitos exigidos en las bases reguladoras."
+  ],
+  "tags": [
+   "igualdad",
+   "universidades",
+   "andalucia",
+   "genero",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:18:23.966Z"
+ },
+ "iaIntentos": 0
+}

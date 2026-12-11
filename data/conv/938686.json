@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:58.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de becas de movilidad Erasmus+ (proyecto Hebe Mobility 2025) de la Diputación Provincial de Huelva para realizar prácticas profesionales en el extranjero. Va dirigida a estudiantes de grado medio de formación profesional de centros del consorcio. Cuenta con un presupuesto total de 115.576 euros y una cuantía máxima por beneficiario de hasta 3.791 euros.",
+  "paraQuien": "Estudiantes de segundo curso de formación profesional de grado medio en centros pertenecientes al Consorcio Hebe Mobility 2025.",
+  "cuantia": "Máximo 3.791,00 euros por beneficiario/a, incluyendo aportación en especie (viaje, alojamiento, seguros) y dinero de bolsillo.",
+  "plazo": "Cinco días hábiles contados a partir del día siguiente de la publicación del extracto de la convocatoria en el BOP de Huelva.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Estar matriculado/a en segundo curso del ciclo formativo de grado medio en alguno de los centros pertenecientes al Consorcio.",
+   "Tener la nacionalidad de un país de la Unión Europea o contar con residencia permanente en España y estar empadronado/a en un municipio de la provincia de Huelva al menos con un mes de antigüedad.",
+   "Cumplir con los requisitos académicos pertinentes para realizar la FCT y no haber participado en proyectos de movilidad del mismo grupo objetivo.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social, así como no tener pendientes de justificación o reintegro de subvenciones con la Diputación."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "formacion profesional",
+   "movilidad",
+   "huelva",
+   "practicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-11T22:28:33.400Z"
+ },
  "iaIntentos": 0
 }
