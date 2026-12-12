@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:08.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Consell Insular de Mallorca convoca subvenciones destinadas a financiar actuaciones de fomento de la sostenibilidad turística para el año 2027. Estas ayudas van dirigidas a entidades locales para mejorar los servicios turísticos, el patrimonio y la digitalización. El presupuesto total asciende a 1.000.000 euros.",
+  "paraQuien": "Ajuntaments, mancomunitats, fundaciones públicas de promoción turística y consorcios turísticos de Mallorca.",
+  "cuantia": "1.000.000,00 €",
+  "plazo": "Quince días hábiles después de su publicación en el BOIB",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio fiscal y social en Mallorca.",
+   "Presentar un único proyecto con la solicitud.",
+   "Las despesas del proyecto deben corresponder al capítulo 6 del presupuesto de la entidad local.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "turismo",
+   "sostenibilidad",
+   "mallorca",
+   "ayudas",
+   "subvenciones",
+   "municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:05:43.347Z"
+ },
  "iaIntentos": 1
 }

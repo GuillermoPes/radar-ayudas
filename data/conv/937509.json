@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:23.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a sufragar los gastos derivados de transporte diario para el alumnado que curse enseñanzas postobligatorias no universitarias en centros públicos de Extremadura. La cuantía varía en función de la distancia y los umbrales de renta familiar. Cuenta con un presupuesto total de 100.000 euros para la línea de transporte diario dentro de un crédito total de 200.000 euros.",
+  "paraQuien": "Alumnado matriculado en enseñanzas postobligatorias no universitarias en centros públicos de Extremadura.",
+  "cuantia": "Desde 100 euros hasta 900 euros por alumno/curso según tramos de distancia semanal.",
+  "plazo": "15 días hábiles contados a partir del siguiente al de la publicación en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el curso 2026/2027 completo en enseñanzas postobligatorias no universitarias en centros públicos de Extremadura.",
+   "Tener residencia familiar en Extremadura o condición de extremeño en el exterior.",
+   "Cumplir con los umbrales de renta y patrimonio familiar establecidos en la convocatoria.",
+   "No repetir curso total o parcialmente sin tener superadas las materias de cursos anteriores."
+  ],
+  "tags": [
+   "transporte",
+   "educacion",
+   "extremadura",
+   "becas",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:21:13.512Z"
+ },
  "iaIntentos": 0
 }

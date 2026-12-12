@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:12.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Barlovento financia los honorarios técnicos para la redacción de proyectos de autoconstrucción de primera vivienda. Está dirigida a personas físicas o jurídicas que promueven este tipo de construcción. El presupuesto total asciende a 8.000,00 euros.",
+  "paraQuien": "Personas físicas o jurídicas que promuevan la autoconstrucción de primeras viviendas.",
+  "cuantia": "Subvención de hasta el 75% de los honorarios, con límites según tramos: hasta 3.000 euros para honorarios de hasta 5.000 euros; hasta 5.000 euros para honorarios de hasta 10.000 euros; y hasta 7.000 euros para honorarios superiores a 10.000 euros.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación en el BOP y en el tablón de anuncios virtual.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tratarse de primera vivienda y construcción nueva.",
+   "Proyecto visado entre el 6 de diciembre de 2025 y la fecha de fin de plazo de la convocatoria 2026.",
+   "Estar empadronado y residir en Barlovento en el momento de la solicitud y durante el año anterior.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "vivienda",
+   "autoconstrucción",
+   "barlovento",
+   "subvención",
+   "proyectos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:14:20.327Z"
+ },
  "iaIntentos": 0
 }

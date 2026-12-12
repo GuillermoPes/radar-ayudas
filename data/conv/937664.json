@@ -48,6 +48,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:34.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tazacorte convoca ayudas económicas auxiliares para personas con diagnóstico de celiaquía destinadas a atender gastos asumidos durante el ejercicio 2026. El presupuesto total destinado a esta convocatoria asciende a 5.000 euros. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas con diagnóstico de celiaquía que no desarrollan actividad económica.",
+  "cuantia": "5.000 euros en total para la convocatoria.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Contar con diagnóstico de celiaquía",
+   "No desarrollar actividad económica",
+   "Haber asumido gastos durante el ejercicio 2026"
+  ],
+  "tags": [
+   "celiaquia",
+   "ayuntamiento",
+   "tazacorte",
+   "subvencion",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:16:10.641Z"
+ },
  "iaIntentos": 0
 }

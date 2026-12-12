@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:50.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas destinadas a financiar estancias en centros residenciales terapéuticos situados fuera de Menorca y los desplazamientos asociados para personas que no pueden ser atendidas en la isla. La convocatoria cuenta con un presupuesto total de 70.000 euros para el año 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica que necesitan estancias residenciales terapéuticas fuera de Menorca.",
+  "cuantia": "70.000,00 euros en total para la convocatoria.",
+  "plazo": "Un mes a partir del día siguiente de haberse publicado la convocatoria en el BOIB.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Presentar solicitud dentro del plazo establecido.",
+   "Aportar certificado de titularidad del compte bancari emitido por la entidad bancaria.",
+   "Cumplir con los requisitos de necesidad social y carencia de recursos adecuados en Menorca."
+  ],
+  "tags": [
+   "menorca",
+   "bienestar social",
+   "residencias",
+   "terapéutico",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:17:44.883Z"
+ },
  "iaIntentos": 0
 }

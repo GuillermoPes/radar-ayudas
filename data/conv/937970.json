@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:12.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Lena convoca subvenciones destinadas a familias o unidades de convivencia con hijos menores a cargo en situación de privación material severa y riesgo de exclusión social. La cuantía total asignada para esta línea de ayudas asciende a 25.200 euros.",
+  "paraQuien": "Familias o unidades de convivencia con hijos y/o hijas menores a cargo en situación de privación material severa.",
+  "cuantia": "25.200 euros en total para la convocatoria.",
+  "plazo": "Quince días hábiles a contar desde el día siguiente al de la publicación del anuncio en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a una familia o unidad de convivencia con hijos y/o hijas menores a cargo.",
+   "Existencia de convivencia efectiva.",
+   "Que los progenitores no hayan sido privados o suspendidos de la patria potestad.",
+   "Encontrarse en situación de privación material severa atendiendo al indicador AROPE de riesgo de exclusión social."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "familias",
+   "menores",
+   "exclusión social",
+   "ayuntamiento de lena",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:09:16.915Z"
+ },
  "iaIntentos": 0
 }

@@ -65,6 +65,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:59.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a las Juntas Administrativas del municipio de Ayala para financiar gastos de ejecución de obras y honorarios técnicos. El presupuesto total asciende a 70.000 euros para el ejercicio 2026.",
+  "paraQuien": "Juntas Administrativas del municipio de Ayala",
+  "cuantia": "70000 euros",
+  "plazo": "Veinte días hábiles a partir de la publicación de las bases en el BOTHA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de pagos con Hacienda y la Seguridad Social",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones",
+   "Cumplir con los procedimientos de contratación establecidos según la normativa",
+   "Justificar la ejecución de la obra o servicio antes del 31 de diciembre del año en curso"
+  ],
+  "tags": [
+   "ayala",
+   "obras",
+   "juntas administrativas",
+   "alava",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:18:43.530Z"
+ },
  "iaIntentos": 0
 }

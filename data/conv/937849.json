@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:46.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de El Granado convoca ayudas para financiar la adquisición de material escolar en el curso 2026/2027. Están destinadas a estudiantes matriculados en infantil, primaria, secundaria, formación profesional, bachillerato o estudios universitarios. La cuantía varía entre 100 y 150 euros según el nivel educativo.",
+  "paraQuien": "Estudiantes matriculados en centros docentes o sus tutores legales en El Granado.",
+  "cuantia": "Entre 100 y 150 euros por alumno según el ciclo formativo.",
+  "plazo": "10 días hábiles tras la publicación en el BOP de Huelva.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en el municipio de El Granado con anterioridad a la fecha de la convocatoria.",
+   "Estar matriculado/a en estudios de infantil, primaria, secundaria, formación profesional, bachillerato, ciclos formativos o estudios universitarios o post universitarios.",
+   "En estudios universitarios, estar matriculado/a de un mínimo de 30 ECTS."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "ayudas estudio",
+   "el granado",
+   "huelva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:12.000Z"
+ },
  "iaIntentos": 0
 }

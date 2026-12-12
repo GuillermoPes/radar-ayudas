@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:11.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Concurso de carteles para elegir la imagen oficial de la Festa Major de Juneda 2024 dirigido a personas de todas las edades. Se premia el mejor diseño por categoría con cuantías de hasta 300 euros para adultos, además de vales para material escolar y comercios locales.",
+  "paraQuien": "Personas físicas sin actividad económica divididas en categorías infantil, juvenil y adultos.",
+  "cuantia": "300 € para la categoría de adultos, 150 € en un vale para comercios locales para la juvenil, y 100 € en material escolar para la infantil.",
+  "plazo": "Hasta el 16 de julio de 2024 a las 14:00 horas.",
+  "finSolicitud": "2024-07-16",
+  "requisitos": [
+   "Presentar el diseño original e inédito en tamaño DIN-A3 y en sentido vertical.",
+   "Incluir obligatoriamente el lema Festa Major de Juneda 2024, dies 23, 24, 25, 26 i 27 d’agost.",
+   "Entregar la obra sin firmar con los datos del autor en un sobre cerrado adjunto en la parte trasera."
+  ],
+  "tags": [
+   "concurso",
+   "carteles",
+   "festa major",
+   "juneda",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:19:52.311Z"
+ },
  "iaIntentos": 0
 }

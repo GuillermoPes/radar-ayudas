@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:14.886Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas convocadas por Extremadura para sufragar gastos de psicoterapia para alumnado con necesidades específicas de apoyo educativo en centros sostenidos con fondos públicos. La cuantía máxima es de hasta 540 euros por beneficiario. El presupuesto total de esta línea es de 155.000 euros.",
+  "paraQuien": "Alumnado con necesidades específicas de apoyo educativo matriculado en centros sostenidos con fondos públicos en Extremadura que requiera psicoterapia.",
+  "cuantia": "Hasta 540 euros por beneficiario.",
+  "plazo": "15 días hábiles contados a partir del siguiente al de la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener residencia familiar en Extremadura a la fecha de presentación de la solicitud.",
+   "Estar escolarizado en educación primaria o secundaria obligatoria en centros sostenidos con fondos públicos de Extremadura en el curso escolar 2026/2027.",
+   "Tener necesidades específicas de apoyo educativo que requieran psicoterapia, consignado en el Módulo NEAE de Rayuela.",
+   "La renta de la unidad familiar no deberá superar las cuantías establecidas según el número de miembros."
+  ],
+  "tags": [
+   "psicoterapia",
+   "educación",
+   "extremadura",
+   "ayudas",
+   "alumnado"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:20:25.141Z"
+ },
  "iaIntentos": 0
 }

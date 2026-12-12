@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:40.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia el desarrollo de actividades educativas para el curso escolar 2025-2026 en la isla de La Palma. Está dirigida a asociaciones de madres y padres de alumnado (AMPAS) con un presupuesto total de 15.000 euros.",
+  "paraQuien": "Asociaciones de madres y padres de alumnado (AMPAS) de La Palma.",
+  "cuantia": "15.000,00 euros en total.",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituido como asociación de madres y padres de alumnado (AMPA).",
+   "Desarrollar actividades educativas en el curso escolar 2025-2026.",
+   "Cumplir con los requisitos establecidos en las bases reguladoras de la convocatoria."
+  ],
+  "tags": [
+   "educacion",
+   "ampas",
+   "la palma",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:31.194Z"
+ },
  "iaIntentos": 0
 }

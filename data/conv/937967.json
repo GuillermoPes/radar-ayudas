@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:13.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda destinada a subvencionar el servicio de comedor escolar en la escuela infantil Les Moreres de Benimodo para el curso 2025-2026. Está dirigida a alumnos matriculados que hayan hecho uso regular del comedor. El importe máximo es de 200 euros por beneficiario.",
+  "paraQuien": "Alumnos matriculados en la escoleta infantil Les Moreres de Benimodo y empadronados en el municipio.",
+  "cuantia": "Importe máximo de 200 euros por beneficiario, distribuido según la partida presupuestaria disponible.",
+  "plazo": "10 días desde la publicación del extracto en el BOP de València.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado/a en la escoleta infantil Les Moreres de Benimodo el curso 2025/2026.",
+   "Haber hecho uso del comedor escolar de manera regular y continuada a lo largo del curso.",
+   "Estar empadronado en Benimodo junto a la unidad familiar durante todo el curso escolar.",
+   "Cumplir los requisitos establecidos en el artículo 13 de la Ley 38/2003, General de Subvenciones."
+  ],
+  "tags": [
+   "comedor escolar",
+   "benimodo",
+   "educacion infantil",
+   "ayudas",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:09:21.380Z"
+ },
  "iaIntentos": 0
 }

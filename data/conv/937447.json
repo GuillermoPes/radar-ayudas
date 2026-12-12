@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:44.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar actividades formativas, recreativas, sociales y de mantenimiento corriente de las asociaciones universitarias de estudiantes de la Universidad de Cantabria. El presupuesto total asciende a 10.665 euros, con un límite máximo de 3.600 euros por asociación.",
+  "paraQuien": "Asociaciones universitarias de estudiantes de la Universidad de Cantabria.",
+  "cuantia": "Máximo de 3.600 euros por asociación, dentro de un presupuesto total de 10.665 euros.",
+  "plazo": "20 días naturales a partir del día siguiente de la publicación del extracto de la convocatoria en el Boletín Oficial de Cantabria.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Estar legalmente constituidas, sin ánimo de lucro y registradas en la Universidad de Cantabria y en el Registro de Asociaciones del Gobierno de Cantabria.",
+   "Tener una Junta Directiva compuesta por estudiantes de la Universidad de Cantabria.",
+   "Disponer de estructura y financiación suficiente para la ejecución de las actividades.",
+   "Alcanzar una puntuación mínima de 30 puntos en los criterios de valoración."
+  ],
+  "tags": [
+   "universidad",
+   "estudiantes",
+   "asociaciones",
+   "cantabria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:25:52.795Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:02.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian la promoción del dimensionamiento del sector cooperativo de explotación en común de la tierra en La Rioja. Van dirigidas a cooperativas agrarias que cumplan los requisitos de actividad y número de socios. La cuantía es de 750 euros por socio hasta un máximo de 50.000 euros por beneficiario.",
+  "paraQuien": "Cooperativas de explotación comunitaria de la tierra en La Rioja.",
+  "cuantia": "750 euros por cada socio que integre la cooperativa a fecha de publicación de la convocatoria, con un máximo de 50.000 euros por beneficiario durante cualquier periodo de tres años.",
+  "plazo": "Cinco días hábiles siguientes a la publicación del extracto de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro de Cooperativas de la Comunidad Autónoma de La Rioja.",
+   "Contar con al menos 30 socios en el momento de la convocatoria.",
+   "Haber mantenido su actividad durante al menos los últimos cinco ejercicios fiscales.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "la rioja",
+   "cooperativas",
+   "agricultura",
+   "ganadería",
+   "ayudas",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:08:42.240Z"
+ },
  "iaIntentos": 0
 }

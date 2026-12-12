@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:44.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Ontinyent convoca el IV Concurso de Coca de Fira para premiar la excelencia culinaria en la elaboración de este producto tradicional. La convocatoria cuenta con un presupuesto total de 1.500 euros repartidos en distintas categorías para profesionales y aficionados. Los participantes deben presentar sus solicitudes conforme a los plazos establecidos para cada modalidad.",
+  "paraQuien": "Profesionales de la hostelería, panaderías y personas físicas aficionadas mayores de edad.",
+  "cuantia": "Hasta 800 euros para el premio tradicional profesional, 200 euros para el accèssit de innovación, y entre 200 y 300 euros para la categoría amateur.",
+  "plazo": "Hasta el 2 de noviembre de 2026 para la categoría profesional y hasta el 9 de noviembre de 2026 para la categoría amateur.",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Presentar la solicitud de participación junto con la fitxa de la recepta emplenada.",
+   "Cumplir con los requisitos de la Ley General de Subvenciones y estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Respetar la receta tradicional de la coca de Fira o incluir los ingredientes exigidos según la modalidad.",
+   "No superar el límite de inscripciones establecidas (20 para profesionales y 50 para amateurs)."
+  ],
+  "tags": [
+   "concurso",
+   "gastronomia",
+   "hosteleria",
+   "ontinyent",
+   "premios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:17:18.239Z"
+ },
  "iaIntentos": 0
 }

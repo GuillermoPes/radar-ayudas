@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:33.862Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Burgos financia los gastos sanitarios y de mantenimiento de las Agrupaciones de Defensa Sanitaria de ganado ovino y vacuno durante el año 2027. Está dirigida a entidades legalmente constituidas en la provincia para mejorar las condiciones sanitarias del ganado. La cuantía máxima es de hasta 4.000 euros para ganado ovino y 6.000 euros para vacuno.",
+  "paraQuien": "Agrupaciones de Defensa Sanitaria (ADS) de ganado ovino y vacuno de la provincia de Burgos.",
+  "cuantia": "Máximo de 4.000 euros para ganado ovino y 6.000 euros para ganado vacuno por solicitante.",
+  "plazo": "1 mes desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas como Agrupación de Defensa Sanitaria en la provincia de Burgos.",
+   "Estar al corriente de las obligaciones tributarias y de Seguridad Social.",
+   "No tener deudas en ejecutiva por reintegro de subvenciones con la Diputación de Burgos.",
+   "Estar inscritas en el Registro de la Comunidad Autónoma de Castilla y León."
+  ],
+  "tags": [
+   "ganadería",
+   "sanidad animal",
+   "burgos",
+   "subvención",
+   "ovino",
+   "vacuno"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:03.861Z"
+ },
  "iaIntentos": 0
 }

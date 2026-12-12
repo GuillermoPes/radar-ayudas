@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:07.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención convocada por el Ayuntamiento de Reinosa para Asociaciones de Madres, Padres y Alumnos/as (AMPAS) destinada a financiar proyectos educativos. El presupuesto total de la convocatoria es de 5.000 euros.",
+  "paraQuien": "Asociaciones de Madres, Padres y Alumnos/as (AMPAS) en Reinosa.",
+  "cuantia": "Hasta agotar el presupuesto total de 5.000 euros de la convocatoria.",
+  "plazo": "Veintidós días naturales a partir del día siguiente al de la publicación del extracto en el Boletín Oficial de Cantabria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas como AMPA.",
+   "Presentar memoria o proyecto de actividad a realizar.",
+   "No hallarse incurso en las causas que impiden ser beneficiario de subvenciones.",
+   "Aportar la documentación requerida como DNI, NIF y estatutos."
+  ],
+  "tags": [
+   "ampas",
+   "educación",
+   "ayuntamiento",
+   "reinosa",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:19:28.329Z"
+ },
  "iaIntentos": 0
 }

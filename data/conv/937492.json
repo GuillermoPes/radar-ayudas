@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:30.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas Erasmus+ para la participación de estudiantes de la Universidad Rey Juan Carlos en el Programa Intensivo Combinado (BIP) \"Hybrid Representations for Architecture and Urban Knowledge - RHAU\". Financia gastos de estancia, manutención y desplazamiento para estancias cortas en Nápoles. La cuantía máxima total de la convocatoria es de 9.120 euros para 10 plazas.",
+  "paraQuien": "Estudiantes de grado de la Universidad Rey Juan Carlos matriculados en Arquitectura o titulaciones afines.",
+  "cuantia": "Máximo de 9.120 euros en total; ayudas individuales de 79 euros/día hasta el día 14 y 56 euros/día del 15 al 30, más complementos de desplazamiento y apoyo a estudiantes con menos oportunidades.",
+  "plazo": "5 días hábiles a partir del día siguiente a la publicación del extracto en el BOCM",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Estar matriculado en Bachelor's degree in Fundamentals of Architecture o Double Degree in Fundamentals of Architecture + Landscaping en la URJC.",
+   "Haber superado un mínimo de 60 ECTS y un máximo de 180 o 228 ECTS según la titulación, con una nota media mínima de 7.",
+   "Contar con nivel de idioma inglés B2 recomendado.",
+   "Tener nacionalidad española, de un país de la UE o de un Estado participante en Erasmus+, o estatus asimilado."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "becas",
+   "arquitectura",
+   "madrid",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:22:18.099Z"
+ },
  "iaIntentos": 0
 }

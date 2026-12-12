@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:35.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Elciego destinada a financiar el estudio del euskera para el curso 2025-2026. Está dirigida a vecinos, autónomos y pymes que cursen estos estudios. El presupuesto total de la convocatoria es de 350 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Elciego.",
+  "cuantia": "350 euros",
+  "plazo": "Un mes a partir del siguiente al de la publicación en el BOTHA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Elciego.",
+   "Estar al corriente de pagos de las obligaciones tributarias y con la Seguridad Social.",
+   "No ser beneficiario de otras ayudas públicas o privadas para los mismos estudios.",
+   "Presentar el justificante de pago y el certificado del centro de aprendizaje."
+  ],
+  "tags": [
+   "euskera",
+   "elciego",
+   "educacion",
+   "ayudas",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:15.675Z"
+ },
  "iaIntentos": 0
 }

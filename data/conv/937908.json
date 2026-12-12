@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:34.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Humilladero concede subvenciones destinadas a estudiantes de educación no obligatoria para financiar gastos de matrícula o estudios. Cuenta con un presupuesto total de 5.000 euros y está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Estudiantes de educación no obligatoria empadronados en Humilladero.",
+  "cuantia": "5000 euros de presupuesto total para la convocatoria.",
+  "plazo": "30 días naturales desde su publicación en el BOP Málaga.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residir en el municipio de Humilladero con anterioridad al 1 de enero de 2025.",
+   "Estar matriculado durante el curso académico 2026-2027 en estudios de educación reglada no obligatoria.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y fiscales con el ayuntamiento.",
+   "Haber superado al menos el 80% de las asignaturas en el curso anterior en caso de haber sido beneficiario previamente."
+  ],
+  "tags": [
+   "educacion",
+   "ayudas",
+   "estudiantes",
+   "humilladero",
+   "malaga",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:12:04.435Z"
+ },
  "iaIntentos": 0
 }

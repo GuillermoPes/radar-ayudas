@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:09.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia los gastos de asistencia a ferias de artesanía, exposiciones y certámenes comerciales para empresas artesanas en Úbeda. Cuenta con un presupuesto total de 5.000 euros para cubrir hasta el 70% de los costes elegibles.",
+  "paraQuien": "Empresas artesanas domiciliadas en Úbeda que ejerzan la actividad en el momento de la solicitud.",
+  "cuantia": "Hasta el 70% del gasto por cada asistencia, con un máximo de 500 euros por participación y un tope de tres participaciones.",
+  "plazo": "Quince días naturales desde la publicación del anuncio de la convocatoria en el BOP de Jaén.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar domiciliado en Úbeda y ejercer la actividad artesanal en el momento de la solicitud.",
+   "Aportar presupuestos de gasto elegible o facturas acreditativas en caso de haber ejecutado el gasto.",
+   "Estar al corriente de las obligaciones tributarias con la hacienda estatal y local, y con la seguridad social.",
+   "No ser beneficiario de otras ayudas incompatibles para la misma finalidad."
+  ],
+  "tags": [
+   "artesanía",
+   "úbeda",
+   "ferias",
+   "comercio",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:19:38.471Z"
+ },
  "iaIntentos": 0
 }

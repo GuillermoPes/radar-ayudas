@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:57.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Mocejón convoca el VI Concurso de Decoración Navideña dirigido a barrios, calles y locales comerciales del municipio. Se premia la mejor decoración de escaparates con un importe de 80 euros para la categoría de comercios.",
+  "paraQuien": "Establecimientos comerciales del municipio de Mocejón.",
+  "cuantia": "80 euros y placa para la categoría B (locales comerciales).",
+  "plazo": "Desde el día siguiente a la publicación de las bases hasta el 1 de diciembre de 2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Ser un establecimiento comercial del municipio sea cual sea su actividad.",
+   "Tener expuesta la decoración desde el 11 de diciembre de 2026 hasta el 6 de enero de 2027.",
+   "Presentar la hoja de inscripción en las oficinas municipales o electrónicamente a través de la sede.",
+   "Estar al corriente con la Hacienda Pública y la Seguridad Social o Hacienda Local."
+  ],
+  "tags": [
+   "navidad",
+   "comercio",
+   "mocejón",
+   "concurso",
+   "escaparates"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:08:01.133Z"
+ },
  "iaIntentos": 0
 }

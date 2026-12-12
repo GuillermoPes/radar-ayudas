@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:45.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Siero financia la participación de comercios locales en el programa de bonos descuento para estimular el consumo. Va dirigida a autónomos y empresas del sector comercial con establecimiento en el municipio. La cuantía máxima es de entre 500 y 750 euros por comercio en función de los bonos canjeados.",
+  "paraQuien": "Autónomos y empresas del sector comercial con establecimiento en Siero.",
+  "cuantia": "Máximo de entre 500 y 750 euros por comercio, con un presupuesto global de 30.000 euros.",
+  "plazo": "Diez días naturales a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ejerce actividad económica en Siero en un epígrafe del IAE incluido en el anexo de las bases.",
+   "Dispone de un establecimiento comercial abierto al público de menos de 150 metros cuadrados y no integrado en centro comercial.",
+   "Está al corriente de obligaciones tributarias con la AEAT, la Seguridad Social y el Ayuntamiento de Siero.",
+   "Se adhiere formalmente al Programa Bono Digital-Siero de Tiendas."
+  ],
+  "tags": [
+   "comercio",
+   "bonos",
+   "siero",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:53.282Z"
+ },
  "iaIntentos": 0
 }

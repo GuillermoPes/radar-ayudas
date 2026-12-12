@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:42.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Sellent financia gastos relacionados con la atención, cuidado y mantenimiento de menores nacidos o adoptados. Está dirigida a progenitores o adoptantes empadronados en el municipio. La cuantía máxima es de 300 euros por beneficiario.",
+  "paraQuien": "Progenitores o adoptantes por nacimientos o adopciones producidos entre el 1 de diciembre de 2025 y el 30 de noviembre de 2026.",
+  "cuantia": "Importe resultante de prorratear 1.200 euros entre el número total de solicitantes, con un máximo de 300 euros por beneficiario.",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Valencia hasta el 4 de diciembre de 2026 inclusive.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Nacimiento o adopción producido entre el 1 de diciembre de 2025 y el 30 de noviembre de 2026.",
+   "Al menos uno de los progenitores y el menor deben estar empadronados en Sellent con una antigüedad mínima de un año para uno de los progenitores.",
+   "Hallarse al corriente en las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Sellent.",
+   "No estar incurso en las prohibiciones previstas en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "ayuda natalidad",
+   "cheque bebe",
+   "sellent",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:25:04.282Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:13.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en régimen de concurrencia competitiva destinada a financiar asociaciones culturales sin ánimo de lucro en Reinosa para el ejercicio 2026. Cuenta con un presupuesto total de 30.000 euros para actividades artísticas y de entretenimiento.",
+  "paraQuien": "Asociaciones culturales sin ánimo de lucro y personas jurídicas que no desarrollan actividad económica en Cantabria.",
+  "cuantia": "30000 euros de presupuesto total",
+  "plazo": "30 días naturales a contar desde el día siguiente al de la publicación de la convocatoria",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser asociación cultural sin ánimo de lucro",
+   "No desarrollar actividad económica",
+   "Estar ubicado en la región de Cantabria"
+  ],
+  "tags": [
+   "cultura",
+   "asociaciones",
+   "reinosa",
+   "cantabria",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:20:12.500Z"
+ },
  "iaIntentos": 0
 }

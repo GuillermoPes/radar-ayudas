@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:28.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del SOIB financia becas de asistencia y ayudas para personas trabajadoras desocupadas que realizan cursos de formación profesional para la ocupación en las Illes Balears. La ayuda total asciende a 5.160.000 € tras una ampliación de crédito para el año 2026 destinada a acciones formativas no conducentes a certificados de profesionalidad.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica (trabajadores desocupados que son alumnos de cursos de formación).",
+  "cuantia": "160.000 € de ampliación presupuestaria (dotación total de la convocatoria de 5.160.000 €).",
+  "plazo": "Hasta el 31 de marzo de 2026.",
+  "finSolicitud": "2026-03-31",
+  "requisitos": [
+   "Ser persona trabajadora desocupada.",
+   "Estar matriculado como alumno en especialidades formativas financiadas por el SOIB.",
+   "Cumplir con las bases reguladoras de la convocatoria y la normativa de subvenciones."
+  ],
+  "tags": [
+   "soib",
+   "illes balears",
+   "formación",
+   "empleo",
+   "becas",
+   "desempleados"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:15:35.964Z"
+ },
  "iaIntentos": 0
 }

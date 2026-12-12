@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:25.884Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Leganés financia prestaciones económicas de emergencia social relacionadas con la vivienda, como el pago de alquiler o hipoteca y la adquisición de enseres básicos. Está dirigida a personas físicas en situación de especial necesidad que no desarrollan actividad económica. El presupuesto total asciende a 150.000 euros.",
+  "paraQuien": "Personas físicas o unidades familiares residentes en Leganés que no desarrollan actividad económica y se encuentran en situación de especial necesidad.",
+  "cuantia": "Hasta 700 euros al mes para alquiler o hipoteca (máximo 3 meses) y hasta 1.000 euros anuales para enseres básicos.",
+  "plazo": "Desde el día siguiente a la publicación en el BOCM hasta agotar el crédito presupuestario.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Leganés de forma ininterrumpida al menos 6 meses antes de la solicitud.",
+   "No superar los límites de ingresos establecidos en la Ordenanza Municipal.",
+   "Acreditar situación de necesidad y carencia de recursos suficientes.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "vivienda",
+   "alquiler",
+   "emergencia social",
+   "ayuntamiento de leganés",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:21:24.180Z"
+ },
  "iaIntentos": 0
 }

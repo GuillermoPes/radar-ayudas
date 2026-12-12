@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-11T22:14:09.465Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Valencia convoca el concurso 'K me cuentas' para fomentar la participación de la juventud en la prevención de las adicciones. Se premian trabajos en modalidad de cartell o multiformat mediante vales o xecs regal. El presupuesto total asciende a 2.900 euros.",
+  "paraQuien": "Estudiantes del municipio de Valencia de 10 a 18 años (o hasta 21 años en caso de alumnos con necesidades educativas especiales).",
+  "cuantia": "Premios de entre 200 € y 300 € en vales o xecs regal, con un presupuesto total de 2.900 €.",
+  "plazo": "Del 11 de enero de 2027 hasta las 10:00 horas del 24 de marzo de 2027.",
+  "finSolicitud": "2027-03-24",
+  "requisitos": [
+   "Estar inscrito en algún centro escolar del municipio de Valencia o estar empadronado en el municipio de Valencia.",
+   "Tener entre 10 y 18 años (hasta 21 años para alumnos con necesidades educativas especiales).",
+   "Disponer de autorización del tutor/a legal en el caso de menores de edad.",
+   "Presentar un único trabajo original e inédito por participante."
+  ],
+  "tags": [
+   "valencia",
+   "concurso",
+   "juventud",
+   "prevencion",
+   "educacion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:02:37.062Z"
+ },
  "iaIntentos": 1
 }

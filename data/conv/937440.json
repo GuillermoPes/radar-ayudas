@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:45.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria destina 40.000 euros a compensar económicamente a los árbitros en relaciones laborales y al presidente de la Comisión Arbitral por las actuaciones realizadas en la Región de Murcia durante 2026. Está dirigida a profesionales designados para elecciones sindicales o resolución de discrepancias, con una cuantía máxima de 20.000 euros por beneficiario.",
+  "paraQuien": "Árbitros designados en relaciones laborales y presidente de la Comisión Arbitral en la Región de Murcia.",
+  "cuantia": "Máximo de 20.000 euros por beneficiario, con importes variables por actuación según el número de trabajadores afectados y la emisión o no de laudo arbitral.",
+  "plazo": "Quince días naturales desde el día siguiente al de la publicación del extracto de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias con la Hacienda del Estado y de la CARM, así como con la Seguridad Social.",
+   "No tener deudas en periodo ejecutivo por obligaciones de reintegro de subvenciones.",
+   "Asumir el compromiso de cumplimiento del Código de Conducta en materia de subvenciones de la Región de Murcia."
+  ],
+  "tags": [
+   "arbitraje",
+   "relaciones laborales",
+   "murcia",
+   "empleo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:26:28.273Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:42.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar proyectos y gastos del sector primario en Oiartzun, incluyendo inversiones, mejoras de explotaciones, agua, gestión de animales muertos, emergencias climáticas y veterinaria. El presupuesto total es de 50.000 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector primario en Oiartzun.",
+  "cuantia": "Hasta 3.000 euros para explotaciones de tipo 1 y hasta 1.000 euros para explotaciones de tipo 2, según el tipo de gasto.",
+  "plazo": "Desde el 2026-11-02 hasta el 2026-12-01.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Tener la explotación en Oiartzun.",
+   "Estar inscrito en el Registro de Explotaciones Agrarias del Territorio Histórico de Gipuzkoa.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Para explotaciones de tipo 1, el titular debe estar dado de alta en el Régimen Especial Agrario de la Seguridad Social."
+  ],
+  "tags": [
+   "sector primario",
+   "agricultura",
+   "ganadería",
+   "oiartzun",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:41.548Z"
+ },
  "iaIntentos": 0
 }

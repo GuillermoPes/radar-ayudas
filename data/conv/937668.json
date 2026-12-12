@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:31.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Irun para facilitar el acceso a los servicios deportivos municipales de los polideportivos Artaleku y Azken Portu. Van destinadas a personas físicas con índices socioeconómicos desfavorables y el presupuesto total asciende a 40.000 euros.",
+  "paraQuien": "Personas físicas empadronadas en Irun que cumplan los requisitos de renta y no desarrollen actividad económica.",
+  "cuantia": "Subvención máxima del 75% o del 25% del importe pagado en concepto de cuota de abono, según los ingresos de la unidad convivencial.",
+  "plazo": "10 días naturales contados desde el día siguiente de la publicación de la convocatoria en el BOG.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio durante todo el periodo objeto de subvención.",
+   "Tener la condición de abonado de los polideportivos municipales durante al menos un trimestre natural completo con posterioridad al 1 de enero de 2026.",
+   "Estar al corriente en las obligaciones fiscales y con la Seguridad Social.",
+   "Ser titular de una o ninguna vivienda y cumplir con los límites de renta establecidos."
+  ],
+  "tags": [
+   "deportes",
+   "irun",
+   "ayudas",
+   "abonados",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:15:46.188Z"
+ },
  "iaIntentos": 0
 }

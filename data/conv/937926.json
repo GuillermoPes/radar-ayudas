@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:26.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de dos becas de colaboración para el desarrollo de actividades en el Aula de Seguridad y Salud Laboral de la UCLM para el curso 2026/2027. Cuenta con un presupuesto total de 3.735,76 euros dirigido a personas físicas que no desarrollan actividad económica. El plazo de presentación de solicitudes finalizó el 13 de noviembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3.735,76 euros en total (256 euros mensuales por beca).",
+  "plazo": "Del 26 de octubre de 2026 al 13 de noviembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Cumplir con las bases de la convocatoria de la UCLM."
+  ],
+  "tags": [
+   "beca",
+   "uclm",
+   "educación",
+   "castilla la mancha",
+   "seguridad laboral"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:33.775Z"
+ },
  "iaIntentos": 0
 }

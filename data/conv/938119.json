@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:39.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actuaciones de universidades públicas en la provincia de Sevilla destinadas a la orientación educativa, la empleabilidad, la formación y la concesión de premios. Cuenta con un presupuesto total de 80.000 euros para cubrir hasta el 100% de los proyectos presentados.",
+  "paraQuien": "Universidades públicas de ámbito autonómico con sede en la provincia de Sevilla.",
+  "cuantia": "Hasta 80.000,00 euros en total, cubriendo hasta el 100% del presupuesto solicitado.",
+  "plazo": "5 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP de Sevilla.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser Universidad Pública con sede en la provincia de Sevilla y ámbito autonómico.",
+   "Impartir estudios universitarios oficiales de grado, máster y doctorado reconocidos en el EEES.",
+   "Presentar los proyectos agrupados en las líneas de cursos/jornadas/seminarios/congresos o premios.",
+   "Cumplir con los requisitos del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "universidades",
+   "sevilla",
+   "educacion",
+   "empleabilidad",
+   "premios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:27.802Z"
+ },
  "iaIntentos": 0
 }

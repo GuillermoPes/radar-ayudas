@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:07.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a favorecer la puesta en marcha de nuevas actividades económicas y comerciales con venta directa al público en el municipio de Barlovento. Financia gastos relacionados con el inicio de la actividad y la apertura del local para nuevos autónomos y empresas. La ayuda máxima es de 1.000 euros por solicitud.",
+  "paraQuien": "Nuevos autónomos y nuevas empresas con domicilio fiscal y punto de venta directa en Barlovento.",
+  "cuantia": "Hasta 1.000 euros por solicitud.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber iniciado la actividad en el municipio entre el 6 de diciembre de 2025 y la fecha de fin de plazo de la convocatoria.",
+   "No haber figurado de alta en el RETA en los tres meses anteriores al inicio de la actividad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber solicitado una licencia de apertura de un local en Barlovento."
+  ],
+  "tags": [
+   "autónomos",
+   "emprendedores",
+   "barlovento",
+   "comercio",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:14:09.936Z"
+ },
  "iaIntentos": 0
 }

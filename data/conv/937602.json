@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:58.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Toledo convoca ayudas económicas dirigidas a deportistas individuales, deportistas de equipo y clubes deportivos con el fin de reconocer sus méritos obtenidos en competiciones oficiales durante 2025. El presupuesto total de la convocatoria asciende a 45.500 euros y las cuantías varían según la categoría y los resultados deportivos logrados.",
+  "paraQuien": "Deportistas individuales, deportistas de equipo y clubes deportivos empadronados o con sede en Toledo que cumplan los requisitos de la convocatoria.",
+  "cuantia": "Variable según la categoría y el resultado obtenido (hasta un máximo de 6.000 € por beneficiario), con un presupuesto total de 45.500 €.",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Toledo.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber obtenido resultados deportivos destacados en competiciones oficiales durante el año 2025.",
+   "Estar empadronado en Toledo o contar con sede fiscal en el municipio desde el 1 de enero hasta el 31 de diciembre de 2025.",
+   "Disponer de licencia federativa en vigor reconocida por el Consejo Superior de Deportes durante 2025.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Toledo y con la Seguridad Social cuando corresponda."
+  ],
+  "tags": [
+   "deporte",
+   "ayudas",
+   "toledo",
+   "subvenciones",
+   "clubes",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:18:31.261Z"
+ },
  "iaIntentos": 0
 }

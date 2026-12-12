@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:30.894Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Carlet financia proyectos de cooperación internacional al desarrollo ejecutados o iniciados en 2026. Va dirigida a entidades sin ánimo de lucre y cuenta con un presupuesto total de 10.000 euros para repartir entre los proyectos seleccionados.",
+  "paraQuien": "Personas jurídicas públicas o privadas sin ánimo de lucre (ONGD, asociaciones o entidades religiosas) debidamente inscritas.",
+  "cuantia": "10.000,00 euros en total, repartidos a partes iguales o mediante concurrencia competitiva.",
+  "plazo": "Diez días naturales a partir del día siguiente de la publicación del extracto de la convocatoria en el BOP de València.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida al menos con un año de antelación a la presentación de la solicitud.",
+   "Tener implantación municipal en Carlet con delegación permanente o de referencia.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener finalidad de lucro y carecer de sanciones por discriminación."
+  ],
+  "tags": [
+   "cooperación internacional",
+   "desarrollo sostenible",
+   "ayuntamiento de carlet",
+   "subvención",
+   "ongd"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:50.089Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:20.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Cabildo Insular de La Gomera financia el mantenimiento, la modernización y la mejora de las instalaciones y medios productivos en los sectores agrícola, ganadero y pesquero. La cuantía máxima inicial destinada es de 713.360,06 euros y va dirigida a personas físicas y jurídicas, empresas y asociaciones que desarrollen su actividad en la isla.",
+  "paraQuien": "Personas físicas y jurídicas, empresas, comunidades de regantes y asociaciones de los sectores agrícola, ganadero y pesquero en La Gomera.",
+  "cuantia": "713.360,06 euros de presupuesto máximo inicial, con una cuantía adicional de hasta 200.000,00 euros.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar la actividad económica en la isla de La Gomera.",
+   "Pertenecer a los sectores agrícola, ganadero, agroalimentario o pesquero, o ser entidad asociativa de los mismos debidamente constituida.",
+   "Cumplir con los requisitos establecidos en las bases reguladoras específicas."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "pesca",
+   "la gomera",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:20:44.681Z"
+ },
  "iaIntentos": 0
 }

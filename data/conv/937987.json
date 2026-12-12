@@ -57,6 +57,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:08.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Daimiel financia proyectos de cooperación internacional para el desarrollo y de sensibilización. Cuenta con un presupuesto total de 26.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "26.000 euros en total.",
+  "plazo": "Del 29/10/2026 al 17/11/2026.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Presentar un proyecto de cooperación internacional para el desarrollo o de sensibilización",
+   "Cumplir con las bases reguladoras establecidas por el Ayuntamiento de Daimiel"
+  ],
+  "tags": [
+   "cooperacion internacional",
+   "ayuntamiento de daimiel",
+   "subvencion",
+   "desarrollo sostenible",
+   "sensibilizacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:09:04.021Z"
+ },
  "iaIntentos": 0
 }

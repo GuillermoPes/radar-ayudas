@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:36.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica destinada a la escolarización en la etapa de educación infantil (3-5 años) en el municipio de Humilladero. Financia gastos vinculados a la escolarización y atención educativa del menor matriculado en el CEIP Nuestra Sra. del Rosario. Va dirigida a familias empadronadas en el municipio.",
+  "paraQuien": "Familias o representantes legales con menores matriculados en educación infantil en Humilladero.",
+  "cuantia": "5000 euros en total para la convocatoria.",
+  "plazo": "30 días naturales desde su publicación en el BOP Málaga.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronados y residir efectivamente en Humilladero con anterioridad al 1 de enero de 2025.",
+   "Estar matriculado durante el curso académico 2026-2027 en el CEIP Nuestra Sra. del Rosario de Humilladero.",
+   "Estar al corriente de las obligaciones fiscales, tributarias y con la Seguridad Social.",
+   "No haber percibido otras ayudas para la misma finalidad."
+  ],
+  "tags": [
+   "educacion",
+   "infantil",
+   "humilladero",
+   "escolarizacion",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:12:14.253Z"
+ },
  "iaIntentos": 0
 }

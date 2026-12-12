@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:20.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sax convoca subvenciones destinadas a asociaciones y entidades deportivas sin ánimo de lucro para financiar programas de actividades deportivas, fomento de la práctica deportiva y organización de eventos. La cuantía total máxima de la convocatoria asciende a 61.000,00 euros distribuidos en régimen de concurrencia competitiva.",
+  "paraQuien": "Entidades deportivas sin ánimo de lucro de Sax debidamente inscritas en el registro municipal.",
+  "cuantia": "61.000,00 euros en total, con un importe variable por entidad según baremo y puntuación.",
+  "plazo": "10 días naturales a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP de Alicante.",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Estar legalmente constituidos como asociación e inscritos en el registro de entidades municipales de Sax.",
+   "Presentar un proyecto detallado de las actividades con sus objetivos, fechas, lugar de celebración y presupuesto.",
+   "Aportar una autofinanciación de al menos el 10% del coste total del proyecto.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "sax",
+   "asociaciones",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:09.496Z"
+ },
  "iaIntentos": 0
 }

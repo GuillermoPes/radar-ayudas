@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:54.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "Selección de una entidad colaboradora para la gestión material, ejecución y distribución de los fondos de la campaña Bono Consumo Crevillent 2026. La ayuda financia los costes de gestión de la entidad hasta un máximo de 15.000 euros para dinamizar el comercio local.",
+  "paraQuien": "Entidades públicas, sociedades mercantiles participadas, asociaciones y otras personas jurídicas que actúen como entidades colaboradoras.",
+  "cuantia": "Hasta 15.000,00 € para la gestión de la campaña.",
+  "plazo": "7 días hábiles desde el día siguiente al de su publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener personalidad jurídica propia y plena capacidad de obrar.",
+   "Estar legalmente constituidas y disponer de la documentación acreditativa correspondiente.",
+   "No encontrarse incursa en ninguna de las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "bonoconsumo",
+   "crevillent",
+   "comercio",
+   "subvencion",
+   "entidadcolaboradora"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:18:10.856Z"
+ },
  "iaIntentos": 0
 }

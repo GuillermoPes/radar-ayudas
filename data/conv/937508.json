@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:24.891Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para sufragar los gastos de transporte de fin de semana para alumnado de enseñanzas postobligatorias no universitarias en centros públicos de Extremadura. La cuantía varía en función de la distancia entre el domicilio familiar y la residencia escolar. El presupuesto total de la línea es de 100.000 euros.",
+  "paraQuien": "Alumnado matriculado en enseñanzas postobligatorias no universitarias en centros públicos de Extremadura.",
+  "cuantia": "Desde 100 hasta 400 euros por alumno y curso según tramos de distancia.",
+  "plazo": "15 días hábiles contados a partir del día siguiente al de la publicación en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado de curso completo en enseñanzas postobligatorias no universitarias en centros públicos de Extremadura para el curso 2026/2027.",
+   "Tener residencia familiar en Extremadura o la condición de extremeño en el exterior.",
+   "Cumplir con los umbrales de renta y patrimonio familiar establecidos en la convocatoria.",
+   "No repetir curso total o parcialmente, salvo excepciones académicas previstas."
+  ],
+  "tags": [
+   "transporte",
+   "educacion",
+   "extremadura",
+   "ayudas",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:21:20.688Z"
+ },
  "iaIntentos": 0
 }

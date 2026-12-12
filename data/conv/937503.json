@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:27.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Programa de Becas Santander ofrece ayuda económica para prácticas curriculares a estudiantes de la Universidad de Sevilla. Se dirige a estudiantes matriculados y con prácticas superadas durante el curso 2025/26.",
+  "paraQuien": "Estudiantes de la Universidad de Sevilla",
+  "cuantia": "Bolsa de ayuda de 0 euros",
+  "plazo": "Plazo extraordinario de solicitud de diez días naturales a partir del día siguiente a la publicación de la adenda",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber estado matriculado en la asignatura de prácticas en un grado o máster oficial de la Universidad de Sevilla en el curso 2025-26",
+   "Haber realizado y superado la asignatura de prácticas curriculares en el curso 2025-26 finalizadas antes del 22 de septiembre de 2026",
+   "Disponer del acta de selección de las prácticas curriculares correctamente cumplimentada"
+  ],
+  "tags": [
+   "becas",
+   "universidad",
+   "sevilla",
+   "prácticas",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:22:04.627Z"
+ },
  "iaIntentos": 0
 }

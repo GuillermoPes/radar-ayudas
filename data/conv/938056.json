@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:55.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda del Ayuntamiento de Mocejón para la XIII campaña de apoyo al comercio local, destinada a fomentar las compras en el municipio mediante premios en efectivo. Está dirigida a establecimientos comerciales y autónomos de la localidad con una cuantía total presupuestada de 800 euros en premios.",
+  "paraQuien": "Personas físicas o jurídicas con establecimientos o empresas comerciales en Mocejón.",
+  "cuantia": "800 euros en total, distribuidos en un primer premio de 500 euros, un segundo de 200 euros y un tercer premio de 100 euros.",
+  "plazo": "Del 9 al 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Tener el establecimiento o empresa en Mocejón.",
+   "Estar al corriente de pago con la Seguridad Social, Hacienda y el Ayuntamiento.",
+   "Entregar papeletas a clientes por compras iguales o superiores a 10 euros.",
+   "Entregar el logotipo del establecimiento en formato digital."
+  ],
+  "tags": [
+   "comercio",
+   "mocejón",
+   "subvención",
+   "autónomos",
+   "campaña"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:07:57.003Z"
+ },
  "iaIntentos": 0
 }

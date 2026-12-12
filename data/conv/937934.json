@@ -125,6 +125,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:22.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Humilladero busca impulsar la actividad económica de autónomos y pymes del municipio. Financia gastos corrientes como alquiler, suministros, material, asesoría o cuotas de autónomo hasta un importe máximo de 800 euros.",
+  "paraQuien": "Autónomos y pymes que desarrollan su actividad económica en Humilladero.",
+  "cuantia": "Importe máximo de 800 euros por beneficiario.",
+  "plazo": "30 días naturales desde su publicación en el BOP Málaga.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en RETA, mutualidad o régimen correspondiente y en el IAE.",
+   "Estar empadronado y residir en Humilladero antes del 1 de enero de 2025 (para personas físicas) o tener domicilio fiscal allí (para personas jurídicas).",
+   "Estar al corriente de las obligaciones tributarias con la AEAT, la Seguridad Social y el Ayuntamiento de Humilladero.",
+   "No haber percibido otras ayudas para los mismos gastos."
+  ],
+  "tags": [
+   "humilladero",
+   "autónomos",
+   "pymes",
+   "subvención",
+   "impulso económico",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:15.635Z"
+ },
  "iaIntentos": 0
 }

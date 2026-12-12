@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:35.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia programas comunitarios relacionados con la infección por VIH en la Comunidad Foral de Navarra. Está destinada a personas jurídicas que no desarrollan actividad económica y cuenta con un presupuesto total de 158.414 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en Navarra.",
+  "cuantia": "158.414 euros en total para la convocatoria.",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Desarrollar programas comunitarios en relación con la infección por VIH",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "vih",
+   "navarra",
+   "salud",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:23:02.633Z"
+ },
  "iaIntentos": 0
 }

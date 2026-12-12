@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:01.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas económicas del Ayuntamiento de Calders para financiar parcialmente los gastos de movilidad del alumnado que curse estudios postobligatorios fuera del municipio durante el curso 2026-2027. El presupuesto total asciende a 4.453,82 euros y está destinada a personas físicas residentes.",
+  "paraQuien": "Personas físicas empadronadas en Calders de entre 16 y 24 años que cursen estudios postobligatorios fuera del municipio.",
+  "cuantia": "Máximo de 200 euros por beneficiario, variando en función de la distancia al centro educativo.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener entre 16 y 24 años.",
+   "Estar empadronado y residir efectivamente en Calders.",
+   "Estar matriculado en estudios postobligatorios oficiales en centros sufragados con fondos públicos.",
+   "Que la distancia entre el domicilio habitual y el centro educativo sea superior a dos kilómetros."
+  ],
+  "tags": [
+   "educación",
+   "movilidad",
+   "becas",
+   "calders",
+   "ayudas",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:32:09.051Z"
+ },
  "iaIntentos": 0
 }

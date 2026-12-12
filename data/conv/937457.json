@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:39.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas a la movilidad para estudiantes de la Universidad Rey Juan Carlos dentro del programa Erasmus+ para participar en el Programa Intensivo Combinado (BIP) sobre interpretación en salud mental. El presupuesto total máximo de la convocatoria es de 3.900 euros.",
+  "paraQuien": "Estudiantes de la Universidad Rey Juan Carlos matriculados en titulaciones específicas.",
+  "cuantia": "Hasta 3.900 euros en total para la convocatoria, con importes individuales diarios para estancia y ayudas de desplazamiento según distancia.",
+  "plazo": "5 días hábiles a partir del día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Estar matriculado en alguna de las titulaciones específicas a las que va dirigido el BIP.",
+   "Cumplir los requisitos académicos de créditos superados según la titulación.",
+   "Contar con el nivel de idioma requerido, mínimo B1 de inglés.",
+   "Tener nacionalidad española, de la UE, de un Estado participante en Erasmus+ o ser oficialmente reconocido como refugiado, apátrida o residente."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "universidad",
+   "movilidad",
+   "madrid",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:24:19.506Z"
+ },
  "iaIntentos": 0
 }

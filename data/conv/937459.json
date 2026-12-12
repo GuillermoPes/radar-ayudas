@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:38.902Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a asociaciones culturales para promover actividades culturales en el municipio de Burela durante el ejercicio 2026. Financia gastos vinculados a la organización de eventos y proyectos culturales hasta un máximo de 6000 euros por entidad.",
+  "paraQuien": "Asociaciones culturales legalmente constituidas e inscritas en el registro municipal con sede en Burela.",
+  "cuantia": "25000 euros (máximo 6000 euros por entidad).",
+  "plazo": "10 días naturales desde la publicación.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el registro municipal de asociaciones con domicilio social o sede en Burela.",
+   "Estar al día en las obligaciones tributarias y con la Seguridad Social.",
+   "Carecer de fines de lucro y tener objetivos coincidentes con el objeto de la subvención.",
+   "No tener pendiente de justificación ninguna ayuda anterior del Concello."
+  ],
+  "tags": [
+   "cultura",
+   "asociaciones",
+   "burela",
+   "subvencion",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:24:13.475Z"
+ },
  "iaIntentos": 0
 }

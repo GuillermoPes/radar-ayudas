@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:26.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Burriana convoca subvenciones dirigidas a entidades deportivas locales para financiar los gastos corrientes de sus programas de actividades de la temporada 2025-2026. El presupuesto total destinado a esta convocatoria asciende a 140.000 euros.",
+  "paraQuien": "Entidades deportivas con domicilio social en Burriana e inscritas en el registro municipal de asociaciones y en el de la Comunitat Valenciana.",
+  "cuantia": "140.000 euros en total para la convocatoria.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación del extracto en el BOP.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Estar inscrito en el registro municipal de asociaciones y en el Registro de Entidades Deportivas de la Comunidad Valenciana.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en ninguna de las prohibiciones de la Ley General de Subvenciones.",
+   "Presentar la solicitud y la documentación requerida a través de la sede electrónica."
+  ],
+  "tags": [
+   "deportes",
+   "burriana",
+   "subvencion",
+   "asociaciones",
+   "castellon"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:15:27.228Z"
+ },
  "iaIntentos": 0
 }

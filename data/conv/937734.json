@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:18.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda económica de carácter local financia el fomento de la natalidad por nacimiento, adopción, acogimiento preadoptivo o situación equivalente en el municipio de Cómpeta. Con un presupuesto total de 15.000 euros, se dirige a personas físicas que no desarrollan actividad económica. La cuantía fija es de 500 euros por solicitud.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica empadronadas en Cómpeta.",
+  "cuantia": "500 euros",
+  "plazo": "Hasta el 15/01/2027",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar empadronado en el municipio de Cómpeta al menos un año inmediatamente anterior al hecho causante.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en ninguna de las prohibiciones para obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "cómpeta",
+   "natalidad",
+   "adopción",
+   "nacimiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:14:49.072Z"
+ },
  "iaIntentos": 0
 }

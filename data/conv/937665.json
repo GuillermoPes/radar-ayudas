@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:33.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de Barlovento financia gastos para el cuidado y mantenimiento de menores nacidos o adoptados menores de tres años. Está dirigida a personas empadronadas y residentes en el municipio y ofrece una cuantía fija por menor.",
+  "paraQuien": "Personas físicas empadronadas y residentes en Barlovento que hayan tenido un hijo o adoptado a un menor de tres años.",
+  "cuantia": "2.500 euros por menor.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación en el tablón de anuncios virtual y en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronados y residir todos los miembros de la unidad familiar en Barlovento al menos el año anterior a la convocatoria.",
+   "El nacimiento o adopción debe haberse producido entre el 6 de diciembre de 2025 y la fecha de fin de plazo de la convocatoria.",
+   "Estar al corriente de pago en tributos municipales, autonómicos, estatales y con la Seguridad Social.",
+   "Presentar la solicitud en modelo normalizado con la firma de ambos progenitores o documentación acreditativa en caso de monoparentalidad o divorcio."
+  ],
+  "tags": [
+   "ayuda familiar",
+   "nacimiento",
+   "adopcion",
+   "barlovento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:16:06.617Z"
+ },
  "iaIntentos": 0
 }

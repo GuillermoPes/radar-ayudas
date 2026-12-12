@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:53.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de ayudas de la Universidad de Castilla-La Mancha ha sido declarada desierta debido a la falta de solicitudes. Estaba destinada a la promoción de contratos de personal docente e investigador con un presupuesto total de 2000 euros.",
+  "paraQuien": "Personal docente e investigador de la Facultad de Ciencias de la Salud de la Universidad de Castilla-La Mancha.",
+  "cuantia": "2000 euros en total (convocatoria declarada desierta)",
+  "plazo": "Del 27 de octubre de 2026 al 3 de noviembre de 2026 (convocatoria finalizada y desierta)",
+  "finSolicitud": "2026-11-03",
+  "requisitos": [
+   "No se recibieron solicitudes",
+   "Convocatoria declarada desierta"
+  ],
+  "tags": [
+   "uclm",
+   "educación",
+   "investigación",
+   "castilla la mancha",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:30.765Z"
+ },
  "iaIntentos": 0
 }

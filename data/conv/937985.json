@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:09.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas del Ayuntamiento de Lezuza para la adquisición de material escolar destinada a familias con alumnado en educación infantil, primaria, secundaria obligatoria o postobligatoria. Financia la compra de materiales curriculares y escolares con una cuantía de 100 euros por alumno.",
+  "paraQuien": "Familias con alumnos escolarizados en centros sostenidos con fondos públicos en Lezuza y que cumplan los requisitos de renta y empadronamiento.",
+  "cuantia": "100,00 € por alumno en pago único, con un presupuesto total de 3.000,00 €.",
+  "plazo": "Quince días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Albacete.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ingresos netos anuales de la unidad familiar inferiores a 1,5 veces el Salario Mínimo Interprofesional vigente (25.641,00 euros), con incrementos según miembros o circunstancias especiales.",
+   "Estar empadronado en el municipio de Lezuza al menos el alumno y uno de sus progenitores o tutores legales.",
+   "Estar al corriente de pago con la Administración Local, la Seguridad Social y la Agencia Tributaria.",
+   "Cursar estudios en el segundo ciclo de educación infantil, primaria, secundaria obligatoria o postobligatoria en centros sostenidos con fondos públicos de Lezuza."
+  ],
+  "tags": [
+   "educación",
+   "material escolar",
+   "ayuntamiento de lezuza",
+   "subvención",
+   "albacete"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:09:09.032Z"
+ },
  "iaIntentos": 0
 }

@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:17.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Mont-roig del Camp ofrece financiación mediante subvención para el Concurso Literario Vila de Mont-roig. El presupuesto total es de 3.075 euros y está destinada a personas físicas que no desarrollan actividad económica en Tarragona.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3075 euros",
+  "plazo": "Hasta el 2026-10-30",
+  "finSolicitud": "2026-10-30",
+  "requisitos": [
+   "Ser persona física",
+   "No desarrollar actividad económica",
+   "Participar en el Concurso Literario Vila de Mont-roig"
+  ],
+  "tags": [
+   "cultura",
+   "concurso",
+   "literatura",
+   "ayuntamiento",
+   "tarragona"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:20:33.992Z"
+ },
  "iaIntentos": 0
 }

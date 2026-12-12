@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:29.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Parla financia la participación de entidades ciudadanas con carrozas en la Cabalgata de Reyes de 2027. Otorga una cuantía máxima de 800 euros por participante, con un presupuesto total de 15.000 euros.",
+  "paraQuien": "Asociaciones y entidades ciudadanas legalmente constituidas e inscritas en los registros correspondientes.",
+  "cuantia": "Máximo de 800 euros por participante (hasta 1.000 euros para 2 asociaciones unidas y 1.200 euros para 3 asociaciones).",
+  "plazo": "Quince días hábiles a partir de su publicación en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar registradas en el Registro de Asociaciones del Ayuntamiento con anterioridad al 31 de diciembre de 2025.",
+   "No estar incursas en las causas de incapacidad del artículo 13.2 de la Ley General de Subvenciones.",
+   "No ser deudoras de la Hacienda Municipal, estatal o de la Seguridad Social.",
+   "Presentar solicitud mediante certificado digital en la Sede Electrónica aportando boceto o fotografía de la carroza."
+  ],
+  "tags": [
+   "ayuntamiento de parla",
+   "cabalgata de reyes",
+   "subvencion cultural",
+   "entidades ciudadanas",
+   "carrozas",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:22:13.572Z"
+ },
  "iaIntentos": 0
 }

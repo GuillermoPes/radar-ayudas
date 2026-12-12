@@ -42,6 +42,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:38.864Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia un premio literario de novela en lengua española convocado por el Ayuntamiento de Cabra. Está dirigido a escritores de cualquier nacionalidad y otorga una dotación económica de 600 euros junto con la publicación de la obra ganadora.",
+  "paraQuien": "Escritores y escritoras de cualquier nacionalidad con obras inéditas en lengua española.",
+  "cuantia": "600 euros y publicación de la novela.",
+  "plazo": "Hasta el 8 de enero de 2027.",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Presentar una novela original, inédita y escrita en lengua española.",
+   "La extensión debe ser superior a 100 folios y un máximo de 250 páginas.",
+   "Firmar la obra con seudónimo y adjuntar una plica con los datos de identificación.",
+   "Garantizar que los derechos de la obra no están comprometidos ni premiados en otros concursos."
+  ],
+  "tags": [
+   "premio literario",
+   "novela",
+   "ayuntamiento de cabra",
+   "cultura",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:23.981Z"
+ },
  "iaIntentos": 0
 }

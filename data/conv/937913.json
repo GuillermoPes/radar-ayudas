@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:32.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Comunidad de Madrid convoca ayudas destinadas a la contratación de personal investigador predoctoral en formación en universidades y centros de investigación. Estas subvenciones financian los costes salariales, de Seguridad Social y estancias en el extranjero para favorecer el inicio de la carrera investigadora y la realización de tesis doctorales. El presupuesto total de la convocatoria asciende a 36.150.000,00 euros.",
+  "paraQuien": "Universidades públicas y privadas, fundaciones IMDEA y otros organismos de investigación y entidades sin ánimo de lucro de la Comunidad de Madrid.",
+  "cuantia": "36.150.000,00 euros en total, con ayudas plurianuales por expediente que incluyen un salario bruto mínimo de 30.000 euros (35.000 euros el último año) y una cuantía adicional de 12.000 euros para estancias y matrícula.",
+  "plazo": "Un mes desde el día siguiente al de la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Las entidades solicitantes deben cumplir los requisitos de organismos de investigación y difusión de conocimientos.",
+   "Los candidatos deben cumplir los requisitos académicos y notas de corte establecidas según la clasificación ISCED de su título.",
+   "Los directores de tesis deben cumplir los requisitos específicos de la convocatoria, incluyendo la acreditación de su trayectoria.",
+   "Formalizar los contratos bajo la modalidad de contrato predoctoral conforme a la Ley 14/2011."
+  ],
+  "tags": [
+   "investigación",
+   "predoctoral",
+   "madrid",
+   "universidades",
+   "subvención",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:57.437Z"
+ },
  "iaIntentos": 0
 }

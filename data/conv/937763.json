@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:14.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de León convoca el concurso para elegir el cartel anunciador de las Fiestas de Navidad 2026. Destina un presupuesto total de 1.400 euros en premios para personas físicas que no desarrollan actividad económica. Las solicitudes se pueden presentar hasta el 30 de noviembre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1.400 euros en total",
+  "plazo": "Hasta las 14:00 horas del día 30 de noviembre de 2026",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con las bases reguladoras de la convocatoria",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "leon",
+   "cartel",
+   "navidad",
+   "concurso",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:14:28.326Z"
+ },
  "iaIntentos": 0
 }

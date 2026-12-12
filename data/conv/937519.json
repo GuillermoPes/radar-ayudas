@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:21.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Folgoso de la Ribera financia la adquisición de libros de texto y material escolar para el curso 2026/2027. Está dirigida a personas físicas que no desarrollan actividad económica con un presupuesto total de 3.000 euros. Las solicitudes deben presentarse conforme a los plazos establecidos tras su publicación.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y familias con alumnos matriculados.",
+  "cuantia": "3000 euros de presupuesto total para la convocatoria.",
+  "plazo": "15 días naturales desde la publicación en el BOP de León.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el curso escolar 2026/2027 en colegios del municipio.",
+   "Presentar factura original de los libros o material escolar y justificante de pago.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y Hacienda municipal.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "educacion",
+   "libros de texto",
+   "material escolar",
+   "ayuntamiento",
+   "leon"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:20:48.592Z"
+ },
  "iaIntentos": 0
 }

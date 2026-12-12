@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:41.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a crear oportunidades de inserción en el mercado laboral mediante la contratación de personas desempleadas (Línea 1) y al establecimiento de personas desempleadas como trabajadoras autónomas (Línea 2) en Talavera de la Reina. El presupuesto total asciende a 50.000 euros para financiar estas actuaciones dirigidas a pymes y personas físicas con actividad económica.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica.",
+  "cuantia": "50000.00 EUR",
+  "plazo": "Al día siguiente de su publicación en el BOP Toledo hasta fin de crédito.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones del artículo 13 de la Ley 38/2003, General de Subvenciones.",
+   "Estar inscrito como demandante de empleo o dado de alta como persona trabajadora autónoma según la línea solicitada.",
+   "Cumplir con los compromisos de mantenimiento de empleo o actividad exigidos en la convocatoria."
+  ],
+  "tags": [
+   "empleo",
+   "autónomos",
+   "contratación",
+   "talavera de la reina",
+   "subvención",
+   "emprendimiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:35.106Z"
+ },
  "iaIntentos": 0
 }

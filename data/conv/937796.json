@@ -69,6 +69,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:05.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de subvenciones en régimen de concurrencia competitiva está dirigida a los titulares de salas de exhibición cinematográfica en Cantabria. Su objetivo es favorecer la creación de audiencias durante el año 2026. El presupuesto total asignado es de 164.434,52 euros.",
+  "paraQuien": "Titulares de salas de exhibición cinematográfica que sean PYME o personas físicas con actividad económica en Cantabria.",
+  "cuantia": "164.434,52 euros en total para la convocatoria.",
+  "plazo": "Del 3 de noviembre de 2026 al 16 de noviembre de 2026.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Ser titular de una sala de exhibición o complejo cinematográfico en Cantabria.",
+   "Presentar el presupuesto de gastos e ingresos ajustado a los modelos oficiales.",
+   "Garantizar la viabilidad económica del proyecto y ajustarse a precios de mercado."
+  ],
+  "tags": [
+   "cine",
+   "cultura",
+   "cantabria",
+   "subvencion",
+   "audiencias",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:14:05.849Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:14:54.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la organización de eventos deportivo-turísticos durante el año 2026. Está dirigida a entidades y clubs deportivos sin ánimo de lucro en As Pontes de García Rodríguez. Cuenta con un presupuesto total de 34.000 euros.",
+  "paraQuien": "Entidades y clubs deportivos sin ánimo de lucro legalmente constituidas.",
+  "cuantia": "Importe total de la convocatoria de 34.000 euros.",
+  "plazo": "Diez días naturales desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como entidad deportiva sin ánimo de lucro.",
+   "Estar inscrita en el Rexistro de Entidades Deportivas de Galicia.",
+   "Estar inscrita en el registro de asociaciones del Concello.",
+   "No estar incursa en prohibiciones para obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "deportes",
+   "turismo",
+   "as pontes",
+   "subvencion",
+   "eventos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:04:30.929Z"
+ },
  "iaIntentos": 1
 }

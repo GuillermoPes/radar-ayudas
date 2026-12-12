@@ -61,6 +61,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:28.895Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas en forma de bonos de consumo para incentivar las compras en el comercio local, hostelería y servicios de Mutxamel. Financia el 50% de las compras realizadas por la ciudadanía con un importe máximo de subvención de 50 euros por persona. El presupuesto total de la convocatoria asciende a 377.352 euros.",
+  "paraQuien": "Personas físicas mayores de edad que adquieran bienes y servicios en los establecimientos adheridos de Mutxamel.",
+  "cuantia": "Subvención del 50% del valor de los bonos adquiridos, con un máximo de 50 euros de ayuda por persona (importe máximo de compra de bonos de 100 euros).",
+  "plazo": "Del 2 de noviembre de 2026 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Disponer de DNI o NIE.",
+   "Estar en posesión de una tarjeta bancaria para la adquisición de los bonos.",
+   "Realizar las compras en los establecimientos y empresas adheridas al programa en Mutxamel.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social para el caso de los establecimientos participantes."
+  ],
+  "tags": [
+   "bonos consumo",
+   "mutxamel",
+   "comercio local",
+   "hostelería",
+   "subvención",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:22:09.686Z"
+ },
  "iaIntentos": 0
 }

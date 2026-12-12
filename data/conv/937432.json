@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:51.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de dinamización y emprendimiento rural en mancomunidades de la Comunidad de Madrid para mejorar los servicios a personas mayores. La ayuda cubre hasta el 100 por 100 del importe solicitado con un límite máximo de 375.000,00 euros por proyecto y mancomunidad.",
+  "paraQuien": "Mancomunidades de municipios de la Comunidad de Madrid.",
+  "cuantia": "Hasta el 100% del importe solicitado, con un máximo de 375.000,00 euros por proyecto y mancomunidad.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto.",
+  "finSolicitud": "2026-11-11",
+  "requisitos": [
+   "Estar legalmente constituida como mancomunidad en la Comunidad de Madrid.",
+   "Tener previsto en estatutos competencias en servicios sociales.",
+   "Llevar o pretender llevar a cabo programas para mayores de 65 años no dependientes en municipios de menos de 2.500 habitantes.",
+   "No encontrarse en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "madrid",
+   "rural",
+   "mayores",
+   "emprendimiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:28:10.479Z"
+ },
  "iaIntentos": 0
 }

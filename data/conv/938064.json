@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:50.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Castalla financia la adquisición de libros y material escolar para alumnos del ciclo de infantil correspondientes al curso 2025/2026. Cuenta con un presupuesto total de 5.000,00 euros que se distribuye de forma proporcional según baremos de renta y circunstancias socio-familiares. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica con hijos en el ciclo de infantil.",
+  "cuantia": "5.000,00 euros en total, distribuidos de forma proporcional según los puntos obtenidos por cada solicitud.",
+  "plazo": "15 días naturales a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en la localidad y tener alumnos matriculados en el ciclo de infantil para el curso 2025/2026.",
+   "No desarrollar actividad económica.",
+   "Cumplir con los límites de ingresos de la unidad familiar establecidos en las bases.",
+   "Presentar la solicitud y la documentación requerida dentro del plazo establecido."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "ayuntamiento de castalla",
+   "infantil",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:07:13.617Z"
+ },
  "iaIntentos": 0
 }

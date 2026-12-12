@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:18.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar los gastos de organización de fiestas de barrio en el municipio de Blanes durante el ejercicio 2026. La convocatoria cubre costes relacionados con espectáculos, infraestructuras y normativas de seguridad de las fiestas ya celebradas. Cuenta con un presupuesto global de 18.000,00 euros.",
+  "paraQuien": "Asociaciones de vecinos domiciliadas en Blanes, legalmente constituidas e inscritas en el Registro Municipal de Entidades.",
+  "cuantia": "18.000,00 euros en total, distribuidos entre las solicitudes presentadas según los criterios de la convocatoria.",
+  "plazo": "Del 27 de octubre de 2026 al 17 de noviembre de 2026.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Estar domiciliada en el municipio de Blanes.",
+   "Estar legalmente constituida e inscrita en el Registro Municipal d'Entitats.",
+   "Haber organizado fiestas de barrio durante el ejercicio 2026.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "fiestas",
+   "asociaciones",
+   "blanes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:20:40.791Z"
+ },
  "iaIntentos": 0
 }

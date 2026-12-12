@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:58.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda del Ayuntamiento de Godella destinada a financiar material escolar infantil para el curso 2026-2027. Va dirigida a padres, madres o tutores de alumnos matriculados en centros sostenidos con fondos públicos del municipio. La cuantía máxima es de 100 euros por beneficiario.",
+  "paraQuien": "Padres, madres o tutores de alumnos de educación infantil matriculados en centros de Godella sostenidos con fondos públicos.",
+  "cuantia": "Máximo de 100,00 euros por solicitante.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP de Valencia hasta el 31 de octubre de 2026.",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Estar empadronados en el municipio de Godella tanto el alumno como el solicitante.",
+   "Que la renta familiar anual del año 2025 no supere el 500% del IPREM (o 700% en casos específicos).",
+   "Estar al corriente en las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Godella.",
+   "Aportar facturas de gastos en material escolar infantil emitidas en el ejercicio 2026 con fecha límite de 31/10/2026."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "educacion",
+   "material escolar",
+   "infantil",
+   "godella",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:31:36.382Z"
+ },
  "iaIntentos": 0
 }

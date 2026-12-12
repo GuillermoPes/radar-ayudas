@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:25.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de El Cuervo de Sevilla financia la campaña de Navidad y dinamiza el comercio local a través del III Calendario de Adviento. Los comercios participantes obtienen un vídeo publicitario gratuito para su difusión en redes y televisión local. Cuenta con un presupuesto total de 1.600 euros.",
+  "paraQuien": "Personas físicas y jurídicas con comercios y establecimientos físicos en El Cuervo de Sevilla.",
+  "cuantia": "1.600 euros de presupuesto total para la campaña, incluyendo la realización de vídeos publicitarios para los comercios participantes.",
+  "plazo": "Desde el día siguiente a la publicación de las bases hasta el 13 de noviembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar dado de alta en el Impuesto de Actividades Económicas (IAE).",
+   "Tener licencia de apertura municipal para establecimientos físicos.",
+   "Estar localizado en el término municipal de El Cuervo de Sevilla, incluida la Avenida de Cádiz."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "sevilla",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:30.209Z"
+ },
  "iaIntentos": 0
 }

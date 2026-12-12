@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:47.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Santa Cruz de Bezana financia programas y actividades deportivas de interés municipal organizadas por entidades sin ánimo de lucro. El presupuesto total asciende a 110.000 euros y cubre hasta el 80% del coste de la actividad con un límite de 40.000 euros por beneficiario.",
+  "paraQuien": "Clubes, asociaciones y entidades deportivas sin ánimo de lucro en Santa Cruz de Bezana.",
+  "cuantia": "Hasta el 80% del coste de la actividad con un límite máximo de 40.000 euros.",
+  "plazo": "30 días hábiles a partir de la publicación del extracto en el Boletín Oficial de Cantabria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y tener domicilio social en Santa Cruz de Bezana.",
+   "Estar inscritas en el Registro Municipal de Asociaciones al menos dos años antes del 31 de diciembre del ejercicio anterior.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber justificado debidamente subvenciones anteriores concedidas por el Ayuntamiento."
+  ],
+  "tags": [
+   "deporte",
+   "subvenciones",
+   "santa cruz de bezana",
+   "cantabria",
+   "asociaciones",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:15.559Z"
+ },
  "iaIntentos": 0
 }

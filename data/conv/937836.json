@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:52.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas del Ayuntamiento de Alfajarín para financiar proyectos y actividades deportivas de asociaciones, clubes y entidades deportivas sin ánimo de lucro. El presupuesto total asciende a 15.000 euros para apoyar el desarrollo de eventos, material y gastos propios de la actividad deportiva local.",
+  "paraQuien": "Asociaciones, clubes y entidades deportivas sin ánimo de lucro de Alfajarín.",
+  "cuantia": "15000 euros",
+  "plazo": "15 días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el BOPZ",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de personalidad jurídica propia y no desarrollar actividad económica.",
+   "Contar con estatutos que acrediten expresamente el ámbito deportivo sellados por el registro de asociaciones deportivas de Aragón.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social, así como no tener deudas con la Hacienda autonómica ni local.",
+   "Cumplir con los requisitos establecidos en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deportes",
+   "alfajarín",
+   "subvención",
+   "asociaciones",
+   "clubes deportivos",
+   "zaragoza"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:27.837Z"
+ },
  "iaIntentos": 0
 }

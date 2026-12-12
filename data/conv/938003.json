@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:04.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Tineo convoca subvenciones para financiar actividades culturales, deportivas y de esparcimiento en el municipio. Está dirigida a asociaciones y entidades sin ánimo de lucro legalmente constituidas. El presupuesto total asciende a 25.000 euros distribuidos entre actividades culturales y deportivas.",
+  "paraQuien": "Asociaciones o entidades sin ánimo de lucro que desarrollen sus actividades en el municipio de Tineo.",
+  "cuantia": "25.000 euros en total (10.000 euros para actividades culturales y 15.000 euros para actividades deportivas).",
+  "plazo": "20 días hábiles contados a partir de la publicación de la convocatoria en el Boletín Oficial del Principado de Asturias.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Estar legalmente constituido como entidad sin ánimo de lucro.",
+   "Desarrollar actividades en el municipio de Tineo.",
+   "Cumplir con los requisitos previstos en el Artículo 7 de las bases reguladoras.",
+   "Hallarse al corriente en las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Tineo."
+  ],
+  "tags": [
+   "cultura",
+   "deporte",
+   "ayuntamiento",
+   "tineo",
+   "subvencion",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:08:52.795Z"
+ },
  "iaIntentos": 0
 }

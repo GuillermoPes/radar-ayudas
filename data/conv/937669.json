@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:30.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar proyectos de inversión productiva, creación de empleo e inversiones no productivas vinculadas a la estrategia de desarrollo local participativo en el sector pesquero y la economía azul. Van dirigidas a pymes, autónomos y entidades de los municipios pesqueros seleccionados del País Vasco, con un presupuesto total de 2.100.000 euros.",
+  "paraQuien": "PYMEs, autónomos y personas físicas o jurídicas que desarrollen actividad económica en municipios pesqueros del País Vasco.",
+  "cuantia": "2.100.000 euros en total. Porcentajes de subvención según línea (hasta el 50% o 100% en inversiones; cantidades fijas por empleo creado).",
+  "plazo": "Un mes a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial del País Vasco.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Realizar los proyectos en los municipios pesqueros del País Vasco especificados en la convocatoria.",
+   "Cumplir con las obligaciones fiscales y con la Seguridad Social.",
+   "No haber iniciado el proyecto ni los gastos antes de presentar la solicitud.",
+   "Cumplir con los requisitos específicos de la línea de ayuda solicitada y alcanzar al menos 40 puntos en la valoración."
+  ],
+  "tags": [
+   "subvención",
+   "pesca",
+   "economía azul",
+   "país vasco",
+   "autónomos",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:15:41.116Z"
+ },
  "iaIntentos": 0
 }

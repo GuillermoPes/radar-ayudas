@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:22.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los costes salariales y de Seguridad Social para la contratación de trabajadores desempleados en obras y servicios de interés general y social en Ceuta. Está dirigida a entidades sin ánimo de lucro y cuenta con un presupuesto total estimado de 1.185.085,03 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro con personalidad jurídica propia en Ceuta.",
+  "cuantia": "Subvención de 39.327,31 euros/año para grupos 1-2, 31.461,63 euros/año para grupos 3-7, y 23.595,96 euros/año para grupos 8-11, con un incremento del 2% para convenios colectivos.",
+  "plazo": "10 días naturales a contar desde el día siguiente al de la publicación del extracto de la Resolución en el Boletín Oficial de la Ciudad de Ceuta.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Carecer de ánimo de lucro, disponer de personalidad jurídica propia y tener centro de trabajo en Ceuta.",
+   "Contratar al 100% a trabajadores desempleados para obras o servicios de interés general y social.",
+   "Garantizar una participación de mujeres de al menos el 50 por ciento.",
+   "Ejecutar el proyecto en un periodo máximo de un año desde su inicio."
+  ],
+  "tags": [
+   "sepe",
+   "ceuta",
+   "empleo",
+   "subvencion",
+   "sin animo de lucro",
+   "contratacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:15:08.386Z"
+ },
  "iaIntentos": 0
 }

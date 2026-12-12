@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:12.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia seis ayudas para la realización de prácticas académicas externas dirigidas a alumnado universitario con discapacidad en la Universitat Jaume I. Ofrece una cuantía económica bruta de 1.800 euros por persona beneficiaria, distribuida en 600 euros al mes durante tres meses consecutivos.",
+  "paraQuien": "Alumnado matriculado en un grado o máster en la Universitat Jaume I con una discapacidad reconocida igual o superior al 33 %.",
+  "cuantia": "1.800 euros brutos por persona beneficiaria (600 euros al mes durante tres meses), pudiendo incluir una ayuda adicional de hasta 150 euros para necesidades específicas.",
+  "plazo": "Diez días hábiles contados desde el día siguiente de la publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener un grado de discapacidad igual o superior al 33 % acreditado con certificado vigente.",
+   "Estar matriculado en un grado o máster en la Universitat Jaume I en el curso 2026/27.",
+   "Disponer de número de la Seguridad Social (NUSS).",
+   "No haber superado las horas máximas permitidas de prácticas académicas externas en el curso."
+  ],
+  "tags": [
+   "becas",
+   "prácticas",
+   "discapacidad",
+   "universidad",
+   "empleabilidad",
+   "uji"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:20:11.450Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:52.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia una beca de prácticas extracurriculares en el departamento de Ecología de la Universidad de Alicante. Está dirigida a estudiantes de grado en Biología y ofrece una cuantía de 300 euros brutos mensuales durante 5 meses. Su objetivo es complementar la formación académica del alumno y facilitar su inserción laboral.",
+  "paraQuien": "Estudiantes matriculados en el grado en Biología de la Universidad de Alicante.",
+  "cuantia": "300 euros brutos mensuales (presupuesto total máximo de 1.500 euros).",
+  "plazo": "Del 9 de noviembre de 2026 al 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Alicante durante el curso académico 2026-27 en el grado en Biología.",
+   "No mantener relación contractual de tipo laboral, de prestación de servicios o asimilable con la Universidad de Alicante.",
+   "Cumplir los requisitos para realizar prácticas a través de su Centro según la normativa aplicable.",
+   "Tener el DNI o NIE en vigor durante todo el desarrollo de las prácticas."
+  ],
+  "tags": [
+   "universidad",
+   "beca",
+   "ecología",
+   "biología",
+   "alicante",
+   "prácticas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:17:53.923Z"
+ },
  "iaIntentos": 0
 }

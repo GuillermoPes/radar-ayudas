@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:53.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Concello de Lugo para la financiación parcial del alquiler de viviendas destinadas a domicilio habitual. Va dirigida a personas físicas residentes en el municipio que cumplan determinados requisitos socioeconómicos y de ingresos. El presupuesto total es de 200.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y residen en Lugo.",
+  "cuantia": "Hasta el 50% del importe del aluguer mensual de la vivienda, dependiendo de los ingresos ponderados.",
+  "plazo": "15 días hábiles desde la publicación del extracto en el BOP de Lugo.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el término municipal de Lugo con la antigüedad requerida.",
+   "Tener un contrato de alquiler de vivienda que no supere los 550 euros al mes.",
+   "Que los ingresos brutos de la unidad familiar estén entre 0,5 y 3 veces el IPREM.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "lugo",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:07:31.840Z"
+ },
  "iaIntentos": 0
 }

@@ -104,6 +104,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:10.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Utrera convoca subvenciones en régimen de concurrencia competitiva para impulsar actividades deportivas, proyectos federados, locales no federados y a deportistas de máximo nivel. El presupuesto total asciende a 127.000,00 € dirigidos a entidades sin ánimo de lucro y personas jurídicas o físicas que cumplan los requisitos.",
+  "paraQuien": "Asociaciones, clubes deportivos, entidades sin ánimo de lucro y deportistas individuales de Utrera.",
+  "cuantia": "127.000,00 € en total, repartidos entre las diferentes líneas estratégicas de deporte y juventud.",
+  "plazo": "5 días hábiles a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia (BOP).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituido legalmente e inscrito en el registro correspondiente con al menos un año de antigüedad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones.",
+   "Disponer de los certificados negativos del Registro Central de Delincuentes Sexuales para personal y voluntarios que trabajen con menores."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "utrera",
+   "ayuntamiento",
+   "juventud",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:19:46.051Z"
+ },
  "iaIntentos": 0
 }

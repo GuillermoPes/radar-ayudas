@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:26.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Cuenca financia proyectos de viajes de conocimiento, formación e intercambio de experiencias en igualdad promovidos por asociaciones de mujeres. El presupuesto total es de 51.000 euros, con una ayuda máxima de 5.000 euros por entidad beneficiaria.",
+  "paraQuien": "Asociaciones y federaciones de asociaciones de mujeres de la provincia de Cuenca.",
+  "cuantia": "Máximo 5.000,00 euros por proyecto, sin superar el coste total.",
+  "plazo": "Diez días hábiles contados desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente con fines de promover la igualdad.",
+   "Presentar un único proyecto de viaje con una finalidad directa de conocimiento o intercambio.",
+   "Que el proyecto sea nuevo y no haya sido financiado anteriormente por la Diputación Provincial de Cuenca.",
+   "Realizar una actividad de retorno o difusión una vez finalizado el viaje."
+  ],
+  "tags": [
+   "igualdad",
+   "asociaciones",
+   "cuenca",
+   "mujeres",
+   "viajes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:22:01.008Z"
+ },
  "iaIntentos": 0
 }

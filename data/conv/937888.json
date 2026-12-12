@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:41.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de La Sénia financia gastos de constitución, alquiler, digitalización, marketing y formación para empresas de nueva creación ubicadas en el municipio. Se dirige a personas físicas o jurídicas que hayan iniciado su actividad entre el 1 de enero de 2025 y el 30 de junio de 2026. La cuantía cubre hasta el 30% de la actuación con un máximo de 3.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas que inicien o hayan iniciado su actividad económica en el municipio de La Sénia.",
+  "cuantia": "Hasta el 30% del coste de la actuación con un máximo de 3.000 euros.",
+  "plazo": "Del 28 de octubre de 2026 al 8 de noviembre de 2026.",
+  "finSolicitud": "2026-11-08",
+  "requisitos": [
+   "Tener concedida la licencia de actividades en La Sénia o estar dado de alta como autónomo en dicho régimen.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de La Sénia.",
+   "Haber iniciado la actividad empresarial entre el 1 de enero de 2025 y el 30 de junio de 2026.",
+   "Disponer de un inmueble o local ubicado dentro del municipio de La Sénia."
+  ],
+  "tags": [
+   "ayudas autónomos",
+   "la sénia",
+   "creación empresas",
+   "subvenciones locales",
+   "emprendedores"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:12:46.564Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:48.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Se convoca una beca de colaboración destinada a estudiantes de doctorado para su formación en investigación sobre análisis de escenarios energéticos y energías renovables en la Universidad de Castilla-La Mancha. La ayuda ofrece un importe bruto mensual de 800 euros con una dedicación de 20 horas semanales hasta el 31 de diciembre de 2026. El presupuesto total de la convocatoria es de 1.221,68 euros.",
+  "paraQuien": "Estudiantes matriculados en enseñanza oficial de Doctorado en Economía y Empresa de la UCLM en el curso 2026/2027.",
+  "cuantia": "800 euros brutos mensuales (presupuesto total de la convocatoria de 1.221,68 euros incluidos costes de Seguridad Social).",
+  "plazo": "Hasta las 23:59 horas del 3 de noviembre de 2026.",
+  "finSolicitud": "2026-11-03",
+  "requisitos": [
+   "Estar matriculado/a en enseñanza oficial de Doctorado en Economía y Empresa de la UCLM durante el curso 2026/2027.",
+   "No estar en posesión o en disposición legal de obtener un título universitario oficial, salvo excepciones académicas de acceso.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social.",
+   "No haber disfrutado de becas de colaboración de la UCLM que sumen una duración igual o superior a 22 meses."
+  ],
+  "tags": [
+   "beca",
+   "investigación",
+   "energías renovables",
+   "uclm",
+   "doctorado",
+   "castilla la mancha"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:20.223Z"
+ },
  "iaIntentos": 0
 }

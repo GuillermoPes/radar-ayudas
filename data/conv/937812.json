@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:56.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Sax para financiar gastos de actividades de participación ciudadana realizadas por asociaciones y entidades locales. El presupuesto total asciende a 10.000 euros, con un límite máximo por beneficiario de 5.000 euros.",
+  "paraQuien": "Asociaciones y entidades de participación ciudadana de Sax legalmente constituidas.",
+  "cuantia": "Importe máximo de 5.000,00 euros por asociación, dentro de una dotación presupuestaria total de 10.000,00 euros.",
+  "plazo": "Diez días naturales a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Estar legalmente constituido como asociación mediante su inscripción en el Registro de Asociaciones de Sax.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en ninguna de las prohibiciones establecidas en el artículo 13 de la Ley General de Subvenciones.",
+   "Presentar un proyecto detallado de las actividades a realizar con sus objetivos, fecha, lugar y presupuesto."
+  ],
+  "tags": [
+   "subvenciones",
+   "participacion ciudadana",
+   "sax",
+   "asociaciones",
+   "ayudas locales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:44.338Z"
+ },
  "iaIntentos": 0
 }

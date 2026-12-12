@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:05.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Jaén financia proyectos de inversión para el aprovechamiento turístico de almazaras. Ofrece ayudas de hasta el 50% de los costes con un límite de hasta 20.000 euros para empresas dedicadas a la fabricación de aceite de oliva en la provincia.",
+  "paraQuien": "Empresas fabricantes de aceite de oliva con actividad en un municipio de la provincia de Jaén.",
+  "cuantia": "Hasta el 50% del coste de los gastos subvencionables, con un límite máximo de 20.000 euros por proyecto de inversión.",
+  "plazo": "Desde el día siguiente de la publicación del extracto en el BOP hasta el 15 de noviembre de 2026.",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "Estar dado de alta en la actividad de fabricación de aceite de oliva en la provincia de Jaén.",
+   "Presentar solicitud telemática a través de la Sede Electrónica de la Diputación Provincial de Jaén.",
+   "Aportar el proyecto detallado y el plan financiero correspondiente.",
+   "Cumplir con la normativa de ayudas de minimis."
+  ],
+  "tags": [
+   "oleoturismo",
+   "almazaras",
+   "jaen",
+   "turismo",
+   "subvencion",
+   "inversion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:08:57.750Z"
+ },
  "iaIntentos": 0
 }

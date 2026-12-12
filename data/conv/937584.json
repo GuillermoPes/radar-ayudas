@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:01.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Salamanca convoca subvenciones del Plan POE 2026 para financiar actuaciones de energías renovables y eficiencia energética en municipios de menos de 20.000 habitantes. La ayuda cubre hasta el 80% de la base imponible con un máximo de 18.000 euros por actuación.",
+  "paraQuien": "Municipios de la provincia de Salamanca con población inferior a 20.000 habitantes.",
+  "cuantia": "Hasta el 80% de la base imponible, con un máximo de 18.000 euros por actuación y un mínimo de 6.000 euros.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el BOP de Salamanca.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Tener una población inferior a 20.000 habitantes a fecha 1 de enero de 2026.",
+   "Estar al corriente de las obligaciones tributarias, frente a la Seguridad Social y con la Diputación Provincial.",
+   "Hallarse al corriente de pago de obligaciones por reintegro de subvenciones.",
+   "Acordar el compromiso de consignación presupuestaria para la subvención."
+  ],
+  "tags": [
+   "salamanca",
+   "eficiencia energética",
+   "energías renovables",
+   "ayuntamientos",
+   "plan poe",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:19:07.931Z"
+ },
  "iaIntentos": 0
 }

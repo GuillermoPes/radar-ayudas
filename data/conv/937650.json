@@ -48,6 +48,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:41.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas convocadas por el Ayuntamiento de Tazacorte para la realización de estudios de enseñanza post obligatoria durante el curso 2026/2027. El presupuesto total destinado a esta finalidad asciende a 29.500 euros.",
+  "paraQuien": "Estudiantes residentes en el municipio de la Villa y Puerto de Tazacorte.",
+  "cuantia": "29.500,00 € (importe total de la convocatoria)",
+  "plazo": "Un mes desde el día siguiente a la publicación del extracto de la convocatoria",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar cursando estudios de enseñanza post obligatoria",
+   "Ser residente en el municipio de la Villa y Puerto de Tazacorte",
+   "Haber asumido gastos durante el curso 2026/2027"
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "tazacorte",
+   "estudios",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:17:01.743Z"
+ },
  "iaIntentos": 0
 }

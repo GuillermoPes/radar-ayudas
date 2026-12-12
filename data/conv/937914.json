@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:31.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Humilladero financia los gastos para la obtención del permiso de conducir. Está dirigida a personas físicas que no desarrollan actividad económica en el municipio. El presupuesto total de la convocatoria es de 15.500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y están empadronadas en Humilladero.",
+  "cuantia": "Hasta 15.500 euros de presupuesto total para la convocatoria.",
+  "plazo": "30 días naturales desde su publicación en el BOP Málaga.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residir en Humilladero con anterioridad al 1 de enero de 2025.",
+   "No haber sido beneficiario de subvención para el mismo fin en la convocatoria anterior.",
+   "Estar al corriente de obligaciones fiscales municipales, estatales y con la Seguridad Social.",
+   "No haber percibido otras ayudas para los mismos gastos."
+  ],
+  "tags": [
+   "carnet de conducir",
+   "humilladero",
+   "transporte",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:52.524Z"
+ },
  "iaIntentos": 0
 }

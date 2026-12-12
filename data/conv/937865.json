@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:43.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Ontinyent para sufragar gastos de alquiler de vivienda o habitación destinada a personas jóvenes. Financia 100 euros al mes con un máximo de 1.200 euros anuales para gastos ejecutados entre el 1 de julio de 2025 y el 30 de junio de 2026.",
+  "paraQuien": "Personas jóvenes mayores de edad o emancipadas, menores de 35 años y con residencia legal en España.",
+  "cuantia": "100 euros al mes con un máximo de 1.200 euros anuales por vivienda o habitación.",
+  "plazo": "10 días hábiles a contar desde la publicación de la convocatoria en el BOP de Valencia.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Ser titular de un contrato de arrendamiento de vivienda o habitación con una duración mínima de un año.",
+   "Estar empadronado en la vivienda o habitación objeto de la ayuda durante todo el periodo subvencionable.",
+   "No ser propietario ni usufructuario de ninguna vivienda en España, salvo excepciones.",
+   "La renta mensual del alquiler no podrá exceder de 700 euros (300 euros en caso de habitaciones)."
+  ],
+  "tags": [
+   "alquiler",
+   "jovenes",
+   "vivienda",
+   "ontinyent",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:12:52.803Z"
+ },
  "iaIntentos": 0
 }

@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:00.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrència competitiva para financiar actividades y proyectos de prevención de riesgos laborales en Cataluña. El presupuesto total asciende a 1.371.250,13 euros para impulsar la seguridad y la salud en el trabajo, especialmente en pequeñas empresas.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades de organizaciones empresariales, profesionales y patronales o sindicales.",
+  "cuantia": "Hasta el 100% del coste de la acción con un límite máximo de 300.000 euros por proyecto, con un presupuesto total de 1.371.250,13 euros.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos para obtener la condición de persona beneficiaria establecidos en las bases reguladoras.",
+   "Presentar el proyecto de la acción conforme al modelo normalizado con sus datos de inicio, fin y lugar.",
+   "Aportar un presupuesto completo y detallado de la acción incluyendo gastos, ingresos y fuentes de financiación.",
+   "Las entidades con 50 o más trabajadores deben cumplir con la cuota de reserva para personas con discapacidad o medidas alternativas."
+  ],
+  "tags": [
+   "prevencion",
+   "riesgos laborales",
+   "cataluña",
+   "seguridad laboral",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:31:58.037Z"
+ },
  "iaIntentos": 0
 }

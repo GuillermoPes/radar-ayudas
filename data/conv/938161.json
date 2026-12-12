@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:30.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Almussafes convoca ayudas municipales dirigidas a familias para compensar parte de los gastos por nacimiento, adopción y manutención de hijos de 0 a 3 años. El presupuesto total asciende a 80.000 euros y las cuantías varían en función de la renta per cápita familiar.",
+  "paraQuien": "Familias del municipio con hijos nacidos, adoptados o de 1 a 3 años de edad.",
+  "cuantia": "Entre 600 y 800 euros por nacimiento o adopción, y entre 500 y 1.000 euros por manutención, según renta.",
+  "plazo": "6 meses desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Valencia, o desde el nacimiento/adopción si es posterior.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y mantener residencia efectiva en el municipio de Almussafes.",
+   "Tener a cargo hijas o hijos nacidos, adoptados o que cumplan de 1 a 3 años en 2026.",
+   "No superar los umbrales de renta familiar establecidos según el número de miembros.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y el Ayuntamiento."
+  ],
+  "tags": [
+   "ayudas municipales",
+   "nacimiento",
+   "adopcion",
+   "manutencion",
+   "almussafes",
+   "familias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:05:48.096Z"
+ },
  "iaIntentos": 0
 }

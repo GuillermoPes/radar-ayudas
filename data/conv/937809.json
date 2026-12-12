@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:59.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Laredo financia proyectos de intervención social, cooperación al desarrollo y promoción del bienestar gestionados por asociaciones sin ánimo de lucro. El presupuesto total asignado es de 8.000 euros. Está dirigida a entidades sin ánimo de lucro y excluye expresamente a personas físicas o jurídicas con fines mercantiles.",
+  "paraQuien": "Asociaciones e instituciones sin ánimo de lucro inscritas en el registro.",
+  "cuantia": "8.000 euros en total para la convocatoria.",
+  "plazo": "Cinco días contados desde el día siguiente de la publicación del extracto de la convocatoria en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser asociaciones sin ánimo de lucro inscritas en el Registro de Asociaciones del Gobierno de Cantabria o en el estatal con delegación en la comunidad autónoma.",
+   "Realizar las actividades dentro del término municipal de Laredo.",
+   "Incorporar la perspectiva de género en todas las fases de los proyectos.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Laredo y no tener pendientes justificaciones anteriores."
+  ],
+  "tags": [
+   "ayuntamiento de laredo",
+   "ong",
+   "asociaciones",
+   "intervención social",
+   "subvención",
+   "cantabria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:50.839Z"
+ },
  "iaIntentos": 0
 }

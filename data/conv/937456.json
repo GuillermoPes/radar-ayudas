@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:40.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Pozuelo de Alarcón convoca el VII Premio de Novela Histórica para apoyar a autores literarios. La ayuda financia con 4.000 euros y una estatuilla una obra de temática sobre la Historia de España.",
+  "paraQuien": "Autores con un máximo de tres obras publicadas.",
+  "cuantia": "4.000 euros y una estatuilla",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOCM hasta el 8 de diciembre de 2026",
+  "finSolicitud": "2026-12-08",
+  "requisitos": [
+   "Presentar una obra en idioma castellano sobre La Historia de España publicada en 2025",
+   "Tener un máximo de tres obras publicadas",
+   "Presentar seis ejemplares de la novela concursante",
+   "Aportar la solicitud de participación y documentación requerida"
+  ],
+  "tags": [
+   "premio",
+   "novela",
+   "cultura",
+   "madrid",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:24:25.541Z"
+ },
  "iaIntentos": 0
 }

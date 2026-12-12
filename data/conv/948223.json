@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-11T22:13:03.466Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Alcàsser para apoyar a las familias en los gastos derivados del nacimiento, acogimiento preadoptivo o adopción de hijos. Se otorga mediante una tarjeta Cheque Bebé de 100 euros por cada niño o niña dentro de un presupuesto total de 12.000 euros.",
+  "paraQuien": "Familias con hijos recién nacidos, en acogimiento preadoptivo o adopción.",
+  "cuantia": "100 euros por cada niño o niña mediante la tarjeta Cheque Bebé.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP de Valencia hasta el 30 de noviembre de 2027.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en ninguna de las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Cumplir las condiciones recogidas en la Base cuarta de la Ordenanza reguladora."
+  ],
+  "tags": [
+   "ayuda familiar",
+   "cheque bebe",
+   "nacimiento",
+   "adopcion",
+   "alcasser",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:02:40.557Z"
+ },
  "iaIntentos": 1
 }

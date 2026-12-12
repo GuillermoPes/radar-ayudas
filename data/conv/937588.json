@@ -65,6 +65,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:00.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Calañas convoca subvenciones para financiar actividades de asociaciones y colectivos locales en materia de cultura, ocio, tiempo libre y deportes para el año 2027. El presupuesto total asciende a 30.000 euros distribuidos en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro con sede social en Calañas.",
+  "cuantia": "Hasta un máximo del 10% del importe total de la convocatoria, dentro de un presupuesto global de 30.000 euros.",
+  "plazo": "15 días naturales desde la publicación del extracto en el Boletín Oficial de la Provincia de Huelva.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser entidad o asociación sin ánimo de lucro con sede social en Calañas.",
+   "Estar al corriente de las obligaciones tributarias con la Administración Municipal.",
+   "Comprometerse a financiar el resto del coste del proyecto.",
+   "No estar incurso en las prohibiciones previstas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "subvencion",
+   "calañas",
+   "cultura",
+   "deporte",
+   "asociaciones",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:18:54.411Z"
+ },
  "iaIntentos": 0
 }

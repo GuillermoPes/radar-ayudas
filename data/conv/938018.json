@@ -61,6 +61,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:03.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Badalona financia y fomenta el consumo local a través de bonos de compra en establecimientos adheridos para reactivar la economía urbana. Va dirigida a pymes y autónomos con actividad comercial, de servicios, hostelería o mercados en el municipio. Cuenta con un presupuesto total de 400.000 euros.",
+  "paraQuien": "Titulares de establecimientos comerciales, de servicios personales, de restauración y de mercado ubicados en Badalona.",
+  "cuantia": "400.000,00 euros de presupuesto máximo total, otorgado en función de las transacciones validadas.",
+  "plazo": "Del 26 de octubre de 2026 al 22 de noviembre de 2026.",
+  "finSolicitud": "2026-11-22",
+  "requisitos": [
+   "Desarrollar actividad económica en un establecimiento comercial, de servicios, de restauración o de mercado en Badalona.",
+   "Adherirse al Programa Badabons a través de la plataforma digital habilitada.",
+   "Formalizar la solicitud dentro del plazo establecido en la convocatoria."
+  ],
+  "tags": [
+   "badalona",
+   "comercio",
+   "subvencion",
+   "autonomos",
+   "hosteleria",
+   "consumo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:08:48.917Z"
+ },
  "iaIntentos": 0
 }

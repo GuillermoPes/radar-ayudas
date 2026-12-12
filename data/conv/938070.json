@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:48.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Gorliz subvenciona el arrendamiento de huertas ecológicas para fomentar la agricultura sostenible y el tiempo libre. Está dirigida a personas físicas residentes en el municipio que no desarrollen actividad económica. Las cuantías varían desde el 50% de bonificación para pensionistas y personas con discapacidad hasta el 100% para desempleados.",
+  "paraQuien": "Personas físicas residentes en el municipio de Gorliz que no desarrollan actividad económica.",
+  "cuantia": "Máximo de 1.500,00 euros para el conjunto de beneficiarios, con bonificaciones del 50% para pensionistas y personas con discapacidad, y del 100% para desempleados.",
+  "plazo": "Un mes a partir del día siguiente de su publicación en el Boletín Oficial de Bizkaia (BOB).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona física con residencia en el municipio de Gorliz.",
+   "Presentar una única solicitud por unidad familiar.",
+   "Aportar la documentación acreditativa del cumplimiento de requisitos y el certificado de vida laboral en caso de desempleo.",
+   "No desarrollar actividad económica."
+  ],
+  "tags": [
+   "gorliz",
+   "huertas ecológicas",
+   "agricultura",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:07:02.321Z"
+ },
  "iaIntentos": 0
 }

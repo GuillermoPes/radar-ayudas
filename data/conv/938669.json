@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:02.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de As Pontes de García Rodríguez financia actividades de entidades deportivas sin ánimo de lucro para el año 2026. Cuenta con un presupuesto total de 416.000 euros y se otorga en régimen de concurrencia competitiva.",
+  "paraQuien": "Entidades deportivas sin ánimo de lucro legalmente constituidas.",
+  "cuantia": "416.000,00 euros",
+  "plazo": "Diez días hábiles desde el siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como entidad sin ánimo de lucro con estatutos de finalidad deportiva.",
+   "Estar inscrita en el Registro de Asociaciones de Galicia y en el Registro de Asociaciones del Ayuntamiento de As Pontes de García Rodríguez.",
+   "Desenvolver las actividades en el ámbito territorial del ayuntamiento o sobre temas de interés para el mismo.",
+   "Presentar la solicitud de forma exclusivamente electrónica a través de la sede electrónica del ayuntamiento."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "as pontes",
+   "a coruña",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:04:46.864Z"
+ },
  "iaIntentos": 1
 }

@@ -53,6 +53,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:06.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Manresa convoca subvenciones destinadas al arreglo de viviendas para favorecer la accesibilidad y mejorar la calidad de vida. El presupuesto total es de 50.000 euros bajo régimen de concurrencia competitiva. Está dirigido a entidades que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "50000 euros",
+  "plazo": "Hasta el 06/11/2026",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con los requisitos establecidos para actuaciones de accesibilidad en viviendas",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "manresa",
+   "vivienda",
+   "accesibilidad",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:19:23.671Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:21.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones en régimen de concurrencia competitiva del Ayuntamiento de Medina-Sidonia para fomentar la participación corresponsable en actividades de servicios sociales, deportes y cultura. Está dirigida a personas jurídicas que no desarrollan actividad económica mediante un proceso de comparación de solicitudes.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "No especificado",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con lo establecido en las bases de la convocatoria",
+   "Realizar actividades que impulsen, complementen o desarrollen actuaciones municipales",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "medina-sidonia",
+   "cultura",
+   "deportes",
+   "servicios sociales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:11.464Z"
+ },
  "iaIntentos": 0
 }

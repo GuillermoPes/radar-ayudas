@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:55.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Villafranca de los Barros convoca subvenciones para cofinanciar proyectos de cooperación al desarrollo en países en vías de desarrollo durante 2026. La ayuda cubre un máximo del 90 por ciento del proyecto con un límite de 6.000 euros por iniciativa. Está dirigida a organizaciones y entidades sin ánimo de lucro que cumplan los requisitos establecidos.",
+  "paraQuien": "Organizaciones y entidades no gubernamentales sin ánimo de lucro.",
+  "cuantia": "Máximo del 90 por ciento del total del proyecto y hasta 6.000 euros por proyecto.",
+  "plazo": "Diez días hábiles contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro de Asociaciones de la Comunidad Autónoma de Extremadura y de Villafranca de los Barros.",
+   "Disponer de sede central o delegación permanente en Villafranca de los Barros.",
+   "Mantener presencia y actividad en el último año en la localidad.",
+   "Aportar cofinanciación o disponer de capacidad económica suficiente para la realización del proyecto."
+  ],
+  "tags": [
+   "cooperación",
+   "desarrollo",
+   "subvención",
+   "ayuntamiento",
+   "ong",
+   "extremadura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:30:08.682Z"
+ },
  "iaIntentos": 0
 }

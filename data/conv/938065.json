@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:49.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Gorliz financia subvenciones para los cursos de natación impartidos en la piscina municipal de Sopela durante el año 2026. Está dirigida a residentes del municipio que sean menores de 18 años, mayores de 65 años o se encuentren en situación de desempleo. El presupuesto total asciende a 1.500 euros.",
+  "paraQuien": "Personas físicas residentes en Gorliz menores de 18 años, mayores de 65 años o en situación de desempleo.",
+  "cuantia": "Importe máximo total de la convocatoria de 1.500,00 euros, cubriendo la diferencia entre la cuota abonada y la tarifa de Gorliz (sujeto a prorrateo si se supera el presupuesto).",
+  "plazo": "Hasta el 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar empadronado en el municipio de Gorliz.",
+   "Cumplir con alguno de los perfiles: menor de 18 años, mayor de 65 años, o en situación de desempleo de al menos 4 meses durante 2026.",
+   "Haber realizado y pagado los cursillos de aprendizaje de natación en la piscina municipal de Sopela en 2026.",
+   "No incurrir en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "natación",
+   "deportes",
+   "gorliz",
+   "subvención",
+   "ayuntamiento",
+   "cursos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:07:09.924Z"
+ },
  "iaIntentos": 0
 }

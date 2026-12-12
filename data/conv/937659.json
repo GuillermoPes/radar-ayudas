@@ -52,6 +52,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:38.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Tazacorte financia gastos derivados de la práctica deportiva en el municipio para el ejercicio 2026. Está dirigida tanto a particulares como a entidades y pymes, contando con un presupuesto total de 27.000 euros.",
+  "paraQuien": "Personas físicas, jurídicas y pymes del municipio de Tazacorte.",
+  "cuantia": "27.000 euros en total para la convocatoria.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con lo establecido en las bases que rigen la concesión de subvenciones al deporte.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Atender a los gastos asumidos durante el ejercicio 2026."
+  ],
+  "tags": [
+   "deporte",
+   "tazacorte",
+   "subvencion",
+   "ayudas",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:16:44.522Z"
+ },
  "iaIntentos": 0
 }

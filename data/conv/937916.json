@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:29.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Corbera convoca el Bo Comerç 2026 para reactivar la economía local mediante tarjetas prepago destinadas a la ciudadanía. Las tarjetas tienen un valor de 40 euros, de los cuales el ciudadano aporta 20 euros y el Ayuntamiento otros 20 euros, con un total de 300 tarjetas disponibles.",
+  "paraQuien": "Personas físicas empadronadas en Corbera y mayores de edad.",
+  "cuantia": "40 euros por tarjeta (20 euros aportados por el ciudadano y 20 euros de subvención municipal), limitada a 1 bono por persona.",
+  "plazo": "Hasta agotarse las 300 tarjetas o el 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar empadronado en Corbera.",
+   "Ser mayor de edad a fecha 21/10/2026.",
+   "Obtener cita previa telemática en la web municipal.",
+   "Realizar el pago de 20 euros mediante tarjeta bancaria."
+  ],
+  "tags": [
+   "comercio",
+   "bono",
+   "corbera",
+   "consumo",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:42.007Z"
+ },
  "iaIntentos": 0
 }

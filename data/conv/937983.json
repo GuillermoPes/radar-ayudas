@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:10.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas en forma de bonos de consumo destinadas a fomentar las compras en establecimientos comerciales y de servicios locales adheridos en El Campello. Va dirigido a personas físicas empadronadas mayores de edad para dinamizar el tejido económico del municipio. El presupuesto total de la convocatoria es de 438.251 euros.",
+  "paraQuien": "Personas físicas mayores de edad empadronadas en El Campello.",
+  "cuantia": "100 euros por persona beneficiaria en bonos de 20 o 50 euros.",
+  "plazo": "Del 4 al 18 de noviembre de 2026.",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Ser mayor de edad (haber cumplido 18 años a 15 de octubre de 2026).",
+   "Estar empadronado en el municipio de El Campello.",
+   "Disponer de DNI o NIE.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones."
+  ],
+  "tags": [
+   "bono consumo",
+   "el campello",
+   "comercio",
+   "hostelería",
+   "subvención",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:09:13.508Z"
+ },
  "iaIntentos": 0
 }

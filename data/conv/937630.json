@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:53.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios del IV Certamen de polifonía sacra Villa de Leganés 2027 para reconocer la calidad vocal y la interpretación musical. El presupuesto total asciende a 21.000 euros destinados a diferentes premios para los grupos y directores participantes. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y forman parte de grupos corales.",
+  "cuantia": "21.000 euros en total, con premios individuales de hasta 7.000 euros para el primer puesto.",
+  "plazo": "Del 01/11/2026 al 30/11/2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Participar en el IV Certamen de polifonía sacra Villa de Leganés 2027",
+   "Ser persona física que no desarrolla actividad económica",
+   "Cumplir con las bases reguladoras de la convocatoria"
+  ],
+  "tags": [
+   "cultura",
+   "musica",
+   "premios",
+   "leganes",
+   "coros"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:17:57.326Z"
+ },
  "iaIntentos": 0
 }

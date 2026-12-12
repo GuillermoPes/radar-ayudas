@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:57.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Albal convoca subvenciones para la adquisición y el mantenimiento de apoyos a la accesibilidad universal, colaborando en la educación e inclusión social. La dotación presupuestaria total es de 30.000 euros.",
+  "paraQuien": "Personas con discapacidad igual o superior al 33% residentes en el municipio de Albal.",
+  "cuantia": "Hasta agotar la dotación presupuestaria total de 30.000,00 €.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener una discapacidad igual o superior al 33%.",
+   "Ser residente en el municipio de Albal.",
+   "Cumplir los requisitos establecidos en la Ley 38/2003, General de Subvenciones."
+  ],
+  "tags": [
+   "albal",
+   "discapacidad",
+   "diversidad funcional",
+   "accesibilidad",
+   "ayuntamiento",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:18:23.079Z"
+ },
  "iaIntentos": 0
 }

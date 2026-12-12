@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:00.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia parcialmente los costes de matrícula en microcredenciales universitarias de la Universidad de Oviedo mediante una ayuda directa. Está destinada a personas físicas matriculadas en dichos cursos y cuenta con un presupuesto total de 32.100 euros para conceder becas de 300 euros cada una.",
+  "paraQuien": "Personas físicas mayores de 18 años matriculadas en microcredenciales de la Universidad de Oviedo.",
+  "cuantia": "300 euros por beca (importe total máximo de 32.100 euros para 107 becas).",
+  "plazo": "Diez días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de 18 años de edad en el momento en que se inicia la docencia de la microcredencial.",
+   "Estar matriculadas, o haber estado matriculadas, en una de las microcredenciales elegibles de la Universidad de Oviedo.",
+   "Estar registradas en la Plataforma Santander Open Academy e inscritas en el programa correspondiente.",
+   "Presentar la solicitud y la documentación requerida a través de la Sede Electrónica de la Universidad de Oviedo."
+  ],
+  "tags": [
+   "universidad de oviedo",
+   "becas",
+   "microcredenciales",
+   "banco santander",
+   "formación continua",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:08:32.199Z"
+ },
  "iaIntentos": 0
 }

@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:55.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia las acciones del Plan de Trabajo Anual 2026 de los Centros de Referencia Nacional (CRN) en el ámbito de la formación profesional. Está dirigida a comunidades autónomas, organismos y entidades del sector público titulares de dichos centros. El importe total asciende a 6.461.407,79 euros distribuidos entre los diferentes beneficiarios.",
+  "paraQuien": "Comunidades autónomas, organismos y entidades del sector público titulares de Centros de Referencia Nacional.",
+  "cuantia": "6.461.407,79 euros en total, con importes máximos variables según la entidad beneficiaria.",
+  "plazo": "Diez días a partir de la entrada en vigor del real decreto.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser entidad titular de un Centro de Referencia Nacional.",
+   "No incurrir en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud de forma electrónica acompañada del presupuesto detallado."
+  ],
+  "tags": [
+   "formación profesional",
+   "subvención",
+   "empleo",
+   "innovación",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:37.576Z"
+ },
  "iaIntentos": 0
 }

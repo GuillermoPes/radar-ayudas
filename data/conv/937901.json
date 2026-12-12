@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:37.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Distrito de Carabanchel convoca el Certamen de Belenes y Decoración Navideña para centros escolares del curso 2026-2027. Financia premios económicos de hasta 650 euros dirigidos a centros educativos públicos y privados del distrito para fomentar la creatividad y el patrimonio cultural.",
+  "paraQuien": "Centros educativos públicos y privados del Distrito de Carabanchel que impartan enseñanzas de educación infantil, primaria, secundaria, FP básica o educación especial.",
+  "cuantia": "1.600,00 € en total (Primer premio: 650 €, Segundo premio: 450 €, Tercer premio: 300 €, Premio especial de decoración: 200 €).",
+  "plazo": "Desde el día siguiente de la publicación de las bases en el BOCM hasta el 04 de diciembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Participar con un único Belén situado dentro de las instalaciones del centro educativo.",
+   "El alumnado participante debe cursar estudios en centros escolares del Distrito de Carabanchel.",
+   "El Belén debe disponer de un mínimo de 25 figuras e incluir una referencia a pastores, agricultura y a una persona vinculada al distrito.",
+   "El Belén ganador debe poder ser trasladado y expuesto en la sede municipal designada."
+  ],
+  "tags": [
+   "educación",
+   "premios",
+   "navidad",
+   "madrid",
+   "carabanchel"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:12:31.734Z"
+ },
  "iaIntentos": 0
 }

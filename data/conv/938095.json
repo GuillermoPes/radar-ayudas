@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:43.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Cabildo Insular de La Palma financia el desarrollo de actividades educativas para el curso escolar 2025-2026. Está dirigida a asociaciones de madres y padres de alumnado (AMPAS) de la isla. Cuenta con un presupuesto total de 15.000 euros.",
+  "paraQuien": "Asociaciones de madres y padres de alumnado (AMPAS) de La Palma.",
+  "cuantia": "15.000,00 euros en total.",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente al de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a una asociación de madres y padres de alumnado (AMPAS) de La Palma.",
+   "Desarrollar actividades educativas para el curso escolar 2025-2026.",
+   "Cumplir con las bases reguladoras establecidas por el Cabildo Insular de La Palma."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "la palma",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:44.570Z"
+ },
  "iaIntentos": 0
 }

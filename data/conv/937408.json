@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:59.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Calp convoca la campaña de bonos comercio 2026 para dinamizar el consumo local mediante la adhesión de establecimientos comerciales. Cuenta con un presupuesto total de 230.000 euros para financiar la iniciativa. Se ha ampliado el plazo de solicitud para los comercios hasta el 20 de noviembre de 2026.",
+  "paraQuien": "Establecimientos de comercio al por menor en Calp.",
+  "cuantia": "230.000 euros de presupuesto total",
+  "plazo": "Hasta el 20 de noviembre de 2026",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Pertenecer al sector de comercio al por menor",
+   "Realizar la solicitud de adhesión de forma telemática en la plataforma habilitada",
+   "Cumplir con los requisitos indicados en las bases reguladoras"
+  ],
+  "tags": [
+   "bono comercio",
+   "calp",
+   "comercio local",
+   "ayudas",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:31:42.988Z"
+ },
  "iaIntentos": 0
 }

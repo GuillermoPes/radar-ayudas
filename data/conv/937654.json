@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:40.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Moixent financia la entrega de material didáctico mediante un concurso de postales navideñas. Está dirigida a las aules del ciclo infantil del CEIP Padre Moreno. Cuenta con un presupuesto global máximo de 180 euros que se distribuye de manera igualitaria entre los participantes.",
+  "paraQuien": "Aulas del ciclo infantil del CEIP Padre Moreno de Moixent.",
+  "cuantia": "180,00 euros distribuidos de forma igualitaria entre las aules participantes en material didáctico.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP hasta el 1 de diciembre de 2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Pertenecer a las aulas del ciclo de Infantil del CEIP Padre Moreno.",
+   "Presentar una obra de creación propia e inèdita alusiva a la Navidad.",
+   "Aportar la solicitud firmada por el docent y la documentación requerida.",
+   "Estar al corriente de pagamiento de obligaciones fiscales con el Ayuntamiento de Moixent."
+  ],
+  "tags": [
+   "navidad",
+   "educacion infantil",
+   "concurso",
+   "moixent",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:16:59.117Z"
+ },
  "iaIntentos": 0
 }

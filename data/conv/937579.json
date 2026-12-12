@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:02.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas al estudio para alumnado universitario en Castilla y León en las modalidades de aprovechamiento académico y renta. Está dirigida a estudiantes matriculados en universidades de la comunidad autónoma para el curso académico 2026-2027. Cuenta con un presupuesto total de 4.800.000 euros.",
+  "paraQuien": "Alumnado matriculado en estudios universitarios oficiales de grado o máster en universidades de Castilla y León.",
+  "cuantia": "Para aprovechamiento académico, entre 1 euro y 20 euros por crédito superado. Para la modalidad de renta, entre 100 euros y 600 euros.",
+  "plazo": "Veinte días hábiles contados a partir del día siguiente al de la publicación del extracto de la orden en el Boletín Oficial de Castilla y León (del 2026-11-06 al 2026-12-03).",
+  "finSolicitud": "2026-12-03",
+  "requisitos": [
+   "Estar matriculado en alguna universidad pública o privada de Castilla y León durante el curso 2026-2027 en grados o másteres oficiales.",
+   "Estar empadronado en un municipio de Castilla y León en el plazo de presentación de solicitudes.",
+   "Haber resultado beneficiario de la beca de matrícula estatal para el curso académico 2026-2027.",
+   "Cumplir con los umbrales de renta familiar neta establecidos según el número de miembros computables."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "castilla y leon",
+   "estudios",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:19:12.059Z"
+ },
  "iaIntentos": 0
 }

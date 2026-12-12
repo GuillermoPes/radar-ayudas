@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:31.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Moncada convoca el Cheque Bebé 2026 para subvencionar con hasta 1.000 euros los gastos vinculados al nacimiento, adopción o acogimiento de un menor. Está dirigido a personas físicas que cumplan los requisitos de empadronamiento y cuenten con facturas de gastos subvencionables realizados entre el 1 de noviembre de 2025 y el 31 de octubre de 2026.",
+  "paraQuien": "Progenitores, adoptantes o acogedores de niños nacidos, adoptados o acogidos entre el 1 de noviembre de 2025 y el 31 de octubre de 2026.",
+  "cuantia": "Hasta 1.000 euros por cada hijo nacido, adoptado o acogido.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOP de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Fecha de nacimiento, adopción o acogimiento entre el 1 de noviembre de 2025 y el 31 de octubre de 2026.",
+   "El menor debe estar empadronado en Moncada y convivir con el solicitante, quien debe tener una antigüedad de empadronamiento de 4 meses.",
+   "Ser español o extranjero con residencia legal en España.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y no incurrir en prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayuntamiento de moncada",
+   "cheque bebe",
+   "nacimiento",
+   "adopcion",
+   "ayudas familias",
+   "subvencion municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:05:54.640Z"
+ },
  "iaIntentos": 0
 }

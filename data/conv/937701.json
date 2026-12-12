@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:23.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Alginet dirigidas a jubilados, pensionistas y asimilados para atender gastos asociados a la vivienda habitual. La cuantía máxima es de 100 euros por beneficiario, financiadas con un presupuesto total de 12.000 euros.",
+  "paraQuien": "Jubilados, pensionistas y personas asimiladas con menor capacidad económica en Alginet.",
+  "cuantia": "Máximo de 100 euros por beneficiario.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación en el BOP.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Valor catastral de la vivienda no superior a 90.000 euros.",
+   "Estar empadronado al menos un año en la vivienda objeto de la ayuda.",
+   "Ser titular o cotitular de la vivienda en el Catastro.",
+   "Estar al corriente de pago en obligaciones tributarias, Seguridad Social y con el Ayuntamiento."
+  ],
+  "tags": [
+   "ayudas vivienda",
+   "jubilados",
+   "pensionistas",
+   "alginet",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:15:18.209Z"
+ },
  "iaIntentos": 0
 }

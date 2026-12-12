@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:48.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa directa otorgada por el Ayuntamiento de Los Corrales de Buelna para colaborar con el funcionamiento, la práctica deportiva y cultural del CDE Peña Gedío. Se destina a cubrir gastos corrientes necesarios para la actividad del club. La cuantía total asciende a 6.050 euros.",
+  "paraQuien": "C.D.E. Peña Gedío",
+  "cuantia": "6.050 euros",
+  "plazo": "A la firma del convenio",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Hacienda Pública y la Seguridad Social",
+   "No desarrollar actividad económica lucrativa que impida la condición de entidad sin ánimo de lucro",
+   "Justificar adecuadamente la subvención en los plazos establecidos",
+   "Disponer de las autorizaciones, licencias o permisos necesarios para el desarrollo de la actividad"
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "cantabria",
+   "ayuntamiento",
+   "futbol"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:27:53.630Z"
+ },
  "iaIntentos": 0
 }

@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:22.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia la sostenibilidad ambiental en las comisiones falleras de los municipios de la Mancomunitat Horta Sud para las fallas de 2027. Otorga tres premios económicos de 550 euros, 300 euros y 150 euros junto con estandartes a las comisiones mejor valoradas según criterios ecológicos y de gestión de residuos.",
+  "paraQuien": "Comisiones falleras de los municipios integrantes de la Mancomunitat Horta Sud.",
+  "cuantia": "1er Premio: 550 euros; 2º Premio: 300 euros; 3er Premio: 150 euros.",
+  "plazo": "Hasta el 9 de marzo de 2027.",
+  "finSolicitud": "2027-03-09",
+  "requisitos": [
+   "Estar integrada en una Junta Local Fallera o Agrupación de Fallas, y/o ser una comisión fallera reconocida como Asociación Cultural Fallera.",
+   "No encontrarse incursa en las circunstancias de los artículos 13.2 y 13.3 de la Ley General de Subvenciones.",
+   "Estar al corriente de obligaciones fiscales, con la Seguridad Social y por reintegro de subvenciones.",
+   "Presentar la solicitud de forma telemática con firma electrónica en la sede electrónica de la Mancomunitat."
+  ],
+  "tags": [
+   "fallas",
+   "sostenibilidad",
+   "horta sud",
+   "medio ambiente",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:20:54.636Z"
+ },
  "iaIntentos": 0
 }

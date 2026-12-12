@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:38.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Humilladero conocida como 'Cheque Bebé' destinada a subvencionar el nacimiento o adopción de hijos. Va dirigida a personas físicas que cumplan los requisitos de empadronamiento y obligaciones fiscales. El presupuesto total de la convocatoria es de 11.500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "No especificado",
+  "plazo": "30 días naturales desde su publicación en el BOP Málaga",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y convivir en el municipio con fecha anterior al 1 de enero del año previo a la convocatoria.",
+   "Estar empadronado el hijo/a nacido o adoptado en Humilladero.",
+   "Estar al corriente de obligaciones fiscales municipales, con la Seguridad Social y tributarias.",
+   "Aportar la documentación requerida como certificado de nacimiento o resolución judicial de adopción."
+  ],
+  "tags": [
+   "cheque bebé",
+   "humilladero",
+   "nacimiento",
+   "adopción",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:12:34.743Z"
+ },
  "iaIntentos": 0
 }

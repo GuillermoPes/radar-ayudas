@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:32.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de concurso público por parte de la Universidad de Oviedo para la contratación de personal investigador y técnico de apoyo a la investigación. Financia contratos para actividades científico-técnicas con un presupuesto total de 33.528,61 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "33.528,61 euros",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación en el BOPA",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Tener nacionalidad española o de un Estado miembro de la UE con derechos equivalentes.",
+   "Tener cumplidos dieciséis años y no exceder la edad de jubilación forzosa.",
+   "Poseer la capacidad funcional y la titulación exigida para el desempeño de las tareas.",
+   "No haber sido separado mediante expediente disciplinario de ninguna administración pública."
+  ],
+  "tags": [
+   "universidad",
+   "investigación",
+   "empleo público",
+   "asturias",
+   "contratación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:05:59.540Z"
+ },
  "iaIntentos": 0
 }

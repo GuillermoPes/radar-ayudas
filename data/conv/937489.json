@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:31.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Cigales convoca subvenciones para financiar actividades culturales, talleres formativos y la adquisición de equipamiento y materiales realizados durante el año 2026. Está dirigida a asociaciones y entidades sin ánimo de lucro del municipio. La cuantía total máxima asciende a 12.000 euros, con un límite máximo de 1.700 euros por beneficiario.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro del municipio de Cigales.",
+  "cuantia": "Máximo de 1.700 euros por solicitante, dentro de un presupuesto total de 12.000 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto en el BOP de Valladolid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Asociaciones del Ayuntamiento de Cigales a 30 de septiembre de 2026.",
+   "Estar legalmente constituidas a través de inscripción en el registro de Asociaciones Culturales de la Junta de Castilla y León.",
+   "Tener justificado el 100% de las subvenciones recibidas en ejercicios anteriores.",
+   "Realizar las actividades subvencionadas entre el 1 de octubre de 2025 y el 30 de septiembre de 2026."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "cigales",
+   "subvencion",
+   "asociaciones",
+   "valladolid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:22:21.430Z"
+ },
  "iaIntentos": 0
 }

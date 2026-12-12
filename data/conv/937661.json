@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:37.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Madrid Salud convoca 19 becas de formación e investigación en diversas materias de competencia del organismo autónomo para el año 2027. Estas ayudas financian la especialización y el desarrollo de proyectos de investigación en el ámbito de la salud pública. Cada beca cuenta con un importe total de 15.600 euros distribuidos en 12 mensualidades.",
+  "paraQuien": "Personas físicas que cumplan los requisitos específicos de titulación y formación para cada beca.",
+  "cuantia": "15.600 euros por beca (1.300 euros al mes durante 12 meses)",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión del título de grado, licenciatura o máster exigido para cada beca, obtenido con posterioridad al 31 de diciembre de 2021.",
+   "No haber disfrutado con anterioridad de becas convocadas por Madrid Salud durante un periodo superior a 24 meses.",
+   "No haber renunciado sin causa justificada a ninguna beca convocada previamente por Madrid Salud.",
+   "Acreditar el nivel de estudios y los méritos específicos requeridos en la convocatoria."
+  ],
+  "tags": [
+   "madrid salud",
+   "becas",
+   "investigacion",
+   "salud publica",
+   "ayudas",
+   "formacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:16:40.637Z"
+ },
  "iaIntentos": 0
 }

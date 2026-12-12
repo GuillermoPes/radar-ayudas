@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:56.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda de matrícula dirigida al estudiantado del grado en Maestro o Mestra de la Universitat Jaume I para cubrir el coste de la prueba de acreditación del nivel C1 de catalán de CIEACOVA. La cuantía individualizada es de 50 euros y se financia mediante un presupuesto global de 550 euros.",
+  "paraQuien": "Estudiantado del grado en Maestro o Mestra de la Universitat Jaume I matriculado por primera vez desde el curso 2015/16.",
+  "cuantia": "50 euros por ayuda individualizada (importe de la matrícula correspondiente a miembros de la UJI).",
+  "plazo": "Diez días hábiles contados desde el día siguiente de la publicación de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cursar el grado en Maestro o Mestra de la Universitat Jaume I con el requisito lingüístico de nivel C1 incluido en el plan de estudios.",
+   "Haber superado la prueba de acreditación de catalán de nivel C1 en la convocatoria de mayo-junio de 2026 de la CIEACOVA de la Universitat Jaume I.",
+   "Presentar la solicitud en el Registro Electrónico de la Universidad dirigida al Servei de Llengües i Terminologia dentro del plazo establecido."
+  ],
+  "tags": [
+   "universidad",
+   "beca",
+   "matricula",
+   "catalan",
+   "uji",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:18:20.362Z"
+ },
  "iaIntentos": 0
 }

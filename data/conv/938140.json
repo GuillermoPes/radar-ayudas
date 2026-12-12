@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:36.887Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Consorcio Casa África convoca el concurso fotográfico «Objetivo África» 2027 para premiar imágenes que reflejen una visión positiva y diversa del continente africano. Está dirigido a personas físicas mayores de edad que sean autoras de las obras. Cuenta con tres premios principales de 1.000, 500 y 300 euros.",
+  "paraQuien": "Personas físicas mayores de 18 años autoras de las fotografías.",
+  "cuantia": "Primer premio: 1.000 euros. Segundo premio: 500 euros. Tercer premio: 300 euros.",
+  "plazo": "Del 2 de febrero de 2027 al 3 de mayo de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-05-03",
+  "requisitos": [
+   "Ser persona física mayor de 18 años y autora de las fotografías.",
+   "Presentar un máximo de cinco fotografías con temática vinculada a África.",
+   "Aportar copia del DNI, tarjeta de residencia o pasaporte.",
+   "Enviar las obras en formato JPEG, resolución mínima de 200 ppp y peso entre 1 y 5 MB."
+  ],
+  "tags": [
+   "fotografia",
+   "africa",
+   "concurso",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:20.114Z"
+ },
  "iaIntentos": 0
 }

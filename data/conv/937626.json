@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:55.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la rehabilitación y adecuación de viviendas de titularidad privada en el medio rural del municipio de Tazacorte para mejorar su habitabilidad y eficiencia energética. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 139.205,80 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "139.205,80 euros en total para la convocatoria.",
+  "plazo": "Diez (10) días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de una vivienda en el término municipal de Tazacorte.",
+   "Destinar la actuación a la rehabilitación o adecuación para asegurar condiciones mínimas de habitabilidad y ahorro energético.",
+   "No desarrollar actividad económica los beneficiarios."
+  ],
+  "tags": [
+   "vivienda",
+   "rehabilitación",
+   "tazacorte",
+   "canarias",
+   "ayudas",
+   "rural"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:18:16.079Z"
+ },
  "iaIntentos": 0
 }

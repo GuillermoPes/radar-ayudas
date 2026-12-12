@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:17.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de A Coruña convoca la II Copa Diputación de Bailes Latinos y Danza Coreográfica para fomentar la práctica deportiva federada. La iniciativa está dirigida a deportistas de la Federación Española de Baile Deportivo o de la Federación Portuguesa de Danza Deportiva. Cuenta con un presupuesto total en premios económicos de 5.670,00 euros distribuidos según categoría y modalidad.",
+  "paraQuien": "Deportistas federados en la FEBD o FPDD.",
+  "cuantia": "Premios económicos entre 30 € y 300 € según modalidad y clasificación (hasta un total de 5.670,00 €).",
+  "plazo": "Del día siguiente a la publicación en el BOP hasta 7 días naturales antes de la celebración de la prueba.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de la correspondiente licencia federativa en vigor para la temporada 2026.",
+   "No tener sanción de ninguna clase en la fecha fijada para la inscripción.",
+   "Participar en alguna de las modalidades y categorías establecidas en las bases.",
+   "Cada deportista solo podrá inscribirse en un único grupo de edad."
+  ],
+  "tags": [
+   "deporte",
+   "baile",
+   "coruña",
+   "subvencion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:14:42.027Z"
+ },
  "iaIntentos": 0
 }

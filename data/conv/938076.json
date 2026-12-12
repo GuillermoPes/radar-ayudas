@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:46.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones convocadas por el Ayuntamiento de Sax dirigidas a asociaciones y entidades educativas para sufragar gastos de actividades y funcionamiento relacionadas con el fomento de la educación. El presupuesto total asciende a 29.410 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones y entidades educativas legalmente constituidas en Sax.",
+  "cuantia": "29.410,00 euros en total (repartidos entre 7.810,00 euros para gastos de actividades de AAPPAA y 21.600,00 euros para gastos de colegios y entidades educativas).",
+  "plazo": "Diez días naturales a partir del día siguiente de la publicación en el BOP de Alicante.",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Estar legalmente constituidos como Asociación mediante inscripción en el Registro de Asociaciones de Sax.",
+   "No incurrir en ninguna de las causas de prohibición establecidas en el artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar el proyecto detallado de las actividades a realizar con sus objetivos y presupuesto."
+  ],
+  "tags": [
+   "educacion",
+   "ayudas",
+   "sax",
+   "asociaciones",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:59.028Z"
+ },
  "iaIntentos": 0
 }

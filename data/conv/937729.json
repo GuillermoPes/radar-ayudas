@@ -57,6 +57,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:19.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Benijófar convoca subvenciones para el transporte de estudiantes desplazados fuera del término municipal durante el curso 2025-2026 (Programa PATER). La ayuda financia gastos de desplazamiento para enseñanzas no obligatorias o estudios universitarios, con un presupuesto total de 15.000 euros.",
+  "paraQuien": "Estudiantes empadronados en Benijófar que cursen estudios no obligatorios o universitarios fuera del municipio.",
+  "cuantia": "150,00 euros fijos para estudiantes universitarios (Modalidad B) y cantidad variable según crédito disponible para enseñanzas no obligatorias (Modalidad A).",
+  "plazo": "Quince días naturales desde el siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Benijófar con al menos un año natural de antigüedad desde la publicación de la convocatoria en el BOP.",
+   "No sobrepasar la edad de 35 años a fecha 01-01 del curso escolar correspondiente.",
+   "Estar matriculado durante el curso en un centro oficial que conduzca a la obtención de un título académico.",
+   "Estar al corriente en las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Benijófar."
+  ],
+  "tags": [
+   "ayudas transporte",
+   "estudiantes",
+   "benijófar",
+   "becas",
+   "universitarios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:14:53.772Z"
+ },
  "iaIntentos": 0
 }

@@ -74,6 +74,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:58.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la organización y desarrollo de programas de actividades deportivas, aulas de deporte y salud, y escuelas deportivas para la temporada 2026/2027. Está destinada a entidades que no desarrollan actividad económica en la provincia de León. El presupuesto total de la convocatoria es de 745.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "745000 euros",
+  "plazo": "20 días hábiles desde la publicación en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar el proyecto de la actividad mediante el Anexo B por cada escuela solicitada",
+   "Disponer de una instalación adecuada para el desarrollo de la actividad",
+   "Contar con monitores deportivos cualificados",
+   "Garantizar un mínimo de dos horas semanales de realización"
+  ],
+  "tags": [
+   "deportes",
+   "león",
+   "subvención",
+   "escuelas deportivas",
+   "actividad física"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:46.572Z"
+ },
  "iaIntentos": 0
 }

@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:59.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el diseño, ejecución y adecuación de refugis climáticos en zonas urbanas y periurbanas de las Illes Balears. Va dirigida a entidades locales y organismos públicos para mejorar la resiliencia frente al cambio climático. El presupuesto total asciende a 2.000.000 euros.",
+  "paraQuien": "Administraciones locales y entidades públicas de las Illes Balears.",
+  "cuantia": "Hasta el 100% del coste subvencionable para el diseño (máximo de 25.000 o 50.000 euros según población) y hasta el 80% para la ejecución (máximo de 250.000 euros).",
+  "plazo": "Dos meses a contar desde el décimo día hábil tras la publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Realizar las actuaciones en zonas urbanas y periurbanas de las Illes Balears entre el 1 de enero de 2026 y el 30 de septiembre de 2028.",
+   "En el caso de los ayuntamientos, estar adheridos al Pacte de Batlies.",
+   "Cumplir con las obligaciones tributarias y de la Seguridad Social, o estar exempto según la normativa aplicable a administraciones públicas.",
+   "Presentar la solicitud de forma exclusivamente telemática a través del trámite específico."
+  ],
+  "tags": [
+   "illes balears",
+   "refugis climàtics",
+   "canvi climàtic",
+   "sostenibilitat",
+   "ajuts públics",
+   "medi ambient"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:08:23.735Z"
+ },
  "iaIntentos": 0
 }

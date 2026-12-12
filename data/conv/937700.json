@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:24.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de El Bonillo financia la adquisición de instrumentos musicales para miembros activos de la Banda Municipal de Música y de la Escuela Municipal de Música. La ayuda cubre como máximo el 50% del coste de compra con un límite de 500 euros por instrumento. El presupuesto total destinado a esta finalidad es de 3.000 euros.",
+  "paraQuien": "Miembros activos de la Banda Municipal de Música y/o alumnos de la Escuela Municipal de Música de El Bonillo.",
+  "cuantia": "Hasta el 50% del coste de adquisición con un máximo de 500 euros por instrumento.",
+  "plazo": "Diez días hábiles desde el siguiente a la publicación del extracto de la convocatoria en el BOP de Albacete.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser miembro activo de la Banda Municipal de Música y/o alumno de la Escuela Municipal de Música de El Bonillo.",
+   "Sufragar como mínimo el 50% del coste de adquisición del instrumento.",
+   "Aportar factura de compra realizada entre el 1 de enero de 2021 y la fecha de solicitud, junto con su justificante de pago.",
+   "Obtener una puntuación mínima de 5 puntos según los criterios de valoración de las bases."
+  ],
+  "tags": [
+   "cultura",
+   "musica",
+   "instrumentos",
+   "ayuntamiento",
+   "el bonillo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:15:21.955Z"
+ },
  "iaIntentos": 0
 }

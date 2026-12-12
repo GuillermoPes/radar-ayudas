@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:08.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el importe de la matrícula de la prueba de acreditación del nivel B1 de inglés para el estudiantado de grado en Maestro o Maestra. Está dirigida a alumnos de la Universitat Jaume I que hayan superado dicha prueba en mayo de 2026. La cuantía individual de la ayuda es de 70 euros.",
+  "paraQuien": "Estudiantes del grado en Maestro o Maestra de la Universitat Jaume I matriculados por primera vez desde el curso 2015/16.",
+  "cuantia": "70 euros por beneficiario.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cursar el grado en Maestro o Maestra en la Universitat Jaume I con el requisito lingüístico de nivel B1 de inglés incluido en el plan de estudios.",
+   "Haber superado la prueba de acreditación de inglés de nivel B1 en la convocatoria de mayo de 2026 de CertAcles de la Universitat Jaume I.",
+   "Presentar la solicitud en el Registro Electrónico de la Universitat dentro del plazo establecido."
+  ],
+  "tags": [
+   "educacion",
+   "universidad",
+   "becas",
+   "ingles",
+   "castellon"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:19:33.073Z"
+ },
  "iaIntentos": 0
 }

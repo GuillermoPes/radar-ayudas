@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:49.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Consejo Comarcal del Bierzo financia la preparación y organización de actividades culturales o deportivas en la comarca. Está dirigida a asociaciones privadas sin ánimo de lucro y cuenta con un presupuesto total de 16.000 euros divididos en dos líneas iguales.",
+  "paraQuien": "Asociaciones privadas sin ánimo de lucro con domicilio social en la Comarca del Bierzo.",
+  "cuantia": "16.000,00 euros en total, divididos en 8.000,00 euros para actividades culturales y 8.000,00 euros para actividades deportivas.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de León.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como asociación sin ánimo de lucro y tener domicilio social en la Comarca del Bierzo.",
+   "No encontrarse en ninguna de las circunstancias de prohibición previstas en el artículo 13 de la Ley General de Subvenciones.",
+   "Realizar una única actividad por cada asociación solicitante dentro del período subvencionable del año 2026.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social, así como no tener pendientes de justificación subvenciones anteriores del Consejo Comarcal."
+  ],
+  "tags": [
+   "cultura",
+   "deporte",
+   "bierzo",
+   "subvencion",
+   "asociaciones",
+   "leon"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:17:32.882Z"
+ },
  "iaIntentos": 0
 }

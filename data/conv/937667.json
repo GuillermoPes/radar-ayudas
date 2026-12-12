@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:32.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Barlovento convoca subvenciones destinadas a deportistas individuales para fomentar el desarrollo y ejecución de actividades deportivas. El presupuesto total es de 8.000,00 euros y se distribuye en concurrencia competitiva según baremo de puntos.",
+  "paraQuien": "Personas físicas deportistas individuales federados con domicilio en Barlovento.",
+  "cuantia": "8.000,00 euros en total; el porcentaje aplicable a cada beneficiario se calcula según los puntos obtenidos, sin superar el 50% del crédito total ni la cantidad de la memoria.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y tener domicilio en Barlovento.",
+   "Ser deportista individual federado.",
+   "Estar al corriente de obligaciones tributarias y de la Seguridad Social.",
+   "Presentar la solicitud en modelo oficial junto con la documentación requerida."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "barlovento",
+   "deportistas",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:15:50.448Z"
+ },
  "iaIntentos": 0
 }

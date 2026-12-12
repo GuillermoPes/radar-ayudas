@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:28.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Castellet i la Gornal financian los gastos de transporte para estudiantes universitarios empadronados en el municipio durante el curso 2025-2026. La cuantía máxima es de hasta 450 euros según los créditos matriculados. Esta convocatoria está dirigida exclusivamente a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Estudiantes universitarios empadronados en Castellet i la Gornal que cursen estudios presenciales.",
+  "cuantia": "Hasta un máximo de 450 euros para 30 créditos o más, y hasta 275 euros para menos de 30 créditos.",
+  "plazo": "Del 9 de junio de 2026 al 22 de julio de 2026.",
+  "finSolicitud": "2026-07-22",
+  "requisitos": [
+   "Estar empadronado en el municipio de Castellet i la Gornal.",
+   "Estar cursando estudios presenciales de primero, segundo o tercer ciclo en universidades públicas durante el curso 2025-2026.",
+   "Estar al corriente de las obligaciones fiscales y tributarias con el Ayuntamiento.",
+   "No encontrarse en procedimiento de reintegro de subvenciones ni en procedimiento sancionador."
+  ],
+  "tags": [
+   "transporte",
+   "universidad",
+   "estudiantes",
+   "becas",
+   "castellet",
+   "barcelona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:38.340Z"
+ },
  "iaIntentos": 0
 }

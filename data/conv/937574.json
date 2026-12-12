@@ -47,6 +47,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:03.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Blanes financia proyectos de cooperación al desarrollo en el ámbito internacional. Está destinada a entidades sin ánimo de lucro que no desarrollan actividad económica, con una dotación presupuestaria global de 68.000,00 euros.",
+  "paraQuien": "Entidades o asociaciones sin ánimo de lucro que no desarrollan actividad económica.",
+  "cuantia": "68.000,00 euros (dotación presupuestaria global).",
+  "plazo": "Del 27 de octubre de 2026 al 24 de noviembre de 2026.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Ser una entidad o asociación sin ánimo de lucro.",
+   "Reunir los requisitos establecidos en las Bases reguladoras de la convocatoria.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Obtener un mínimo de 10 puntos en la valoración de la solicitud."
+  ],
+  "tags": [
+   "cooperacion",
+   "internacional",
+   "ayuntamiento",
+   "blanes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:19:15.806Z"
+ },
  "iaIntentos": 0
 }

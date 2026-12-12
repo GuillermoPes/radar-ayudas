@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:27.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria para la realización del certificado de profesionalidad de operaciones auxiliares de servicios administrativos y generales dentro del proyecto Laboris-Helmántica. Está destinada a personas desempleadas empadronadas en Salamanca y ofrece formación gratuita de 480 horas.",
+  "paraQuien": "Personas desempleadas empadronadas en Salamanca capital.",
+  "cuantia": "Formación gratuita y posible beca asociada.",
+  "plazo": "20 días naturales contados a partir del siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrita como persona desempleada en las Oficinas de Empleo de Castilla y León en Salamanca.",
+   "Estar empadronado en Salamanca capital.",
+   "No haber participado en Acciones Formativas financiadas por el Fondo Social Europeo Plus."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "salamanca",
+   "certificado",
+   "desempleados"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:15:30.054Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:16.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones en régimen de concurrencia competitiva destinada a deportistas individuales de élite residentes en Sant Martí de Tous. Financia actividades deportivas para no profesionales con un presupuesto total de 1.000 euros.",
+  "paraQuien": "Deportistas individuales de élite residentes en Sant Martí de Tous y no profesionales.",
+  "cuantia": "1000 euros de presupuesto total",
+  "plazo": "20 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el BOPB",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residir en Sant Martí de Tous al menos durante dos años complerts antes de la publicación.",
+   "Estar en posesión de la licencia federativa en vigor y tener consideración de deportista de élite.",
+   "Haber participado en Jocs Olímpics, campionats del món, campionats d'Europa y/o campionats d'Espanya.",
+   "No ser deportista profesional y desarrollar la actividad a título personal."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "sant marti de tous",
+   "elites",
+   "barcelona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:14:36.839Z"
+ },
  "iaIntentos": 0
 }

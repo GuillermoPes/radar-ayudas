@@ -61,6 +61,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:51.865Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar actividades con trascendencia social, cultural o deportiva en el concejo de Soto del Barco para el ejercicio 2026. El presupuesto total asciende a 36.360 euros y se destina a asociaciones y particulares que organicen este tipo de iniciativas en el municipio.",
+  "paraQuien": "Asociaciones culturales, recreativas, vecinales, clubes deportivos y particulares del concejo de Soto del Barco.",
+  "cuantia": "36.360 euros en total, con importes individualizados según criterios de valoración y límites presupuestarios.",
+  "plazo": "15 días naturales a partir del día siguiente desde la publicación del extracto en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de Asociaciones o en el de Entidades Deportivas del Concejo de Soto del Barco cuando corresponda.",
+   "Reunir los requisitos señalados en el art. 13 de la Ley General de Subvenciones.",
+   "Las actividades deben realizarse durante el ejercicio de 2026 y estar finalizadas el 1 de diciembre de 2026."
+  ],
+  "tags": [
+   "subvencion",
+   "cultura",
+   "deporte",
+   "soto del barco",
+   "asociaciones",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:07:17.338Z"
+ },
  "iaIntentos": 0
 }

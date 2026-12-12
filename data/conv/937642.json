@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:46.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Albal convoca las ayudas del programa Albal Suma 2026 para la prevención de situaciones de riesgo o exclusión social y la atención a necesidades básicas. Está dotado con un presupuesto total de 15.000 euros y se dirige a personas o núcleos familiares sin recursos económicos propios. El plazo de presentación de solicitudes finaliza el 30 de noviembre de 2026.",
+  "paraQuien": "Personas o núcleos familiares en situación de riesgo o exclusión social sin recursos económicos propios.",
+  "cuantia": "Máximo de 15.000 euros para el total de la convocatoria.",
+  "plazo": "Hasta el 30 de noviembre de 2026, con carácter extraordinario hasta el 31 de diciembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Pertenecer a personas o núcleos familiares para la prevención de situaciones de riesgo o exclusión social.",
+   "Carecer de recursos económicos propios para la atención de necesidades básicas.",
+   "Cumplir los requisitos establecidos en la convocatoria y en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "albal",
+   "servicios sociales",
+   "emergencia social",
+   "exclusión social",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:17:20.772Z"
+ },
  "iaIntentos": 0
 }

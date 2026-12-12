@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:01.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia un concurso de vídeos breves en Instagram para fomentar la participación ciudadana y los valores europeos entre los jóvenes. Va dirigida a personas físicas que no desarrollan actividad económica y otorga un premio valorado en un máximo de 500 euros por persona ganadora. El presupuesto total destinado a los premios es de 2.500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, con edades entre 16 y 29 años y empadronadas en Masquefa.",
+  "cuantia": "Máximo de 500 euros por persona premiada, incluyendo viaje a Bruselas, hotel, visitas y desplazamientos, con un presupuesto total de 2.500 euros.",
+  "plazo": "10 días naturales desde la fecha de inicio (que coincide con el día de la realización del taller previo).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener entre 16 y 29 años (ambos inclusive).",
+   "Estar empadronado a Masquefa y ser ciudadano de un estado miembro de la UE.",
+   "Haber participado al taller previ de la fase 1.",
+   "Realizar la inscripción y publicar el vídeo en Instagram utilizando el hashtag #europamasquefa."
+  ],
+  "tags": [
+   "ayuntamiento de masquefa",
+   "concurso",
+   "instagram",
+   "juventud",
+   "union europea",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:08:37.786Z"
+ },
  "iaIntentos": 0
 }

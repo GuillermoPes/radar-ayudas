@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:15:36.888Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Valencia convoca ayudas por un importe total de 2.000.000 de euros dirigidas a municipios turísticos de la provincia con menos de 100.000 habitantes. Financia gastos de naturaleza corriente vinculados a la actividad turística municipal mediante un sistema de prorrateo entre los beneficiarios predeterminados.",
+  "paraQuien": "Municipios de la provincia de Valencia con población inferior a 100.000 habitantes que ostenten la condición de municipio turístico de la Comunitat Valenciana.",
+  "cuantia": "2.000.000 euros en total, con importes máximos predeterminados según baremos específicos para cada municipio participante.",
+  "plazo": "Diez días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser municipio de la provincia de Valencia con menos de 100.000 habitantes.",
+   "Tener reconocida la condición de municipio turístico de la Comunitat Valenciana.",
+   "Presentar la solicitud exclusivamente por medios electrónicos en la Sede Electrónica de la Diputación de València.",
+   "Aportar la certificación del acuerdo municipal, memoria descriptiva y presupuesto estimado."
+  ],
+  "tags": [
+   "turismo",
+   "valencia",
+   "ayuntamientos",
+   "subvencion",
+   "municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:05:10.198Z"
+ },
  "iaIntentos": 1
 }

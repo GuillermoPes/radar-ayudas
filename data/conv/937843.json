@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:49.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de El Bonillo destinadas a financiar gastos de matrícula, material, alojamiento u ordenadores para estudiantes que cursen estudios universitarios o ciclos formativos fuera de la localidad durante el curso 2025-2026. La cuantía máxima es de 300 euros por beneficiario y el presupuesto total de la convocatoria asciende a 14.000 euros.",
+  "paraQuien": "Alumnos empadronados en El Bonillo que cursen estudios universitarios o ciclos formativos fuera de la localidad en centros públicos.",
+  "cuantia": "Importe máximo de 300 euros por beneficiario.",
+  "plazo": "10 días hábiles contados desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Albacete.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en El Bonillo antes del 1 de enero de 2025.",
+   "Estar matriculado presencialmente en un ciclo formativo de grado medio o superior o estudios universitarios en un centro docente público.",
+   "Tener un máximo de 28 años cumplidos en el momento de solicitar la subvención.",
+   "Estar al corriente de pago de obligaciones tributarias, con la seguridad social y con la Hacienda municipal."
+  ],
+  "tags": [
+   "estudiantes",
+   "educacion",
+   "ayudas",
+   "el bonillo",
+   "universidad",
+   "albacete"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:24.149Z"
+ },
  "iaIntentos": 0
 }

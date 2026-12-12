@@ -60,6 +60,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:34.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Santa Pola convoca el programa Bono Consumo 2026 para incentivar las compras en el comercio de proximidad afectado por la crisis económica y energética. Cuenta con un presupuesto total de 535.000 euros destinado a subvencionar el consumo local mediante bonos.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica para incentivar las compras en el comercio de proximidad de Santa Pola.",
+  "cuantia": "535.000 euros de presupuesto total",
+  "plazo": "Hasta el 30 de diciembre de 2026",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica",
+   "Realizar compras en el comercio de proximidad de Santa Pola adherido al programa"
+  ],
+  "tags": [
+   "bono consumo",
+   "santa pola",
+   "comercio local",
+   "subvencion",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:22:59.271Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:45.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia parcialmente la organización de acontecimientos y espectáculos deportivos en Zizur Mayor entre diciembre de 2026 y noviembre de 2027. Está dirigida a clubes convenidos y secciones deportivas locales. La cuantía total máxima presupuestada es de 10.500 euros.",
+  "paraQuien": "Clubes convenidos y Secciones Deportivas de Zizur Mayor.",
+  "cuantia": "10.500 euros de presupuesto total máximo a repartir según baremo.",
+  "plazo": "Un mes contado desde el día siguiente al de la publicación del extracto en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de entidades deportivas de Navarra.",
+   "Asumir, gestionar y realizar de forma directa la organización de los eventos deportivos.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social y el Ayuntamiento de Zizur Mayor.",
+   "Contar con un seguro de responsabilidad civil que cubra daños a terceros."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "zizur mayor",
+   "eventos deportivos",
+   "clubes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:07.647Z"
+ },
  "iaIntentos": 0
 }

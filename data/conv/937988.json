@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:07.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas complementarias destinadas a estudiantes universitarios de la Comunidad Valenciana que participan en el programa de movilidad Erasmus+ durante el curso 2026-2027. Financia actividades de movilidad por estudios con un presupuesto total de un millón de euros.",
+  "paraQuien": "Estudiantes universitarios que realizan estancias Erasmus+ de movilidad por estudios.",
+  "cuantia": "1.000.000 euros de presupuesto global",
+  "plazo": "15 días hábiles a contar desde el día siguiente a su publicación en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Ser beneficiario de una beca para la actividad de movilidad de estudiantes por estudios del programa ERASMUS+",
+   "Cursar estudios en el ámbito de la educación terciaria",
+   "Pertenecer a la Comunidad Valenciana"
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "estudiantes",
+   "universidad",
+   "movilidad",
+   "valencia"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:08:59.450Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:08.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sax financia gastos de actividades relacionadas con el fomento de la cultura realizados por asociaciones y entidades culturales locales. El presupuesto total de la ayuda asciende a 3.500 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones y entidades culturales legalmente constituidas e inscritas en el Registro de Asociaciones de Sax.",
+  "cuantia": "3.500,00 euros (importe máximo de la convocatoria)",
+  "plazo": "Diez días naturales a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP de Alicante.",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Estar legalmente constituido como Asociación e inscrito en el Registro de Asociaciones de Sax.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener pendiente de justificación ninguna otra ayuda concedida por el Ayuntamiento.",
+   "Presentar un proyecto detallado de las actividades a realizar con su presupuesto."
+  ],
+  "tags": [
+   "cultura",
+   "asociaciones",
+   "ayuntamiento",
+   "sax",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:14:16.646Z"
+ },
  "iaIntentos": 0
 }

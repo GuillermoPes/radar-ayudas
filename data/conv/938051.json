@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:58.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Mocejón organiza la IV Ruta del Puchero para promocionar la hostelería local mediante un concurso gastronómico. Está dirigida a bares y restaurantes de la localidad que cumplan los requisitos de licencia y normativa. El evento se celebra los días 21, 22, 28 y 29 de noviembre de 2026.",
+  "paraQuien": "Bares y restaurantes de Mocejón con servicio de cocina y licencia.",
+  "cuantia": "Premio en placa para la empresa ganadora y premios de 150 €, 50 € y 50 € para los participantes en el sorteo.",
+  "plazo": "Hasta el 18 de noviembre de 2026.",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Disponer de licencia de apertura y funcionamiento y estar dado de alta en el IAE.",
+   "Estar al corriente de pago con la Seguridad Social, Hacienda y el Ayuntamiento de Mocejón.",
+   "Mantener abierto el establecimiento en el horario fijado y ofertar una única tapa a precio de 3,00 euros.",
+   "Presentar la solicitud de participación acompañada de fotografía, nombre y descripción de la tapa."
+  ],
+  "tags": [
+   "hosteleria",
+   "concurso",
+   "mocejon",
+   "tapas",
+   "gastronomia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:08:17.684Z"
+ },
  "iaIntentos": 0
 }

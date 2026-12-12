@@ -62,6 +62,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:35.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Aspe convoca el programa Bono-Consumo 2026 para fomentar las compras en el comercio local, la hostelería y los servicios del municipio. Financia bonos de descuento para la ciudadanía que se canjean en los establecimientos adheridos, con un presupuesto total de 427.429,00 euros.",
+  "paraQuien": "Micropymes, pequeños empresarios autónomos y profesionales con menos de 10 trabajadores ubicados en Aspe.",
+  "cuantia": "427.429,00 euros en total, distribuidos mediante bonos de consumo.",
+  "plazo": "Del 30 de octubre de 2026 al 22 de noviembre de 2026.",
+  "finSolicitud": "2026-11-22",
+  "requisitos": [
+   "Tener menos de 10 trabajadores y consideración de micropyme o autónomo.",
+   "El establecimiento debe estar en el término municipal de Aspe con licencia de actividad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Adherirse voluntariamente a la campaña a través de la sede electrónica."
+  ],
+  "tags": [
+   "bono consumo",
+   "aspe",
+   "comercio local",
+   "hostelería",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:12:09.784Z"
+ },
  "iaIntentos": 0
 }

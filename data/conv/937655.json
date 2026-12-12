@@ -89,6 +89,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:39.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Torre-Pacheco financia actividades deportivas de fomento y práctica del deporte base y senior para la temporada 2025-2026. Está dirigida a clubes y asociaciones deportivas sin ánimo de lucro del municipio con un presupuesto total máximo de 175.000 euros.",
+  "paraQuien": "Clubes y asociaciones deportivas sin ánimo de lucro de Torre-Pacheco.",
+  "cuantia": "175.000,00 euros en total para la convocatoria.",
+  "plazo": "20 días naturales a partir del día siguiente al de la publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser club o asociación deportiva sin ánimo de lucro.",
+   "Estar ubicado en el municipio de Torre-Pacheco.",
+   "Potenciar actividades deportivas en el municipio.",
+   "Reunir los requisitos establecidos en las bases generales y específicas de la convocatoria."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "torre pacheco",
+   "murcia",
+   "clubes deportivos",
+   "deporte base"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:16:52.098Z"
+ },
  "iaIntentos": 0
 }

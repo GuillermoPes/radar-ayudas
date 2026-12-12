@@ -114,6 +114,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:41.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva concedidas por el Ayuntamiento de Pego para entidades y clubs deportivos locales. El presupuesto total es de 8.000 euros para financiar actividades relacionadas con el sector deportivo.",
+  "paraQuien": "Entidades y clubs deportivos locales de Pego.",
+  "cuantia": "8000 euros de presupuesto total.",
+  "plazo": "15 días naturales a contar desde el día siguiente de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de Entidades Deportivas de la Comunitat Valenciana.",
+   "Estar inscrito en el Registro Municipal correspondiente.",
+   "Presentar la declaración sobre subvenciones concedidas de otras administraciones o entidades."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "pego",
+   "club deportivo",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:24:58.471Z"
+ },
  "iaIntentos": 0
 }

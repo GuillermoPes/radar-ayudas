@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:54.863Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas al estudio del Ayuntamiento de Castalla dirigidas a estudiantes matriculados en enseñanzas universitarias, artísticas superiores, ciclos formativos o FP básica fuera de la localidad. Financia gastos como matrícula, alquiler, transporte o material, con un presupuesto total de 15.000 euros.",
+  "paraQuien": "Estudiantes mayores de 16 años empadronados en Castalla que cursen estudios fuera del municipio.",
+  "cuantia": "15.000 euros en total, distribuidos de forma proporcional según los puntos obtenidos por cada solicitud.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y residir en Castalla al menos un año antes de la aprobación de las bases.",
+   "Estar matriculado en enseñanzas regladas presenciales fuera del municipio.",
+   "Haber aprobado el curso inmediatamente anterior con un mínimo de créditos exigidos o nota media de 5.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "estudios",
+   "ayuntamiento",
+   "castalla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:07:41.347Z"
+ },
  "iaIntentos": 0
 }

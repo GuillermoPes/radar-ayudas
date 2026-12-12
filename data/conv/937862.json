@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:44.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Marratxí financia actividades educativas sin ánimo de lucro realizadas en el municipio entre el 1 de octubre de 2024 y el 30 de agosto de 2025. Va dirigida a asociaciones y entidades sin ánimo de lucro y ofrece un importe máximo de 3.500 euros por entidad dentro de un presupuesto total de 25.000 euros.",
+  "paraQuien": "Asociaciones, entidades o grupos sociales educativos y otras personas jurídicas sin ánimo de lucro en Marratxí.",
+  "cuantia": "Importe máximo de 3.500,00 euros por entidad o persona jurídica.",
+  "plazo": "20 días hábiles a partir del día siguiente de la publicación en la web municipal.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Estar inscrito y al día en el registro municipal de entidades de Marratxí.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber realizado actividades educativas de interés en el municipio en el periodo subvencionable.",
+   "Aportar la memoria descriptiva y económica de las actividades."
+  ],
+  "tags": [
+   "educación",
+   "marratxí",
+   "subvención",
+   "ayuntamiento",
+   "entidades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:02.289Z"
+ },
  "iaIntentos": 0
 }

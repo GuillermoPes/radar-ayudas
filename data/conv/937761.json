@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:15.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sopela convoca el Concurso de Putxeras 2026 para premiar la elaboración de este plato tradicional. La iniciativa está dirigida a personas físicas, agrupaciones o asociaciones, sin límite de edad. El presupuesto máximo destinado a premios en metálico asciende a 2.030 euros.",
+  "paraQuien": "Personas físicas, asociaciones o agrupaciones, profesionales o aficionadas, sin límite de edad.",
+  "cuantia": "Importe máximo total de 2.030 euros repartido en premios generales y locales (primer premio general dotado con txapela y 400 euros).",
+  "plazo": "Inscripción y presentación el 7 de noviembre de 2026 en la plaza del ayuntamiento.",
+  "finSolicitud": "2026-11-07",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Hallarse al corriente en el pago de obligaciones por reintegro de subvenciones.",
+   "No incurrir en las prohibiciones previstas en el artículo 13 de la Ley General de Subvenciones.",
+   "No haber sido sancionado por infracciones graves o muy graves en materia de igualdad entre mujeres y hombres."
+  ],
+  "tags": [
+   "concurso",
+   "gastronomia",
+   "putxeras",
+   "sopela",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:14:33.113Z"
+ },
  "iaIntentos": 0
 }

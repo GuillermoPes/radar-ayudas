@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:00.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de La Sénia financia reformas y actuaciones en establecimientos comerciales, de restauración y oficinas profesionales situados en el municipio. Está dirigida a autónomos y pymes que cumplan los requisitos de licencias y obras, cubriendo hasta el 30% del coste con un límite de 2.000 euros.",
+  "paraQuien": "Autónomos, pymes y personas físicas o jurídicas titulares o arrendatarios de establecimientos en La Sénia.",
+  "cuantia": "Hasta el 30% del coste de la obra o acción, con un máximo de 2.000 euros.",
+  "plazo": "Del 28 de octubre de 2026 al 8 de noviembre de 2026.",
+  "finSolicitud": "2026-11-08",
+  "requisitos": [
+   "Disponer de la licencia de actividad en La Sénia o estar dado de alta como autónomo en dicho régimen.",
+   "Ser propietario, arrendatario, usufructuario u otro título legal de la propiedad ubicada en el área urbana.",
+   "Haber obtenido la licencia de obras entre el 1 de septiembre de 2025 y el 31 de agosto de 2026, o disponer de una licencia vigente de años anteriores con obras realizadas antes del 31 de agosto de 2026.",
+   "Presentar la solicitud mediante la sede electrónica del Ayuntamiento de La Sénia o en el punto de servicio correspondiente junto con la documentación requerida."
+  ],
+  "tags": [
+   "reformas",
+   "comercio",
+   "autónomos",
+   "ayudas",
+   "la sénia",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:13:58.801Z"
+ },
  "iaIntentos": 0
 }

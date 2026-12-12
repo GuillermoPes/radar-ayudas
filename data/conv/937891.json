@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:39.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar la promoción de actividades culturales sin ánimo de lucro en Alfajarín. Van dirigidas a personas jurídicas que no desarrollan actividad económica y cuentan con un presupuesto total de 10.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "10.000 euros en total",
+  "plazo": "15 días hábiles",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social",
+   "No tener deudas pendientes de pago con la Hacienda de la Comunidad Autónoma de Aragón ni con el Ayuntamiento de Alfajarín",
+   "Presentar el modelo de solicitud junto con el proyecto cultural y presupuesto desglosado",
+   "Acreditar la personalidad de la entidad solicitante y el número de socios"
+  ],
+  "tags": [
+   "cultura",
+   "alfajarín",
+   "subvención",
+   "asociaciones",
+   "zaragoza"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:12:39.154Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:19:47.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Crevillent convoca la campaña de bonos consumo para el ejercicio 2026 con un presupuesto total de 435.195 euros. La iniciativa busca reactivar el comercio local mediante la emisión de bonos de 25 euros, hasta un máximo de 75 euros por persona solicitante. Los establecimientos adheridos podrán canjear estos bonos y recibir la compensación económica correspondiente.",
+  "paraQuien": "Autónomos, micropymes y pequeñas empresas con establecimiento en Crevillent.",
+  "cuantia": "435.195,00 euros en total; bonos de hasta 75 euros por persona consumidora.",
+  "plazo": "No especificado",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el local afecto a la actividad económica en el municipio de Crevillent.",
+   "Estar en situación de alta y al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente de las obligaciones con el Ayuntamiento de Crevillent.",
+   "Pertenecer a los sectores de comercio, hostelería o servicios incluidos en las bases."
+  ],
+  "tags": [
+   "bonos consumo",
+   "comercio local",
+   "crevillent",
+   "ayudas autónomos",
+   "hostelería"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:17:26.889Z"
+ },
  "iaIntentos": 0
 }

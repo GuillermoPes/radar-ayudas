@@ -42,6 +42,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:23.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de subvenciones de la Región de Murcia financia actividades culturales, turísticas y de promoción realizadas durante 2026 por las Comunidades Murcianas asentadas fuera de la Región. El presupuesto total es de 116.000 euros y la ayuda máxima por beneficiario es de 20.000 euros, sin superar el 90 por ciento del presupuesto de las actividades.",
+  "paraQuien": "Comunidades Murcianas asentadas fuera de la Región de Murcia.",
+  "cuantia": "Máximo de 20.000 euros por beneficiario, sin superar el 90% del presupuesto de la actividad.",
+  "plazo": "15 días hábiles a contar desde el siguiente al de publicación del extracto en el Boletín Oficial de la Región de Murcia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro de Comunidades Murcianas asentadas fuera de la Región.",
+   "Estar al corriente en las obligaciones tributarias y frente a la Seguridad Social.",
+   "No concurrir en ninguna de las prohibiciones de la Ley General de Subvenciones.",
+   "Asumir el compromiso de cumplimiento del Código de conducta en materia de subvenciones y ayudas públicas de la Región de Murcia."
+  ],
+  "tags": [
+   "murcia",
+   "subvencion",
+   "cultura",
+   "turismo",
+   "comunidades",
+   "exterior"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:21.917Z"
+ },
  "iaIntentos": 0
 }

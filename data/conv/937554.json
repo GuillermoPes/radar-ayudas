@@ -59,6 +59,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:05.924Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Consell Insular de Mallorca financia actividades socioculturales dirigidas a personas mayores de 60 años en entidades locales de la isla. Cuenta con un presupuesto total de 500.000 euros repartido en tres tramos de población.",
+  "paraQuien": "Entidades locales de Mallorca.",
+  "cuantia": "500.000,00 € distribuidos en tres tramos según la población municipal.",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación del extracto en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad local de Mallorca.",
+   "Desarrollar actividades de carácter sociocultural dirigidas a mayores de 60 años.",
+   "Cumplir con las obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "mallorca",
+   "mayores",
+   "sociocultural",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:19:22.609Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:24.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad Internacional de Andalucía y el Banco Santander financia cuatro ayudas de matrícula para cursos de microcredenciales en contratación administrativa. Ofrece un importe máximo de 300 euros por ayuda para facilitar el acceso a la formación superior del estudiantado. El presupuesto total asignado es de 1.200 euros.",
+  "paraQuien": "Estudiantes admitidos en los programas de microcredenciales de contratación administrativa de la UNIA.",
+  "cuantia": "Importe máximo de 300 euros por ayuda de matrícula, con un presupuesto total de 1.200 euros.",
+  "plazo": "Hasta el décimo día natural después de la publicación en el Boletín Oficial de la Universidad Internacional de Andalucía (BOUNIA).",
+  "finSolicitud": "2026-10-27",
+  "requisitos": [
+   "Presentar solicitud en los formularios normalizados establecidos en el portal web de Santander Open Academy y la aplicación de becas de la UNIA.",
+   "Estar admitido en alguna de las actividades académicas en la modalidad de microcredenciales de la UNIA para el curso 2025/2026.",
+   "En el caso de alumnado extranjero, acreditar la documentación necesaria para residir legalmente en España durante la fase presencial."
+  ],
+  "tags": [
+   "becas",
+   "universidad",
+   "formación",
+   "contratación",
+   "andalucía"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:11:27.297Z"
+ },
  "iaIntentos": 0
 }

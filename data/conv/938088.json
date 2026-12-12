@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:44.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia proyectos de edición y difusión de libros de texto, manuales universitarios y obras científico-técnicas en lengua catalana, tanto en papel como en formato electrónico. Está dirigida a las universidades del sistema universitario de Cataluña. El importe máximo por proyecto editorial es de 10.000 euros dentro de un presupuesto total de 160.000 euros.",
+  "paraQuien": "Universidades del sistema universitario de Cataluña",
+  "cuantia": "Hasta 10.000,00 € por proyecto editorial",
+  "plazo": "1 mes a partir del día siguiente a la publicación de la convocatoria en el DOGC",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer al sistema universitario de Cataluña",
+   "Presentar una memoria completa y detallada del proyecto editorial",
+   "Acreditar mediante certificado que la obra se utilizará en asignaturas de un plan docente y se incluirá en la bibliografía",
+   "Presentar la solicitud de forma telemática con la documentación anexa requerida"
+  ],
+  "tags": [
+   "universidades",
+   "cataluña",
+   "libros",
+   "catalán",
+   "educación",
+   "edición"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T06:06:49.700Z"
+ },
  "iaIntentos": 0
 }
