@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:13.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Barañáin convoca subvenciones dirigidas a entidades sin ánimo de lucro para financiar programas de acción social durante el año 2026. El presupuesto total asciende a 10.000 euros, con ayudas máximas por proyecto de hasta 2.800 euros según la puntuación obtenida.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro que desarrollen actividades en el área de la acción social.",
+  "cuantia": "Hasta 2.800 euros por proyecto, con un presupuesto total de 10.000 euros.",
+  "plazo": "15 días naturales a contar desde el día siguiente a la publicación en el BON.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente.",
+   "Tener carácter social, carecer de ánimo de lucro y domicilio social en Navarra.",
+   "Estar al corriente de las obligaciones fiscales y de la Seguridad Social.",
+   "Desarrollar el proyecto en el municipio de Barañáin o tener entre sus destinatarios a vecinos del mismo."
+  ],
+  "tags": [
+   "acción social",
+   "subvención",
+   "barañáin",
+   "navarra",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:14:26.220Z"
+ },
  "iaIntentos": 0
 }

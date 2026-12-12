@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:01.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a cofinanciar el servicio de transporte adaptado a centros ocupacionales, de formación o empleo realizado por asociaciones y entidades sin ánimo de lucro en Albacete. El presupuesto total es de 60.000 euros y se distribuye entre los candidatos que cumplan los requisitos.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro de Albacete con fines de integración de personas con discapacidad.",
+  "cuantia": "Máximo de 60.000,00 euros repartido entre los beneficiarios, sin superar el 50% de la cantidad total designada por solicitud.",
+  "plazo": "10 días naturales a partir del día siguiente a la publicación del extracto en el BOP de Albacete.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad declarada de utilidad pública y de reconocido interés social, sin ánimo de lucro, con implantación en el municipio de Albacete.",
+   "Disponer de Centro Ocupacional de inserción o formación profesional en Albacete.",
+   "Haber organizado el transporte colectivo a sus centros en los últimos dos años.",
+   "Realizar diariamente el traslado de más de 20 usuarios a sus instalaciones."
+  ],
+  "tags": [
+   "transporte adaptado",
+   "discapacidad",
+   "albacete",
+   "ayuntamiento",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:18:28.928Z"
+ },
  "iaIntentos": 0
 }

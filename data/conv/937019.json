@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:50.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria apoya la iniciativa en la economía social y la incorporación de socios a empresas de este sector en el País Vasco. Financia la creación de cooperativas, sociedades laborales y la integración de nuevos socios mediante subvenciones directas. El presupuesto total asciende a 1.270.000 euros para fomentar el empleo y el tejido socioeconómico.",
+  "paraQuien": "PYMEs, personas físicas que desarrollan actividad económica, entidades de economía social y nuevos socios.",
+  "cuantia": "1.270.000 euros",
+  "plazo": "Un mes a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial del País Vasco.",
+  "finSolicitud": "2026-11-05",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en ninguna de las prohibiciones para obtener la condición de beneficiario.",
+   "Desarrollar la actividad principal en la Comunidad Autónoma del País Vasco.",
+   "Disponer de un plan de igualdad vigente cuando sea obligatorio conforme a la normativa estatal."
+  ],
+  "tags": [
+   "economia social",
+   "pais vasco",
+   "subvencion",
+   "autonomos",
+   "pymes",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:31.469Z"
+ },
  "iaIntentos": 0
 }

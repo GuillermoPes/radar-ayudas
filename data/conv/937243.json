@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:50.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Manlleu convoca subvenciones destinadas al asociacionismo vecinal para financiar actuaciones de interés público y social que complementen las competencias municipales. La convocatoria cuenta con un presupuesto total de 19.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica y realizan actividades asociativas.",
+  "cuantia": "19000 euros en total",
+  "plazo": "Del 2026-05-16 al 2026-06-30",
+  "finSolicitud": "2026-06-30",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Realizar actuaciones de interés público y social en el municipio",
+   "Utilizar los modelos específicos de solicitud",
+   "Presentar la solicitud en el Registro General del Ayuntamiento"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "manlleu",
+   "subvencion",
+   "asociacionismo",
+   "barcelona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:54.425Z"
+ },
  "iaIntentos": 0
 }

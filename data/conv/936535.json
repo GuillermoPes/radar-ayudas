@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:22.648Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas municipales financian gastos de comedor escolar, transporte escolar y aula matinal para familias del municipio durante el curso 2026/2027. El presupuesto total asciende a 15.000 euros y la cuantía individual varía según la renta per cápita familiar.",
+  "paraQuien": "Familias empadronadas en Chinchilla de Montearagón con alumnos matriculados en centros educativos.",
+  "cuantia": "Máximo de 15.000 euros en total; individualmente hasta 43 euros/mes para comedor, 33 euros/mes para transporte y 20 euros/mes para aula matinal según renta.",
+  "plazo": "20 días hábiles a partir del día siguiente al de publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Estar empadronados y residir en Chinchilla de Montearagón un año interrumpidamente antes de la solicitud.",
+   "No superar los 42.735,00 euros anuales de renta familiar en el ejercicio fiscal 2025.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No tener pendiente de justificar ninguna subvención anterior."
+  ],
+  "tags": [
+   "educacion",
+   "comedor escolar",
+   "transporte escolar",
+   "ayudas municipales",
+   "albacete"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:28.788Z"
+ },
  "iaIntentos": 0
 }

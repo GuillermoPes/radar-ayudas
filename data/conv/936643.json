@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:10.987Z",
- "ia": null,
+ "ia": {
+  "resumen": "Línea de subvenciones de la Diputación Provincial de Sevilla destinada a financiar actuaciones de mejora, conservación y mantenimiento de infraestructuras de caminos rurales. Está dirigida a municipios y entidades locales autónomas de la provincia de hasta 20.000 habitantes. El importe máximo por beneficiario es de 54.945,00 euros mediante un reparto lineal del presupuesto total.",
+  "paraQuien": "Municipios y entidades locales autónomas de la provincia de Sevilla con hasta 20.000 habitantes.",
+  "cuantia": "Hasta 54.945,00 euros por beneficiario.",
+  "plazo": "Diez días hábiles a partir de la publicación en el BOP del extracto de la convocatoria.",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Pertenecer a un municipio o entidad local autónoma de la provincia de Sevilla con población de hasta 20.000 habitantes.",
+   "Cumplir los requisitos y obligaciones de los artículos 13 y 14 de la Ley General de Subvenciones.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud acompañada de la memoria técnica, certificado de titularidad y planos correspondientes."
+  ],
+  "tags": [
+   "caminos rurales",
+   "sevilla",
+   "infraestructuras",
+   "diputación",
+   "ayuntamientos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:11.330Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:18.374Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a personas físicas propietarias de viviendas en Tavernes Blanques para financiar obras de rehabilitación y reacondicionamiento de inmuebles destinados al mercado de alquiler de vivienda habitual. Se conceden ayudas directas de hasta 3.000 euros para viviendas de más de 25 años y de hasta 2.000 euros para las de menor antigüedad.",
+  "paraQuien": "Personas físicas propietarias de viviendas en Tavernes Blanques que no posean más de dos inmuebles en alquiler.",
+  "cuantia": "Hasta 3.000 euros para viviendas con más de 25 años de antigüedad y hasta 2.000 euros para las de menos de 25 años.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el BOP hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "La vivienda no debe haber estado alquilada en los dos años anteriores a la resolución.",
+   "Realizar las obras de rehabilitación posteriores a la fecha de la resolución de la convocatoria.",
+   "Destinar la vivienda al alquiler de vivienda habitual por un periodo mínimo de tres años.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "vivienda",
+   "alquiler",
+   "rehabilitacion",
+   "tavernes blanques",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:32.590Z"
+ },
  "iaIntentos": 0
 }

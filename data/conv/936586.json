@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:25.859Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Sant Joan de Vilatorrada convoca subvenciones destinadas a financiar proyectos y actividades en el ámbito educativo y otras áreas realizadas en 2026. La cuantía total presupuestada para la convocatoria asciende a 3.350 euros para el sector educativo, dentro de un total de 13.475 euros para diversas líneas. Va dirigido a entidades y asociaciones locales.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y asociaciones locales.",
+  "cuantia": "3.350,00 euros para la línea de educación, con un presupuesto total de la convocatoria de 13.475,00 euros.",
+  "plazo": "Del 26 de octubre al 8 de noviembre del 2026",
+  "finSolicitud": "2026-11-08",
+  "requisitos": [
+   "Presentar la solicitud y la documentación necesaria en el Registro electrónico del Ayuntamiento.",
+   "Obtener una puntuación mínima de 25 puntos en la valoración de los criterios de la convocatoria.",
+   "Estar sujeto a las bases reguladoras específicas que rigen la convocatoria."
+  ],
+  "tags": [
+   "educación",
+   "ayuntamiento",
+   "subvención",
+   "asociaciones",
+   "sant joan de vilatorrada"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:55.413Z"
+ },
  "iaIntentos": 0
 }

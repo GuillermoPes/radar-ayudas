@@ -44,6 +44,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:23.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas subvenciones del Instituto de Salud Pública y Laboral de Navarra financian programas de promoción y educación afectivo-sexual comunitaria. Cuentan con un presupuesto total de 75.000 euros y están dirigidas a entidades locales de la comunidad. Las solicitudes deben presentarse en el plazo establecido tras la publicación.",
+  "paraQuien": "Entidades locales de la Comunidad Foral de Navarra",
+  "cuantia": "75000 euros",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Pertenecer al ámbito territorial de la Comunidad Foral de Navarra"
+  ],
+  "tags": [
+   "navarra",
+   "educacion",
+   "salud",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:06:05.111Z"
+ },
  "iaIntentos": 0
 }

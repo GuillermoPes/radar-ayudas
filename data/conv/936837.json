@@ -77,6 +77,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:35.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcanar convoca subvenciones dirigidas a entidades deportivas sin actividad económica para financiar sus actividades durante el ejercicio 2026. El presupuesto total destinado a esta convocatoria es de 25.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y realizan actividades deportivas.",
+  "cuantia": "25000 euros",
+  "plazo": "Hasta el 15 de noviembre de 2026",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir los requisitos del artículo 13 de la Ley General de Subvenciones",
+   "Presentar la memoria de actividades y la documentación justificativa requerida"
+  ],
+  "tags": [
+   "deportes",
+   "alcanar",
+   "subvencion",
+   "ayuntamiento",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:15:59.855Z"
+ },
  "iaIntentos": 0
 }

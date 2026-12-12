@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:54.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Les Cabanyes financia parte del gasto en transporte público para estudiantes de 16 a 25 años que cursan estudios post-obligatorios fuera del municipio. El presupuesto total es de 1.500 euros a distribuir equitativamente entre los beneficiarios.",
+  "paraQuien": "Estudiantes entre 16 y 25 años empadronados en Les Cabanyes.",
+  "cuantia": "1.500 euros de presupuesto máximo total, distribuido equitativamente entre las solicitudes presentadas.",
+  "plazo": "Del 1 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar empadronado/a en Les Cabanyes.",
+   "Tener una edad comprendida entre los 16 y los 25 años en el momento de la solicitud.",
+   "Estar matriculado/a en un centro de formación post-obligatoria fuera del municipio de forma presencial.",
+   "Utilizar el transporte público como medio de desplazamiento habitual."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "ayuntamiento",
+   "becas",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:08:03.554Z"
+ },
  "iaIntentos": 0
 }

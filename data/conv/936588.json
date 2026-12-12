@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:22.241Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sant Joan de Vilatorrada financia proyectos y actividades de asociaciones sin ánimo de lucro orientados a promover la igualdad de género y la diversidad. Cuenta con un presupuesto total de 225 euros para esta línea específica dentro de las subvenciones locales para actividades de 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica (asociaciones locales).",
+  "cuantia": "225,00€ máximo para la línea de igualdad y diversidad de género.",
+  "plazo": "Del 26 de octubre al 8 de noviembre de 2026, ambos inclusive.",
+  "finSolicitud": "2026-11-08",
+  "requisitos": [
+   "Ser una asociación local sin ánimo de lucro.",
+   "Presentar la solicitud y documentación a través del Registro electrónico del Ayuntamiento.",
+   "Obtener una puntuación mínima de 25 puntos en la valoración.",
+   "Desarrollar proyectos y actividades relacionados con la igualdad de género y la diversidad."
+  ],
+  "tags": [
+   "igualdad",
+   "diversidad",
+   "ayuntamiento",
+   "sant joan de vilatorrada",
+   "subvencion",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:47.654Z"
+ },
  "iaIntentos": 0
 }

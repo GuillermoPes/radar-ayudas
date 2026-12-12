@@ -77,6 +77,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:48.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en régimen de concurrencia competitiva concedida por el Ayuntamiento de Alcanar para apoyar a deportistas locales durante el ejercicio 2026. Cuenta con un presupuesto total de 4.000 euros para financiar la actividad deportiva local.",
+  "paraQuien": "Deportistas locales que no desarrollan actividad económica.",
+  "cuantia": "4.000 euros de presupuesto total",
+  "plazo": "Desde la fecha de publicación en el BOPT hasta el 15 de noviembre de 2026",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "Ser deportista local en el municipio de Alcanar",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "deportes",
+   "alcanar",
+   "subvencion",
+   "deportistas",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:24.719Z"
+ },
  "iaIntentos": 0
 }

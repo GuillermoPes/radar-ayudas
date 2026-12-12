@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:47.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia de forma proporcional los cursos de euskaldunización de adultos realizados en centros de enseñanza no reglada. Va dirigida a personas empadronadas en Sangüesa-Zangoza que cumplan los requisitos de asistencia y edad. Cuenta con un presupuesto total de 4.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica que realicen cursos de euskaldunización.",
+  "cuantia": "Reparto proporcional según las solicitudes, sin superar el 50% del coste del curso ni el total abonado.",
+  "plazo": "30 días naturales desde la publicación del extracto en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en Sangüesa-Zangoza con fecha anterior al 1 de septiembre de 2025.",
+   "Haber cumplido 16 años a la fecha de inicio del curso.",
+   "Tener una asistencia certificada mínima del 80%.",
+   "Realizar cursos en centros de enseñanza no reglada que cumplan los requisitos de duración."
+  ],
+  "tags": [
+   "euskera",
+   "formación",
+   "ayuntamiento",
+   "sangüesa",
+   "subvención",
+   "adultos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:47.777Z"
+ },
  "iaIntentos": 0
 }

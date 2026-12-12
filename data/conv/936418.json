@@ -55,6 +55,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:58.657Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación de Lleida financia la creación y mejora de agratiendas (agrobotigues) para fomentar la comercialización directa de productos agroalimentarios locales. Está dirigida a cooperativas agrarias, sociedades agrarias de transformación y productores de la demarcación. El presupuesto total asciende a 400.000 euros.",
+  "paraQuien": "Cooperativas agrarias, SAT y productores agrarios de la demarcación de Lleida.",
+  "cuantia": "Hasta el 50% del coste total de la actuación con un límite máximo de 20.000 euros.",
+  "plazo": "20 días naturales desde la publicación del extracto en el BOP.",
+  "finSolicitud": "2026-09-30",
+  "requisitos": [
+   "Estar inscrito en el registro oficial correspondiente como cooperativa agraria, SAT o productor agrario en la demarcación de Lleida.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud de forma telemática a través de la Sede Electrónica de la Diputación de Lleida.",
+   "Obtener una puntuación mínima de 60 puntos en los criterios de valoración."
+  ],
+  "tags": [
+   "agrobotiga",
+   "lleida",
+   "agricultura",
+   "comercio",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:25:02.511Z"
+ },
  "iaIntentos": 0
 }

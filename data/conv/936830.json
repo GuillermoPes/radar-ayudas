@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:37.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en especie para el suministro de agua mineral natural embotellada destinada a municipios de la provincia de Ávila con acuíferos contaminados. Financia hasta el 80% del coste del servicio para garantizar el consumo humano con un máximo de 2 litros por habitante y día. El presupuesto total de la convocatoria asciende a 163.189,06 euros.",
+  "paraQuien": "Ayuntamientos de la provincia de Ávila de menos de 20.000 habitantes con acuíferos contaminados.",
+  "cuantia": "El 80% del gasto de agua embotellada, con un límite máximo de 2 litros por habitante y día en cómputo anual.",
+  "plazo": "Desde el 1 de enero de 2026 hasta el 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Pertenecer a un municipio de menos de 20.000 habitantes en la provincia de Ávila con acuíferos contaminados.",
+   "Disponer de informe de ensayo que concluya que el agua no es apta para el consumo según el Real Decreto 3/2023.",
+   "Contar con contadores de agua y ordenanza con tarifa asociada a la gestión del recurso.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agua",
+   "avila",
+   "subvencion",
+   "ayuntamiento",
+   "medio ambiente",
+   "suministro"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:16:08.544Z"
+ },
  "iaIntentos": 0
 }

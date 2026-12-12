@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:39.643Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Constantí convoca dos premios destinados a sufragar los gastos de matriculación en una universidad pública o centro público de grado superior para los dos mejores expedientes académicos de 2.º de bachillerato del IES Constantí. El importe máximo destinado a esta convocatoria es de 1.800 euros.",
+  "paraQuien": "Alumnos que hayan cursado y finalizado 2.º de bachillerato en el IES Constantí durante el curso 2025-2026 con los dos mejores expedientes académicos.",
+  "cuantia": "1.800 euros en total (distribuido en dos premios).",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación de esta convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber cursado y finalizado 2.º de bachillerato en el IES Constantí en el curso 2025-2026.",
+   "Haber obtenido uno de los dos mejores expedientes académicos del instituto.",
+   "Matricularse en el curso siguiente en una universidad pública o centro público de grado superior.",
+   "Cumplir con los requisitos mínimos de matriculación de créditos establecidos en las bases."
+  ],
+  "tags": [
+   "educación",
+   "becas",
+   "ayuntamiento",
+   "constantí",
+   "estudios",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:38.909Z"
+ },
  "iaIntentos": 0
 }

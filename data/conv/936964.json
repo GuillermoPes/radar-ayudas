@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:06.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Montilla convoca el concurso para la Cabalgata de Reyes Magos 2027 dirigido a las AMPAS de colegios públicos y concertados. La dotación presupuestaria total es de 10.700 euros repartidos en diversos premios para las carrozas participantes. El plazo de presentación es de 15 días hábiles desde el día siguiente a la publicación en el BOP.",
+  "paraQuien": "AMPA de colegios públicos y concertados de Montilla.",
+  "cuantia": "Dotación total de 10.700,00 € (Primer premio: 1.500 €, segundo premio: 1.400 €, del tercero al octavo: 1.300 € cada uno).",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a una AMPA de un colegio público o concertado de Montilla.",
+   "Presentar solicitud telemática a través de la Sede Electrónica del Ayuntamiento.",
+   "Aportar seguro de responsabilidad civil en vigor que cubra la actividad del pasacalles.",
+   "Declarar estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "montilla",
+   "cultura",
+   "festejos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:13:53.574Z"
+ },
  "iaIntentos": 0
 }

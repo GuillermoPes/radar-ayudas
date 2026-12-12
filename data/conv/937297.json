@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:39.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso \"Nuestra Navidad 2026\" organizada por el Ayuntamiento de Benalmádena para fomentar la creatividad infantil. Consiste en un sorteo entre los participantes que otorga un premio en especie por valor de 100,00 euros canjeable por material escolar y la participación en el encendido del alumbrado navideño.",
+  "paraQuien": "Niños y niñas de Benalmádena entre 2 y 12 años.",
+  "cuantia": "100,00 euros en especie, canjeable por material escolar.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP de Málaga hasta las 13:00 horas del 13 de noviembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Tener entre 2 y 12 años y residir en Benalmádena.",
+   "Presentar un único trabajo navideño en técnica libre sobre base de papel A-4 o con volumen no superior a 30 centímetros.",
+   "Adjuntar la ficha de inscripción completada dentro de un sobre cerrado y sin identificación exterior junto con la obra.",
+   "Entregar el trabajo original en la Casa de la Cultura tras realizar la inscripción por sede electrónica o de forma presencial."
+  ],
+  "tags": [
+   "benalmadena",
+   "educacion",
+   "concurso",
+   "infantil",
+   "navidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:19.014Z"
+ },
  "iaIntentos": 0
 }

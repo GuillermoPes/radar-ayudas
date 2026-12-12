@@ -49,6 +49,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:07.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios a Trabajos Fin de Máster de Ingeniería Química de la Universidad de Castilla-La Mancha en colaboración con Técnicas Reunidas. Está dirigida a personas físicas que no desarrollan actividad económica. La cuantía total presupuestada es de 650 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "650 euros",
+  "plazo": "Del 22 de octubre de 2026 al 30 de octubre de 2026",
+  "finSolicitud": "2026-10-30",
+  "requisitos": [
+   "Haber defendido un TFM en el Máster en Ingeniería Química de la UCLM en el curso 2025-2026"
+  ],
+  "tags": [
+   "premio",
+   "universidad",
+   "ingenieria",
+   "educacion",
+   "castilla la mancha"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:52.237Z"
+ },
  "iaIntentos": 0
 }

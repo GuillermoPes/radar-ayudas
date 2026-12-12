@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:01.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Miguelturra destinadas a financiar proyectos de carácter social y educativo para el año 2026. Van dirigidas a asociaciones y entidades sin ánimo de lucro locales y excepcionalmente de otras localidades. La cuantía máxima por proyecto es de 1.500 euros, sin superar el 80% del presupuesto.",
+  "paraQuien": "Asociaciones, agrupaciones y entidades sin ánimo de lucro de carácter social y educativo.",
+  "cuantia": "Hasta 1.500 euros por proyecto y un máximo del 80% del presupuesto total presentado.",
+  "plazo": "10 días naturales desde la publicación de la convocatoria en el Boletín Oficial de la Provincia de Ciudad Real.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro de Asociaciones de Miguelturra o contar con domicilio social en otra localidad con proyectos de especial relevancia.",
+   "Presentar la solicitud y la documentación requerida por vía telemática a través de la sede electrónica.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias, frente a la Seguridad Social y fiscales con el Ayuntamiento.",
+   "Desarrollar proyectos que persigan objetivos de acción social, mejora de la calidad de vida o interés para la comunidad educativa."
+  ],
+  "tags": [
+   "ayudas",
+   "social",
+   "educación",
+   "asociaciones",
+   "miguelturra",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:13:25.207Z"
+ },
  "iaIntentos": 0
 }

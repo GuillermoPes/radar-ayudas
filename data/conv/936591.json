@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:21.247Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Cabrillanes convoca subvenciones para financiar la adquisición de libros de texto y material escolar durante el curso 2026-2027. Las ayudas están dirigidas a familias con menores escolarizados en educación infantil o enseñanza obligatoria que cumplan los requisitos de empadronamiento. La cuantía varía entre 50 y 160 euros según el nivel educativo del alumno.",
+  "paraQuien": "Familias con hijos menores matriculados en educación infantil o enseñanza obligatoria residentes en Cabrillanes.",
+  "cuantia": "Entre 50,00 y 160,00 euros por beneficiario según el nivel educativo.",
+  "plazo": "15 días hábiles desde el siguiente al de su publicación en el Boletín Oficial de la Provincia de León.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en educación infantil o enseñanza obligatoria en el CRA Babia o en institutos de Villablino.",
+   "Todos los miembros de la unidad familiar deben estar empadronados y residir en el municipio de Cabrillanes.",
+   "No estar incurso en las causas de incompatibilidad de la Ley General de Subvenciones.",
+   "Presentar la solicitud y la documentación requerida en plazo."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "ayudas",
+   "cabrillanes",
+   "libros de texto"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:44.351Z"
+ },
  "iaIntentos": 0
 }

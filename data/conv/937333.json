@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:28.884Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Getafe financia ayudas para la mejora y perfeccionamiento de deportistas individuales empadronados en el municipio. El presupuesto total es de 27.000 euros destinados a apoyar la participación en competiciones oficiales.",
+  "paraQuien": "Deportistas individuales empadronados en Getafe con resultados destacados en 2025.",
+  "cuantia": "27000 euros de presupuesto total para la convocatoria.",
+  "plazo": "20 días hábiles a partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Comunidad de Madrid.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Estar inscrito en el padrón municipal de Getafe al menos desde el 1 de enero de 2025.",
+   "Disponer de licencia en vigor por una federación deportiva al menos desde el 1 de enero de 2025.",
+   "Tener más de ocho años y realizar un deporte de competición en modalidad individual reconocida.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportistas",
+   "getafe",
+   "ayudas",
+   "subvencion",
+   "deporte individual"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:06:25.944Z"
+ },
  "iaIntentos": 0
 }

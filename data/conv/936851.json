@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:31.886Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria concede premios a la excelencia académica para estudiantes universitarios que hayan obtenido expedientes destacados en las Facultades de Ciencias Económicas y Empresariales y de Derecho de la Universidad de Alicante durante el curso 2025/26. Se reparten hasta 13 premios con un importe máximo de 300 euros cada uno.",
+  "paraQuien": "Estudiantes que hayan finalizado sus estudios universitarios con el mejor expediente académico en las facultades indicadas.",
+  "cuantia": "Hasta un máximo de 300 euros por premio (presupuesto total máximo de 3.900 euros).",
+  "plazo": "Del 9 de noviembre al 16 de noviembre de 2026.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Haber finalizado los estudios en el curso académico 2025/26 con el mejor expediente en los grados o dobles grados especificados.",
+   "Presentar el expediente académico, salvo que obre en poder de la Universidad de Alicante.",
+   "Suscribir una declaración responsable de no estar incurso en prohibiciones para obtener la condición de beneficiario.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "premios académicos",
+   "universidad de alicante",
+   "excelencia",
+   "estudiantes",
+   "ciencias económicas",
+   "derecho"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:15:39.460Z"
+ },
  "iaIntentos": 0
 }

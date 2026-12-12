@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:02.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la adquisición e instalación de puntos de recarga de vehículos eléctricos en viviendas situadas en la isla de La Palma. Está dirigida a personas físicas que no desarrollan actividad económica y cubre hasta el 50% del coste subvencionable, con un límite máximo de 250 euros por beneficiario.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica con vivienda en propiedad o uso en La Palma.",
+  "cuantia": "Hasta el 50% del coste subvencionable, con un máximo de 250,00 euros por beneficiario.",
+  "plazo": "15 días hábiles desde el día siguiente de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "La vivienda debe estar ubicada en el ámbito territorial de la isla de La Palma.",
+   "El equipo de recarga debe ser nuevo, disponer de marcado CE y potencia mínima de 3,7 kW.",
+   "La instalación debe ser ejecutada por instaladores eléctricos autorizados e inscritos en el Registro Integrado Industrial.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "vehículo eléctrico",
+   "recarga",
+   "la palma",
+   "movilidad sostenible",
+   "vivienda",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:13:29.603Z"
+ },
  "iaIntentos": 0
 }

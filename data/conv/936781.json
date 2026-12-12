@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:44.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a centros docentes de Alcalá de Henares para financiar actividades complementarias destinadas a escolares en situación de desventaja socioeconómica. La convocatoria cuenta con un presupuesto total de 15.000 euros, con un máximo de 80 euros por alumno.",
+  "paraQuien": "Centros escolares sostenidos con fondos públicos en Alcalá de Henares.",
+  "cuantia": "Máximo de 80 euros por alumno, con un presupuesto total de 15.000 euros.",
+  "plazo": "20 días hábiles a contar desde el día siguiente al registro de la convocatoria en la BDNS.",
+  "finSolicitud": "2026-11-19",
+  "requisitos": [
+   "Ser un centro escolar de Alcalá de Henares sostenido con fondos públicos.",
+   "Atender a alumnos en situación de desventaja socioeconómica.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente de pago con el Ayuntamiento de Alcalá de Henares."
+  ],
+  "tags": [
+   "educación",
+   "ayudas escolares",
+   "alcalá de henares",
+   "subvención",
+   "actividades complementarias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:16:54.946Z"
+ },
  "iaIntentos": 0
 }

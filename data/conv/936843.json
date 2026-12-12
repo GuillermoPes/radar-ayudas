@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:34.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades, eventos y proyectos de promoción del deporte municipal en Huétor Vega. Está dirigida a asociaciones, clubes deportivos y deportistas individuales de la localidad. El presupuesto total asciende a 76.455,60 euros.",
+  "paraQuien": "Asociaciones, clubes deportivos y deportistas individuales en Huétor Vega.",
+  "cuantia": "Hasta un máximo del 80% de la cantidad solicitada para la mayor puntuación y un mínimo del 20% para la menor, dentro de un presupuesto total de 76.455,60 euros.",
+  "plazo": "10 días hábiles a partir de la publicación de la convocatoria.",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "Estar debidamente inscrito en el Registro Andaluz de Entidades Deportivas y en el Registro municipal, o ser deportista individual.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Aportar memoria o proyecto detallado de las actividades a realizar.",
+   "Disponer del Certificado Negativo del Registro Central de Delincuentes Sexuales para el personal en contacto con menores."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "huetor vega",
+   "clubes",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:15:57.044Z"
+ },
  "iaIntentos": 0
 }

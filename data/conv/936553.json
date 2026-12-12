@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:17.929Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de El Grado financia proyectos de cooperación al desarrollo en países con elevados niveles de pobreza. Está dirigida a organizaciones no gubernamentales y entidades sin ánimo de lucro con sede en Huesca. La cuantía total máxima de la convocatoria es de 4.600 euros, con un límite de 2.300 euros por beneficiario.",
+  "paraQuien": "Organizaciones no gubernamentales, asociaciones y entidades sin ánimo de lucro con sede en la provincia de Huesca.",
+  "cuantia": "Máximo 4.600 euros en total; hasta el 80% del presupuesto de la actividad con un límite de 2.300 euros por beneficiario.",
+  "plazo": "20 días hábiles contados a partir del día siguiente de la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede en la provincia de Huesca.",
+   "Ser una organización no gubernamental, asociación o entidad sin ánimo de lucro.",
+   "Tener entre sus fines la cooperación al desarrollo.",
+   "Presentar el proyecto a través de la sede electrónica del Ayuntamiento de El Grado."
+  ],
+  "tags": [
+   "cooperación",
+   "desarrollo",
+   "huesca",
+   "ayuntamiento",
+   "subvención",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:12.001Z"
+ },
  "iaIntentos": 0
 }

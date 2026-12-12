@@ -68,6 +68,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:30.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Onil convoca subvenciones en régimen de concurrencia competitiva para asociaciones y entidades ciudadanas con el fin de promocionar actividades culturales, deportivas y de acción social. La dotación presupuestaria total asciende a 78.000 euros para financiar proyectos de carácter estable y permanente.",
+  "paraQuien": "Asociaciones y entidades ciudadanas inscritas en el Registro de Asociaciones del Ayuntamiento de Onil y de la Generalitat Valenciana.",
+  "cuantia": "78.000,00 € en total, divididos entre las áreas de deportes, servicios sociales, cultura y AMPAS.",
+  "plazo": "15 días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar registradas en el Registro de Asociaciones del Ayuntamiento de Onil con los datos actualizados.",
+   "Estar inscritas en el Registro de Asociaciones de la Generalitat Valenciana.",
+   "No estar incursas en ninguna de las causas que impiden obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social, así como sin deudas con la Hacienda Municipal."
+  ],
+  "tags": [
+   "ayuntamiento de onil",
+   "asociaciones",
+   "subvenciones",
+   "cultura",
+   "deportes",
+   "servicios sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:15:24.648Z"
+ },
  "iaIntentos": 0
 }

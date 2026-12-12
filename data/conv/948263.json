@@ -1,0 +1,84 @@
+{
+ "id": "948263",
+ "slug": "ii-concurso-de-decoracion-e-iluminacion-de-navidad-en-casas-establecimientos-948263",
+ "titulo": "II Concurso de Decoración e Iluminación de Navidad en casas,\nestablecImIentos comerciales y núcleos 2026/2027 del Ayuntamiento de Folgoso do Courel",
+ "organo": "AYUNTAMIENTO DE FOLGOSO DO COUREL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": "2026-12-11",
+ "finSolicitud": "2026-12-24",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES112 - Lugo"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 650,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://folgosodocourel.sedelectronica.es/info.0",
+ "urlSede": "https://folgosodocourel.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948263",
+ "documentos": [
+  {
+   "id": "1575230",
+   "nombre": "20261211_Outros_Bases_concurso de nadal.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575230"
+  }
+ ],
+ "ingestadoEn": "2026-12-12T20:56:14.963Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Folgoso do Courel convoca un concurso para premiar la decoración e iluminación navideña de casas, establecimientos comerciales y núcleos de población. La dotación presupuestaria total es de 650 euros repartidos en premios para las diferentes categorías.",
+  "paraQuien": "Autónomos, pymes, personas físicas y jurídicas titulares de establecimientos comerciales o de hostelería, así como vecinos y asociaciones.",
+  "cuantia": "Premios de hasta 200 euros según la categoría (máximo 150 euros para establecimientos comerciales).",
+  "plazo": "Desde el 11 de diciembre de 2026 hasta el 24 de diciembre de 2026.",
+  "finSolicitud": "2026-12-24",
+  "requisitos": [
+   "Presentar la solicitud de participación conforme al modelo oficial (Anexo I).",
+   "Aportar un mínimo de tres fotografías o un vídeo de máximo dos minutos de la decoración.",
+   "Mantener la decoración instalada e iluminada desde el 18 de diciembre de 2026 hasta el 6 de enero de 2027.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "navidad",
+   "comercio",
+   "hosteleria",
+   "concurso",
+   "lugo",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:00:57.174Z"
+ },
+ "iaIntentos": 0
+}

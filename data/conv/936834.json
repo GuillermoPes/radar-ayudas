@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:36.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades extraescolares con el fin de evitar la exclusión social de los niños en Sant Fost de Campsentelles. Va dirigida a familias con recursos insuficientes para el curso 2026-27. El presupuesto máximo total es de 7.000,00 €.",
+  "paraQuien": "Familias empadronadas en Sant Fost de Campsentelles con menores en edad escolar obligatoria o infantil y recursos insuficientes.",
+  "cuantia": "Máximo de 7.000,00 euros en total para la convocatoria, cubriendo de forma parcial o excepcionalmente total las cuotas de participación.",
+  "plazo": "Del 26 de octubre al 8 de noviembre de 2026.",
+  "finSolicitud": "2026-11-08",
+  "requisitos": [
+   "Estar empadronados en el municipio de Sant Fost de Campsentelles tanto el solicitante como el alumno.",
+   "El alumno debe cursar estudios de infantil, primaria o secundaria obligatoria.",
+   "Presentar la solicitud normalizada junto con la documentación obligatoria requerida.",
+   "Cumplir con los criterios socioeconómicos y baremos establecidos."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "extraescolares",
+   "sant fost",
+   "educacion",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:16:04.522Z"
+ },
  "iaIntentos": 0
 }

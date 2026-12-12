@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:43.653Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia los gastos de desplazamiento del equipo cadete femenino de balonmano para participar en una competición de ámbito nacional en Camargo, Cantabria. Está destinada de forma directa a la Asociación Deportiva Maravillas Benalmádena. La cuantía total de la subvención es de 4.544 euros.",
+  "paraQuien": "Asociación Deportiva Maravillas Benalmádena.",
+  "cuantia": "4.544,00 euros",
+  "plazo": "Del 14 de mayo de 2026 al 15 de mayo de 2026",
+  "finSolicitud": "2026-05-15",
+  "requisitos": [
+   "Presentar solicitud de subvención según modelo oficial",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "Aportar memoria detallada y justificantes de los gastos de la actividad"
+  ],
+  "tags": [
+   "deportes",
+   "transporte",
+   "balonmano",
+   "benalmadena",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:56.529Z"
+ },
  "iaIntentos": 0
 }

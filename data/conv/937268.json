@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:46.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alameda ofrece ayudas económicas a fondo perdido dirigidas a personas físicas con recursos limitados para cursar estudios de enseñanza post-obligatoria como grado universitario, máster, ciclos formativos e idiomas. La cuantía máxima varía entre 100 y 500 euros según el tipo de estudio, financiando un presupuesto total de 15.750 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y cursan estudios post-obligatorios.",
+  "cuantia": "Entre 100 y 500 euros según la modalidad de estudios.",
+  "plazo": "30 días hábiles desde la publicación de las bases en el BOP de Málaga.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el término municipal de Alameda con al menos un año de antigüedad a la fecha de la solicitud.",
+   "Estar matriculado durante el curso escolar en estudios universitarios, ciclos formativos, idiomas o máster.",
+   "No superar el umbral de renta de la unidad familiar establecido según el SMI.",
+   "Acreditar haber aprobado al menos el 50% de las asignaturas matriculadas en el curso anterior (excepto primer curso)."
+  ],
+  "tags": [
+   "becas",
+   "estudios",
+   "ayuntamiento",
+   "alameda",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:43.294Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:57.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar actividades sociales desarrolladas por asociaciones sin ánimo de lucro en el Ayuntamiento de Burela durante el ejercicio 2026. La convocatoria cuenta con un presupuesto total de 17.000 euros y un límite máximo de ayuda de 5.000 euros por entidad beneficiaria.",
+  "paraQuien": "Asociaciones sociales y entidades sin ánimo de lucro con sede o centro de trabajo en Burela.",
+  "cuantia": "Máximo de 5.000 euros por entidad.",
+  "plazo": "10 días naturales desde la publicación.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro municipal de asociaciones.",
+   "Tener domicilio social, sede territorial o centro de trabajo operativo en el Concello de Burela.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Carecer de fines de lucro y tener objetivos coincidentes con el objeto de la subvención."
+  ],
+  "tags": [
+   "social",
+   "burela",
+   "asociaciones",
+   "ayuda",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:32.978Z"
+ },
  "iaIntentos": 1
 }

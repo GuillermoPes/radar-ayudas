@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:25.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de ayudas en Andalucía financia inversiones en buques pesqueros para la eficiencia energética y la mitigación del cambio climático. Está destinada a personas físicas, jurídicas, comunidades de bienes y sociedades civiles del sector pesquero. El presupuesto máximo total para 2027 es de 80.000,00 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector de la pesca y acuicultura en Andalucía.",
+  "cuantia": "80.000,00 euros para el año 2027.",
+  "plazo": "10 días hábiles a contar a partir del día siguiente al de la publicación en el BOJA.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Ser propietaria del buque pesquero o armadora con acuerdo expreso.",
+   "Cumplir con la condición de PYME u ostentar la condición de persona física con actividad económica.",
+   "Presentar la solicitud de forma exclusivamente electrónica en los plazos establecidos.",
+   "Aportar la documentación técnica y económica exigida para la inversión en eficiencia energética."
+  ],
+  "tags": [
+   "pesca",
+   "eficiencia energética",
+   "andalucía",
+   "subvención",
+   "fempa",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:10:37.337Z"
+ },
  "iaIntentos": 0
 }

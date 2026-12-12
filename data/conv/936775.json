@@ -52,6 +52,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:46.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Puebla de Guzmán convoca subvenciones para fomentar proyectos educativos, culturales, deportivos y de ocio. Van destinadas a entidades sin ánimo de lucro y la cuantía máxima por proyecto es de 2.000 euros.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro que desarrollen actividades en Puebla de Guzmán.",
+  "cuantia": "Máximo de 2.000 euros por proyecto, dentro de un presupuesto total de 28.000 euros.",
+  "plazo": "1 mes desde la publicación del extracto de la convocatoria en el Boletín Oficial de Huelva.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como entidad o asociación sin ánimo de lucro.",
+   "Desarrollar actividades principalmente en el municipio de Puebla de Guzmán.",
+   "No recibir subvenciones nominativas del Ayuntamiento.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educacion",
+   "cultura",
+   "deporte",
+   "asociaciones",
+   "ayuntamiento",
+   "huelva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:17:05.137Z"
+ },
  "iaIntentos": 0
 }

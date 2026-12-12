@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:20.081Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica destinada a fomentar la práctica del deporte individual federado entre menores de edad empadronados en Botarell. Está dirigida a personas físicas que no desarrollan actividad económica para sufragar gastos derivados de su actividad deportiva. El presupuesto total de la convocatoria es de 300 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, destinadas a menores de edad federados en Botarell.",
+  "cuantia": "300 euros en total",
+  "plazo": "Quince días hábiles desde el inicio del plazo de presentación",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar federado en modalidad individual",
+   "Participar o estar inscrito en al menos una competición de ámbito catalán, español o internacional en 2026",
+   "Estar al corriente de las obligaciones tributarias con la Hisenda Local",
+   "No hallarse en ninguna de las prohibiciones del artículo 13 de la Ley General de Subvenciones"
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "botarell",
+   "menores",
+   "federado"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:35.419Z"
+ },
  "iaIntentos": 0
 }

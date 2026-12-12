@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:46.894Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia prácticas académicas extracurriculares en la tienda de la Universidad de Burgos para el curso 2026/2027. Está dirigida a estudiantes universitarios de la institución y ofrece una cuantía económica mensual durante el periodo de colaboración.",
+  "paraQuien": "Estudiantes matriculados en grados o másteres oficiales en la Universidad de Burgos con al menos el 50% de los créditos aprobados.",
+  "cuantia": "400 euros mensuales.",
+  "plazo": "Desde el día de publicación hasta el 3 de noviembre de 2026.",
+  "finSolicitud": "2026-11-03",
+  "requisitos": [
+   "Estar matriculado en un grado o máster oficial de la Universidad de Burgos en el curso 2026/2027.",
+   "Tener al menos el 50% de los créditos aprobados en dicha titulación.",
+   "No haber superado los 24 meses acumulados en prácticas o becas similares.",
+   "No encontrarse disfrutando de otras prácticas o ayudas con la misma finalidad."
+  ],
+  "tags": [
+   "universidad",
+   "burgos",
+   "prácticas",
+   "estudiantes",
+   "educación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:03:59.356Z"
+ },
  "iaIntentos": 0
 }

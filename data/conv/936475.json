@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:37.646Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Benidorm financia proyectos de carácter cultural organizados por asociaciones culturales locales durante el año 2026. El presupuesto total asciende a 8.000 euros, con una cuantía máxima por beneficiario de hasta 1.000 euros.",
+  "paraQuien": "Asociaciones culturales legalmente constituidas e inscritas en el Registro de Asociaciones del Ayuntamiento de Benidorm.",
+  "cuantia": "Hasta un máximo de 1.000,00 euros por beneficiario, proyecto y convocatoria.",
+  "plazo": "15 días hábiles a partir del día siguiente a la fecha de publicación en el BOP de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro de Asociaciones del Ayuntamiento de Benidorm con al menos 1 año de antigüedad.",
+   "Reflejar en sus estatutos fines relacionados con la realización, fomento o divulgación de actividades culturales.",
+   "Disponer de sede social o delegación estable, activa y abierta al público en Benidorm.",
+   "No haber sido beneficiarias de otra subvención de la concejalía de Cultura del Ayuntamiento de Benidorm en el 2026."
+  ],
+  "tags": [
+   "cultura",
+   "benidorm",
+   "subvencion",
+   "asociaciones",
+   "ayuntamiento",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:31.302Z"
+ },
  "iaIntentos": 0
 }

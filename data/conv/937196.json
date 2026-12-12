@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:56.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para centros educativos del Distrito de Latina que participen en el certamen de villancicos. Otorga un total de 1.200 euros distribuidos en tres premios para las agrupaciones corales ganadoras. Va dirigida a centros escolares públicos, concertados y privados de la zona.",
+  "paraQuien": "Centros educativos públicos, concertados y privados del Distrito de Latina.",
+  "cuantia": "1.200 euros en total (600 euros para el primer premio, 400 euros para el segundo y 200 euros para el tercero, además de placa conmemorativa).",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el BOCAM hasta el 12 de noviembre de 2026, incluido.",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "Cada centro escolar podrá presentar a concurso un único coro con un máximo de 50 voces.",
+   "El alumnado participante debe cursar Educación Primaria, ESO o Educación Básica Obligatoria en centros del Distrito de Latina.",
+   "El villancico debe incluir letra original y creativa que promueva valores de solidaridad, igualdad y respeto, con una duración máxima de cinco minutos.",
+   "Presentar la solicitud electrónicamente a través de la sede electrónica del Ayuntamiento de Madrid."
+  ],
+  "tags": [
+   "educación",
+   "certamen",
+   "villancicos",
+   "madrid",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:08:15.212Z"
+ },
  "iaIntentos": 0
 }

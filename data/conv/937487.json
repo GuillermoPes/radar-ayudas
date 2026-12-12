@@ -50,6 +50,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:32.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian los gastos de matriculación y adquisición de material didáctico para la participación del profesorado en actividades de formación permanente. Está destinada a docentes en servicio activo en centros sostenidos con fondos públicos de Extremadura y organismos dependientes, con cuantías de hasta 800 euros según el tipo de estudio o actividad.",
+  "paraQuien": "Personal docente en servicio activo en centros educativos públicos o sostenidos con fondos públicos de Extremadura.",
+  "cuantia": "Hasta 800 euros para estudios universitarios, hasta 400 euros para Formación Profesional y régimen especial, y hasta 300 euros para cursos y congresos.",
+  "plazo": "Del 2026-10-28 al 2026-11-05.",
+  "finSolicitud": "2026-11-05",
+  "requisitos": [
+   "Estar en servicio activo como personal docente en centros sostenidos con fondos públicos de Extremadura o servicios dependientes de la Consejería.",
+   "Haber realizado la actividad de formación entre el 1 de septiembre del año anterior y el 31 de agosto de 2026.",
+   "Estar en posesión del certificado de superación en el momento de presentar la solicitud.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "educacion",
+   "profesorado",
+   "extremadura",
+   "subvencion",
+   "formacion",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:03:41.957Z"
+ },
  "iaIntentos": 0
 }

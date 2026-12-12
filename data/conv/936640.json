@@ -105,6 +105,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:12.087Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a autónomos y pymes del Ayuntamiento de Valdés para apoyar su actividad económica. La convocatoria cuenta con un presupuesto total de 16.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el ámbito territorial del Ayuntamiento de Valdés.",
+  "cuantia": "Presupuesto total de la convocatoria de 16.000 euros.",
+  "plazo": "15 días naturales desde el día siguiente de su publicación en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser PYME o persona física que desarrolla actividad económica.",
+   "Estar dado de alta en los sectores subvencionables.",
+   "Desarrollar la actividad económica en el municipio de Valdés."
+  ],
+  "tags": [
+   "ayuntamiento de valdés",
+   "autónomos",
+   "pymes",
+   "subvención",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:14.367Z"
+ },
  "iaIntentos": 0
 }

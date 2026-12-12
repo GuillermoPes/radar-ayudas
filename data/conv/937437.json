@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:47.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a asociaciones educativas del Ayuntamiento de Burela para financiar la promoción de actividades de índole educativa durante el ejercicio 2026. La cuantía total máxima de la convocatoria asciende a 7.000 euros, con un límite máximo de 3.000 euros por entidad beneficiaria.",
+  "paraQuien": "Asociaciones educativas legalmente constituidas e inscritas en el registro municipal con domicilio o centro de trabajo operativo en Burela.",
+  "cuantia": "7000 euros en total, con un límite máximo de 3000 euros por entidad.",
+  "plazo": "10 días naturales desde la publicación del anuncio en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro municipal de asociaciones con sede o centro de trabajo en Burela.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT, Hacienda y la Seguridad Social.",
+   "Carecer de fines de lucro y tener objetivos coincidentes con el objeto de la subvención.",
+   "No tener pendiente de justificación ninguna ayuda anterior del Concello."
+  ],
+  "tags": [
+   "educación",
+   "asociaciones",
+   "burela",
+   "subvenciones",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:07.887Z"
+ },
  "iaIntentos": 0
 }

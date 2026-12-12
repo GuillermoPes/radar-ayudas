@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:29.657Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia parcialmente la compra de una moto de competición para el piloto Ares Aragón Aragón con el fin de facilitar su participación en el campeonato Aspar Internacional Cups 2026. La subvención asciende a 2.000,00 euros otorgados por el Ayuntamiento de Benalmádena.",
+  "paraQuien": "Piloto de motociclismo Ares Aragón Aragón empadronado en Benalmádena.",
+  "cuantia": "2.000,00 euros",
+  "plazo": "Del 2026-04-06 al 2026-04-07",
+  "finSolicitud": "2026-04-07",
+  "requisitos": [
+   "Estar empadronado en Benalmádena",
+   "Estar al corriente de obligaciones tributarias y frente a la Seguridad Social",
+   "Presentar solicitud y documentación requerida"
+  ],
+  "tags": [
+   "deportes",
+   "motos",
+   "benalmadena",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:55.179Z"
+ },
  "iaIntentos": 0
 }

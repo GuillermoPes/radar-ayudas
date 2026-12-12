@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:53.706Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Vilada financia ayudas individuales de movilidad educativa para alumnos matriculados en enseñanzas postobligatorias. El presupuesto total es de 1.200 euros para repartir entre los solicitantes que cumplan los requisitos.",
+  "paraQuien": "Alumnos residentes en el municipio de Vilada matriculados en enseñanzas postobligatorias fuera de la localidad.",
+  "cuantia": "Máximo de 350 euros por alumno y curso, dentro de un presupuesto total de 1.200 euros.",
+  "plazo": "Del 2 de noviembre de 2026 al 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar empadronado en el municipio de Vilada desde el inicio del curso escolar vigente.",
+   "Estar matriculado en estudios postobligatorios en un centro docente fuera del municipio durante el curso 2026-2027.",
+   "No ser beneficiario de las becas del Ministerio de Educación ni de otras ayudas de transporte para estudios.",
+   "Utilizar el transporte público para los desplazamientos educativos y estar al corriente de pagos con el Ayuntamiento."
+  ],
+  "tags": [
+   "educación",
+   "movilidad",
+   "transporte",
+   "becas",
+   "vilada",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:21:39.063Z"
+ },
  "iaIntentos": 0
 }

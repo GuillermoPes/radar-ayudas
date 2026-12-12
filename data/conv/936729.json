@@ -57,6 +57,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:57.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Valls para compensar los gastos de la propiedad (comunidad e IBI) a personas propietarias o usufructuarias que destinen sus viviendas a alquiler social a través de la Oficina Local d'Habitatge. Financia el 100% de las despeses justificadas según tramos de precio de alquiler y valor catastral, con un presupuesto total de 13.877,10 euros.",
+  "paraQuien": "Personas físicas o jurídicas propietarias o usufructuarias de viviendas en Valls destinadas a alquiler social.",
+  "cuantia": "El 100% de los gastos justificados de IBI y comunidad, con un importe final que oscila entre el 0,489% y el 0,978% del valor catastral según el precio por metro cuadrado del alquiler.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia de Tarragona.",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Valls.",
+   "Haber firmado el convenio correspondiente con la Oficina Local d'Habitatge por un período mínimo de 5 años.",
+   "Disponer de la cédula de habitabilidad en el momento de presentar la solicitud.",
+   "No tener la consideración de gran tenedor según la legislación vigente."
+  ],
+  "tags": [
+   "vivienda",
+   "alquiler social",
+   "valls",
+   "subvencion",
+   "ibi",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:17:56.320Z"
+ },
  "iaIntentos": 0
 }

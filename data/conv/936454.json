@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:48.653Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona a entidades locales de Soria para la contratación temporal de trabajadores desempleados destinados a la limpieza y preparación de montes resinables de propiedad municipal. La ayuda cubre hasta el 50% de los costes laborales con un límite máximo de 2.000 euros por contrato y trabajador.",
+  "paraQuien": "Entidades locales de la provincia de Soria propietarias de montes resinables autorizados.",
+  "cuantia": "Subvención del 50% del coste, con un máximo de 2.000 euros por contrato y trabajador (presupuesto total de 55.000 euros).",
+  "plazo": "Un mes a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Soria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser entidad local de la provincia propietaria de montes resinables autorizados por la Junta de Castilla y León en 2026.",
+   "Contratar a trabajadores desempleados no ocupados inscritos en el Servicio Público de Empleo.",
+   "Formalizar contratos con una duración mínima de 60 días entre el 15 de noviembre de 2026 y el 1 de marzo de 2027.",
+   "Presentar la solicitud de forma electrónica."
+  ],
+  "tags": [
+   "empleo",
+   "montes",
+   "resina",
+   "soria",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:24:24.470Z"
+ },
  "iaIntentos": 0
 }

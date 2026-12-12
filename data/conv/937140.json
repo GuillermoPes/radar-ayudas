@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:10.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Lena financia ayudas económicas municipales por un importe total de 10.000 euros para afrontar obligaciones derivadas de la titularidad de la vivienda habitual durante el ejercicio 2025. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "10.000,00 euros en total para la convocatoria.",
+  "plazo": "Un mes a contar desde el día siguiente al de la publicación de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Ser titular de la vivienda habitual",
+   "Cumplir con las bases de la ordenanza específica reguladora"
+  ],
+  "tags": [
+   "ayuntamiento de lena",
+   "vivienda habitual",
+   "ayudas sociales",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:09:21.774Z"
+ },
  "iaIntentos": 0
 }

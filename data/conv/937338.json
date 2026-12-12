@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:25.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Instituto Municipal para la Promoción de la Actividad Física y el Deporte (IMD) de Las Palmas de Gran Canaria destinadas a financiar eventos deportivos de interés general municipal. Dirigidas a entidades sin actividad económica y con un presupuesto total de convocatoria de 80.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "80.000 euros en total.",
+  "plazo": "10 días hábiles desde el siguiente a la publicación de la convocatoria en el BOP de LPGC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "El coste total del evento debe ser igual o superior a 5.000 euros.",
+   "Presentación obligatoria por medios electrónicos a través del Portal de Subvenciones del IMD.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en ninguna de las prohibiciones para obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "deportes",
+   "las palmas",
+   "subvencion",
+   "eventos",
+   "municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:06:14.696Z"
+ },
  "iaIntentos": 0
 }

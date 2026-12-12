@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:46.661Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención concedida por el Ayuntamiento de Andorra para apoyar a unidades familiares con personas celiacas o con intolerancia al gluten. Cuenta con un presupuesto total de 10.000 euros para ayudar a sufragar los costes derivados de esta condición médica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y forman parte de unidades familiares con personas celiacas o con intolerancia al gluten en Teruel.",
+  "cuantia": "Hasta agotar el presupuesto total de la convocatoria de 10.000 euros.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el BOPTE.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Formar parte de una unidad familiar en cuyo ámbito exista una o más personas celiacas o con intolerancia al gluten.",
+   "No concurrir en ninguna de las circunstancias del artículo 13 de la Ley General de Subvenciones.",
+   "Presentar la solicitud y la declaración responsable dentro del plazo establecido."
+  ],
+  "tags": [
+   "ayuntamiento de andorra",
+   "celiacos",
+   "intolerancia al gluten",
+   "teruel",
+   "ayudas sociales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:24:04.212Z"
+ },
  "iaIntentos": 0
 }

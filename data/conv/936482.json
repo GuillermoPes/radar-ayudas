@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:34.655Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia los gastos de desplazamiento del Club Triatlón Benalmádena para su participación en la Copa del Rey y de la Reina de Triatlón en Águilas, Murcia. Está dirigida a entidades deportivas sin ánimo de lucro del municipio. La cuantía total concedida asciende a 1.765,00 euros.",
+  "paraQuien": "Club Triatlón Benalmádena",
+  "cuantia": "1.765,00 euros",
+  "plazo": "Desde el 26-04-2026 hasta el 27-04-2026",
+  "finSolicitud": "2026-04-27",
+  "requisitos": [
+   "Presentar solicitud de subvención según modelo oficial",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social",
+   "Aportar estatutos, CIF y certificado de cuenta bancaria de la entidad",
+   "Presentar memoria detallada y declaración jurada de cumplimiento de requisitos"
+  ],
+  "tags": [
+   "deportes",
+   "triatlon",
+   "benalmadena",
+   "subvencion",
+   "desplazamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:17.940Z"
+ },
  "iaIntentos": 0
 }

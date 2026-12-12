@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:59.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Agoncillo para financiar gastos de matrícula, libros y material curricular en estudios postobligatorios o universitarios. Están dirigidas a estudiantes empadronados en el municipio con un mínimo de un año de antigüedad. La cuantía cubre el 80% de los gastos justificados hasta un máximo de 300, 500 o 700 euros según la etapa educativa.",
+  "paraQuien": "Alumnos empadronados en Agoncillo que cursen estudios postobligatorios o universitarios, o sus representantes legales.",
+  "cuantia": "El 80% de los gastos justificados con un máximo de 300 euros (Bachillerato, FP Grado Medio, Artes profesionales), 500 euros (FP Grado Superior, Artes superiores, EOI) y 700 euros (Estudios universitarios).",
+  "plazo": "15 días hábiles a partir del siguiente al de la publicación de la convocatoria en el BOR.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Agoncillo con un mínimo de un año de antigüedad a la fecha de publicación de la convocatoria.",
+   "Estar matriculado por primera vez en centros de enseñanzas oficiales para el curso 2026/2027.",
+   "Cumplir con los requisitos académicos mínimos exigidos para cada etapa educativa.",
+   "Estar al corriente de pagos con la Hacienda Municipal."
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "agoncillo",
+   "estudiantes",
+   "ayudas",
+   "universidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:18:04.170Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:26.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a asociaciones de mayores sin ánimo de lucro en Ribeira para financiar proyectos de acción social, dinamización y mejora de la calidad de vida realizados durante 2026. La ayuda cubre un máximo del 50% del gasto acreditado de la actividad.",
+  "paraQuien": "Asociaciones de mayores radicadas en el municipio de Ribeira.",
+  "cuantia": "Máximo de 1.500 euros y mínimo de 300 euros por entidad, hasta el 50% del gasto acreditado.",
+  "plazo": "Un mes después de la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituida como asociación sin ánimo de lucro y de mayores en Ribeira.",
+   "Cumplir con los requisitos del artículo 10 de la Ley 9/2007 de subvenciones de Galicia.",
+   "Presentar un proyecto o actividad de acción social a realizar durante el año 2026.",
+   "Aportar la documentación prevista en la ordenanza reguladora."
+  ],
+  "tags": [
+   "acción social",
+   "mayores",
+   "ribeira",
+   "subvención",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:06:17.881Z"
+ },
  "iaIntentos": 0
 }

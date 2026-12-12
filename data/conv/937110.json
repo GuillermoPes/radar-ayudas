@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:21.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar programas comunitarios de promoción del Bienestar Emocional en la Comunidad Foral de Navarra. Cuenta con un presupuesto total de 240.000 euros y está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en el sector de la salud.",
+  "cuantia": "240000 euros en total",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación de la convocatoria en el BON",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Desarrollar programas comunitarios de promoción del Bienestar Emocional",
+   "Cumplir con los plazos establecidos en la convocatoria"
+  ],
+  "tags": [
+   "bienestar emocional",
+   "navarra",
+   "salud publica",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:10:19.690Z"
+ },
  "iaIntentos": 0
 }

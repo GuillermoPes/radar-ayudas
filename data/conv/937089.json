@@ -130,6 +130,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:30.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona la participación de empresas en ferias, eventos y misiones comerciales internacionales, incluyendo una misión a Tailandia, Laos y Camboya en 2027. Está dirigida a PYMEs y autónomos de la Región de Murcia para apoyar su internacionalización y apertura de nuevos mercados. La ayuda cubre hasta 30.000 euros con una intensidad máxima del 100% de la subvención bruta.",
+  "paraQuien": "PYMEs y autónomos con actividad en la Región de Murcia de cualquier sector salvo producción primaria de pesca y acuicultura.",
+  "cuantia": "Hasta 30.000 euros de subvención bruta por beneficiario y convocatoria, con una intensidad máxima de hasta el 100%.",
+  "plazo": "Desde el día siguiente a la publicación en el BORM hasta el 2026-11-18.",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "La solicitud debe presentarse de forma obligatoria por medios electrónicos y con carácter previo a la realización de la acción.",
+   "Tener la actividad o el proyecto localizado en la Región de Murcia.",
+   "Cumplir con la condición de PYME según la normativa europea aplicable.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "murcia",
+   "internacionalizacion",
+   "ferias",
+   "misiones comerciales",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:11:10.432Z"
+ },
  "iaIntentos": 0
 }

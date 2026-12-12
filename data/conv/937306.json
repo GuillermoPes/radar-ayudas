@@ -64,6 +64,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:38.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Jumilla financia la adquisición de libros de texto y material didáctico para alumnado del segundo ciclo de educación infantil en el curso 2026/2027. Está dirigida a familias del municipio y ofrece hasta 100 euros por beneficiario con un presupuesto total de 30.000 euros.",
+  "paraQuien": "Familias del municipio con alumnado matriculado en el segundo ciclo de educación infantil.",
+  "cuantia": "100 euros máximo por beneficiario/alumno, hasta agotar el crédito presupuestario de 30.000 euros.",
+  "plazo": "Quince días hábiles a partir del día siguiente a la publicación de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener alumnado matriculado en el segundo ciclo de educación infantil en centros educativos de Jumilla.",
+   "Cumplir los requisitos descritos en el artículo 5 de las bases reguladoras.",
+   "Acreditar la documentación en la forma señalada en el artículo 8 de las bases reguladoras.",
+   "Personarse previamente en la Concejalía de Educación para la comprobación de la documentación solicitando cita previa."
+  ],
+  "tags": [
+   "educación",
+   "infantil",
+   "ayuda escolar",
+   "jumilla",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:14.229Z"
+ },
  "iaIntentos": 0
 }

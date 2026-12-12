@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:55.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Puebla de Guzmán dirigidas a estudiantes para apoyar sus estudios universitarios, postobligatorios y superiores no universitarios correspondientes al curso 2026/2027. La cuantía máxima total de la convocatoria es de 17.730 euros y se distribuye en función del nivel de estudios en curso.",
+  "paraQuien": "Estudiantes empadronados en Puebla de Guzmán que cursen estudios universitarios, bachillerato o ciclos formativos.",
+  "cuantia": "Entre 100 y 400 euros según el nivel de estudios (Bachillerato: 100 €, Grado Medio: 200 €, Grado Superior: 300 €, Universitarios: 400 €).",
+  "plazo": "1 mes desde la publicación del extracto de la convocatoria en el Boletín Oficial de Huelva.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en Puebla de Guzmán al menos durante los dos años previos a la solicitud.",
+   "Estar matriculado/a en enseñanzas universitarias de grado, estudios postobligatorios o superiores no universitarios para el curso 2026/2027.",
+   "No superar los umbrales de renta familiar establecidos en las bases.",
+   "No repetir curso."
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "ayudas",
+   "estudiantes",
+   "puebla de guzman"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:17:48.518Z"
+ },
  "iaIntentos": 0
 }

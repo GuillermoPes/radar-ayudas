@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:20.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades locales para financiar proyectos y actividades de promoción del envejecimiento saludable en la Comunidad Foral de Navarra. Cuenta con un presupuesto total de 287.400 euros para fomentar el bienestar en este colectivo.",
+  "paraQuien": "Entidades locales de Navarra que no desarrollan actividad económica.",
+  "cuantia": "287400 euros (presupuesto total de la convocatoria)",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser entidad local en la Comunidad Foral de Navarra",
+   "No desarrollar actividad económica",
+   "Presentar un proyecto de promoción del envejecimiento saludable"
+  ],
+  "tags": [
+   "navarra",
+   "salud",
+   "envejecimiento",
+   "entidades locales",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:52.028Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:18.649Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a clubes deportivos del Ayuntamiento de Burela para financiar la promoción de actividades deportivas durante el ejercicio 2026. El presupuesto total asciende a 37.000 euros y se distribuye en régimen de concurrencia competitiva según baremos de puntuación.",
+  "paraQuien": "Clubes deportivos federados con domicilio social y sede territorial en el Ayuntamiento de Burela e inscritos en el registro municipal.",
+  "cuantia": "Presupuesto total de 37.000,00 €. El importe mínimo por el que será concedida la subvención es de 300 €.",
+  "plazo": "20 días naturales desde la publicación del anuncio de las bases en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido e inscrito en el registro municipal de asociaciones con domicilio social y sede territorial en Burela.",
+   "Estar al corriente en las obligaciones tributarias con la AEAT, la Xunta de Galicia y con la Seguridad Social.",
+   "No tener pendiente de justificación ninguna ayuda anterior del Ayuntamiento, salvo prórroga concedida.",
+   "Presentar la solicitud obligatoriamente a través del registro electrónico del Ayuntamiento de Burela."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "burela",
+   "clubes deportivos",
+   "actividad fisica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:16.934Z"
+ },
  "iaIntentos": 0
 }

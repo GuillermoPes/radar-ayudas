@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:06.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas destinadas a sufragar la adquisición de material escolar para el curso 2026/2027 en enseñanzas obligatorias y postobligatorias. Van dirigidas a familias con menores recursos económicos del municipio de El Pinar de El Hierro. La cuantía total de la convocatoria asciende a 3.000,00 euros.",
+  "paraQuien": "Padres, madres, tutores legales o estudiantes mayores de edad matriculados en enseñanza obligatoria y postobligatoria.",
+  "cuantia": "Entre 30,00 € y 100,00 € por alumno/a según nivel educativo y tramo de renta familiar.",
+  "plazo": "20 días hábiles a partir del día siguiente de la publicación oficial del extracto.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Residir y estar empadronados de forma efectiva en el municipio de El Pinar de El Hierro.",
+   "Estar matriculado para el Curso Escolar 2026/2027 en centro público o concertado.",
+   "No superar el umbral de renta familiar de 50.000,00 € de IRPF anual.",
+   "Hallarse al corriente en obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "material escolar",
+   "educacion",
+   "ayuntamiento",
+   "el pinar",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:09:05.544Z"
+ },
  "iaIntentos": 0
 }

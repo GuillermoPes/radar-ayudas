@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:27.642Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda de la Diputación de Soria para sufragar costes de Seguridad Social de autónomos o trabajadores contratados en farmacias rurales. Está dirigida a titulares de oficinas de farmacia en municipios de menos de 1.000 habitantes en la provincia de Soria. La cuantía máxima es de 1.500 o 1.000 euros según la población del municipio.",
+  "paraQuien": "Trabajadores autónomos titulares de oficinas de farmacia ubicadas en municipios de menos de 1.000 habitantes de la provincia de Soria.",
+  "cuantia": "Hasta 1.500 euros para farmacias en municipios de menos de 500 habitantes y hasta 1.000 euros para municipios de entre 500 y 1.000 habitantes.",
+  "plazo": "Un mes a contar desde el día de publicación del extracto de las bases en el BOP de Soria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta como trabajador autónomo y tener domicilio fiscal en un municipio de la provincia de Soria.",
+   "Ser titular de una oficina de farmacia ubicada en un municipio de menos de 1.000 habitantes en Soria.",
+   "Cumplir con las obligaciones tributarias y de Seguridad Social exigidas.",
+   "Mantener abierto el establecimiento al menos hasta el 31 de octubre de 2026."
+  ],
+  "tags": [
+   "farmacias",
+   "soria",
+   "autónomos",
+   "rural",
+   "subvención",
+   "seguridad social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:47.270Z"
+ },
  "iaIntentos": 0
 }

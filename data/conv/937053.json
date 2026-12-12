@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:41.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alguazas convoca subvenciones dirigidas a clubes y asociaciones deportivas sin ánimo de lucro de la localidad para fomentar la promoción del deporte. La cuantía máxima total para la convocatoria es de 20.000,00 €.",
+  "paraQuien": "Clubes y asociaciones deportivas sin ánimo de lucro del municipio de Alguazas.",
+  "cuantia": "Cuantía máxima total de 20.000,00 euros prorrateada según puntuación.",
+  "plazo": "10 días naturales desde el día siguiente al de la publicación en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritos en el Registro de Asociaciones de la Región de Murcia y en el Registro Municipal de Asociaciones de Alguazas.",
+   "Estar al corriente en obligaciones tributarias con el Ayuntamiento, la Comunidad Autónoma y la Hacienda estatal.",
+   "Estar al corriente en el cumplimiento de obligaciones con la Seguridad Social.",
+   "Haber presentado de forma correcta la justificación de la subvención de ejercicios anteriores."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "alguazas",
+   "asociaciones",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:02.089Z"
+ },
  "iaIntentos": 0
 }

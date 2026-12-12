@@ -53,6 +53,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:24.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas de transporte convocadas por el Consell Comarcal de Segrià destinadas a facilitar el acceso a servicios de atención especializada. El presupuesto total asciende a 96.999,75 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en Lleida.",
+  "cuantia": "96.999,75 euros de presupuesto total",
+  "plazo": "Del 2026-10-26 al 2026-11-15",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "Pertenecer al ámbito territorial de Lleida",
+   "Ser persona física que no desarrolla actividad económica",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "transporte",
+   "discapacidad",
+   "dependencia",
+   "segrià",
+   "subvención"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:06:09.204Z"
+ },
  "iaIntentos": 0
 }

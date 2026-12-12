@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:38.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a deportistas de élite locales no profesionales de Vilamarxant para apoyar sus programas de entrenamiento y competición durante la temporada 2025-2026. El presupuesto total asciende a 3.000 euros, con una cuantía máxima por beneficiario de hasta 1.000 euros.",
+  "paraQuien": "Deportistas de élite locales, no profesionales y empadronados en Vilamarxant.",
+  "cuantia": "Máximo 1.000 euros por deportista, dentro de un presupuesto total de 3.000 euros.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Vilamarxant al menos durante el año anterior a la solicitud.",
+   "Estar en posesión de la licencia federativa o escolar en vigor y no tener consideración de deportista profesional.",
+   "Estar incluido en los listados de deportistas de élite de 2025 del Consejo Superior de Deportes o de la Generalitat Valenciana.",
+   "Haber participado en la temporada 2023/2024 en al menos una competición de ámbito autonómico o superior."
+  ],
+  "tags": [
+   "deportistas",
+   "vilamarxant",
+   "subvencion",
+   "deporte",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:16:14.568Z"
+ },
  "iaIntentos": 0
 }

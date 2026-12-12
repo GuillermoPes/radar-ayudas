@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:04.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premio para Trabajos Fin de Grado sobre Enología de la Facultad de Ciencias y Tecnologías Químicas de la Universidad de Castilla-La Mancha. Financia con un importe único de 300 euros al mejor trabajo presentado por personas físicas sin actividad económica. El plazo de presentación finalizó el 30 de octubre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "300 euros",
+  "plazo": "Del 22 al 30 de octubre de 2026",
+  "finSolicitud": "2026-10-30",
+  "requisitos": [
+   "Haber presentado un Trabajo Fin de Grado sobre Enología",
+   "Pertenecer al ámbito de la Facultad de Ciencias y Tecnologías Químicas de la UCLM",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "enología",
+   "premio",
+   "universidad",
+   "castilla la mancha",
+   "estudiantes",
+   "tfg"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:40.501Z"
+ },
  "iaIntentos": 0
 }

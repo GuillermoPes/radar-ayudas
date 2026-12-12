@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:11.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Cabildo Insular de La Palma financia proyectos sociales en el ámbito deportivo para fomentar la igualdad de género y prevenir la violencia machista. Está dirigida a mujeres deportistas y a equipos, clubes o federaciones deportivas, contando con un presupuesto total de 25.000 euros.",
+  "paraQuien": "Mujeres deportistas residentes en La Palma y equipos, clubes o federaciones deportivas sin ánimo de lucro con sede en la isla.",
+  "cuantia": "25.000,00 euros en total para la convocatoria.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Las entidades beneficiarias deben disponer de sede o delegación en la isla de La Palma o que los beneficiarios directos sean residentes en la isla.",
+   "Las mujeres deportistas deben ser residentes en la isla de La Palma y estar federadas en activo.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No encontrarse en ninguna de las prohibiciones establecidas en el artículo 13.2 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deporte",
+   "igualdad",
+   "la palma",
+   "subvencion",
+   "mujeres"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:09:27.176Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:27.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en concurrencia competitiva del Ayuntamiento de Marbella dirigida a titulares de licencias de taxi para financiar parcialmente la adquisición o adaptación de vehículos para personas con movilidad reducida (PMR). Cuenta con un presupuesto total de 56.000 euros.",
+  "paraQuien": "Titulares de licencias de taxi (serie VT) en activo en el municipio de Marbella que hayan adquirido o adaptado vehículos para PMR.",
+  "cuantia": "56.000,00 euros en total, calculada de forma individual según los puntos obtenidos por cada beneficiario.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOPMA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de licencia de taxis (VT) del Ayuntamiento de Marbella en activo.",
+   "Haber adquirido o adaptado un vehículo para PMR entre el 19/12/2022 y la finalización del plazo de solicitudes.",
+   "Cumplir las especificaciones técnicas para vehículos accesibles de la ordenanza municipal.",
+   "Estar al corriente de obligaciones tributarias con la AEAT, la Seguridad Social y el Ayuntamiento de Marbella."
+  ],
+  "tags": [
+   "taxi",
+   "movilidad reducida",
+   "marbella",
+   "transporte",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:14:55.142Z"
+ },
  "iaIntentos": 0
 }

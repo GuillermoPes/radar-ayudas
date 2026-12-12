@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:04.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Salamanca convoca 4 becas para la realización de prácticas académicas externas dirigidas a estudiantes universitarios con discapacidad. Financia la empleabilidad y futuro profesional mediante una cuantía total de 2.000 euros por beca distribuida en tres pagos.",
+  "paraQuien": "Estudiantes con discapacidad de la Universidad de Salamanca.",
+  "cuantia": "2.000 euros brutos por beca.",
+  "plazo": "Desde el 21 de octubre de 2026 hasta el 22 de noviembre de 2026.",
+  "finSolicitud": "2026-11-22",
+  "requisitos": [
+   "Estar correctamente inscrito como participante del Programa en la web de Fundación ONCE.",
+   "Tener una discapacidad reconocida igual o superior al 33%.",
+   "Ser estudiante de titulaciones oficiales de Grado o Máster durante el curso 2026-2027.",
+   "No mantener relación contractual de tipo laboral o de prestación de servicios con ninguna entidad."
+  ],
+  "tags": [
+   "becas",
+   "discapacidad",
+   "universidad",
+   "prácticas",
+   "empleabilidad",
+   "salamanca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:13:45.240Z"
+ },
  "iaIntentos": 0
 }

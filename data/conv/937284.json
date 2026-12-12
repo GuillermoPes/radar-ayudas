@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:44.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Ordizia convoca subvenciones para financiar programas curriculares, extraescolares y de conciliación en centros escolares y asociaciones de padres y madres. El presupuesto total es de 130.000 euros y la cuantía máxima se calcula en función del número de alumnos del centro.",
+  "paraQuien": "Centros escolares y asociaciones de padres y madres de Ordizia.",
+  "cuantia": "130.000,00 € en total, limitada la cantidad máxima por centro según su número de alumnos.",
+  "plazo": "Siete días a partir del día siguiente al de la publicación en el Boletín Oficial de Gipuzkoa hasta el 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No mantener deudas o sanciones tributarias en periodo ejecutivo con el Ayuntamiento de Ordizia.",
+   "Presentar solicitud mediante registro electrónico.",
+   "En caso de asociaciones, estar inscritas en el Registro de Asociaciones."
+  ],
+  "tags": [
+   "educacion",
+   "conciliacion",
+   "subvencion",
+   "ordizia",
+   "gipuzkoa",
+   "extraescolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:35.565Z"
+ },
  "iaIntentos": 0
 }

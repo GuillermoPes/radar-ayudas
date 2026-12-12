@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:19.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas subvenciones del Instituto de Salud Pública y Laboral de Navarra financian proyectos de entidades sociales orientados a la promoción del envejecimiento saludable. Cuentan con un presupuesto total de 225.200 euros y están dirigidas a personas jurídicas que no desarrollan actividad económica en la Comunidad Foral de Navarra.",
+  "paraQuien": "Personas jurídicas sin actividad económica en Navarra.",
+  "cuantia": "225.200 euros en total",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación de la convocatoria en el BON",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Desarrollar proyectos para la promoción del envejecimiento saludable",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "salud",
+   "envejecimiento",
+   "navarra",
+   "entidades sociales",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:10:11.776Z"
+ },
  "iaIntentos": 0
 }

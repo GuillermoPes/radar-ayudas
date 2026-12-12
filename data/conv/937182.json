@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:00.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Les Cabanyes ofrece becas y ayudas individuales para la adquisición de libros, material, salidas escolares y práctica deportiva durante el curso 2026-2027. Van destinadas a personas físicas empadronadas en el municipio que cumplan con los requisitos socioeconómicos establecidos. El presupuesto total de la convocatoria asciende a 2.000 euros.",
+  "paraQuien": "Personas físicas no desarrolladoras de actividad económica y familias empadronadas en Les Cabanyes.",
+  "cuantia": "Hasta 250 euros para secundaria y porcentajes de hasta el 75% según baremo y modalidad.",
+  "plazo": "Del 1 de noviembre de 2026 al 30 de noviembre de 2026",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar empadronado en el municipio de Les Cabanyes desde enero de 2026.",
+   "No superar el límite de renta per cápita y contar con unos ahorros máximos de 9.000 euros por miembro.",
+   "Estar escolarizado en centros educativos públicos o realizar una actividad deportiva justificada.",
+   "No recibir otra ayuda por el mismo concepto de otras administraciones."
+  ],
+  "tags": [
+   "becas escolares",
+   "ayudas deportivas",
+   "les cabanyes",
+   "educación",
+   "subvención municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:08:36.525Z"
+ },
  "iaIntentos": 0
 }

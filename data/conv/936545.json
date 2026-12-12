@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:20.053Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso financia la adquisición del cartel oficial de la Fiesta del Corpus Christi 2027 de Ponteareas mediante un premio único. Está dirigido a personas físicas mayores de edad y otorga una cuantía de 1.000 euros al diseño ganador.",
+  "paraQuien": "Personas físicas mayores de 18 años que participen de forma individual.",
+  "cuantia": "1.000,00 euros",
+  "plazo": "Desde el día siguiente de la publicación en el BOP hasta el 22 de noviembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-11-22",
+  "requisitos": [
+   "Ser persona física mayor de 18 años.",
+   "Presentar un máximo de dos obras originales, inéditas y sin uso de inteligencia artificial.",
+   "Incluir obligatoriamente los textos especificados en las bases sobre la festividad.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias."
+  ],
+  "tags": [
+   "concurso",
+   "cartel",
+   "corpus christi",
+   "ponteareas",
+   "cultura",
+   "diseño"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:19.597Z"
+ },
  "iaIntentos": 0
 }

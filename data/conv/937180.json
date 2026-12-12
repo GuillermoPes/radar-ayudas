@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:01.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Polinyà convoca subvenciones plurianuales (2026-2027) destinadas a financiar inversiones de entidades, divididas en dos líneas: obras de adecuación o mejora y adquisición de equipamiento inventariable. El presupuesto total asciende a 33.000 euros, cubriendo un máximo del 80 por ciento del coste del proyecto.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades del municipio.",
+  "cuantia": "Hasta 33.000 euros en total (máximo 20.000 euros para la línea de obras y 13.000 euros para la línea de equipamiento), sin superar el 80 por ciento del coste del proyecto.",
+  "plazo": "Del 26 de octubre de 2026 al 9 de noviembre de 2026.",
+  "finSolicitud": "2026-11-09",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la seguridad social.",
+   "Presentar la solicitud acompañada de la documentación requerida en las bases reguladoras.",
+   "Incluir un pronunciamiento expreso respecto a la autorización para que el Ayuntamiento obtenga acreditaciones tributarias de forma directa.",
+   "Realizar la inversión dentro del periodo de ejecución establecido entre el 1 de enero de 2026 y el 31 de diciembre de 2027."
+  ],
+  "tags": [
+   "subvencion",
+   "inversion",
+   "polinya",
+   "obres",
+   "equipament",
+   "ajuntament"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:08:43.288Z"
+ },
  "iaIntentos": 0
 }

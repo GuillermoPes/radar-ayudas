@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:16.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia los gastos de explotación y mantenimiento de las salas de exhibición cinematográfica ubicadas en Canarias para garantizar su actividad cultural. Está dirigida a personas físicas o jurídicas titulares o gestoras de dichos cines, con un presupuesto total de 265.625,00 euros. La cuantía máxima por beneficiario es de 35.000 euros calculada mediante una cantidad fija e importe por pantalla.",
+  "paraQuien": "Titulares y gestores de salas y complejos cinematográficos establecidos en Canarias.",
+  "cuantia": "265.625,00 euros en total, con un límite máximo de 35.000 euros por beneficiario.",
+  "plazo": "15 días hábiles a partir del día siguiente a la publicación de la Orden en el Boletín Oficial de Canarias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio fiscal en España y contar con un cine o complejo cinematográfico operativo en Canarias.",
+   "Estar dado de alta en el epígrafe 963.1 del Impuesto de Actividades Económicas (IAE).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber desarrollado una programación continua y estable durante al menos los 12 meses anteriores a la convocatoria."
+  ],
+  "tags": [
+   "cine",
+   "canarias",
+   "cultura",
+   "subvencion",
+   "exhibicion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:41.950Z"
+ },
  "iaIntentos": 0
 }

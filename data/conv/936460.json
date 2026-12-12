@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:45.647Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Roquetas de Mar convoca el XII Concurso de Fotografía 'Jesús de Perceval' 2026, centrado en la temática 'La belleza de lo imperfecto'. Está dirigido a personas mayores de 18 años, tanto profesionales como aficionados, ofreciendo tres premios económicos de 1.000, 600 y 300 euros.",
+  "paraQuien": "Personas mayores de 18 años, profesionales o aficionados a la fotografía.",
+  "cuantia": "1.000 € para el primer premio, 600 € para el segundo y 300 € para el tercero.",
+  "plazo": "Del 1 al 15 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Ser mayor de 18 años.",
+   "Presentar una fotografía en formato digital JPG con resolución mínima de 3.500 píxeles en el lado más largo.",
+   "Enviar la obra junto con la ficha de inscripción a través de Wetransfer al correo indicado.",
+   "Declarar estar al corriente de tributos y ser el autor de la obra."
+  ],
+  "tags": [
+   "fotografia",
+   "cultura",
+   "concurso",
+   "roquetas de mar",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:24:00.917Z"
+ },
  "iaIntentos": 0
 }

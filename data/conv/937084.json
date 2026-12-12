@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:32.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención de concurrencia competitiva destinada a financiar proyectos de promoción y educación afectivo-sexual en Navarra. Cuenta con un presupuesto total de 240.000 euros para entidades que no desarrollan actividad económica. El plazo de presentación es de 15 días hábiles desde el día siguiente a su publicación.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "240.000 euros (presupuesto total de la convocatoria)",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación en el Boletín Oficial",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Presentar el proyecto de promoción y educación afectivo-sexual",
+   "Cumplir los plazos de solicitud establecidos"
+  ],
+  "tags": [
+   "navarra",
+   "salud",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:11:22.495Z"
+ },
  "iaIntentos": 0
 }

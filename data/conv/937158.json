@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:08.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones destinadas a los clubes deportivos de la isla de Tenerife que participen en categorías absolutas de competiciones oficiales no profesionales de ámbito nacional para la temporada 2026/2027. El presupuesto total asciende a 3.950.000 euros para apoyar la actividad deportiva federada de la región.",
+  "paraQuien": "Clubes deportivos de la isla de Tenerife que participan en categorías absolutas de competiciones oficiales no profesionales de ámbito nacional.",
+  "cuantia": "3.950.000,00 euros",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación en el BOP Santa Cruz",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "Ser club deportivo de la isla de Tenerife",
+   "Participar en categorías absolutas de competiciones oficiales no profesionales de ámbito nacional",
+   "Temporada 2026/2027"
+  ],
+  "tags": [
+   "deportes",
+   "tenerife",
+   "subvencion",
+   "clubes",
+   "nacional"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:09:12.869Z"
+ },
  "iaIntentos": 0
 }

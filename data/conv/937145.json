@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:09.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia los mejores trabajos de fin de grado y fin de máster sobre sostenibilidad y economía circular en el sector del plástico realizados por estudiantes. Financia un importe total de 1.750 euros distribuido en varios premios y menciones para fomentar la investigación universitaria.",
+  "paraQuien": "Estudiantes o graduados de titulaciones oficiales con trabajos sobre sostenibilidad y economía circular en el sector del plástico.",
+  "cuantia": "1.750 euros en total (primer premio de 1.000 euros, segundo de 500 euros, tercero de 250 euros y 5 menciones honoríficas).",
+  "plazo": "Hasta el 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Haber presentado el TFG o TFM durante los cursos 2024-2025 o 2025-2026.",
+   "Obtener una puntuación igual o superior a 8.0 en la valoración del trabajo.",
+   "Que el trabajo no haya sido premiado con anterioridad por esta cátedra."
+  ],
+  "tags": [
+   "premios",
+   "universidad",
+   "sostenibilidad",
+   "plastico",
+   "economia circular",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:09:18.247Z"
+ },
  "iaIntentos": 0
 }

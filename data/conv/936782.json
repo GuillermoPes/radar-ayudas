@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:43.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Rivas-Vaciamadrid convoca subvenciones destinadas a personas deportistas individuales para financiar su actividad deportiva. El presupuesto total asciende a 12.000 euros y va dirigido a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas deportistas individuales en Rivas-Vaciamadrid",
+  "cuantia": "12000 euros",
+  "plazo": "10 dias hábiles desde la publicacion",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Rivas Vaciamadrid con la antigüedad mínima exigida",
+   "Estar en posesión de licencia federativa en vigor",
+   "Haber obtenido los resultados requeridos en competiciones oficiales",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social"
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "rivas vaciamadrid",
+   "ayudas",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:16:46.769Z"
+ },
  "iaIntentos": 0
 }

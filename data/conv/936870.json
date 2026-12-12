@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:26.873Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona el sobrecoste extraordinario en alimentación animal para explotaciones ganaderas extensivas o semiextensivas en Aragón afectadas por incendios forestales. Está dirigida a titulares de explotaciones de ovino, caprino, bovino y equino con superficies pastables dañadas. El presupuesto total de la ayuda es de 550.000 euros.",
+  "paraQuien": "Titulares de explotaciones ganaderas en régimen extensivo o semiextensivo en Aragón con superficies pastables afectadas por incendios.",
+  "cuantia": "Se determina según el grado de afección, unidades de ganado mayor (UGM) y período indemnizable, con un límite máximo de 50.000 euros por beneficiario.",
+  "plazo": "Diez días hábiles siguientes a la publicación de la orden.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro General de Explotaciones Ganaderas (REGA) antes de la publicación de la orden.",
+   "Tener superficies de pastoreo afectadas por los incendios en los municipios incluidos en el Anexo I.",
+   "Haber declarado las parcelas en la solicitud conjunta de la PAC 2026.",
+   "Disponer de las autorizaciones administrativas obligatorias para la actividad antes de la convocatoria."
+  ],
+  "tags": [
+   "ganadería",
+   "incendios",
+   "aragón",
+   "subvención",
+   "pastos",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:14:49.979Z"
+ },
  "iaIntentos": 0
 }

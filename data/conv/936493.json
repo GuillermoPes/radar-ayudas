@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:30.643Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia el transporte tutelado de personas con discapacidad intelectual vecinas de Burlada que se trasladan diariamente a centros ocupacionales. Cuenta con un presupuesto total de 3.500 euros y está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y residentes en Burlada con discapacidad intelectual.",
+  "cuantia": "3.500 euros en total para la convocatoria.",
+  "plazo": "15 días naturales a partir de su publicación en el BON.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser vecino o vecina de Burlada.",
+   "Presentar discapacidad intelectual.",
+   "Realizar traslados diarios a Centros Ocupacionales."
+  ],
+  "tags": [
+   "transporte",
+   "discapacidad",
+   "burlada",
+   "ayudas sociales",
+   "centros ocupacionales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:00.394Z"
+ },
  "iaIntentos": 0
 }

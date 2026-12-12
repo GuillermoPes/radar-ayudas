@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:43.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian con 5.000 euros por caballo o yegua beneficiario el fomento de la cría, selección y doma de caballos de silla. Van dirigidas a profesionales en ganadería de Extremadura que cumplan los requisitos de participación en concursos hípicos. El presupuesto total de la convocatoria es de 75.000 euros.",
+  "paraQuien": "Profesionales en ganadería de la Comunidad Autónoma de Extremadura titulares de caballos y yeguas de silla.",
+  "cuantia": "5.000 euros por cada caballo o yegua beneficiario.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener identificados todos los animales objetos de la ayuda conforme a la normativa vigente.",
+   "Cumplir con la legislación exigible en materia de bienestar animal, higiene y medio ambiente.",
+   "Estar dado de alta en explotaciones de Extremadura (BADIGEX) desde el nacimiento del animal.",
+   "Haber obtenido un mínimo de 2 puntos en los concursos de las disciplinas previstas entre el 29 de septiembre de 2025 y el 4 de octubre de 2026."
+  ],
+  "tags": [
+   "ganaderia",
+   "caballos",
+   "extremadura",
+   "subvencion",
+   "doma",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:06.960Z"
+ },
  "iaIntentos": 0
 }

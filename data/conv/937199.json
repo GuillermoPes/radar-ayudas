@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:55.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Finestrat convoca subvenciones económicas destinadas a deportistas individuales para reconocer los méritos y resultados deportivos obtenidos en competiciones oficiales durante el año 2025. Las ayudas cuentan con una dotación presupuestaria total de 27.000 euros y una cuantía máxima individual de hasta 4.500 euros.",
+  "paraQuien": "Personas físicas que practiquen un deporte individual y estén empadronadas en Finestrat.",
+  "cuantia": "Máximo 4.500 euros por beneficiario, con un presupuesto total de 27.000 euros.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia de Alicante",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Finestrat en la fecha de finalización del plazo de solicitudes y de forma ininterrumpida durante el año anterior.",
+   "Haber participado durante 2025 en al menos una competición oficial en modalidad individual.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "deportistas",
+   "subvencion",
+   "finestrat",
+   "competicion",
+   "deporte",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:08:11.432Z"
+ },
  "iaIntentos": 0
 }

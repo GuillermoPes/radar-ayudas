@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:34.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Huétor Vega financia proyectos culturales, educativos y de igualdad de oportunidades realizados por asociaciones y colectivos. La línea cuenta con un presupuesto total de 30.000 euros para el ejercicio 2026. La ayuda cubre un porcentaje del presupuesto solicitado con un límite máximo de 8.000 euros por entidad.",
+  "paraQuien": "Asociaciones y clubes culturales y sociales sin ánimo de lucro inscritos en el Registro municipal de asociaciones de Huétor Vega.",
+  "cuantia": "Hasta un máximo del 80% de lo solicitado, con un límite de 8.000 euros por entidad.",
+  "plazo": "10 días hábiles a partir de la publicación de la convocatoria.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar inscrito en el Registro municipal de asociaciones de Huétor Vega.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Presentar la solicitud mediante medios electrónicos en la sede del Ayuntamiento."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento",
+   "subvencion",
+   "asociaciones",
+   "huetor vega",
+   "granada"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:11:33.279Z"
+ },
  "iaIntentos": 0
 }

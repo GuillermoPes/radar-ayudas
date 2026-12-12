@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:02.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Aspe para la financiación parcial de plazas en el Centro de Día \"El Puente\" para personas con diversidad funcional. El crédito presupuestario máximo es de 6.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y familias con personas con diversidad funcional en Aspe.",
+  "cuantia": "Máximo de 6.000 euros en total para la convocatoria.",
+  "plazo": "Un mes a contar a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Cumplir con los requisitos establecidos en el artículo 2 de la Ordenanza reguladora.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "No estar incurso en las prohibiciones previstas en el artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Aportar la documentación requerida incluyendo libro de familia y resolución de plaza o informe de alta."
+  ],
+  "tags": [
+   "ayuntamiento de aspe",
+   "diversidad funcional",
+   "centro de dia",
+   "social",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:08:47.922Z"
+ },
  "iaIntentos": 0
 }

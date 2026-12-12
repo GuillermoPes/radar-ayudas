@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:16.898Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso convocado por el Ayuntamiento de Alcantarilla financia con cheques regalo de hasta 400 euros las actuaciones artísticas de jóvenes de hasta 20 años en modalidades como voz, baile o magia. Está dirigido a personas físicas empadronadas que participen de forma individual o en grupo. La cuantía total de los premios asciende a 1300 euros.",
+  "paraQuien": "Personas físicas de hasta 20 años empadronadas en Alcantarilla.",
+  "cuantia": "Premios en cheques regalo desde 50 hasta 400 euros.",
+  "plazo": "Hasta el 2 de diciembre de 2026.",
+  "finSolicitud": "2026-12-02",
+  "requisitos": [
+   "Tener hasta 20 años de edad.",
+   "Estar empadronado en Alcantarilla (al menos un miembro en caso de grupos).",
+   "Presentar inscripción y vídeo de la actuación por correo electrónico.",
+   "La duración de la actuación no debe superar los 5 minutos."
+  ],
+  "tags": [
+   "cultura",
+   "concurso",
+   "alcantarilla",
+   "premios",
+   "jovenes",
+   "navidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:09:57.352Z"
+ },
  "iaIntentos": 0
 }

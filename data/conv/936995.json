@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:55.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Rosselló para financiar actividades e iniciativas en ámbitos como bienestar social, cultura, deportes, medio ambiente, educación y promoción económica. Está dirigida a entidades y asociaciones sin ánimo de lucro y cuenta con un presupuesto total de 31.400 euros.",
+  "paraQuien": "Entidades y asociaciones legalmente constituidas y sin finalidad de lucro.",
+  "cuantia": "Importe máximo total de la convocatoria de 31.400,00 euros.",
+  "plazo": "Fins el 15 de novembre de 2026",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "Estar legalmente constituidas, sin finalidad de lucro e inscritas en los registros de asociaciones municipal y de la Generalitat de Catalunya.",
+   "Tener la junta directiva actualizada y con el mandato en vigor inscrita en el registro oficial.",
+   "Estar al corriente de las obligaciones fiscales con la AEAT y la Seguridad Social.",
+   "Estar al corriente de los justificantes económicos de proyectos subvencionados en convocatorias anteriores."
+  ],
+  "tags": [
+   "subvencion",
+   "rossello",
+   "promocioneconomica",
+   "cultura",
+   "deportes",
+   "bienestarsocial"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:55.052Z"
+ },
  "iaIntentos": 0
 }

@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:20.236Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda premia al mejor expediente académico de Educación Secundaria Obligatoria (ESO) en el municipio de Botarell. Está dirigida a estudiantes con un aprovechamiento excelente y una nota media igual o superior a 8 puntos. El premio consiste en una cuantía única de 300 euros.",
+  "paraQuien": "Alumnos que hayan finalizado la ESO con excelencia académica en Botarell.",
+  "cuantia": "300,00 euros",
+  "plazo": "Quince días hábiles desde el día siguiente al de la publicación del extracto en el BOPT",
+  "finSolicitud": null,
+  "requisitos": [
+   "Hayan finalizado sus estudios de ESO al final del curso 2025-2026.",
+   "Hayan obtenido en sus estudios de ESO una nota media igual o superior a 8 puntos en el conjunto de todos los cursos (de 1º a 4º).",
+   "Acrediten haber nacido en el municipio de Botarell o estar empadronados en este como mínimo con una antigüedad anterior al comienzo del curso académico 2025-2026.",
+   "Estar al corriente de sus obligaciones tributarias con la Hacienda Local y cumplir los requisitos del artículo 13 de la Ley 38/2003."
+  ],
+  "tags": [
+   "educacion",
+   "eso",
+   "premio",
+   "excelencia",
+   "botarell",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:39.646Z"
+ },
  "iaIntentos": 0
 }

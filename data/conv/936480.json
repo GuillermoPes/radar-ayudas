@@ -74,6 +74,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:35.646Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de Soria financia obras de rehabilitación, eficiencia energética y accesibilidad en viviendas municipales dentro del Plan Soria 2026. Cuenta con un presupuesto total de 200.000 euros para los ayuntamientos de la provincia. Está dirigida exclusivamente a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Ayuntamientos y personas jurídicas que no desarrollan actividad económica en la provincia de Soria.",
+  "cuantia": "Hasta agotar el presupuesto total de la convocatoria de 200.000 euros.",
+  "plazo": "Un mes a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer al ámbito territorial de Soria.",
+   "Realizar obras de rehabilitación integral, parcial, eficiencia energética o accesibilidad en viviendas.",
+   "No desarrollar actividad económica.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "vivienda",
+   "rehabilitacion",
+   "soria",
+   "ayuntamientos",
+   "eficiencia energetica",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:21.743Z"
+ },
  "iaIntentos": 0
 }

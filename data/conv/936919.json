@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:17.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención en especie concedida por el Ayuntamiento de Irun para participar en el curso de monitor/a de tiempo libre infantil y juvenil 2026-2027. Está dirigida a jóvenes de Irun para facilitar su empleabilidad en el sector del ocio y tiempo libre. La cuantía se corresponde con el valor íntegro de la actividad formativa.",
+  "paraQuien": "Jóvenes nacidos entre 1996 y 2009 empadronados en Irun.",
+  "cuantia": "Subvención en especie equivalente al valor de la actividad formativa.",
+  "plazo": "5 días hábiles desde el día siguiente de la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en Irun antes del 1 de septiembre de 2026.",
+   "Haber nacido entre 1996 y 2009, ambos incluidos.",
+   "Tener un nivel de euskera adecuado para seguir y participar en las clases.",
+   "No haber sido condenado/a mediante sentencia firme por delitos contra la libertad e indemnidad sexuales."
+  ],
+  "tags": [
+   "juventud",
+   "formación",
+   "ocio",
+   "irun",
+   "empleabilidad",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:14:29.650Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:35.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Gibraleón convoca ayudas económicas dirigidas a fomentar el consumo local entre la juventud a través de la moneda local \"pantucoins\". Cuenta con un presupuesto total de 10.000 euros para beneficiar a personas físicas empadronadas mediante la adquisición de productos y servicios en comercios adheridos.",
+  "paraQuien": "Personas físicas jóvenes empadronadas en Gibraleón de entre 18 y 35 años.",
+  "cuantia": "Importe máximo de 20 euros por beneficiario.",
+  "plazo": "Diez días naturales desde el siguiente a la publicación de las bases en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en Gibraleón con una antelación mínima de 2 años a la fecha de publicación de las bases.",
+   "Tener una edad comprendida entre 18 y 35 años durante el año 2026.",
+   "Presentar la solicitud correspondiente mediante el Anexo I en el Registro o Sede Electrónica del Ayuntamiento.",
+   "En caso de haber sido beneficiario/a en la campaña anterior, haber recogido, gastado y justificado íntegramente el importe."
+  ],
+  "tags": [
+   "comercio local",
+   "gibraleon",
+   "juventud",
+   "subvencion",
+   "pantucoins"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:11:41.974Z"
+ },
  "iaIntentos": 0
 }

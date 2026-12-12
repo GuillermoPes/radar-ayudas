@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:24.887Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria destina subvenciones en régimen de concurrencia competitiva para inversiones a bordo de buques pesqueros y equipos individuales en Andalucía con el fin de mejorar la higiene, la salud, la seguridad y las condiciones de trabajo. La cuantía total máxima asciende a 100.000,00 euros para el año 2027.",
+  "paraQuien": "Personas físicas, jurídicas, comunidades de bienes, sociedades civiles propietarias o armadoras de buques pesqueros, o personas pescadoras a pie.",
+  "cuantia": "100.000,00 euros para 2027",
+  "plazo": "10 días hábiles",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Ser propietario o armador del buque pesquero con puerto base en Andalucía, o pescador a pie.",
+   "Presentar la solicitud de forma exclusivamente electrónica con firma válida.",
+   "Aportar la documentación específica para inversiones a bordo y equipos individuales exigida en las bases.",
+   "Cumplir con los requisitos y obligaciones establecidos en la normativa reguladora del FEMPA."
+  ],
+  "tags": [
+   "pesca",
+   "andalucia",
+   "subvencion",
+   "higiene",
+   "seguridad",
+   "fempa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:10:31.588Z"
+ },
  "iaIntentos": 0
 }

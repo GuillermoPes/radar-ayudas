@@ -1,0 +1,78 @@
+{
+ "id": "948254",
+ "slug": "convocatoria-anticipada-2027-de-subvenciones-a-particulares-asociaciones-y-948254",
+ "titulo": "CONVOCATORIA ANTICIPADA 2027 DE SUBVENCIONES A PARTICULARES, ASOCIACIONES Y FUNDACIONES PARA PROYECTOS CULTURALES",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de la publicación extracto BOPA",
+ "textoFin": "20 días hábiles a partir de la publicacion extract",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 154000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa-disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2017-06114&p_r_p_di",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948254",
+ "documentos": [
+  {
+   "id": "1575160",
+   "nombre": "06. Res. Convocatoria ASOCIACIONES IR 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575160"
+  }
+ ],
+ "ingestadoEn": "2026-12-12T20:56:16.962Z",
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de actividades culturales de interés regional, acciones de formación y movilidad en el Principado de Asturias. Está dirigida a particulares y entidades sin ánimo de lucro para cubrir parcialmente los costes de sus proyectos. La cuantía varía desde cantidades fijas para formación y movilidad hasta un máximo de 6.000 euros según la valoración técnica.",
+  "paraQuien": "Particulares, fundaciones culturales privadas y asociaciones que realicen proyectos culturales en Asturias.",
+  "cuantia": "Hasta 6.000 euros para actividades culturales de interés regional y cuantías fijas entre 600 y 2.000 euros para formación y movilidad.",
+  "plazo": "20 días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar un proyecto detallado y presupuesto equilibrado.",
+   "Obtener una puntuación mínima de 51 puntos en la valoración.",
+   "No superar la ayuda solicitada el 50% del presupuesto total del proyecto."
+  ],
+  "tags": [
+   "cultura",
+   "subvencion",
+   "asturias",
+   "formacion",
+   "arte",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:01:40.273Z"
+ },
+ "iaIntentos": 0
+}

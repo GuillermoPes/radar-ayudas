@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:23.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sant Joan de Vilatorrada financia proyectos y actividades deportivas realizadas en 2026 por asociaciones. El presupuesto total destinado al deporte asciende a 5.500 euros dentro de un importe global de 13.475 euros.",
+  "paraQuien": "Asociaciones locales de Sant Joan de Vilatorrada.",
+  "cuantia": "Máximo de 5.500,00 € para la línea de deportes.",
+  "plazo": "Del 26 de octubre al 8 de noviembre de 2026.",
+  "finSolicitud": "2026-11-08",
+  "requisitos": [
+   "Ser una entidad jurídica sin actividad económica en Sant Joan de Vilatorrada.",
+   "Presentar solicitud y documentación en el Registro Electrónico del Ayuntamiento.",
+   "Obtener una puntuación mínima de 25 puntos en la valoración.",
+   "Realizar actividades y proyectos deportivos durante el año 2026."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "asociaciones",
+   "sant joan de vilatorrada",
+   "barcelona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:52.935Z"
+ },
  "iaIntentos": 0
 }

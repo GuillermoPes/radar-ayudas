@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:51.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia servicios de asistencia técnica y consultoría para mejorar la gestión, digitalización y sostenibilidad en empresas de economía social del País Vasco. Está dirigida a cooperativas, sociedades laborales y sus asociaciones. Las cuantías varían según el tipo de actuación, cubriendo generalmente entre el 50% y el 75% del coste con límites máximos específicos.",
+  "paraQuien": "Cooperativas, sociedades laborales y entidades asociativas de economía social en el País Vasco.",
+  "cuantia": "Hasta el 75% o 50% del coste de la actuación según la tipología, con límites máximos que van desde 3.000 hasta 25.000 euros por entidad beneficiaria (o hasta 30.000 euros en solicitudes conjuntas para entidades asociativas).",
+  "plazo": "Un mes desde el día siguiente al de la publicación de la orden en el Boletín Oficial del País Vasco.",
+  "finSolicitud": "2026-11-05",
+  "requisitos": [
+   "Desarrollar la actividad principal en la Comunidad Autónoma del País Vasco.",
+   "Contar con asesoramiento de una entidad de consultoría externa reconocida.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir con los límites de empleo y antigüedad establecidos según el tipo de actuación."
+  ],
+  "tags": [
+   "economia social",
+   "cooperativas",
+   "asistencia tecnica",
+   "digitalizacion",
+   "pais vasco",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:36.817Z"
+ },
  "iaIntentos": 0
 }

@@ -61,6 +61,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:36.653Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos artísticos mediante una residencia y proyecto site-specific en la Casa de las Chirimías. Está dirigida a personas físicas y pymes del sector cultural con un presupuesto total de 2.000 euros.",
+  "paraQuien": "Personas físicas y pymes que desarrollan actividad en el sector cultural.",
+  "cuantia": "2.000 euros",
+  "plazo": "Del 22 de octubre de 2026 al 6 de noviembre de 2026 a las 19:00 horas.",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Cumplir con los requisitos de la convocatoria competitiva.",
+   "Desarrollar una actividad relacionada con el sector cultural.",
+   "Respetar las normas de uso y conservación del espacio histórico asignado."
+  ],
+  "tags": [
+   "arte",
+   "cultura",
+   "residencia",
+   "granada",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:26.269Z"
+ },
  "iaIntentos": 0
 }

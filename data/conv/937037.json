@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:45.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la realización del certificado de profesionalidad de formación básica para celadores dentro del proyecto Laboris-Helmántica en Salamanca. Está dirigida a personas en situación de desempleo y vulnerabilidad para mejorar su empleabilidad con una duración de 150 horas. No otorga una cuantía monetaria directa a los participantes, sino que cubre la acción formativa gratuita.",
+  "paraQuien": "Personas físicas desempleadas y empadronadas en Salamanca capital.",
+  "cuantia": "Acción formativa gratuita (presupuesto total de la convocatoria 6.052,50 euros).",
+  "plazo": "20 días naturales contados a partir del siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrita como persona desempleada en las Oficinas de Empleo de Castilla y León en Salamanca.",
+   "Estar empadronado en Salamanca capital.",
+   "Presentar la solicitud en el Registro General Municipal del Ayuntamiento de Salamanca o por vía telemática.",
+   "Aportar la documentación acreditativa como DNI, tarjeta de demandante de empleo e informe de vida laboral."
+  ],
+  "tags": [
+   "formación",
+   "celadores",
+   "salamanca",
+   "empleo",
+   "fse+"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:10.125Z"
+ },
  "iaIntentos": 0
 }

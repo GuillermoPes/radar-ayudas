@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:51.652Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda directa financia el desplazamiento del Grupo Alpino Benalmádena para participar en el Campeonato de España de Carreras de Montaña por Clubes. La subvención asciende a 2.500 euros y está dirigida a esta entidad sin ánimo de lucro en el municipio de Benalmádena.",
+  "paraQuien": "Grupo Alpino Benalmádena",
+  "cuantia": "2.500 euros",
+  "plazo": "Del 19 de abril de 2026 al 20 de abril de 2026",
+  "finSolicitud": "2026-04-20",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "Presentar la solicitud de subvención según el Modelo 1",
+   "Aportar memoria detallada del objeto de la subvención",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario"
+  ],
+  "tags": [
+   "deportes",
+   "benalmádena",
+   "subvención directa",
+   "carreras de montaña",
+   "desplazamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:24:32.014Z"
+ },
  "iaIntentos": 0
 }

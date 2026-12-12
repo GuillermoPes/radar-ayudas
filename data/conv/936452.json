@@ -79,6 +79,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:49.656Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian actuaciones de eficiencia energética en edificios existentes del sector terciario en la Comunidad Foral de Navarra. Están dirigidas a grandes empresas, pymes y personas físicas que desarrollan actividad económica. El presupuesto total de la convocatoria es de 2.774.994,50 euros.",
+  "paraQuien": "Autónomos, pymes y grandes empresas que realizan actividades económicas en el sector terciario en Navarra.",
+  "cuantia": "2.774.994,50 euros de presupuesto total.",
+  "plazo": "Desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra hasta el 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Desarrollar una actividad económica perteneciente a los sectores admitidos.",
+   "Realizar las actuaciones de eficiencia energética en edificios existentes del sector terciario.",
+   "Ubicarse en la Comunidad Foral de Navarra."
+  ],
+  "tags": [
+   "eficiencia energética",
+   "navarra",
+   "pymes",
+   "autónomos",
+   "subvención",
+   "edificios"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:24:27.090Z"
+ },
  "iaIntentos": 0
 }

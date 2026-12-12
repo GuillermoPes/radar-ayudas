@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:02.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas económicas del Ayuntamiento de Agoncillo para financiar parcialmente la adquisición de libros de texto y materiales curriculares en educación infantil, primaria y secundaria. Va dirigida a familias empadornadas en el municipio con alumnos matriculados en dichos estudios. La cuantía cubre el 80% del coste justificado con un límite máximo de 120 euros para infantil y primaria, y 240 euros para secundaria.",
+  "paraQuien": "Padres, madres, tutores o representantes legales de alumnos matriculados en estudios obligatorios y empadronados en Agoncillo.",
+  "cuantia": "El 80% del coste justificado mediante facturas, con un máximo de 120,00 euros para Educación Infantil y Primaria, y 240,00 euros para Educación Secundaria Obligatoria.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronados en el municipio de Agoncillo con una antelación mínima ininterrumpida de doce meses.",
+   "Alumnos matriculados por primera vez en los cursos objeto de la ayuda en centros autorizados.",
+   "No haber incurrido en absentismo escolar durante el curso anterior.",
+   "Haber adquirido previamente a la solicitud los libros y materiales curriculares objeto de la ayuda."
+  ],
+  "tags": [
+   "educación",
+   "ayudas escolares",
+   "libros de texto",
+   "agoncillo",
+   "la rioja",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:18:32.621Z"
+ },
  "iaIntentos": 0
 }

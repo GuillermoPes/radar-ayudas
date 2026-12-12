@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:03.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Loja convoca subvenciones en concurrencia competitiva para el año 2026 destinadas a fomentar el deporte, apoyar escuelas deportivas, competiciones oficiales, organización de eventos y deportistas individuales. El presupuesto total asciende a 23.000 euros.",
+  "paraQuien": "Clubes deportivos, asociaciones deportivas, personas físicas o jurídicas organizadoras de eventos y deportistas individuales empadronados en Loja.",
+  "cuantia": "Importe total máximo de 23.000,00 euros distribuido en cuatro líneas específicas.",
+  "plazo": "20 días naturales a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Granada.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido e inscrito en el registro correspondiente o empadronado en Loja según proceda.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones públicas.",
+   "Disponer de licencia federativa en vigor cuando sea exigible para la modalidad."
+  ],
+  "tags": [
+   "deporte",
+   "subvenciones",
+   "loja",
+   "ayudas",
+   "clubes",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:13:41.655Z"
+ },
  "iaIntentos": 0
 }

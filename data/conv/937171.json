@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:03.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia becas para los participantes en los talleres de empleo de atención sociosanitaria a personas en el domicilio en Mairena del Aljarafe. Está dirigida a personas físicas que no desarrollan actividad económica, con un presupuesto total de 75.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "75.000 euros en total para el conjunto de becas.",
+  "plazo": "Del 27 de octubre de 2026 al 5 de noviembre de 2026.",
+  "finSolicitud": "2026-11-05",
+  "requisitos": [
+   "Reunir los requisitos exigidos en las bases de la convocatoria.",
+   "Presentar la solicitud junto con la documentación indicada en la cláusula 5 de las bases.",
+   "Autorizar al Ayuntamiento de Mairena del Aljarafe a recabar los datos de empadronamiento."
+  ],
+  "tags": [
+   "empleo",
+   "sociosanitaria",
+   "becas",
+   "mairena del aljarafe",
+   "sevilla",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:08:51.027Z"
+ },
  "iaIntentos": 0
 }

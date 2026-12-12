@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:38.643Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia los gastos de desplazamiento del equipo infantil femenino de balonmano del AD Maravillas para asistir a la fase final del Campeonato de España en Sagunto. Está destinada a esta entidad deportiva sin ánimo de lucro mediante concesión directa. La cuantía asciende a 3.672,80 euros.",
+  "paraQuien": "Asociación Deportiva Maravillas Benalmádena.",
+  "cuantia": "3.672,80 euros",
+  "plazo": "Del 27/05/2026 al 28/05/2026",
+  "finSolicitud": "2026-05-28",
+  "requisitos": [
+   "Presentar la solicitud conforme al Modelo 1 y la memoria detallada.",
+   "Aportar declaración jurada y certificados de estar al corriente con Hacienda y Seguridad Social.",
+   "Disponer de CIF y estatutos de la entidad.",
+   "Acreditar la titularidad de la cuenta bancaria."
+  ],
+  "tags": [
+   "deportes",
+   "transporte",
+   "balonmano",
+   "benalmádena",
+   "subvención directa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:34.558Z"
+ },
  "iaIntentos": 0
 }

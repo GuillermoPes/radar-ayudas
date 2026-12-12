@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:57.173Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Onil convoca subvenciones destinadas a asociaciones y entidades deportivas para financiar las escuelas deportivas municipales en el municipio. La cuantía total asciende a 23.000 euros repartidos en concurrencia competitiva según el número de alumnos.",
+  "paraQuien": "Asociaciones y entidades deportivas con personalidad jurídica que desarrollen escuelas deportivas en Onil.",
+  "cuantia": "23.000,00 euros en total, asignados proporcionalmente según el número de alumnos de hasta 16 años.",
+  "plazo": "15 días hábiles a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido e inscrito en el registro de asociaciones correspondiente.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Aportar documento que acredite el número de licencias federativas, pertenencia a la liga escolar o seguro deportivo.",
+   "Presentar la solicitud y la documentación justificativa de los gastos mediante el Registro Electrónico del Ayuntamiento de Onil."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "onil",
+   "escuelas deportivas",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:17:53.161Z"
+ },
  "iaIntentos": 0
 }

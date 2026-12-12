@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:06.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Granada convoca ayudas para apoyar la movilidad académica de doctorandos que realizan su tesis en régimen de cotutela internacional con universidades del Sur Global. La subvención financia costes de viaje, seguros obligatorios y gastos de alojamiento en la UGR hasta un máximo de seis meses. El presupuesto total de la convocatoria asciende a 12.034,80 euros.",
+  "paraQuien": "Estudiantes de doctorado en régimen de cotutela internacional procedentes de países del Sur Global especificados en la convocatoria.",
+  "cuantia": "Hasta 1.000 euros para viajes, hasta 147,40 euros para seguros y hasta 800 euros mensuales para alojamiento durante un máximo de 6 meses. Presupuesto total máximo de 12.034,80 €.",
+  "plazo": "Del 22 de octubre de 2026 al 5 de noviembre de 2026",
+  "finSolicitud": "2026-11-05",
+  "requisitos": [
+   "Estar matriculadas en el curso 2026/2027 en régimen de cotutela internacional en la UGR y en una universidad del Sur Global.",
+   "Comenzar la estancia en la UGR para la que se solicita la ayuda en el curso 2026/2027.",
+   "No haber completado, a la fecha de fin de plazo de solicitudes, los 6 meses de estancia en la UGR en el marco de la cotutela.",
+   "No encontrarse incursa en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "doctorado",
+   "movilidad",
+   "cotutela",
+   "internacional",
+   "granada",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:18:54.235Z"
+ },
  "iaIntentos": 0
 }

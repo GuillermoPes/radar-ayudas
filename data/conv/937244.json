@@ -51,6 +51,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:49.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Manlleu financia actuaciones en el ámbito del deporte de interés público y social. Cuenta con un presupuesto total de 35.000 euros destinado a entidades y personas que cumplan los requisitos establecidos.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica.",
+  "cuantia": "35000 euros",
+  "plazo": "Del 16/05/2026 al 30/05/2026",
+  "finSolicitud": "2026-05-30",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Realizar actuaciones de interés público y social que complementen la competencia municipal",
+   "Utilizar los modelos específicos obligatorios de solicitud",
+   "Presentar la solicitud en el Registro General del Ayuntamiento"
+  ],
+  "tags": [
+   "deporte",
+   "manlleu",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:51.860Z"
+ },
  "iaIntentos": 0
 }

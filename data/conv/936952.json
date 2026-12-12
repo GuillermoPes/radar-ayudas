@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:09.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención para financiar la adquisición e instalación de mini-aerogeneradores destinados al autoconsumo en viviendas ubicadas en la isla de La Palma. Está dirigida a personas físicas propietarias de dichos inmuebles y cubre hasta el 75 por ciento de la inversión, con un límite máximo de 3.000 euros.",
+  "paraQuien": "Personas físicas propietarias de viviendas en la isla de La Palma.",
+  "cuantia": "Hasta el 75 por ciento de la inversión subvencionable, con un máximo de 3.000,00 euros por beneficiario.",
+  "plazo": "15 días hábiles desde el día siguiente de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona física propietaria de una vivienda ubicada en la isla de La Palma.",
+   "Instalar un mini-aerogenerador nuevo de potencia nominal igual o inferior a 5 kW con marcado CE.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Ejecutar la instalación mediante empresas instaladoras autorizadas."
+  ],
+  "tags": [
+   "energías renovables",
+   "autoconsumo",
+   "la palma",
+   "subvención",
+   "vivienda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:14:06.433Z"
+ },
  "iaIntentos": 0
 }

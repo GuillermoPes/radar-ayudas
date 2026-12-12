@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:49.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Alcalá de Henares financia material escolar y equipamiento electrónico para escolares en situación de desventaja socioeconómica. Va dirigida a centros escolares sostenidos con fondos públicos de la localidad. El presupuesto total asciende a 60.000 euros.",
+  "paraQuien": "Centros escolares sostenidos con fondos públicos de Alcalá de Henares.",
+  "cuantia": "Hasta 60.000 euros en total, con importes máximos por alumno según nivel educativo (de 100 a 200 euros).",
+  "plazo": "20 días hábiles a contar desde el día siguiente al registro en la BDNS.",
+  "finSolicitud": "2026-11-19",
+  "requisitos": [
+   "Estar adherido al programa Accede de la Comunidad de Madrid.",
+   "Contar con escolares en situación de desventaja socioeconómica con necesidades de material didáctico no cubiertas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente de pago con el Ayuntamiento de Alcalá de Henares."
+  ],
+  "tags": [
+   "educación",
+   "material escolar",
+   "alcalá de henares",
+   "ayudas escolares",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:17:15.976Z"
+ },
  "iaIntentos": 0
 }

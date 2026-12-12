@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:07.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda de pago único destinada a familias para financiar la adquisición de regalos, juguetes, material didáctico y vestuario para la festividad de Navidad de sus hijos. Se convocan un total de 18 subvenciones con un importe individual de 125 euros por menor beneficiario.",
+  "paraQuien": "Familias empadronadas en Fene con hijos menores de 16 años o mayores con discapacidad que cumplan los requisitos económicos.",
+  "cuantia": "125 euros por menor beneficiario, hasta un máximo de 18 subvenciones.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de edad o menor emancipado y convivir con hijos de 0 a 16 años o mayores con discapacidad.",
+   "Estar empadronado en el Concello de Fene con una antigüedad mínima de tres meses.",
+   "Cumplir con las condiciones económicas de renta per cápita y límites de ingresos familiares.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayudas",
+   "navidad",
+   "fene",
+   "familias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:18:58.164Z"
+ },
  "iaIntentos": 0
 }

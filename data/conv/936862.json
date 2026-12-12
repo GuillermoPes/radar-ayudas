@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:28.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Piñor ofrece subvenciones de apoyo a la natalidad, adopción y tutela para personas físicas. Está destinada a menores nacidos, adoptados o cuya tutela se haya constituido entre el 1 de enero de 2024 y el 30 de septiembre de 2026. El presupuesto total de la convocatoria es de 2.500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "No especificado",
+  "plazo": "Desde la publicación del extracto en el Boletín Oficial de la Provincia de Ourense hasta el 13 de noviembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar empadronado/a en el Ayuntamiento de Piñor con una antigüedad mínima e ininterrumpida de 1 año inmediatamente anterior a la solicitud.",
+   "Que el menor que causa el derecho a la ayuda esté inscrito en el Padrón de habitantes del Ayuntamiento de Piñor.",
+   "Cumplir los requisitos establecidos en el artículo 13 de la Ley 38/2003, General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "natalidad",
+   "adopcion",
+   "ayuntamiento",
+   "piñor",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:15:00.887Z"
+ },
  "iaIntentos": 0
 }

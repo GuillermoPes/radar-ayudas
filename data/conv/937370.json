@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:13.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Yecla dirigida a AMPAS y a la FAMPA local para fomentar la participación de las familias en la educación y el éxito escolar. El presupuesto total asciende a 32.300 euros, con cuantías máximas variables según el tipo de centro.",
+  "paraQuien": "Asociaciones de Madres y Padres de Alumnos (AMPA) y Federación Local (FAMPA) de Yecla.",
+  "cuantia": "Máximo de 32.300,00 € en total (hasta 2.000 € para Colegios e Institutos, 250 € para Escuelas Infantiles, 750 € para Centro de Atención Temprana y 300 € para la FAMPA).",
+  "plazo": "10 días hábiles a contar desde el siguiente al de la publicación de la convocatoria en el B.O.R.M.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Entidades y Asociaciones.",
+   "Estar inscritas en el Registro de Asociaciones de Alumnos y Padres de Alumnos de la Consejería de Educación.",
+   "Ser asociaciones de colegios, institutos, escuelas infantiles, centro de atención temprana o federación de Yecla."
+  ],
+  "tags": [
+   "educacion",
+   "ampas",
+   "ayuntamiento",
+   "yecla",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:23.920Z"
+ },
  "iaIntentos": 0
 }

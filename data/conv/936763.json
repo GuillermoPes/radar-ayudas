@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:50.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para el 27º Concurso de Fotografía de Les Terres de l'Ebre, dirigido a personas físicas aficionadas o profesionales de la fotografía. El presupuesto total de la convocatoria es de 4.175 euros distribuidos en 15 premios en diferentes categorías.",
+  "paraQuien": "Personas físicas aficionadas o profesionales de la fotografía.",
+  "cuantia": "Hasta 400 euros por premio, con una dotación total de 4.175 euros.",
+  "plazo": "Hasta el 8 de enero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Presentar un máximo de cuatro fotografias originales e inéditas.",
+   "Formato digital JPG o JPEG con resolución de 300 ppp.",
+   "No se admiten imágenes generadas mediante inteligencia artificial.",
+   "Aportar fotocopia del DNI/NIF y datos de contacto."
+  ],
+  "tags": [
+   "fotografia",
+   "cultura",
+   "premios",
+   "deltebre",
+   "ametlla de mar",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:17:18.381Z"
+ },
  "iaIntentos": 0
 }

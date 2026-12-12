@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:22.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades locales de Canarias para financiar la gestión integral de ferias de empleo y fomentar la intermediación laboral. La ayuda cubre hasta el 100% del coste del proyecto con un límite máximo de 15.000 euros por proyecto.",
+  "paraQuien": "Ayuntamientos, mancomunidades de municipios y cabildos insulares de la Comunidad Autónoma de Canarias.",
+  "cuantia": "Hasta el 100% del coste total del proyecto, con un límite máximo de 15.000,00 € por proyecto.",
+  "plazo": "15 días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Canarias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser ayuntamiento, mancomunidad de municipios o cabildo insular de la Comunidad Autónoma de Canarias.",
+   "Cumplir con las obligaciones tributarias estatales, autonómicas y con la Seguridad Social.",
+   "No encontrarse en ninguna de las circunstancias impeditivas del artículo 13 de la Ley General de Subvenciones.",
+   "Presentar un proyecto que incluya plan de trabajo, espacios, medios técnicos y previsión de inserción."
+  ],
+  "tags": [
+   "empleo",
+   "canarias",
+   "ferias",
+   "subvencion",
+   "entidades locales",
+   "intermediacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:06:04.067Z"
+ },
  "iaIntentos": 0
 }

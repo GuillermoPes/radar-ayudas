@@ -1,0 +1,81 @@
+{
+ "id": "948272",
+ "slug": "exp-9687-2026-convocatoria-para-la-concesion-en-regimen-de-concurrencia-948272",
+ "titulo": "EXP. 9687/2026.- CONVOCATORIA PARA LA CONCESIÓN, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DE LOS PREMIOS DEL XXXVII CERTAMEN LITERARIO \"VILLA DE ALMORADÍ\", ANUALIDAD 2026.",
+ "organo": "AYUNTAMIENTO DE ALMORADÍ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-12",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación del extracto de la convocatoria en el B.O.P. de Alicante.",
+ "textoFin": "Finalizará el 23 de diciembre de 2026.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90.3",
+   "nombre": "Actividades de apoyo a la creación artística y a las artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [],
+ "presupuesto": 1500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://almoradi.sedelectronica.es/board/",
+ "urlSede": "www.almoradi.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948272",
+ "documentos": [
+  {
+   "id": "1575242",
+   "nombre": "DECRETO1 2026-4416 [Resolución PR_2026_4540 - Aprobación convocatoria premios XXXVII Certamen literario Villa de Almoradí].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575242"
+  },
+  {
+   "id": "1575243",
+   "nombre": "Anexo I solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575243"
+  },
+  {
+   "id": "1575244",
+   "nombre": "Bases reguladoras concesion premios certamen literario Villa de Almoradi.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575244"
+  }
+ ],
+ "ingestadoEn": "2026-12-12T20:56:12.956Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Almoradí convoca el XXXVII Certamen Literario 'Villa de Almoradí' para premiar obras en prosa de temática libre en lengua castellana. Va dirigido a personas físicas mayores de edad y cuenta con un presupuesto total de 1.500 euros distribuidos en dos premios.",
+  "paraQuien": "Personas físicas mayores de edad, de nacionalidad española o extranjera.",
+  "cuantia": "Primer Premio de 1.000 euros y diploma; Accésit de 500 euros y diploma.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP de Alicante hasta el 23 de diciembre de 2026.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Obras originales, inéditas y escritas en lengua castellana con temática libre.",
+   "Extensión máxima de 3 folios A4 a una cara (letra Arial 9-12, interlineado 1,5 o doble).",
+   "Presentar máximo 3 trabajos por autor acompañados de soporte digital y plica cerrada.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "premio literario",
+   "relato corto",
+   "cultura",
+   "almoradí",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:01:30.514Z"
+ },
+ "iaIntentos": 0
+}

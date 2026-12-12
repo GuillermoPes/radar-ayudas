@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:28.639Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas para estudios universitarios, de formación profesional, artísticos y de postgrado dirigidas a familias desfavoredcidas de Ceuta. Las cuantías varían desde los 800 euros hasta los 9.000 euros según el tipo de estudios y modalidad.",
+  "paraQuien": "Personas físicas residentes en Ceuta matriculadas en determinadas enseñanzas oficiales que cumplan umbrales de renta.",
+  "cuantia": "Entre 800 y 9.000 euros según el tipo de enseñanza.",
+  "plazo": "15 días hábiles a partir de la publicación del extracto en BOCCE (5 días para ayudas extraordinarias).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener nacionalidad española o de la UE (con sustentadores trabajando en España en este último caso).",
+   "Estar matriculado en las enseñanzas subvencionadas.",
+   "Residir en Ceuta.",
+   "No superar los umbrales económicos establecidos."
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "estudios",
+   "ceuta",
+   "universidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:51.753Z"
+ },
  "iaIntentos": 0
 }

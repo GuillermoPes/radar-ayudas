@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:53.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de ayudas económicas directas de pago único destinadas a familias en dificultades económicas con menores a cargo para cubrir gastos ordinarios como alimentación, sanidad o vivienda. La cuantía global es de 60.000 euros y se prevé otorgar en torno a 800 euros por familia beneficiaria.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, integradas en unidades familiares con menores a cargo en la Mancomunidad de Cangas de Onís, Amieva y Onís.",
+  "cuantia": "En torno a 800,00 euros por familia.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de 18 años o menor emancipado y convivir con hijos menores a cargo.",
+   "Estar empadronados en alguno de los municipios de la Mancomunidad de Cangas de Onís, Amieva y Onís con una antigüedad mínima de seis meses.",
+   "La renta anual de la unidad familiar no debe superar los límites establecidos en función del Salario Mínimo Interprofesional.",
+   "Justificar fehacientemente los gastos de ayudas de emergencia anteriores de la Mancomunidad en caso de haber sido beneficiario."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "familias",
+   "emergencia social",
+   "asturias",
+   "cangas de onis",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:59.615Z"
+ },
  "iaIntentos": 0
 }

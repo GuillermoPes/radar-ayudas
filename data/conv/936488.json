@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:32.647Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del concurso municipal de decoración navideña de balcones y ventanas en Alfafar para el ejercicio 2026. Financia con premios económicos la ornamentación navideña exterior para fomentar la participación ciudadana y el embellecimiento urbano. Cuenta con un presupuesto total de 1.600 euros.",
+  "paraQuien": "Personas físicas empadronadas en Alfafar que no desarrollen actividad económica.",
+  "cuantia": "Premios de 100€ a 400€ según categoría y posición, más una mención especial de 50€.",
+  "plazo": "Del 9 al 25 de noviembre de 2026",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Estar empadronado en el municipio de Alfafar.",
+   "Presentar la solicitud y la documentación requerida dentro del plazo establecido.",
+   "Disponer de cuenta bancaria donde la persona participante sea titular o esté autorizada.",
+   "Entregar el documento fotográfico y cumplir con las fechas de montaje y exposición."
+  ],
+  "tags": [
+   "navidad",
+   "alfafar",
+   "concurso",
+   "balcones",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:11.745Z"
+ },
  "iaIntentos": 0
 }

@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:15.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Haro lanza la campaña de bonos \"Lo Mejor de Haro Otoño 2026\" para dinamizar el comercio y la hostelería local mediante descuentos directos a los consumidores. Los establecimientos comerciales y autónomos adheridos recibirán el reembolso de los bonos aplicados en sus ventas. El presupuesto total de la convocatoria asciende a 15.000 euros.",
+  "paraQuien": "Autónomos y PYMES del sector comercial y de servicios con establecimiento en Haro.",
+  "cuantia": "15.000 euros en total, con bonos de 10 euros de descuento.",
+  "plazo": "Del 29 de octubre de 2026 al 7 de noviembre de 2026 para la adhesión de los establecimientos.",
+  "finSolicitud": "2026-11-07",
+  "requisitos": [
+   "Estar ubicado en el municipio de Haro.",
+   "Estar dado de alta como autónomo o PYME en los epígrafes CNAE subvencionables.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Estar previamente inscrito en el Programa LO MEJOR DE HARO."
+  ],
+  "tags": [
+   "comercio",
+   "bonos consumo",
+   "haro",
+   "autónomos",
+   "ayudas locales",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:35.935Z"
+ },
  "iaIntentos": 0
 }

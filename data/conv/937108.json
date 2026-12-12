@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:22.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Lasarte-Oria financia programas de actividades culturales durante el año 2026. Va dirigida a PYMEs y personas físicas que desarrollan actividad económica en el ámbito cultural. El presupuesto total asignado es de 10.705,80 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector cultural.",
+  "cuantia": "10.705,80 euros en total para la convocatoria.",
+  "plazo": "30 días a partir del día siguiente al de la publicación en el Boletín Oficial de Gipuzkoa (BOG).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividades en el ámbito de la promoción y difusión cultural.",
+   "Presentar la solicitud dentro del plazo establecido tras la publicación en el BOG.",
+   "Cumplir con las bases reguladoras de la convocatoria del Ayuntamiento de Lasarte-Oria."
+  ],
+  "tags": [
+   "cultura",
+   "subvencion",
+   "lasarte-oria",
+   "gipuzkoa",
+   "actividades culturales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:10:24.130Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:32.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones de la Diputación Provincial de Ávila dirigida a municipios de hasta 1.000 habitantes para financiar proyectos de inversión en infraestructuras y servicios municipales. El presupuesto total máximo aportado por la diputación es de 532.234,91 euros bajo el Fondo de Cohesión Territorial.",
+  "paraQuien": "Municipios de la provincia de Ávila con población inferior o igual a 1.000 habitantes.",
+  "cuantia": "Hasta 532.234,91 euros en total por parte de la Diputación, con cofinanciación de la Junta y el ayuntamiento correspondiente.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a un municipio de la provincia de Ávila con población igual o inferior a 1.000 habitantes.",
+   "Presentar la solicitud mediante Modelo I, II, III y IV en la sede electrónica de la Diputación Provincial.",
+   "Destinar los proyectos de inversión a actuaciones subvencionables como agua, pavimentación, alumbrado o eficiencia energética.",
+   "Cumplir con las obligaciones de cofinanciación mínima por parte del ayuntamiento."
+  ],
+  "tags": [
+   "ayuda local",
+   "inversión municipal",
+   "ávila",
+   "infraestructuras",
+   "cohesión territorial",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:15:46.794Z"
+ },
  "iaIntentos": 0
 }

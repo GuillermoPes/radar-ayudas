@@ -44,6 +44,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:57.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica municipal en régimen de concurrencia competitiva destinada a premiar el Concurso de Calabazas Decoradas de Halloween 2026. Cuenta con un presupuesto total de 300 euros y está dirigida a personas físicas que no desarrollan actividad económica en Alicante.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "300 euros de presupuesto total",
+  "plazo": "Desde el 2026-10-21 hasta el 2026-10-30",
+  "finSolicitud": "2026-10-30",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Participar en el Concurso de Calabazas Decoradas de Halloween 2026"
+  ],
+  "tags": [
+   "ayuntamiento de dolores",
+   "halloween",
+   "alicante",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:13:02.417Z"
+ },
  "iaIntentos": 0
 }

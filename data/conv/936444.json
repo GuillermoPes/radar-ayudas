@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:52.660Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación Provincial de Soria convoca subvenciones destinadas al fomento de la natalidad y el apoyo a las familias residentes en la provincia. Financia con un pago único de 775 euros (ampliable hasta 1.000 euros) por cada nacimiento, adopción o acogimiento permanente de menores de seis años ocurrido en 2025. La ayuda se abona mediante una tarjeta prepago para adquirir productos en establecimientos de Soria.",
+  "paraQuien": "Progenitores o tutores residentes en la provincia de Soria con hijos nacidos, adoptados o en acogimiento en 2025.",
+  "cuantia": "775 euros de pago único, ampliable hasta 1.000 euros según disponibilidad presupuestaria.",
+  "plazo": "Del 24 de octubre de 2026 al 23 de noviembre de 2026.",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Haber tenido un hijo o formalizado adopción o acogimiento permanente de un menor de 6 años entre el 1 de enero y el 31 de diciembre de 2025.",
+   "Estar empadronado y residir de forma ininterrumpida en cualquier municipio de la provincia de Soria.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "natalidad",
+   "soria",
+   "ayudas",
+   "familias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:24:36.091Z"
+ },
  "iaIntentos": 0
 }

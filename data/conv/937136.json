@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:12.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sevilla financia ayudas en especie consistentes en servicios de transporte en autobús para actividades de ocio dirigidas a la población infantil y juvenil. Está destinada a entidades sin ánimo de lucro inscritas en el registro municipal que realicen viajes con pernoctación fuera de la ciudad. El presupuesto total asignado es de 48.950 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro inscritas en el Registro Municipal de Entidades Ciudadanas de Sevilla.",
+  "cuantia": "48.950 euros en presupuesto total (ayuda en especie de servicio de transporte en autobús).",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el BOP de Sevilla hasta el 30 de noviembre de 2026, con una antelación mínima de 10 días naturales respecto a la fecha del viaje.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Entidades Ciudadanas del Ayuntamiento de Sevilla.",
+   "Realizar actividades dirigidas a niños, niñas, adolescentes o jóvenes entre 3 y 30 años durante 2026.",
+   "Presentar un proyecto de la actividad conforme al anexo correspondiente.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "transporte",
+   "juventud",
+   "ocio",
+   "sevilla",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:09:35.416Z"
+ },
  "iaIntentos": 0
 }

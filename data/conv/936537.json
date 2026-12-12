@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:21.652Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Castilla-La Mancha convoca el premio Hackathon dirigido a estudiantes para desarrollar soluciones innovadoras a retos del paciente rural. Se conceden tres premios económicos para los mejores proyectos presentados por equipos de entre cinco y siete miembros.",
+  "paraQuien": "Estudiantes de grado, máster o doctorado de universidades de la alianza COLOURS.",
+  "cuantia": "Dotación total de 2.500 euros distribuida en primer premio (1.250 €), segundo (750 €) y tercer premio (500 €).",
+  "plazo": "Del 15 de julio de 2026 al 16 de octubre de 2026.",
+  "finSolicitud": "2026-10-16",
+  "requisitos": [
+   "Ser estudiante de grado, máster o doctorado de Universidades COLOURS.",
+   "Acreditar afiliación a una universidad participante.",
+   "Inscribirse en el evento a través de la aplicación LEAD.",
+   "Formar equipos de entre cinco y siete miembros."
+  ],
+  "tags": [
+   "hackathon",
+   "uclm",
+   "salud",
+   "innovacion",
+   "estudiantes",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:24.035Z"
+ },
  "iaIntentos": 0
 }

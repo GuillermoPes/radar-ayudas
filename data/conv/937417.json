@@ -58,6 +58,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:54.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda municipal financia los estudios musicales cursados en la Escuela de Música de L'Alqueria de la Comtessa durante el curso 2025/2026. Está dirigida a estudiantes o tutores legales que hayan completado el curso completo y se encuentren al corriente de sus obligaciones fiscales. Las cuantías varían entre 60 y 120 euros según el tipo de clases.",
+  "paraQuien": "Estudiantes de la Escuela de Música de L'Alqueria de la Comtessa o sus tutores legales.",
+  "cuantia": "De 60 a 120 euros por alumno según el tipo de estudios musicales.",
+  "plazo": "Un mes a partir de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber completado el curso completo en la escuela de música del municipio.",
+   "Estar al corriente de pago con el Ayuntamiento y no tener cuotas pendientes en la escuela.",
+   "No ser beneficiario de otras ayudas públicas o privadas para la misma finalidad."
+  ],
+  "tags": [
+   "musica",
+   "educacion",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:21.223Z"
+ },
  "iaIntentos": 0
 }

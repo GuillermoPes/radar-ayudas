@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:40.820Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Albacete para financiar la formación orientada a la obtención de permisos de conducción profesionales y el certificado de aptitud profesional (CAP). Está dirigida a personas físicas empadronadas en el municipio para favorecer su inserción laboral en el sector del transporte. La cuantía máxima alcanza hasta los 800 euros según la modalidad solicitada.",
+  "paraQuien": "Personas físicas empadronadas en el municipio de Albacete que no desarrollan actividad económica.",
+  "cuantia": "Hasta 800 euros para permisos de conducción profesionales junto con el CAP, y hasta 600 euros únicamente para el certificado CAP.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP Albacete hasta el 25 de noviembre de 2026.",
+  "finSolicitud": "2026-11-25",
+  "requisitos": [
+   "Estar empadronado ininterrumpidamente en el municipio de Albacete al menos 6 meses antes de la publicación de la convocatoria y hasta el pago.",
+   "Cumplir con los requisitos del Reglamento General de Conductores y la normativa reguladora del CAP.",
+   "Realizar la formación y el pago de los costes entre el 1 de enero de 2025 y el 25 de noviembre de 2026.",
+   "Cursar la formación en escuelas de conductores autorizadas colaboradoras ubicadas en Albacete desde al menos el 1 de enero de 2025."
+  ],
+  "tags": [
+   "transporte",
+   "permiso conducir",
+   "cap",
+   "albacete",
+   "empleo",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:21:31.769Z"
+ },
  "iaIntentos": 0
 }

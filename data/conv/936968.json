@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:05.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas para estancias de movilidad internacional y de formación de profesorado para estudiantes universitarios en Cataluña. Ofrece un importe máximo de 1.800 euros por beneficiario para cubrir gastos derivados de estancias académicas presenciales en otros países.",
+  "paraQuien": "Estudiantes de universidades catalanas seleccionados para estancias de movilidad internacional.",
+  "cuantia": "Máximo de 1.800 euros por persona beneficiaria (200 euros mensuales hasta seis meses, más 600 euros adicionales para el complemento de la Euroregión si procede).",
+  "plazo": "Un mes a partir del día siguiente de la publicación en el Diari Oficial de la Generalitat de Catalunya (DOGC).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de los requisitos exigidos para obtener la condición de persona beneficiaria.",
+   "Haber sido seleccionado para una estancia académica de movilidad presencial con reconocimiento académico.",
+   "Presentar la solicitud de manera telemática a través de la sede electrónica junto con la documentación requerida.",
+   "Aportar la credencial de la universidad de origen y el expediente académico correspondiente."
+  ],
+  "tags": [
+   "movilidad internacional",
+   "estudiantes",
+   "universidad",
+   "cataluña",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:13:49.905Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:19.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia planes municipales de prevención de adicciones en la Comunidad Foral de Navarra. Cuenta con un presupuesto total de 350.000 euros y está destinada a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "350000 euros",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Desarrollar un plan municipal de prevención de adicciones"
+  ],
+  "tags": [
+   "navarra",
+   "prevencion",
+   "adicciones",
+   "salud",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:48.015Z"
+ },
  "iaIntentos": 0
 }

@@ -58,6 +58,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:56.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Moixent convoca premios al rendimiento académico para el curso 2025-2026. Esta ayuda financia el reconocimiento al esfuerzo educativo de los estudiantes con un presupuesto total de 8.375 euros. Está destinada a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Estudiantes que han completado sus estudios con mayor esfuerzo.",
+  "cuantia": "8.375,00 euros en total.",
+  "plazo": "10 días hábiles a contar desde el siguiente al de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber completado los estudios con mayor esfuerzo",
+   "Obtener un reconocimiento oficial",
+   "No desarrollar actividad económica"
+  ],
+  "tags": [
+   "educación",
+   "premios",
+   "rendimiento académico",
+   "ayuntamiento de moixent",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:59.015Z"
+ },
  "iaIntentos": 0
 }

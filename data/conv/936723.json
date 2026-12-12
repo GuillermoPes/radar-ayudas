@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:58.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas convocadas por el Ayuntamiento dels Pallaresos para financiar la adquisición de vacunas no cubiertas por el sistema de salud público. Consisten en el 50% del coste de la vacuna con un límite máximo de 50 euros por dosis. El presupuesto total de la convocatoria asciende a 2.500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, incluyendo particulares y familias residentes en el municipio.",
+  "cuantia": "50% del coste de la vacuna con un máximo de 50€ por dosis (presupuesto total de 2.500€).",
+  "plazo": "Desde el día siguiente de la publicación en el BOPT hasta el 10 de noviembre de 2026.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento y otras Administraciones Públicas.",
+   "Acreditar una antigüedad mínima de un año continuo en el padrón de habitantes del municipio.",
+   "Adquirir vacunas específicas no cubiertas por la sanidad pública para los supuestos contemplados en las bases."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "vacunas",
+   "salud",
+   "subvencion",
+   "tarragona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:17:59.319Z"
+ },
  "iaIntentos": 0
 }

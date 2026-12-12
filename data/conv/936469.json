@@ -50,6 +50,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:40.659Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia acciones formativas en modalidad de teleformación dirigidas a personas trabajadoras desempleadas y ocupadas afectadas o en riesgo de afectación por silicosis en Andalucía. El presupuesto total asciende a 700.000 euros para facilitar su recualificación profesional.",
+  "paraQuien": "Entidades de formación privadas en Andalucía que impartan formación a personas afectadas por silicosis.",
+  "cuantia": "700.000,00 euros en total, calculada mediante módulos económicos por horas formativas y número de alumnado.",
+  "plazo": "10 días naturales a contar desde el día siguiente a la publicación en el BOJA.",
+  "finSolicitud": "2026-11-05",
+  "requisitos": [
+   "Contar con una plataforma de aprendizaje debidamente inscrita en el registro correspondiente.",
+   "Las entidades solicitantes deben cumplir los requisitos establecidos en las bases reguladoras vigentes a la fecha de solicitud.",
+   "Presentar una única solicitud para cada línea y para toda Andalucía a través de la plataforma PROFEUS+A.",
+   "Las entidades de formación públicas no pueden participar en esta convocatoria."
+  ],
+  "tags": [
+   "silicosis",
+   "formación",
+   "andalucía",
+   "subvención",
+   "teleformación",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:45.197Z"
+ },
  "iaIntentos": 0
 }

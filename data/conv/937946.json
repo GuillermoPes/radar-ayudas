@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:17.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Gáldar convoca subvenciones para deportistas individuales empadronados en el municipio para sufragar gastos federativos, de desplazamiento y estancias en competiciones durante el año 2026. La cuantía máxima es de 600 euros por deportista, con un presupuesto total de 18.000 euros.",
+  "paraQuien": "Deportistas individuales federados empadronados en el municipio de Gáldar.",
+  "cuantia": "Hasta un máximo de 600 euros.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado de forma habitual e ininterrumpida en Gáldar al menos los dos años anteriores.",
+   "Disponer de licencia deportiva en vigor con una antigüedad mínima de un año.",
+   "Haber participado en un campeonato provincial, regional, nacional o internacional durante el año de la convocatoria.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportistas",
+   "gáldar",
+   "subvención",
+   "competición",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:03:22.295Z"
+ },
  "iaIntentos": 0
 }

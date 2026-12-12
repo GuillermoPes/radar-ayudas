@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:52.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Baiona premia la mejor decoración navideña utilizando materiales reciclados. Está dirigida a asociaciones, centros educativos, comercio y hostelería local, grupos informales y ciudadanos particulares. Se reparten premios de hasta 800 euros por categoría.",
+  "paraQuien": "Comercio y hostelería local, asociaciones, centros educativos y ciudadanos particulares de Baiona.",
+  "cuantia": "Premios de 800€, 400€, 200€, 100€ y 100€ según la categoría y posición.",
+  "plazo": "20 días naturales a partir del día siguiente a la publicación del extracto en el BOPPO.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Realizar la decoración navideña utilizando materiales reciclados.",
+   "Montar la decoración entre el 23 de noviembre y el 2 de diciembre de 2026.",
+   "Solicitar formalmente la participación en el Ayuntamiento de Baiona.",
+   "Cumplir con la obligatoriedad de que la decoración sea apta para uso exterior."
+  ],
+  "tags": [
+   "navidad",
+   "reciclaje",
+   "baiona",
+   "premios",
+   "comercio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:39.068Z"
+ },
  "iaIntentos": 0
 }

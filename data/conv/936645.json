@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:09.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Sant Joan de Vilatorrada dirigidas a asociaciones para financiar proyectos y actividades de difusión cultural realizados durante el año 2026. El presupuesto total de la convocatoria asciende a 4.400 euros para la línea de cultura, distribuyéndose mediante concurrencia competitiva.",
+  "paraQuien": "Asociaciones locales que no desarrollan actividad económica.",
+  "cuantia": "4.400,00€",
+  "plazo": "Del 26 de octubre al 8 de noviembre del 2026, ambos inclusive.",
+  "finSolicitud": "2026-11-08",
+  "requisitos": [
+   "Estar constituido como asociación sin actividad económica.",
+   "Presentar la solicitud y la documentación en el Registro electrónico del Ayuntamiento.",
+   "Obtener una puntuación mínima de 25 puntos en la valoración.",
+   "Realizar la actividad subvencionada durante el año 2026."
+  ],
+  "tags": [
+   "cultura",
+   "subvencion",
+   "asociaciones",
+   "sant joan de vilatorrada",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:05.452Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:47.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de ayudas del Ayuntamiento dels Pallaresos para financiar la adquisición de libros y material escolar para el curso 2026-2027. Va dirigida a estudiantes en jardín de infancia y enseñanza obligatoria matriculados en centros públicos. La cuantía total del presupuesto es de 6.000 euros, otorgándose una cantidad fija según el tramo de renta familiar.",
+  "paraQuien": "Estudiantes escolarizados en jardín de infancia y enseñanza obligatoria en centros públicos que cumplan los requisitos de renta.",
+  "cuantia": "Máximo de 6.000 euros en total; importe individual fijo según tramo de renta familiar y gasto efectuado.",
+  "plazo": "Desde el día siguiente de la publicación en el BOPT hasta el 13 de noviembre de 2026.",
+  "finSolicitud": "2026-11-13",
+  "requisitos": [
+   "Estar escolarizado en jardín de infancia o enseñanza obligatoria en centros públicos.",
+   "No superar los umbrales de renta establecidos en las bases.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento, administraciones públicas, centros escolares y AFA.",
+   "Acreditar una antigüedad mínima de un año continuo en el padrón de habitantes."
+  ],
+  "tags": [
+   "educacion",
+   "ayudas escolares",
+   "material escolar",
+   "tarragona",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:20.897Z"
+ },
  "iaIntentos": 0
 }

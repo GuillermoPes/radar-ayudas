@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:41.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Palma para financiar actividades educativas, extraescolares, formativas y de optimización de patios en centros educativos y asociaciones de Palma durante el curso 2026-2027. La cuantía total máxima de la convocatoria es de 66.000 euros, con un límite máximo por centro o entidad de 3.960 euros.",
+  "paraQuien": "Centros educativos, asociaciones de alumnos, asociaciones de familias y federaciones de asociaciones de familias de Palma.",
+  "cuantia": "Máximo de 3.960 euros por centro o entidad, sin superar el 80% de la cuantía solicitada. Presupuesto total: 66.000 euros.",
+  "plazo": "1 mes desde el día siguiente de la publicación del extracto en el BOIB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritos en los registros de la Comunidad Autónoma de las Illes Balears (Registro de centros educativos autorizados o Registro de Asociaciones).",
+   "Realizar las actividades dentro del ámbito territorial del municipio de Palma durante el curso escolar 2026-2027.",
+   "Presentar la solicitud de forma telemática en la sede electrónica del Ayuntamiento de Palma o mediante el Registro Electrónico Comú.",
+   "Aportar la documentación requerida incluyendo la instancia de solicitud (Annex 1), ficha técnica por actividad (Annex 2) y el presupuesto (Annex 3)."
+  ],
+  "tags": [
+   "educación",
+   "palma",
+   "subvención",
+   "extraescolares",
+   "colegios",
+   "familias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:24.269Z"
+ },
  "iaIntentos": 0
 }

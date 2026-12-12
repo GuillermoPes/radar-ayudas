@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:56.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Almensilla convoca el V Concurso de Fotografía con el fin de promover y difundir la fotografía artística bajo la temática 'Lo que no se ve'. Está dirigido a personas mayores de 16 años e incluye un único premio de 300 euros para la obra ganadora.",
+  "paraQuien": "Personas mayores de 16 años, autónomos y público en general.",
+  "cuantia": "300 euros para el primer y único premio.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 2 de noviembre de 2026.",
+  "finSolicitud": "2026-11-02",
+  "requisitos": [
+   "Ser mayor de 16 años.",
+   "Presentar una única fotografía inédita y en formato digital JPG.",
+   "La temática de la fotografía debe ajustarse a 'Lo que no se ve'.",
+   "Enviar la solicitud a través del registro presencial o la sede electrónica."
+  ],
+  "tags": [
+   "fotografia",
+   "cultura",
+   "concurso",
+   "almensilla",
+   "sevilla",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:24.930Z"
+ },
  "iaIntentos": 0
 }

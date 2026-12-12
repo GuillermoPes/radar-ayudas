@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:35.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Atarfe para la promoción y desarrollo deportivo en 2026. Se divide en dos líneas: apoyo a escuelas de promoción deportiva y a deportistas individuales. El presupuesto total asciende a 100.000 euros.",
+  "paraQuien": "Clubes, entidades deportivas, asociaciones sin ánimo de lucro y deportistas individuales de Atarfe.",
+  "cuantia": "Máximo de 27.000 € por entidad en la Línea 1 y 1.000 € por deportista en la Línea 2.",
+  "plazo": "10 días naturales desde el inicio de la solicitud",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido y registrado en el organismo correspondiente.",
+   "Tener domicilio social en Atarfe o desarrollar la actividad en la localidad.",
+   "Participar en competiciones deportivas oficiales.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "atarfe",
+   "escuelas deportivas",
+   "deportistas",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:06:57.999Z"
+ },
  "iaIntentos": 0
 }

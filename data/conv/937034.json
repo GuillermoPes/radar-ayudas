@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:46.884Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Salamanca financia la realización del certificado de profesionalidad de limpieza de espacios abiertos e instalaciones industriales. Está dirigida a personas físicas que no desarrollan actividad económica y se enmarca en el proyecto Laboris-Helmántica con fondos europeos. El programa incluye 280 horas de formación presencial.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, preferentemente desempleadas y empadronadas en Salamanca capital.",
+  "cuantia": "No especificado",
+  "plazo": "20 días naturales contados a partir del día siguiente al de la publicación de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrita como persona desempleada en alguna de las Oficinas de Empleo de la Gerencia Provincial del ECYL en Salamanca capital.",
+   "Estar empadronado en Salamanca capital.",
+   "Presentar la solicitud en el Registro General Municipal del Ayuntamiento de Salamanca o mediante las vías previstas legalmente.",
+   "Aportar la documentación acreditativa requerida, incluyendo DNI/NIE y tarjeta de demandante de empleo actualizada."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "salamanca",
+   "certificado profesionalidad",
+   "fse+"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:12:13.718Z"
+ },
  "iaIntentos": 0
 }

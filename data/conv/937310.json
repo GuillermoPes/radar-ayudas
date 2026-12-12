@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:37.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del XXXVII Certamen de Belenes del Distrito de Latina para fomentar la participación y creatividad en centros escolares. Financia premios económicos de hasta 600 euros y placas conmemorativas para los centros ganadores. El presupuesto total de la convocatoria es de 1.600 euros.",
+  "paraQuien": "Centros escolares públicos, concertados y privados del Distrito de Latina.",
+  "cuantia": "Primer premio: 600 euros; segundo premio: 400 euros; tercer premio: 200 euros; hasta 4 menciones especiales de 100 euros.",
+  "plazo": "Hasta el 12 de noviembre de 2026, incluido.",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "Cada centro escolar podrá presentar un único belén.",
+   "El belén debe estar elaborado con cualquier tipo de material y las figuras realizadas por el alumnado.",
+   "El belén tendrá unas dimensiones máximas de 1,5 metros de anchura, profundidad y altura.",
+   "El alumnado participante debe cursar estudios en los niveles educativos indicados de centros del Distrito de Latina."
+  ],
+  "tags": [
+   "educación",
+   "premios",
+   "madrid",
+   "cultura",
+   "certamen"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:11.290Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:13.592Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Vila-real convoca la campaña de otoño de bonos comercio para fomentar el consumo local mediante subvenciones directas a las compras de los ciudadanos. La ayuda financia el 50% del valor de los bonos emitidos, con un presupuesto total de 100.000 euros para la convocatoria.",
+  "paraQuien": "Personas físicas mayores de 18 años empadronadas en Vila-real para compras en comercios minoristas locales adheridos.",
+  "cuantia": "Subvención del 50% del valor de los bonos de comercio (disponibles en cuantías de 20, 50 y 100 euros).",
+  "plazo": "Del 2 de noviembre al 16 de noviembre de 2026",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Ser mayor de 18 años",
+   "Estar empadronado en el municipio de Vila-real",
+   "Adquirir los bonos a través de la plataforma web oficial",
+   "Realizar las compras en establecimientos comerciales de Vila-real adheridos a la campaña"
+  ],
+  "tags": [
+   "bonos comercio",
+   "vila-real",
+   "consumo local",
+   "subvencion",
+   "comercio minorista"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:21:59.197Z"
+ },
  "iaIntentos": 0
 }

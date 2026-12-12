@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:18.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Castilla-La Mancha convoca premios para Trabajos Fin de Grado y Trabajos de Fin de Máster en materia de Gobierno Abierto del curso 2025/2026. Financia la concesión de galardones económicos y la publicación de los trabajos para fomentar la investigación en transparencia y participación. El presupuesto total asciende a 1.750 euros.",
+  "paraQuien": "Personas físicas que hayan defendido un TFG o TFM en el curso 2025/2026 en la UCLM.",
+  "cuantia": "750 euros para TFG y 1.000 euros para TFM, además de la publicación del trabajo.",
+  "plazo": "Desde el 22 de octubre de 2026 hasta el 15 de noviembre de 2026.",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "Haber defendido el TFG o TFM en el curso 2025/2026 en cualquier Grado o Facultad de la UCLM.",
+   "El trabajo debe ser original, aportar valor al conocimiento y tratar sobre Gobierno Abierto.",
+   "Estar al corriente de las obligaciones legales, tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "premios",
+   "universidad",
+   "gobierno abierto",
+   "tfg",
+   "tfm",
+   "uclm"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:10:09.506Z"
+ },
  "iaIntentos": 0
 }

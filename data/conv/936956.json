@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:08.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Azpeitia convoca la beca literaria de Miren Odriozola con un presupuesto total de 15.000 euros. Está destinada a financiar proyectos literarios para personas físicas que no desarrollan actividad económica. La convocatoria se publicó el 21 de octubre de 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "15000 euros",
+  "plazo": "Varios días hábiles contados a partir del día siguiente al de la publicación de la convocatoria",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona física",
+   "No desarrollar actividad económica",
+   "Presentar un proyecto literario"
+  ],
+  "tags": [
+   "beca",
+   "literatura",
+   "azpeitia",
+   "gipuzkoa",
+   "ayuntamiento"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:14:00.666Z"
+ },
  "iaIntentos": 0
 }

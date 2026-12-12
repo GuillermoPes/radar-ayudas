@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:14.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Madrid para apoyar a las familias tras el nacimiento o adopción de un menor. Está dirigida a personas físicas que no desarrollan actividad económica. El presupuesto total asciende a 15.401.777 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "No especificado",
+  "plazo": "Dos meses a partir del siguiente día del nacimiento o adopción del menor.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Haberse producido el nacimiento o adopción del menor",
+   "No estar privado total o parcialmente de la patria potestad",
+   "No hallarse incurso en las prohibiciones de la Ley General de Subvenciones"
+  ],
+  "tags": [
+   "ayuda familiar",
+   "nacimiento",
+   "adopcion",
+   "madrid",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:32.219Z"
+ },
  "iaIntentos": 0
 }

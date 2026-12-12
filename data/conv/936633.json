@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:15.495Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia actuaciones de mejora de instalaciones deportivas e infraestructuras, así como prestaciones para competiciones profesionales de fútbol. Está destinada a la Liga Nacional de Fútbol Profesional y a la Liga Profesional de Fútbol Femenino. El presupuesto total asciende a 7.913.895,87 euros.",
+  "paraQuien": "Liga Nacional de Fútbol Profesional y Liga Profesional de Fútbol Femenino.",
+  "cuantia": "7.913.895,87 euros (5.304.919,25 euros para la Liga Nacional de Fútbol Profesional y 2.608.976,62 euros para la Liga Profesional de Fútbol Femenino).",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación del extracto de la resolución en el Boletín Oficial del Estado.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos establecidos en el artículo 13 de la Ley 38/2003, General de Subvenciones.",
+   "Presentar la solicitud y la documentación obligatoriamente por medios electrónicos.",
+   "Aportar declaración responsable de las actividades a financiar y del cumplimiento de requisitos.",
+   "Estar al corriente en las obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "fútbol",
+   "subvención",
+   "estadios",
+   "competición"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:23.029Z"
+ },
  "iaIntentos": 0
 }

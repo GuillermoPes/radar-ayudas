@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:25.658Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones de concesión directa destinadas a financiar gastos corrientes para favorecer un envejecimiento activo en municipios de la provincia de Cáceres con menos de 20.000 habitantes. Dirigidas a clubes, hogares, asociaciones y federaciones de personas mayores, jubiladas o pensionistas. El importe máximo a conceder por entidad beneficiaria es de 2.500,00 euros.",
+  "paraQuien": "Clubes, hogares, asociaciones y/o federaciones de personas mayores, jubiladas y/o pensionistas de municipios o Entidades Locales Menores de menos de 20.000 habitantes de la provincia de Cáceres.",
+  "cuantia": "Importe máximo de 2.500,00 euros por entidad beneficiaria, con carácter prepagable.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Cáceres.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener personalidad jurídica, capacidad de obrar y carecer de fin de lucro.",
+   "Estar debidamente constituidas e inscritas en el Registro correspondiente con carácter previo a la publicación de la convocatoria.",
+   "Tener domicilio social, sede o delegación permanente en algún municipio de la provincia de Cáceres con población inferior a 20.000 habitantes.",
+   "Estar al corriente en el cumplimiento de las obligaciones con la Seguridad Social y las tributarias con Hacienda Estatal y la Diputación Provincial de Cáceres."
+  ],
+  "tags": [
+   "mayores",
+   "envejecimiento activo",
+   "cáceres",
+   "subvención",
+   "asociaciones",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:37.822Z"
+ },
  "iaIntentos": 0
 }

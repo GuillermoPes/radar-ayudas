@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:51.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Valls destinadas a minorar las despesas de alquiler para personas arrendatarias o cessionarias de viviendas en el municipio. Financian hasta un máximo de 6 mensualidades consecutivas pagadas entre enero y septiembre de 2026, con un presupuesto total de 15.000 euros.",
+  "paraQuien": "Personas físicas arrendatarias o cessionarias de viviendas en Valls que constituyan su domicilio habitual.",
+  "cuantia": "Límite máximo mensual de 200 euros y mínimo mensual de 20 euros por vivienda, según baremos de esfuerzo de pago.",
+  "plazo": "10 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el Butlletí Oficial de la Província de Tarragona.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Ser titular de un contrato de alquiler o cesión que constituya el domicilio habitual y permanente en Valls.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social y el Ayuntamiento de Valls.",
+   "Disponer de ingresos regulares de la unidad de convivencia que no superen los 25.200 euros anuales tras aplicar el coeficiente correspondiente.",
+   "Aportar los recibos bancarios, transferencias o Bizum del alquiler correspondientes al periodo subvencionable."
+  ],
+  "tags": [
+   "valls",
+   "alquiler",
+   "ayudas",
+   "vivienda",
+   "subvención",
+   "cataluña"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:17:23.207Z"
+ },
  "iaIntentos": 0
 }

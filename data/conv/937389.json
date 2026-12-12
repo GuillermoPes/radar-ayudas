@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:06.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia con 300 euros al mejor Trabajo Fin de Máster en Innovación y Desarrollo de Alimentos de Calidad de la Universidad de Castilla-La Mancha. Está dirigida a estudiantes que hayan defendido su TFM en el curso 2025/2026 con una nota igual o superior a 9. El presupuesto total de la ayuda es de 300 euros.",
+  "paraQuien": "Estudiantes que hayan defendido un TFM en el Máster Universitario en Innovación y Desarrollo de Alimentos de Calidad en la UCLM.",
+  "cuantia": "300 euros.",
+  "plazo": "Hasta el 30 de octubre de 2026.",
+  "finSolicitud": "2026-10-30",
+  "requisitos": [
+   "Haber defendido en la UCLM un TFM en el Máster en Innovación y Desarrollo de Alimentos de Calidad durante el curso 2025-2026.",
+   "Haber obtenido una puntuación igual o superior a 9 sobre 10 en el TFM.",
+   "Temática del TFM relacionada con la innovación y el desarrollo de alimentos de calidad.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y no incurrir en prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "premio",
+   "universidad",
+   "alimentacion",
+   "master",
+   "castilla la mancha",
+   "investigacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:48.779Z"
+ },
  "iaIntentos": 0
 }

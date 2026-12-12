@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:03.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas destinadas al fomento de las razas autóctonas españolas en la Comunidad Autónoma de Andalucía para el año 2027. El presupuesto total asciende a 348.877,34 euros y van dirigidas a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica dedicadas al sector agrícola y ganadero en Andalucía.",
+  "cuantia": "348.877,34 euros en total.",
+  "plazo": "Del 2026-11-04 al 2026-11-17.",
+  "finSolicitud": "2026-11-17",
+  "requisitos": [
+   "Pertenecer al sector de agricultura, ganadería, caza y servicios relacionados.",
+   "Ser persona jurídica que no desarrolla actividad económica.",
+   "Cumplir con la obligación de conservar los documentos justificativos durante 10 años.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "andalucia",
+   "subvencion",
+   "razas autoctonas",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:36.392Z"
+ },
  "iaIntentos": 0
 }

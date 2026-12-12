@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:18.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Andújar financian proyectos de implantación de nuevas empresas y crecimiento empresarial para estimular la creación y mantenimiento del empleo local. Van dirigidas a pymes y autónomos con domicilio social y fiscal en Andújar que cumplan los requisitos de pequeña empresa. La subvención cubre el 50 por ciento de la inversión subvencionable con un límite máximo de 4.000 euros por beneficiario y año.",
+  "paraQuien": "PYMEs y personas físicas que desarrollen actividad económica en Andújar.",
+  "cuantia": "El 50% de la inversión subvencionable con un máximo de 4.000 euros por empresa y año.",
+  "plazo": "10 días hábiles contados desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio social y fiscal en el municipio de Andújar.",
+   "Cumplir con los requisitos de pequeña empresa con menos de 50 asalariados y volumen de negocio o balance inferior a 10 millones de euros.",
+   "Estar al corriente de las obligaciones fiscales, con la Seguridad Social y con el Ayuntamiento de Andújar.",
+   "Realizar una inversión subvencionable mínima de 1.500 euros."
+  ],
+  "tags": [
+   "andújar",
+   "autónomos",
+   "pymes",
+   "subvención",
+   "empleo",
+   "desarrollo empresarial"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:45.810Z"
+ },
  "iaIntentos": 0
 }

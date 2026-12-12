@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:54.652Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Cervo financia gastos corrientes y de funcionamiento para fomentar actividades educativas, recreativas y culturales dirigidas a la colectividad escolar. Está destinada a ANPAS, CEIPS e IES sin ánimo de lucro del municipio durante el año 2026. El presupuesto total es de 7.500 euros con una cuantía máxima por ayuda de 1.250 euros.",
+  "paraQuien": "ANPAS, CEIPS e IES sin ánimo de lucro del municipio de Cervo.",
+  "cuantia": "Máximo de 1.250 euros por ayuda, dentro de un presupuesto global de 7.500 euros.",
+  "plazo": "10 días desde la publicación del extracto en el Boletín Oficial de la Provincia de Lugo.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en activo en el plazo de presentación de solicitudes.",
+   "Pertenecer al Ayuntamiento de Cervo.",
+   "No encontrarse en las prohibiciones del artículo 13.2 de la Ley 38/2003.",
+   "Presentar el presupuesto detallado y la documentación requerida en el registro del concello."
+  ],
+  "tags": [
+   "educación",
+   "ayuntamiento de cervo",
+   "anpas",
+   "subvención",
+   "actividades escolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:24:43.613Z"
+ },
  "iaIntentos": 0
 }

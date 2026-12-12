@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:29.872Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la organización de fiestas populares y patronales en Cambados por parte de entidades sin fines de lucro. El presupuesto total asciende a 12.000 euros y cubre hasta el 100% del coste de la actividad.",
+  "paraQuien": "Asociaciones y entidades sin fines de lucro del municipio de Cambados.",
+  "cuantia": "Hasta el 100% del coste de la actuación solicitada, con un límite máximo del 25% del total de la aplicación presupuestaria (presupuesto total de 12.000,00 euros).",
+  "plazo": "Quince días naturales contados a partir del día siguiente de la publicación del extracto de la convocatoria en el BOPPO.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Carecer de fines de lucro.",
+   "Tener el domicilio social en el término municipal de Cambados y figurar inscritas en el Registro Municipal de Asociaciones.",
+   "Desarrollar las actuaciones en el ámbito territorial del municipio.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cambados",
+   "fiestas populares",
+   "subvencion",
+   "cultura",
+   "asociaciones",
+   "pontevedra"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:10:52.584Z"
+ },
  "iaIntentos": 0
 }

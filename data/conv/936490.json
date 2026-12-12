@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:31.656Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Soria financia actuaciones para la mejora de la seguridad y salubridad en inmuebles y solares municipales dentro de la provincia de Soria. Está dirigida a entidades locales y personas jurídicas que no desarrollan actividad económica para intervenir en edificaciones que no son aptas para habitar. El presupuesto total de la ayuda es de 120.000 euros.",
+  "paraQuien": "Ayuntamientos y entidades locales de la provincia de Soria.",
+  "cuantia": "120.000 euros de presupuesto total.",
+  "plazo": "Del 24 de octubre de 2026 al 23 de noviembre de 2026.",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Acreditar la titularidad de la construcción, edificación o solar y su carácter patrimonial.",
+   "Presentar un documento técnico que certifique que el inmueble no es apto para ser habitable y la necesidad de la actuación.",
+   "Aportar proyecto técnico, memoria valorada o presupuesto para la limpieza de solar.",
+   "Disponer de acuerdo del órgano de gobierno solicitando la ayuda."
+  ],
+  "tags": [
+   "soria",
+   "vivienda",
+   "seguridad",
+   "salubridad",
+   "ayuntamientos",
+   "construccion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:05.378Z"
+ },
  "iaIntentos": 0
 }

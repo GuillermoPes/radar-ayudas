@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:45.509Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Traiguera destinadas a financiar la restauración y el embellecimiento de fachadas de inmuebles en el núcleo urbano. Se subvenciona el 50% del presupuesto de la obra con un límite máximo de 500 euros por solicitud.",
+  "paraQuien": "Personas físicas o jurídicas propietarias o interesadas en restaurar y embellir la fachada de un inmueble en el núcleo urbano de Traiguera.",
+  "cuantia": "El 50% del presupuesto presentado, con un máximo de 500,00 € por solicitud, hasta agotar el presupuesto total de 5.000,00 €.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el tablón de anuncios municipal hasta el 1 de diciembre de 2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Las obras deben realizarse en fachadas que den directamente a la vía pública en el núcleo urbano de Traiguera.",
+   "Respetar las condiciones establecidas en los artículos 57 y 65 de las Normes Subsidiàries del Planejament de Traiguera.",
+   "El plazo de ejecución de las obras debe estar comprendido entre el 1 de diciembre de 2025 y el 30 de noviembre de 2026.",
+   "Presentar la solicitud acompañada de la documentación requerida, incluyendo presupuesto, declaración responsable o licencia y fichas anexas."
+  ],
+  "tags": [
+   "fachadas",
+   "rehabilitación",
+   "ayuntamiento",
+   "traiguera",
+   "obra menor",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:21:35.938Z"
+ },
  "iaIntentos": 0
 }

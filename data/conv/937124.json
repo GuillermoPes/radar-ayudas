@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:15.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el programa de arreglo de viviendas de la Diputación de Barcelona para personas con dependencia y/o discapacidad en el municipio de Sant Joan de Vilatorrada. El presupuesto total asciende a 32.000 euros para cubrir las actuaciones necesarias en los domicilios habituales.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, con discapacidad igual o superior al 33% o en situación de dependencia.",
+  "cuantia": "Presupuesto total de la convocatoria de 32.000 euros.",
+  "plazo": "20 días naturales a partir del día siguiente de la publicación de la convocatoria en el BOPB.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Demostrar residencia mínima, continuada y efectiva en el municipio durante los últimos cuatro meses anteriores a la solicitud.",
+   "Tener nacionalidad española, de la UE o permiso de residencia vigente.",
+   "Tener reconocido un grado de discapacidad igual o superior al 33% o encontrarse en situación de dependencia.",
+   "La vivienda objeto de las actuaciones debe ser el domicilio habitual y estar empadronado en ella."
+  ],
+  "tags": [
+   "vivienda",
+   "dependencia",
+   "discapacidad",
+   "sant joan de vilatorrada",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:09:53.287Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:10.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la organización de actuaciones y actividades musicales en lengua catalana en municipios rurales de las Illes Balears. Está dirigida a ayuntamientos de localidades con menos de 5.000 habitantes. El presupuesto total asignado es de 81.837 euros para el año 2027.",
+  "paraQuien": "Ayuntamientos de municipios de las Illes Balears con menos de 5.000 habitantes.",
+  "cuantia": "81.837 euros en total para la convocatoria, repartidos de forma alíquota entre los proyectos que alcancen al menos 50 puntos.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el Butlletí Oficial de les Illes Balears.",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Tener una población inferior a 5.000 habitantes según el INE de 2026.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud de forma telemática dentro del plazo establecido.",
+   "Cumplir los principios de igualdad de mujeres y hombres."
+  ],
+  "tags": [
+   "cultura",
+   "musica",
+   "medi rural",
+   "illes balears",
+   "ayuntamientos",
+   "catalan"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:06.490Z"
+ },
  "iaIntentos": 0
 }

@@ -1,0 +1,79 @@
+{
+ "id": "948274",
+ "slug": "exp-9691-2026-convocatoria-para-la-concesion-en-regimen-de-concurrencia-948274",
+ "titulo": "EXP. 9691/2026.- CONVOCATORIA PARA LA CONCESIÓN, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DE LOS PREMIOS DEL XXVIII CERTAMEN FOTOGRAFICO \"VILLA DE ALMORADI\", ANUALIDAD 2026.",
+ "organo": "AYUNTAMIENTO DE ALMORADÍ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-12",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación del extracto de la convocatoria en el B.O.P. de Alicante.",
+ "textoFin": "Finalizará el 23 de diciembre de 2026.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90.3",
+   "nombre": "Actividades de apoyo a la creación artística y a las artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [],
+ "presupuesto": 1000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://almoradi.sedelectronica.es/board/",
+ "urlSede": "www.almoradi.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948274",
+ "documentos": [
+  {
+   "id": "1575248",
+   "nombre": "DECRETO1 2026-4415 [Resolución PR_2026_4543 - Aprobación convocatoria premios XXVIII Certamen fotográfico Villa de Almoradí].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575248"
+  },
+  {
+   "id": "1575250",
+   "nombre": "Bases reguladoras concesion premios certamen fotografico Villa de Almoradi.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575250"
+  },
+  {
+   "id": "1575249",
+   "nombre": "Anexo I solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575249"
+  }
+ ],
+ "ingestadoEn": "2026-12-12T20:56:10.969Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Almoradí convoca el XXVIII Certamen Fotográfico Villa de Almoradí 2026 para promover la cultura y la creatividad artística. Está dirigido a personas físicas mayores de edad, tanto profesionales como aficionadas. Se reparten un total de 1.000 euros en dos categorías de premios dotadas con 500 euros cada una.",
+  "paraQuien": "Personas físicas mayores de edad, profesionales o aficionadas de la fotografía.",
+  "cuantia": "1.000 euros en total, divididos en dos premios de 500 euros cada uno.",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria en el BOP hasta el 23 de diciembre de 2026.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Ser persona física mayor de edad, de nacionalidad española o extranjera.",
+   "Presentar un máximo de 3 fotografías por autor en formato JPEG (espacio sRGB, color, máximo 4.200 píxeles en su lado horizontal y 254 ppp de resolución).",
+   "Las obras no deben haber sido premiadas en ningún otro certamen o concurso con anterioridad.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "fotografia",
+   "cultura",
+   "premios",
+   "almoradi",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:01:23.047Z"
+ },
+ "iaIntentos": 0
+}

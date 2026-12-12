@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:27.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Alguazas financia el uso del transporte público para estudiantes durante el curso académico 2026-2027. Está dirigida a estudiantes que cursan formación no disponible en el municipio y cuenta con un presupuesto total de 3.000 euros, ofreciendo un máximo de 150 euros por persona.",
+  "paraQuien": "Estudiantes de Alguazas que cursan formación no disponible en el municipio en otra localidad.",
+  "cuantia": "Un máximo de 150 euros por persona, con un presupuesto total de la convocatoria de 3.000 euros.",
+  "plazo": "Hasta el 31 de marzo de 2027.",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Ser estudiante empadronado o residente en Alguazas.",
+   "Cursar formación no disponible en el municipio en otra localidad durante el curso 2026-2027.",
+   "Utilizar el transporte público y justificar los gastos ocasionados."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "alguazas",
+   "ayudas",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:10:39.600Z"
+ },
  "iaIntentos": 0
 }

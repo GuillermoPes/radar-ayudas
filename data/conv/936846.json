@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:33.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades y proyectos en el ámbito de la prevención de riesgos laborals en la Comunitat Valenciana, incluyendo acciones de información, asistencia técnica y formación. Está dirigida a organizaciones sindicales, empresariales y fundaciones para mejorar la seguridad y salud laboral, con un presupuesto total de 992.025,15 euros.",
+  "paraQuien": "Organizaciones empresariales, sindicales y fundaciones representativas en el ámbito sectorial.",
+  "cuantia": "Hasta 300.000 euros por entidad (200.000 para proyectos intersectoriales y 100.000 para sectoriales).",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente con sede o delegación en la Comunitat Valenciana.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incursas en las prohibiciones para obtener la condición de beneficiario establecidas en la Ley General de Subvenciones.",
+   "Obtener un mínimo de 60 puntos sobre 100 en los criterios de valoración."
+  ],
+  "tags": [
+   "prevención",
+   "riesgos laborales",
+   "valencia",
+   "seguridad",
+   "subvención",
+   "formación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:15:51.431Z"
+ },
  "iaIntentos": 0
 }

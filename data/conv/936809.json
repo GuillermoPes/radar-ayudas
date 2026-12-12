@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:40.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas para el fomento del autoempleo y la puesta en marcha de iniciativas empresariales en Villanueva del Trabuco. Va dirigida a autónomos y administradores de sociedades limitadas. Cuenta con un presupuesto total de 8.000 euros.",
+  "paraQuien": "Trabajadores autónomos, personas físicas y administradores de sociedades limitadas.",
+  "cuantia": "8.000,00 euros de presupuesto total para la convocatoria.",
+  "plazo": "Del 1 de Diciembre de 2025 al 30 de Noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar empadronados en Villanueva del Trabuco con una antigüedad mínima de un año, o tener el domicilio social en el municipio para administradores de sociedades.",
+   "Haber estado como desempleado e inscrito como demandante de empleo a la fecha de inicio de la actividad.",
+   "Estar dado de alta en el Impuesto sobre Actividades Económicas y en el Régimen Especial de la Seguridad Social como autónomo o mutua correspondiente.",
+   "Acreditar un año en alta consecutiva desde el inicio de la actividad (o un mínimo de seis meses para efectos de prorrateo)."
+  ],
+  "tags": [
+   "autoempleo",
+   "emprende",
+   "autónomos",
+   "ayuntamiento",
+   "villanueva del trabuco",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:16:34.548Z"
+ },
  "iaIntentos": 0
 }

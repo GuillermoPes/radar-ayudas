@@ -1,0 +1,78 @@
+{
+ "id": "948255",
+ "slug": "convocatoria-subvenciones-2027-festivales-culturales-948255",
+ "titulo": "CONVOCATORIA SUBVENCIONES 2027 FESTIVALES CULTURALES",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-11",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de la publicación extracto BOPA",
+ "textoFin": "20 días hábiles a partir de la publicacion extract",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 496000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948255",
+ "documentos": [
+  {
+   "id": "1575162",
+   "nombre": "06. Res. conv. FESTIVALES 27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575162"
+  }
+ ],
+ "ingestadoEn": "2026-12-12T20:56:15.960Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos culturales para la realización de festivales y actividades complementarias en el Principado de Asturias. Está dirigida a autónomos, pymes, entidades sin ánimo de lucro y entidades locales. La cuantía máxima es de 25.000 euros por proyecto, sin superar el 60% del coste total.",
+  "paraQuien": "Autónomos, pymes, asociaciones, fundaciones y entidades locales dedicadas a la organización de festivales en Asturias.",
+  "cuantia": "Hasta 25.000 euros por proyecto, cubriendo un máximo del 60% del presupuesto.",
+  "plazo": "20 días hábiles a partir de la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el Impuesto de Actividades Económicas (IAE) en el caso de profesionales y empresas.",
+   "Tener el domicilio social en el Principado de Asturias y desarrollar la actividad principalmente en esta comunidad autónoma.",
+   "Cumplir con los requisitos establecidos en el artículo 13 de la Ley General de Subvenciones.",
+   "Presentar un proyecto que alcance una puntuación mínima de 50 puntos en la valoración."
+  ],
+  "tags": [
+   "festivales",
+   "cultura",
+   "asturias",
+   "subvenciones",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:01:35.779Z"
+ },
+ "iaIntentos": 0
+}

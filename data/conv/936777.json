@@ -65,6 +65,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:45.884Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la campaña Bonos-Consumo en Petrer con un presupuesto total de 454.200 euros para fomentar las compras en comercios y servicios locales. Está dirigida a establecimientos de sectores como hostelería, comercio y servicios que cumplan con los epígrafes del IAE especificados. Las solicitudes se pueden tramitar entre el 26 de octubre de 2026 y el 30 de octubre de 2026.",
+  "paraQuien": "Autónomos y pequeños negocios del municipio de Petrer adscritos a los epígrafes del IAE indicados.",
+  "cuantia": "454.200 euros en total para la campaña.",
+  "plazo": "Del 26 de octubre de 2026 al 30 de octubre de 2026.",
+  "finSolicitud": "2026-10-30",
+  "requisitos": [
+   "Estar dado de alta en los epígrafes del IAE contemplados en la convocatoria de Petrer.",
+   "Desarrollar la actividad económica dentro del municipio de Petrer.",
+   "Cumplir con los requisitos generales establecidos para beneficiarios de subvenciones públicas."
+  ],
+  "tags": [
+   "bonos consumo",
+   "petrer",
+   "comercio local",
+   "hostelería",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:16:58.071Z"
+ },
  "iaIntentos": 0
 }

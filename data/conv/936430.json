@@ -58,6 +58,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:55.645Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Cáceres financia proyectos en materia juvenil desarrollados por entidades juveniles durante el año 2026. Cuenta con un presupuesto total de 30.000 euros y ofrece ayudas de hasta 2.999 euros por beneficiario.",
+  "paraQuien": "Entidades juveniles, federaciones o confederaciones de asociaciones juveniles, y secciones juveniles de entidades sociales inscritas en Cáceres.",
+  "cuantia": "Máximo de 2.999 euros por beneficiario, con un mínimo de 500 euros según baremo de puntos.",
+  "plazo": "10 días hábiles desde la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas como entidades juveniles e inscritas en el Registro Municipal de Entidades Ciudadanas del Ayuntamiento de Cáceres.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No tener deudas o sanciones de naturaleza tributaria con el Ayuntamiento de Cáceres.",
+   "Disponer de certificación negativa del Registro Central de delincuentes sexuales del personal ejecutor."
+  ],
+  "tags": [
+   "juventud",
+   "ayuntamiento",
+   "cáceres",
+   "subvención",
+   "asociaciones",
+   "proyectos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:24:48.915Z"
+ },
  "iaIntentos": 0
 }

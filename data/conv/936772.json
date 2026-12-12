@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:47.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Castellbell i el Vilar convoca subvenciones en régimen de concurrencia competitiva para financiar actividades de utilidad pública o interés social organizadas por entidades sin ánimo de lucro durante 2026. El presupuesto total asciende a 16.500 euros distribuidos en diferentes ámbitos como cultura, juventud, igualdad, deportes, educación y medio ambiente. Las solicitudes deben presentarse por vía telemática a través de la sede electrónica municipal.",
+  "paraQuien": "Entidades sin ánimo de lucro inscritas o pendientes de inscripción en la Base de datos municipal de entidades de Castellbell i el Vilar.",
+  "cuantia": "Presupuesto total máximo de 16.500 euros, con límites específicos por ámbito (por ejemplo, hasta 11.000 euros para cultura).",
+  "plazo": "10 días hábiles a partir del día siguiente al anuncio de la convocatoria en el BOP de Barcelona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas como entidad sin ánimo de lucro en la Base de datos municipal de entidades o inscribirse antes del otorgamiento.",
+   "Realizar la actividad de utilidad pública o interés social en el término municipal de Castellbell i el Vilar durante el año 2026.",
+   "Haber justificado debidamente las subvenciones concedidas en ediciones anteriores.",
+   "Presentar la solicitud de subvención por vía telemática dentro del plazo establecido."
+  ],
+  "tags": [
+   "subvencion",
+   "castellbell i el vilar",
+   "entidades sin animo de lucro",
+   "cultura",
+   "deportes",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:17:09.019Z"
+ },
  "iaIntentos": 0
 }

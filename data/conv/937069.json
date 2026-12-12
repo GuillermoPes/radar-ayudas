@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:36.879Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Instituto de Salud Pública y Laboral de Navarra financia programas de prevención y promoción de la salud desarrollados por entidades sociales. Cuenta con un presupuesto total de 175.000 euros para apoyar a personas jurídicas que no desarrollan actividad económica en el sector sanitario.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en el sector de otras actividades sanitarias.",
+  "cuantia": "175.000 euros de presupuesto total",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación en el Boletín Oficial",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Desarrollar programas de prevención y promoción de la salud",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "salud",
+   "navarra",
+   "prevencion",
+   "entidades sociales",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:11:42.959Z"
+ },
  "iaIntentos": 0
 }

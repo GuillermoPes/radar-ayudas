@@ -1,0 +1,83 @@
+{
+ "id": "948273",
+ "slug": "exp-9690-2026-convocatoria-para-la-concesion-en-regimen-de-concurrencia-948273",
+ "titulo": "EXP. 9690/2026.- CONVOCATORIA PARA LA CONCESIÓN, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DE LOS PREMIOS DEL XXXIII CONCURSO DE RELATO CORTO “ANTONIO SEQUEROS”, ANUALIDAD 2026.",
+ "organo": "AYUNTAMIENTO DE ALMORADÍ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-12",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación del extracto de la convocatoria en el B.O.P. de Alicante.",
+ "textoFin": "Finalizará el 23 de diciembre de 2026.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90.3",
+   "nombre": "Actividades de apoyo a la creación artística y a las artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 1500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://almoradi.sedelectronica.es/board/",
+ "urlSede": "www.almoradi.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948273",
+ "documentos": [
+  {
+   "id": "1575245",
+   "nombre": "DECRETO1 2026-4414 [Resolución PR_2026_4529 - Aprobación convocatoria premios XXXIII Concurso relato corto Antonio Sequeros anualidad 2026].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575245"
+  },
+  {
+   "id": "1575247",
+   "nombre": "Bases reguladoras concesion premios concurso relato corto Antonio Sequeros.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575247"
+  },
+  {
+   "id": "1575246",
+   "nombre": "Anexo I solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575246"
+  }
+ ],
+ "ingestadoEn": "2026-12-12T20:56:11.972Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para los ganadores del XXXIII Concurso de Relato Corto Antonio Sequeros en Almoradí. Está dirigida a personas físicas mayores de edad que sean naturales o residentes en la comarca de la Vega Baja del Segura. El primer premio otorga 1.000 euros y el accésit 500 euros.",
+  "paraQuien": "Personas físicas mayores de edad, naturales o residentes en la comarca de la Vega Baja del Segura.",
+  "cuantia": "Primer premio de 1.000 euros y accésit de 500 euros.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP de Alicante hasta el 23 de diciembre de 2026.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Ser mayor de edad y natural o residente en la comarca de la Vega Baja del Segura.",
+   "Presentar una obra literaria original e inédita en forma de ensayo, relato o cuento, escrita en castellano.",
+   "La extensión de la obra debe ser de entre 3 y 5 folios A4 a una cara.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "premio literario",
+   "relato corto",
+   "cultura",
+   "almoradí",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:01:27.174Z"
+ },
+ "iaIntentos": 0
+}

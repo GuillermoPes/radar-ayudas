@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:14.887Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Cambados financia actividades y eventos deportivos organizados por entidades sin ánimo de lucro y apoya a deportistas de élite locales. El presupuesto total es de 80.000 euros, cubriendo hasta el 80% del coste de la actuación subvencionada.",
+  "paraQuien": "Entidades deportivas sin ánimo de lucro y deportistas de élite de Cambados.",
+  "cuantia": "Hasta el 80% del coste de la actuación, con un máximo del 25% del total de la aplicación presupuestaria por entidad y un límite de 1.500 euros para deportistas de élite.",
+  "plazo": "Diez días naturales a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOPPO.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Carecer de fines de lucro y tener la sede en el Ayuntamiento de Cambados para entidades, o estar empadronado en Cambados con un mínimo de dos años para deportistas de élite.",
+   "Ser un club deportivo dedicado a la práctica del deporte federado o asociación vinculada a competiciones y regatas tradicionales en Cambados.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Estar activo en competiciones de ámbito nacional e internacional o formar parte de selecciones oficiales en el caso de deportistas de élite."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "cambados",
+   "clubes",
+   "deportistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:09:48.429Z"
+ },
  "iaIntentos": 0
 }

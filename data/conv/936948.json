@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:12.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Málaga convoca el concurso de belenes 2026 para premiar la elaboración de belenes relacionados con la tradición navideña en el Distrito nº 3, Ciudad Jardín. La convocatoria está dirigida a entidades sin actividad económica y colectivos ciudadanos, con una cuantía total de 2.000 euros en premios. Las solicitudes deben presentarse en el plazo establecido desde su publicación oficial.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, colectivos ciudadanos y asociaciones diversas.",
+  "cuantia": "2.000,00 euros (divididos en premios de 500€, 350€ y 150€ en dos categorías, además de trofeos).",
+  "plazo": "10 días hábiles a contar desde el día siguiente a su publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener su sede social en el ámbito territorial del Distrito nº 3, Ciudad Jardín o actuar en él.",
+   "Presentar la ficha de inscripción (anexo I) debidamente cumplimentada.",
+   "Estar al corriente de las obligaciones fiscales y tributarias.",
+   "El belén debe estar relacionado con la fiesta popular y tradicional de la Navidad."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "malaga",
+   "concurso",
+   "navidad",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:14:15.000Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:08.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Dénia convoca ayudas para sufragar los gastos de comedor escolar durante el curso 2026-2027, destinadas a complementar las becas de la Conselleria. La cuantía es de 1,80 euros diarios por alumno beneficiario para los meses de septiembre de 2026 a junio de 2027.",
+  "paraQuien": "Padres, madres, tutores o tutoras legales de alumnado matriculado en centros educativos de Dénia.",
+  "cuantia": "1,80 € diarios por alumno, con un presupuesto total de 20.000 €.",
+  "plazo": "Del 1/11/2026 al 15/11/2026",
+  "finSolicitud": "2026-11-15",
+  "requisitos": [
+   "Estar empadronado en Dénia.",
+   "Estar matriculado en centros educativos públicos y concertados de Dénia, la Xara y Jesús Pobre en los niveles especificados.",
+   "Haber solicitado la ayuda de comedor escolar para el curso 2026-2027 a la Conselleria y haber obtenido una puntuación de 5 o 6 puntos.",
+   "Disponer de NIF o NIE en vigor."
+  ],
+  "tags": [
+   "comedor escolar",
+   "ayuntamiento de dénia",
+   "educación",
+   "conciliación",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:57.115Z"
+ },
  "iaIntentos": 0
 }

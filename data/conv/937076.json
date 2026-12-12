@@ -82,6 +82,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:33.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones dirigidas a ayuntamientos de la provincia de Soria para financiar la creación y puesta en marcha de establecimientos multiservicios rurales. El presupuesto total es de 96.000 euros destinados a fomentar servicios básicos en zonas rurales.",
+  "paraQuien": "Ayuntamientos de la provincia de Soria.",
+  "cuantia": "96.000 euros en total.",
+  "plazo": "Del 2026-10-24 al 2026-11-23.",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Presentar solicitud mediante el Anexo I y la documentación obligatoria.",
+   "Aportar certificado de inexistencia de establecimientos comerciales privados de venta de productos cotidianos en la localidad.",
+   "Incluir memoria valorada o proyecto técnico de la obra y equipamiento.",
+   "Aportar certificado de titularidad del inmueble y acuerdo del órgano municipal."
+  ],
+  "tags": [
+   "soria",
+   "ayuntamientos",
+   "multiservicios",
+   "rural",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:11:28.760Z"
+ },
  "iaIntentos": 0
 }

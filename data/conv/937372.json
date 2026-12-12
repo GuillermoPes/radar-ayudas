@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:11.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de un certamen de fotografía conmemorativo del Centenario de la Ciudad Universitaria de Madrid para premiar obras originales sobre su riqueza natural, arquitectónica, cultural y paisajística. Va dirigida a personas físicas y cuenta con un presupuesto total de 750 euros repartido en premios monetarios de hasta 600 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, incluyendo la comunidad universitaria y el público en general.",
+  "cuantia": "Importe total de la convocatoria de 750 euros, con premios por categoría de 600 euros (primer clasificado) y 150 euros (segundo clasificado).",
+  "plazo": "Del 23 de octubre de 2026 al 15 de diciembre de 2026.",
+  "finSolicitud": "2026-12-15",
+  "requisitos": [
+   "Participación estrictamente individual, sin admitir coautoría ni trabajos en equipo.",
+   "Presentar una única fotografía original, inédita y no premiada previamente en otros concursos.",
+   "Formato digital JPEG o PNG en espacio RGB, resolución mínima de 300 ppp y dimensiones mínimas de 3.500 píxeles en su lado mayor.",
+   "No incluir alteraciones electrónicas sustanciales ni uso de herramientas de inteligencia artificial."
+  ],
+  "tags": [
+   "fotografia",
+   "universidad",
+   "madrid",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:10.120Z"
+ },
  "iaIntentos": 0
 }

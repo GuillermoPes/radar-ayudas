@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:09.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia los mejores Trabajos Fin de Máster en Ingeniería Química de la Universidad de Castilla-La Mancha. Otorga una ayuda económica directa de 400 euros a estudiantes que hayan defendido su TFM durante el curso académico 2025/2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, concretamente estudiantes del Máster en Ingeniería Química de la UCLM.",
+  "cuantia": "400 euros",
+  "plazo": "Del 22 de octubre de 2026 al 30 de octubre de 2026",
+  "finSolicitud": "2026-10-30",
+  "requisitos": [
+   "Haber defendido en la UCLM un TFM en el Máster en Ingeniería Química",
+   "Pertenecer al curso académico 2025/2026"
+  ],
+  "tags": [
+   "premio",
+   "ingenieria quimica",
+   "universidad",
+   "castilla la mancha",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:00.586Z"
+ },
  "iaIntentos": 0
 }

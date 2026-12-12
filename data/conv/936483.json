@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:33.652Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de El Molar destinadas a financiar actividades de interés público y social para el año 2026. Están dirigidas a entidades y asociaciones sin ánimo de lucro registradas en el municipio. La cuantía máxima por proyecto es de 2000 euros dentro de un presupuesto total de 20400 euros.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro registradas en El Molar.",
+  "cuantia": "Máximo 2000 euros por proyecto, con un presupuesto total de la convocatoria de 20400 euros.",
+  "plazo": "10 días hábiles desde la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar registrado como entidad o asociación en El Molar.",
+   "Carecer de ánimo de lucro.",
+   "Realizar actividades de interés público y social en el año 2026.",
+   "Presentar la solicitud y documentación en el plazo establecido."
+  ],
+  "tags": [
+   "subvención",
+   "el molar",
+   "asociaciones",
+   "social",
+   "cultura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:23:13.548Z"
+ },
  "iaIntentos": 0
 }

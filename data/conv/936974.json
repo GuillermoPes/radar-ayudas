@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:00.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas de apoyo a la educación superior para estudiantes universitarios de grado en la Universidad de Castilla-La Mancha. El presupuesto total es de 23.000 euros para premiar el mérito académico de alumnos empadronados en municipios cercanos a plantas de energía renovable de Galp.",
+  "paraQuien": "Estudiantes universitarios de grado en la UCLM empadronados en municipios específicos cercanos a plantas de energía renovable de Galp.",
+  "cuantia": "1.150 euros brutos por curso académico.",
+  "plazo": "Del 21 de octubre de 2026 hasta el 12 de noviembre de 2026, inclusive.",
+  "finSolicitud": "2026-11-12",
+  "requisitos": [
+   "Estar matriculado a tiempo completo en estudios oficiales de grado en la Universidad de Castilla-La Mancha en el curso 2026/2027 (para primer curso).",
+   "Estar empadronado, junto con la unidad familiar, en los municipios determinados cercanos a plantas de energía renovable de Galp.",
+   "Para renovación, haber disfrutado de la beca el curso anterior y haber superado todas las asignaturas matriculadas.",
+   "Enviar el formulario de solicitud y la documentación requerida por correo electrónico al buzón del Vicerrectorado de Estudiantes y Empleabilidad dentro de plazo."
+  ],
+  "tags": [
+   "educacion",
+   "becas",
+   "uclm",
+   "grado",
+   "castilla la mancha",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:13:19.741Z"
+ },
  "iaIntentos": 0
 }

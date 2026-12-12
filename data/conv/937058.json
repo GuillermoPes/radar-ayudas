@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:39.877Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Manzanares El Real convoca el V Concurso de Relato Breve \"Ruth Cabero\" para promover la creación literaria con temática sobre la violencia de género. Está dirigido a personas físicas que no desarrollan actividad económica y ofrece premios económicos de hasta 150 euros.",
+  "paraQuien": "Personas físicas mayores de 14 años residentes en la Comunidad de Madrid.",
+  "cuantia": "Primer premio de 150 euros y un accésit de 50 euros.",
+  "plazo": "Del 22 de octubre al 10 de noviembre de 2026.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Tener más de 14 años (menores de 18 con autorización legal).",
+   "Residir en la Comunidad de Madrid.",
+   "Presentar un relato breve inédito, original y en castellano sobre violencia de género (máximo 1.000 palabras).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cultura",
+   "premios",
+   "relato",
+   "madrid",
+   "igualdad",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:11:54.197Z"
+ },
  "iaIntentos": 0
 }

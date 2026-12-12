@@ -49,6 +49,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:05.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Premio dirigido a estudiantes para reconocer Trabajos Fin de Grado en Ciencia y Tecnología de Alimentos en la Universidad de Castilla-La Mancha. La convocatoria otorga una cuantía dineraria única para el curso académico 2025/2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "300 euros",
+  "plazo": "Del 22/10/2026 al 30/10/2026",
+  "finSolicitud": "2026-10-30",
+  "requisitos": [
+   "Haber defendido un TFG en el Grado en Ciencia y Tecnología de Alimentos de la UCLM en el curso 2025-2026.",
+   "La temática del TFG debe estar relacionada con la ciencia y la tecnología de alimentos."
+  ],
+  "tags": [
+   "premio",
+   "universidad",
+   "uclm",
+   "alimentos",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:44.790Z"
+ },
  "iaIntentos": 0
 }

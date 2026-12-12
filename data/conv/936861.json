@@ -51,6 +51,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:29.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estos premios financian el reconocimiento de la práctica deportiva y la consecución de hitos en competiciones oficiales para personas físicas o entidades de Deltebre que no desarrollan actividad económica. La cuantía varía según la modalidad y el nivel, oscilando entre los 100 y los 600 euros.",
+  "paraQuien": "Personas físicas y entidades que no desarrollan actividad económica y tienen vínculo con Deltebre.",
+  "cuantia": "Entre 100 y 600 euros según la modalidad individual o por equipos y el ámbito (Catalunya, Estatal o Internacional). Presupuesto total de 7.900 euros.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el BOPT hasta el último día del mes siguiente.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber nacido, ser residente o pertenecer a un club o entidad deportiva local de Deltebre.",
+   "Haber logrado alguna de las tres primeras posiciones en podios de competiciones oficiales federadas durante el año anterior.",
+   "Las entidades deportivas deben estar legalmente constituidas e inscritas en el Registro de Entitats Municipal.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deporte",
+   "premios",
+   "deltebre",
+   "bienestar",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:15:16.826Z"
+ },
  "iaIntentos": 0
 }

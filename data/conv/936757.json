@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:52.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a clubes, entidades y fundaciones deportivas sin fines de lucro en Rivas-Vaciamadrid para financiar sus acciones en competiciones federadas. El presupuesto total asciende a 177.000 euros.",
+  "paraQuien": "Clubes, entidades y fundaciones deportivas sin fines de lucro en competición federada",
+  "cuantia": "177.000 euros de presupuesto total",
+  "plazo": "10 días hábiles desde la publicación",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en obligaciones tributarias y con la Seguridad Social",
+   "No incurrir en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones",
+   "Disponer de la certificación negativa del Registro Central de Delincuentes Sexuales para personal en contacto con menores",
+   "Participar regularmente en competición federada"
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "rivas",
+   "federacion",
+   "entidades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:17:27.525Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:57.434Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alicante convoca el programa Bono Comercio Alicante 2026 para incentivar las compras en el comercio de proximidad de la localidad. Cuenta con un presupuesto total de 2.044.076 euros financiados por la Diputación Provincial de Alicante.",
+  "paraQuien": "Comercios de proximidad y autónomos en Alicante",
+  "cuantia": "2.044.076 euros en total para la campaña",
+  "plazo": "A partir del 26 de octubre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar la actividad comercial en Alicante",
+   "Cumplir con las bases reguladoras del programa Bono Comercio Alicante 2026"
+  ],
+  "tags": [
+   "bono comercio",
+   "alicante",
+   "comercio",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:21:54.101Z"
+ },
  "iaIntentos": 0
 }

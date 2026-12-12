@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:52.874Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa directa concedida por el Ayuntamiento de Los Corrales de Buelna a la Asociación Cultural y Deportiva Los Remedios. Su finalidad es financiar el desarrollo de la actividad cultural conocida como Festival Folk el Joyu 2026. La cuantía total asciende a 3.040 euros.",
+  "paraQuien": "Asociación Cultural y Deportiva Los Remedios",
+  "cuantia": "3.040,00 euros",
+  "plazo": "Vigencia comprendida entre el 1 de enero y el 31 de diciembre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones con la Hacienda Pública y la Seguridad Social",
+   "Haber justificado adecuadamente subvenciones anteriores",
+   "Presentar la cuenta justificativa y memoria de valoración en el plazo establecido",
+   "Incluir el logotipo del Ayuntamiento en la publicidad del festival"
+  ],
+  "tags": [
+   "festival folk",
+   "cultura",
+   "cantabria",
+   "subvencion directa",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:12.440Z"
+ },
  "iaIntentos": 0
 }

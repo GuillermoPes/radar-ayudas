@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:13.572Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia a la Liga Profesional de Fútbol Femenino para el desarrollo de competiciones y cumplimiento de convenios colectivos. El presupuesto disponible asciende a 7.913.895,87 euros. La gestión se realiza mediante concesión directa por parte del Consejo Superior de Deportes.",
+  "paraQuien": "Liga Profesional de Fútbol Femenino.",
+  "cuantia": "7.913.895,87 euros (importe previsto para el conjunto de las ligas, correspondiendo 2.608.976,62 € a la Liga Profesional de Fútbol Femenino).",
+  "plazo": "15 días hábiles contados a partir del día siguiente al de la publicación en el Boletín Oficial del Estado.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos establecidos en el artículo 13 de la Ley 38/2003, General de Subvenciones.",
+   "Presentar la solicitud y la documentación obligatoriamente por medios electrónicos.",
+   "Aportar declaración responsable de las actividades a financiar y de cumplimiento de requisitos."
+  ],
+  "tags": [
+   "deportes",
+   "fútbol femenino",
+   "subvención",
+   "consejo superior de deportes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:18.472Z"
+ },
  "iaIntentos": 0
 }

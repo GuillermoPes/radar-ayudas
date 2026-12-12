@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:59.882Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Navata para la rehabilitación de fachadas de edificios y masías en el municipio durante el ejercicio 2026. Cuenta con una dotación presupuestaria global de 2.400,00 euros y se rige por el régimen de concurrencia competitiva.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "2.400,00 euros de dotación global.",
+  "plazo": "Desde el 26 de octubre de 2026 hasta el 26 de noviembre de 2026.",
+  "finSolicitud": "2026-11-26",
+  "requisitos": [
+   "Presentar la solicitud mediante el modelo normalizado disponible en la web municipal.",
+   "Realizar actuaciones de rehabilitación de fachadas en edificios o masías incluidos en el municipio de Navata.",
+   "Cumplir los requisitos y condiciones establecidos en las bases reguladoras específicas."
+  ],
+  "tags": [
+   "rehabilitación",
+   "fachadas",
+   "navata",
+   "ayuntamiento",
+   "subvención",
+   "construcción"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:08:30.923Z"
+ },
  "iaIntentos": 0
 }

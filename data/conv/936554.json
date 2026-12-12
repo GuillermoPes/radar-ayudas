@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:17.494Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Rivas-Vaciamadrid convoca subvenciones destinadas a clubes y entidades deportivas locales con convenio en vigor para la gestión de una Escuela Deportiva Municipal. La ayuda financia los costes de funcionamiento y sostenimiento de dichas escuelas para favorecer la continuidad de la actividad deportiva. El presupuesto máximo total de la convocatoria es de 50.000 euros.",
+  "paraQuien": "Clubes y entidades deportivas locales con convenio de colaboración en vigor para la gestión de una Escuela Deportiva Municipal en Rivas Vaciamadrid.",
+  "cuantia": "Importe máximo total de la convocatoria de 50.000 euros, calculado en función de la minoración de ingresos por aplicación de tarifas bonificadas o gratuitas.",
+  "plazo": "Diez días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el diario oficial correspondiente.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener su sede social y realizar actividades en el municipio de Rivas Vaciamadrid.",
+   "Tener en vigor un Convenio de Colaboración con la Concejalía de Deportes del Ayuntamiento de Rivas Vaciamadrid.",
+   "Tener al menos un grupo de Escuela Deportiva Municipal regulado por dicho convenio.",
+   "Contar con personas usuarias inscritas que se beneficien de tarifas reducidas, gratuitas o bonificadas."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "rivas vaciamadrid",
+   "escuela deportiva",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:08.626Z"
+ },
  "iaIntentos": 0
 }

@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:56.645Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Moncada financia gastos derivados de proyectos y actividades deportivas desarrolladas durante la temporada 2025-2026. Está dirigida a entidades deportivas sin ánimo de lucro del municipio con un presupuesto total de 200000 euros.",
+  "paraQuien": "Entidades deportivas sin ánimo de lucro con sede social o delegación permanente en Moncada.",
+  "cuantia": "200000 euros",
+  "plazo": "15 días hábiles a partir de la publicación de la convocatoria en el Boletín Oficial de la Provincia de Valencia.",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Tener domicilio, sede social y desarrollar su actividad en el municipio de Moncada.",
+   "Estar inscrito en el Registro de Entidades Deportivas de la Comunitat Valenciana y en el Registro de Asociaciones de Moncada.",
+   "Encontrarse al día en el cumplimiento de obligaciones tributarias y de Seguridad Social antes de finalizar el plazo de solicitud.",
+   "No tener informe negativo de la Concejalía de Deportes por mal uso de instalaciones municipales o actos vandálicos."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "moncada",
+   "entidades",
+   "actividades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:24:53.436Z"
+ },
  "iaIntentos": 0
 }

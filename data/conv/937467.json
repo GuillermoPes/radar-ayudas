@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:36.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Dénia premia el escaparatismo y la ambientación navideña de los establecimientos comerciales minoristas y de servicios del municipio. Está dirigida a autónomos y pymes del sector comercial local con una dotación total de 5.800 euros en premios.",
+  "paraQuien": "Establecimientos comerciales minoristas o de servicios de Dénia situados en bajos comerciales o en el Mercat Municipal.",
+  "cuantia": "Premios de 1.500 € (1º premio), 1.000 € (2º premio), 750 € (3º premio), 350 € (menciones especiales) y 250 € (premios del público).",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación del extracto en el BOP de Alicante.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de establecimiento comercial minorista o de servicios en bajos comerciales o en el Mercat Municipal de Dénia.",
+   "Decorar el aparador entre el 5 de diciembre de 2026 y el 6 de enero de 2027.",
+   "Enviar una fotografía del aparador antes de las 12:00 h del 9 de diciembre de 2026."
+  ],
+  "tags": [
+   "comercio",
+   "navidad",
+   "dénia",
+   "escaparatismo",
+   "premios",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:03:45.364Z"
+ },
  "iaIntentos": 0
 }

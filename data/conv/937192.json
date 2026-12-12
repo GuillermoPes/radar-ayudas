@@ -57,6 +57,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:57.871Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Ayala para fomentar la inserción del euskera en la rotulación de comercios, hostelería y empresas de servicios durante 2026. Financia hasta el 70% del coste si está íntegramente en euskera o el 35% si es bilingüe, con un presupuesto total de 3.000 euros.",
+  "paraQuien": "Titulares de establecimientos comerciales, hosteleros o de servicios ubicados en Ayala que realicen trabajos de rotulación.",
+  "cuantia": "Hasta el 70% de la base imponible si el rótulo es exclusivamente en euskera, y hasta el 35% si es bilingüe.",
+  "plazo": "1 mes a partir de la publicación de las bases en el BOTHA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener un establecimiento comercial o mercantil abierto y ubicado en el municipio de Ayala.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "Realizar la actuación de rotulación en el periodo del 1 de enero al 31 de diciembre de 2026.",
+   "Cumplir con los criterios lingüísticos y de jerarquía establecidos para el uso del euskera."
+  ],
+  "tags": [
+   "euskera",
+   "rotulación",
+   "comercio",
+   "hostelería",
+   "ayala",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:08:19.651Z"
+ },
  "iaIntentos": 0
 }

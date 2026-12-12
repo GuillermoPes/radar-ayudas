@@ -55,6 +55,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:57.646Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la creación de locales multiservicios en municipios rurales de la demarcación de Lleida para garantizar el acceso a servicios de proximidad. Está dirigida a ayuntamientos y entidades municipales descentralizadas de la zona. El importe cubre hasta el 90% del coste de la actuación con un límite máximo de 25.000 euros por proyecto.",
+  "paraQuien": "Ayuntamientos de municipios rurales y entidades municipales descentralizadas de la demarcación de Lleida.",
+  "cuantia": "Hasta el 90% del coste total de la actuación con un límite máximo de 25.000,00 euros.",
+  "plazo": "20 días naturales a contar desde el día siguiente de la publicación del extracto de la convocatoria en el Butlletí Oficial de la Província de Lleida.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un ayuntamiento o entidad municipal descentralizada de un municipio rural de la demarcación de Lleida incluido en la resolución correspondiente.",
+   "Cumplir con los requisitos y condiciones generales establecidas en el artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Presentar la solicitud mediante el modelo telemático oficial junto con la documentación técnica y de solicitud genérica requerida.",
+   "Obtener una puntuación mínima de 60 puntos según los criterios de valoración de la convocatoria."
+  ],
+  "tags": [
+   "lleida",
+   "municipios rurales",
+   "locales multiservicios",
+   "comercio local",
+   "subvención",
+   "ayuntamientos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:24:58.054Z"
+ },
  "iaIntentos": 0
 }

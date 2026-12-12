@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:13.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Tafalla para financiar parcialmente la asistencia de menores a campamentos en euskera durante el verano de 2026. La subvención cubre el 40% del coste total con un máximo de 125 euros por persona.",
+  "paraQuien": "Personas mayores de 16 años empadronadas en Tafalla, en representación de menores que asistan a campamentos en euskera.",
+  "cuantia": "El 40% del coste total del campamento, con un límite máximo de 125 euros por persona.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de 16 años.",
+   "Estar empadronado en Tafalla.",
+   "El campamento debe realizarse íntegramente en euskera, con una duración entre 5 y 15 días durante el verano.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias con el Ayuntamiento de Tafalla."
+  ],
+  "tags": [
+   "ayudas",
+   "euskera",
+   "tafalla",
+   "campamentos",
+   "verano",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:09:40.109Z"
+ },
  "iaIntentos": 0
 }

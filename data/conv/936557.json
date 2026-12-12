@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:16.476Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Rivas-Vaciamadrid destinadas a financiar a clubes, entidades y fundaciones deportivas sin ánimo de lucro por la participación de sus equipos en máximas categorías y competiciones oficiales. Cuenta con un presupuesto total de 72.000 euros para apoyar la actividad deportiva federada en el ámbito nacional o internacional.",
+  "paraQuien": "Clubes, entidades y fundaciones deportivas sin fines de lucro con equipos en competición federada.",
+  "cuantia": "72000 euros",
+  "plazo": "diez días hábiles",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Disponer de certificado negativo del Registro Central de Delincuentes Sexuales para el personal en contacto con menores.",
+   "Desarrollar la actividad en competición federada y cumplir con la normativa de la convocatoria."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "rivas vaciamadrid",
+   "clubes deportivos",
+   "competicion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:03.645Z"
+ },
  "iaIntentos": 0
 }

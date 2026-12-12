@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:53.876Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Calp para seleccionar una entidad colaboradora encargada de entregar y distribuir los fondos de la campaña de Bonos Consumo 2026. Cuenta con un presupuesto total de 20.000 euros financiado por la Diputación Provincial de Alicante.",
+  "paraQuien": "Entidades sin ánimo de lucro inscritas en el Registro de Asociaciones Económicas de Calp.",
+  "cuantia": "20.000,00 euros",
+  "plazo": "5 días hábiles a partir del día siguiente a la publicación de la convocatoria en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrita en el Registro de Asociaciones Económicas de Calp como entidad sin ánimo de lucro.",
+   "Cumplir con los requisitos del artículo 13 de la Ley 38/2003, General de Subvenciones.",
+   "Tener un objeto social o actividad directamente relacionada con el sector de la convocatoria.",
+   "Disponer de medios materiales y personales suficientes para la entrega, distribución y comprobación de las ayudas."
+  ],
+  "tags": [
+   "bono consumo",
+   "calp",
+   "comercio",
+   "subvencion",
+   "diputacion alicante",
+   "entidad colaboradora"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:04:17.362Z"
+ },
  "iaIntentos": 0
 }

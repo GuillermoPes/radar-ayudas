@@ -52,6 +52,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:04.901Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Rafelcofer convoca subvenciones por un importe total de 2.000 euros para cubrir el coste de las vacunas no cubiertas por el sistema de salud pública. Está dirigida a personas físicas que no desarrollan actividad económica. El plazo de solicitud finaliza dentro de los 15 días siguientes a la publicación del extracto de la convocatoria.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "2.000 euros en total para la convocatoria.",
+  "plazo": "Dentro de los 15 días siguientes a la publicación del extracto de la convocatoria en el boletín oficial.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona física.",
+   "No desarrollar actividad económica.",
+   "Haber asumido el coste de vacunas no cubiertas por el sistema de salud pública."
+  ],
+  "tags": [
+   "ayudas",
+   "vacunacion",
+   "rafelcofer",
+   "salud",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:08:56.096Z"
+ },
  "iaIntentos": 0
 }

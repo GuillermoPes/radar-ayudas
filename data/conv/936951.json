@@ -56,6 +56,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:10.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia la producción de uva en el municipio de Güímar destinada a la obtención de vino con Denominación de Origen Valle de Güímar. Va dirigida a personas físicas o jurídicas que desarrollen actividad vitícola en la zona. La cuantía se establece en 0,40 euros por kilo de uva.",
+  "paraQuien": "Personas físicas o jurídicas que desarrollen actividad vitícola en el municipio de Güímar.",
+  "cuantia": "0,40 euros por kilo de uva destinada a vinificación, con un presupuesto total de 40.000 euros.",
+  "plazo": "20 días naturales desde la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividad vitícola en el municipio de Güímar.",
+   "Estar inscrito como viticultor en el Consejo Regulador de la Denominación de Origen Valle de Güímar.",
+   "Ser titular de derechos sobre parcelas vitícolas ubicadas en Güímar e inscritas en el Consejo Regulador.",
+   "Estar al corriente de obligaciones tributarias, con la Seguridad Social y de deudas con la Tesorería Municipal."
+  ],
+  "tags": [
+   "agricultura",
+   "viticultura",
+   "subvencion",
+   "guimar",
+   "vino",
+   "uva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:14:10.893Z"
+ },
  "iaIntentos": 0
 }

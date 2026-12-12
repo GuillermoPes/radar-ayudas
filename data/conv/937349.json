@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:21.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención destinada a financiar programas comunitarios de promoción del bienestar emocional en la Comunidad Foral de Navarra. Cuenta con un presupuesto total de 80.000 euros y está dirigida a entidades locales y personas jurídicas sin actividad económica. El plazo de presentación es de 15 días hábiles desde el día siguiente a la publicación.",
+  "paraQuien": "Entidades locales y personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "80.000 euros en total",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación de la convocatoria",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Pertenecer al sector de otras actividades sanitarias",
+   "Desarrollar programas comunitarios de promoción del bienestar emocional"
+  ],
+  "tags": [
+   "bienestar emocional",
+   "navarra",
+   "salud publica",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:05:55.927Z"
+ },
  "iaIntentos": 0
 }

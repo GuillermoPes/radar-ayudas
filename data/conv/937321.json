@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:34.869Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Patronat Municipal de Música de Vila-seca concede ayudas destinadas a reducir parte de la matrícula de los enseñanzas oficiales del curso académico 2026-2027 para el alumnado matriculado. El presupuesto total asciende a 20.000 euros, distribuyéndose la cuantía entre los solicitantes según criterios económicos, de empadronamiento y académicos. Está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Alumnado de la Escuela de Música y Conservatorio Municipal de Vila-seca.",
+  "cuantia": "Hasta un máximo del 80% del importe subvencionado según la puntuación obtenida, dentro de un presupuesto total de 20.000 euros.",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación de la convocatoria en el BOPT.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser alumnado de la Escuela de Música y Conservatorio Municipal de Vila-seca.",
+   "Cumplir los requisitos generales previstos en el artículo 13.2 de la Ley 38/2003 general de subvenciones.",
+   "Estar al corriente de las obligaciones fiscales y tributarias con el Patronat, Hacienda Estatal y la Seguridad Social.",
+   "La renta de la unidad familiar del año anterior no puede superar los máximos establecidos por el Ministerio de Educación, Cultura y Deporte."
+  ],
+  "tags": [
+   "educación",
+   "música",
+   "becas",
+   "vila-seca",
+   "ayudas",
+   "estudios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:06:50.809Z"
+ },
  "iaIntentos": 0
 }

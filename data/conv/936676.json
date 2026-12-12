@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:05.905Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Golmayo financia gastos sociales de suministro energético en vivienda habitual, enseñanza oficial y escolarización en escuelas infantiles durante el año 2025. Está dirigida a personas físicas empadornadas en el municipio que no desarrollan actividad económica y cuyos ingresos no superen los umbrales establecidos según los miembros de la unidad familiar. La dotación presupuestaria global máxima es de 9.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica empadornadas en el municipio de Golmayo.",
+  "cuantia": "Máximo de 250 euros para suministro energético por vivienda, 100 euros por alumno en enseñanza oficial y 250 euros por alumno en escuelas infantiles.",
+  "plazo": "Desde el 21 de octubre de 2026 hasta el 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Estar empadronado en el municipio de Golmayo de manera continua en los plazos establecidos según la línea de ayuda.",
+   "No superar los umbrales máximos de renta familiar anual establecidos en función del número de miembros.",
+   "No tener deudas con el Ayuntamiento de Golmayo u otra administración y cumplir los requisitos de la Ley General de Subvenciones.",
+   "Aportar la documentación justificativa de los gastos subvencionables y la solicitud normalizada dentro de plazo."
+  ],
+  "tags": [
+   "golmayo",
+   "ayudas sociales",
+   "suministro energetico",
+   "educacion",
+   "escuelas infantiles",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:18:50.110Z"
+ },
  "iaIntentos": 0
 }

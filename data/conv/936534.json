@@ -64,6 +64,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:23.644Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona los gastos de participación en la visita a la feria Biofach 2027 a empresas del sector de alimentos y bebidas ecológicas en Castilla-La Mancha. Financia un porcentaje de hasta el 65% en conceptos como el viaje y el transporte de muestras, con una ayuda máxima total de 1.820 euros por beneficiario.",
+  "paraQuien": "Empresas y autónomos del sector de alimentos y bebidas ecológicas con actividad en Castilla-La Mancha.",
+  "cuantia": "Hasta el 65% de los costes subvencionables, con un máximo de 1.300 euros para el viaje de una persona y 520 euros para el transporte de muestras (total máximo de 1.820 euros por beneficiario).",
+  "plazo": "Desde el 27 de octubre de 2026 hasta el 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y por reintegro de subvenciones.",
+   "Disponer de un plan de prevención de riesgos laborales si estuviera obligado a ello.",
+   "No tener la consideración de empresa en crisis y cumplir con el régimen de minimis."
+  ],
+  "tags": [
+   "biofach",
+   "castilla-la mancha",
+   "internacionalizacion",
+   "alimentacion ecologica",
+   "feria",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:32.073Z"
+ },
  "iaIntentos": 0
 }

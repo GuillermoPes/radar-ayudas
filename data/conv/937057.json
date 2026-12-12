@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:40.880Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Cantabria financia y selecciona plazas de movilidad internacional para estudiantes de Grado en universidades extranjeras a través del programa Erasmus+ y convenios bilaterales. No incluye inicialmente una ayuda económica fija, ya que las becas posteriores dependen de la asignación del SEPIE y otros organismos.",
+  "paraQuien": "Estudiantes de Grado de la Universidad de Cantabria.",
+  "cuantia": "Plazas de movilidad sin dotación económica inicial garantizada (beca cero), sujeta a posterior asignación presupuestaria.",
+  "plazo": "Del 2 al 16 de noviembre de 2026.",
+  "finSolicitud": "2026-11-16",
+  "requisitos": [
+   "Estar matriculado/a en la Universidad de Cantabria durante los cursos 2026-2027 y 2027-2028 en un programa de Grado.",
+   "Tener aprobados al menos el 80% de los créditos del primer curso (48 créditos).",
+   "Acreditar documentalmente el nivel de idioma requerido en la universidad de destino.",
+   "No haber participado con anterioridad en el mismo programa de movilidad solicitado."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "becas",
+   "estudios",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:11:58.080Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:31.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Montmeló destina un presupuesto total de 2.500 euros para apoyar a deportistas en categoría individual y parejas residentes en el municipio. La ayuda se otorga mediante concurrencia competitiva para financiar actividades deportivas en el ámbito local.",
+  "paraQuien": "Deportistas en categoría individual y parejas residentes en el municipio de Montmeló.",
+  "cuantia": "2.500 euros de presupuesto total",
+  "plazo": "Del 2026-11-02 al 2026-11-20",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Estar empadronado en el municipio de Montmeló",
+   "Competir en categoría individual o parejas",
+   "Desarrollar actividades deportivas"
+  ],
+  "tags": [
+   "deportistas",
+   "montmeló",
+   "deporte",
+   "subvención",
+   "local"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:06:45.731Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:28.878Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de entidades sociales orientados a la prevención de adicciones en la Comunidad Foral de Navarra. Cuenta con un presupuesto total de 310.000 euros y se dirige a personas jurídicas sin actividad económica. Su objetivo es apoyar iniciativas en el ámbito de la salud pública.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "310000 euros",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Desarrollar proyectos para la prevención de adicciones",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "salud publica",
+   "adicciones",
+   "navarra",
+   "entidades sociales"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:10:43.009Z"
+ },
  "iaIntentos": 0
 }

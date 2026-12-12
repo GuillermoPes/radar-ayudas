@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:20.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Concurso Infantil de Postales Navideñas para el Distrito Los Remedios en la Navidad de 2026 promovida por el Ayuntamiento de Sevilla. Financia premios en especie y trofeos para los escolares ganadores de educación infantil y primaria de la zona. El presupuesto total es de 486.9 euros.",
+  "paraQuien": "Alumnos de educación infantil y primaria de los centros educativos del Distrito Los Remedios.",
+  "cuantia": "Premios consistentes en trofeos, diplomas, maletines de colores, juegos de mesa y bidones de aluminio para los ganadores por categoría.",
+  "plazo": "Del 23 de noviembre de 2026 al 27 de noviembre de 2026.",
+  "finSolicitud": "2026-11-27",
+  "requisitos": [
+   "Cursar educación infantil o primaria en centros educativos del Distrito Los Remedios.",
+   "Presentar un dibujo de dimensión A4 con temática navideña, original e inédito.",
+   "Incluir solicitud de participación y autorización firmada por el tutor legal.",
+   "Aportar fotocopia del DNI, NIE o pasaporte del representante del menor."
+  ],
+  "tags": [
+   "sevilla",
+   "navidad",
+   "concurso",
+   "infantil",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:10:17.044Z"
+ },
  "iaIntentos": 0
 }

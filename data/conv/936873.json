@@ -56,6 +56,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:25.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Torrox convoca subvenciones en régimen de concurrencia competitiva para fomentar la práctica deportiva local. Va dirigido a entidades deportivas sin ánimo de lucro y deportistas individuales que desarrollen su actividad en el municipio. El presupuesto total máximo asciende a 100.000 euros.",
+  "paraQuien": "Entidades deportivas sin ánimo de lucro y deportistas individuales.",
+  "cuantia": "100.000 euros en total máximo a distribuir.",
+  "plazo": "Un mes a contar a partir del día siguiente al de la publicación en el tablón virtual de la sede electrónica.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ejecutar la actividad deportiva dentro del ámbito municipal o que redunde en beneficio de los residentes de Torrox.",
+   "Cumplir con los requisitos y obligaciones establecidos en el artículo 13 de la Ley General de Subvenciones.",
+   "No tener pendientes de pago reintegros de convocatorias anteriores.",
+   "Disponer de certificado digital para la tramitación telemática en los supuestos obligatorios."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "torrox",
+   "malaga",
+   "ayuntamiento",
+   "concurrenciacompetitiva"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:14:45.675Z"
+ },
  "iaIntentos": 0
 }

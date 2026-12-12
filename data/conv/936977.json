@@ -44,6 +44,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:58.870Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto de Salud Pública y Laboral de Navarra financia programas comunitarios de prevención y promoción de la salud. Está dirigida a entidades locales y cuenta con un presupuesto total de 110.000 euros. El plazo de solicitud es de 15 días hábiles desde el día siguiente a la publicación.",
+  "paraQuien": "Entidades locales en la Comunidad Foral de Navarra.",
+  "cuantia": "Presupuesto total de la convocatoria de 110.000 euros.",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser entidad local en la Comunidad Foral de Navarra",
+   "Desarrollar programas comunitarios de prevención y promoción de la salud"
+  ],
+  "tags": [
+   "salud",
+   "prevencion",
+   "navarra",
+   "entidades locales",
+   "promocion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:13:06.284Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:25:26.656Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas de la Diputación Provincial de Soria financian parte de los gastos necesarios para el desarrollo de la actividad apícola a apicultores de la provincia. La cuantía puede alcanzar hasta el 50% del gasto subvencionable con un límite máximo de 2.500 euros por beneficiario.",
+  "paraQuien": "Apicultores con explotación en municipios de menos de 20.000 habitantes en Soria.",
+  "cuantia": "Hasta el 50% del gasto subvencionable, con un máximo de 2.500 euros por beneficiario.",
+  "plazo": "Hasta el 30 de noviembre de 2026.",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Ser titular de una explotación apícola de 100 o más colmenas en un municipio de menos de 20.000 habitantes en Soria.",
+   "Tener el domicilio fiscal en la provincia de Soria y estar dado de alta en el IAE Grupo 062 - Apicultura.",
+   "Estar la explotación inscrita en el REGA de Castilla y León antes de la solicitud.",
+   "Estar al corriente de obligaciones tributarias, con la Seguridad Social y con la Diputación Provincial."
+  ],
+  "tags": [
+   "apicultura",
+   "soria",
+   "ganadería",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:22:41.919Z"
+ },
  "iaIntentos": 0
 }

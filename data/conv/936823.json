@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:39.890Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Mijas convoca subvenciones destinadas a entidades del tercer sector en el ámbito social para financiar proyectos, gastos y actividades ejecutadas durante el ejercicio 2026. La convocatoria cuenta con un presupuesto total de 850.000 euros distribuidos en cuatro líneas de actuación dirigidas a la inclusión social, mantenimiento de entidades, colectivos vulnerables y protección de la infancia.",
+  "paraQuien": "Asociaciones, fundaciones y entidades sin ánimo de lucro del tercer sector con ámbito de actuación en Mijas.",
+  "cuantia": "850.000,00 euros en total, con límites máximos por proyecto según línea (hasta 75.000 € en Línea 1, 120.000 € en Línea 2, 80.000 € en Línea 3 y 20.000 € en Línea 4).",
+  "plazo": "15 días hábiles desde la publicación del extracto en el BOPMA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Asociaciones y Entidades del Ayuntamiento de Mijas.",
+   "Haber sido declaradas de Utilidad Pública Municipal.",
+   "Tener su ámbito de actuación en el municipio de Mijas.",
+   "Hallarse al corriente de las obligaciones fiscales con la AEAT, TGSS y la Hacienda Local."
+  ],
+  "tags": [
+   "tercer sector",
+   "social",
+   "ayuntamiento de mijas",
+   "subvenciones",
+   "asociaciones",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:16:30.813Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:07.881Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de organizaciones de consumidores y usuarios en la Región de Murcia para la promoción de políticas de defensa del consumidor durante 2026. Cuenta con un presupuesto total de 80.000 euros para fomentar el movimiento asociativo y proteger los derechos de los consumidores.",
+  "paraQuien": "Organizaciones de consumidores y usuarios de la Región de Murcia.",
+  "cuantia": "80.000,00 euros de cuantía total máxima, con posibilidad de una cuantía adicional de hasta 50.000,00 euros.",
+  "plazo": "Quince días hábiles a contar a partir del día siguiente de la fecha de publicación del extracto de la orden en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro de Organizaciones de Consumidores y Usuarios de la Región de Murcia.",
+   "Cumplir los requisitos exigidos en los artículos 13 y 14 de la Ley 38/2003 y el artículo 11 de la Ley 7/2005.",
+   "Haber presentado en plazo la justificación de todas las subvenciones concedidas con la misma finalidad en los cuatro ejercicios anteriores.",
+   "Asumir el compromiso de cumplimiento del Código de Conducta en materia de subvenciones de la Región de Murcia."
+  ],
+  "tags": [
+   "consumidores",
+   "murcia",
+   "subvenciones",
+   "asociaciones",
+   "defensa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:13:59.734Z"
+ },
  "iaIntentos": 0
 }

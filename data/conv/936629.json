@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:17.741Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Totana financia proyectos de ocio alternativo para jóvenes durante el curso 2026-2027. Está dirigida a entidades sin ánimo de lucro y cuenta con un presupuesto total de 60.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro inscritas en el Registro Municipal de Asociaciones de Totana.",
+  "cuantia": "Hasta 60.000 euros por proyecto, sin superar el importe solicitado.",
+  "plazo": "10 días naturales desde el siguiente a la publicación de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el Registro Municipal de Asociaciones del Ayuntamiento de Totana con la documentación actualizada.",
+   "Presentar un único proyecto destinado a jóvenes de entre 11 y 16 años del municipio.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+   "Comprometerse a presentar certificado negativo de delitos de naturaleza sexual de todo el personal participante."
+  ],
+  "tags": [
+   "totana",
+   "ocio",
+   "juventud",
+   "subvencion",
+   "asociaciones",
+   "murcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:19:28.464Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:21:36.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Concello de Lugo convoca subvenciones para financiar proyectos de cooperación al desarrollo y sensibilización social realizados por ONGD. El presupuesto total asciende a 49.000 euros para apoyar iniciativas solidarias y de desarrollo económico o social.",
+  "paraQuien": "Organizaciones No Gubernamentales de Desarrollo (ONGD).",
+  "cuantia": "49.000 euros en total (hasta 3.000 euros por proyecto de sensibilización social).",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP de Lugo.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Rexistro Galego de Axentes de Cooperación para o Desenvolvemento durante al menos 3 años.",
+   "Carecer de ánimo de lucro y no depender de entidades lucrativas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Tener sede, domicilio social o delegación permanente en la Comunidad Autónoma de Galicia."
+  ],
+  "tags": [
+   "ongd",
+   "cooperacion",
+   "lugo",
+   "social",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:07:07.085Z"
+ },
  "iaIntentos": 0
 }

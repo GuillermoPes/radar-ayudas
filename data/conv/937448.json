@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:20:43.875Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia el desarrollo de un proyecto de atención integral y recurso residencial especializado en salud mental para mujeres víctimas de violencia de género o sexual y sus hijas e hijos en la Región de Murcia. Va dirigida a entidades privadas sin ánimo de lucro y cuenta con un presupuesto total máximo de 198.900,00 euros.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro en la Región de Murcia.",
+  "cuantia": "Importe máximo de 198.900,00 euros por proyecto.",
+  "plazo": "10 días naturales a contar desde el día siguiente al de la publicación del extracto de la Orden en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener personalidad jurídica propia, carecer de ánimo de lucro y estar inscritas en el registro público correspondiente.",
+   "Incluir en sus estatutos la atención y asistencia a personas con trastornos de salud mental (social y laboral).",
+   "Estar legalmente constituidas al menos con un año de antelación a la publicación de la convocatoria.",
+   "Tener implantación en la Región de Murcia con sede o delegación permanente."
+  ],
+  "tags": [
+   "salud mental",
+   "violencia de género",
+   "murcia",
+   "fse+",
+   "servicios sociales",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-12T21:03:55.605Z"
+ },
  "iaIntentos": 0
 }
