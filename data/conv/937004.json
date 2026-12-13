@@ -68,6 +68,26 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:22:53.925Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Consell Comarcal del Segrià financia premios para la recitación poética. Está dirigida a personas físicas que no desarrollan actividad económica en Lleida. El presupuesto total de la convocatoria es de 885 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "885 euros en total",
+  "plazo": "Del 27 de octubre de 2026 al 24 de noviembre de 2026",
+  "finSolicitud": "2026-11-24",
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica",
+   "Participar en el premio de recitación poética"
+  ],
+  "tags": [
+   "premio",
+   "poesia",
+   "segria",
+   "lleida",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T20:13:57.181Z"
+ },
  "iaIntentos": 2
 }

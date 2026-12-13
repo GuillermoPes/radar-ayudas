@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:00.867Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvencion en concurrencia competitiva del Ayuntamiento de Sant Cebria de Vallalta para financiar proyectos y actividades deportivas desarrolladas entre el 1 de septiembre de 2025 y el 31 de agosto de 2026. El presupuesto total es de 18.000 euros y cubre como maximo el 50% del coste total de la actividad, con un limite de 6.000 euros por entidad.",
+  "paraQuien": "Entidades deportivas inscritas en el Registre del Consell Catala de l'Esport que realicen la actividad en Sant Cebria de Vallalta.",
+  "cuantia": "Maximo de 6.000 euros por entidad y hasta el 50% del coste total de la actividad, dentro de un presupuesto total de 18.000 euros.",
+  "plazo": "10 dias habiles a partir del dia siguiente de la publicacion de la convocatoria en el BOPB.",
+  "finSolicitud": "2026-11-29",
+  "requisitos": [
+   "Estar inscrito en el Registre del Consell Catala de l'Esport de la Generalitat de Catalunya.",
+   "Que la actividad para la que se solicita la subvencion se realize en el municipio de Sant Cebria de Vallalta.",
+   "No estar afectado por ninguna de las prohibiciones contenidas en el articulo 13 de la Ley General de Subvenciones.",
+   "Estar al corriente de pago de las obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "sant cebria de vallalta",
+   "entidades deportivas",
+   "barcelona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T20:14:55.608Z"
+ },
  "iaIntentos": 2
 }
