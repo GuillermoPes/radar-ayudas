@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:00.644Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Remolinos dirigida a familias para la adquisición de libros de texto y material escolar en el Colegio Público Alfredo Muiños durante el curso 2026-2027. La cuantía máxima es de 60 euros por alumno matriculado.",
+  "paraQuien": "Familias empadronadas en Remolinos con hijos matriculados en el Colegio Público Alfredo Muiños.",
+  "cuantia": "60 euros por alumno/a matriculado/a.",
+  "plazo": "Hasta el día 21 de octubre de 2026.",
+  "finSolicitud": "2026-10-21",
+  "requisitos": [
+   "Estar empadronado en Remolinos al inicio del curso escolar 2026-2027 toda la unidad familiar.",
+   "No figurar los miembros de la unidad familiar como deudores de la hacienda municipal.",
+   "Presentar solicitud en modelo normalizado junto con fotocopia de DNI y libro de familia.",
+   "Adjuntar copia de las facturas y justificantes de pago de los libros de texto y material escolar."
+  ],
+  "tags": [
+   "ayudas escolares",
+   "libros de texto",
+   "material escolar",
+   "remolinos",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:51:38.296Z"
+ },
  "iaIntentos": 0
 }

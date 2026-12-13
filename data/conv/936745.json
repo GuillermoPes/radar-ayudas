@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:54.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento dels Pallaresos premia los mejores expedientes académicos y trabajos de investigación de estudiantes. Está dirigida a personas físicas que no desarrollan actividad económica y ofrece cuantías que varían entre 150 y 400 euros según la categoría.",
+  "paraQuien": "Estudiantes y personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Premios entre 150 y 400 euros según la categoría.",
+  "plazo": "Hasta el 10 de noviembre de 2026.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Estar empadronado en el municipio de los Pallaresos o estar matriculado en un centro educativo situado en el municipio para la modalidad de investigación.",
+   "Obtener una nota mínima de 8,5 de final de etapa para la modalidad de mejor expediente académico.",
+   "Presentar el formulario de inscripción con los datos personales, título, centro educativo y un breve resumen.",
+   "Aportar la matrícula del curso o certificado oficial del expediente académico según corresponda."
+  ],
+  "tags": [
+   "premios",
+   "educacion",
+   "investigacion",
+   "tarragona",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:51:07.180Z"
+ },
  "iaIntentos": 1
 }

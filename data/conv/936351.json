@@ -128,6 +128,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:24.647Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda de la Junta de Castilla y León financia la cuota empresarial de la Seguridad Social durante un año para fomentar el emprendimiento y la contratación indefinida de mujeres jóvenes de entre 18 y 30 años en sectores con infrarrepresentación femenina. El presupuesto total asciende a 200.000 euros.",
+  "paraQuien": "Empresas y personas físicas empleadoras de hasta 500 trabajadores, así como mujeres autónomas de 18 a 30 años en Castilla y León.",
+  "cuantia": "Importe equivalente a la cuota empresarial de la Seguridad Social correspondiente a un año desde el alta, excluidas las bonificaciones.",
+  "plazo": "Desde el 23 de octubre de 2026 hasta el 6 de noviembre de 2026.",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Estar incluida en un sector de actividad económica con infrarrepresentación femenina inferior al 40% en Castilla y León.",
+   "Contratación indefinida y a tiempo completo o alta como autónoma de una mujer de entre 18 y 30 años.",
+   "Mantener el alta y la contratación en la Comunidad de Castilla y León durante un periodo mínimo de dos años.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "mujeres",
+   "emprendimiento",
+   "empleo",
+   "autónomos",
+   "castilla y león",
+   "seguridad social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:53:44.563Z"
+ },
  "iaIntentos": 0
 }

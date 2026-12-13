@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:28.652Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Torremolinos financia premios en forma de subvención para centros educativos que participen en la muestra de belenes y el certamen de coros y pastorales navideños. El presupuesto total asciende a 1.800 euros para fomentar la tradición cultural escolar.",
+  "paraQuien": "Centros educativos que imparten segundo ciclo de educación infantil y educación primaria en Torremolinos.",
+  "cuantia": "Premios de hasta 75 euros y diploma según la puntuación obtenida.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 10 de noviembre de 2026.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Ser un centro educativo que imparte 2º ciclo de educación infantil o primaria en Torremolinos.",
+   "Presentar el modelo de inscripción (Anexo I) y el certificado de cuenta bancaria.",
+   "Participar con un belén y/o un coro o pastoral escolar según las bases.",
+   "Remitir el Anexo II con los datos de actuación antes del 10 de noviembre de 2026."
+  ],
+  "tags": [
+   "educación",
+   "navidad",
+   "torremolinos",
+   "subvención",
+   "concurso",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:54:00.418Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:16.640Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Cartagena convoca subvenciones destinadas a financiar equipamiento para asociaciones de mujeres y colectivos sin ánimo de lucro del término municipal. El presupuesto total asciende a 30.000 euros con una cuantía máxima de 4.000 euros por proyecto.",
+  "paraQuien": "Asociaciones de mujeres y colectivos sin ánimo de lucro del término municipal de Cartagena.",
+  "cuantia": "30.000 euros en total, con un límite máximo de 4.000 euros por solicitud.",
+  "plazo": "15 días naturales contados a partir del día siguiente al de la publicación de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener sede en el término municipal de Cartagena y estar legalmente constituidas e inscritas en el Registro Municipal y de la Región de Murcia.",
+   "Carecer de fin de lucro, gozar de personalidad jurídica y capacidad de obrar.",
+   "Haber justificado técnica y económicamente las subvenciones obtenidas en ejercicios anteriores.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "mujeres",
+   "cartagena",
+   "subvencion",
+   "equipamiento",
+   "asociaciones",
+   "igualdad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:53:10.517Z"
+ },
  "iaIntentos": 0
 }

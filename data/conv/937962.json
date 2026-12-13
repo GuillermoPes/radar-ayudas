@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:18:14.883Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones destinadas a financiar proyectos de escuelas deportivas en horario extraescolar en centros de enseñanza de Carballo durante el curso 2026-2027. Va dirigida a ANPAs, secciones deportivas y agrupación deportivas escolares. El presupuesto total es de 16.000 euros.",
+  "paraQuien": "ANPAs, secciones deportivas de ANPAs y agrupaciones deportivas escolares de centros educativos de Carballo.",
+  "cuantia": "16.000,00 € en total, pudiendo cubrir hasta el 100% del presupuesto de gastos de la actividad con el límite de 14 euros por sesión.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de A Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Carecer de fines de lucro y tener la sede social y el domicilio fiscal en el Concello de Carballo.",
+   "Estar inscritas en el Registro municipal de asociaciones.",
+   "Obtener el acuerdo del centro de enseñanza vinculado mediante la aprobación en Consejo Escolar del proyecto.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deporte escolar",
+   "carballo",
+   "anpa",
+   "subvencion",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:49:21.867Z"
+ },
  "iaIntentos": 2
 }

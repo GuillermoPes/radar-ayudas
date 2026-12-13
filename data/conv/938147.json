@@ -54,6 +54,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:17:34.866Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Bonrep&ograve;s i Mirambell convoca becas de comedor escolar para el curso 2026-2027 dirigidas a sufragar parcialmente el coste del servicio para alumnado matriculado en el CEIP Mare de D&eacute;u del Pilar. El presupuesto global m&aacute;ximo asciende a 11.500 euros distribuidos en dos anualidades.",
+  "paraQuien": "Familias con alumnado matriculado en el CEIP Mare de D&eacute;u del Pilar que cumplan los requisitos de renta y empadronamiento.",
+  "cuantia": "Importe global m&aacute;ximo de 11.500 euros, determinado seg&uacute;n los d&iacute;as de asistencia efectiva y la consignaci&oacute;n presupuestaria.",
+  "plazo": "10 d&iacute;as h&aacute;biles a contar desde el d&iacute;a siguiente de la publicaci&oacute;n en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el CEIP Mare de D&eacute;u del Pilar en Infantil o Primaria.",
+   "Estar empadronado en Bonrep&ograve;s i Mirambell o Cases de B&agrave;rcena al menos 2 a&ntilde;os antes de finalizar el plazo.",
+   "No superar los umbrales de renta familiar establecidos seg&uacute;n el n&uacute;mero de miembros.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y el Ayuntamiento."
+  ],
+  "tags": [
+   "becas comedor",
+   "ayuntamiento",
+   "educacion",
+   "ayudas escolares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:49:09.119Z"
+ },
  "iaIntentos": 2
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:11.674Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Benidorm convoca subvenciones para la promoción y el fomento del deporte femenino no profesional en el año 2026. Están destinadas a clubes y asociaciones deportivas locales legalmente constituidas. El presupuesto total asciende a 100.000 euros.",
+  "paraQuien": "Asociaciones y clubes deportivos del municipio de Benidorm que dispongan de equipos y/o deportistas femeninos.",
+  "cuantia": "Máximo 20.000 euros por entidad solicitante, dentro de un presupuesto total de 100.000 euros.",
+  "plazo": "Quince días naturales a contar del día siguiente de la publicación de la convocatoria en el BOP de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Municipal de Entidades Deportivas con un año de antigüedad como mínimo.",
+   "Carecer de ánimo de lucro.",
+   "Estar al corriente de pago de obligaciones tributarias con Hacienda y la Seguridad Social.",
+   "Haber justificado debidamente las subvenciones recibidas en años anteriores."
+  ],
+  "tags": [
+   "deporte femenino",
+   "benidorm",
+   "subvencion",
+   "clubes deportivos",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:52:38.643Z"
+ },
  "iaIntentos": 0
 }

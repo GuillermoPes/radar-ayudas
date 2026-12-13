@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:05.640Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios de reconocimiento de la práctica deportiva destinada a deportistas del municipio de Frigiliana que hayan destacado en competiciones oficiales. Cuenta con un presupuesto total de 5.000,00 euros para el ejercicio 2026.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y deportistas del municipio de Frigiliana.",
+  "cuantia": "5.000,00 euros en total",
+  "plazo": "15 días naturales a contar desde el día siguiente de la publicación del BOPMA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar solicitud y copia simple del documento de identidad",
+   "Aportar documento que acredite los méritos deportivos evaluables",
+   "Certificado de titularidad de la cuenta bancaria o alta de terceros",
+   "En caso de menores de edad, fotocopia del Libro de Familia y DNI del representante legal"
+  ],
+  "tags": [
+   "deportes",
+   "premios",
+   "frigiliana",
+   "ayudas",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:51:57.508Z"
+ },
  "iaIntentos": 0
 }

@@ -50,6 +50,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:14.651Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios para el Concurso de Belenes y de Árboles de Navidad de El Sauzal con el fin de promover la cultura popular y las tradiciones navideñas. Va dirigida a residentes, asociaciones e instituciones locales, ofreciendo cuantías entre 20 y 80 euros.",
+  "paraQuien": "Personas físicas residentes en El Sauzal y asociaciones o entidades ciudadanas legalmente constituidas con sede en el municipio.",
+  "cuantia": "Premios económicos entre 20 y 80 euros según categoría y modalidad.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 5 de diciembre de 2026.",
+  "finSolicitud": "2026-12-05",
+  "requisitos": [
+   "Ser mayor de edad y residir en el municipio de El Sauzal, o tratarse de una entidad con sede en el mismo.",
+   "Presentar la solicitud de inscripción junto con los anexos y la documentación de identidad correspondiente dentro de plazo.",
+   "Las obras presentadas no deben haber sido premiadas en otros concursos o certámenes.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social, y no incurrir en prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "cultura",
+   "navidad",
+   "premios",
+   "el sauzal",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:52:57.878Z"
+ },
  "iaIntentos": 0
 }

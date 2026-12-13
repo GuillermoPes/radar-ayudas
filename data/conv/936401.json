@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:02.641Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona la producción local de huevos de gallina en las Islas Canarias para paliar los costes derivados de la ultraperificidad. Está dirigida a productores y PYMEs del sector avícola que comercialicen sus huevos en el archipiélago. Cuenta con un presupuesto total de 320.477 euros y un importe unitario de 0,08 euros por docena producida y comercializada.",
+  "paraQuien": "Productores individuales o agrupados en organizaciones de avicultura de puesta en Canarias.",
+  "cuantia": "0,08 euros por docena de huevos de gallina producida y comercializada en las Islas, con un presupuesto total de 320.477,00 euros.",
+  "plazo": "Del 15 al 31 de enero de 2027.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Ser titular de una explotación ganadera de avicultura de puesta inscrita y actualizada en el REGAC.",
+   "Cumplir la condición de agricultor activo durante la campaña 2026.",
+   "Aportar la documentación comercial que acredite la venta y comercialización de la producción en docenas.",
+   "Cumplir con la normativa legal, sanitaria, de bienestar animal y medioambiental vigente."
+  ],
+  "tags": [
+   "huevos",
+   "canarias",
+   "ganadería",
+   "posei",
+   "subvención",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:51:46.842Z"
+ },
  "iaIntentos": 0
 }

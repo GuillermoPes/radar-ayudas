@@ -61,6 +61,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:33.656Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Fondo de Compensación del Plan Eólico de la Comunitat Valenciana 2026 para financiar proyectos de inversión en infraestructuras rurales, energías renovables y mejora socioeconómica. Va dirigida a municipios, mancomunidades y consorcios de la Comunitat Valenciana incluidos en zonas eólicas. Cuenta con un presupuesto total de 5.683.690,20 euros con una intensidad de hasta el 100%.",
+  "paraQuien": "Municipios, mancomunidades y consorcios de la Comunitat Valenciana en zonas con instalaciones eólicas.",
+  "cuantia": "5.683.690,20 euros en total (repartido según zonas eólicas, con intensidad de hasta el 100%).",
+  "plazo": "Del 24 de octubre de 2026 al 20 de noviembre de 2026.",
+  "finSolicitud": "2026-11-20",
+  "requisitos": [
+   "Pertenecer al ámbito de afección de una zona apta para parques eólicos en la Comunitat Valenciana.",
+   "Presentar la solicitud y la memoria técnica de forma telemática a través de la sede electrónica del IVACE.",
+   "Obtener una puntuación global mínima de 14 puntos en los criterios de valoración establecidos.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ivace",
+   "plan eolico",
+   "comunitat valenciana",
+   "subvencion",
+   "renovables",
+   "inversion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:54:21.862Z"
+ },
  "iaIntentos": 0
 }

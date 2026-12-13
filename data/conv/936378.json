@@ -49,6 +49,25 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:19.640Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Santa Eugènia de Berga convoca subvenciones para actividades educativas con un presupuesto total de 3.500 euros. Está destinada a personas jurídicas que no desarrollan actividad económica en la provincia de Barcelona.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica",
+  "cuantia": "3500 euros",
+  "plazo": "15 días desde el día siguiente de la publicación del extracto de la convocatoria en el BOPB",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Realizar actividades educativas"
+  ],
+  "tags": [
+   "educacion",
+   "santa eugenia de berga",
+   "barcelona",
+   "ayuntamiento"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:53:20.356Z"
+ },
  "iaIntentos": 0
 }

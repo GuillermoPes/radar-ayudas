@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:23:24.868Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar obras de restauración, rehabilitación o reparación en edificaciones catalogadas en el plan especial de protección del patrimonio arquitectónico de L'Hospitalet de Llobregat. La cuantía cubre entre el 30% y el 50% del coste final según el tipo de actuación, con un presupuesto total de 150.000 euros.",
+  "paraQuien": "Propietarios que desarrollen obras de restauración, rehabilitación o reparación en edificaciones catalogadas en el plan especial.",
+  "cuantia": "Hasta el 50% del coste final de la obra según el tipo de actuación (máximo de 25.000 euros para rehabilitación integral, 15.000 euros para façanes, 5.000 euros para elementos arquitectónicos o mitgeres, y 1.000 euros para elementos publicitarios).",
+  "plazo": "Veinte días hábiles a contar desde el día siguiente de la publicación del extracto en el BOP Barcelona",
+  "finSolicitud": null,
+  "requisitos": [
+   "No hallarse incurso en ninguna de las prohibiciones de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con el Ayuntamiento de L'Hospitalet y el ORGT.",
+   "Haber ejecutado o estar ejecutando las obras entre el 1 de enero de 2021 y el 31 de juliol de 2026.",
+   "Disponer de la correspondiente licencia municipal de obras."
+  ],
+  "tags": [
+   "rehabilitacion",
+   "patrimonio",
+   "hospitalet",
+   "obras",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:50:43.869Z"
+ },
  "iaIntentos": 1
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:32.645Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Teguise convoca subvenciones por un importe total de 80.000 euros destinadas a financiar proyectos de entidades, clubes, asociaciones deportivas y escuelas de interés municipal, así como a deportistas de alto nivel. Las ayudas se otorgan en régimen de concurrencia competitiva para fomentar la actividad física y el deporte en el municipio.",
+  "paraQuien": "Entidades, clubes, asociaciones deportivas, escuelas de interés municipal y deportistas de alto nivel.",
+  "cuantia": "80.000 euros en total. Para proyectos de entidades varía según puntuación (de 1.000 a 6.000 euros); para deportistas de alto nivel las cuantías fijas son de 500 a 2.800 euros según grupo.",
+  "plazo": "20 días hábiles a partir de la publicación en el B.O.P. de Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de Entidades Deportivas del Gobierno de Canarias y tener domicilio social en Teguise (o proyecto de interés general para el municipio).",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Para deportistas, ser residentes en Teguise en el año en vigor y el anterior, y contar con licencia federativa en vigor.",
+   "Disponer de la autorización o visto bueno previo del Ayuntamiento para los proyectos a desarrollar."
+  ],
+  "tags": [
+   "deportes",
+   "subvenciones",
+   "teguise",
+   "asociaciones",
+   "deportistas",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:54:14.084Z"
+ },
  "iaIntentos": 0
 }

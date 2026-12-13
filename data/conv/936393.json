@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:07.643Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Moaña destinadas a deportistas de categorías base y absoluta para sufragar gastos de asistencia a campeonatos internacionales celebrados a más de 600 km. El presupuesto total de la convocatoria es de 2.500 euros.",
+  "paraQuien": "Personas físicas deportistas de las categorías base y absoluta empadronadas en Moaña.",
+  "cuantia": "Máximo de 300 euros para campeonatos entre 600 y 1.000 km, y máximo de 400 euros para más de 1.000 km.",
+  "plazo": "Plazo de diez (10) días hábiles desde el día siguiente al de la publicación de la convocatoria en el BOPPO.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el Ayuntamiento de Moaña con anterioridad al 1 de enero de 2026.",
+   "Estar en posesión de licencia federativa en vigor en la disciplina deportiva correspondiente.",
+   "Haber sido seleccionado por la federación española o gallega para participar en competiciones internacionales durante 2026.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deporte",
+   "ayudas",
+   "moaña",
+   "internacional",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:52:06.879Z"
+ },
  "iaIntentos": 0
 }

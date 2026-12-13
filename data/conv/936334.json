@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:30.656Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia el programa de formas innovadoras de integración laboral de personas con discapacidad mediante el subprograma de empleo con apoyo. Está dirigida a entidades sin fines de lucro en la Región de Murcia para cubrir costes directos de personal técnico y otros gastos asociados. El presupuesto total asignado asciende a 306.500 euros.",
+  "paraQuien": "Entidades sin fines de lucro con centro de trabajo y actividad en la Región de Murcia.",
+  "cuantia": "306.500,00 euros",
+  "plazo": "10 días desde el día siguiente al de la publicación del extracto de la convocatoria en el BORM",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Tener suscrito un convenio de colaboración con el SEF en materia de empleo o estar autorizado como agencia de colocación.",
+   "Contar en el cuadro técnico con personal de orientación laboral.",
+   "Cumplir con las obligaciones de justificación y mantenimiento de la documentación exigida en las bases."
+  ],
+  "tags": [
+   "discapacidad",
+   "empleo",
+   "murcia",
+   "in integracion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:54:09.389Z"
+ },
  "iaIntentos": 0
 }

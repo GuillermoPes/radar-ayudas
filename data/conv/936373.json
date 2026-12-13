@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:20.644Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de dos becas de formación práctica asociadas a proyectos de investigación e innovación en la Asociación Empresarial de Investigación Centro Tecnológico Nacional de la Conserva. Financia la Fundación Séneca mediante una dotación bruta anual de 17.170 euros por beca, con un presupuesto global máximo de 34.340 euros.",
+  "paraQuien": "Titulados universitarios en Ciencias (Química, Ingeniería Química o Biotecnología).",
+  "cuantia": "17.170 euros brutos anuales por beca",
+  "plazo": "Del 21 de octubre de 2026 al 4 de noviembre de 2026",
+  "finSolicitud": "2026-11-04",
+  "requisitos": [
+   "Estar en posesión de la titulación requerida en Ciencias (Química, Ingeniería Química o Biotecnología).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud por vía telemática en la sede electrónica de la Fundación Séneca."
+  ],
+  "tags": [
+   "becas",
+   "investigación",
+   "murcia",
+   "conserva",
+   "innovación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:53:25.592Z"
+ },
  "iaIntentos": 0
 }

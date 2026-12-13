@@ -52,6 +52,28 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:26.655Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia la buena gestión, las prácticas comerciales, la innovación y la trayectoria de pequeñas y medianas empresas del sector del comercio en Castilla y León. Se conceden nueve premios provinciales de 3.000 euros y un premio regional único de 9.000 euros, acompañados de trofeos emblemáticos. El presupuesto total destinado a estos galardones asciende a 36.000 euros.",
+  "paraQuien": "Pequeñas y medianas empresas con domicilio social en Castilla y León dedicadas al comercio minorista.",
+  "cuantia": "9 premios provinciales de 3.000 euros y 1 premio regional de 9.000 euros.",
+  "plazo": "Hasta el 6 de noviembre de 2026 inclusive.",
+  "finSolicitud": "2026-11-06",
+  "requisitos": [
+   "Tener domicilio social en Castilla y León y estar dado de alta en los epígrafes o CNAE correspondientes al comercio minorista.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Presentar una única candidatura por empresa para uno de sus establecimientos comerciales.",
+   "Aportar una memoria explicativa y la documentación acreditativa de los méritos alegados."
+  ],
+  "tags": [
+   "comercio",
+   "premios",
+   "castilla y leon",
+   "pyme",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:53:54.356Z"
+ },
  "iaIntentos": 0
 }

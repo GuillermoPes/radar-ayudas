@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:24:38.396Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia dos becas de colaboración para apoyar las actividades de la Alianza COLOURS en los campus de Albacete y Cuenca de la UCLM. Está dirigida a estudiantes universitarios y ofrece un importe bruto mensual de 320 euros con una dedicación de 15 horas semanales.",
+  "paraQuien": "Estudiantes matriculados en enseñanzas oficiales de Grado, Máster o Doctorado de la UCLM.",
+  "cuantia": "320 euros mensuales brutos.",
+  "plazo": "Desde el día de la firma de la convocatoria hasta las 14:00 horas del 27 de octubre de 2026.",
+  "finSolicitud": "2026-10-27",
+  "requisitos": [
+   "Estar matriculado/a en una enseñanza oficial de Grado, Máster o Doctorado de la UCLM durante el curso 2026/2027.",
+   "Acreditar un nivel de conocimiento de idioma inglés mínimo B1.",
+   "No estar en posesión o en disposición legal de obtener un título universitario oficial y validez nacional (salvo excepciones de máster o doctorado).",
+   "Estar al corriente de las obligaciones tributarias y cumplir con el régimen de incompatibilidades establecido."
+  ],
+  "tags": [
+   "beca",
+   "uclm",
+   "universidad",
+   "castilla la mancha",
+   "estudiantes",
+   "internacional"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:51:29.712Z"
+ },
  "iaIntentos": 0
 }

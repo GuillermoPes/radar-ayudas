@@ -74,6 +74,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:22.669Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Aldeamayor de San Martín financia proyectos y actividades culturales y deportivas en el municipio durante el ejercicio 2026. Cuenta con un presupuesto total de 25.800 euros y está dirigida a asociaciones, pymes y personas físicas que desarrollen actividad económica. Las solicitudes deben presentarse dentro del plazo establecido tras su publicación.",
+  "paraQuien": "PYME, personas físicas con actividad económica y asociaciones que realicen proyectos culturales o deportivos.",
+  "cuantia": "25.800 euros de presupuesto total",
+  "plazo": "Diez días hábiles, contados a partir del día siguiente a la publicación en el BOP de Valladolid",
+  "finSolicitud": null,
+  "requisitos": [
+   "Conocer, entender y aceptar las bases de la convocatoria 2026",
+   "No estar incurso en prohibiciones de la Ley General de Subvenciones",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social"
+  ],
+  "tags": [
+   "cultura",
+   "deportes",
+   "ayuntamiento",
+   "valladolid",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:53:33.650Z"
+ },
  "iaIntentos": 0
 }

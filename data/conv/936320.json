@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:34.645Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica directa para jóvenes de Ciudad Real destinada a complementar su formación en entidades privadas del municipio. Cuenta con un presupuesto total de 15.000 euros para conceder un pago único de 200 euros por beneficiario.",
+  "paraQuien": "Jóvenes de 18 a 25 años empadronados en Ciudad Real que vayan a realizar formación complementaria.",
+  "cuantia": "200 euros en pago único por joven",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP hasta agotar fondos",
+  "finSolicitud": "2026-11-30",
+  "requisitos": [
+   "Estar empadronado en el municipio de Ciudad Real con una antigüedad de al menos un año",
+   "Tener entre 18 y 25 años en el momento de la solicitud",
+   "Cursar una formación de titularidad privada dentro del municipio",
+   "Estar al corriente de las obligaciones fiscales y de Seguridad Social"
+  ],
+  "tags": [
+   "cheque joven",
+   "formación",
+   "ciudad real",
+   "ayuntamiento",
+   "empleo",
+   "jóvenes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:54:26.733Z"
+ },
  "iaIntentos": 0
 }

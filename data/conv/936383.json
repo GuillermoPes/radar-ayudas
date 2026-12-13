@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:15.653Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Medina de las Torres para financiar proyectos y actividades de asociaciones locales sin ánimo de lucro durante el ejercicio 2026. Se destina un presupuesto máximo de 20.000 euros para cubrir hasta el 100% de los costes de los proyectos seleccionados en concurrencia competitiva.",
+  "paraQuien": "Asociaciones y entidades locales sin ánimo de lucro de Medina de las Torres.",
+  "cuantia": "Máximo de 20.000,00 euros en total, con un límite individual por asociación de hasta 2.000,00 euros.",
+  "plazo": "Un mes a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia (BOP).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente y en el Registro de Asociaciones de Medina de las Torres.",
+   "Tener domicilio social en Medina de las Torres o realizar actividades de forma notoria y estable en el municipio.",
+   "Carecer de fines de lucro.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "ayudas",
+   "asociaciones",
+   "medina de las torres",
+   "badajoz",
+   "subvenciones",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:53:05.540Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:13.644Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia contratos predoctorales para la formación de personal investigador mediante la realización de una tesis doctoral en universidades y organismos de investigación de la Región de Murcia. Va dirigida a personas tituladas matriculadas o admitidas en un programa oficial de doctorado. La ayuda asciende a 32.500 euros por anualidad.",
+  "paraQuien": "Personas tituladas universitarias matriculadas o admitidas en un programa de doctorado en la Región de Murcia.",
+  "cuantia": "32.500 euros por anualidad.",
+  "plazo": "Desde el 20 de octubre de 2026 hasta el 18 de noviembre de 2026 a las 14:00 horas.",
+  "finSolicitud": "2026-11-18",
+  "requisitos": [
+   "Estar matriculado o admitido en una escuela de doctorado de la Región de Murcia.",
+   "Contar con la nota mínima requerida en el expediente académico según la titulación.",
+   "Tener vecindad administrativa en un municipio de la Región de Murcia desde al menos el 1 de enero de 2025.",
+   "No encontrarse en posesión del título de doctor."
+  ],
+  "tags": [
+   "investigacion",
+   "doctorado",
+   "predoctoral",
+   "murcia",
+   "becas",
+   "universidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:52:51.558Z"
+ },
  "iaIntentos": 0
 }

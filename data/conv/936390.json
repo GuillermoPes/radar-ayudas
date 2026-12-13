@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:10.650Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria del Programa para la Prevención de Exclusión Social a través del Empleo Temporal (PPES) en El Palmar de Troya. Financia contrataciones laborales temporales de carácter comunitario para personas en riesgo de exclusión social o vulnerabilidad económica. El presupuesto total asciende a 20.308,54 euros.",
+  "paraQuien": "Personas físicas en situación de desempleo y riesgo de exclusión social que no desarrollan actividad económica.",
+  "cuantia": "Financiación de contrataciones laborales temporales con un presupuesto total de 20.308,54 euros.",
+  "plazo": "15 días hábiles a partir de la publicación en BOP de las presentes bases.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en el municipio de El Palmar de Troya a 01 de enero de 2026.",
+   "Acreditar situación de desempleo.",
+   "Pertenecer a una unidad familiar que cumpla con los umbrales económicos establecidos según el IPREM.",
+   "No desarrollar actividad económica."
+  ],
+  "tags": [
+   "empleo temporal",
+   "exclusión social",
+   "el palmar de troya",
+   "sevilla",
+   "ayudas sociales",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:52:29.120Z"
+ },
  "iaIntentos": 0
 }

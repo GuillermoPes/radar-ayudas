@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:06.644Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcolea del Pinar convoca subvenciones para financiar actividades educativas, culturales y ayudas sociales para la conciliación familiar y apoyo a centros escolares. La cuantía total máxima asciende a 8.500 euros, destinada a entidades sin ánimo de lucro y familias que cumplan los requisitos establecidos. Las ayudas cubren un máximo del 90 por ciento del coste de la actividad o servicio programado.",
+  "paraQuien": "Personas jurídicas sin actividad económica, entidades culturales, educativas y familias del municipio.",
+  "cuantia": "8.500 euros en total (5.500 euros para ayudas sociales y 3.000 euros para entidades culturales y educativas).",
+  "plazo": "15 días naturales desde la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Guadalajara.",
+  "finSolicitud": "2026-11-08",
+  "requisitos": [
+   "Estar legalmente constituida y disponer de número de identificación fiscal para las entidades.",
+   "Estar al corriente de pagos con el Ayuntamiento, Hacienda Pública y Seguridad Social.",
+   "Presentar un programa detallado de las actividades o la solicitud de ayuda a la conciliación con su presupuesto desglosado.",
+   "Cumplir con los límites de renta familiar o circunstancias específicas establecidas para las ayudas de conciliación."
+  ],
+  "tags": [
+   "conciliacion",
+   "cultura",
+   "educacion",
+   "ayuntamiento",
+   "alcolea del pinar",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:52:02.259Z"
+ },
  "iaIntentos": 0
 }

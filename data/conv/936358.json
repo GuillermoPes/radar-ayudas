@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:23.645Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas dirigidas a agricultores para la modernización, el incremento de la productividad y el desarrollo de nuevas orientaciones productivas durante el año 2026. La cuantía oscila entre 200 y 500 euros según la superficie de la nave agrícola en propiedad.",
+  "paraQuien": "Agricultores con actividad única agraria, nave en propiedad y domicilio fiscal en Villanueva de la Serena.",
+  "cuantia": "Entre 200 y 500 euros según la superficie de la nave agrícola.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 10 de noviembre de 2026.",
+  "finSolicitud": "2026-11-10",
+  "requisitos": [
+   "Que la única actividad desarrollada sea la agraria con explotación registrada y solicitud única presentada.",
+   "Poseer una nave agrícola en propiedad dedicada única y exclusivamente a la actividad agraria.",
+   "Estar domiciliado fiscal y socialmente en Villanueva de la Serena.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "ayuntamiento",
+   "subvencion",
+   "badajoz",
+   "villanueva de la serena",
+   "rural"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:53:37.489Z"
+ },
  "iaIntentos": 0
 }

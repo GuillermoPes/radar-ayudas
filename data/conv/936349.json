@@ -42,6 +42,27 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:25.655Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Mislata destinadas a financiar programas de actividades y gastos básicos de asociaciones y entidades del ámbito educativo. El presupuesto total de la convocatoria asciende a 35.000 euros para el ejercicio 2026.",
+  "paraQuien": "Asociaciones y entidades del ámbito educativo de Mislata.",
+  "cuantia": "35.000 euros en total",
+  "plazo": "15 días naturales desde el siguiente a la publicación del extracto en el B.O.P.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones fiscales con la entidad local.",
+   "Pertenecer al ámbito educativo de Mislata y desarrollar programas de actividades.",
+   "Cumplir con lo establecido en la Ley General de Subvenciones y la Ordenanza municipal."
+  ],
+  "tags": [
+   "educación",
+   "mislata",
+   "subvención",
+   "asociaciones",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:53:48.880Z"
+ },
  "iaIntentos": 0
 }

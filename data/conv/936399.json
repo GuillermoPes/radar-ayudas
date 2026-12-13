@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-04T15:26:04.653Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Cabildo de Gran Canaria financia la instalación de sistemas de videovigilancia interior en vehículos autotaxis. Está dirigida a cooperativas de taxistas de la isla y ofrece un importe máximo de 450 euros por vehículo y licencia.",
+  "paraQuien": "Cooperativas de taxistas de Gran Canaria en representación de titulares de licencias de auto-taxi (VT).",
+  "cuantia": "Importe máximo de 450 euros por vehículo y licencia municipal.",
+  "plazo": "15 días naturales contados a partir del día siguiente a la publicación de la convocatoria en el B.O.P. de Las Palmas.",
+  "finSolicitud": "2026-11-07",
+  "requisitos": [
+   "Estar legalmente constituida como cooperativa de taxistas con domicilio social en Gran Canaria.",
+   "Disponer de autorización de transporte (VT) en vigor o visado.",
+   "Presentar el certificado de ayudas de minimis.",
+   "Estar al corriente con las obligaciones fiscales y tributarias."
+  ],
+  "tags": [
+   "taxi",
+   "videovigilancia",
+   "gran canaria",
+   "transporte",
+   "seguridad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-13T04:51:53.461Z"
+ },
  "iaIntentos": 0
 }
