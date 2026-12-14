@@ -1,0 +1,78 @@
+{
+ "id": "948387",
+ "slug": "linea-de-subvencion-6-3-carnavales-2027-948387",
+ "titulo": "LÍNEA DE SUBVENCIÓN 6.3: CARNAVALES 2027",
+ "organo": "AYUNTAMIENTO DE ERRENTERIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa",
+ "textoFin": "Finalizará transcurridos 20 días hábiles desde su publicación en el Boletín Oficial de Gipuzkoa",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES21 - PAIS VASCO"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 25000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://errenteria.eus/es/zu/subvenciones/#cultura",
+ "urlSede": "https://errenteria.eus/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948387",
+ "documentos": [
+  {
+   "id": "1575608",
+   "nombre": "deialdia_sinatuta.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575608"
+  },
+  {
+   "id": "1575611",
+   "nombre": "6_3_oinarri espezifikoak.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575611"
+  },
+  {
+   "id": "1575609",
+   "nombre": "deialdia_sinatuta.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575609"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:29.630Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Errenteria financia actividades relacionadas con los carnavales de 2027. Cuenta con un presupuesto total de 25.000 euros destinado a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "25.000 euros de presupuesto autorizado.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "carnavales",
+   "errenteria",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:14:41.277Z"
+ },
+ "iaIntentos": 0
+}

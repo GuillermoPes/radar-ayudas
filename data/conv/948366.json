@@ -1,0 +1,72 @@
+{
+ "id": "948366",
+ "slug": "subvenciones-para-acciones-formativas-con-compromiso-de-contratacion-2027-948366",
+ "titulo": "Subvenciones para acciones formativas con compromiso de contratación 2027",
+ "organo": "SERVICIO NAVARRO DE EMPLEO - NAFAR LANSARE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El plazo de presentación de solicitudes se iniciará al día siguiente al de publicación en BON",
+ "textoFin": "El plazo de presentación de solicitudes finalizará el 15-11-2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 750000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://acortar.link/4K3dN2",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948366",
+ "documentos": [
+  {
+   "id": "1575578",
+   "nombre": "Resolución BBRR 1060-2027_7128E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575578"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:36.642Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia acciones formativas con compromiso de contratación en Navarra con un presupuesto inicial de 750.000 euros. Va dirigida a empresas, entidades de formación y agrupaciones para mejorar la empleabilidad de personas desempleadas. Las ayudas cubren los costes formativos bajo la condición de contratar al menos al 40 por ciento del alumnado que supere el curso.",
+  "paraQuien": "Empresas, asociaciones, entidades de formación y agrupaciones con centros de trabajo en la Comunidad Foral de Navarra.",
+  "cuantia": "750.000 euros de presupuesto total, con módulos económicos específicos por participante y hora según familia profesional.",
+  "plazo": "El plazo de presentación finaliza el 15 de noviembre de 2027.",
+  "finSolicitud": "2027-11-15",
+  "requisitos": [
+   "Disponer de instalaciones debidamente inscritas en el registro de centros de formación para el empleo en Navarra.",
+   "Adquirir el compromiso de contratación de al menos el 40 por ciento de las personas que superen la formación.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No haber reducido plantilla en los seis meses anteriores a la solicitud en los supuestos exigidos por la convocatoria."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "navarra",
+   "subvención",
+   "contratación",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:15:43.201Z"
+ },
+ "iaIntentos": 0
+}

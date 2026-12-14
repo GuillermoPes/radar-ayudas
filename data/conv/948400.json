@@ -1,0 +1,79 @@
+{
+ "id": "948400",
+ "slug": "programa-xuntas-2027-948400",
+ "titulo": "PROGRAMA “+XUNTAS” 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE PONTEVEDRA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2026-12-16",
+ "finSolicitud": "2027-01-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88",
+   "nombre": "Actividades de servicios sociales sin alojamiento"
+  },
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES114 - Pontevedra"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 352455.89,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bdns.depo.es/?CUYTUP",
+ "urlSede": "https://sede.depo.gal/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948400",
+ "documentos": [
+  {
+   "id": "1575639",
+   "nombre": "IG_C_27. BASES.GL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575639"
+  },
+  {
+   "id": "1575638",
+   "nombre": "IG_C_27. BASES.ES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575638"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:27.630Z",
+ "ia": {
+  "resumen": "El programa +Xuntas 2027 de la Diputación de Pontevedra financia la realización de acciones formativas y talleres dirigidos a mejorar la formación básica y el empoderamiento de las mujeres. Está destinado a asociaciones, federaciones y fundaciónes sin ánimo de lucro, con un presupuesto total de 352.455,89 euros.",
+  "paraQuien": "Asociaciones, federaciones y fundaciones sin fines de lucro de la provincia de Pontevedra.",
+  "cuantia": "352.455,89 euros de presupuesto total para la convocatoria.",
+  "plazo": "1 mes a partir del día siguiente al de la publicación de la convocatoria en el BOPPO y en la BDNS.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar legalmente constituida como asociación, federación o fundación sin fines de lucro en la provincia de Pontevedra o contar con delegación en ella.",
+   "Contar con una sede o local de uso público con aula adecuada, material necesario y acondicionamiento mínimo.",
+   "Presentar la solicitud obligatoriamente por vía electrónica a través de la sede electrónica de la Diputación de Pontevedra."
+  ],
+  "tags": [
+   "igualdad",
+   "formacion",
+   "pontevedra",
+   "mujeres",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:09:17.159Z"
+ },
+ "iaIntentos": 0
+}

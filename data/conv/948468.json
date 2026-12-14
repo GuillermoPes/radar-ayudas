@@ -1,0 +1,72 @@
+{
+ "id": "948468",
+ "slug": "ayudas-a-entidades-colaboradoras-de-pesca-continental-para-el-fomento-de-la-948468",
+ "titulo": "Ayudas a entidades colaboradoras de pesca continental para el fomento de la riqueza piscícola y se fija una segunda convocatoria para el año 2027 (procedimiento MT808A)",
+ "organo": "CONSELLERÍA DE MEDIO AMBIENTE Y CAMBIO CLIMÁTICO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2026-12-18",
+ "finSolicitud": "2027-01-17",
+ "textoInicio": "Día seguinte á publicación no DOG",
+ "textoFin": "Un mes despues de la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "03.1",
+   "nombre": "Pesca"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia",
+ "urlSede": "https://sede.xunta.gal/detalle-procedemento?codtram=MT808A",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948468",
+ "documentos": [
+  {
+   "id": "1575831",
+   "nombre": "20261203_DOG_Orde_EECC_pesca_2027_MT808A_es_20261214_133653.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575831"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:17.642Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades de fomento de la riqueza piscícola en Galicia, divididas en dos sublíneas: vigilancia de tramos de pesca continental y realización de actividades divulgativas o formativas. Está dirigida a entidades colaboradoras de pesca continental sin actividad económica, cubriendo hasta el 100% de los gastos subvencionables. El presupuesto total asciende a 50.000 euros.",
+  "paraQuien": "Personas jurídicas que tengan el nombramiento de entidad colaboradora de pesca continental en Galicia.",
+  "cuantia": "Hasta 9.360 euros para la sublínea de vigilancia y hasta 2.500 euros para la de actividades formativas y divulgativas por entidad colaboradora, con un presupuesto total de 50.000 euros.",
+  "plazo": "Un mes contado desde el día siguiente al de publicación de la orden en el Diario Oficial de Galicia.",
+  "finSolicitud": "2027-01-17",
+  "requisitos": [
+   "Disponer del nombramiento en vigor de entidad colaboradora de pesca continental.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud obligatoriamente por medios electrónicos en la sede de la Xunta de Galicia.",
+   "Aportar la documentación complementaria requerida, incluyendo contratos de vigilancia o memoria de actividades."
+  ],
+  "tags": [
+   "pesca",
+   "galicia",
+   "subvencion",
+   "medio ambiente",
+   "formacion",
+   "vigilancia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:08:22.033Z"
+ },
+ "iaIntentos": 0
+}

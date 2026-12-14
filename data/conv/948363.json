@@ -1,0 +1,71 @@
+{
+ "id": "948363",
+ "slug": "subvencion-propietarios-de-viviendas-que-las-cedan-a-nasuvinsa-para-el-programa-948363",
+ "titulo": "Subvención propietarios de viviendas que las cedan a NASUVINSA para el programa Bolsa de Alquiler 2027",
+ "organo": "DEPARTAMENTO DE VIVIENDA, JUVENTUD Y POLÍTICAS MIGRATORIAS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-11-30",
+ "textoInicio": "El plazo comienza al día siguiente de su publicación en el BON",
+ "textoFin": "30/11/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "77",
+   "nombre": "Actividades de alquiler"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 400000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.vivienda.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948363",
+ "documentos": [
+  {
+   "id": "1575575",
+   "nombre": "Publicación_Resolución subvención Bolsa de Alquiler 2027_4750E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575575"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:37.641Z",
+ "ia": {
+  "resumen": "Esta convocatoria subvencionará a los propietarios que cedan sus viviendas vacías a NASUVINSA para la Bolsa de Alquiler en 2027. Cuenta con un presupuesto total de 400.000 euros para abonar una ayuda directa de pago único equivalente a cuatro mensualidades de la renta pactada.",
+  "paraQuien": "Personas físicas mayores de edad propietarias de viviendas que las cedan a NASUVINSA.",
+  "cuantia": "Equivalente a cuatro mensualidades de la renta pactada con NASUVINSA en pago único.",
+  "plazo": "Desde el día siguiente de su publicación en el BON hasta el 30 de noviembre de 2027.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Ser persona física mayor de edad con capacidad legal para obligarse.",
+   "Haber firmado el contrato de cesión de la vivienda con NASUVINSA con entrada en vigor a partir del 1 de enero de 2027.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Arrendar efectivamente la vivienda en un plazo máximo de tres meses desde la fecha de cesión."
+  ],
+  "tags": [
+   "vivienda",
+   "alquiler",
+   "navarra",
+   "nasuvinsa",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:10:28.713Z"
+ },
+ "iaIntentos": 0
+}

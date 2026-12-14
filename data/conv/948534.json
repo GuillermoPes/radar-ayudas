@@ -1,0 +1,64 @@
+{
+ "id": "948534",
+ "slug": "adquisicion-y-instalacion-de-dispositivos-de-lectura-de-placas-de-matricula-ocr-948534",
+ "titulo": "Adquisición y instalación de dispositivos de lectura de placas de matrícula (OCR/ANPR) a ayuntamientos con policía local.",
+ "organo": "DEPARTAMENT D'INTERIOR I SEGURETAT PÚBLICA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": "20 Dies Hàbils",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84",
+   "nombre": "Administración pública y defensa; seguridad social obligatoria"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1055555",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948534",
+ "documentos": [],
+ "ingestadoEn": "2026-12-14T23:03:11.998Z",
+ "ia": {
+  "resumen": "Esta subvención financia la adquisición e instalación de dispositivos de lectura de placas de matrícula (OCR/ANPR) para ayuntamientos con policía local en Cataluña. El presupuesto total destinado a esta convocatoria es de 1.500.000 euros mediante concurrencia competitiva.",
+  "paraQuien": "Ayuntamientos con policía local en Cataluña.",
+  "cuantia": "1.500.000 euros",
+  "plazo": "20 días hábiles desde el día siguiente de la publicación en el diario oficial",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un ayuntamiento con policía local",
+   "Ubicación en Cataluña",
+   "Cumplir con la finalidad de adquisición e instalación de dispositivos OCR/ANPR"
+  ],
+  "tags": [
+   "ayuntamientos",
+   "policia local",
+   "cataluña",
+   "seguridad",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:12:56.582Z"
+ },
+ "iaIntentos": 0
+}

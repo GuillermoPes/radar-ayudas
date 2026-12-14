@@ -1,0 +1,77 @@
+{
+ "id": "948372",
+ "slug": "resolucion-del-9-de-diciembre-de-2026-por-la-que-se-convoca-la-concesion-de-948372",
+ "titulo": "Resolución del 9 de diciembre de 2026 por la que se convoca la concesión de Subvenciones para actividades de promoción de la mujer y la igualdad para el año 2026.",
+ "organo": "AYUNTAMIENTO DE REDONDELA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente al de publicación del extracto de la convocatoria en el BOP",
+ "textoFin": "Cinco días naturales contados a partir del día siguiente al de la publicación del extracto en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES114 - Pontevedra"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 14000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://boppo.depo.gal/web/boppo/detalle/-/boppo/2026/12/14/2026084440",
+ "urlSede": "https://redondela.sedelectronica.gal/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948372",
+ "documentos": [
+  {
+   "id": "1575572",
+   "nombre": "Publicación BOP Bases Subvencións Muller e Igualdade 2026 gallego.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575572"
+  },
+  {
+   "id": "1575571",
+   "nombre": "Publicación BOP Bases Subvencións Muller e Igualdade 2026 castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575571"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:34.630Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Redondela convoca subvenciones para financiar actividades de promoción de la mujer y la igualdad durante el año 2026. Están dirigidas a asociaciones y entidades sin ánimo de lucro locales para cubrir gastos como honorarios profesionales o material específico. El crédito global disponible asciende a 14.000 euros.",
+  "paraQuien": "Asociaciones de mujeres, ANPAS y entidades deportivas o vecinales inscritas en el Registro Municipal de Redondela.",
+  "cuantia": "14.000 euros de presupuesto global para la convocatoria; el importe por entidad se calcula mediante concurrencia competitiva.",
+  "plazo": "Cinco días naturales contados a partir del día siguiente al de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad sin ánimo de lucro legalmente constituida.",
+   "Estar inscrita en el Registro Municipal de Asociaciones de Redondela con un mínimo de 6 meses de antelación.",
+   "Tener debidamente justificadas subvenciones anteriores o haber presentado renuncia.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "igualdad",
+   "promocion de la mujer",
+   "redondela",
+   "subvencion",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:15:36.780Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "948514",
+ "slug": "convocatoria-publica-de-subvenciones-de-la-agencia-para-el-empleo-de-madrid-948514",
+ "titulo": "CONVOCATORIA PÚBLICA DE SUBVENCIONES DE LA AGENCIA PARA EL EMPLEO DE MADRID DIRIGIDA A EMPRESAS PARA FACILITAR LA INCORPORACIÓN Y LA CONTINUIDAD EN EL PUESTO, DE PERSONAS TRABAJADORAS DE RECIENTE CONTRATACIÓN (MENTORING). TRAMITACIÓN ANTICIPADA. ANUALIDAD",
+ "organo": "AGENCIA PARA EL EMPLEO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A PARTIR DEL DÍA SIGUIENTE DE LA PUBLICACIÓN DEL EXTRACTO DE LA CONVOCATORIA EN EL BOCM",
+ "textoFin": "15.11.2027",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 1000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948514",
+ "documentos": [
+  {
+   "id": "1575922",
+   "nombre": "BASES DE LA CONVOCATORIA CONVOC. PÚBLICA DE SUBVENCIONES DE LA AE MADRID A EMPRESAS. MENTORING 2027.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575922"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:12.649Z",
+ "ia": {
+  "resumen": "Esta ayuda financia actividades de mentoría para facilitar la incorporación y continuidad en el puesto de personas desempleadas contratadas de forma indefinida en Madrid. Está dirigida a empresas que realicen estas contrataciones y ofrece una cuantía base de hasta 4.000 euros por contrato a jornada completa.",
+  "paraQuien": "Empresas con domicilio social o centro de trabajo en Madrid que contraten indefinidamente a personas desempleadas.",
+  "cuantia": "Entre 2.000 y 4.000 euros por contrato, pudiendo incrementarse hasta un 30% adicional para colectivos prioritarios.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOCM hasta el 15 de noviembre de 2027 o agotar crédito, debiendo presentarse en los tres meses posteriores a la formalización del contrato.",
+  "finSolicitud": "2027-11-15",
+  "requisitos": [
+   "Tener el domicilio social o centro de trabajo en la Comunidad de Madrid o en la ciudad de Madrid.",
+   "Realizar un contrato indefinido a tiempo completo o parcial (igual o superior a 20 horas semanales) a personas desempleadas.",
+   "Implementar un programa de mentoría durante al menos el primer mes de incorporación.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y de Seguridad Social."
+  ],
+  "tags": [
+   "empleo",
+   "contratacion",
+   "mentoring",
+   "madrid",
+   "subvencion",
+   "empresas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:13:04.959Z"
+ },
+ "iaIntentos": 0
+}

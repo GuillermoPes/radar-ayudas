@@ -1,0 +1,72 @@
+{
+ "id": "948430",
+ "slug": "bases-reguladoras-y-convocatoria-de-subvenciones-en-regimen-de-concurrencia-948430",
+ "titulo": "Bases Reguladoras y Convocatoria de Subvenciones en régimen de concurrencia competitiva para proyectos de Educación para la Ciudadanía Global, destinada a Organizaciones No Gubernamentales de Desarrollo, ejercicio 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CÁCERES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2026-12-16",
+ "finSolicitud": "2027-02-01",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 160000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlSede": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948430",
+ "documentos": [
+  {
+   "id": "1575714",
+   "nombre": "ReAprobaciónECG.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575714"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:22.640Z",
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva destinadas a financiar proyectos de Educación para la Ciudadanía Global en municipios de la provincia de Cáceres con menos de 20.000 habitantes. La ayuda está dirigida a Organizaciones No Gubernamentales de Desarrollo (ONGD) y cuenta con un presupuesto total de 160.000 euros, siendo la cuantía máxima por beneficiaria de 6.500 euros.",
+  "paraQuien": "Organizaciones No Gubernamentales de Desarrollo (ONGD) de la provincia de Cáceres.",
+  "cuantia": "Hasta 6.500 euros por entidad beneficiaria, dentro de un presupuesto total de 160.000 euros.",
+  "plazo": "30 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Cáceres.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Tener personalidad jurídica, capacidad de obrar y carecer de fin de lucro, recogido en sus estatutos.",
+   "Estar debidamente constituidas e inscritas en el Registro de ONGD de la Comunidad Autónoma de Extremadura con carácter previo a la convocatoria.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Tener sede o delegación permanente en el territorio de la provincia de Cáceres con medios suficientes."
+  ],
+  "tags": [
+   "educación",
+   "ongd",
+   "cáceres",
+   "cooperación",
+   "ciudadanía",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:09:05.561Z"
+ },
+ "iaIntentos": 0
+}

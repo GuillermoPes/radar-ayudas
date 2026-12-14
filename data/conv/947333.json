@@ -5,7 +5,7 @@
  "organo": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-09",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-15",
  "finSolicitud": "2027-01-25",
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": null,
@@ -42,40 +42,39 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947333",
  "documentos": [
   {
-   "id": "1572346",
+   "id": "1575341",
    "nombre": "5163C26_Convocatoria_AEU_2026__CAT_CA.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572346"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575341"
   },
   {
-   "id": "1572345",
+   "id": "1575340",
    "nombre": "5163C26_Convocatoria_AEU_2026__ES.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572345"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575340"
   }
  ],
  "ingestadoEn": "2026-12-09T19:13:42.898Z",
  "ia": {
-  "resumen": "Ayudas dirigidas a financiar actividades de internacionalización, científicas, formativas o sociales organizadas por asociaciones de estudiantado universitario en Cataluña. La cuantía total de la convocatoria es de 26.636,40 euros, con un máximo de 3.000,00 euros por entidad beneficiaria.",
-  "paraQuien": "Asociaciones de estudiantado universitario de Cataluña.",
-  "cuantia": "Máximo de 3.000,00 euros por asociación beneficiaria.",
-  "plazo": "Hasta las 14:00 horas del 25 de enero de 2027.",
+  "resumen": "Ayuda económica destinada a apoyar actividades de internacionalización, científicas, formativas o sociales organizadas por asociaciones de estudiantado universitario en Cataluña. El importe máximo por asociación beneficiaria es de 3.000,00 € hasta agotar el presupuesto total de la convocatoria de 26.636,40 €.",
+  "paraQuien": "Asociaciones de estudiantado universitario en Cataluña.",
+  "cuantia": "Importe máximo de 3.000,00 € por asociación beneficiaria.",
+  "plazo": "Del 15 de diciembre de 2026 al 25 de enero de 2027.",
   "finSolicitud": "2027-01-25",
   "requisitos": [
    "Estar en posesión de los requisitos para obtener la condición de entidad beneficiaria según las bases reguladoras.",
-   "Presentar la solicitud de forma telemática con el formulario general y los documentos anexo requeridos.",
-   "Aportar el certificado de vinculación del vicerrector o vicerrectora competente.",
-   "Ejecutar las actividades dentro del periodo comprendido entre el 13 de septiembre de 2026 y el 12 de septiembre de 2027."
+   "Presentar el formulario general junto con los tres documentos anexo obligatorios de manera telemática.",
+   "Acreditar la vinculación de la asociación a la universidad mediante certificado del vicerrector o vicerectora competente."
   ],
   "tags": [
    "universidad",
    "estudiantes",
-   "subvención",
    "cataluña",
+   "subvención",
    "asociaciones",
-   "juventud"
+   "educación"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-09T19:30:51.624Z"
+  "generadoEn": "2026-12-14T23:12:54.783Z"
  },
  "iaIntentos": 0
 }

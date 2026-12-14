@@ -1,0 +1,72 @@
+{
+ "id": "948411",
+ "slug": "subvenciones-entidades-locales-948411",
+ "titulo": "Subvenciones entidades locales",
+ "organo": "AYUNTAMIENTO DE PONT DE VILOMARA I ROCAFORT, EL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2026-09-09",
+ "finSolicitud": "2026-10-13",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 21600,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.diba.cat/anunci/610992/aprovacio-de-les-bases-per-a-la-concessio-de-subvencions-en-regim-de-competencia-competitiva-per-a-entitats-locals-2018-ajuntament-del-pont-de-vilomara-i-rocafort",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948411",
+ "documentos": [
+  {
+   "id": "1575655",
+   "nombre": "Publicació definitiva BOPB.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575655"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:26.627Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar proyectos y actividades de carácter cultural, educativo, deportivo y recreativo que fomenten la cohesión social en El Pont de Vilomara i Rocafort. El presupuesto total de la convocatoria asciende a 21.600 euros, cubriendo un máximo del 90% del coste total del proyecto.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "Hasta un 90% del coste total del proyecto, con un presupuesto máximo total de la convocatoria de 21.600 euros.",
+  "plazo": "Desde el 09-09-2026 hasta el 13-10-2026.",
+  "finSolicitud": "2026-10-13",
+  "requisitos": [
+   "Estar legalmente constituida.",
+   "Tener domicilio social en el Pont de Vilomara i Rocafort.",
+   "Estar al corriente en las obligaciones tributarias con el Ayuntamiento.",
+   "No estar afectada por las prohibiciones del art. 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "subvenciones",
+   "cultura",
+   "deporte",
+   "educación",
+   "barcelona",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:14:27.008Z"
+ },
+ "iaIntentos": 0
+}

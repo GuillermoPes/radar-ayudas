@@ -1,0 +1,76 @@
+{
+ "id": "948345",
+ "slug": "convocatoria-para-el-otorgamiento-de-las-subvenciones-para-incentivar-la-948345",
+ "titulo": "Convocatoria para el otorgamiento de las subvenciones para incentivar la aportación de viviendas a la Bolsa de alquiler Municipal, del año 2025 con cargo del presupuesto 2027 , mediante el procedimiento de concurrencia competitiva y tramitación anticipada",
+ "organo": "AYUNTAMIENTO DE GRANOLLERS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente de la publicación del extracto en el BOPB",
+ "textoFin": "Dos meses",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "68.3",
+   "nombre": "Actividades inmobiliarias por cuenta de terceros"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_9453_1.pdf",
+ "urlSede": "https://seuelectronica.granollers.cat/portal/sede/se_contenedor1.jsp?seccion=s_fdoc_d4_v1.jsp&contenido=6145&tipo=5&nivel=1400&layout=se_contenedor1.jsp&codResi=1&language=ca&codMenu=63&codMenuPN=21",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948345",
+ "documentos": [
+  {
+   "id": "1575508",
+   "nombre": "Acord de Junta de Govern Local.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575508"
+  },
+  {
+   "id": "1575507",
+   "nombre": "Certificat acord JGL aprovació convocatòria (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575507"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:40.635Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a incentivar la aportación de viviendas vacías a la Bolsa de Alquiler Municipal de Granollers para destinarlas a alquiler a precio asequible. Financian con 1.000 euros por vivienda el contrato de arrendamiento formalizado en 2025 y hasta 200 euros para gastos de Cédula de Habitabilidad y Certificado Energético. El presupuesto total de la convocatoria es de 15.000 euros.",
+  "paraQuien": "Personas físicas propietarias de viviendas que no desarrollan actividad económica.",
+  "cuantia": "1.000 euros por vivienda formalizada en alquiler y hasta 200 euros para gastos de Cédula de Habitabilidad y Certificado Energético.",
+  "plazo": "Dos meses a partir del día siguiente de la publicación del extracto en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona física propietaria de un vivienda ubicada en Granollers disponible para arrendar.",
+   "Formalizar un contrato de arrendamiento de uso de vivienda a través de la Bolsa de Alquiler Municipal entre el 1 de enero y el 31 de diciembre de 2025.",
+   "Disponer de Cédula de Habitabilidad y Certificado Energético vigentes en el momento del otorgamiento del contrato.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social, así como no tener deudas con el Ayuntamiento de Granollers."
+  ],
+  "tags": [
+   "vivienda",
+   "alquiler",
+   "ayuntamiento",
+   "granollers",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:15:58.151Z"
+ },
+ "iaIntentos": 0
+}

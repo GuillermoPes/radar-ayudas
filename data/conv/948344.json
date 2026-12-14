@@ -1,0 +1,76 @@
+{
+ "id": "948344",
+ "slug": "convocatoria-para-el-otorgamiento-de-subvenciones-al-pago-del-alquiler-del-ano-948344",
+ "titulo": "Convocatoria para el otorgamiento de Subvenciones al pago del alquiler, del año 2025 con cargo al presupuesto 2027, mediante el procedimiento de concurrencia competitiva y tramitación anticipada",
+ "organo": "AYUNTAMIENTO DE GRANOLLERS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente de la publicación del extracto en el BOPB",
+ "textoFin": "dos mesos",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "68.3",
+   "nombre": "Actividades inmobiliarias por cuenta de terceros"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 163000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_9455_1.pdf",
+ "urlSede": "https://seuelectronica.granollers.cat/portal/sede/se_contenedor1.jsp?seccion=s_fdoc_d4_v1.jsp&contenido=6147&tipo=5&nivel=1400&layout=se_contenedor1.jsp&codResi=1&language=ca&codMenu=63&codMenuPN=21",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948344",
+ "documentos": [
+  {
+   "id": "1575506",
+   "nombre": "Acord de Junta de Govern Local.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575506"
+  },
+  {
+   "id": "1575505",
+   "nombre": "Certificat acord JGL aprovació convocatòria (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575505"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:41.638Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Granollers subvenciona el pago del alquiler de vivienda habitual para personas físicas que no desarrollan actividad económica. Ofrece ayudas de hasta 3.100 euros para nuevos contratos de alquiler o de hasta 2.400 euros para contratos anteriores, con un presupuesto total de 163.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y tienen su domicilio habitual en Granollers.",
+  "cuantia": "Hasta 3.100 euros para nuevos contratos (Línea 1) y hasta 2.400 euros para contratos existentes (Línea 2).",
+  "plazo": "Dos meses a partir del día siguiente de la publicación del extracto en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona física con nacionalidad española, de la UE o residencia legal en España.",
+   "Ser titular de un contrato de arrendamiento de vivienda ubicado en Granollers.",
+   "No superar los ingresos máximos establecidos según los miembros de la unidad familiar (3,5 veces el IRSC).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "granollers",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:16:03.670Z"
+ },
+ "iaIntentos": 0
+}

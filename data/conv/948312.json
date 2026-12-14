@@ -1,0 +1,82 @@
+{
+ "id": "948312",
+ "slug": "convocatoria-derivada-de-las-bases-reguladoras-de-las-ayudas-a-los-centros-de-948312",
+ "titulo": "Convocatoria derivada de las bases reguladoras de las ayudas a los centros de investigación CERCA de Cataluña para actuaciones de fomento y uso de la lengua catalana en el ámbito de la investigación (CERCA)",
+ "organo": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2027-01-25",
+ "finSolicitud": "2027-03-02",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 250000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1060526",
+ "urlSede": "Portal tràmits",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948312",
+ "documentos": [
+  {
+   "id": "1575400",
+   "nombre": "5154C26_Convocatoria_ACERC2026_CAT.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575400"
+  },
+  {
+   "id": "1575399",
+   "nombre": "5154C26_Convocatoria_ACERC2026_ES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575399"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:47.630Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a centros de investigación CERCA de Cataluña para financiar proyectos de fomento y uso de la lengua catalana en el ámbito de la investigación. La subvención cubre importes de hasta 15.000 euros por entidad, con un presupuesto total de la convocatoria de 250.000 euros. Las solicitudes se tramitan de forma telemática en el periodo establecido.",
+  "paraQuien": "Centros de investigación CERCA de Cataluña.",
+  "cuantia": "Hasta 15.000,00 euros por entidad beneficiaria, con un mínimo de 2.000,00 euros por proyecto.",
+  "plazo": "Del 25 de enero de 2027 a las 9:00 horas al 2 de marzo de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-03-02",
+  "requisitos": [
+   "Estar en posesión de los requisitos para obtener la condición de entidad beneficiaria según las bases reguladoras.",
+   "Presentar el formulario normalizado junto con el anexo 1 (memoria del proyecto) y el anexo 2 (presupuesto del proyecto)."
+  ],
+  "tags": [
+   "catalán",
+   "investigación",
+   "cerca",
+   "cataluña",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:11:23.529Z"
+ },
+ "iaIntentos": 0
+}

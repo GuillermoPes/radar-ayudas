@@ -1,0 +1,77 @@
+{
+ "id": "948300",
+ "slug": "vii-concurso-de-fotografia-de-montana-la-pedriza-948300",
+ "titulo": "VII CONCURSO DE FOTOGRAFIA DE MONTAÑA LA PEDRIZA",
+ "organo": "AYUNTAMIENTO DE MANZANARES EL REAL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-02-07",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 2800,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://manzanareselreal.sedelectronica.es/transparency",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948300",
+ "documentos": [
+  {
+   "id": "1575372",
+   "nombre": "Bases Concurso La Pedriza 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575372"
+  },
+  {
+   "id": "1575371",
+   "nombre": "DECRETO 2026-2977.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575371"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:51.635Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Manzanares El Real convoca el VII Concurso de Fotografía de Montaña La Pedriza para premiar imágenes de paisaje y actividad en montaña. Va dirigido a fotógrafos profesionales o aficionados de todo el mundo. Los premios económicos oscilan entre los 100 y los 1.600 euros.",
+  "paraQuien": "Fotógrafos profesionales o aficionados de todo el mundo que estén al corriente de sus obligaciones fiscales.",
+  "cuantia": "Premios entre 100 euros y 1.600 euros, además de menciones de honor y diplomas.",
+  "plazo": "Del 4 de enero al 7 de febrero de 2027 a las 23:59h.",
+  "finSolicitud": "2027-02-07",
+  "requisitos": [
+   "Estar al corriente de las obligaciones fiscales.",
+   "Presentar un máximo de 10 fotos en formato JPEG en la web oficial.",
+   "No se admiten fotos creadas mediante inteligencia artificial.",
+   "Los menores de 16 años necesitan autorización de su tutor/a."
+  ],
+  "tags": [
+   "fotografia",
+   "montaña",
+   "madrid",
+   "cultura",
+   "concurso",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:11:48.946Z"
+ },
+ "iaIntentos": 0
+}

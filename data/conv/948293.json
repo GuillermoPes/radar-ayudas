@@ -1,0 +1,76 @@
+{
+ "id": "948293",
+ "slug": "bases-de-la-campana-esta-navidad-comercio-de-muro-2026-948293",
+ "titulo": "Bases de la Campaña Esta Navidad, Comercio de Muro 2026",
+ "organo": "AYUNTAMIENTO DE MURO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2027-01-08",
+ "finSolicitud": "2027-01-27",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 1000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.caib.es/eboibfront/es/2026/12373/seccion-iii-otras-disposiciones-y-actos-administra/472",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948293",
+ "documentos": [
+  {
+   "id": "1575353",
+   "nombre": "Edicte.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575353"
+  },
+  {
+   "id": "1575352",
+   "nombre": "Edicto.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575352"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:54.633Z",
+ "ia": {
+  "resumen": "La campaña de dinamización comercial del Ayuntamiento de Muro sortea 20 premios por el valor del tiquet de compra con un máximo de 50€ para clientes que realicen compras superiores a 20€ en comercios adheridos. El presupuesto total destinado a los premios asciende a 1.000€.",
+  "paraQuien": "Clientes personas físicas que realicen compras en comercios adheridos de Muro.",
+  "cuantia": "20 premios por el valor del tiquet de compra con una cuantía máxima de 50€ cada uno.",
+  "plazo": "Del 8 de enero de 2027 al 27 de enero de 2027.",
+  "finSolicitud": "2027-01-27",
+  "requisitos": [
+   "Realizar una compra superior a 20€ en un comercio adherido entre el 14 de diciembre de 2026 y el 6 de enero de 2027.",
+   "Depositar la butlleta con el tiquet de compra grapat en l'urna de l'Ajuntament de Muro abans de les 9:59h del 7 de gener de 2027.",
+   "No ser propietario titular del comercio adherido ni regidor del consistorio.",
+   "Presentar la sol·licitud de cobrament del premi abans del 29 de gener de 2027 junto con DNI y certificado de titularidad bancaria."
+  ],
+  "tags": [
+   "comercio local",
+   "muro",
+   "sorteo",
+   "navidad",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:12:01.158Z"
+ },
+ "iaIntentos": 0
+}

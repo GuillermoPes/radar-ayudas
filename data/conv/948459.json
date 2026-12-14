@@ -1,0 +1,83 @@
+{
+ "id": "948459",
+ "slug": "convocatoria-presentacion-de-producto-vino-en-brasil-y-peru-948459",
+ "titulo": "Convocatoria Presentación de producto vino en Brasil y Perú",
+ "organo": "INSTITUTO DE PROMOCIÓN EXTERIOR DE CASTILLA-LA MANCHA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-12",
+ "textoInicio": "Desde el día siguiente de su publicación en el DOCM",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "46",
+   "nombre": "Comercio al por mayor"
+  },
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 40528,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2022/08/05/pdf/2022_7238.pdf&tipo=rutaDocm",
+ "urlSede": "https://www.jccm.es/tramites",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948459",
+ "documentos": [
+  {
+   "id": "1575822",
+   "nombre": "ANEXO 1 Y 2_130259.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575822"
+  },
+  {
+   "id": "1575821",
+   "nombre": "CONVOCATORIA PRESENTACIÓN DE PRODUCTO VINO EN BRASIL Y PERÚ 2027_130224.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575821"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:18.644Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto de Promoción Exterior de Castilla-La Mancha financia la participación agrupada de empresas en acciones de internacionalización para la presentación de producto vino en Brasil y Perú. Está dirigida a pymes, grandes empresas, autónomos y cooperativas con actividad económica en Castilla-La Mancha. El presupuesto total asignado es de 40.528 euros.",
+  "paraQuien": "Pymes, grandes empresas, autónomos y cooperativas con actividad económica en Castilla-La Mancha.",
+  "cuantia": "40.528 euros",
+  "plazo": "Desde el día siguiente de su publicación en el DOCM hasta el 12 de enero de 2027.",
+  "finSolicitud": "2027-01-12",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir con la normativa de prevención de riesgos laborales y disponer de plan de prevención si procede.",
+   "No tener la consideración de empresa en crisis."
+  ],
+  "tags": [
+   "vino",
+   "internacionalizacion",
+   "brasil",
+   "peru",
+   "castilla la mancha",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:08:26.914Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "948513",
+ "slug": "convocatoria-reguladora-de-subvenciones-en-regimen-de-concurrencia-competitiva-948513",
+ "titulo": "CONVOCATORIA REGULADORA DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA DESTINADAS A AYUNTAMIENTOS, ENTIDADES LOCALES MENORES Y ASOCIACIONES TAURINAS PARA LA CELEBRACIÓN DE FESTEJOS TAURINOS TRADICIONALES, DIVULGACIÓN CULTURAL Y FOMENTO PRÁCTICO",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BADAJOZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "a partir del dia siguiente al de la publicaicon extracto convocatoria en BOP",
+ "textoFin": "20 dias habiles,a partir del dia siguiente al de la publicaicon extracto convocatoria en BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES431 - Badajoz"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.dip-badajoz.es/portal/entidades.do?ent_id=18&idioma=1",
+ "urlSede": "https://sede.dip-badajoz.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948513",
+ "documentos": [
+  {
+   "id": "1575908",
+   "nombre": "DECRETO CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575908"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:13.629Z",
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva destinadas a ayuntamientos, entidades locales menores y asociaciones taurinas de Badajoz para financiar festejos taurinos tradicionales, eventos de divulgación y tentaderos. La cuantía total máxima de la convocatoria es de 50.000,00 euros con importes fijos según la línea de actuación seleccionada.",
+  "paraQuien": "Ayuntamientos, entidades locales menores y asociaciones taurinas sin ánimo de lucro de la provincia de Badajoz.",
+  "cuantia": "Importe fijo según línea: 8.500 € (Línea A.1 plazas fijas), 11.000 € (Línea A.2 plazas portátiles), 2.000 € (Línea B divulgación) y 3.500 € (Línea C tentaderos).",
+  "plazo": "20 días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Contar obligatoriamente con la intervención directa y activa del alumnado de la Escuela de Tauromaquia de Badajoz.",
+   "Adquirir el 100% de las reses bravas a ganaderías inscritas y radicadas en Extremadura (en las líneas de festejos y tentaderos).",
+   "Presentar la solicitud de forma exclusivamente telemática a través de la Sede Electrónica del Patronato de Tauromaquia."
+  ],
+  "tags": [
+   "badajoz",
+   "festejos taurinos",
+   "ayuntamientos",
+   "asociaciones taurinas",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:13:18.256Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "948472",
+ "slug": "resolucion-del-director-general-del-ica-por-la-que-se-convoca-la-concesion-de-948472",
+ "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL ICA POR LA QUE SE CONVOCA LA CONCESIÓN DE AYUDAS ECONÓMICAS, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, A PROFESIONALES DEL SECTOR AUDIOVISUAL PARA EL DESARROLLO DE PROYECTOS.",
+ "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-16",
+ "textoInicio": "A partir del día siguiente a la publicación del extracto de la convocatoria en el BORM",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "59.1",
+   "nombre": "Actividades cinematográficas, de vídeo y de programas de televisión"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 120000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948472",
+ "documentos": [
+  {
+   "id": "1575838",
+   "nombre": "01 Resol DESARROLLO PROYEC.SEC.AUDIOVISUAL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575838"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:15.630Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia el desarrollo de proyectos audiovisuales, incluyendo largometrajes y series, para profesionales del sector. Otorga ayudas económicas de concurrencia competitiva gestionadas por el ICA en la Región de Murcia con un presupuesto total de 120.000 euros.",
+  "paraQuien": "Personas físicas y jurídicas independientes dedicadas a la producción cinematográfica en la Región de Murcia.",
+  "cuantia": "Hasta un máximo del 80% del coste de la fase de desarrollo y hasta 24.000 euros por proyecto.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BORM hasta el 16 de marzo de 2027.",
+  "finSolicitud": "2027-03-16",
+  "requisitos": [
+   "Tener domicilio social y fiscal en la Región de Murcia.",
+   "Estar dado de alta en el I.A.E. 961.1 con al menos seis meses de antigüedad en los dos años anteriores.",
+   "Cumplir con las obligaciones fiscales, tributarias y con la Seguridad Social.",
+   "El presupuesto del proyecto audiovisual debe ser de un mínimo de 10.000 euros."
+  ],
+  "tags": [
+   "audiovisual",
+   "cine",
+   "murcia",
+   "subvencion",
+   "cultura",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:08:16.236Z"
+ },
+ "iaIntentos": 0
+}

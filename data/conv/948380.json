@@ -1,0 +1,76 @@
+{
+ "id": "948380",
+ "slug": "convenio-club-esportiu-ritmica-plan-corresponsables-948380",
+ "titulo": "Convenio Club Esportiu Rítmica - Plan Corresponsables",
+ "organo": "AYUNTAMIENTO DE PALAU-SOLITÀ I PLEGAMANS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-09-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93.2",
+   "nombre": "Otras actividades recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anunci/3159658/aprovacio-inicial-de-l-ordenanca-general-de-subvencions-i-les-bases-reguladores-de-les-subvencions-a-entitats-sense-afany-de-lucre-ajuntament-de-palau-solita-i-plegamans",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948380",
+ "documentos": [
+  {
+   "id": "1575604",
+   "nombre": "Conveni_Club_Esportiu_Rítmica_Palau_2026_(3).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575604"
+  },
+  {
+   "id": "1575603",
+   "nombre": "Conveni_Club_Esportiu_Ritmica_2026_CASTELLÀ_(1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575603"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:32.638Z",
+ "ia": {
+  "resumen": "Este convenio financia al Club Esportiu Rítmica Palau de Plegamans dentro del Plan Corresponsables para la realización de casales de verano y servicios de cuidado de menores de 16 años. El Ayuntamiento transfiere una cuantía de 2.500 euros destinada a fomentar la conciliación familiar y laboral en el municipio.",
+  "paraQuien": "Club Esportiu Rítmica Palau de Plegamans",
+  "cuantia": "2.500,00 euros",
+  "plazo": "Del 1 de enero de 2026 al 30 de septiembre de 2026",
+  "finSolicitud": "2026-09-30",
+  "requisitos": [
+   "Haber justificado las gastos correspondientes al ejercicio 2025.",
+   "Los servicios deben ser prestados por profesionales con cualificación adecuada en el ámbito socioeducativo o de cuidados.",
+   "Establecer criterios de renta en los precios de acceso para las personas usuarias priorizando colectivos vulnerables.",
+   "Garantizar la visibilidad del Pla Corresponsables y del Ministerio de Igualdad en todas las actuaciones."
+  ],
+  "tags": [
+   "plan corresponsables",
+   "conciliacion",
+   "subvencion",
+   "palau solita i plegamans",
+   "casal de estiu"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:15:19.255Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,79 @@
+{
+ "id": "948289",
+ "slug": "ajut-extra-obra-santa-maria-d-escales-948289",
+ "titulo": "Ajut extra obra Santa Maria d`Escales",
+ "organo": "DIPUTACIÓN PROVINCIAL DE GIRONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "41",
+   "nombre": "Construcción de edificios"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 8000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ddgi.cat/basescast/2023/ordenanza_general_subvenciones_SL_16_1scc.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948289",
+ "documentos": [
+  {
+   "id": "1575349",
+   "nombre": "Ordenança.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575349"
+  },
+  {
+   "id": "1575348",
+   "nombre": "Ordenança.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575348"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:55.627Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia obras extraordinarias en Santa Maria d'Escales gestionadas por la Diputación Provincial de Girona. Está dirigida a personas físicas, jurídicas y pymes, y cuenta con un presupuesto total de 8.000 euros en régimen de concesión directa.",
+  "paraQuien": "Personas físicas, jurídicas y pymes que desarrollen actividad económica, así como entidades sin actividad económica.",
+  "cuantia": "8.000 euros de presupuesto total",
+  "plazo": "Desde el 1 de enero de 2026 hasta el 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Cumplir con los términos de la ordenanza general de subvenciones de la Diputación de Girona",
+   "Presentar la solicitud en el modelo normalizado correspondiente",
+   "Acreditar el cumplimiento de obligaciones tributarias y con la Seguridad Social"
+  ],
+  "tags": [
+   "girona",
+   "obras",
+   "subvencion",
+   "pymes",
+   "construccion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:12:22.764Z"
+ },
+ "iaIntentos": 0
+}

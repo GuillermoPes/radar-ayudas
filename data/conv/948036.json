@@ -5,7 +5,7 @@
  "organo": "CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-11",
- "inicioSolicitud": "2026-12-29",
+ "inicioSolicitud": "2026-12-30",
  "finSolicitud": "2027-08-31",
  "textoInicio": "El octavo día hábil siguiente al de la publicación en el DOG a las 9:horas n el D",
  "textoFin": "El 31 de agosto de 2027 a las 20:00 horas.",
@@ -44,35 +44,35 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948036",
  "documentos": [
   {
-   "id": "1574599",
+   "id": "1575784",
    "nombre": "DOG_Texto Orde de Empresas Inserción 2027_vd_gal_asda_20261211_103401.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1574599"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575784"
   }
  ],
  "ingestadoEn": "2026-12-11T22:13:44.455Z",
  "ia": {
-  "resumen": "Este programa financia parcialmente los costes salariales y otros gastos adicionales para empresas de inserción y entidades promotoras en Galicia. Está dirigido a fomentar la inserción sociolaboral de personas en situación o riesgo de exclusión social con un presupuesto total de 1.945.000 euros.",
-  "paraQuien": "Empresas de inserción y sus entidades promotoras en la Comunidad Autónoma de Galicia.",
-  "cuantia": "Variable según el programa: incluye el 100% del SMI para costes salariales (Programa I) y diversos porcentajes e incentivos para los costes adicionales y de inserción (Programa II), como hasta 12.000 € por creación de puestos de trabajo o 6.000 € por mediación laboral.",
-  "plazo": "Desde el octavo día hábil siguiente al de la publicación en el DOG hasta el 31 de agosto de 2027 a las 20:00 horas.",
+  "resumen": "Programa de incentivos dirigido a empresas de inserción y sus entidades promotoras en Galicia para financiar costes salariales y gastos adicionales de empleo. El presupuesto total asciende a 1.945.000 euros para promover la inserción sociolaboral de personas en riesgo de exclusión.",
+  "paraQuien": "Empresas de inserción y sus entidades promotoras con centros de trabajo en Galicia.",
+  "cuantia": "1.945.000 euros en total, con diferentes límites según el programa o línea de ayuda (por ejemplo, el 100% del SMI para costes salariales o hasta 12.000 euros para creación de puestos).",
+  "plazo": "Desde el 30 de diciembre de 2026 hasta el 31 de agosto de 2027.",
   "finSolicitud": "2027-08-31",
   "requisitos": [
+   "Estar inscritas como empresas de inserción en el Rexistro Administrativo das Empresas de Inserción de Galicia.",
    "Tener centros de trabajo en la Comunidad Autónoma de Galicia.",
-   "Estar inscritas como empresas de inserción en el Rexistro Administrativo das Empresas de Inserción de Galicia o contar con cualificación provisional.",
-   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
-   "Formalizar contratos por escrito que cumplan los requisitos de duración y jornada mínima establecidos para cada programa."
+   "Cumplir con las obligaciones tributarias estatales, autonómicas y con la Seguridad Social.",
+   "Formalizar contratos de trabajo que cumplan los requisitos de duración y jornada establecidos para cada programa."
   ],
   "tags": [
    "empleo",
    "insercion social",
    "galicia",
-   "autonomos",
    "subvencion",
-   "economia social"
+   "autonomos",
+   "pyme"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-11T22:19:16.986Z"
+  "generadoEn": "2026-12-14T23:12:40.241Z"
  },
  "iaIntentos": 0
 }

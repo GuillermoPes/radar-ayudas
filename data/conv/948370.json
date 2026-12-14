@@ -1,0 +1,76 @@
+{
+ "id": "948370",
+ "slug": "df-111-2026-de-10-de-diciembre-por-el-que-se-aprueban-las-bases-y-convocatoria-948370",
+ "titulo": "DF 111/2026, de 10 de diciembre, por el que se aprueban las bases y convocatoria reguladoras de la concesión de subvenciones para la realización de Inversiones en infraestructuras forestales y en el desarrollo de zonas forestales para 2027.",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2027-01-12",
+ "finSolicitud": "2027-04-27",
+ "textoInicio": "12 de enero de 2027",
+ "textoFin": "27 de abril de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "02",
+   "nombre": "Silvicultura y explotación forestal"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 5052659,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://WWW.BIZKAIA.EUS/ES/BOB",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948370",
+ "documentos": [
+  {
+   "id": "1575800",
+   "nombre": "00 DF Ayudas Forestales  Montes 2027 EKIN 4_1796283157541_20261203_083245907.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575800"
+  },
+  {
+   "id": "1575799",
+   "nombre": "00 DF Ayudas Forestales  Montes 2027 EKIN 4_1796283157541_20261203_083245907.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575799"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:35.641Z",
+ "ia": {
+  "resumen": "Ayudas para la realización de inversiones en infraestructuras forestales y desarrollo de zonas forestales en Bizkaia. Financia actuaciones de forestación, gestión forestal sostenible, prevención y reparación de daños, y servicios silvoambientales dirigidas a titulares de montes privados, asociaciones y ayuntamientos. La dotación presupuestaria total es de 5.052.659 euros.",
+  "paraQuien": "Personas físicas y jurídicas titulares de montes privados, asociaciones de propietarios, mancomunidades, Juntas Administrativas y Ayuntamientos en Bizkaia.",
+  "cuantia": "Subvención directa sobre un porcentaje de las inversiones elegibles según módulos específicos, con límites máximos generales de 30.000 o 60.000 euros según la actuación y hasta 120.000 euros para ciertos casos.",
+  "plazo": "Desde el 12 de enero de 2027 hasta el 27 de abril de 2027.",
+  "finSolicitud": "2027-04-27",
+  "requisitos": [
+   "Las fincas objeto de las inversiones deben estar ubicadas en Bizkaia e inscritas en el catastro de bienes inmuebles de naturaleza rústica.",
+   "Las actuaciones deben derivarse de Proyectos Técnicos de Gestión Forestal Sostenible (PTGFS) aprobados.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir con la superficie mínima de actuación exigida (0,10 hectáreas con carácter general)."
+  ],
+  "tags": [
+   "silvicultura",
+   "bizkaia",
+   "montes",
+   "ayudas",
+   "forestal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:10:10.779Z"
+ },
+ "iaIntentos": 0
+}

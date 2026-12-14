@@ -5,7 +5,7 @@
  "organo": "AGENCIA VALENCIANA DE FOMENTO Y GARANTÍA AGRARIA",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-09",
- "inicioSolicitud": "2026-12-14",
+ "inicioSolicitud": "2026-12-17",
  "finSolicitud": "2026-12-31",
  "textoInicio": null,
  "textoFin": null,
@@ -38,35 +38,35 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947452",
  "documentos": [
   {
-   "id": "1572676",
+   "id": "1575385",
    "nombre": "004_Convocatoria ISV AGVINO 2027_castellano_20261204_110852_firmado.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1572676"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575385"
   }
  ],
  "ingestadoEn": "2026-12-09T19:13:20.805Z",
  "ia": {
-  "resumen": "Esta ayuda financia actividades de promoción y comunicación del sector vitivinícola en mercados de terceros países. Está dirigida a entidades y productores con domicilio fiscal en la Comunitat Valenciana. La cuantía global máxima se determinará una vez conocido el reparto de fondos en la Conferencia Sectorial.",
-  "paraQuien": "Sector vitivinícola de la Comunitat Valenciana",
-  "cuantia": "Financiación con cargo al FEAGA al 100 %; la cuantía global máxima definitiva se aprobará y publicará tras el reparto de fondos.",
-  "plazo": "Del 14 de diciembre de 2026 al 31 de diciembre de 2026",
+  "resumen": "Esta convocatoria financia actividades de promoción y comunicación del sector vitivinícola en mercados de terceros países dentro de la Comunitat Valenciana. Las ayudas están dirigidas a entidades y productores del sector para respaldar su expansión internacional y comercialización exterior. La financiación proviene del Fondo Europeo Agrícola de Garantía (FEAGA).",
+  "paraQuien": "Productores vinícolas y entidades asociativas del sector vitivinícola con domicilio fiscal en la Comunitat Valenciana.",
+  "cuantia": "Financiación al 100% con cargo al Fondo Europeo Agrícola de Garantía (FEAGA); la cuantía global máxima definitiva se aprobará tras el reparto de fondos en Conferencia Sectorial.",
+  "plazo": "Del 17 de diciembre de 2026 al 31 de diciembre de 2026.",
   "finSolicitud": "2026-12-31",
   "requisitos": [
    "Tener el domicilio fiscal en la Comunitat Valenciana.",
+   "Cumplir con los requisitos y obligaciones establecidos en el Real Decreto 905/2022 y la Ley General de Subvenciones.",
    "Presentar la solicitud de forma telemática a través de la sede electrónica de la Generalitat.",
-   "Cumplir con las obligaciones de la Ley General de Subvenciones y la normativa de la PAC.",
    "Disponer de una cuenta bancaria única dedicada en exclusiva a esta ayuda."
   ],
   "tags": [
    "vino",
    "promocion",
+   "comunitat valenciana",
+   "feaga",
    "exportacion",
-   "valencia",
-   "agricultura",
-   "subvencion"
+   "agricultura"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-09T19:27:35.292Z"
+  "generadoEn": "2026-12-14T23:12:49.484Z"
  },
  "iaIntentos": 0
 }

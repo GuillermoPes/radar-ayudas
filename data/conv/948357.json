@@ -1,0 +1,81 @@
+{
+ "id": "948357",
+ "slug": "convocatoria-2027-ayudas-y-premios-del-concurso-de-carnaval-carnaval27-948357",
+ "titulo": "CONVOCATORIA 2027 AYUDAS Y PREMIOS DEL CONCURSO DE CARNAVAL (CARNAVAL27)",
+ "organo": "AYUNTAMIENTO DE VILASSAR DE MAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DESDE LA FECHA DE APROBACIÓN DE LA CONVOCATORIA",
+ "textoFin": "HASTA EL 28 DE ENERO DE 2027.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 8000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.diba.cat/anunci/3716250/aprovacio-inicial-de-la-modificacio-de-les-bases-del-concurs-de-carnaval-ajuntament-de-vilassar-de-mar",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948357",
+ "documentos": [
+  {
+   "id": "1575564",
+   "nombre": "CONV_CAT_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575564"
+  },
+  {
+   "id": "1575563",
+   "nombre": "CONV_CAST_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575563"
+  }
+ ],
+ "ingestadoEn": "2026-12-14T23:03:38.627Z",
+ "ia": {
+  "resumen": "Ayudas y premios económicos destinados a fomentar la cultura popular mediante la participación en el concurso y desfile de carnaval de Vilassar de Mar de 2027. Financia con aportaciones de hasta 200 euros por comparsa y premios de hasta 1.000 euros a personas físicas y jurídicas participantes.",
+  "paraQuien": "Personas físicas y jurídicas que actúen en representación de una comparsa con un mínimo de 8 componentes.",
+  "cuantia": "Aportación máxima de 200 euros por comparsa y premios entre 200 y 1.000 euros, con un presupuesto global de 8.000 euros.",
+  "plazo": "Desde la fecha de aprobación de la convocatoria hasta el 28 de enero de 2027.",
+  "finSolicitud": "2027-01-28",
+  "requisitos": [
+   "Formar parte de una comparsa con un mínimo de 8 componentes.",
+   "Presentar la solicitud en modelo normalizado junto con la documentación requerida.",
+   "Participar en el concurso y completar todo el recorrido del desfile de carnaval.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura popular",
+   "ayuntamiento",
+   "vilassar de mar",
+   "subvencion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-14T23:15:53.453Z"
+ },
+ "iaIntentos": 0
+}

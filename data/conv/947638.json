@@ -5,7 +5,7 @@
  "organo": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-10",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-15",
  "finSolicitud": null,
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": "15 Dies Hàbils",
@@ -38,39 +38,40 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947638",
  "documentos": [
   {
-   "id": "1573192",
+   "id": "1575344",
    "nombre": "RESOLUCIÓ FOMENT RACES AUTÒCTONES.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573192"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575344"
   },
   {
-   "id": "1573191",
+   "id": "1575343",
    "nombre": "RESOLUCIÓN FOMENTO RAZAS AUTOCTÓNAS.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1573191"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575343"
   }
  ],
  "ingestadoEn": "2026-12-10T21:08:01.805Z",
  "ia": {
-  "resumen": "Ayudas dirigidas a financiar actividades para el fomento de razas autóctonas en Cataluña. La convocatoria cuenta con un presupuesto total de 125.000 euros y se otorga en régimen de concurrencia competitiva.",
-  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector agrario y ganadero.",
-  "cuantia": "125.000,00 euros de presupuesto máximo total, con importes variables según el tipo de actuación subvencionable y límites específicos por raza autóctona.",
+  "resumen": "Ayudas destinadas al fomento y la conservación de las razas autóctonas en Cataluña para el año 2027. Financia diferentes actuaciones y gastos vinculados a la producción ramadera, dirigidas a autónomos y pymes del sector agrícola y ganadero. La cuantía total máxima de la convocatoria asciende a 125.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector agrícola y ganadero en Cataluña.",
+  "cuantia": "125.000,00 euros de presupuesto máximo total, con porcentajes de subvención que pueden alcanzar hasta el 100% según el tipo de actuación.",
   "plazo": "15 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el Diari Oficial de la Generalitat de Catalunya.",
   "finSolicitud": null,
   "requisitos": [
-   "Reunir los requisitos para obtener la condición de beneficiaria de acuerdo con la normativa aplicable.",
-   "Presentar una declaración sobre si se han pedido u obtenido otras subvenciones para la misma actividad.",
-   "Estar dada de alta en el censo de el impuesto sobre actividades económicas cuando sea obligatorio para personas físicas.",
+   "Estar dado de alta en el censo de impuesto sobre actividades económicas en los supuestos en que sea obligatorio.",
+   "Presentar una declaración sobre si se han pedido o obtenido otras subvenciones o ayudas públicas o privadas para la misma actividad.",
+   "Cumplir con la normativa de igualdad efectiva de mujeres y hombres, así como las normativas lingüísticas aplicables en centros de trabajo y establecimientos abiertos al público.",
    "Adherirse a los principios éticos y de conducta establecidos en la convocatoria."
   ],
   "tags": [
    "ganadería",
    "razas autóctonas",
+   "agricultura",
    "subvención",
    "cataluña",
-   "agricultura"
+   "autónomos"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-10T21:30:55.819Z"
+  "generadoEn": "2026-12-14T23:16:34.898Z"
  },
  "iaIntentos": 0
 }
