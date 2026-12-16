@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:09.684Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de producción cinematográfica y audiovisual realizados en la provincia de Badajoz durante el año 2027. Está dirigida a empresas y autónomos del sector con sede en Extremadura. La cuantía máxima es de 120.000 euros por proyecto.",
+  "paraQuien": "Empresas o autónomos del sector de la producción cinematográfica o audiovisual con sede social y fiscal en Extremadura.",
+  "cuantia": "Hasta 120.000 euros por proyecto, calculando 1.200 euros por punto obtenido en la valoración, con un presupuesto total de 400.000 euros.",
+  "plazo": "1 mes a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido y con domicilio fiscal en Extremadura desde al menos dos años antes de la convocatoria.",
+   "Haber desarrollado actividad profesional de forma ininterrumpida durante los 24 meses anteriores.",
+   "Presentar un proyecto audiovisual con un presupuesto mínimo de gastos subvencionables de 50.000 euros.",
+   "No haber recibido ayudas de esta institución en los ejercicios 2023, 2024, 2025 o 2026."
+  ],
+  "tags": [
+   "cine",
+   "audiovisual",
+   "badajoz",
+   "extremadura",
+   "autónomos",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:22:28.614Z"
+ },
  "iaIntentos": 0
 }

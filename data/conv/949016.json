@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:04.685Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención del Instituto Galego da Vivenda e Solo (IGVS) financia el pago del alquiler de vivienda o habitación para facilitar el acceso a sectores con menos ingresos y jóvenes en Galicia. Con un presupuesto total de 10.000.000 euros, ofrece ayudas mensuales por un plazo de dos años.",
+  "paraQuien": "Personas físicas mayores de edad que no desarrollan actividad económica, con especial atención a jóvenes y sectores con escasos recursos en Galicia.",
+  "cuantia": "Máximo de 250 euros mensuales para la línea A y hasta 300 euros mensuales para la línea B (200 euros para habitaciones), con límites porcentuales según la renta.",
+  "plazo": "Del 11 de enero de 2027 a las 9:00 horas hasta el 11 de febrero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-02-11",
+  "requisitos": [
+   "Estar en posesión de la nacionalidad española, de la UE, o contar con autorización de residencia en España.",
+   "Ser titular de un contrato de arrendamiento de vivienda o habitación en Galicia con una duración mínima de un año.",
+   "Que los ingresos de la unidad de convivencia o solicitante se sitúen dentro de los límites establecidos en función del IPREM.",
+   "Constituir la vivienda o habitación la residencia habitual y permanente de la persona beneficiaria."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "galicia",
+   "ayudas",
+   "jóvenes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:56.215Z"
+ },
  "iaIntentos": 0
 }

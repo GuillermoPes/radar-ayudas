@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:13.696Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas económicas de la Universidad de La Laguna dirigidas al Personal Técnico, de Gestión y de Administración y Servicios (PTGAS) para realizar estancias formativas en centros o empresas europeas en el marco del programa Erasmus+. La convocatoria cuenta con un presupuesto total de 55.000 euros para financiar gastos de viaje y subsistencia.",
+  "paraQuien": "Personal Técnico, de Gestión y de Administración y Servicios (PTGAS) de la Universidad de La Laguna.",
+  "cuantia": "55.000,00 € de presupuesto total, con ayudas individuales calculadas según la distancia del viaje y una ayuda de subsistencia diaria entre 105 y 135 euros según el país de destino (hasta un máximo de 5 días laborables).",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto de la Convocatoria en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Mantener vínculo laboral o funcionarial como PTGAS en activo adscrito a la ULL en el momento de la solicitud y durante la movilidad.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social, y no ser deudor por obligaciones de reintegro.",
+   "Tener nacionalidad española, de un Estado miembro de la UE, de un Estado participante en Erasmus+, o permiso de residencia válido en España.",
+   "Acreditar el conocimiento del idioma extranjero exigido por la institución de acogida en el plazo establecido para obtener la ayuda."
+  ],
+  "tags": [
+   "erasmus",
+   "movilidad",
+   "formación",
+   "ull",
+   "ptgas",
+   "universidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:24:12.416Z"
+ },
  "iaIntentos": 0
 }

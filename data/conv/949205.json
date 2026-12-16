@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:21.688Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades formativas y de adquisición de competencias destinadas al sector agrario en Aragón con el fin de mejorar su competitividad y sostenibilidad. Las ayudas cubren el 80% del gasto elegible de las actividades seleccionadas con un presupuesto total de 500.000 euros. Está dirigida a personas jurídicas y entidades asociativas del sector agrario.",
+  "paraQuien": "Personas jurídicas y entidades asociativas del sector agrario en Aragón.",
+  "cuantia": "Ayuda del 80% del gasto elegible presentado por la entidad beneficiaria, con un presupuesto total máximo de la convocatoria de 500.000 euros.",
+  "plazo": "20 días hábiles contados a partir del día siguiente al de la publicación de la orden en el Boletín Oficial de Aragón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener su domicilio, sede o ubicación en la Comunidad Autónoma de Aragón.",
+   "Acreditar experiencia específica en el ámbito de conocimiento a impartir y relación de la actividad con el medio agrario.",
+   "Disponer de medios adecuados y personal cualificado, incluyendo un coordinador del plan de actividades formativas.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "formacion",
+   "aragon",
+   "subvencion",
+   "pac",
+   "competencias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:24:32.634Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:03.682Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto Galego da Vivenda e Solo financia ayudas al alquiler de vivienda y de habitaciones en Galicia para facilitar el acceso a sectores con menos ingresos o jóvenes. La cuantía máxima alcanza los 250 euros mensuales para la Línea A y hasta 300 euros mensuales para la Línea B.",
+  "paraQuien": "Personas físicas mayores de edad que no desarrollan actividad económica, con especial atención a jóvenes y colectivos con escasos recursos.",
+  "cuantia": "Hasta 250 euros mensuales para la Línea A y hasta 300 euros mensuales para la Línea B (máximo 200 euros en alquiler de habitación).",
+  "plazo": "Del 11 de enero de 2027 al 11 de febrero de 2027.",
+  "finSolicitud": "2027-02-11",
+  "requisitos": [
+   "Ser titular en calidad de arrendatario de un contrato de alquiler de vivienda o habitación en Galicia con una duración mínima de un año.",
+   "Que los ingresos mínimos de la unidad de convivencia o solicitante no sean inferiores a 0,5 veces el IPREM.",
+   "Que la renta mensual de la vivienda o habitación no supere los límites establecidos según el municipio.",
+   "No ser propietario o usufructuario de otra vivienda en España, salvo excepciones."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "galicia",
+   "ayudas",
+   "jovenes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:49.697Z"
+ },
  "iaIntentos": 0
 }

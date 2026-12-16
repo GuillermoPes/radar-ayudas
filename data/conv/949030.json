@@ -51,6 +51,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:57.695Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia el coste del servicio de escolarización de niños de cero a tres años en guarderías de titularidad privada durante el curso 2026-2027. Está dirigida a entidades y personas que desarrollan actividad económica en el sector de la educación preprimaria en Cataluña. La cuantía total máxima de la convocatoria es de 14.625.000 euros.",
+  "paraQuien": "Titulares de guarderías privadas y personas físicas o jurídicas con actividad económica en educación preprimaria en Cataluña.",
+  "cuantia": "14.625.000 euros en total, con módulos específicos por alumno escolarizado según el curso y las características del centro o la familia.",
+  "plazo": "Del 1 de febrero de 2027 al 19 de febrero de 2027.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Cumplir los requisitos de la base 6 de la Orden EDF/217/2026.",
+   "Tener al alumnado escolarizado debidamente inscrito en el Registro d'Alumnes de Catalunya (RALC) a 31 de enero de 2027.",
+   "Presentar la solicitud de forma telemática en la sede electrónica.",
+   "Aportar la documentación exigida según el tipo de entidad y alumnado."
+  ],
+  "tags": [
+   "educación",
+   "guarderías",
+   "cataluña",
+   "infantil",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:29.204Z"
+ },
  "iaIntentos": 0
 }

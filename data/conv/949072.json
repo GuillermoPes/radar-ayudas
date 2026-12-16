@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:50.688Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas financieras destinadas a compensar la paralización temporal de la actividad pesquera profesional en las Illes Balears durante el año 2026. Financia tanto a la flota de arrossegament por reducción de esfuerzo y vedas como a la flota d'encerclament por periodos de veda obligatorios. El presupuesto total es de 800.000,00 euros cofinanciados por el FEMPA y la AGE.",
+  "paraQuien": "Armadores, propietarios de vaixells y pescadores de las modalidades de arrossegament de fons y d'encerclament en las Illes Balears.",
+  "cuantia": "800.000,00 euros en total; para los pescadors se establece generalmente en 50,00 euros por día de parada y para los armadores según baremos específicos de la convocatoria.",
+  "plazo": "Desde el día siguiente a la publicación de la resolución en el BOIB hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar en posesión de la licencia de pesca y autorizaciones en vigor para la modalidad correspondiente.",
+   "Estar registrado como activo y haber realizado actividades pesqueras al menos 120 días en los dos años civiles anteriores en el caladero mediterráneo.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "Interrumpir las actividades pesqueras de la embarcación o del pescador durante al menos 30 días en el año 2026."
+  ],
+  "tags": [
+   "pesca",
+   "illes balears",
+   "subvencion",
+   "autonomos",
+   "fempa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:02.801Z"
+ },
  "iaIntentos": 0
 }

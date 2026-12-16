@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:11.697Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de León financia estancias de movilidad internacional (docencia y formación) para el personal de la institución durante el curso 2026/2027. El presupuesto máximo es de 55.000 euros y cubre los costes de manutención, alojamiento y viaje según el destino.",
+  "paraQuien": "Personal Docente e Investigador (PDI) y Personal Técnico, de Gestión y de Administración y Servicios (PTGAS) de la Universidad de León.",
+  "cuantia": "Máximo de 1.330 euros para manutención y alojamiento (5 días de estancia y 2 de viaje) más una ayuda única de viaje de entre 580 y 1.735 euros según el país de destino.",
+  "plazo": "Desde el día siguiente a su publicación en el B.O.C. y L. hasta las 23:59h del 10 de enero de 2027.",
+  "finSolicitud": "2027-01-10",
+  "requisitos": [
+   "Formar parte del personal de la ULE en servicio activo o permiso aplicable en el momento de la solicitud y de la movilidad.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y de pago por reintegro de subvenciones.",
+   "Presentar el Acuerdo de Movilidad o Mobility Agreement debidamente cumplimentado y firmado.",
+   "No coincidir en el tiempo con otro tipo de movilidad Erasmus+ y haber finalizado los trámites de movilidades previas."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "movilidad",
+   "docencia",
+   "formacion",
+   "leon"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:21:36.155Z"
+ },
  "iaIntentos": 0
 }

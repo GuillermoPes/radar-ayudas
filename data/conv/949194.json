@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:23.693Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Boecillo convoca el V Concurso de Dulces Navideños 2026 para premiar recetas tradicionales navideñas. Esta convocatoria está dirigida a personas físicas que no desarrollan actividad económica. Cuenta con un presupuesto total de 480 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "480 euros en total",
+  "plazo": "Del 17/12/2026 al 28/12/2026",
+  "finSolicitud": "2026-12-28",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "No tener deudas pendientes con el Ayuntamiento de Boecillo",
+   "Cumplimentar y presentar la ficha de inscripción oficial"
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "boecillo",
+   "valladolid",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:24:35.285Z"
+ },
  "iaIntentos": 0
 }

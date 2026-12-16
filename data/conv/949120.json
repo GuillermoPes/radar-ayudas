@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:40.687Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Diputación de Málaga convoca el XXV Premio a los mejores aceites de oliva virgen extra de la provincia para la cosecha 2026-2027. Financia la adquisición institucional de los aceites ganadores y accésits para acciones promocionales con un presupuesto total de 31.350 euros.",
+  "paraQuien": "Almazaras y empresas productoras de aceite de oliva virgen extra inscritas en registros sanitarios de Andalucía con producción en Málaga.",
+  "cuantia": "9.500 euros por cada aceite ganador en cada categoría y 2.850 euros para accésits, con un presupuesto total máximo de 31.350 euros.",
+  "plazo": "Diez días hábiles a partir del día siguiente a la publicación de la Convocatoria en el BOPMA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro General Sanitario de Empresas Alimentarias y Alimentos de la Junta de Andalucía y en el de Industrias Agroalimentarias de Andalucía.",
+   "Presentar aceites de oliva virgen extra procedentes de aceitunas recolectadas en la provincia de Málaga durante la campaña 2026-2027.",
+   "El lote del que proceda la muestra debe tener un volumen mínimo de 3.000 litros.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "aceite",
+   "premio",
+   "malaga",
+   "agricultura",
+   "pyme",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:26:03.133Z"
+ },
  "iaIntentos": 0
 }

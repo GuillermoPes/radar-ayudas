@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:44.680Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia el uso del servicio de taxi en Durango para personas mayores o con movilidad reducida durante el año 2027. El Ayuntamiento subvenciona una parte de cada trayecto mediante un sistema de bonos taxi, con un presupuesto total de 50.000 euros.",
+  "paraQuien": "Personas físicas empadronadas en Durango mayores de edad con discapacidad, dependencia, de 76 o más años, o tutores de menores de 18 años con dependencia o discapacidad.",
+  "cuantia": "9 euros por viaje (14 euros en taxi adaptado), abonando el usuario 2 euros por bono.",
+  "plazo": "Desde el 4 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado en el municipio de Durango a la fecha de presentación de la solicitud.",
+   "Cumplir con alguna de las condiciones de edad, discapacidad, dependencia o ser tutor legal especificadas en las bases.",
+   "No estar incurso en las circunstancias impeditivas del artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Presentar la solicitud y la documentación requerida en el Centro de personas mayores de Durango."
+  ],
+  "tags": [
+   "durango",
+   "taxi",
+   "transporte",
+   "mayores",
+   "movilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:19:36.377Z"
+ },
  "iaIntentos": 0
 }

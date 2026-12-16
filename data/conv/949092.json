@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:46.686Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de premios para el juego Rompecabezas 2027 en Ponferrada, dirigida a jóvenes organizados en equipos. Financia la entrega de premios en metálico por la localización de tarjetas escondidas por la ciudad. La dotación presupuestaria total asciende a 950 euros.",
+  "paraQuien": "Equipos de 5 a 10 jóvenes nacidos en el año 2014 o anteriormente.",
+  "cuantia": "950 euros en total (premios individuales de 100, 50 y 20 euros según la tarjeta encontrada).",
+  "plazo": "Del 6 de febrero de 2027 al 8 de febrero de 2027.",
+  "finSolicitud": "2027-02-08",
+  "requisitos": [
+   "Formar equipos de entre 5 y 10 integrantes nacidos en 2014 o antes.",
+   "Todos los participantes deben ir disfrazados, con la cara pintada y dorsal.",
+   "Presentar autorización de padres o tutores en caso de menores de edad.",
+   "Realizar la inscripción presencial en la Casa de Cima en los plazos establecidos."
+  ],
+  "tags": [
+   "ponferrada",
+   "juventud",
+   "premios",
+   "carnaval",
+   "ocio",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:19:57.163Z"
+ },
  "iaIntentos": 0
 }

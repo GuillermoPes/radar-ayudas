@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:48.690Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Beca 6000 de la Junta de Andalucía facilita la permanencia en el sistema educativo de estudiantes de Bachillerato o Ciclos Formativos de Grado Medio con rentas modestas. Compensa la ausencia de ingresos por dedicación exclusiva al estudio con una cuantía total de 6.000 euros anuales. Se dirige a alumnado que cumple requisitos académicos y económicos específicos en centros andaluces.",
+  "paraQuien": "Alumnado matriculado en Bachillerato o Ciclos Formativos de Grado Medio en Andalucía.",
+  "cuantia": "6.000 euros anuales por curso escolar, devengados a razón de 600 euros mensuales y abonados en pago único.",
+  "plazo": "Un mes a partir del día siguiente de la publicación del extracto en el Boletín Oficial de la Junta de Andalucía.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado de curso completo en modalidad presencial en centros de Andalucía en Bachillerato o Grado Medio.",
+   "Participar en la convocatoria general de becas para enseñanzas postobligatorias no universitarias y cumplir umbrales de renta y patrimonio.",
+   "No realizar actividad laboral alguna ni estar inscrito como demandante de empleo.",
+   "Tener un resultado satisfactorio superando la totalidad de las asignaturas en la evaluación final ordinaria."
+  ],
+  "tags": [
+   "beca 6000",
+   "educacion",
+   "andalucia",
+   "bachillerato",
+   "fp",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:26:59.577Z"
+ },
  "iaIntentos": 0
 }

@@ -38,6 +38,28 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949270",
  "documentos": [],
  "ingestadoEn": "2026-12-16T16:11:08.885Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad Internacional de Andalucía convoca ayudas para la creación e investigación en el marco de las residencias científico-artísticas del programa Agitación Científica 2026-2027. Cuenta con un presupuesto total de 18.000 euros destinado a PYMEs y personas físicas que desarrollan actividad económica.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector de actividades profesionales, científicas y técnicas.",
+  "cuantia": "18000 euros",
+  "plazo": "Hasta el 29 de enero de 2027 a las 14:00 horas",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Desarrollar actividad económica como PYME o persona física",
+   "Pertenecer al sector de actividades profesionales, científicas y técnicas",
+   "Participar en el programa Agitación Científica 2026-2027"
+  ],
+  "tags": [
+   "investigacion",
+   "arte",
+   "ciencia",
+   "residencias",
+   "autonomos",
+   "cultura"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:22:19.214Z"
+ },
  "iaIntentos": 0
 }

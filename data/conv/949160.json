@@ -59,6 +59,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:32.691Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas financian las actividades de control del rendimiento lechero oficial para la evaluación genética en explotaciones ganaderas de la Comunidad de Madrid. Van dirigidas a entidades de control lechero, asociaciones u organizaciones de criadores que cumplan los requisitos de pyme. El presupuesto total de la convocatoria asciende a 80.000 euros.",
+  "paraQuien": "Entidades de control lechero, asociaciones de criadores y PYMEs del sector ganadero.",
+  "cuantia": "Hasta 20 euros por lactación en bovino y hasta 10 euros en ovino y caprino.",
+  "plazo": "Un mes desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar autorizado como entidad de control lechero o ser asociación de criadores en la Comunidad de Madrid.",
+   "Cumplir la condición de PYME y no ser empresa en crisis.",
+   "Figurar en el Registro de Explotaciones Ganaderas de la Comunidad de Madrid.",
+   "Tener los animales inscritos en el libro genealógico y debidamente identificados."
+  ],
+  "tags": [
+   "ganadería",
+   "bovino",
+   "ovino",
+   "caprino",
+   "madrid",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:25:08.901Z"
+ },
  "iaIntentos": 0
 }

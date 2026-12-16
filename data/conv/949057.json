@@ -46,6 +46,27 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:51.684Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Cervera de Pisuerga regula el V Concurso de Ollas Ferroviarias para premiar la elaboración de guisos tradicionales de patatas con carne de vacuno. Está dirigida tanto a particulares como a autónomos y empresas interesadas en participar en el evento gastronómico. Los premios en metálico oscilan entre los 100 y los 250 euros según la categoría.",
+  "paraQuien": "Personas físicas y jurídicas, incluyendo autónomos y PYMES.",
+  "cuantia": "Premios entre 100 y 250 euros (importe total de 775 euros).",
+  "plazo": "Hasta las 14:00 horas del 8 de enero de 2026.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Inscribirse en el registro del Ayuntamiento o mediante correo electrónico o WhatsApp aportando los datos requeridos.",
+   "Elaborar una olla con un guiso de patatas con carne de vacuno al aire libre y de cara al público.",
+   "Preparar un máximo de 20 raciones por inscripción."
+  ],
+  "tags": [
+   "concurso",
+   "gastronomia",
+   "cervera de pisuerga",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:05.570Z"
+ },
  "iaIntentos": 0
 }

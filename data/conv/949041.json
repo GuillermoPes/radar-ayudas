@@ -53,6 +53,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:53.679Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Alcorcón convoca los premios para el Gran Desfile de Disfraces del Carnaval 2027 con el fin de fomentar la participación comunitaria y la expresión creativa. Está dirigido a grupos, colectivos y asociaciones que cuenten con un mínimo de ocho componentes. El presupuesto total destinado a los premios asciende a 1.650 euros.",
+  "paraQuien": "Grupos, colectivos y asociaciones de Alcorcón con un mínimo de ocho componentes.",
+  "cuantia": "Un máximo de 1.650,00 euros distribuidos en diferentes premios por modalidad (de 250€ a 300€).",
+  "plazo": "Hasta el 14 de enero de 2027 a las 23:59h.",
+  "finSolicitud": "2027-01-14",
+  "requisitos": [
+   "Formar un grupo con un mínimo de ocho componentes.",
+   "Presentar la solicitud a través de la Sede Electrónica.",
+   "Estar al corriente de las obligaciones tributarias con la AEAT y con la Seguridad Social.",
+   "Participar obligatoriamente en el Gran Desfile de Carnaval con los elementos requeridos."
+  ],
+  "tags": [
+   "carnaval",
+   "alcorcon",
+   "premios",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:27:16.662Z"
+ },
  "iaIntentos": 0
 }

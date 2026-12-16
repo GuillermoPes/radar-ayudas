@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-11T22:13:18.455Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la participación de compañías teatrales amateurs en la 39 Muestra de Teatro Amateur de Andratx durante 2027. Va dirigida a compañías de Mallorca o exteriores que presenten espectáculos en catalán o castellano. Se otorgan 4 premios de 1.800 euros cada uno.",
+  "paraQuien": "Compañías teatrales amateur de Mallorca o de fuera.",
+  "cuantia": "4 premios de 1.800,00 euros cada uno (presupuesto total de 7.200 euros).",
+  "plazo": "Desde el día siguiente de la publicación en el BOIB hasta el 7 de enero de 2027.",
+  "finSolicitud": "2027-01-07",
+  "requisitos": [
+   "Estar al corriente de pagos con la Seguridad Social, Agencia Tributaria y el Ayuntamiento de Andratx.",
+   "Presentar el dossier completo de la obra y el documento de la SGAE o declaración jurada de autoría.",
+   "Aportar material complementario como póster, fotografías y vídeo o enlace de la obra.",
+   "Realizar la representación artística de la obra seleccionada en Andratx."
+  ],
+  "tags": [
+   "teatro",
+   "cultura",
+   "andratx",
+   "subvencion",
+   "mallorca",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:21:56.851Z"
+ },
  "iaIntentos": 0
 }

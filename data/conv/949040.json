@@ -116,6 +116,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:54.684Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta resolución publica los créditos disponibles para financiar subvenciones destinadas a favorecer el empleo estable y de calidad en Castilla-La Mancha. Financia la contratación indefinida o la conversión de contratos a jornada completa para reducir el desempleo. El presupuesto total asciende a 4.020.000 euros.",
+  "paraQuien": "PYMES, grandes empresas, autónomos y personas jurídicas de Castilla-La Mancha.",
+  "cuantia": "4.020.000 euros en total para la convocatoria.",
+  "plazo": "Desde el día siguiente al de la publicación en el DOCM hasta el 30 de noviembre de 2027, con plazos específicos de un mes según el tipo de contratación.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Formalizar la solicitud de forma telemática en la sede electrónica de la Junta de Comunidades de Castilla-La Mancha.",
+   "Presentar la solicitud en el plazo máximo de un mes desde el inicio del contrato o modificación de jornada.",
+   "Realizar las actuaciones subvencionables entre el 1 de noviembre de 2026 y el 31 de octubre de 2027.",
+   "Aportar los modelos normalizados correspondientes (Anexo I o Anexo II, junto al Anexo III)."
+  ],
+  "tags": [
+   "empleo",
+   "subvencion",
+   "castilla la mancha",
+   "autonomos",
+   "pymes",
+   "contratacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:14.344Z"
+ },
  "iaIntentos": 0
 }

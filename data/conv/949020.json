@@ -46,6 +46,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:02.693Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta resolución financia subvenciones en Castilla-La Mancha destinadas a fomentar el empleo estable y de calidad y la inclusión social. Está dirigida a empresas y personas físicas que desarrollan actividad económica para apoyar contrataciones indefinidas o conversiones de contratos. El presupuesto total disponible para el ejercicio 2027 asciende a 300.000 euros según los datos oficiales de la convocatoria.",
+  "paraQuien": "Autónomos, pymes y grandes empresas que desarrollen actividad económica en Castilla-La Mancha.",
+  "cuantia": "300.000 euros de presupuesto total para la convocatoria.",
+  "plazo": "Desde el día siguiente al de la publicación en el DOCM hasta el 30 de noviembre de 2027, con un plazo máximo general de un mes desde el inicio del contrato o modificación de jornada según la línea.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Desarrollar actividad económica en Castilla-La Mancha.",
+   "Realizar contrataciones indefinidas o modificaciones de jornada subvencionables entre el 1 de noviembre de 2026 y el 31 de octubre de 2027.",
+   "Presentar la solicitud de forma telemática con firma electrónica a través de la sede electrónica de la Junta de Comunidades de Castilla-La Mancha.",
+   "Cumplir con los plazos específicos de un mes desde la formalización del contrato o modificación."
+  ],
+  "tags": [
+   "empleo estable",
+   "castilla la mancha",
+   "subvencion",
+   "autonomos",
+   "pymes",
+   "contratacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:42.603Z"
+ },
  "iaIntentos": 0
 }

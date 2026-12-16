@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T01:26:16.573Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso infantil de tarjetas navideñas premia la creatividad de los alumnos de los colegios de Álora con edades entre los 3 y los 12 años. Se conceden tres premios consistentes en vales de material didáctico por valor de 50 euros cada uno. La participación requiere entregar una postal en formato DIN A-4 antes de la fecha límite.",
+  "paraQuien": "Alumnos y alumnas de los colegios de Álora con edades entre 3 y 12 años.",
+  "cuantia": "Un vale de 50 euros en material didáctico por categoría (tres categorías en total).",
+  "plazo": "Hasta el 4 de diciembre de 2026.",
+  "finSolicitud": "2026-12-04",
+  "requisitos": [
+   "Tener entre 3 y 12 años de edad.",
+   "Estar matriculado en los colegios de Álora.",
+   "Presentar una única tarjeta de Navidad en tamaño DIN A-4.",
+   "Entregar la obra antes del 4 de diciembre de 2026 en los lugares habilitados."
+  ],
+  "tags": [
+   "concurso",
+   "navidad",
+   "infantil",
+   "educación",
+   "málaga"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:28:00.042Z"
+ },
  "iaIntentos": 0
 }

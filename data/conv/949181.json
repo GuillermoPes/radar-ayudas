@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:28.695Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia la puesta en marcha de los Servicios de Atención Personalizada (SAP) dirigidos a personas desempleadas en la Región de Murcia. Está destinada a entidades sin ánimo de lucro para cubrir costes laborales de tutores y otros gastos asociados. El presupuesto total es de 1.000.000,00 euros.",
+  "paraQuien": "Entidades sin fines lucrativos con experiencia en orientación laboral que desarrollen su actividad en la Región de Murcia.",
+  "cuantia": "Hasta 99.750,00 euros por entidad para la contratación de hasta 3 tutores a jornada completa, más un 25% adicional para otros gastos.",
+  "plazo": "El plazo de presentación de solicitudes será de quince días contados a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Región de Murcia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Acreditar experiencia de al menos un año en los últimos cinco años en acciones de activación, información, orientación laboral o asistencia al autoempleo.",
+   "Disponer de los locales e instalaciones mínimas requeridas.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "empleo",
+   "orientacion",
+   "murcia",
+   "desempleados",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:24:56.299Z"
+ },
  "iaIntentos": 0
 }

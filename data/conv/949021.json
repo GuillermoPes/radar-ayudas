@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:01.682Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en forma de vales de compra para canjear en establecimientos del municipio de Cervera de Pisuerga. Está dirigida a personas físicas que participan en la Carrera Popular Navideña 2026. El presupuesto total destinado a estos premios asciende a 590 euros.",
+  "paraQuien": "Personas físicas que participan en la Carrera Popular Navideña 2026.",
+  "cuantia": "Importe total de 590 euros repartido en diferentes premios en forma de vales de compra.",
+  "plazo": "Del 14 de diciembre al 18 de diciembre de 2026 a las 23:59 horas.",
+  "finSolicitud": "2026-12-18",
+  "requisitos": [
+   "Inscribirse dentro del plazo establecido a través de los canales habilitados.",
+   "Participar en la Carrera Popular Navideña 2026.",
+   "Para la categoría local, estar empadronado en Cervera de Pisuerga o sus pedanías."
+  ],
+  "tags": [
+   "deportes",
+   "premios",
+   "cervera de pisuerga",
+   "vales",
+   "carrera popular"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:38.855Z"
+ },
  "iaIntentos": 0
 }

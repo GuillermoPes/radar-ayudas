@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:45.688Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuntamiento de Santa Maria de Palautordera convoca ayudas para comparsas que participen en el desfile de Carnaval 2027. Financia la compra, alquiler o elaboración de disfraces, materiales y decoración de carrozas, además de premios y recompensas. El presupuesto total máximo es de 5.780,00 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro y grupos sin personalidad jurídica que formen una comparsa.",
+  "cuantia": "Hasta 6,00 euros por integrante y máximo 300,00 euros por comparsa, más hasta 80,00 euros para carroza. Premios de 200,00 euros y recompensas de 100,00 euros.",
+  "plazo": "Del 1 al 15 de enero de 2027",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Formar una comparsa de un mínimo de diez personas.",
+   "Contar con una persona responsable mayor de edad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la instancia genérica y la documentación requerida dentro de plazo."
+  ],
+  "tags": [
+   "carnaval",
+   "comparsas",
+   "ayudas",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:19:43.346Z"
+ },
  "iaIntentos": 0
 }

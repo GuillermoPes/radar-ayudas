@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:17.732Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades de intercambio y difusión de conocimientos e información en el sector agrario de Aragón, como ensayos comparativos y prácticas de demostración. Está dirigida a personas jurídicas y entidades asociativas del sector agrario aragonés. La cuantía cubre el 80% del gasto elegible hasta un máximo de 8.000 euros por actividad.",
+  "paraQuien": "Personas jurídicas y entidades asociativas del sector agrario en Aragón.",
+  "cuantia": "Hasta el 80% del gasto elegible con un límite máximo de 8.000 euros por actividad (sobre un máximo auxiliable de 10.000 euros). Presupuesto total de 500.000 euros.",
+  "plazo": "20 días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Aragón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener actividad estrechamente relacionada con el sector agrario aragonés y domicilio o sede en Aragón.",
+   "Disponer de medios adecuados y personal cualificado, incluyendo un responsable técnico con titulación universitaria.",
+   "Acreditar experiencia concreta en el ámbito de la actividad a desarrollar.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "aragón",
+   "pac",
+   "subvención",
+   "innovación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:24:28.308Z"
+ },
  "iaIntentos": 0
 }

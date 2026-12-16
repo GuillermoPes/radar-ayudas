@@ -59,6 +59,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:08.686Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia el mantenimiento de libros genealógicos, programas de cría y la promoción del logotipo Raza Autóctona para conservar razas ganaderas amenazadas. Va dirigida a asociaciones de criadores y entidades públicas de la Comunidad de Madrid. Cuenta con un presupuesto total de 180.000 euros.",
+  "paraQuien": "Asociaciones de criadores y entidades públicas reconocidas para la gestión de programas de cría en la Comunidad de Madrid.",
+  "cuantia": "180.000 euros",
+  "plazo": "Un mes desde el inicio",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar oficialmente reconocido para la gestión de programas de cría de razas autóctonas amenazadas en la Comunidad de Madrid.",
+   "Cumplir con las características exigidas a una PYME y no tener la consideración de empresa en crisis.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "Mantener los requisitos durante todo el periodo de la convocatoria."
+  ],
+  "tags": [
+   "ganadería",
+   "razas autóctonas",
+   "comunidad de madrid",
+   "subvención",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:27:44.842Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:09.686Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas ayudas extraordinarias en el País Vasco financian parcialmente los sobrecostes de producción causados por la crisis de Oriente Medio y la sequía de 2026. Van dirigidas a explotaciones ganaderas y agrícolas de determinados sectores en la comunidad autónoma. Su presupuesto total asciende a 4.948.469 euros para las ayudas AESE.",
+  "paraQuien": "Titulares de explotaciones ganaderas y agrícolas en el País Vasco de sectores específicos afectados por la sequía y la crisis.",
+  "cuantia": "Importes unitarios variables por animal o hectárea (por ejemplo, hasta 150 euros por hectárea de patata de siembra o 60 euros por vaca de leche), con un límite máximo de 15.000 euros por beneficiario en AESE.",
+  "plazo": "Tramitación electrónica a través de la sede electrónica de la Administración Pública de la Comunidad Autónoma de Euskadi.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la explotación en el País Vasco e inscrita en los registros correspondientes (como REGA).",
+   "Estar dado de alta como agricultor activo en la campaña PAC 2026.",
+   "Tener la residencia fiscal en la Comunidad Autónoma del País Vasco.",
+   "Haber sufrido pérdidas económicas o sobrecostes debido a la crisis de Oriente Medio o la sequía."
+  ],
+  "tags": [
+   "ayudas",
+   "agricultura",
+   "ganaderia",
+   "pais vasco",
+   "sequia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:21:20.440Z"
+ },
  "iaIntentos": 0
 }

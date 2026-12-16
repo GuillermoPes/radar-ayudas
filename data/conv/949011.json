@@ -49,6 +49,27 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:05.682Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvención nominativa concedida por el Ayuntamiento de Carmona a la entidad Carmoempresas para financiar la coordinación de la actividad comercial bajo el programa Carmona, Comercio, Empresa, Futuro II. La ayuda cuenta con un presupuesto total de 10.000,00 euros destinados a cubrir los gastos de dicha actuación.",
+  "paraQuien": "Asociación Carmoempresas",
+  "cuantia": "10.000,00 euros",
+  "plazo": "No especificado",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar propuesto como beneficiario en el presupuesto municipal de 2025",
+   "Presentar la documentación requerida para la formalización del convenio",
+   "Justificar las actuaciones y gastos relacionados en la propuesta de convenio"
+  ],
+  "tags": [
+   "carmona",
+   "comercio",
+   "subvencion",
+   "ayuntamiento",
+   "carmoempresas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:27:39.509Z"
+ },
  "iaIntentos": 0
 }

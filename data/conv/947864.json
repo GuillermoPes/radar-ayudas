@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-10T21:07:11.793Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso premia las mejores ideas desarrolladas en equipo por estudiantes universitarios sobre sostenibilidad y economía circular en el sector del pl&aacute;stico. Financia premios monetarios y asesoramiento en emprenedoria. Est&aacute; dirigido exclusivamente a estudiantes matriculados en la Universitat de Val&egrave;ncia.",
+  "paraQuien": "Estudiantes matriculados en la Universitat de Val&egrave;ncia organizados en equipos de 3 o 4 personas.",
+  "cuantia": "Importe m&aacute;ximo total de 1.600   (250   por participante para el equipo ganador o hasta 1.000   globales, y 150   por participante para el finalista o hasta 600   globales).",
+  "plazo": "20 d&iacute;as naturales desde la publicaci&oacute;n del extracto en el DOGV.",
+  "finSolicitud": "2027-01-05",
+  "requisitos": [
+   "Estar matriculado durante el curso 2026-2027 en una titulaci&oacute;n oficial de grau, m&aacute;ster o doctorat de la Universitat de Val&egrave;ncia.",
+   "Participar en equipos formados por tres o cuatro personas.",
+   "Asistir a la totalidad del hackat&oacute;n y participar en la exposici&oacute;n final ante el jurado.",
+   "Presentar la solicitud obligatoriamente por v&iacute;a electr&3nica en la Seu Electr&2nica de la Universitat de Val&egrave;ncia."
+  ],
+  "tags": [
+   "pl&aacute;stico",
+   "sostenibilidad",
+   "universitat",
+   "valencia",
+   "emprendimiento",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:22:01.691Z"
+ },
  "iaIntentos": 0
 }

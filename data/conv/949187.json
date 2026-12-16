@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:25.679Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia obras de reforma y mantenimiento, así como la reposición de mobiliario y equipamiento en parques de bomberos. Está dirigida a municipios de Sevilla con parques integrados en el sistema provincial atendidos total o parcialmente por personal voluntario. La cuantía total asciende a 700.000 euros con una subvención individualizada de 100.000 euros por parque.",
+  "paraQuien": "Municipios de la provincia de Sevilla con Parques de Bomberos atendidos total o parcialmente por personal voluntario.",
+  "cuantia": "100.000,00 euros por cada parque de bomberos beneficiario.",
+  "plazo": "10 días hábiles desde la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de un Parque de Bomberos integrado en el Sistema Provincial y atendido total o parcialmente por personal voluntario.",
+   "Cumplir con los requisitos y obligaciones establecidos en los artículos 13 y 14 de la Ley General de Subvenciones.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Presentar la solicitud mediante la documentación requerida incluyendo Anexo I y Anexo II firmados electrónicamente."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "sevilla",
+   "bomberos",
+   "obras",
+   "inversion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:24:43.371Z"
+ },
  "iaIntentos": 0
 }

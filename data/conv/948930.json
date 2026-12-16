@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:12.688Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Sant Feliu de Codines destinada a financiar las T-joves para el transporte público de estudiantes que cursan estudios postobligatorios fuera del municipio. Va dirigida a personas físicas residentes de entre 16 y 24 años. El presupuesto total de la convocatoria es de 3.053 euros.",
+  "paraQuien": "Jóvenes de entre 16 y 24 años empadronados en Sant Feliu de Codines que cursan estudios postobligatorios fuera del municipio.",
+  "cuantia": "El importe nominal equivalente al pago de cuatro tarjetas T-jove divididas en dos periodos, condicionado al crédito presupuestario.",
+  "plazo": "Del 24 de septiembre de 2026 al 23 de octubre de 2026.",
+  "finSolicitud": "2026-10-23",
+  "requisitos": [
+   "Estar empadronado en Sant Feliu de Codines.",
+   "Tener entre 16 y 24 años.",
+   "Estar matriculado en estudios postobligatorios presenciales fuera del municipio.",
+   "No ser beneficiario de las becas del Ministerio de Educación del curso 2026-2027 ni de otras ayudas de transporte para estudios."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "becas",
+   "ayuntamiento",
+   "sant feliu de codines",
+   "jovenes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:27:54.971Z"
+ },
  "iaIntentos": 0
 }

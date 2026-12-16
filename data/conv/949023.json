@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:00.692Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Donostia/San Sebastián dirigidas a asociaciones de personas mayores jubiladas y prejubiladas para financiar el mantenimiento de sus espacios asociativos y la programación de actividades de bienestar y desarrollo personal. El presupuesto total asciende a 723.200 euros.",
+  "paraQuien": "Asociaciones sin ánimo de lucro de personas mayores jubiladas y prejubiladas integradas en la red municipal de centros de Donostia.",
+  "cuantia": "723.200 euros en total (presupuesto estimado máximo), calculada mediante costes elegibles y tramos progresivos.",
+  "plazo": "Diez días hábiles contados a partir del día siguiente al de la publicación en el BOG (si es antes del 1 de enero de 2027, del 4 al 15 de enero de 2027).",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar inscritas en el Registro Municipal de Entidades Ciudadanas.",
+   "Tener el ámbito territorial de actuación en el municipio de San Sebastián.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de un seguro de responsabilidad civil y de daños con una cobertura mínima de 300.000 euros."
+  ],
+  "tags": [
+   "mayores",
+   "jubilados",
+   "asociaciones",
+   "donostia",
+   "bienestar",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:27:36.514Z"
+ },
  "iaIntentos": 0
 }

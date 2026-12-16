@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:52.681Z",
- "ia": null,
+ "ia": {
+  "resumen": "Este concurso financia tres premios para propuestas musicales innovadoras de cantautores. Está dirigido a alumnado de la Universidad de Alicante y ofrece la oportunidad de actuar como teloneros en festivales y grabar maquetas digitales. El presupuesto máximo total de la convocatoria es de 1100 euros.",
+  "paraQuien": "Alumnado de la Universidad de Alicante matriculado en el curso 2026-27 o que haya finalizado sus estudios en el curso 2025-26.",
+  "cuantia": "Un máximo de 1100 euros repartido en tres premios que incluyen actuaciones y grabación de maquetas musicales.",
+  "plazo": "Del 22 de diciembre de 2026 al 18 de febrero de 2027 a las 23:59 h.",
+  "finSolicitud": "2027-02-18",
+  "requisitos": [
+   "Estar matriculado en el curso 2026-27 o haber finalizado en el 2025-26 en la Universidad de Alicante (al menos un miembro en grupos).",
+   "Tener un repertorio propio de una duración mínima de 30 minutos.",
+   "Contar con al menos tres temas propios grabados de forma digital.",
+   "Presentar la solicitud mediante el formulario de UACloud junto con la documentación requerida."
+  ],
+  "tags": [
+   "cantautores",
+   "musica",
+   "universidad de alicante",
+   "concurso",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:09.695Z"
+ },
  "iaIntentos": 0
 }

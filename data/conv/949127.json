@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:38.692Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia proyectos empresariales innovadores en el ámbito espacial incluidos en el programa ESA BIC Andalucía. Está dirigida a sociedades mercantiles y personas físicas que cumplan los requisitos de selección y ofrece hasta 30.000 euros por proyecto.",
+  "paraQuien": "Sociedades mercantiles y personas físicas con proyectos en el programa ESA BIC Andalucía.",
+  "cuantia": "Hasta el 50% de la financiación del proyecto, con un máximo de 30.000 euros por solicitud.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOJA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber superado el proceso de selección del programa ESA BIC Andalucía avalado por la Agencia Espacial Europea.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar un único proyecto por entidad solicitante.",
+   "Disponer de certificado electrónico reconocido para la tramitación telemática."
+  ],
+  "tags": [
+   "andalucia",
+   "espacial",
+   "emprendimiento",
+   "innovacion",
+   "tecnologia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:25:50.686Z"
+ },
  "iaIntentos": 0
 }

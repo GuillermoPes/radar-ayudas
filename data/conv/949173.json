@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:29.682Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia gastos de transporte público (cuatro tarjetas T-jove) para estudiantes residentes en Sant Feliu de Codines que cursan estudios postobligatorios fuera del municipio. Está dirigida a jóvenes de entre 16 y 24 años y cuenta con un presupuesto total de 3.053 euros. La cuantía máxima cubre el pago nominal de cuatro tarjetas T-jove adquiridas en dos periodos determinados del curso 2026/2027.",
+  "paraQuien": "Alumnado residente en Sant Feliu de Codines de entre 16 y 24 años que cursa estudios postobligatorios fuera del municipio.",
+  "cuantia": "El importe correspondiente al pago de cuatro T-joves compradas en el curso 2026/2027.",
+  "plazo": "Del 24 de septiembre de 2026 al 23 de octubre de 2026.",
+  "finSolicitud": "2026-10-23",
+  "requisitos": [
+   "Estar empadronado en Sant Feliu de Codines y tener entre 16 y 24 años.",
+   "Estar matriculado en estudios postobligatorios presenciales fuera del municipio.",
+   "No ser beneficiario de las becas del Ministerio de Educación del curso 2026-2027 ni de otras ayudas al transporte.",
+   "En caso de ser menor de 18 años, la solicitud debe ser presentada por el representante legal."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "becas",
+   "sant feliu de codines",
+   "jovenes",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:25:04.940Z"
+ },
  "iaIntentos": 0
 }

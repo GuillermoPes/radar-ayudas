@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:07.693Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto Insular de Deportes de Gran Canaria financia el coste del seguro obligatorio deportivo para licencias de categorías de promoción en la temporada 2026/2027. Está dirigida a federaciones deportivas para abaratar el acceso al deporte federado trasladando el beneficio a las familias. Cuenta con un presupuesto total de 950.000 euros.",
+  "paraQuien": "Federaciones deportivas que expidan licencias para competiciones oficiales en Gran Canaria.",
+  "cuantia": "950.000 euros",
+  "plazo": "Cinco días hábiles a partir del día siguiente a la fecha de publicación del extracto de la convocatoria en el BOP",
+  "finSolicitud": "2026-12-29",
+  "requisitos": [
+   "Estar inscritas como federación en el Registro de Entidades Deportivas de Canarias y tener personalidad jurídica propia.",
+   "Tener suscrita para la temporada deportiva 2026/2027 la póliza del seguro obligatorio de accidentes.",
+   "Integrar clubes con domicilio en Gran Canaria con deportistas en las categorías objeto de la convocatoria.",
+   "Encontrarse al corriente en el cumplimiento de las obligaciones tributarias, estatales y autonómicas, y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "seguro",
+   "gran canaria",
+   "subvencion",
+   "federaciones",
+   "promocion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:21:15.219Z"
+ },
  "iaIntentos": 0
 }

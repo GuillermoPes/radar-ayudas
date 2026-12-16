@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:47.682Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención nominativa financia la ampliación del proyecto «Juntas en la Misma Dirección 2026» del Cabildo Insular de Tenerife. Su objetivo es reforzar la capacidad técnica y operativa de la entidad beneficiaria y actualizar las retribuciones del personal.",
+  "paraQuien": "Fundación Canaria General de la Universidad de La Laguna",
+  "cuantia": "48.000,00 euros",
+  "plazo": "Del 1 de octubre al 31 de diciembre de 2026",
+  "finSolicitud": null,
+  "requisitos": [
+   "No hallarse incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social",
+   "No tener pendiente de pago obligaciones por reintegro de subvenciones",
+   "Disponer de la capacidad técnica y operativa necesaria para la ejecución del proyecto"
+  ],
+  "tags": [
+   "subvencion nominativa",
+   "cabildo de tenerife",
+   "accion social",
+   "convivencia intercultural",
+   "tenerife"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:26:20.491Z"
+ },
  "iaIntentos": 0
 }

@@ -48,6 +48,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:15.684Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Cájar convoca subvenciones para colaborar con la iniciativa social, cultural, deportiva, de cooperación y de igualdad de asociaciones y entidades sin ánimo de lucro. La cuantía máxima destinada es de 25.000 euros para financiar programas y proyectos que beneficien a los vecinos del municipio.",
+  "paraQuien": "Entidades sin ánimo de lucro y ONG con sede social y actuación en Cájar.",
+  "cuantia": "Máximo 3.000 euros por proyecto, sin superar el 90% del coste total.",
+  "plazo": "15 días naturales a contar desde el siguiente a la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y carecer de ánimo de lucro.",
+   "Estar inscritas en el Registro Municipal de Asociaciones del Ayuntamiento de Cájar o registros públicos correspondientes.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de sede social en el municipio de Cájar."
+  ],
+  "tags": [
+   "subvencion",
+   "asociaciones",
+   "cajar",
+   "cultura",
+   "deporte",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:24:21.527Z"
+ },
  "iaIntentos": 0
 }

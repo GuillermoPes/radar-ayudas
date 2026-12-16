@@ -48,6 +48,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:58.683Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de la Beca Adriano dirigida a facilitar la permanencia en el sistema educativo del alumnado que curse enseñanzas oficiales en centros no universitarios de Andalucía durante el curso 2026/2027. Financia con una cuantía fija para compensar la ausencia de ingresos y prevenir el abandono escolar temprano.",
+  "paraQuien": "Alumnado matriculado en enseñanzas oficiales no universitarias en Andalucía que cumpla los requisitos económicos y académicos establecidos.",
+  "cuantia": "1.700 euros por persona beneficiaria",
+  "plazo": "Un mes a partir del día siguiente al de la publicación del extracto en el BOJA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en las enseñanzas y cursos incluidos en el ámbito de aplicación en centros de Andalucía.",
+   "Reunir los requisitos económicos para ser beneficiario de la beca de cuantía fija ligada a la renta.",
+   "Alcanzar una nota media igual o superior a 5 puntos en el curso o prueba de acceso.",
+   "Cumplir con los requisitos específicos de carga lectiva superada según la normativa aplicable."
+  ],
+  "tags": [
+   "beca adriano",
+   "educacion",
+   "andalucia",
+   "estudiantes",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:27:24.756Z"
+ },
  "iaIntentos": 0
 }

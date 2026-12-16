@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:55.685Z",
- "ia": null,
+ "ia": {
+  "resumen": "Subvenciones de la Diputación Provincial de Palencia destinadas a la creación, adecuación y conservación de infraestructuras rurales de uso agroganadero de titularidad pública. Financian hasta el 60% del presupuesto con un máximo de 6.000 euros por beneficiario. Está dirigida a Ayuntamientos y Entidades Locales Menores de la provincia.",
+  "paraQuien": "Ayuntamientos de población inferior a 20.000 habitantes y Entidades Locales Menores de la provincia de Palencia.",
+  "cuantia": "Hasta el 60% del presupuesto aceptado con un máximo de 6.000 euros por beneficiario.",
+  "plazo": "Dos meses desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser Ayuntamiento con población inferior a 20.000 habitantes o Entidad Local Menor de Palencia.",
+   "No haber sido beneficiario en las convocatorias de 2025 o 2026 (con excepciones justificadas).",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar una única solicitud y para una sola categoría de actuación."
+  ],
+  "tags": [
+   "palencia",
+   "agroganadero",
+   "infraestructuras",
+   "subvencion",
+   "diputacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:27:21.123Z"
+ },
  "iaIntentos": 0
 }

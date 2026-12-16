@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:13.688Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia premios para apoyar la clasificación y preparación de deportistas no profesionales de la Comunidad Valenciana en Juegos Olímpicos, Paralímpicos y campeonatos del mundo y de Europa. El presupuesto estimado es de 600.000 euros para el año 2027.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, concretamente deportistas de la Comunidad Valenciana de deporte no profesional.",
+  "cuantia": "600.000 euros estimados, distribuidos de manera proporcional según la puntuación obtenida hasta agotar el crédito.",
+  "plazo": "Hasta el 1 de febrero de 2027",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Tener nacionalidad española y vecindad administrativa en cualquier municipio de la Comunidad Valenciana.",
+   "Acreditar resultados deportivos oficiales entre el 1 de enero de 2025 y la fecha de finalización del plazo.",
+   "Estar en posesión de la correspondiente licencia en vigor de una federación deportiva de la Comunidad Valenciana.",
+   "No superar los 60.000 euros de ingresos derivados de la actividad deportiva durante el año anterior a la convocatoria."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "comunidad valenciana",
+   "olimpico",
+   "paralimpico",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:21:41.571Z"
+ },
  "iaIntentos": 0
 }

@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:43.682Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda financia a las agencias de viaje de Ceuta para incentivar la llegada de turistas mediante la comercialización de paquetes de la promoción \"Ceuta Emociona\". El presupuesto total asciende a 500.000,00 euros y se concede en régimen de concurrencia no competitiva.",
+  "paraQuien": "Autónomos y empresas que tengan la condición de agencias de viaje en Ceuta.",
+  "cuantia": "500.000,00 euros en total con una comisión de venta por usuario de 15,00 euros.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Tener domicilio social y fiscal en la Ciudad Autónoma de Ceuta.",
+   "Estar dado de alta en el Impuesto de Actividades Económicas (IAE) en el epígrafe 755.2.",
+   "Estar dado de alta en el régimen de cotización a la Seguridad Social que corresponda.",
+   "Generar y comercializar el paquete turístico obligatorio denominado \"Ceuta emociona\"."
+  ],
+  "tags": [
+   "turismo",
+   "agencias de viajes",
+   "ceuta",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:19:20.182Z"
+ },
  "iaIntentos": 0
 }

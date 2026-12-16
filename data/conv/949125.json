@@ -54,6 +54,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:39.689Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta ayuda del Ayuntamiento de Santiz financia la adquisición de libros de texto y material escolar para el curso 2026/2027. Está dirigida a familias con niños en edad escolar obligatoria o infantil para fomentar el asentamiento de población en el municipio. La cuantía máxima es de hasta 200 euros por cada niño.",
+  "paraQuien": "Progenitores empadronados en el municipio de Santiz con niños en edad escolar.",
+  "cuantia": "Hasta un máximo de 200€ por cada niño, con un presupuesto total de 2400€.",
+  "plazo": "1 mes desde la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado, al menos uno de los progenitores y el alumno, en el Municipio de Santiz.",
+   "No mantener deudas tributarias o de otro carácter con el Ayuntamiento de Santiz.",
+   "Tener niños que acudan al colegio municipal o centro escolar correspondiente.",
+   "Estar al corriente de las obligaciones tributarias y de Seguridad Social."
+  ],
+  "tags": [
+   "educación",
+   "material escolar",
+   "ayuntamiento de santiz",
+   "ayudas familias",
+   "salamanca"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:25:54.426Z"
+ },
  "iaIntentos": 0
 }

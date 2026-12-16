@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:49.683Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universidad de Sevilla convoca el X Premio Diferénciate para reconocer curriculums innovadores en la búsqueda de empleo. Se dirige a estudiantes y egresados recientes de dicha universidad mediante tres modalidades de participación. Cada uno de los tres premios ganadores consiste en un diploma y 882,35 euros brutos.",
+  "paraQuien": "Estudiantes de Grado, Máster o Doctorado y egresados de la Universidad de Sevilla.",
+  "cuantia": "882,35 euros brutos por modalidad más diploma acreditativo.",
+  "plazo": "Desde la fecha de publicación hasta el 22 de enero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-01-22",
+  "requisitos": [
+   "Estar matriculado en la Universidad de Sevilla en el curso 2026-2027 o ser egresado de los cursos académicos 2024-2025 y 2025-2026.",
+   "Presentar un currículum innovador en formato físico, digital/interactivo o en vídeo de dos minutos.",
+   "Realizar la solicitud a través del registro electrónico de la Universidad de Sevilla o por vía presencial habilitada."
+  ],
+  "tags": [
+   "empleo",
+   "innovación",
+   "universidad",
+   "premios",
+   "cv",
+   "sevilla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:27:07.660Z"
+ },
  "iaIntentos": 0
 }

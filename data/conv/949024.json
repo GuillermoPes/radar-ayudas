@@ -44,6 +44,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:59.690Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta resolución amplía los plazos de ejecución y justificación de las ayudas del Bono Apoyo a la Natalidad del Ayuntamiento de Andújar. La subvención concede 500 euros por causante mediante bonos al consumo dirigidos a personas progenitoras o adoptantes.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, progenitoras o adoptantes de hijos nacidos o menores adoptados entre 2024 y 2025.",
+  "cuantia": "500,00 euros por causante.",
+  "plazo": "Plazo de utilización de bonos hasta el 20 de febrero de 2027 y de justificación hasta el 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Ser progenitor o adoptante de hijos nacidos o menores adoptados entre el 1 de enero de 2024 y el 31 de diciembre de 2025.",
+   "No desarrollar actividad económica.",
+   "Haber presentado la solicitud dentro del plazo oficial inicial."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "andújar",
+   "natalidad",
+   "bono",
+   "subvención",
+   "jaén"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:36.337Z"
+ },
  "iaIntentos": 0
 }

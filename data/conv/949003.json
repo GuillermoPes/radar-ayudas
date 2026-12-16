@@ -44,6 +44,27 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:12:06.691Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto de la Mujer de Castilla-La Mancha destina 104.940 euros para financiar ayudas de solidaridad a mujeres víctimas de violencia que sufran lesiones, secuelas o daños psíquicos graves. El presupuesto total es de 104.940 euros y las solicitudes pueden presentarse durante todo el ejercicio 2027.",
+  "paraQuien": "Mujeres víctimas de violencia doméstica con domicilio fiscal en Castilla-La Mancha que sufran lesiones o daños graves.",
+  "cuantia": "104.940,00 euros",
+  "plazo": "Del 1 de enero de 2027 hasta el 31 de diciembre de 2027",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Tener el domicilio fiscal en el territorio de Castilla-La Mancha.",
+   "Ser mujer víctima de violencia doméstica.",
+   "Sufrir lesiones, secuelas o daños psíquicos graves que supongan un menoscabo en la integridad corporal o la salud física o mental.",
+   "Contar con una incapacidad temporal mínima de cuatro meses, incapacidad permanente en cualquiera de sus grados, gran invalidez o lesión permanente no invalidante."
+  ],
+  "tags": [
+   "castilla-la mancha",
+   "violencia de genero",
+   "ayudas sociales",
+   "igualdad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:58.597Z"
+ },
  "iaIntentos": 0
 }

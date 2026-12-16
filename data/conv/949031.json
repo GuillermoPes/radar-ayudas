@@ -51,6 +51,27 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:56.691Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta subvención financia acciones de promoción y comunicación de productos vinícolas en mercados de terceros países para mejorar la competitividad del sector. Está dirigida a empresas y autónomos del sector vitivinícola en Cataluña. Cuenta con un presupuesto total de 8.000.000 de euros.",
+  "paraQuien": "Empresas y personas físicas que desarrollan actividad económica en el sector vitivinícola en Cataluña.",
+  "cuantia": "La cuantía máxima por beneficiario no puede superar el 5% del presupuesto destinat a la intervención de promoción.",
+  "plazo": "Desde el día siguiente de la publicación de la convocatoria hasta el 30 de diciembre de 2026.",
+  "finSolicitud": "2026-12-30",
+  "requisitos": [
+   "Cumplir los requisitos establecidos en el artículo 60 del Real Decreto 905/2022.",
+   "Cumplir la cuota de reserva para la integración social de personas con discapacidad mediante declaración responsable.",
+   "Presentar la solicitud de forma telemática en la Sede electrónica."
+  ],
+  "tags": [
+   "vino",
+   "promocion",
+   "cataluña",
+   "exportacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T21:20:21.910Z"
+ },
  "iaIntentos": 0
 }
