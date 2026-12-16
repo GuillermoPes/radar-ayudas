@@ -1,0 +1,71 @@
+{
+ "id": "948629",
+ "slug": "becas-i-d-2026-ejecucion-2027-948629",
+ "titulo": "Becas I+D 2026 (Ejecución 2027)",
+ "organo": "AGENCIA DE DESARROLLO ECONÓMICO DE LA RIOJA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde la publicación de la convocatoria en el BOR",
+ "textoFin": "Sin determinar hasta la publicación de la convocatoria en el BOR",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES230 - La Rioja"
+ ],
+ "ccaa": [
+  "la-rioja"
+ ],
+ "presupuesto": 247000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=36615003-1-PDF-572069-X",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948629",
+ "documentos": [
+  {
+   "id": "1576274",
+   "nombre": "Convocatoria_becas_I+D_2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576274"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:32.563Z",
+ "ia": {
+  "resumen": "La Agencia de Desarrollo Económico de La Rioja convoca becas de formación en prácticas en el área de I+D+i para jóvenes graduados, financiando el 100% del coste formativo. El objetivo es facilitar la incorporación laboral de profesionales cualificados en empresas y organizaciones de la región.",
+  "paraQuien": "Jóvenes graduados universitarios en ingeniería, matemáticas, química, física y enología, y organizaciones de acogida en La Rioja.",
+  "cuantia": "1.566,67 euros brutos mensuales por beca, cubriendo también la Seguridad Social.",
+  "plazo": "Hasta el 15 de enero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Haber nacido en 1996 o con posterioridad.",
+   "Estar empadronado en la Comunidad Autónoma de La Rioja.",
+   "Estar en posesión de una titulación universitaria oficial en ingeniería, matemáticas, química, física o enología.",
+   "Estar en situación de desempleo con anterioridad al inicio de la beca."
+  ],
+  "tags": [
+   "becas",
+   "i+d+i",
+   "la rioja",
+   "empleo",
+   "formación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:45:44.541Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,71 @@
+{
+ "id": "948562",
+ "slug": "subvencion-para-la-concesion-de-ayudas-a-clubes-y-entidades-deportivas-locales-948562",
+ "titulo": "SUBVENCIÓN PARA LA CONCESIÓN DE AYUDAS A CLUBES Y ENTIDADES DEPORTIVAS LOCALES PARA EL DESARROLLO DE ACTIVIDADES DEPORTIVAS. ANUALIDAD 2026.",
+ "organo": "AYUNTAMIENTO DE IBI",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente al de la publicación de las bases de la convocatoria en el BOPA",
+ "textoFin": "15 días hábiles a partir del día siguiente al de la publicación de las bases en el BOPA",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93.1",
+   "nombre": "Actividades deportivas"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 153882.69,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://ibi.sedipualba.es/default.aspx",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948562",
+ "documentos": [
+  {
+   "id": "1576109",
+   "nombre": "Resolución Nº 2613 de 14_12_2026 _DECRETO _ Aprobación - Bases Reguladoras para la concesión de Ayudas a Clubes y E.D. L.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576109"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:47.559Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Ibi convoca subvenciones para colaborar en la financiación de los programas de funcionamiento, desarrollo y difusión de actividades deportivas de los clubes y entidades locales. El presupuesto total asciende a 153.882,69 euros distribuidos en dos líneas de ayuda para el deporte federado y la promoción deportiva.",
+  "paraQuien": "Clubes y entidades deportivas locales de Ibi.",
+  "cuantia": "153.882,69 euros en total.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación de las bases en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritos en el Registro Municipal de Asociaciones del Ayuntamiento de Ibi desde al menos el año natural anterior.",
+   "Tener su sede o domicilio social en Ibi.",
+   "Haber justificado debidamente las subvenciones del ejercicio anterior.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Ibi."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "ibi",
+   "clubes deportivos",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:47:00.209Z"
+ },
+ "iaIntentos": 0
+}

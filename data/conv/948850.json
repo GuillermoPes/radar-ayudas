@@ -1,0 +1,77 @@
+{
+ "id": "948850",
+ "slug": "concurso-de-carteles-con-motivo-del-dia-internacional-de-la-mujer-y-la-nina-en-948850",
+ "titulo": "CONCURSO DE CARTELES CON MOTIVO DEL DÍA INTERNACIONAL DE LA MUJER Y LA NIÑA EN LA CIENCIA 2027, DE LA UNIVERSIDAD DE ALICANTE",
+ "organo": "UNIVERSIDAD DE ALICANTE",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2026-12-23",
+ "finSolicitud": "2027-02-04",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 150,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boua.ua.es/Acuerdos/DescargarAcuerdo/71241",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948850",
+ "documentos": [
+  {
+   "id": "1576757",
+   "nombre": "2027SBV035_conv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576757"
+  },
+  {
+   "id": "1576756",
+   "nombre": "2027SBV035_conv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576756"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:43.573Z",
+ "ia": {
+  "resumen": "Concurso de carteles convocado por la Universidad de Alicante para premiar obras originales relacionadas con el Día Internacional de la Mujer y la Niña en la Ciencia. Está dirigido al estudiantado de la Facultad de Ciencias matriculado en el curso 2026-2027. Se concede un único premio dotado con 150 euros.",
+  "paraQuien": "Estudiantado de la Facultad de Ciencias de la Universidad de Alicante matriculado en el curso 2026-2027.",
+  "cuantia": "150 euros para un único premio.",
+  "plazo": "Del 23 de diciembre de 2026 al 4 de febrero de 2027.",
+  "finSolicitud": "2027-02-04",
+  "requisitos": [
+   "Estar matriculado en la Facultad de Ciencias de la Universidad de Alicante durante el curso académico 2026-2027.",
+   "Presentar un máximo de dos carteles que sean íntegramente originales e inéditos.",
+   "El cartel debe tener tamaño DIN-A3, estar relacionado con el Día Internacional de la Mujer y la Niña en la Ciencia e incluir obligatoriamente el título en castellano o valenciano junto con los logos oficiales.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "universidad",
+   "premio",
+   "carteles",
+   "ciencia",
+   "alicante",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:32:11.206Z"
+ },
+ "iaIntentos": 0
+}

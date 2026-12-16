@@ -1,0 +1,77 @@
+{
+ "id": "948853",
+ "slug": "convocatoria-para-la-concesion-de-subvencion-de-transporte-del-ayuntamiento-de-948853",
+ "titulo": "Convocatoria para la concesión de subvención de transporte del Ayuntamiento de Santa Cristina d’Aro para los desplazamientos a centro de día de gente mayor. Ejercicio 2027",
+ "organo": "AYUNTAMIENTO DE SANTA CRISTINA D'ARO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del 1 de enero de 2027 ",
+ "textoFin": "Hasta el 31 de diciembre de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "96.9",
+   "nombre": "Otros servicios personales"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 10000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://cido.diba.cat/subvencions/20729533/subvencions-de-transport-per-als-desplacaments-al-centre-de-dia-de-gent-gran-any-2026-ajuntament-de-santa-cristina-daro",
+ "urlSede": "www.santacristina.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948853",
+ "documentos": [
+  {
+   "id": "1576736",
+   "nombre": "Convocatòria per la concessió de subvenció de transport al centre de dia de gent gran 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576736"
+  },
+  {
+   "id": "1576734",
+   "nombre": "Convocatoria para la concesión de subvención de transporte al centro de día de gente mayor 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576734"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:40.571Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Santa Cristina d’Aro subvenciona los gastos de transporte para los desplazamientos a centros de día de personas mayores durante el ejercicio 2027. Está dirigida a personas físicas empadronadas en el municipio mayores de 65 años que asisten a un centro de día en localidades vecinas. El presupuesto total asignado es de 10.000 euros.",
+  "paraQuien": "Personas físicas mayores de 65 años empadronadas y residentes en Santa Cristina d’Aro que asisten a un centro de día.",
+  "cuantia": "200 euros mensuales para asistencia diaria o 100 euros mensuales para asistencia parcial de 2 o 3 días a la semana.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado y residir en Santa Cristina d’Aro.",
+   "Ser mayor de 65 años.",
+   "Asistir a un recurso diurno de centro de día.",
+   "Presentar los recibos mensuales que acrediten la asistencia al servicio."
+  ],
+  "tags": [
+   "transporte",
+   "centro de dia",
+   "personas mayores",
+   "ayuntamiento",
+   "santa cristina d'aro",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:41:56.324Z"
+ },
+ "iaIntentos": 0
+}

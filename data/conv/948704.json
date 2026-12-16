@@ -1,0 +1,83 @@
+{
+ "id": "948704",
+ "slug": "resolucion-pola-que-se-establecen-as-bases-reguladoras-das-axudas-do-programa-de-948704",
+ "titulo": "Resolución pola que se establecen as bases reguladoras das axudas do Programa de rehabilitación integral de edificios de vivendas e nas vivendas e se procede á súa convocatoria para o ano 2027",
+ "organo": "INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-03-11",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "41",
+   "nombre": "Construcción de edificios"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 19705000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20261124&ruta=Indice225_es.html",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948704",
+ "documentos": [
+  {
+   "id": "1576435",
+   "nombre": "1 DOG REHABILITACIÓN PLAN_gal_20261215_105433.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576435"
+  },
+  {
+   "id": "1576434",
+   "nombre": "2 DOG REHABILITACIÓN PLAN_cas_20261215_105406.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576434"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:13.568Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto Gallego de la Vivienda y Suelo (IGVS) financia obras de rehabilitación integral en edificios de viviendas y viviendas unifamiliares en Galicia en materia de seguridad, accesibilidad, habitabilidad y sostenibilidad. Está dirigida a personas propietarias, comunidades, empresas y autónomos, con una cuantía variable según el tipo de actuación y los límites máximos establecidos por vivienda o edificio.",
+  "paraQuien": "Personas físicas o jurídicas, comunidades de propietarios, autónomos y empresas que sean propietarias, usufrutuarias o arrendatarias de inmuebles residenciales en Galicia.",
+  "cuantia": "Variable según la línea y el tipo de actuación, con límites específicos por vivienda (por ejemplo, hasta 13.000 euros o 20.500 euros en accesibilidad y habitabilidad, o porcentajes de entre el 40% y el 80% del coste subvencionable). Presupuesto total de la convocatoria: 23.000.000 euros.",
+  "plazo": "Desde el 11 de enero de 2027 hasta el 11 de marzo de 2027.",
+  "finSolicitud": "2027-03-11",
+  "requisitos": [
+   "Los edificios y viviendas objeto de las actuaciones deben haber finalizado su construcción antes del año 2006.",
+   "Las actuaciones no pueden estar iniciadas antes del 1 de enero de 2026 ni estar finalizadas en el momento de la publicación de la convocatoria.",
+   "Presentar la solicitud obligatoriamente por vía electrónica a través de la sede electrónica de la Xunta de Galicia.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y de pago de obligaciones por reintegro de subvenciones."
+  ],
+  "tags": [
+   "rehabilitacion",
+   "vivienda",
+   "galicia",
+   "eficiencia energetica",
+   "accesibilidad",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:36:41.586Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,76 @@
+{
+ "id": "948604",
+ "slug": "ayudas-de-estudio-para-el-estudiantado-de-grado-master-y-doctorado-procedente-de-948604",
+ "titulo": "Ayudas de estudio para el estudiantado de grado, máster y doctorado procedente de países empobrecidos",
+ "organo": "UNIVERSIDAD JAUME I DE CASTELLÓN",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Periodo de entrega de solicitudes abierto desde  hasta .",
+ "textoFin": "Periodo de de entrega de solicitudes cerrado el dia .",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 21300,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "ujiapps.uji.es/seu/info-adm/tao/convocatoriesRH?pArId=91452",
+ "urlSede": "ujiapps.uji.es/seu/info-adm/tao/convocatoriesRH?pArId=91452",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948604",
+ "documentos": [
+  {
+   "id": "1576211",
+   "nombre": "SLT_apem 2627 14diciembre26 VAL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576211"
+  },
+  {
+   "id": "1576210",
+   "nombre": "SLT_apem 2627 14diciembre26 CS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576210"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:41.563Z",
+ "ia": {
+  "resumen": "Ayudas de la Universidad Jaume I destinadas a financiar el coste de matrícula completa de estudios oficiales de grado, máster y doctorado para estudiantes procedentes de países empobrecidos o en situación de crisis humanitaria. El presupuesto global asciende a 21.300 euros y se otorga en régimen de concurrencia competitiva.",
+  "paraQuien": "Estudiantado de grado, máster y doctorado procedente de países empobrecidos o en situación de crisis humanitaria.",
+  "cuantia": "21.300 euros en total, cubriendo el importe de la matrícula completa, tasas de expedición de título y, en doctorado, tasas de defensa de tesis.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación del extracto de la convocatoria en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculada o matriculado durante el curso 2026-27 en un grado, máster oficial o programa de doctorat de la Universitat Jaume I.",
+   "Estar al corriente de pago en el Servei de la Docència i Estudiants respecto al curso 2025-26.",
+   "Ser nacional de un país clasificado con IDH igual o inferior a 0,8, de un país en crisis humanitaria, o de Ucrania y territorios palestinos.",
+   "No poseer la nacionalidad española ni doble nacionalidad europea, o bien tener visat de estudios/residencia en España por un plazo no superior a cinco años, o residir en un país empobrecido cursando estudios en línea."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "estudios",
+   "cooperacion",
+   "matricula"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:46:11.464Z"
+ },
+ "iaIntentos": 0
+}

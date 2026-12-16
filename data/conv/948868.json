@@ -1,0 +1,70 @@
+{
+ "id": "948868",
+ "slug": "convocatoria-para-la-concesion-de-ayudas-destinadas-a-financiar-las-actuaciones-948868",
+ "titulo": "Convocatoria para la concesión de ayudas destinadas a financiar las actuaciones y tratamientos que permitan erradicar las termitas invasoras en los inmuebles urbanos de Longares, 2026.",
+ "organo": "AYUNTAMIENTO DE LONGARES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación de la convocatoria en el BOPZ.",
+ "textoFin": "Diez días hábiles a partir del siguiente al de la publicación en el BOPZ",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [],
+ "presupuesto": 2000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://longares.sedelectronica.es/",
+ "urlSede": "https://longares.sedelectronica.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948868",
+ "documentos": [
+  {
+   "id": "1576780",
+   "nombre": "20261215_Acuerdo_BASES SUBVENCIÓN PARA EL TRATAMIENTO DE TERMITAS 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576780"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:34.566Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Longares financia actuaciones para erradicar termitas invasoras en inmuebles urbanos. Está dirigida a propietarios, titulares de derechos o usuarios de viviendas afectadas que contraten empresas especializadas. La ayuda cubre el 20 por ciento del coste del tratamiento con un límite máximo de 500 euros.",
+  "paraQuien": "Propietarios, titulares de derechos o usuarios de inmuebles urbanos afectados por termitas en Longares.",
+  "cuantia": "El 20 por ciento del coste de los tratamientos realizados, con un máximo de 500,00 euros.",
+  "plazo": "Diez días hábiles a partir del día siguiente al de la publicación en el BOPZ.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser propietario, titular de algún derecho o usuario de la vivienda afectada por termitas.",
+   "Realizar el tratamiento contra las termitas durante el año 2026 o haberse llevado a cabo en los tres años anteriores (2023, 2024 y 2025).",
+   "No haber recibido esta subvención para el mismo edificio en los dos años anteriores.",
+   "Estar al corriente de las obligaciones con la seguridad social y administraciones tributarias, incluido el ayuntamiento de Longares."
+  ],
+  "tags": [
+   "termitas",
+   "ayudas",
+   "longares",
+   "vivienda",
+   "plagas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:40:31.420Z"
+ },
+ "iaIntentos": 0
+}

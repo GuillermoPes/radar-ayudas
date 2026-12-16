@@ -1,0 +1,71 @@
+{
+ "id": "948857",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-del-plan-grandes-ciudades-2026-de-948857",
+ "titulo": "CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES\nDEL PLAN GRANDES CIUDADES 2026 DE LA DIPUTACIÓN DE BADAJOZ DIRIGIDO A LAS ENTIDADES\nDE LA PROVINCIA DE BADAJOZ CON POBLACIÓN SUPERIOR A 20.000 HABITANTES.",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BADAJOZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": "3 dias habiles, a partir del día siguiente al de la publicación del extracto de la convocatoria en e",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES431 - Badajoz"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 5000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipbadajoz. es/diputacion/subvenciones/index.php",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948857",
+ "documentos": [
+  {
+   "id": "1576774",
+   "nombre": "DECRETO CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576774"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:39.565Z",
+ "ia": {
+  "resumen": "La Diputación de Badajoz convoca ayudas del Plan Grandes Ciudades 2026 para financiar inversiones en infraestructuras deportivas municipales. Van dirigidas a municipios de la provincia con más de 20.000 habitantes. La cuantía total asciende a 5.000.000 euros con una asignación fija por entidad beneficiaria.",
+  "paraQuien": "Municipios de la provincia de Badajoz con población superior a 20.000 habitantes.",
+  "cuantia": "5.000.000,00 euros en total, con una asignación uniforme de 1.000.000,00 euros para cada uno de los cinco municipios beneficiarios.",
+  "plazo": "3 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Población oficial superior a 20.000 habitantes según el Padrón municipal a 1 de enero de 2025.",
+   "Cumplir los requisitos generales establecidos en la Ordenanza General provincial de Subvenciones y Transferencias y la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con la Diputación Provincial de Badajoz.",
+   "Presentar la solicitud de forma exclusivamente telemática a través de la sede electrónica con certificado digital."
+  ],
+  "tags": [
+   "badajoz",
+   "deportes",
+   "infraestructuras",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:41:37.499Z"
+ },
+ "iaIntentos": 0
+}

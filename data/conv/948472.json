@@ -5,7 +5,7 @@
  "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-14",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-18",
  "finSolicitud": "2027-03-16",
  "textoInicio": "A partir del día siguiente a la publicación del extracto de la convocatoria en el BORM",
  "textoFin": null,
@@ -45,28 +45,28 @@
  ],
  "ingestadoEn": "2026-12-14T23:03:15.630Z",
  "ia": {
-  "resumen": "Esta convocatoria financia el desarrollo de proyectos audiovisuales, incluyendo largometrajes y series, para profesionales del sector. Otorga ayudas económicas de concurrencia competitiva gestionadas por el ICA en la Región de Murcia con un presupuesto total de 120.000 euros.",
-  "paraQuien": "Personas físicas y jurídicas independientes dedicadas a la producción cinematográfica en la Región de Murcia.",
-  "cuantia": "Hasta un máximo del 80% del coste de la fase de desarrollo y hasta 24.000 euros por proyecto.",
-  "plazo": "Desde el día siguiente a la publicación del extracto en el BORM hasta el 16 de marzo de 2027.",
+  "resumen": "Esta convocatoria financia el desarrollo de proyectos audiovisuales, como largometrajes y series, dirigidos a profesionales del sector en la Región de Murcia. El presupuesto total asciende a 120.000 euros mediante un sistema de concurrencia competitiva.",
+  "paraQuien": "Profesionales y PYMES del sector audiovisual con domicilio en la Región de Murcia.",
+  "cuantia": "Hasta un 80% del coste de desarrollo y un máximo de 24.000 euros por proyecto.",
+  "plazo": "Del 18 de diciembre de 2026 al 16 de marzo de 2027.",
   "finSolicitud": "2027-03-16",
   "requisitos": [
    "Tener domicilio social y fiscal en la Región de Murcia.",
-   "Estar dado de alta en el I.A.E. 961.1 con al menos seis meses de antigüedad en los dos años anteriores.",
-   "Cumplir con las obligaciones fiscales, tributarias y con la Seguridad Social.",
-   "El presupuesto del proyecto audiovisual debe ser de un mínimo de 10.000 euros."
+   "Estar dado de alta en el IAE 961.1 con al menos seis meses de antigüedad en los dos años anteriores.",
+   "Presupuesto de desarrollo del proyecto mínimo de 10.000 euros.",
+   "No haber iniciado el rodaje o producción antes de la fecha de publicación."
   ],
   "tags": [
    "audiovisual",
-   "cine",
    "murcia",
-   "subvencion",
    "cultura",
-   "autonomos"
+   "cine",
+   "autónomos",
+   "subvención"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-14T23:08:16.236Z"
+  "generadoEn": "2026-12-16T01:38:45.377Z"
  },
  "iaIntentos": 0
 }

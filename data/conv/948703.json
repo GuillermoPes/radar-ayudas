@@ -1,0 +1,79 @@
+{
+ "id": "948703",
+ "slug": "resolucion-pola-que-se-establecen-as-bases-reguladoras-das-axudas-do-programa-de-948703",
+ "titulo": "Resolución pola que se establecen as bases reguladoras das axudas do Programa de rehabilitación integral de edificios de vivendas e nas vivendas e se procede á súa convocatoria para o ano 2027",
+ "organo": "INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-03-11",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "41",
+   "nombre": "Construcción de edificios"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 295000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20261124&ruta=Indice225_es.html",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948703",
+ "documentos": [
+  {
+   "id": "1576432",
+   "nombre": "1 DOG REHABILITACIÓN PLAN_gal_20261215_104944.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576432"
+  },
+  {
+   "id": "1576431",
+   "nombre": "2 DOG REHABILITACIÓN PLAN_cas_20261215_104920.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576431"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:14.573Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actuaciones de rehabilitación integral de edificios y viviendas en Galicia orientadas a la seguridad, accesibilidad, habitabilidad y eficiencia energética. Está dirigida a particulares, comunidades de propietarios, empresas y autónomos. Las ayudas varían según el tipo de actuación y pueden alcanzar hasta el 80% o el 100% en casos de vulnerabilidad.",
+  "paraQuien": "Propietarios, comunidades de propietarios, autónomos, pymes y grandes empresas que desarrollen actividad económica en Galicia.",
+  "cuantia": "23.000.000,00 euros de presupuesto total, con límites por vivienda que varían según la actuación (por ejemplo, hasta 13.000 o 20.500 euros en habitabilidad y sostenibilidad, e incrementos adicionales en accesibilidad o vulnerabilidad).",
+  "plazo": "Del 11 de enero de 2027 al 11 de marzo de 2027.",
+  "finSolicitud": "2027-03-11",
+  "requisitos": [
+   "Los edificios o viviendas objeto de las actuaciones deben haber finalizado su construcción antes del año 2006.",
+   "Las actuaciones no pueden estar iniciadas antes del 1 de enero de 2026 ni estar finalizadas en el momento de la publicación de la convocatoria.",
+   "Las solicitudes deben presentarse por vía electrónica a través de la sede electrónica de la Xunta de Galicia.",
+   "Cumplir con los límites de minimis y no encontrarse en situación de empresa en crise para los solicitantes que realicen actividad económica."
+  ],
+  "tags": [
+   "rehabilitación",
+   "vivienda",
+   "galicia",
+   "eficiencia energética",
+   "accesibilidad",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:36:46.147Z"
+ },
+ "iaIntentos": 0
+}

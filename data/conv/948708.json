@@ -1,0 +1,81 @@
+{
+ "id": "948708",
+ "slug": "ayudas-destinadas-a-promover-modernizacion-de-la-estructura-productiva-y-digital-948708",
+ "titulo": "AYUDAS DESTINADAS A PROMOVER MODERNIZACIÓN DE LA ESTRUCTURA PRODUCTIVA Y DIGITAL DE LA ACTIVIDAD INDUSTRIAL 2027",
+ "organo": "DIRECCIÓN GENERAL DE POLÍTICA INDUSTRIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-18",
+ "textoInicio": null,
+ "textoFin": "UN MES",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 4000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://intranet.caib.es/eboibfront/eli/es-ib/o/2024/03/19/9/dof/spa/html",
+ "urlSede": "INDUSTRIA.CAIB.ES",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948708",
+ "documentos": [
+  {
+   "id": "1576444",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576444"
+  },
+  {
+   "id": "1576443",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576443"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:12.571Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a promover la modernización de la estructura productiva y digital de la actividad industrial en las Illes Balears. Financia inversiones en diseño, innovación, producción y digitalización para autónomos y pymes del sector industrial y de la construcción. El presupuesto total asciende a 4.000.000 de euros.",
+  "paraQuien": "Autónomos, pymes y entidades con actividad industrial y centros de trabajo en las Illes Balears.",
+  "cuantia": "Porcentajes subvencionables del 30% al 60% según programa y volumen de inversión, con límites máximos de ayuda por beneficiario que van desde 150.000 hasta 200.000 euros según la isla de residencia.",
+  "plazo": "Del 18 de enero de 2027 a las 10:00 horas al 18 de febrero de 2027 a las 23:59 horas.",
+  "finSolicitud": "2027-02-18",
+  "requisitos": [
+   "Tener la sede social y los centros de trabajo ubicados en la comunidad autónoma de las Illes Balears.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Estar inscrito en los epígrafes del IAE correspondientes al sector industrial o de la construcción indicados en la convocatoria.",
+   "Estar inscrito o inscribirse en el Registro Integrat Industrial o en el Registre Miner de les Illes Balears."
+  ],
+  "tags": [
+   "industria",
+   "digitalizacion",
+   "illes balears",
+   "autonomos",
+   "pyme",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:36:36.521Z"
+ },
+ "iaIntentos": 0
+}

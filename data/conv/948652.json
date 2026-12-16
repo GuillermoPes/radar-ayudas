@@ -1,0 +1,74 @@
+{
+ "id": "948652",
+ "slug": "orden-de-ayudas-de-industria-dual-948652",
+ "titulo": "Orden de Ayudas de Industria Dual",
+ "organo": "CONSELLERÍA DE ECONOMÍA E INDUSTRIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2026-01-20",
+ "finSolicitud": "2027-04-20",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 6000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.xunta.gal/portada",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948652",
+ "documentos": [
+  {
+   "id": "1576326",
+   "nombre": "IN519H_CAS_Ind_Dual_27_29_informe_AXI_rev_jose (v2)_20261215_094325.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576326"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:24.579Z",
+ "ia": {
+  "resumen": "Estas ayudas financian proyectos de inversión productiva para la producción de bienes y servicios tecnológicos de uso dual en seguridad, defensa y aeroespacio. Están dirigidas a empresas ubicadas en Galicia, con una dotación total de 6.000.000 euros.",
+  "paraQuien": "Empresas con centro de trabajo en Galicia, incluyendo pymes y grandes empresas.",
+  "cuantia": "Ayuda máxima de 1.000.000 euros por empresa y proyecto, con intensidades del 15% para grandes empresas, 25% para medianas y 35% para pequeñas.",
+  "plazo": "El plazo de presentación de solicitudes finaliza el 20 de abril de 2027.",
+  "finSolicitud": "2027-04-20",
+  "requisitos": [
+   "Disponer de un centro de trabajo en la Comunidad Autónoma de Galicia.",
+   "Presentar la solicitud antes del inicio del proyecto para cumplir con el efecto incentivador.",
+   "Alcanzar el presupuesto mínimo exigido según el tamaño de la empresa (100.000 euros para pymes, 600.000 euros para grandes empresas).",
+   "Aportar una contribución financiera de al menos el 25% de los costes subvencionables sin ayuda pública."
+  ],
+  "tags": [
+   "galicia",
+   "industria",
+   "defensa",
+   "aeroespacio",
+   "pyme",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:37:25.831Z"
+ },
+ "iaIntentos": 0
+}

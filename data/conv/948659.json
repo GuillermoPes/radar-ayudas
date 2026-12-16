@@ -1,0 +1,71 @@
+{
+ "id": "948659",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-a-deportistas-locales-para-los-948659",
+ "titulo": "CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES A DEPORTISTAS LOCALES PARA LOS AÑOS 2025 Y 2026",
+ "organo": "AYUNTAMIENTO DE OROPESA DEL MAR/ORPESA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de publicación extracto por la BDNS en el Boletín Oficial de la Provincia de Castellón",
+ "textoFin": "20 días hábiles desde el día siguiente a la publicación del extracto por la BDNS",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES522 - Castellón / Castelló"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.oropesadelmar.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948659",
+ "documentos": [
+  {
+   "id": "1576344",
+   "nombre": "Anuncio BOPCS número 151 de 15-12-2026 de las bases reguladoras de las subvenciones a deportistas locales 2025 y 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576344"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:21.569Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Oropesa del Mar para fomentar la práctica deportiva y sufragar gastos de entrenamientos y competición de deportistas individuales locales. Financia gastos de club, material deportivo, revisiones médicas, locomoción y alojamiento para los años 2025 y 2026. La cuantía varía en función del tipo de deportista entre 400 y 1.600 euros.",
+  "paraQuien": "Deportistas individuales federados y empadronados en Oropesa del Mar.",
+  "cuantia": "20.000,00 euros en total (10.000,00 euros para el año 2025 y 10.000,00 euros para el año 2026). Importe máximo por beneficiario según tipología entre 400,00 y 1.600,00 euros.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Castellón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Oropesa del Mar.",
+   "Estar adscrito a cualquier federación deportiva y disponer de licencia en vigor.",
+   "Realizar la actividad deportiva durante el año completo de competición al menos a nivel provincial.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "deportistas",
+   "subvencion",
+   "oropesa",
+   "castellon",
+   "deporte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:45:14.642Z"
+ },
+ "iaIntentos": 0
+}

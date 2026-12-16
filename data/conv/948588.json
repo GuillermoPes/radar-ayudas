@@ -1,0 +1,74 @@
+{
+ "id": "948588",
+ "slug": "concesion-de-la-convocatoria-municipal-del-servicio-de-ayuda-a-domicilio-sad-948588",
+ "titulo": "Concesión de la Convocatoria Municipal del Servicio de Ayuda a Domicilio (SAD), ejercicio 2027",
+ "organo": "AYUNTAMIENTO DE POBLA DE VALLBONA, LA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "a partir del día siguiente a la publicación de este extracto en el BOP",
+ "textoFin": "Todo el año",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.1",
+   "nombre": "Actividades de servicios sociales sin alojamiento para personas mayores o con discapacidad"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 0.01,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "OTROS INSTRUMENTOS DE AYUDA"
+ ],
+ "urlBases": "https://www.lapobladevallbona.es/fileadmin/user_upload/ordenances/castella_ordenances/cast_ordenanzas_generales_y_reglamentos/ordenanza_subvenciones_y_premios_firmado_castellano.pdf",
+ "urlSede": "https://seu.lapobladevallbona.es/sta/CarpetaPublic/?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948588",
+ "documentos": [
+  {
+   "id": "1576177",
+   "nombre": "Resolución concejal delegado Convocatoria SAD.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576177"
+  },
+  {
+   "id": "1576176",
+   "nombre": "Resolución concejal delegado Convocatoria SAD.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576176"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:42.570Z",
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de La Pobla de Vallbona para la concesión del Servicio de Ayuda a Domicilio (SAD) durante el ejercicio 2027. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto de 0,01 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "0,01 euros",
+  "plazo": "Todo el año",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con los requisitos establecidos en las bases específicas del Servicio de Ayuda a Domicilio"
+  ],
+  "tags": [
+   "ayuda a domicilio",
+   "servicios sociales",
+   "valencia",
+   "pobla de vallbona",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:46:16.472Z"
+ },
+ "iaIntentos": 0
+}

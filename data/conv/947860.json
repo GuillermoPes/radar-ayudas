@@ -5,7 +5,7 @@
  "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-10",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-16",
  "finSolicitud": "2027-02-28",
  "textoInicio": "A partir del día siguiente a la publicación del extracto de la resolución deconvocatoria en el BORM.",
  "textoFin": null,
@@ -49,27 +49,27 @@
  ],
  "ingestadoEn": "2026-12-10T21:07:12.800Z",
  "ia": {
-  "resumen": "Esta convocatoria del ICA financia la producción de cortometrajes de ficción, animación o documentales con una duración máxima de treinta minutos. Está dirigida a profesionales independientes del sector audiovisual con domicilio en la Región de Murcia. El presupuesto total destinado es de 100.000 euros.",
-  "paraQuien": "Profesionales del sector audiovisual, personas físicas o jurídicas, con domicilio social y fiscal en la Región de Murcia.",
-  "cuantia": "100.000 euros en total, con un presupuesto global mínimo de producción de 20.000 euros por proyecto y un límite de ayuda del 75%.",
-  "plazo": "A partir del día siguiente a la publicación del extracto en el BORM hasta el 28 de febrero de 2027.",
+  "resumen": "Esta convocatoria financia la producción de cortometrajes de ficción, animación o documentales destinados a la difusión pública. Está dirigida a profesionales del sector audiovisual y cuenta con un presupuesto total de 100.000 euros.",
+  "paraQuien": "Profesionales del sector audiovisual, personas físicas o jurídicas, con domicilio fiscal en la Región de Murcia.",
+  "cuantia": "100.000,00 € en total, sin superar el 75% del presupuesto global del proyecto.",
+  "plazo": "Desde el 16 de diciembre de 2026 hasta el 28 de febrero de 2027.",
   "finSolicitud": "2027-02-28",
   "requisitos": [
    "Tener domicilio social y fiscal en la Región de Murcia.",
-   "Estar dado de alta en el epígrafe del I.A.E. 961.1 en el momento de la publicación de la convocatoria.",
-   "Hallarse al corriente de las obligaciones fiscales y tributarias y con la Seguridad Social.",
+   "Estar dado de alta en el epígrafe del Impuesto de Actividades Económicas (I.A.E.) 961.1.",
+   "Estar al corriente de las obligaciones fiscales, tributarias y con la Seguridad Social.",
    "No haber iniciado el rodaje o producción del proyecto antes de la fecha de publicación de la convocatoria."
   ],
   "tags": [
    "audiovisual",
    "cortometrajes",
-   "murcia",
    "cultura",
+   "murcia",
    "subvencion"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-10T21:18:55.706Z"
+  "generadoEn": "2026-12-16T01:40:19.667Z"
  },
  "iaIntentos": 0
 }

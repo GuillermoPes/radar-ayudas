@@ -1,0 +1,77 @@
+{
+ "id": "948833",
+ "slug": "orden-de-ayudas-para-el-impulso-de-la-innovacion-y-sostenibilidad-del-comercio-948833",
+ "titulo": "Orden de ayudas para el impulso de la innovación y sostenibilidad del comercio local y artesanal  para el año 2027",
+ "organo": "CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-02-04",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 3950000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://xunta.gal/diario-oficial-galicia",
+ "urlSede": "https://sede.xunta.gal/portada",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948833",
+ "documentos": [
+  {
+   "id": "1576732",
+   "nombre": "Orde CO300C 2027_gal_20261215_133750.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576732"
+  },
+  {
+   "id": "1576731",
+   "nombre": "Orden CO300C 2027_es (2)_20261215_133558.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576731"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:44.574Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de innovación, modernización y sustentabilidad ambiental para el comercio local y artesanal en Galicia. Está dirigida a autónomos, pymes y obradoiros artesáns con el fin de impulsar su competitividad y transformación digital. Cuenta con un presupuesto total de 3.950.000,00 euros.",
+  "paraQuien": "Autónomos y pymes del sector comercial minorista y obradoiros artesáns con domicilio social y actividad en Galicia.",
+  "cuantia": "Subvención de hasta el 60% en línea de digitalización y hasta el 80% en modernización y sustentabilidad ambiental, con límites máximos según el tipo de actuación.",
+  "plazo": "Un mes contado desde las 09:00 horas del día 4 de enero de 2027 hasta las 20:00 horas del último día.",
+  "finSolicitud": "2027-02-04",
+  "requisitos": [
+   "Desarrollar la actividad comercial o artesanal en Galicia y tener el domicilio social en la comunidad.",
+   "Cumplir con los requisitos de pyme y contar con un máximo de diez personas empleadas en el establecimiento.",
+   "Disponer de un establecimiento comercial con una superficie de exposición y venda igual o inferior a 300 metros cuadrados, salvo excepciones del IAE.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "comercio local",
+   "artesanía",
+   "galicia",
+   "innovación",
+   "sostenibilidad",
+   "digitalización"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:32:22.844Z"
+ },
+ "iaIntentos": 0
+}

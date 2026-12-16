@@ -1,0 +1,70 @@
+{
+ "id": "948567",
+ "slug": "resolucion-de-11-de-diciembre-de-2026-948567",
+ "titulo": "Resolución de 11 de Diciembre de 2026",
+ "organo": "CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al que se publique en el Bolletín Oficial de la Junta de Andalucía",
+ "textoFin": "Un mes desde inicio del periodo",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.6",
+   "nombre": "Actividades de apoyo a la agricultura, a la ganadería y de preparación posterior a la cosecha"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 3500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/eboja/2024/71/BOJA24-071-00097-42955-01_00299907.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948567",
+ "documentos": [
+  {
+   "id": "1576133",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576133"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:44.573Z",
+ "ia": {
+  "resumen": "Esta subvención financia actividades de apoyo a la agricultura, ganadería y preparación posterior a la cosecha en Andalucía. Está destinada a personas jurídicas que no desarrollan actividad económica con un presupuesto total de 3.500.000 euros. Se otorga en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica en Andalucía.",
+  "cuantia": "3.500.000 euros de presupuesto total",
+  "plazo": "Un mes desde el inicio del periodo",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Pertenecer al sector de actividades de apoyo a la agricultura, ganadería y preparación posterior a la cosecha",
+   "Desarrollar el proyecto en Andalucía"
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "subvención",
+   "andalucía",
+   "autónomos"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:46:32.613Z"
+ },
+ "iaIntentos": 0
+}

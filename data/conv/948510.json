@@ -1,0 +1,77 @@
+{
+ "id": "948510",
+ "slug": "xvii-premio-climent-muncunill-948510",
+ "titulo": "XVII Premio Climent Muncunill",
+ "organo": "AYUNTAMIENTO DE MANRESA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2026-12-15",
+ "finSolicitud": "2027-02-05",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 3600,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://museudemanresa.cat/el-museu-de-manresa-y-la-familia-muncunill-roca-convocan-el-xvii-premio-clliment-muncunill-roca-para-jovenes-artistas-con-3-600-euros-en-premios/?lang=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948510",
+ "documentos": [
+  {
+   "id": "1575895",
+   "nombre": "BASES XVIIè PREMI CLIMENT MUNCUNILL ROCA PER A JOVES ARTISTES.docx (3).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575895"
+  },
+  {
+   "id": "1575894",
+   "nombre": "BASES XVII PREMIO CLIMENT MUNCUNILL ROCA PARA JÓVENES ARTISTAS.docx.pdf (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575894"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:50.570Z",
+ "ia": {
+  "resumen": "El XVII Premio Climent Muncunill financia un certamen artístico para apoyar la creación contemporánea de jóvenes creadores. Otorga un primer premio de 2.800 euros y un accésit de 800 euros, con una dotación global de 3.600 euros. Está dirigido a personas físicas que no desarrollan actividad económica y artistas de hasta 30 años.",
+  "paraQuien": "Jóvenes artistas de hasta 30 años que no desarrollan actividad económica.",
+  "cuantia": "3.600 euros en total, distribuidos en un primer premio de 2.800 euros y un accésit de 800 euros.",
+  "plazo": "Hasta el 5 de febrero de 2027 a las 18:00 horas.",
+  "finSolicitud": "2027-02-05",
+  "requisitos": [
+   "No tener más de 30 años en el plazo establecido.",
+   "Presentar obras originales y de tema libre realizadas entre los años 2023 y 2027.",
+   "Las dimensiones de la obra deben estar comprendidas entre 40x40 cm y 180x180 cm.",
+   "Aportar la ficha de inscripción junto con el currículum artístico, dossier de obra reciente y copia del DNI o NIE."
+  ],
+  "tags": [
+   "arte",
+   "premios",
+   "jóvenes",
+   "cultura",
+   "manresa",
+   "artistas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:38:38.863Z"
+ },
+ "iaIntentos": 0
+}

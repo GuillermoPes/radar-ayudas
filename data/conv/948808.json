@@ -1,0 +1,133 @@
+{
+ "id": "948808",
+ "slug": "df-115-2026-de-10-12-2026-de-la-dfb-por-el-que-se-aprueban-las-bases-reguladoras-948808",
+ "titulo": "DF 115/2026, de 10/12/2026, de la DFB, por el que se aprueban las bases reguladoras y la convocatoria del programa de subvenciones Creación de Empresas Innovadoras para el año 2027. Área 4: Activación de programas de aceleración de Starups en Bizkaia.",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": "Desde las 08:30 horas del 18 de enero de 2027.",
+ "textoFin": "Hasta las 13:30 horas del 15 de febrero de 2027.",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "73",
+   "nombre": "Actividades de publicidad, estudios de mercado y relaciones públicas "
+  },
+  {
+   "codigo": "69",
+   "nombre": "Actividades jurídicas y de contabilidad"
+  },
+  {
+   "codigo": "75",
+   "nombre": "Actividades veterinarias"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "63",
+   "nombre": "Infraestructura informática, tratamiento de datos, alojamiento de datos y otras actividades de servicios de información"
+  },
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  },
+  {
+   "codigo": "74",
+   "nombre": "Otras actividades profesionales, científicas y técnicas"
+  },
+  {
+   "codigo": "71",
+   "nombre": "Servicios técnicos de arquitectura e ingeniería; ensayos y análisis técnicos"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "61",
+   "nombre": "Telecomunicaciones"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 900000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bizkaia.eus/es/bob",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948808",
+ "documentos": [
+  {
+   "id": "1576697",
+   "nombre": "1_0 Decreto DP-CR 2027 Consejo de Gobierno_1796291843817_20261203_105733552.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576697"
+  },
+  {
+   "id": "1576696",
+   "nombre": "1_0 Decreto DP-CR 2027 Consejo de Gobierno_1796291843817_20261203_105733552.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576696"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:49.570Z",
+ "ia": {
+  "resumen": "Este programa de subvenciones de la Diputación Foral de Bizkaia financia proyectos para la creación de empresas innovadoras, intraemprendimiento y dinamización del ecosistema emprendedor. Está dirigido a personas físicas, pymes, empresas de reciente creación y empresas aceleradoras. Las cuantías varían según el área y la puntuación obtenida, alcanzando hasta 150.000 euros en determinados programas.",
+  "paraQuien": "Personas físicas, PYMEs, empresas de nueva creación y entidades aceleradoras con actividad en Bizkaia.",
+  "cuantia": "Hasta un máximo de 150.000 euros dependiendo del área y la puntuación obtenida.",
+  "plazo": "Desde las 08:30 horas del 18 de enero hasta las 13:30 horas del 15 de febrero de 2027.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de domicilio social, fiscal o centro de producción en el Territorio Histórico de Bizkaia según corresponda.",
+   "Estar constituido como sociedad mercantil o cooperativa en el caso de las empresas.",
+   "Cumplir con los requisitos específicos de cada área de actuación previstos en las bases reguladoras."
+  ],
+  "tags": [
+   "bizkaia",
+   "emprendimiento",
+   "startups",
+   "innovación",
+   "subvenciones",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:33:42.076Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,81 @@
+{
+ "id": "948725",
+ "slug": "acuerdo-de-la-junta-de-gobierno-local-de-fecha-15-de-diciembre-de-2026-por-el-948725",
+ "titulo": "Acuerdo de la Junta de Gobierno Local de fecha 15 de diciembre de 2026, por el que se aprueba la convocatoria extraordinaria de subvenciones del 2026 para los Euskaltegis homologados de San Sebastián para el desarrollo de sus proyectos",
+ "organo": "AYUNTAMIENTO DE DONOSTIA/SAN SEBASTIÁN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-24",
+ "textoInicio": "Desde el día siguiente a la publicación del extracto en el BOG",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 34800,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.donostia.eus/es/tramites/subvencion-a-euskaltegis-solicitud",
+ "urlSede": "https://www.donostia.eus/es/tramites/subvencion-a-euskaltegis-solicitud",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948725",
+ "documentos": [
+  {
+   "id": "1576477",
+   "nombre": "DIL_EZ OHIKO DEIALDIA OINARRIAK euskaltegiak 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576477"
+  },
+  {
+   "id": "1576478",
+   "nombre": "DIL_INT_DIKTAMENA_euskaltegiei_dirulaguntzak_2026_ez_ohikoak.pdf.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576478"
+  },
+  {
+   "id": "1576476",
+   "nombre": "DIL_EZ OHIKO DEIALDIA OINARRIAK euskaltegiak 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576476"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:09.565Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Donostia/San Sebastián convoca subvenciones destinadas a financiar el coste de matrículas de cursos de euskera para grupos específicos en euskaltegis homologados. La convocatoria cuenta con un presupuesto total de 34.800 euros y está dirigida a entidades debidamente registradas.",
+  "paraQuien": "Euskaltegis homologados en el registro de HABE de San Sebastián.",
+  "cuantia": "34.800 euros en total, con importes fijos variables según el tipo de curso y grupo específico.",
+  "plazo": "Hasta el 24 de diciembre de 2026.",
+  "finSolicitud": "2026-12-24",
+  "requisitos": [
+   "Estar registrado como euskaltegi homologado en HABE.",
+   "Impartir cursos orientados a los objetivos del Plan General de Euskera de San Sebastián.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud y la documentación por medios electrónicos."
+  ],
+  "tags": [
+   "euskara",
+   "donostia",
+   "subvencion",
+   "euskaltegi",
+   "formacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:35:47.485Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,77 @@
+{
+ "id": "948560",
+ "slug": "convocatoria-de-plazas-y-ayudas-del-programa-de-movilidad-para-estudiantado-de-948560",
+ "titulo": "Convocatoria de plazas y ayudas del Programa de movilidad para estudiantado de grado de la Universitat Jaume I con América Latina para el curso 2027/28 cofinanciado por el Banco Santander",
+ "organo": "UNIVERSIDAD JAUME I DE CASTELLÓN",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Periodo de entrega de solicitudes abierto desde  hasta .",
+ "textoFin": "Periodo de de entrega de solicitudes cerrado el dia .",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 70200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "ujiapps.uji.es/seu/info-adm/tao/convocatoriesRH?pArId=91443",
+ "urlSede": "ujiapps.uji.es/seu/info-adm/tao/convocatoriesRH?pArId=91443",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948560",
+ "documentos": [
+  {
+   "id": "1576097",
+   "nombre": "VAL_conv_americallatinagrau2027-28def.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576097"
+  },
+  {
+   "id": "1576096",
+   "nombre": "ES_conv_americalatinagrado2027-28def.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576096"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:48.567Z",
+ "ia": {
+  "resumen": "Convocatoria de plazas y ayudas de la Universitat Jaume I cofinanciadas por el Banco Santander para estancias de movilidad de estudiantado de grado en América Latina durante el curso 2027/28. Financia hasta 26 ayudas de 2.700 euros cada una para cubrir parcialmente los gastos de estancias académicas de un semestre.",
+  "paraQuien": "Estudiantes de grado de la Universitat Jaume I que cumplan los requisitos académicos establecidos.",
+  "cuantia": "2.700 euros por persona beneficiaria (hasta 26 ayudas en total).",
+  "plazo": "15 días hábiles desde el día siguiente de la publicación del extracto de la convocatoria en el Diari Oficial de la Generalitat Valenciana (DOGV).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser nacional o residente legal en España y disponer de DNI/NIE.",
+   "Ser estudiante de la UJI y estar matriculado en el curso actual en un grado participante.",
+   "Haber superado 42 créditos del primer curso del grado y disponer de al menos 18 ECTS por superar.",
+   "Estar registrado en la plataforma del Banco Santander en el programa correspondiente y cumplir los requisitos lingüísticos aplicables."
+  ],
+  "tags": [
+   "movilidad",
+   "universidad",
+   "becas",
+   "america latina",
+   "uji",
+   "banco santander"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:47:06.137Z"
+ },
+ "iaIntentos": 0
+}

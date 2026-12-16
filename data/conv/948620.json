@@ -1,0 +1,72 @@
+{
+ "id": "948620",
+ "slug": "convocatoria-publica-de-subvenciones-para-proyectos-de-sensibilizacion-y-de-948620",
+ "titulo": "Convocatoria pública de subvenciones para proyectos de sensibilización y de prevención de enfermedades, de promoción de la salud y de mejora de la calidad de vida de personas con enfermedades o afecciones crónicas para el año 2027",
+ "organo": "AYUNTAMIENTO DE VITORIA-GASTEIZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2026-12-16",
+ "finSolicitud": "2027-01-15",
+ "textoInicio": "A partir del día siguiente de la publicación en BOTHA",
+ "textoFin": "El plazo de presentación es de 20 días hábiles desde el día siguiente al de la publicación del extra",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES211 - Araba/Álava"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 470000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.araba.eus/botha/Boletines/2023/088/2023_088_02293_C.pdf",
+ "urlSede": "https://sedeelectronica.vitoria-gasteiz.org",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948620",
+ "documentos": [
+  {
+   "id": "1576262",
+   "nombre": "3-PROPUESTA SUBVENCIONES 2027_firmada JGL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576262"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:37.573Z",
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Vitoria-Gasteiz para financiar proyectos de sensibilización, prevención de enfermedades y promoción de la salud de personas con afecciones crónicas en 2027. Cuenta con un presupuesto total de 470.000 euros destinado a entidades sin actividad económica. Su objetivo es apoyar los gastos derivados de sus actividades y programas complementarios a los municipales.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica (asociaciones y entidades sin ánimo de lucro).",
+  "cuantia": "470.000 euros en total para la convocatoria.",
+  "plazo": "20 días hábiles desde el día siguiente al de la publicación del extracto en el BOTHA.",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Presentar un proyecto de actividades ajustado a la propuesta presupuestaria.",
+   "Cumplir con los criterios de valoración establecidos en las bases.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "salud",
+   "enfermedades cronicas",
+   "vitoria gasteiz",
+   "subvencion",
+   "asociaciones",
+   "prevencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:38:13.005Z"
+ },
+ "iaIntentos": 0
+}

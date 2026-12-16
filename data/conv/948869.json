@@ -1,0 +1,72 @@
+{
+ "id": "948869",
+ "slug": "extracto-convocatoria-abierta-subvenciones-a-asociaciones-juveniles-sin-animo-de-948869",
+ "titulo": "EXTRACTO CONVOCATORIA ABIERTA SUBVENCIONES A ASOCIACIONES JUVENILES SIN ANIMO DE LUCRO DE LA PROVINCIA DE BADAJOZ PARA LA CELEBRACIÓN ACTIVIDADES CULTURALES, FORMATIVAS Y TIEMPO LIBRE QUE FOMENTEN LA PARTICIPACIÓN CIUDADANA DE LOS JOVENES 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BADAJOZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación del extracto de la convocatoria en BOP",
+ "textoFin": "Hasta el 30 de junio de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES431 - Badajoz"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dip-badajoz.es/diputacion/subvenciones/index.php",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948869",
+ "documentos": [
+  {
+   "id": "1576792",
+   "nombre": "03_Decreto_Convocatoria_Asociaciones_Juveniles_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576792"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:33.777Z",
+ "ia": {
+  "resumen": "La Diputación Provincial de Badajoz subvenciona actividades culturales, formativas y de tiempo libre organizadas por asociaciones juveniles sin ánimo de lucro. La cuantía máxima por proyecto es de 6.000 euros dentro de un presupuesto total de 150.000 euros.",
+  "paraQuien": "Asociaciones juveniles sin fines de lucro de la provincia de Badajoz.",
+  "cuantia": "Máximo de 6.000 euros por proyecto.",
+  "plazo": "Primera resolución hasta el 28 de enero de 2027; segunda resolución desde el 29 de enero hasta el 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro de Asociaciones Juveniles y Entidades Prestadoras de Servicios a la Juventud de Extremadura.",
+   "Tener domicilio social o delegación permanente en la provincia de Badajoz.",
+   "Carecer de fines de lucro.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "subvencion",
+   "juventud",
+   "badajoz",
+   "cultura",
+   "formacion",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:40:26.032Z"
+ },
+ "iaIntentos": 0
+}

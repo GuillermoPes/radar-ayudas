@@ -1,0 +1,74 @@
+{
+ "id": "948687",
+ "slug": "bases-reguladoras-y-convocatoria-anticipada-de-prestaciones-sociales-de-caracter-948687",
+ "titulo": "BASES REGULADORAS Y CONVOCATORIA ANTICIPADA DE PRESTACIONES SOCIALES DE CARÁCTER ECONÓMICO PARA SITUACIONES DE ESPECIAL NECESIDAD, EMERGENCIA O URGENCIA SOCIAL, POR LOS SERVICIOS SOCIALES DEL AYUNTAMIENTO DE BOADILLA DEL MONTE, PARA EL AÑO 2027.",
+ "organo": "AYUNTAMIENTO DE BOADILLA DEL MONTE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 250000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2020/10/09/BOCM-20201009-36.PDF",
+ "urlSede": "https://carpetaciudadano.aytoboadilla.org/eAdmin/Sede.do",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948687",
+ "documentos": [
+  {
+   "id": "1576396",
+   "nombre": "DECRETO APROB CONVOCATORIA EMERGENCIA SOCIAL 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576396"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:17.581Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Boadilla del Monte convoca prestaciones económicas de carácter transitorio destinadas a cubrir necesidades básicas y situaciones de especial necesidad, urgencia o emergencia social. Cuenta con un presupuesto total de 250.000 euros para el año 2027 y está dirigido a personas físicas y unidades familiares vulnerables empadronadas en el municipio.",
+  "paraQuien": "Personas físicas y familias empadornadas en Boadilla del Monte en situación de vulnerabilidad o grave necesidad.",
+  "cuantia": "250.000 euros de presupuesto global con una cuantía variable según el tipo de prestación y la valoración técnica de la renta familiar.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado y residir en el municipio de Boadilla del Monte.",
+   "Acreditar situación de necesidad y no disponer de ingresos suficientes ni bienes distintos a la vivienda habitual.",
+   "No tener acceso a ayudas de otras administraciones que cubran la totalidad de la necesidad.",
+   "Estar enmarcado en un Plan Individual consensuado con el equipo técnico de servicios sociales."
+  ],
+  "tags": [
+   "emergencia social",
+   "ayuntamiento de boadilla",
+   "ayudas economicas",
+   "servicios sociales",
+   "vulnerabilidad",
+   "prestaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:37:03.031Z"
+ },
+ "iaIntentos": 0
+}

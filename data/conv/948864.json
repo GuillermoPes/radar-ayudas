@@ -1,0 +1,156 @@
+{
+ "id": "948864",
+ "slug": "plan-local-de-ayudas-financieras-plaf-948864",
+ "titulo": "PLAN LOCAL DE AYUDAS FINANCIERAS (PLAF)",
+ "organo": "AYUNTAMIENTO DE CINTRUÉNIGO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "U",
+   "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "V",
+   "nombre": "ORGANISMOS EXTRATERRITORIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES220 - Navarra"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 70000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://cintruenigo.sedelectronica.es/transparency/a99e6562-2b9c-4c6c-9bb4-0bd24e69ea5b/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948864",
+ "documentos": [
+  {
+   "id": "1576779",
+   "nombre": "20260521_Otros_NUEVA ORDENANZA 2026_.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576779"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:36.565Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Cintruénigo ofrece el Plan Local de Ayudas Financieras (PLAF) para fomentar el empleo, el autoempleo, las nuevas inversiones empresariales y el alquiler de locales. Está dirigido a pymes y personas físicas que desarrollen actividad económica en la localidad con un presupuesto total de 70.000 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollen o vayan a desarrollar actividad económica en Cintruénigo.",
+  "cuantia": "Variable según la línea: entre 80 y 115 euros mensuales para empleo/autoempleo, hasta 1.200 euros para creación de empresas, hasta el 40% (máximo 8.000 euros) para inversiones en el casco antiguo, y hasta 350 euros mensuales para alquiler.",
+  "plazo": "Variable según la línea: 60 días hábiles desde el inicio de la relación laboral o alta de autónomo, 6 meses desde el alta en IAE para creación de empresas, un año desde la finalización de obras para inversiones, o 6 meses desde la formalización del contrato de alquiler.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener establecidos los centros de trabajo en el término municipal de Cintruénigo.",
+   "Estar al corriente de pago de las obligaciones con Hacienda, Seguridad Social y el Ayuntamiento.",
+   "Mantener la actividad, empleo o inversiones objeto de subvención durante al menos tres años.",
+   "Disponer o haber solicitado las licencias municipales necesarias para el ejercicio de la actividad."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "cintruenigo",
+   "empleo",
+   "autoempleo",
+   "inversion",
+   "alquiler"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:31:41.925Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,102 @@
+{
+ "id": "948789",
+ "slug": "resolucion-de-09-12-2026-por-la-que-se-publican-los-creditos-disponibles-en-el-948789",
+ "titulo": "Resolución de 09/12/2026 por la que se publican los créditos disponibles en el ejercicio 2027, para la financiación de las subvenciones previstas en el Decreto 37/2024, de 9 de julio.  R. 2023/2832",
+ "organo": "DIRECCIÓN GENERAL DE EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-11-30",
+ "textoInicio": "Desde el día siguiente al de la publicación de la Resolución y de su extracto en el D.O.C.M.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2024/07/17/pdf/2024_5770.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948789",
+ "documentos": [
+  {
+   "id": "1576656",
+   "nombre": "RESOLUCION CONTRATACIÓN INDEFINIDA_2027 FIRMADA_110402.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576656"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:00.595Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia subvenciones para favorecer el empleo estable y de calidad y la inclusión social en Castilla-La Mancha. Está dirigida a empresas y personas físicas que desarrollan actividad económica mediante dos líneas centradas en la contratación indefinida y la modificación de contratos. El presupuesto total disponible para el ejercicio 2027 asciende a 4.340.000,00 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica.",
+  "cuantia": "4.340.000,00 euros",
+  "plazo": "Hasta el 30 de noviembre de 2027 (plazo general de solicitud de un mes desde el inicio del contrato o modificación de jornada).",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Formalizar la solicitud de forma telemática con firma electrónica en la sede electrónica de la Junta de Comunidades de Castilla-La Mancha.",
+   "Presentar la solicitud en el plazo máximo de un mes desde la fecha de inicio del contrato o de la modificación de la jornada.",
+   "Cumplir con las actuaciones subvencionables realizadas entre el 1 de noviembre de 2026 y el 31 de octubre de 2027.",
+   "Aportar la documentación y anexos requeridos según la línea correspondiente."
+  ],
+  "tags": [
+   "empleo",
+   "subvencion",
+   "castilla la mancha",
+   "contratacion",
+   "autonomos",
+   "fse"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:34:48.098Z"
+ },
+ "iaIntentos": 0
+}

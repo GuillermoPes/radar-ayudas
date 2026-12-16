@@ -1,0 +1,76 @@
+{
+ "id": "948801",
+ "slug": "convocatoria-para-la-concesion-de-las-tarjetas-monedero-del-ayuntamiento-de-948801",
+ "titulo": "Convocatoria para la concesión de las tarjetas monedero del Ayuntamiento de Santa Cristina de Aro para la adquisición de alimentos de primera necesidad y/o productos de higiene personal, doméstica y farmacia. Ejercicio 2027",
+ "organo": "AYUNTAMIENTO DE SANTA CRISTINA D'ARO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del dia 1 de enero de 2027",
+ "textoFin": "Hasta el 15 de noviembre de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "96",
+   "nombre": "Servicios personales"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 12000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://cido.diba.cat/subvencions/18535396/concessio-de-targetes-moneder-per-a-ladquisicio-daliments-de-primera-necessitat-i-productes-dhigiene-personal-domestica-i-farmacia-any-2025-ajuntament-de-santa-cristina-daro",
+ "urlSede": "www.santacristina.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948801",
+ "documentos": [
+  {
+   "id": "1576654",
+   "nombre": "Convocatòria per a la concessió de les targetes moneder de l'Ajuntament de Santa Cristina d'Aro 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576654"
+  },
+  {
+   "id": "1576652",
+   "nombre": "Convocatoria para la concesión de las tarjetas monedero del Ayuntamiento de Santa Cristina d'Aro 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576652"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:55.582Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Santa Cristina d'Aro concede tarjetas monedero para la adquisición de alimentos de primera necesidad, productos de higiene y farmacia. Está dirigido a personas y familias en situación de vulnerabilidad con recursos limitados empadronadas en el municipio. La cuantía varía entre 60 y 150 euros mensuales según los miembros de la unidad familiar, con un presupuesto total de 12.000 euros.",
+  "paraQuien": "Personas físicas y familias empadronadas en Santa Cristina d'Aro con bajos ingresos.",
+  "cuantia": "De 60 a 150 euros mensuales según el número de miembros de la unidad familiar.",
+  "plazo": "Del 1 de enero de 2027 hasta el 15 de noviembre de 2027.",
+  "finSolicitud": "2027-11-15",
+  "requisitos": [
+   "Estar empadronado en Santa Cristina d'Aro.",
+   "Ser mayor de 18 años o menor emancipado.",
+   "No superar los ingresos netos establecidos según el baremo de la Renda Garantida de Ciutadania.",
+   "No disponer de un saldo bancario superior a 1.500 euros ni de otros bienes inmuebles aparte de la vivienda habitual."
+  ],
+  "tags": [
+   "ayuda social",
+   "tarjeta monedero",
+   "alimentos",
+   "santa cristina d'aro",
+   "vulnerabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:42:35.627Z"
+ },
+ "iaIntentos": 0
+}

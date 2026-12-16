@@ -1,0 +1,71 @@
+{
+ "id": "948641",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-para-actividades-realizadas-por-948641",
+ "titulo": "CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES PARA ACTIVIDADES REALIZADAS POR  ENTIDADES DEPORTIVAS 2026",
+ "organo": "AYUNTAMIENTO DE OROPESA DEL MAR/ORPESA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de publicación extracto por la BDNS en el Boletín Oficial de la Provincia de Castellón",
+ "textoFin": "20 días hábiles desde el día siguiente a la publicación del extracto por la BDNS",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES522 - Castellón / Castelló"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 60000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.oropesadelmar.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948641",
+ "documentos": [
+  {
+   "id": "1576282",
+   "nombre": "Anuncio BOPCS número 151 de fecha 15-12-2026 de las bases reguladoras de las subvenciones a entidades deportivas 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576282"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:27.574Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Oropesa del Mar dirigidas a entidades deportivas sin ánimo de lucro para financiar sus actividades durante el ejercicio 2026. El presupuesto total asciende a 60.000 euros, con un límite máximo de 9.000 euros por entidad beneficiaria.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro legalmente constituidas e inscritas en el registro correspondiente, domiciliadas en el municipio de Oropesa del Mar.",
+  "cuantia": "Máximo de 9.000,00 euros por entidad, dentro de un presupuesto total de 60.000,00 euros.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Castellón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar domiciliada en el municipio de Oropesa del Mar y disponer de carácter no lucrativo.",
+   "Tener correctamente justificadas todas las ayudas y subvenciones concedidas por el ayuntamiento en ejercicios anteriores.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Aportar el presupuesto de ingresos y gastos de la actividad como requisito indispensable para evitar la exclusión."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "oropesa del mar",
+   "asociaciones",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:45:26.761Z"
+ },
+ "iaIntentos": 0
+}

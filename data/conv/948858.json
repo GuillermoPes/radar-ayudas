@@ -1,0 +1,75 @@
+{
+ "id": "948858",
+ "slug": "esolucion-de-15-de-diciembre-de-2026-ayudas-indiv-transporte-escolar-26-27-948858",
+ "titulo": "esolución de 15 de diciembre de 2026 Ayudas Indiv.Transporte escolar 26-27",
+ "organo": "CONSEJERÍA DE EDUCACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente de la publicación extracto en BOJA.",
+ "textoFin": "Un mes a partir del día siguiente de la publicación extracto en BOJA.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  },
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 3500000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.juntadeandalucia.es/boja",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948858",
+ "documentos": [
+  {
+   "id": "1576777",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576777"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:38.573Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos de transporte escolar individualizado para el alumnado de centros docentes sostenidos con fondos públicos en Andalucía que no disponga de transporte gratuito. Las ayudas varían según la distancia recorrida y las características del alumno para el curso académico 2026/2027. No está destinada a autónomos ni a actividades económicas.",
+  "paraQuien": "Alumnado matriculado en centros docentes sostenidos con fondos públicos que deba desplazarse fuera de su localidad o cumpla requisitos específicos de transporte.",
+  "cuantia": "Variable según la distancia y el tipo de enseñanza, desde un máximo de 192 euros hasta 11.500 euros para casos de educación especial.",
+  "plazo": "Un mes a partir del día siguiente de la publicación del extracto en el BOJA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en centros docentes sostenidos con fondos públicos en las etapas educativas contempladas.",
+   "Estar obligado a desplazarse fuera de la localidad por inexistencia de etapa educativa o residir en núcleos de población dispersos.",
+   "No poder hacer uso de las modalidades de transporte escolar gratuito establecidas en la normativa.",
+   "Cumplir con la distancia mínima de desplazamiento exigida según la etapa educativa."
+  ],
+  "tags": [
+   "transporte escolar",
+   "educación",
+   "ayudas",
+   "andalucia",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:41:32.076Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,75 @@
+{
+ "id": "948714",
+ "slug": "resolucion-de-14-de-diciembre-de-2026-de-la-direccion-general-de-inclusion-948714",
+ "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Inclusión, Convivencia y Participación por la que se efectúa la convocatoria pública de la Beca Andalucía Segunda Oportunidad curso 2026-27",
+ "organo": "CONSEJERÍA DE EDUCACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente publicación extracto en BOJA",
+ "textoFin": "Un mes, a partir día siguiente publicación extracto en BOJA",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  },
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.juntadeandalucia.es/boja",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948714",
+ "documentos": [
+  {
+   "id": "1576458",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576458"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:11.573Z",
+ "ia": {
+  "resumen": "La Beca Andalucía Segunda Oportunidad financia con 450 euros mensuales a jóvenes de entre 18 y 24 años en situación de desempleo. Su finalidad es facilitar su reincorporación al sistema educativo para obtener una titulación de educación secundaria, bachillerato o formación profesional.",
+  "paraQuien": "Jóvenes desempleados de entre 18 y 24 años matriculados en enseñanzas de educación secundaria en Andalucía.",
+  "cuantia": "450 euros mensuales, correspondientes al 75% del IPREM mensual del año de la convocatoria.",
+  "plazo": "Un mes a partir del día siguiente a la publicación del extracto en el BOJA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener entre 18 y 24 años cumplidos a 31 de diciembre del año de la convocatoria.",
+   "Estar inscrito como desempleado demandante de empleo en el Servicio Andaluz de Empleo y no percibir prestación contributiva.",
+   "Estar matriculado del curso completo en enseñanzas de educación secundaria, bachillerato o ciclos formativos de grado medio.",
+   "Pertenecer a una unidad familiar empadronada en Andalucía con rentas inferiores al 75% del IPREM anual."
+  ],
+  "tags": [
+   "educacion",
+   "beca",
+   "andalucia",
+   "empleo",
+   "juventud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:43:50.003Z"
+ },
+ "iaIntentos": 0
+}

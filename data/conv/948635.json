@@ -1,0 +1,78 @@
+{
+ "id": "948635",
+ "slug": "subvenciones-para-rehabilitacion-consolidacion-o-mejora-de-eficiencia-energetica-948635",
+ "titulo": "Subvenciones para rehabilitación, consolidación o mejora de eficiencia energética y accesibilidad de edificios residenciales, y adecuación de viviendas, así como obras de mejora de accesibilidad en edificaciones excluidas de calificación como resindencial",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "20 días hábiles a partir del día siguiente al de la publicación de la convocatoria en el BOG",
+ "textoFin": "20 días hábiles a partir del día siguiente al de la publicación de la convocatoria en el BOG",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://uzt.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA071120882",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948635",
+ "documentos": [
+  {
+   "id": "1576251",
+   "nombre": "Convocatoria-Deialdia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576251"
+  },
+  {
+   "id": "1576253",
+   "nombre": "Convocatoria-Deialdia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576253"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:30.575Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Tolosa ofrece subvenciones para financiar obras ya ejecutadas de rehabilitación, consolidación, mejora de eficiencia energética y accesibilidad en edificios residenciales y viviendas. El presupuesto total asciende a 300.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica y realizan obras en edificios residenciales.",
+  "cuantia": "300.000 euros en total para la convocatoria",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación de la convocatoria en el BOG",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con lo establecido en el artículo 6 de las bases de la convocatoria",
+   "Obras finalizadas entre el 1 de enero de 2026 y el 31 de diciembre de 2026",
+   "Edificaciones situadas en el municipio de Tolosa"
+  ],
+  "tags": [
+   "tolosa",
+   "rehabilitación",
+   "vivienda",
+   "eficiencia energética",
+   "accesibilidad",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:45:36.145Z"
+ },
+ "iaIntentos": 0
+}

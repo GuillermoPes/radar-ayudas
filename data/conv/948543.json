@@ -1,0 +1,81 @@
+{
+ "id": "948543",
+ "slug": "proyectos-de-dinamizacion-de-zonas-comerciales-abiertas-de-canarias-948543",
+ "titulo": "Proyectos de \"Dinamización de Zonas Comerciales Abiertas de Canarias\"",
+ "organo": "CONSEJERÍA DE ECONOMÍA, INDUSTRIA, COMERCIO Y AUTÓNOMOS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": "2026-04-16",
+ "finSolicitud": "2026-05-15",
+ "textoInicio": "El plazo de presentación de solicitudes empieza el día siguiente a la publicación del extracto",
+ "textoFin": "El plazo de presentación de solicitudes finaliza transcurrido un mes desde la fecha de inicio",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 900000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.gobiernodecanarias.es/sede/tramites/9216",
+ "urlSede": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/10847",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948543",
+ "documentos": [
+  {
+   "id": "1576069",
+   "nombre": "BDNS Otros.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576069"
+  },
+  {
+   "id": "1576068",
+   "nombre": "Documento convocatoria castellano.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576068"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:49.574Z",
+ "ia": {
+  "resumen": "Esta subvención financia proyectos de dinamización para las Zonas Comerciales Abiertas de Canarias durante el año 2026. Está dirigida a organismos de gestión y asociaciones comerciales para impulsar el comercio local. La dotación presupuestaria total es de 900.000 euros.",
+  "paraQuien": "Organismos de gestión de Zonas Comerciales Abiertas de Canarias y sus federaciones.",
+  "cuantia": "900.000,00 euros en total (800.000 euros para 2026 y 100.000 euros para 2027).",
+  "plazo": "Un mes a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Canarias.",
+  "finSolicitud": "2026-05-15",
+  "requisitos": [
+   "Disponer de personalidad jurídica propia como organismo de gestión de una Zona Comercial Abierta.",
+   "Asociar o integrar directa o indirectamente a una parte relevante de pequeñas y medianas empresas comerciales.",
+   "Representar de forma mayoritaria a las empresas comerciales del área de actuación.",
+   "Presentar la solicitud telemática a través de la sede electrónica de la Administración Pública de la Comunidad Autónoma de Canarias."
+  ],
+  "tags": [
+   "canarias",
+   "comercio",
+   "subvencion",
+   "autonomos",
+   "pymes",
+   "dinamizacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:47:08.525Z"
+ },
+ "iaIntentos": 0
+}

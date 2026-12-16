@@ -1,0 +1,70 @@
+{
+ "id": "948811",
+ "slug": "desarrollo-del-programa-acceder-948811",
+ "titulo": "DESARROLLO DEL PROGRAMA “ACCEDER”",
+ "organo": "AYUNTAMIENTO DE CUENCA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES423 - Cuenca"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 2000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://cuenca.es",
+ "urlSede": "http://cuenca.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948811",
+ "documentos": [
+  {
+   "id": "1576701",
+   "nombre": "CONVENIO FIRMADO POR AMBAS PARTES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576701"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:48.573Z",
+ "ia": {
+  "resumen": "Esta subvención financia el desarrollo del programa 'Acceder' para mejorar la empleabilidad y las condiciones laborales de la población gitana en Cuenca. Está destinada a la Fundación Secretariado Gitano y cuenta con una cuantía de 2.000,00 euros aportados por el Ayuntamiento.",
+  "paraQuien": "Fundación Secretariado Gitano",
+  "cuantia": "2.000,00 euros",
+  "plazo": "Gastos admisibles del 1 de enero al 31 de diciembre de 2026; justificación hasta el 31 de enero de 2027",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar el programa 'Acceder'",
+   "Presentar cuenta justificativa y memoria de actuación",
+   "Estar al corriente de las obligaciones legales y de justificación"
+  ],
+  "tags": [
+   "ayuntamiento de cuenca",
+   "empleo",
+   "subvencion nominativa",
+   "fundacion secretariado gitano",
+   "accion social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:33:34.905Z"
+ },
+ "iaIntentos": 0
+}

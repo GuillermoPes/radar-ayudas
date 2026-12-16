@@ -1,0 +1,156 @@
+{
+ "id": "948631",
+ "slug": "ayudas-al-fomento-del-autoempleo-2026-948631",
+ "titulo": "AYUDAS AL FOMENTO DEL AUTOEMPLEO 2026",
+ "organo": "AYUNTAMIENTO DE SAUCEDILLA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "\tDía siguiente al de la publicación en el tablón de anuncios municipal",
+ "textoFin": "Diez días hábiles desde el día siguiente al de la publicación en el tablón de anuncios municipal",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "U",
+   "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "V",
+   "nombre": "ORGANISMOS EXTRATERRITORIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dip-caceres.es/bop/anuncio.html?csv=BOP-2026-5525",
+ "urlSede": "https://saucedilla.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948631",
+ "documentos": [
+  {
+   "id": "1576254",
+   "nombre": "Resolución_LIBRO DE RESOLUCIONES 2026-0518 [09 EXP 2026-465 RESOLUCION ALCALDIA APROBACION CONVOCATORIA].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576254"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:31.577Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Saucedilla financia el mantenimiento y la creación de empleo autónomo en el municipio durante el ejercicio 2026. Está dirigida a autónomos y pequeñas empresas con domicilio fiscal y social en la localidad, ofreciendo una cuantía máxima de 2.500 euros prorrateable según los días de alta.",
+  "paraQuien": "Autónomos, microempresas y pymes dados de alta en el RETA con domicilio fiscal y social en Saucedilla.",
+  "cuantia": "Máximo de 2.500 euros, prorrateable por días si el alta es inferior al año natural.",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación en el tablón de anuncios municipal.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el RETA y tener el domicilio fiscal y social en el municipio de Saucedilla.",
+   "Estar empadronado en Saucedilla con una antelación mínima de un año a la fecha de solicitud.",
+   "No tener deudas pendientes con el Ayuntamiento de Saucedilla, Hacienda ni con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "autoempleo",
+   "autónomos",
+   "ayuntamiento de saucedilla",
+   "subvención",
+   "cáceres",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:45:41.171Z"
+ },
+ "iaIntentos": 0
+}

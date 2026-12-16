@@ -1,0 +1,71 @@
+{
+ "id": "948624",
+ "slug": "bases-para-la-campana-posadas-sabe-a-navidad-2026-948624",
+ "titulo": "BASES PARA LA CAMPAÑA \"POSADAS SABE A NAVIDAD 2026\"",
+ "organo": "AYUNTAMIENTO DE POSADAS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-20",
+ "textoInicio": "AL DIA SIGUIENTE DE SUPUBLICACION EN EL BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  }
+ ],
+ "regiones": [
+  "ES613 - Córdoba"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 1200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dipucordoba.es/bop",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948624",
+ "documentos": [
+  {
+   "id": "1576241",
+   "nombre": "BASES Y ANEXO POSADAS SABE A NAVIDAD.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576241"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:35.567Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Posadas convoca la campaña 'Posadas Sabe a Navidad 2026' para dinamizar el sector de la hostelería local mediante una acción promocional. Se sortearán cuarenta tarjetas regalo de 30 euros cada una entre las personas que realicen consumiciones en los establecimientos adheridos.",
+  "paraQuien": "Establecimientos de hostelería del municipio de Posadas y clientes que realicen consumiciones.",
+  "cuantia": "1.200 euros en total, divididos en 40 tarjetas regalo de 30 euros.",
+  "plazo": "Del 18 al 20 de diciembre de 2026.",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "Ser un establecimiento dedicado al sector de la hostelería en el municipio de Posadas.",
+   "Colaborar en el desarrollo de la actividad facilitando papeletas y difusión.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "hostelería",
+   "comercio local",
+   "navidad",
+   "posadas",
+   "sorteo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:38:04.861Z"
+ },
+ "iaIntentos": 0
+}

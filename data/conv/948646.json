@@ -1,0 +1,77 @@
+{
+ "id": "948646",
+ "slug": "resolucion-rectoral-de-17-de-diciembre-de-2026-por-la-que-se-convocan-por-948646",
+ "titulo": "Resolución rectoral de 17 de diciembre de 2026 por la que se convocan por tramitación anticipada las ayudas para la contratación de personal investigador predoctoral en formación de la Universidade de Vigo para el ejercicio 2027.",
+ "organo": "UNIVERSIDAD DE VIGO",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2026-12-18",
+ "finSolicitud": "2027-01-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 0,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://secretaria.uvigo.gal/uv/web/convocatoria/public/index",
+ "urlSede": "https://secretaria.uvigo.gal/uvigo.sv/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948646",
+ "documentos": [
+  {
+   "id": "1576287",
+   "nombre": "GAL_2026_Bases da convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576287"
+  },
+  {
+   "id": "1576286",
+   "nombre": "CAS_2026_Bases da convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576286"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:26.565Z",
+ "ia": {
+  "resumen": "Ayudas para la contratación de personal investigador predoctoral en formación de la Universidade de Vigo para el ejercicio 2027. Financia 10 contratos predoctorales de tres años de duración sin posibilidad de prórroga, incluyendo salario, costes sociales, indemnización de fin de contrato y precio de matrícula en los cursos correspondientes. La dotación total máxima para cada ayuda es de 86.000,00 euros.",
+  "paraQuien": "Personas físicas tituladas integradas en grupos de investigación que estén realizando la tesis doctoral en la Universidade de Vigo.",
+  "cuantia": "86.000,00 euros por ayuda.",
+  "plazo": "Del 18 de diciembre de 2026 al 18 de janeiro de 2027.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "No haber sido seleccionada ni haber gozado de estas ayudas u otras homólogas en anteriores convocatorias.",
+   "Estar matriculadas en un programa de doctorado en la Universidade de Vigo a tiempo completo al finalizar el plazo de presentación o estar en condiciones de matricularse.",
+   "Estar adscritas o comprometer su adscripción a un grupo de investigación de la Universidade de Vigo formalmente registrado (SUXI).",
+   "No poseer un título de doctora o doctor."
+  ],
+  "tags": [
+   "investigación",
+   "universidad",
+   "predoctoral",
+   "becas",
+   "vigo",
+   "galicia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:37:53.540Z"
+ },
+ "iaIntentos": 0
+}

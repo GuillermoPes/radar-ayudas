@@ -1,0 +1,77 @@
+{
+ "id": "948813",
+ "slug": "subvenciones-destinadas-a-las-acciones-de-acompanamiento-especialitzado-y-de-948813",
+ "titulo": "Subvenciones destinadas a las acciones de acompañamiento especialitzado y de apoyo sociolaboral de los trabajadores y trabajadoras  con discapacitad de los centros especiales de trabajo (Equipos multidisciplinares de soporte - EMS) para el año 2027",
+ "organo": "DEPARTAMENT D'EMPRESA I TREBALL  ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2027-04-05",
+ "finSolicitud": "2027-04-15",
+ "textoInicio": null,
+ "textoFin": "Hasta las 15:00 horas del 11 de febrero de 2021",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 24000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/?documentId=1050577",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948813",
+ "documentos": [
+  {
+   "id": "1576705",
+   "nombre": "ConvoEMS_2027_24112026_CORRECT_CAT_DOGC_signat_CA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576705"
+  },
+  {
+   "id": "1576704",
+   "nombre": "ConvoEMS_2027_24112026_CORRECT_CAST_DOGC.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576704"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:47.572Z",
+ "ia": {
+  "resumen": "Subvenciones destinadas a financiar equipos multidisciplinarios de soporte (EMS) para acciones de acompañamiento especializado y apoyo sociolaboral a trabajadores con discapacidad en centros especiales de trabajo. La cuantía total máxima de la convocatoria es de 24.000.000,00 euros distribuidos en régimen de concurrència competitiva. Está dirigida a pymes y personas físicas que desarrollan actividad económica en Cataluña.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Cataluña.",
+  "cuantia": "24.000.000,00 euros con módulos económicos por hora de acompañamiento según tipo de discapacidad (20,45€ o 20,96€ por hora).",
+  "plazo": "Del 5 de abril de 2027 al 15 de abril de 2027.",
+  "finSolicitud": "2027-04-15",
+  "requisitos": [
+   "Cumplir los requisitos establecidos en la base 6 de l’Ordre EMT/139/2026.",
+   "Presentar la solicitud de manera digital con la documentación requerida.",
+   "Garantizar las horas mínimas y máximas de dedicación del EMS a los destinatarios finales.",
+   "Alcanzar el porcentaje mínimo de inserción laboral establecido."
+  ],
+  "tags": [
+   "discapacidad",
+   "empleo",
+   "cataluña",
+   "subvencion",
+   "autonomos",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:32:43.608Z"
+ },
+ "iaIntentos": 0
+}

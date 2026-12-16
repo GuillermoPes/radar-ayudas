@@ -1,0 +1,72 @@
+{
+ "id": "948769",
+ "slug": "beca-de-formacion-para-personas-graduadas-en-sociologia-en-el-servicio-navarro-948769",
+ "titulo": "Beca de formación para personas graduadas en Sociología en el Servicio Navarro de Empleo-Nafar Lansare",
+ "organo": "SERVICIO NAVARRO DE EMPLEO - NAFAR LANSARE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El plazo de presentación de solicitudes se iniciará al día siguiente al de publicación en BON",
+ "textoFin": "15 días hábiles contados a partir del siguiente al de la publicación  en el BON.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 9394.02,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "OTROS INSTRUMENTOS DE AYUDA"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948769",
+ "documentos": [
+  {
+   "id": "1576590",
+   "nombre": "Resolución de aprobación de las BBRR_01_7239E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576590"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:03.565Z",
+ "ia": {
+  "resumen": "Convocatoria de una beca de formación en el Servicio Navarro de Empleo-Nafar Lansare para personas graduadas en Sociología. Financia la adquisición de conocimientos prácticos en la Sección de Planificación, Coordinación y Análisis de la Orientación Profesional mediante una ayuda económica pública.",
+  "paraQuien": "Personas físicas graduadas en Sociología que cumplan los requisitos de empadronamiento y titulación.",
+  "cuantia": "1.500 euros brutos mensuales por un periodo de seis meses (presupuesto total de 9.394,02 euros).",
+  "plazo": "15 días hábiles contados a partir del día siguiente al de la publicación en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión del título de Grado en Sociología obtenido dentro de los tres años anteriores a la convocatoria.",
+   "Estar empadronada en Navarra al menos desde un año antes de la fecha de publicación.",
+   "Ser mayor de edad y tener nacionalidad española o de un Estado miembro de la UE.",
+   "No ser o haber sido beneficiaria con anterioridad de una beca de similares características de la Administración de Navarra."
+  ],
+  "tags": [
+   "sociología",
+   "beca",
+   "navarra",
+   "empleo",
+   "formación",
+   "graduados"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:43:14.815Z"
+ },
+ "iaIntentos": 0
+}

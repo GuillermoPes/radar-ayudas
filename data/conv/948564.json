@@ -1,0 +1,77 @@
+{
+ "id": "948564",
+ "slug": "ayudas-extraordinarias-para-las-personas-fisicas-o-juridicas-titulares-orquestas-948564",
+ "titulo": "AYUDAS EXTRAORDINARIAS   \nPARA LAS PERSONAS FÍSICAS O JURÍDICAS TITULARES ORQUESTAS Y GRUPOS MUSICALES CONTRATADOS POR \nLA CIUDAD AUTONOMA DE CEUTA PARA ACTUAR EN LAS FIESTAS PATRONALES Y QUE SE VIERON AFECTADAS \nPOR LA SUSPENSIÓN DE LAS FIESTAS",
+ "organo": "PROCESA SOCIEDAD DE DESARROLLO DE CEUTA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DIA SIGUIENTE A LA PUBLICACION BOCCE",
+ "textoFin": "15 DIAS DESDE EL DIA SIGUIENTE A LA PUBLICACIÓN EN BOCCE.",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES63 - CIUDAD AUTONOMA DE CEUTA"
+ ],
+ "ccaa": [
+  "ceuta"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ceuta.es/ceuta/bocce",
+ "urlSede": "PROCESA www.procesa.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948564",
+ "documentos": [
+  {
+   "id": "1576129",
+   "nombre": "BBRR-ORQUESTAS-Y-GRUPOS-MUSICALES.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576129"
+  },
+  {
+   "id": "1576128",
+   "nombre": "RESOLUCION-CONVOCATORIA-AYUDAS-ORQUESTAS 14-12-26.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576128"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:46.563Z",
+ "ia": {
+  "resumen": "Ayuda extraordinaria destinada a compensar los costes asumidos por orquestas y grupos musicales contratados para actuar en las Fiestas Patronales de Ceuta 2026, cuya celebración fue suspendida. Va dirigida a personas físicas o jurídicas titulares de una resolución de contratación afectada. Cuenta con un presupuesto total de 150.000 euros para cubrir gastos no recuperables.",
+  "paraQuien": "Personas físicas o jurídicas titulares de una resolución de contratación para actuar en las Fiestas Patronales de Ceuta 2026.",
+  "cuantia": "150.000 euros en total para la convocatoria, destinada a cubrir costes efectivamente pagados y no recuperables.",
+  "plazo": "15 días desde el día siguiente a la publicación en BOCCE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de resolución de contratación para actuar en las fiestas patronales 2026.",
+   "No estar incurso en prohibiciones de la Ley General de Subvenciones.",
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No tener en su contrato cláusula de indemnización por suspensión ni seguro de cancelación para la misma finalidad."
+  ],
+  "tags": [
+   "cultura",
+   "musica",
+   "ceuta",
+   "subvencion",
+   "feria",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:46:54.270Z"
+ },
+ "iaIntentos": 0
+}

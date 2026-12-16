@@ -1,0 +1,81 @@
+{
+ "id": "948657",
+ "slug": "xxii-premios-cientificotecnicos-ciutat-d-algemesi-948657",
+ "titulo": "XXII PREMIOS CIENTIFICOTÉCNICOS \"CIUTAT D'ALGEMESÍ\"",
+ "organo": "AYUNTAMIENTO DE ALGEMESÍ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2026-12-15",
+ "finSolicitud": "2027-02-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://transparencia.algemesi.es/?page_id=13",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948657",
+ "documentos": [
+  {
+   "id": "1576343",
+   "nombre": "20261214_Certificat_Certificat d'acords_CERTIFICAT 2026-0115 [Certificat d'acord].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576343"
+  },
+  {
+   "id": "1576342",
+   "nombre": "BASES PREMIO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576342"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:22.563Z",
+ "ia": {
+  "resumen": "Estos premios financian y reconocen la excelencia científica y tecnológica en diferentes modalidades para investigadores vinculados a la Comunitat Valenciana. Convocados por el Ayuntamiento d'Algemesí, disponen de un presupuesto total de 15.000 euros para galardonar trabajos de investigación y trayectorias destacadas.",
+  "paraQuien": "Personas físicas y jurídicas, incluyendo investigadores, pymes y autónomos vinculados a la Comunitat Valenciana que cumplan los requisitos de las bases.",
+  "cuantia": "Premios de 1.500 € y 5.000 € según la modalidad, además de accèssits de 500 €.",
+  "plazo": "Del 15 de diciembre de 2026 al 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Estar nacido o residir en la Comunitat Valenciana.",
+   "Presentar la documentación en formato PDF a través de la Sede Electrónica del Ayuntamiento d'Algemesí.",
+   "Cumplir con los requisitos específicos de edad o perfil de cada modalidad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social para percibir el premio."
+  ],
+  "tags": [
+   "premios",
+   "investigacion",
+   "ciencia",
+   "tecnologia",
+   "algemesi",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:37:10.122Z"
+ },
+ "iaIntentos": 0
+}

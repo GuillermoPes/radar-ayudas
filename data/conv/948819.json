@@ -1,0 +1,77 @@
+{
+ "id": "948819",
+ "slug": "ayudas-economicas-para-promover-la-preparacion-y-participacion-en-los-procesos-948819",
+ "titulo": "Ayudas económicas para promover la preparación y participación en los procesos selectivos para el acceso al cuerpo superior de inspectores de trabajo y subinspectores laborales y Seguridad Social",
+ "organo": "DEPARTAMENT D'EMPRESA I TREBALL  ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": "20 Dies Hàbils",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 132000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1056905",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948819",
+ "documentos": [
+  {
+   "id": "1576713",
+   "nombre": "convocatoria_bequesITC_cat_signed_CA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576713"
+  },
+  {
+   "id": "1576712",
+   "nombre": "convocatoria_bequesITC_cast_final.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576712"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:46.569Z",
+ "ia": {
+  "resumen": "Ayudas económicas en forma de beques para financiar la preparación y participación en los procesos selectivos de acceso al cuerpo superior de inspectores de trabajo y seguridad social y de subinspectores laborales. Está dirigido a personas físicas que no desarrollan actividad económica en Cataluña. La cuantía es de 550 euros al mes.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "550 euros al mes por persona beneficiaria.",
+  "plazo": "20 días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos generales para obtener la condición de persona beneficiaria establecidos en las bases reguladoras.",
+   "Presentar una única solicitud de beca entre los cuerpos objeto de la convocatoria.",
+   "Aportar expediente académico con nota media calculada sobre 10 puntos.",
+   "Acreditar la situación económica de la unidad familiar según los criterios de valoración."
+  ],
+  "tags": [
+   "empleo público",
+   "inspectores",
+   "subinspectores",
+   "becas",
+   "cataluña",
+   "oposiciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:42:21.404Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,71 @@
+{
+ "id": "948728",
+ "slug": "bases-reguladoras-para-la-concesion-directa-de-las-subvenciones-correspondientes-948728",
+ "titulo": "BASES REGULADORAS PARA LA CONCESIÓN DIRECTA DE LAS SUBVENCIONES CORRESPONDIENTES A LOS EJERCICIOS 2022, 2023, 2024 Y 2025 A LASORGANIZACIONES SINDICALES CON REPRESENTACIÓN EN EL AYUNTAMIENTO DE MOLINA DE SEGURA PARA LA FINANCIACIÓN DE GASTOS CORRIENTES.",
+ "organo": "AYUNTAMIENTO DE MOLINA DE SEGURA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de la publicación en BORM",
+ "textoFin": "5 días hábiles contados a partir del día siguiente al de la publicación del extracto",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES620 - Murcia"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 30000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sedeelectronica.molinadesegura.es/subvenciones/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948728",
+ "documentos": [
+  {
+   "id": "1576469",
+   "nombre": "Certificado_acuerdo.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576469"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:08.574Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos corrientes de carácter sindical de los ejercicios 2022 a 2025 en el Ayuntamiento de Molina de Segura. Está destinada a las organizaciones sindicales con representación en dicho ayuntamiento. La cuantía total máxima asciende a 30.000,00 euros.",
+  "paraQuien": "Organizaciones sindicales con representación en el Ayuntamiento de Molina de Segura.",
+  "cuantia": "30.000,00 euros en total, distribuidos a razón de 7.500,00 euros por cada uno de los ejercicios 2022, 2023, 2024 y 2025.",
+  "plazo": "5 días hábiles contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas con estatutos depositados conforme a la Ley Orgánica de Libertad Sindical y disponer de NIF propio.",
+   "Haber tenido representación en el Ayuntamiento de Molina de Segura en el ejercicio para el que se solicita.",
+   "No estar incursas en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Hallarse al corriente de obligaciones tributarias, con la Seguridad Social y con la Hacienda municipal."
+  ],
+  "tags": [
+   "sindicatos",
+   "ayuntamiento",
+   "molina de segura",
+   "gastos corrientes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:43:46.847Z"
+ },
+ "iaIntentos": 0
+}

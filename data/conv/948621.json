@@ -1,0 +1,144 @@
+{
+ "id": "948621",
+ "slug": "bases-de-subvenciones-de-la-mancomunidad-beterri-buruntza-para-la-contratacion-948621",
+ "titulo": "Bases de subvenciones de la Mancomunidad Beterri-Buruntza para la contratación de personas desempleadas en el marco del programa Acciones Locales para el Fomento del Empleo 2026",
+ "organo": "MANCOMUNIDAD BETERRI-BURUNTZA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente de la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa (BOG)",
+ "textoFin": "Cuando se cumplan los 30 días hábiles a contar desde el día siguiente de la publicación en el BOG",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 115000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://beterriburuntza.eus/es/portal-de-transparencia/",
+ "urlSede": "Sede electrónica de la Mancomunidad Beterri Buruntza",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948621",
+ "documentos": [
+  {
+   "id": "1576239",
+   "nombre": "2026_KDL_DEIALDIA_def.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576239"
+  },
+  {
+   "id": "1576247",
+   "nombre": "2026_KDL_DEIALDIA_Erans.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576247"
+  },
+  {
+   "id": "1576240",
+   "nombre": "2026_KDL_DEIALDIA_def.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576240"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:36.568Z",
+ "ia": {
+  "resumen": "La Mancomunidad Beterri-Buruntza ofrece subvenciones para la contratación de personas desempleadas dentro del programa Acciones Locales para el Fomento del Empleo 2026. La convocatoria cuenta con un presupuesto total de 115000 euros dirigido a pymes y autónomos en Gipuzkoa.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Gipuzkoa.",
+  "cuantia": "115000 euros de presupuesto total.",
+  "plazo": "30 días hábiles a contar desde el día siguiente de la publicación en el BOG.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Contratar a personas desempleadas",
+   "Desarrollar la actividad económica en Gipuzkoa",
+   "Pertenecer a los sectores subvencionables indicados en la convocatoria"
+  ],
+  "tags": [
+   "empleo",
+   "contratacion",
+   "gipuzkoa",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:45:56.688Z"
+ },
+ "iaIntentos": 0
+}

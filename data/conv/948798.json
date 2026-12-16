@@ -1,0 +1,146 @@
+{
+ "id": "948798",
+ "slug": "resolucion-de-14-12-2026-de-la-direccion-general-de-empleo-por-la-que-se-948798",
+ "titulo": "Resolución de 14/12/2026, de la Dirección General de Empleo, por la que se publican los créditos disponibles, en el ejercicio 2027, para la concesión de las subvenciones reguladas en el Decreto 31/2026, de 16 de junio.",
+ "organo": "DIRECCIÓN GENERAL DE EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente al de la publicación de la Resolución y de su extracto en el D.O.C.M.",
+ "textoFin": "Líneas I, II Y III: 15/11/2027. Línea IV: 2 meses desde el día siguiente a la publicación en el DOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 1525000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/06/19/pdf/2026_4694.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948798",
+ "documentos": [
+  {
+   "id": "1576675",
+   "nombre": "RESOLUCIÓN_EMPLEOINCLUSIVO2027_FIRMADA_123222.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576675"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:57.578Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas destinadas a la inserción laboral de personas en situación de vulnerabilidad y difícil empleabilidad en Castilla-La Mancha. Cubre la contratación indefinida, la adaptación de puestos de trabajo, enclaves laborales y costes salariales de preparadores laborales. El presupuesto total asciende a 1.525.000,00 euros.",
+  "paraQuien": "PYMES, personas físicas y jurídicas que desarrollan actividad económica en Castilla-La Mancha.",
+  "cuantia": "1.525.000,00 euros en total, con diferentes asignaciones según las cuatro líneas de ayuda disponibles.",
+  "plazo": "Para las líneas I, II y III finaliza el 15 de noviembre de 2027. Para la línea IV es de dos meses desde el día siguiente a la publicación en el DOCM.",
+  "finSolicitud": "2027-11-15",
+  "requisitos": [
+   "Desarrollar la actividad económica o contratación en el territorio de Castilla-La Mancha.",
+   "Contratar o adaptar puestos para personas en situación de vulnerabilidad y difícil empleabilidad.",
+   "Presentar la solicitud de forma telemática con firma electrónica en los modelos normalizados.",
+   "Cumplir con los requisitos específicos establecidos para cada una de las cuatro líneas de ayuda."
+  ],
+  "tags": [
+   "empleo",
+   "vulnerabilidad",
+   "castilla la mancha",
+   "contratacion",
+   "subvencion",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:42:41.482Z"
+ },
+ "iaIntentos": 0
+}

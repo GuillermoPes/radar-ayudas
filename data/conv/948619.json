@@ -1,0 +1,75 @@
+{
+ "id": "948619",
+ "slug": "resolucion-del-director-general-del-ica-por-la-que-se-convoca-concesion-de-948619",
+ "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL ICA POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS ECONÓMICAS, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DESTINADAS A LA PRODUCCIÓN DE OBRAS AUDIOVISUALES PARA CINE, TELEVISIÓN Y PLATAFORMAS DIGITALES",
+ "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-30",
+ "textoInicio": "A partir del día siguiente a la publicación del extracto de la resolución de convocatoria en BORM.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 700000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948619",
+ "documentos": [
+  {
+   "id": "1576248",
+   "nombre": "01 AYUDAS PRODUCCIÓN AUDIOVISUAL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576248"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:38.571Z",
+ "ia": {
+  "resumen": "Ayudas económicas en régimen de concurrencia competitiva destinadas a financiar la producción de obras audiovisuales como largometrajes y series televisivas en la Región de Murcia. Van dirigidas a pymes y personas físicas con residencia fiscal en la región y el presupuesto total asciende a 700.000,00 euros.",
+  "paraQuien": "Pymes y personas físicas con residencia fiscal en la Región de Murcia que realicen producción audiovisual.",
+  "cuantia": "700.000,00 euros en total (500.000,00€ para Línea A y 200.000,00€ para Línea B), con un límite del 15% del presupuesto del proyecto y máximos de 300.000,00€ (Categoría A) o 100.000,00€ (Categoría B).",
+  "plazo": "Desde el día siguiente a la publicación del extracto de la resolución en el BORM hasta el 30 de marzo de 2027.",
+  "finSolicitud": "2027-03-30",
+  "requisitos": [
+   "Tener residencia fiscal en la Región de Murcia y estar de alta en el epígrafe I.A.E. 961.1.",
+   "Estar inscrito en el Registro Administrativo de Empresas Cinematográficas y Audiovisuales o registro autonómico equivalente.",
+   "Hallarse al corriente de las obligaciones fiscales, tributarias y con la Seguridad Social.",
+   "Acreditar el estreno y/o calificación previa de obras anteriores según los mínimos exigidos para cada línea."
+  ],
+  "tags": [
+   "audiovisual",
+   "cine",
+   "murcia",
+   "produccion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:38:19.057Z"
+ },
+ "iaIntentos": 0
+}

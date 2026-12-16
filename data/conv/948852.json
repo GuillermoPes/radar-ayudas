@@ -1,0 +1,75 @@
+{
+ "id": "948852",
+ "slug": "convocatoria-de-las-prestaciones-economicas-individuales-municipales-a-personas-948852",
+ "titulo": "Convocatoria de las prestaciones económicas individuales municipales a personas en situación de emergencia social (PEIM), ejercicio 2027.",
+ "organo": "AYUNTAMIENTO DE POBLA DE VALLBONA, LA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a su publicación en el Boletín Oficial de la Provincia",
+ "textoFin": "hasta el 31 de octubre de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.1",
+   "nombre": "Actividades de servicios sociales sin alojamiento para personas mayores o con discapacidad"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.lapobladevallbona.es/fileadmin/user_upload/ordenances/castella_ordenances/cast_ordenanzas_generales_y_reglamentos/ordenanza_subvenciones_y_premios_firmado_castellano.pdf",
+ "urlSede": "https://seu.lapobladevallbona.es/sta/CarpetaPublic/?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948852",
+ "documentos": [
+  {
+   "id": "1576768",
+   "nombre": "Resolucion concejal delegado PEIM 2027 14-12-26.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576768"
+  },
+  {
+   "id": "1576767",
+   "nombre": "Resolucion concejal delegado PEIM 2027 14-12-26.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576767"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:41.570Z",
+ "ia": {
+  "resumen": "Convocatoria de prestaciones económicas individuales municipales (PEIM) del Ayuntamiento de La Pobla de Vallbona para el ejercicio 2027. Financia situaciones de emergencia social con un presupuesto total de 15.000 euros mediante subvención directa.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en situación de emergencia social.",
+  "cuantia": "15.000 euros en total para la convocatoria.",
+  "plazo": "Hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar en situación de emergencia social",
+   "No desarrollar actividad económica",
+   "Cumplir con los requisitos establecidos en las bases específicas"
+  ],
+  "tags": [
+   "emergencia social",
+   "ayuntamiento",
+   "valencia",
+   "subvencion",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:42:10.278Z"
+ },
+ "iaIntentos": 0
+}

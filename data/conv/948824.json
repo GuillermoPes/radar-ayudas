@@ -1,0 +1,77 @@
+{
+ "id": "948824",
+ "slug": "ayudas-de-la-fundacion-banco-sabadell-para-practicas-externas-del-estudiantado-948824",
+ "titulo": "AYUDAS DE LA FUNDACIÓN BANCO SABADELL PARA PRÁCTICAS EXTERNAS DEL ESTUDIANTADO DE LA UNIVERSIDAD DE ALICANTE DURANTE 2027",
+ "organo": "UNIVERSIDAD DE ALICANTE",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2026-12-18",
+ "finSolicitud": "2027-04-09",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 17000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boua.ua.es/Acuerdos/DescargarAcuerdo/71301",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948824",
+ "documentos": [
+  {
+   "id": "1576718",
+   "nombre": "2027SBV014_conv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576718"
+  },
+  {
+   "id": "1576717",
+   "nombre": "2027SBV014_conv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576717"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:45.566Z",
+ "ia": {
+  "resumen": "Ayudas de la Fundación Banco Sabadell y la Universidad de Alicante dirigidas al estudiantado de la UA para realizar estancias de prácticas externas extracurriculares durante el curso 2026-27. El programa financia un máximo de 5 prácticas, preferentemente en áreas tecnológicas, con una dotación de 450 euros brutos al mes cada una.",
+  "paraQuien": "Estudiantado matriculado en grado, máster o doctorado de la Universidad de Alicante durante el curso 2026-27.",
+  "cuantia": "450 euros brutos al mes por ayuda (máximo 5 ayudas).",
+  "plazo": "Del 18 de diciembre de 2026 al 29 de enero de 2027.",
+  "finSolicitud": "2027-04-09",
+  "requisitos": [
+   "Estar matriculado en un grado, máster oficial o propio, o doctorado de la UA en el curso 2026-27.",
+   "Haber superado un mínimo de 120 créditos en el caso de estudiantes de grado.",
+   "Poseer nacionalidad española o permiso de residencia vigente en España.",
+   "No ser beneficiario de otra ayuda económica con la misma finalidad ni percibir sueldos o salarios de la UA."
+  ],
+  "tags": [
+   "universidad",
+   "alicante",
+   "practicas",
+   "becas",
+   "estudiantes",
+   "tecnologia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:32:28.842Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,70 @@
+{
+ "id": "948799",
+ "slug": "extracto-convocatoria-iv-concurso-arroz-de-san-vicente-guadassuar-2027-948799",
+ "titulo": "Extracto Convocatoria IV Concurso Arroz de San Vicente Guadassuar 2027",
+ "organo": "AYUNTAMIENTO DE GUADASSUAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": "2027-01-17",
+ "finSolicitud": "2027-01-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 600,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.guadassuar.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948799",
+ "documentos": [
+  {
+   "id": "1576670",
+   "nombre": "BASES DEL IV CONCURSO ARROZ DE SANT VICENT 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576670"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:56.564Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios del IV Concurso Arroz de San Vicente 2027 en Guadassuar para premiar la excelencia gastronómica en la elaboración de arroces. Está dirigida a personas físicas que no desarrollan actividad económica y profesionales de la hostelería según categoría. Los premios ascienden a un total de 600 euros para la categoría popular y dotaciones privadas para la profesional.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y cocineros profesionales.",
+  "cuantia": "600 euros de presupuesto total para la categoría popular (primer premio de 300 euros, segundo de 200 euros y tercero de 100 euros).",
+  "plazo": "Del 17 de enero de 2027 al 18 de enero de 2027.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Presentar la solicitud y la documentación requerida dentro de plazo",
+   "Elaborar el Arroz de Sant Vicent siguiendo la receta oficial y con los ingredientes proporcionados",
+   "Disponer de la documentación personal y profesional acreditativa para la modalidad correspondiente"
+  ],
+  "tags": [
+   "concurso",
+   "gastronomia",
+   "arroz",
+   "guadassuar",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:34:40.163Z"
+ },
+ "iaIntentos": 0
+}

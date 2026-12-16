@@ -1,0 +1,79 @@
+{
+ "id": "948787",
+ "slug": "convocatoria-del-concurso-de-la-rua-de-carnaval-de-mont-roig-del-camp-2027-948787",
+ "titulo": "Convocatoria del concurso de la Rúa de Carnaval de Mont-roig del Camp 2027",
+ "organo": "AYUNTAMIENTO DE MONT-ROIG DEL CAMP",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-29",
+ "textoInicio": "Desde el día de la publicación del extracto de la convocatoria en el BOPT",
+ "textoFin": "29/01/2027. 23:59h",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250217&anyp=2025&num=01300&v=i",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948787",
+ "documentos": [
+  {
+   "id": "1576632",
+   "nombre": "Resolució_Convocatoria rua carnaval 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576632"
+  },
+  {
+   "id": "1576639",
+   "nombre": "Convocatoria_Rua_Carnaval_2027_ES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576639"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:01.581Z",
+ "ia": {
+  "resumen": "Convocatoria del concurso de la Rúa de Carnaval de Mont-roig del Camp para el año 2027 que premia la participación en las comparsas y carrossas locales. El presupuesto total es de 2.000 euros distribuidos entre las diferentes categorías de los carnavales del municipio.",
+  "paraQuien": "Vecinos empadronados y entidades inscritas en el municipio de Mont-roig del Camp.",
+  "cuantia": "Importe total máximo de 2.000,00 euros, con premios por categoría de hasta 300 euros.",
+  "plazo": "Desde la publicación en el BOPT hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar empadronado en el municipio o ser una entidad inscrita en el Registro de Entidades del Ayuntamiento.",
+   "Inscribirse en el plazo previsto y especificar la categoría.",
+   "Nombrar una persona responsable del grupo que facilite los datos requeridos.",
+   "No ser deudor con la Agencia Tributaria, la Seguridad Social y el Ayuntamiento."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura",
+   "ayuntamiento",
+   "premios",
+   "mont-roig",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:34:58.519Z"
+ },
+ "iaIntentos": 0
+}

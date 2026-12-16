@@ -1,0 +1,83 @@
+{
+ "id": "948418",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-del-area-de-igualdad-948418",
+ "titulo": "Convocatoria para la concesión de subvenciones del área de Igualdad correspondientes al año 2027. Línea de subvención: XVII PREMIOS MARIASUN LANDA 2027",
+ "organo": "AYUNTAMIENTO DE ERRENTERIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-14",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-29",
+ "textoInicio": "A partir de día siguiente a la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 1000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://uzt.gipuzkoa.eus/home.do?De=CA06712332",
+ "urlSede": "www.errenteria.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948418",
+ "documentos": [
+  {
+   "id": "1576636",
+   "nombre": "Deialdia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576636"
+  },
+  {
+   "id": "1576638",
+   "nombre": "Deialdia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576638"
+  },
+  {
+   "id": "1575687",
+   "nombre": "Oinarri_orokorrak.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575687"
+  },
+  {
+   "id": "1575688",
+   "nombre": "Oinarri_espezifikoak.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575688"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:53.569Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del área de Igualdad del Ayuntamiento de Errenteria correspondiente a los XVII Premios Mariasun Landa 2027. Financia con un importe total de 1.000 euros a personas jurídicas que no desarrollan actividad económica. El plazo de presentación de solicitudes finaliza el 29 de enero de 2027.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "1.000 euros",
+  "plazo": "A partir del día siguiente a la publicación en el BOG y hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "igualdad",
+   "premios",
+   "errenteria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:39:12.612Z"
+ },
+ "iaIntentos": 0
+}

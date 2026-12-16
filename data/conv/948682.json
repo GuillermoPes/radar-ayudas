@@ -1,0 +1,70 @@
+{
+ "id": "948682",
+ "slug": "ayudas-al-estudio-2026-948682",
+ "titulo": "AYUDAS AL ESTUDIO 2026",
+ "organo": "AYUNTAMIENTO DE SAUCEDILLA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al de la publicación de la convocatoria en el tablón de anuncios del Ayuntamiento",
+ "textoFin": "Diez días hábiles contados desde el día siguiente al de la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 55000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://saucedilla.sedelectronica.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948682",
+ "documentos": [
+  {
+   "id": "1576365",
+   "nombre": "20261008_Resolución_LIBRO DE RESOLUCIONES 2026-0510 [09 EXP 2026-462 RESOLUCION ALCALDIA APROBACION CONVOCATORIA].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576365"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:26:18.576Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Saucedilla convoca ayudas al estudio para el curso 2026-2027 dirigidas a estudiantes residentes en el municipio. Financia gastos de matriculación y formación en diferentes niveles educativos con un presupuesto total de 55.000 euros.",
+  "paraQuien": "Personas físicas residentes en el municipio de Saucedilla que cursen estudios reglados o preparatorios.",
+  "cuantia": "Variable según el nivel de estudios, con un máximo de 1.500 euros para estudios universitarios presenciales.",
+  "plazo": "Diez días hábiles contados desde el día siguiente al de la publicación de la convocatoria en el tablón de anuncios del Ayuntamiento.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Saucedilla con una antelación mínima de seis meses.",
+   "Cumplir con los requisitos académicos específicos del nivel de estudios correspondiente.",
+   "Estar al corriente de pago de las obligaciones fiscales con Hacienda y Seguridad Social, así como con el Ayuntamiento."
+  ],
+  "tags": [
+   "educación",
+   "ayudas",
+   "estudio",
+   "becas",
+   "saucedilla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:44:32.797Z"
+ },
+ "iaIntentos": 0
+}

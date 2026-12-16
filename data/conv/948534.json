@@ -36,7 +36,18 @@
  "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1055555",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948534",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1575973",
+   "nombre": "1_26000_116_CA_convocatoria_subvencions.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575973"
+  },
+  {
+   "id": "1575972",
+   "nombre": "1_26000_116 ES Convocatòria subvencions.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575972"
+  }
+ ],
  "ingestadoEn": "2026-12-14T23:03:11.998Z",
  "ia": {
   "resumen": "Esta subvención financia la adquisición e instalación de dispositivos de lectura de placas de matrícula (OCR/ANPR) para ayuntamientos con policía local en Cataluña. El presupuesto total destinado a esta convocatoria es de 1.500.000 euros mediante concurrencia competitiva.",

@@ -1,0 +1,85 @@
+{
+ "id": "948803",
+ "slug": "convocatoria-ayudas-para-la-mejora-energetica-de-edificaciones-destinadas-a-948803",
+ "titulo": "CONVOCATORIA AYUDAS PARA LA MEJORA ENERGÉTICA DE EDIFICACIONES DESTINADAS A SERVICIO PÚBLICO MUNICIPAL EN ZONAS RURALES PARA EL AÑO 2027.",
+ "organo": "CONSEJERÍA DE DESARROLLO RURAL, GANADERÍA, PESCA Y ALIMENTACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DIA SIGUIENTE A LA PUBLICACION DEL EXTRACTO EN EL BOC",
+ "textoFin": "1 MES A PARTIR DEL DIA SIGUIENTE A LA PUBLICACION DEL EXTRACTO EN EL BOC",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES13 - CANTABRIA"
+ ],
+ "ccaa": [
+  "cantabria"
+ ],
+ "presupuesto": 339383.16,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=389170",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948803",
+ "documentos": [
+  {
+   "id": "1576668",
+   "nombre": "CONVOCATORIA AYUDAS MEJORA ENERGETICA EELL.report (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576668"
+  },
+  {
+   "id": "1576677",
+   "nombre": "ANEXO III.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576677"
+  },
+  {
+   "id": "1576676",
+   "nombre": "ANEXO II.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576676"
+  },
+  {
+   "id": "1576671",
+   "nombre": "ANEXO I.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576671"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T01:25:54.572Z",
+ "ia": {
+  "resumen": "Ayudas para financiar inversiones en instalaciones de energías renovables, mejora térmica y eficiencia en la iluminación de edificaciones destinadas a servicios públicos municipales en zonas rurales de Cantabria. Va dirigida a entidades locales y cubre el 80% de la inversión subvencionable.",
+  "paraQuien": "Entidades locales de la Comunidad Autónoma de Cantabria.",
+  "cuantia": "El 80% de la inversión subvencionable, con un importe máximo de ayuda de 12.000 euros (sobre una inversión subvencionable máxima de 15.000 euros).",
+  "plazo": "1 mes a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Cantabria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Las inversiones no podrán estar iniciadas antes de la fecha de registro de la solicitud.",
+   "La edificación ha de estar ubicada en un municipio de menos de 15.000 habitantes o en un núcleo de menos de 1.500 habitantes.",
+   "La edificación no debe ser de nueva construcción ni estar sometida a un proyecto de rehabilitación integral."
+  ],
+  "tags": [
+   "cantabria",
+   "eficiencia energética",
+   "energías renovables",
+   "ayuntamientos",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T01:42:27.023Z"
+ },
+ "iaIntentos": 0
+}
