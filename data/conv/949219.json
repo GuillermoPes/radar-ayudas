@@ -1,0 +1,76 @@
+{
+ "id": "949219",
+ "slug": "ediciones-del-servicio-de-patrimonio-documental-y-bibliografico-949219",
+ "titulo": "EDICIONES DEL SERVICIO DE PATRIMONIO DOCUMENTAL Y BIBLIOGRÁFICO",
+ "organo": "PATRIMONIO DOCUMENTAL E BIBLIOGRÁFICO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": "2027-01-19",
+ "finSolicitud": "2027-02-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES114 - Pontevedra"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bdns.depo.es/?TCOPEY",
+ "urlSede": "http://sede.depo.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949219",
+ "documentos": [
+  {
+   "id": "1577643",
+   "nombre": "PDB_A_27.BASES.GL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577643"
+  },
+  {
+   "id": "1577642",
+   "nombre": "PDB_A_27.BASES.ES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577642"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:18.683Z",
+ "ia": {
+  "resumen": "Subvenciones en concurrencia competitiva convocadas por la Diputación de Pontevedra destinadas a financiar la edición de obras en formato papel, audiovisual o mixto en gallego normativo. Van dirigidas a entidades sin ánimo de lucro y cuentan con un presupuesto total de 100.000 euros, cubriendo hasta el 70 % del presupuesto total con límites específicos por formato.",
+  "paraQuien": "Entidades sin ánimo de lucro con domicilio fiscal, sede o delegación en la provincia de Pontevedra.",
+  "cuantia": "Hasta el 70 % del presupuesto total con un máximo de 3.500 euros para papel, 6.000 euros para audiovisual y 8.000 euros para ediciones mixtas.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación de la convocatoria en el BOPPO y en la BDNS (del 19 de enero de 2027 al 18 de febrero de 2027).",
+  "finSolicitud": "2027-02-18",
+  "requisitos": [
+   "Carecer de fins de lucro y tener domicilio fiscal o sede en la provincia de Pontevedra.",
+   "Presentar obras inéditas redactadas exclusivamente en galego normativo sin uso de inteligencia artificial generativa.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Publicar los proyectos durante el ejercicio de 2027."
+  ],
+  "tags": [
+   "cultura",
+   "pontevedra",
+   "edicion",
+   "galego",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:18:32.457Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,75 @@
+{
+ "id": "949208",
+ "slug": "resolucion-del-director-general-del-instituto-de-las-industrias-culturales-y-las-949208",
+ "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL INSTITUTO DE LAS INDUSTRIAS CULTURALES Y LAS ARTES DE LA REGIÓN DE MURCIA, POR LA QUE SE CONVOCAN AYUDAS A LA PRODUCCIÓN DE VIDEOCLIPS",
+ "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-31",
+ "textoInicio": "A partir del día siguiente a la publicación del extracto de la Resolución de convocatoria en BORM.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949208",
+ "documentos": [
+  {
+   "id": "1577600",
+   "nombre": "01 RES CONV AY PRODUC VIDEOCLIPS 2027 .pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577600"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:20.682Z",
+ "ia": {
+  "resumen": "Estas ayudas financian los costes de producción, grabación y postproducción de videoclips profesionales para obras musicales originales de artistas o grupos de la Región de Murcia. Van dirigidas a autónomos y pymes del sector cultural y musical con residencia fiscal en dicha comunidad. La cuantía máxima por beneficiario es de 20.000 euros sin superar el 80% del coste total.",
+  "paraQuien": "Profesionales y sociedades con domicilio fiscal en la Región de Murcia dados de alta en epígrafes del IAE de música o audiovisual.",
+  "cuantia": "Máximo 20.000 euros por beneficiario y hasta el 80% del coste total del proyecto, con un presupuesto global de 150.000 euros.",
+  "plazo": "Desde el día siguiente a la publicación en el BORM hasta el 31 de marzo de 2027.",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Tener domicilio fiscal o sede social en la Región de Murcia a la fecha de la convocatoria.",
+   "Estar dado de alta en los epígrafes del IAE especificados relacionados con el sector musical o audiovisual.",
+   "La obra musical promocionada debe ser original e inédita o de reciente publicación.",
+   "Obtener un mínimo de 50 puntos en la valoración total del proyecto y al menos 15 en calidad artística."
+  ],
+  "tags": [
+   "videoclips",
+   "murcia",
+   "cultura",
+   "musica",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:18:41.769Z"
+ },
+ "iaIntentos": 0
+}

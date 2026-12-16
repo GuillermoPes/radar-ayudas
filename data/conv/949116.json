@@ -1,0 +1,81 @@
+{
+ "id": "949116",
+ "slug": "bases-reguladoras-de-la-concesion-de-subvenciones-para-el-transporte-a-los-949116",
+ "titulo": "BASES REGULADORAS DE LA CONCESIÓN DE SUBVENCIONES PARA EL TRANSPORTE A LOS CENTROS SANITARIOS DE REFERENCIA\nAYUDA TRANSPORTE 2027",
+ "organo": "AYUNTAMIENTO DE ALMUSSAFES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 37000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://wp.me/PanQjS-1kL",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949116",
+ "documentos": [
+  {
+   "id": "1577398",
+   "nombre": "Bases reguladoras Ayudas transporte a centros sanitarios 2027 - SEFYCU 8735918.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577398"
+  },
+  {
+   "id": "1577401",
+   "nombre": "Resolución Nº 3516 de 14_12_2026 _Aprobación bases subvención transporte de taxi a centros sanitarios 2027_ - SEGRA 1279211.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577401"
+  },
+  {
+   "id": "1577399",
+   "nombre": "Bases reguladores Ajudes transport a centres sanitaris 2027 - SEFYCU 8735942.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577399"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:41.706Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Almussafes financia parcialmente el coste del transporte en taxi a centros sanitarios de referencia para personas empadronadas que lo necesiten. La ayuda cubre importes máximos por trayecto según el centro de destino, restando una aportación de 3 euros por ocupante.",
+  "paraQuien": "Personas físicas empadronadas en Almussafes que cumplan los requisitos de renta y movilidad.",
+  "cuantia": "Importes máximos por trayecto entre 57 y 80 euros según el centro sanitario, con un presupuesto total de 37.000 euros.",
+  "plazo": "Abierto todo el año 2027, debiendo solicitarse como mínimo 5 días antes del traslado.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado y con residencia efectiva en Almussafes.",
+   "Que la renta anual no supere 2 veces el IPREM anual en 14 pagas.",
+   "No disponer de vehículo propio o apoyo familiar para el desplazamiento.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento."
+  ],
+  "tags": [
+   "transporte",
+   "sanidad",
+   "ayuntamiento",
+   "almussafes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:19:48.421Z"
+ },
+ "iaIntentos": 0
+}

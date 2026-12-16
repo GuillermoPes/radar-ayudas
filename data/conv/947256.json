@@ -5,8 +5,8 @@
  "organo": "UNIVERSIDAD DE OVIEDO",
  "nivel": "OTROS",
  "fechaPublicacion": "2026-12-08",
- "inicioSolicitud": null,
- "finSolicitud": null,
+ "inicioSolicitud": "2026-12-17",
+ "finSolicitud": "2027-01-13",
  "textoInicio": "Primer día hábil siguiente a la publicación en el BOPA",
  "textoFin": "10",
  "abierto": false,
@@ -44,29 +44,6 @@
   }
  ],
  "ingestadoEn": "2026-12-09T19:13:49.792Z",
- "ia": {
-  "resumen": "Convocatoria pública de la Universidad de Oviedo para la contratación de personal investigador y técnico de apoyo a la investigación financiada por la entidad HUNOSA. Está dirigida a personas físicas que no desarrollan actividad económica para la realización de actividades científico-técnicas.",
-  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
-  "cuantia": "30627.66 euros",
-  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación en el BOPA.",
-  "finSolicitud": null,
-  "requisitos": [
-   "Tener nacionalidad española o de un Estado miembro de la Unión Europea, o cumplir con los requisitos de autorización de trabajo.",
-   "Poseer la capacidad funcional para el desempeño de las tareas y tener cumplidos dieciséis años sin exceder la edad de jubilación forzosa.",
-   "No haber sido separado mediante expediente disciplinario ni hallarse inhabilitado para el empleo público.",
-   "Poseer la titulación exigida y los requisitos específicos de la convocatoria."
-  ],
-  "tags": [
-   "universidad",
-   "investigacion",
-   "asturias",
-   "empleo",
-   "hunosa",
-   "ciencia"
-  ],
-  "conPdf": true,
-  "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-09T19:39:21.131Z"
- },
+ "ia": null,
  "iaIntentos": 0
 }

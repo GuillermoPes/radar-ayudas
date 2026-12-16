@@ -1,0 +1,76 @@
+{
+ "id": "949114",
+ "slug": "convenio-haribala-2026-949114",
+ "titulo": "Convenio Haribala 2026",
+ "organo": "AYUNTAMIENTO DE PALAU-SOLITÀ I PLEGAMANS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2027-03-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 5000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anunci/3159658/aprovacio-inicial-de-l-ordenanca-general-de-subvencions-i-les-bases-reguladores-de-les-subvencions-a-entitats-sense-afany-de-lucre-ajuntament-de-palau-solita-i-plegamans",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949114",
+ "documentos": [
+  {
+   "id": "1577412",
+   "nombre": "2026_Conveni_subvencio_HARIBALA_CAT.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577412"
+  },
+  {
+   "id": "1577411",
+   "nombre": "2026_Conveni_subvencio_HARIBALA_CAST.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577411"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:42.692Z",
+ "ia": {
+  "resumen": "Subvención directa destinada a financiar parcialmente el proyecto de instalación de placas solares en el centro de acogida y los alojamientos tutelados para jóvenes en riesgo de exclusión en Koilakuntla (India). Está dirigida a entidades sin ánimo de lucro y cuenta con un presupuesto total de 5.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro y personas jurídicas colaboradoras en cooperación internacional.",
+  "cuantia": "5.000 euros",
+  "plazo": "Del 1 de diciembre de 2026 al 31 de marzo de 2027",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social.",
+   "No tener deutes pendents con el Ayuntamiento de Palau-solità i Plegamans.",
+   "Disponer de los libros contables y registros exigidos por la legislación.",
+   "Cumplir con los requisitos del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "cooperacion internacional",
+   "placas solares",
+   "subvencion directa",
+   "barcelona",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:20:16.496Z"
+ },
+ "iaIntentos": 0
+}

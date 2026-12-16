@@ -1,0 +1,100 @@
+{
+ "id": "949188",
+ "slug": "resolucion-de-09-12-2026-de-la-direccion-general-de-empleo-por-la-que-se-949188",
+ "titulo": "Resolución de 09/12/2026, de la Dirección General de Empleo, por la que se publican los créditos disponibles en el ejercicio 2027 para la concesión de las subvenciones reguladas en el Decreto 103/2022, de 13 de septiembre. REG (UE) 2023/2832",
+ "organo": "DIRECCIÓN GENERAL DE EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-10-30",
+ "textoInicio": "Desde el día siguiente al de la publicación de la resolución y de su extracto en el D.O.C.M.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 22300,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/04/15/pdf/2026_2661.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949188",
+ "documentos": [
+  {
+   "id": "1577659",
+   "nombre": "RESOLUCIÓN DECRETO JOVEN2027_FIRMADA_082825.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577659"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:24.697Z",
+ "ia": {
+  "resumen": "Esta resolución publica los créditos disponibles para el ejercicio 2027 destinados a subvenciones de contratos de formación, práctica profesional, relevo y contratos indefinidos en Castilla-La Mancha. Las ayudas están dirigidas a autónomos, pymes y personas físicas que desarrollen actividad económica para fomentar el empleo juvenil y de calidad. El presupuesto total asciende a 3.034.130 euros.",
+  "paraQuien": "Autónomos, pymes y personas físicas con actividad económica en Castilla-La Mancha.",
+  "cuantia": "3.034.130 euros en total para el ejercicio 2027.",
+  "plazo": "Desde el día siguiente a la publicación en el DOCM hasta el 30 de octubre de 2027.",
+  "finSolicitud": "2027-10-30",
+  "requisitos": [
+   "Formalizar contratos subvencionables entre el 1 de octubre de 2026 y el 30 de septiembre de 2027.",
+   "Presentar la solicitud de forma telemática con firma electrónica en la sede de la Junta de Comunidades de Castilla-La Mancha.",
+   "Cumplir con las líneas específicas de contratación reguladas en el Decreto 103/2022.",
+   "Presentar la solicitud en el plazo máximo de un mes desde la publicación de la resolución o desde la formalización del contrato."
+  ],
+  "tags": [
+   "empleo",
+   "castilla la mancha",
+   "autonomos",
+   "contratacion",
+   "jovenes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:18:48.139Z"
+ },
+ "iaIntentos": 0
+}

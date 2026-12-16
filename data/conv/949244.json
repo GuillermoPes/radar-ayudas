@@ -1,0 +1,71 @@
+{
+ "id": "949244",
+ "slug": "convocatoria-anticipada-con-cuantia-adicional-de-peis-2027-949244",
+ "titulo": "Convocatoria anticipada con cuantía adicional de PEIS 2027",
+ "organo": "AYUNTAMIENTO DE SAGUNTO/SAGUNT",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2027-12-14",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 700000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://aytosagunto.es/sede/es/subvenciones-becas-y-premios/",
+ "urlSede": "https://aytosagunto.es/sede/es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949244",
+ "documentos": [
+  {
+   "id": "1577686",
+   "nombre": "Resolución Nº 13163 de 16_12_2026 _R.A. APROBACIÓN CONVOCATORIA CON CUANTIA ADICIONAL PEIS 2027 _ - SEGRA 1281588.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577686"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:14.681Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sagunto financia prestaciones económicas individualizadas para prevenir situaciones de riesgo o exclusión social y atender necesidades básicas. Va dirigida a personas y unidades familiares en situación de vulnerabilidad con un presupuesto total de 700.000 euros.",
+  "paraQuien": "Personas físicas y unidades familiares empadronadas y residentes en Sagunto sin recursos suficientes.",
+  "cuantia": "700.000 euros, con cuantías máximas variables según el concepto subvencionable.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 14 de diciembre de 2027.",
+  "finSolicitud": "2027-12-14",
+  "requisitos": [
+   "Ser mayor de edad o menor emancipado/a legalmente.",
+   "Estar empadronado/a y residir en Sagunto con una antigüedad mínima de un año.",
+   "No disponer de recursos económicos suficientes para hacer frente a la situación de necesidad."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "servicios sociales",
+   "prestaciones",
+   "sagunto",
+   "vulnerabilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:18:22.854Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,142 @@
+{
+ "id": "949218",
+ "slug": "resolucion-de-09-12-2026-de-la-direccion-general-de-empleo-por-la-que-se-949218",
+ "titulo": "Resolución de 09/12/2026, de la Dirección General de Empleo, por la que se publican los créditos disponibles en el ejercicio 2027 para la concesión de las subvenciones reguladas en el Decreto 103/2022, de 13 de septiembre. REG (UE) 2023/2831",
+ "organo": "DIRECCIÓN GENERAL DE EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-10-30",
+ "textoInicio": "Desde el día siguiente al de la publicación de la resolución y de su extracto en el D.O.C.M.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 2961530,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/04/15/pdf/2026_2661.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949218",
+ "documentos": [
+  {
+   "id": "1577663",
+   "nombre": "RESOLUCIÓN DECRETO JOVEN2027_FIRMADA_132147.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577663"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:19.688Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia diferentes modalidades de contratación para fomentar el empleo juvenil y la cualificación profesional en Castilla-La Mancha. Va dirigida a empresas, autónomos y entidades que realicen contratos de formación, prácticas, relevo o indefinidos. El presupuesto total disponible para 2027 asciende a 2.961.530 euros.",
+  "paraQuien": "Autónomos, pymes y entidades de Castilla-La Mancha que contraten a jóvenes.",
+  "cuantia": "2.961.530,00 euros en total, distribuidos entre las diferentes líneas de contratación subvencionables.",
+  "plazo": "Desde el día siguiente al de la publicación en el DOCM hasta el 30 de octubre de 2027.",
+  "finSolicitud": "2027-10-30",
+  "requisitos": [
+   "Formalizar contrataciones dentro del periodo subvencionable comprendido entre el 1 de octubre de 2026 y el 30 de septiembre de 2027.",
+   "Presentar la solicitud de forma telemática con firma electrónica a través de la sede electrónica de la Junta de Comunidades de Castilla-La Mancha.",
+   "Cumplir con los plazos específicos de presentación según la fecha de formalización del contrato.",
+   "Dirigir la solicitud al órgano correspondiente según la línea de ayuda seleccionada."
+  ],
+  "tags": [
+   "empleo juvenil",
+   "contratacion",
+   "castilla la mancha",
+   "autonomos",
+   "pymes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:18:35.559Z"
+ },
+ "iaIntentos": 0
+}

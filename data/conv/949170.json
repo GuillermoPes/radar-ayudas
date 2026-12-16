@@ -1,0 +1,72 @@
+{
+ "id": "949170",
+ "slug": "convocatoria-participacion-cabalgata-de-reyes-2027-ayuntamiento-de-illescas-949170",
+ "titulo": "CONVOCATORIA PARTICIPACION CABALGATA DE REYES 2027 AYUNTAMIENTO DE ILLESCAS",
+ "organo": "AYUNTAMIENTO DE ILLESCAS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-22",
+ "textoInicio": "TRAS PUBLICACION EN BOP TOLEDO",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES425 - Toledo"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 8000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://illescas.sedelectronica.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949170",
+ "documentos": [
+  {
+   "id": "1577531",
+   "nombre": "20261216_Otros_Convocatoria para la participación  Cabalgata de Reyes - Convocatoria 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577531"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:31.682Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Illescas premia la participación de grupos y personas en la Cabalgata de Reyes 2027. Financia la elaboración de carrozas o comparsas y la calidad de su participación mediante premios dinerarios. Está dirigida a personas físicas o jurídicas mayores de edad.",
+  "paraQuien": "Personas físicas o jurídicas mayores de edad que se inscriban en la cabalgata.",
+  "cuantia": "Premio base de 300 euros para elaboración más un premio adicional de hasta 300 euros según calidad.",
+  "plazo": "Hasta el 22 de diciembre de 2026.",
+  "finSolicitud": "2026-12-22",
+  "requisitos": [
+   "Ser mayor de edad.",
+   "Presentar el modelo de inscripción y la documentación requerida en plazo.",
+   "Participar en el recorrido completo de la Cabalgata el 5 de enero de 2027.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento de illescas",
+   "cabalgata de reyes",
+   "premios",
+   "carrozas",
+   "comparsas",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:19:15.078Z"
+ },
+ "iaIntentos": 0
+}

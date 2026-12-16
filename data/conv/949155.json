@@ -1,0 +1,81 @@
+{
+ "id": "949155",
+ "slug": "acuerdo-de-la-junta-de-gobierno-local-de-fecha-15-de-diciembre-de-2026-por-el-949155",
+ "titulo": "Acuerdo de la Junta de Gobierno Local de fecha 15 de diciembre de 2026, por el que se aprueba anticipadamente la convocatoria y bases reguladoras de ayudas de apoyo al Plan de Trabajo Compartido para el año 2027",
+ "organo": "AYUNTAMIENTO DE DONOSTIA/SAN SEBASTIÁN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 850000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.donostia.eus/es/tramites/ayudas-economicas-apoyo-al-plan-de-trabajo-compartido",
+ "urlSede": "https://www.donostia.eus/es/tramites/ayudas-economicas-apoyo-al-plan-de-trabajo-compartido",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949155",
+ "documentos": [
+  {
+   "id": "1577480",
+   "nombre": "DIL_AAPTC CRITERIOS 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577480"
+  },
+  {
+   "id": "1577482",
+   "nombre": "D-26036_DIL_INT_AAPTC_oinarriak_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577482"
+  },
+  {
+   "id": "1577481",
+   "nombre": "DIL_AAPTC CRITERIOS 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577481"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:33.682Z",
+ "ia": {
+  "resumen": "Ayudas de apoyo al Plan de Trabajo Compartido convocadas por el Ayuntamiento de Donostia/San Sebastián para financiar gastos vinculados a la inserción social y necesidades básicas. Van destinadas a personas en situación de vulnerabilidad o exclusión social. Cuentan con un presupuesto total de 850.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y se encuentran en situación de vulnerabilidad o exclusión social en Donostia/San Sebastián.",
+  "cuantia": "850.000 euros, ajustándose al coste del bien o servicio y a los límites máximos establecidos en las bases.",
+  "plazo": "Del 1 de enero de 2027 al 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado/a en el municipio de Donostia-San Sebastián.",
+   "Formar parte de una unidad de convivencia.",
+   "Haber suscrito un Plan de Trabajo Compartido con el Ayuntamiento, salvo excepciones.",
+   "No disponer de medios económicos suficientes según los criterios establecidos."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "donostia",
+   "insercion social",
+   "vulnerabilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:19:24.541Z"
+ },
+ "iaIntentos": 0
+}

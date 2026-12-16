@@ -1,0 +1,81 @@
+{
+ "id": "949134",
+ "slug": "resolucion-emt-de-de-por-la-que-se-aprueba-la-convocatoria-anticipada-de-949134",
+ "titulo": "Resolución EMT/ /, de de , por la que se aprueba la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa de la Línea 2. Entidades contratantes del Programa Integral Plus para la inserción de personas",
+ "organo": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-08-02",
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 21000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9518/2113403.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949134",
+ "documentos": [
+  {
+   "id": "1577452",
+   "nombre": "SOC0292027_Integral Plus línia 2 Anticipada 2027_Esborrany2_v5_3_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577452"
+  },
+  {
+   "id": "1577451",
+   "nombre": "ES_SOC0292027_Integral_Plus_Linea_2_Anticipada_2027_Resolució definitiva.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577451"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:36.685Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a empresas, autónomos y entidades para fomentar la inserción laboral mediante contratos indefinidos a personas en situación de desempleo. Financian parte del coste salarial y de seguridad social mediante un módulo mensual de 993,49 euros para jornadas completas durante un periodo de entre 9 y 12 meses.",
+  "paraQuien": "Empresas, autónomos, sociedades civiles y entidades sin ánimo de lucro en Cataluña con establecimiento operativo.",
+  "cuantia": "993,49 euros mensuales por trabajador a jornada completa (o parte proporcional en jornada parcial), con un límite de 10 contratos por entidad.",
+  "plazo": "Desde el día siguiente a la publicación hasta el 2 de agosto de 2027 a las 15:00 horas.",
+  "finSolicitud": "2027-08-02",
+  "requisitos": [
+   "Estar seleccionado previamente por las entidades promotoras del Programa Integral Plus.",
+   "Formalizar un contrato indefinido con una duración subvencionable de entre 9 y 12 meses.",
+   "Establecer una jornada mínima de 30 horas semanales o la jornada ordinaria completa.",
+   "No tener vínculos familiares directos o de administración con la persona destinataria contratada."
+  ],
+  "tags": [
+   "empleo",
+   "contratación",
+   "autónomos",
+   "cataluña",
+   "subvención",
+   "inserción"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:19:39.362Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "949228",
+ "slug": "convocatoria-para-el-concurso-de-cartel-anunciador-del-carnaval-y-el-xxxi-949228",
+ "titulo": "CONVOCATORIA PARA EL CONCURSO DE CARTEL ANUNCIADOR DEL CARNAVAL Y EL XXXI CONCURSO DEL CARTEL ANUNCIADOR DE LAS FIESTAS DE ABRIL AÑO 2027 EN TAUSTE",
+ "organo": "AYUNTAMIENTO DE TAUSTE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-22",
+ "textoInicio": "DÍA SIGUIENTE PUBLICACIÓN BOPZ",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES243 - Zaragoza"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 875,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "BOPZ",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949228",
+ "documentos": [
+  {
+   "id": "1577656",
+   "nombre": "20261214_Resolución_RESOLUCION 2026-2359 [Resol. Alcaldia convocatoria concursos].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577656"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:16.684Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Tauste convoca concursos para la elección de los carteles anunciadores del Carnaval y de las Fiestas de Abril del año 2027. Se premian las mejores creaciones artísticas originales e inéditas con cuantías totales que ascienden a un máximo de 875 euros.",
+  "paraQuien": "Personas físicas que vivan en Tauste con una edad mínima de 6 años.",
+  "cuantia": "Premios de 100 €, 175 €, 200 € y 300 € según categoría, con un presupuesto total máximo de 875 €.",
+  "plazo": "Hasta el 22 de enero de 2027 para el Carnaval y hasta el 5 de marzo de 2027 para las Fiestas de Abril.",
+  "finSolicitud": "2027-01-22",
+  "requisitos": [
+   "Vivir en Tauste y tener al menos 6 años de edad.",
+   "Presentar obras originales, inéditas y que no hayan sido premiadas anteriormente.",
+   "Cumplir con las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento.",
+   "Formato DIN-A3 y técnica libre a todo color."
+  ],
+  "tags": [
+   "tauste",
+   "carnaval",
+   "cartel",
+   "concurso",
+   "arte",
+   "fiestas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:18:27.578Z"
+ },
+ "iaIntentos": 0
+}

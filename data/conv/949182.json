@@ -1,0 +1,79 @@
+{
+ "id": "949182",
+ "slug": "concurso-de-la-rua-de-carnestoltes-2027-949182",
+ "titulo": "Concurso de la Rua de Carnestoltes 2027",
+ "organo": "AYUNTAMIENTO DE CASTELLBISBAL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": "2027-01-25",
+ "finSolicitud": "2027-02-03",
+ "textoInicio": "De las 8:00 h del día 25/1/2027.",
+ "textoFin": "Hasta las 19:30h del día 3/2/2027.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93.2",
+   "nombre": "Otras actividades recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anunci/3866681/aprovacio-inicial-de-les-bases-reguladores-per-a-la-concessio-de-subvencions-en-regim-de-concurrencia-competitiva-del-concurs-de-la-rua-de-carnestoltes-ajuntament-de-castellbisbal",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949182",
+ "documentos": [
+  {
+   "id": "1577562",
+   "nombre": "Convocatòria_CA_Concurs_Rua_de_Carnestoltes_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577562"
+  },
+  {
+   "id": "1577561",
+   "nombre": "Convocatòria_ES_Concurs_Rua_de_Carnestoltes_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577561"
+  }
+ ],
+ "ingestadoEn": "2026-12-16T16:11:27.683Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Castellbisbal convoca subvenciones en régimen de concurrencia competitiva para financiar los premios del concurso de la Rua de Carnestoltes 2027. Va dirigido a comparsas participantes y cuenta con un presupuesto total de 1.000 euros distribuidos en premios a la mejor comparsa, accésit y mejor disfressa.",
+  "paraQuien": "Personas físicas o jurídicas que formen comparsas de al menos 8 personas para el concurso.",
+  "cuantia": "1.000,00 euros en total (primer premio de 500,00 €, accésit de 250,00 € y premio a la mejor disfressa de 250,00 €).",
+  "plazo": "Del 25 de enero al 3 de febrero de 2027.",
+  "finSolicitud": "2027-02-03",
+  "requisitos": [
+   "Ser mayor de edad (18 años) y actuar como representante legal de la comparsa.",
+   "Formar un grupo de como mínimo 8 personas inscritas como comparsa.",
+   "No estar afectado por causas de incompatibilidad o prohibición para obtener subvenciones.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Castellbisbal, la Administración y la Seguridad Social."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura",
+   "ayuntamiento",
+   "subvencion",
+   "barcelona",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-16T16:19:01.056Z"
+ },
+ "iaIntentos": 0
+}
