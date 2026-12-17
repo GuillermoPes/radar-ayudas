@@ -54,6 +54,29 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:35.691Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Provincial de Palencia financia pequeñas obras y reparaciones de emergencia en los sistemas de abastecimiento de agua en alta. Está dirigida a municipios, mancomunidades y entidades locales menores de la provincia con menos de 20.000 habitantes. La cuantía máxima es de hasta 20.000 euros para ayuntamientos y entidades menores, y de 25.000 euros para mancomunidades, sin superar el 80% del presupuesto.",
+  "paraQuien": "Municipios, mancomunidades y entidades locales menores de la provincia de Palencia con población inferior a 20.000 habitantes.",
+  "cuantia": "Hasta el 80% del presupuesto de la inversión aceptada, con un límite máximo de 20.000 euros por expediente para ayuntamientos y entidades locales menores, y de 25.000 euros para mancomunidades.",
+  "plazo": "Dos meses desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a municipios, mancomunidades o entidades locales menores de la provincia de Palencia con menos de 20.000 habitantes.",
+   "Garantizar el control de los consumos de agua potable en la localidad donde se solicita la ayuda.",
+   "Disponer de la financiación necesaria para realizar la actuación y acreditar la existencia de crédito adecuado y suficiente.",
+   "Contar con una Ordenanza fiscal reguladora del servicio de abastecimiento con tarifa vinculada al consumo efectivo."
+  ],
+  "tags": [
+   "agua",
+   "ciclo hidraulico",
+   "palencia",
+   "emergencia",
+   "abastecimiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-17T11:59:34.619Z"
+ },
  "iaIntentos": 0
 }

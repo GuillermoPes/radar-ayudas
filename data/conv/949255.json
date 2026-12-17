@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:11.699Z",
- "ia": null,
+ "ia": {
+  "resumen": "La Universitat Jaume I convoca dos becas de iniciación a la investigación vinculadas al proyecto de modelado predictivo de fallos de rescate en pacientes postquirúrgicos. Ofrece formación supervisada de 15 horas semanales durante 3 meses con una retribución bruta de 357 euros mensuales.",
+  "paraQuien": "Estudiantes de grado en enfermería o del máster en enfermería de urgencias, emergencias y cuidados críticos de la Universitat Jaume I.",
+  "cuantia": "357 euros brutos mensuales por una duración prevista de 3 meses, con un importe global de 2.234 euros.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente de la publicación del extracto de la convocatoria en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el Grado en Enfermería (habiendo superado al menos el 50% de los créditos y sin finalizar todos) o en el Máster en Enfermería de Urgencias, Emergencias y Cuidados Críticos de la Universitat Jaume I.",
+   "Poseer la nacionalidad española, ser nacional de un Estado miembro de la Unión Europea o de otro país con permiso de residencia o estudios en vigor en España.",
+   "Disponer de un cuenta corporativa de la Universitat Jaume I y de firma electrónica o DNI electrónico.",
+   "Cumplir las incompatibilidades establecidas, no manteniendo relación laboral con la universidad ni otra beca financiada con fondos públicos o privados."
+  ],
+  "tags": [
+   "investigación",
+   "universidad",
+   "enfermería",
+   "beca",
+   "salud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-17T11:59:21.527Z"
+ },
  "iaIntentos": 1
 }

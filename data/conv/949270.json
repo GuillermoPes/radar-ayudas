@@ -36,7 +36,13 @@
  "urlBases": "https://www.unia.es/bounia",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949270",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1577749",
+   "nombre": "report_07.1.- Conv Agitacion cientifica CSIC 2026-27 v.Informada - revisada.DEF.docx.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577749"
+  }
+ ],
  "ingestadoEn": "2026-12-16T16:11:08.885Z",
  "ia": {
   "resumen": "La Universidad Internacional de Andalucía convoca ayudas para la creación e investigación en el marco de las residencias científico-artísticas del programa Agitación Científica 2026-2027. Cuenta con un presupuesto total de 18.000 euros destinado a PYMEs y personas físicas que desarrollan actividad económica.",

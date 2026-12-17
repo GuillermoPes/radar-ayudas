@@ -1,0 +1,77 @@
+{
+ "id": "949279",
+ "slug": "orden-de-convocatoria-de-becas-de-excel-acad-26-27-inicio-univ-949279",
+ "titulo": "Orden de Convocatoria de Becas de Excel. Acad. 26-27. INICIO. Univ.",
+ "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A PARTIR DEL DÍA SIGUIENTE DE LA PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "textoFin": "15 DÍAS HÁBILES A PARTIR DEL DÍA SIGUIENTE DE LA PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 2249100,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/bocm-20240520-20",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949279",
+ "documentos": [
+  {
+   "id": "1577864",
+   "nombre": "Otros documentos  Modificación BBRR Orden 1451-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577864"
+  },
+  {
+   "id": "1577863",
+   "nombre": "Texto Convocatoria BDNS  Anonimizada_Orden 5831_Excelencia_26_27 con formularios.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577863"
+  }
+ ],
+ "ingestadoEn": "2026-12-17T11:49:09.903Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia becas de excelencia académica y académica-deportiva para cursar estudios superiores en la Comunidad de Madrid. Está dirigida a estudiantes que destacan en su rendimiento académico y méritos deportivos. El presupuesto total asciende a 2.249.100 euros.",
+  "paraQuien": "Estudiantes universitarios y de centros superiores de enseñanzas artísticas en la Comunidad de Madrid con méritos académicos y deportivos.",
+  "cuantia": "2.249.100 euros de presupuesto total.",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir al menos uno de los requisitos de carácter deportivo en los 12 meses anteriores a la convocatoria.",
+   "Estar en posesión de la licencia federativa vigente expedida u homologada por una federación deportiva madrileña.",
+   "No estar cumpliendo sanción firme de carácter grave o muy grave en materia deportiva.",
+   "Acreditar el cumplimiento mediante el certificado oficial correspondiente de la federación."
+  ],
+  "tags": [
+   "becas",
+   "educacion",
+   "deporte",
+   "madrid",
+   "universidad",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-17T11:58:24.379Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,75 @@
+{
+ "id": "949287",
+ "slug": "bases-reguladoras-del-programa-de-ayudas-economicas-para-la-adquisicion-de-949287",
+ "titulo": "Bases reguladoras del programa de ayudas económicas para la adquisición de regalos de Navidad 2026.",
+ "organo": "AYUNTAMIENTO DE ORTIGUEIRA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": "2026-12-15",
+ "finSolicitud": null,
+ "textoInicio": "Desde el día seguinte a la publicación de las bases el BOP A Coruña",
+ "textoFin": "Diez días hábiles, a contar desde el día seguiente a la publicación de las bases en el BOP A Coruña",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://ortigueira.sedelectronica.es/preview-document/817d956a-8b71-4862-9846-30a59bd5cfe7/",
+ "urlSede": "https://ortigueira.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949287",
+ "documentos": [
+  {
+   "id": "1577879",
+   "nombre": "BASES AGASALLOS DE NADAL 2026 MODIFICADASspa.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577879"
+  },
+  {
+   "id": "1577878",
+   "nombre": "BASES AGASALLOS DE NADAL 2026 MODIFICADAS.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577878"
+  }
+ ],
+ "ingestadoEn": "2026-12-17T11:49:05.218Z",
+ "ia": {
+  "resumen": "Programa de ayudas económicas del Ayuntamiento de Ortigueira destinado a financiar la adquisición de regalos de Navidad. Cuenta con un presupuesto total de 3.000 euros y está dirigido a personas físicas que no desarrollan actividad económica en el sector del comercio al por menor en Galicia.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "3000 euros",
+  "plazo": "Diez días hábiles, a contar desde el día siguiente a la publicación de las bases en el BOP A Coruña.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica",
+   "Pertenecer al sector de comercio al por menor",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "ortigueira",
+   "navidad",
+   "ayudas",
+   "galicia",
+   "comercio"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-17T11:56:54.552Z"
+ },
+ "iaIntentos": 0
+}

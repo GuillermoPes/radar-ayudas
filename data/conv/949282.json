@@ -1,0 +1,77 @@
+{
+ "id": "949282",
+ "slug": "orden-de-convocatoria-becas-excel-acad-26-27-matric-eeaas-949282",
+ "titulo": "Orden de Convocatoria Becas Excel. Acad. 26-27. MATRIC. EEAAs.",
+ "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A PARTIR DEL DÍA SIGUIENTE DE LA PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "textoFin": "15 DÍAS HÁBILES A PARTIR DEL DÍA SIGUIENTE DE LA PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 8400,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/bocm-20240520-20",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949282",
+ "documentos": [
+  {
+   "id": "1577870",
+   "nombre": "Otros documentos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577870"
+  },
+  {
+   "id": "1577869",
+   "nombre": "Texto Convocatoria BDNS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577869"
+  }
+ ],
+ "ingestadoEn": "2026-12-17T11:49:06.888Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Comunidad de Madrid ofrece becas de excelencia académica y académica-deportiva para cursar estudios en universidades y centros superiores de enseñanzas artísticas. Modifica los requisitos deportivos para facilitar el acceso a los estudiantes de alto nivel y deporte de competición.",
+  "paraQuien": "Estudiantes universitarios y de centros superiores de enseñanzas artísticas en la Comunidad de Madrid que destaquen por su rendimiento académico o méritos deportivos.",
+  "cuantia": "Presupuesto total de la convocatoria: 8400 euros.",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos de carácter deportivo obtenidos en los 12 meses anteriores a la publicación.",
+   "Estar en posesión de la licencia federativa vigente expedida por una federación deportiva madrileña u homologada.",
+   "No estar cumpliendo sanción firme de carácter grave o muy grave en materia deportiva.",
+   "Acreditar el cumplimiento mediante el certificado de la federación competente."
+  ],
+  "tags": [
+   "becas",
+   "educacion",
+   "deporte",
+   "madrid",
+   "universidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-17T11:58:10.601Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,87 @@
+{
+ "id": "949286",
+ "slug": "exp-9689-2026-convocatoria-para-la-concesion-en-regimen-de-concurrencia-949286",
+ "titulo": "EXP. 9689/2026.- CONVOCATORIA PARA LA CONCESIÓN, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DE LOS PREMIOS DEL X CERTAMEN LITERARIO JUVENIL \"VILLA DE ALMORADÍ\", ANUALIDAD 2026.",
+ "organo": "AYUNTAMIENTO DE ALMORADÍ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación del extracto de la convocatoria en el B.O.P. de Alicante.",
+ "textoFin": "Finalizará el 23 de diciembre de 2026.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90.3",
+   "nombre": "Actividades de apoyo a la creación artística y a las artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 800,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://almoradi.sedelectronica.es/board/",
+ "urlSede": "www.almoradi.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949286",
+ "documentos": [
+  {
+   "id": "1577880",
+   "nombre": "DECRETO1 2026-4417 [Resolución PR_2026_4539 - Aprobación convocatoria premio X Certamen literario juvenil Villa de Almoradí].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577880"
+  },
+  {
+   "id": "1577883",
+   "nombre": "Bases reguladoras concesion premios certamen literario juvenil Villa de Almoradi.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577883"
+  },
+  {
+   "id": "1577882",
+   "nombre": "Anexo I solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577882"
+  },
+  {
+   "id": "1577881",
+   "nombre": "DECRETO1 2026-4543 [Resolución PR_2026_4698 - Rectificación fecha finalización plazo presentación].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577881"
+  }
+ ],
+ "ingestadoEn": "2026-12-17T11:49:05.888Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Almoradí convoca el X Certamen Literario Juvenil \"Villa de Almoradí\" para fomentar la creatividad literaria entre los jóvenes. Financia un primer premio de 500 euros y un accésit de 300 euros dirigidos a personas físicas de entre 15 y 21 años.",
+  "paraQuien": "Personas de entre 15 y 21 años naturales o residentes en la Comunidad Valenciana.",
+  "cuantia": "Primer Premio de 500 euros y diploma; Accésit de 300 euros y diploma.",
+  "plazo": "Hasta el 23 de diciembre de 2026.",
+  "finSolicitud": "2026-12-23",
+  "requisitos": [
+   "Tener una edad comprendida entre los 15 y los 21 años y ser natural o residente en la Comunidad Valenciana.",
+   "Presentar una obra literaria original, inédita y en lengua castellana con forma de ensayo, relato o cuento.",
+   "La extensión máxima de la obra debe ser de 3 folios A4.",
+   "Aportar fotocopia del documento de identidad y las declaraciones responsables requeridas."
+  ],
+  "tags": [
+   "premio literario",
+   "juventud",
+   "cultura",
+   "relato corto",
+   "almoradi",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-17T11:57:06.370Z"
+ },
+ "iaIntentos": 0
+}
