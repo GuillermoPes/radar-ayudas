@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-10T21:07:19.800Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria premia trebos de estudiantes sobre retos sociales en centros de secundaria de la Comunitat Valenciana, financiando hasta 3.900 euros en total. Otorga dotaciones de material y gratificaciones económicas a equipos, estudiantes y tutores.",
+  "paraQuien": "Estudiantado de secundaria y centros educativos de la Comunitat Valenciana.",
+  "cuantia": "Importe total de 3.900 euros distribuido en premios que incluyen hasta 500 euros en material para el centro, 500 euros para el equipo de estudiantes y 300 euros para el tutor.",
+  "plazo": "Desde el 17 de diciembre de 2026 hasta el 5 de marzo de 2027.",
+  "finSolicitud": "2027-03-05",
+  "requisitos": [
+   "Equipos formados por cuatro o más estudiantes de centros de secundaria de la Comunitat Valenciana.",
+   "Trabajos tutorizados por profesorado del centro.",
+   "Presentación de la solicitud y el proyecto a través del Registro Electrónico de la Universitat de València."
+  ],
+  "tags": [
+   "educación",
+   "ciencias sociales",
+   "premios",
+   "universitat de valència",
+   "estudiantes",
+   "comunitat valenciana"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-17T18:00:01.860Z"
+ },
  "iaIntentos": 2
 }

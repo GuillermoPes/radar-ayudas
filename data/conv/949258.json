@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:10.695Z",
- "ia": null,
+ "ia": {
+  "resumen": "Convocatoria de una beca de iniciación a la investigación vinculada al proyecto de gestión y tratamiento de residuos sólidos urbanos en la Universitat Jaume I. Financia la formación supervisada y colaboración en tareas de investigación con una duración prevista de 5 meses. Está dirigida a estudiantes que cumplan los requisitos académicos establecidos.",
+  "paraQuien": "Estudiantes de la Universitat Jaume I del Máster en Eficiencia Energética y Sostenibilidad.",
+  "cuantia": "500 euros mensuales brutos, con un importe global de 2.569 euros.",
+  "plazo": "Diez días a contar desde el día siguiente de la publicación en el Diari Oficial de la Generalitat Valenciana.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el Máster en Eficiencia Energética y Sostenibilidad de la Universitat Jaume I y no haber superado todos los créditos de la titulación.",
+   "Poseer la nacionalidad española, ser nacional de un estado miembro de la UE o de otro país con permiso de residencia o estudios en España.",
+   "No mantener una relación laboral con la Universitat Jaume I.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social según la legislación aplicable."
+  ],
+  "tags": [
+   "beca",
+   "investigacion",
+   "universidad",
+   "residuos",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-17T18:00:05.884Z"
+ },
  "iaIntentos": 2
 }
