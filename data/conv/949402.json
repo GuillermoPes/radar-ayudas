@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-18T11:31:14.057Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria financia los premios y accésits del X Concurso Drag Queen 'La + Queen' de Valdepeñas para reconocer actuaciones artísticas de temática libre. Está dirigida a personas físicas o jurídicas que no desarrollan actividad económica y cuenta con un presupuesto total de 4.350 euros.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica.",
+  "cuantia": "Premios de 1.400, 1.100, 800 y 300 euros, más un accésit de 150 euros para los participantes no ganadores.",
+  "plazo": "Hasta el 25 de enero de 2027.",
+  "finSolicitud": "2027-01-25",
+  "requisitos": [
+   "Ser mayor de edad, bailarines y ayudantes inclusive.",
+   "Inscribirse por correo electrónico a galadrag@valdepenas.es aportando la hoja de inscripción y datos requeridos.",
+   "Aportar vídeo de actuación previa de unos 2 minutos si es la primera vez que participa.",
+   "Aportar la música de la presentación en formato MP3 o vídeo en alta calidad con una duración máxima de 5 minutos."
+  ],
+  "tags": [
+   "cultura",
+   "concurso",
+   "drag queen",
+   "valdepeñas",
+   "espectáculo",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T17:49:46.759Z"
+ },
  "iaIntentos": 0
 }

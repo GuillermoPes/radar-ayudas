@@ -53,6 +53,29 @@
   }
  ],
  "ingestadoEn": "2026-12-18T11:30:29.052Z",
- "ia": null,
+ "ia": {
+  "resumen": "Programa de ayudas para la promoción de vivienda accesible en Galicia, con una dotación plurianual de 26.685.200 euros. Financia la construcción, rehabilitación o promoción de viviendas destinadas al alquiler accesible, cesión de uso o compravenda para empresas, autónomos y entidades públicas o privadas. La cuantía varía en función de la modalidad, superficie útil y zona territorial, aplicando límites por metro cuadrado.",
+  "paraQuien": "PYMES y personas físicas que desarrollan actividad económica, grandes empresas, personas jurídicas sin actividad económica y administraciones públicas.",
+  "cuantia": "26.685.200 euros en total, con importes máximos por metro cuadrado de superficie útil según la modalidad (por ejemplo, desde 50 hasta 1.000 euros por metro cuadrado dependiendo de la zona y el régimen de protección).",
+  "plazo": "Desde el 11 de enero de 2027 hasta el 15 de octubre de 2027.",
+  "finSolicitud": "2027-10-15",
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias estatales y autonómicas, y con la Seguridad Social.",
+   "Las viviendas promovidas deben quedar sometidas a un régimen de protección de carácter permanente o por el plazo mínimo establecido.",
+   "Cumplir con la normativa de habitabilidad y accesibilidad aplicable en Galicia.",
+   "Presentar la solicitud de forma obligatoria por medios electrónicos a través de la sede electrónica de la Xunta de Galicia."
+  ],
+  "tags": [
+   "vivienda",
+   "galicia",
+   "alquiler",
+   "construccion",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T17:49:12.649Z"
+ },
  "iaIntentos": 0
 }
