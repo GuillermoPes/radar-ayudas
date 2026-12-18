@@ -1,0 +1,80 @@
+{
+ "id": "949585",
+ "slug": "bases-y-convocatoria-de-ayudas-adquisicion-libros-de-texto-y-material-escolar-949585",
+ "titulo": "BASES Y CONVOCATORIA DE AYUDAS ADQUISICIÓN LIBROS DE TEXTO Y MATERIAL ESCOLAR 2026_27",
+ "organo": "AYUNTAMIENTO DE VILLADANGOS DEL PÁRAMO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día después de publicación del extracto de la convocatoria en Boletín Oficial  Provincia León",
+ "textoFin": "20 días hábiles a contar desde el día siguiente a publicación en BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES413 - León"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 36516.93,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.aytovilladangosdelparamo.es",
+ "urlSede": "villadangosdelparamo.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949585",
+ "documentos": [
+  {
+   "id": "1578640",
+   "nombre": "20261217_Otros_2. BASES Y CONVOCATORIA AYUDAS ADQUISICIÓN LIBROS DE TEXTO Y MATERIAL ESCOLAR CURSO 2026-27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578640"
+  },
+  {
+   "id": "1578663",
+   "nombre": "DECLARACIÓN RESPONSABLE.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578663"
+  },
+  {
+   "id": "1578659",
+   "nombre": "SOLICITUD AYUDAS LIBROS Y MATERIAL ESCOLAR.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578659"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:19.461Z",
+ "ia": {
+  "resumen": "Ayuntamiento de Villadangos del Páramo convoca ayudas para la adquisición de libros de texto y material escolar para el curso 2026-2027. Va dirigido a familias con alumnos en enseñanzas obligatorias y Bachillerato bajo determinados requisitos. La cuantía máxima es de 250 euros por hijo.",
+  "paraQuien": "Progenitores o tutores de alumnos en educación infantil, primaria, secundaria y bachillerato.",
+  "cuantia": "Hasta 250 euros por hijo y curso escolar.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronados en el municipio con una antigüedad mínima de 6 meses (excepto si el alumno está matriculado en el C.P. Santiago Apóstol).",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social.",
+   "Presentar la solicitud en modelo normalizado junto con la factura y certificado de matriculación."
+  ],
+  "tags": [
+   "educacion",
+   "material escolar",
+   "libros de texto",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:52:02.804Z"
+ },
+ "iaIntentos": 0
+}

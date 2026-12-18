@@ -5,7 +5,7 @@
  "organo": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-14",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-18",
  "finSolicitud": "2027-12-31",
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": null,
@@ -38,39 +38,39 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948378",
  "documentos": [
   {
-   "id": "1575601",
+   "id": "1577933",
    "nombre": "RESOLUCIÓ PLA ASSEGURANCES.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575601"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577933"
   },
   {
-   "id": "1575600",
+   "id": "1577932",
    "nombre": "RESOLUCIÓN PLAN DE SEGUROS.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575600"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577932"
   }
  ],
  "ingestadoEn": "2026-12-14T23:03:33.640Z",
  "ia": {
-  "resumen": "Ayudas destinadas a fomentar el uso de seguros agrarios en Cataluña mediante el pago de una parte del coste de las primas de las pólizas suscritas. La convocatoria cuenta con un presupuesto total de 8.960.000 euros para las líneas del plan anual no cubiertas previamente. Está dirigida a pymes y personas físicas que desarrollan actividad económica en el sector agrícola, ganadero, forestal y acuícola.",
-  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica agraria, ganadera, forestal o acuícola en Cataluña.",
-  "cuantia": "Hasta el 75% sobre la prima comercial base neta según la línea y perfil del beneficiario, con un presupuesto total de 8.960.000 euros.",
-  "plazo": "El establecido en el periodo de subscripción de cada línea de seguro del Plan anual.",
+  "resumen": "Estas ayudas financian parte del coste de las primas de seguros agrarios, forestales y acuícolas en Cataluña. Están dirigidas a pymes y personas físicas que desarrollan actividad económica en el sector agrícola. El presupuesto total de la convocatoria asciende a 8.960.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector agrario en Cataluña.",
+  "cuantia": "Hasta el 75% de la prima comercial base neta según el tipo de beneficiario y línea.",
+  "plazo": "Del 18 de diciembre de 2026 al 31 de diciembre de 2027.",
   "finSolicitud": "2027-12-31",
   "requisitos": [
-   "Formalizar correctamente la póliza dentro del periodo de subscripción establecido.",
-   "Cumplir los requisitos para obtener la condición de persona beneficiaria establecidos en las bases reguladoras.",
-   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+   "Formalizar correctamente la póliza dentro del período de suscripción establecido.",
+   "Cumplir los requisitos de la condición de persona beneficiaria según las bases reguladoras.",
+   "Subscribir seguros correspondientes a las líneas del Plan anual de seguros agrarios 2026."
   ],
   "tags": [
    "seguros agrarios",
    "agricultura",
-   "ganadería",
-   "subvención",
    "cataluña",
-   "pymes"
+   "subvención",
+   "pymes",
+   "ganadería"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-14T23:09:39.428Z"
+  "generadoEn": "2026-12-18T11:50:51.971Z"
  },
  "iaIntentos": 0
 }

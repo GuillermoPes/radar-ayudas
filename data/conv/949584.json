@@ -1,0 +1,76 @@
+{
+ "id": "949584",
+ "slug": "31-concurso-de-cuentos-y-naraccion-breve-victor-alari-2027-949584",
+ "titulo": "31º CONCURSO DE CUENTOS Y NARACCIÓN BREVE VÍCTOR ALARI 2027",
+ "organo": "AYUNTAMIENTO DE CUBELLES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2026-12-28",
+ "finSolicitud": "2027-03-12",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 3840,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.radiocubelles.cat/cp/concurs-de-contes-victor-alari/",
+ "urlSede": "https://ovac.cubelles.cat/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949584",
+ "documentos": [
+  {
+   "id": "1578664",
+   "nombre": "Extracte bases premios Alari 2027_cat.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578664"
+  },
+  {
+   "id": "1578662",
+   "nombre": "Extracto bases premios Alari 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578662"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:20.068Z",
+ "ia": {
+  "resumen": "Convocatoria del 31º Concurso de Cuentos y Narración Breve Víctor Alari 2027 del Ayuntamiento de Cubelles para estimular la creación literaria en catalán. Otorga premios económicos repartidos en varias categorías infantiles, juveniles y de adultos, con un presupuesto total de 3.840 euros. Dirigido a personas físicas a partir de 9 años.",
+  "paraQuien": "Personas físicas a partir de 9 años que cumplan los requisitos de participación.",
+  "cuantia": "Importe total máximo de 3.840,00 euros con premios específicos por categoría.",
+  "plazo": "Hasta el 12 de marzo de 2027.",
+  "finSolicitud": "2027-03-12",
+  "requisitos": [
+   "Tener a partir de 9 años de edad.",
+   "Haber participado previamente en el concurso.",
+   "Presentar obras de creación literaria en lengua catalana."
+  ],
+  "tags": [
+   "cultura",
+   "premios literarios",
+   "catalán",
+   "narrativa",
+   "poesía",
+   "ayuntamiento de cubelles"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:41:36.744Z"
+ },
+ "iaIntentos": 0
+}

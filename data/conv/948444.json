@@ -5,7 +5,7 @@
  "organo": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-14",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-18",
  "finSolicitud": "2027-01-28",
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": null,
@@ -38,39 +38,38 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948444",
  "documentos": [
   {
-   "id": "1575758",
+   "id": "1577919",
    "nombre": "4446C26_Convocatoria_INDOVIG_2026__CAT 1_CA.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575758"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577919"
   },
   {
-   "id": "1575757",
+   "id": "1577918",
    "nombre": "4446C26_Convocatoria_INDOVIG_2026__ES.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1575757"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577918"
   }
  ],
  "ingestadoEn": "2026-12-14T23:03:20.641Z",
  "ia": {
-  "resumen": "Ayuda para financiar proyectos de innovación orientados a la mejora de la calidad docente en materia de violencia de género con capacidad transformadora. Destinada a personas jurídicas que no desarrollan actividad económica en Cataluña. El importe máximo es de 12.000 euros por entidad.",
+  "resumen": "Esta ayuda financia proyectos de innovación orientados a la mejora de la calidad docente en materia de violencia de género. Está dirigida a entidades que cumplen los requisitos específicos y ofrece un importe máximo por beneficiario.",
   "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
   "cuantia": "Importe máximo de 12.000 euros por entidad beneficiaria.",
-  "plazo": "Desde el día siguiente de la publicación en el Diari Oficial de la Generalitat de Catalunya hasta el 28 de enero de 2027 a las 14.00 h.",
+  "plazo": "Del 18 de diciembre de 2026 hasta el 28 de enero de 2027 a las 14:00 horas.",
   "finSolicitud": "2027-01-28",
   "requisitos": [
-   "Estar en posesión de los requisitos para obtener la condición de entidad beneficiaria según las bases reguladoras.",
-   "Presentar la solicitud de manera telemática en la Sede electrónica.",
-   "Aportar el impreso de solicitud normalizado junto con la memoria descriptiva de los proyectos de innovación.",
-   "Ejecutar las actividades en el plazo de 18 meses a contar desde la notificación de la resolución de concesión."
+   "Estar en posesión de los requisitos para obtener la condición de entidad beneficiaria.",
+   "Presentar el formulario de solicitud normalizado junto con la memoria descriptiva del proyecto.",
+   "Realizar la presentación de forma telemática a través de la Seu electrònica."
   ],
   "tags": [
-   "innovacion",
-   "educacion",
-   "violencia de genero",
-   "cataluna",
-   "subvencion"
+   "innovación docente",
+   "violencia de género",
+   "subvención",
+   "cataluña",
+   "agaur"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-14T23:08:33.009Z"
+  "generadoEn": "2026-12-18T11:50:46.618Z"
  },
  "iaIntentos": 0
 }

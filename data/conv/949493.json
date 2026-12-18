@@ -1,0 +1,79 @@
+{
+ "id": "949493",
+ "slug": "acuerdo-de-la-junta-de-gobierno-local-de-fecha-16-de-diciembre-de-2026-por-la-949493",
+ "titulo": "ACUERDO DE LA JUNTA DE GOBIERNO LOCAL, DE FECHA 16 DE DICIEMBRE DE 2026, POR LA CUAL SE APRUEBA LA SEGUNDA CONVOCATORIA DE LOS PREMIOS PARTICIPACION EN ACTOS 2026",
+ "organo": "AYUNTAMIENTO DE DELTEBRE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-08",
+ "textoInicio": "El dia següent de la publicació d’aquesta convocatòria",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2350,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/bopt/web/anuncio/279923/modificacio-de-les-bases-reguladores-dels-premis-de-participacio-en-actes-aprovacio-definitiva-ajuntament-deltebre",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949493",
+ "documentos": [
+  {
+   "id": "1578471",
+   "nombre": "2a Convocatòria Premis Participació en Actes 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578471"
+  },
+  {
+   "id": "1578470",
+   "nombre": "2a Convocatòria Premis Participació en Actes 2026.ca.es.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578470"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:40.073Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Deltebre premia la participación de entidades y asociaciones sin ánimo de lucro en actos municipales celebrados durante el año 2026. Financia con cuantías específicas según el tipo de evento en el que se participe, contando con un presupuesto total de 2.350 euros.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro con sede social o delegación en Deltebre.",
+  "cuantia": "Variable según la actividad (entre 50 y 150 euros por actividad), con un presupuesto total máximo de 2.350 euros.",
+  "plazo": "Hasta el 8 de enero de 2027.",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Estar inscritas en el Registro de Entidades del Municipio de Deltebre.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Haber participado en los actos organizados por el Ayuntamiento de Deltebre indicados en la convocatoria."
+  ],
+  "tags": [
+   "deltebre",
+   "asociaciones",
+   "cultura",
+   "subvencion",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:46:21.498Z"
+ },
+ "iaIntentos": 0
+}

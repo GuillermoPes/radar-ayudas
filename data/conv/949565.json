@@ -1,0 +1,76 @@
+{
+ "id": "949565",
+ "slug": "convocatoria-de-subvenciones-destinadas-a-estudiantes-con-domicilio-en-la-949565",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES, DESTINADAS A ESTUDIANTES CON DOMICILIO EN LA VICTORIA DE ACENTEJO PARA ESTUDIOS DURANTE EL CURSO ESCOLAR 2026/2027.",
+ "organo": "AYUNTAMIENTO DE LA VICTORIA DE ACENTEJO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente de la publicación en el Boletín Oficial de la Provincia ",
+ "textoFin": "QUINCE DÍAS HÁBILES",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES709 - Tenerife"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 45000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "lavictoriadeacentejo.es",
+ "urlSede": "sede.lavictoriadeacentejo.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949565",
+ "documentos": [
+  {
+   "id": "1578628",
+   "nombre": "ANEXOS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578628"
+  },
+  {
+   "id": "1578627",
+   "nombre": "Decreto.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578627"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:24.058Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de La Victoria de Acentejo destinada a estudiantes para el curso escolar 2026/2027. Cuenta con un presupuesto total de 45.000 euros para financiar gastos de formación y estudios.",
+  "paraQuien": "Estudiantes con domicilio en La Victoria de Acentejo.",
+  "cuantia": "45.000 euros de presupuesto total.",
+  "plazo": "Quince días hábiles a partir del día siguiente de la publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado y tener domicilio en La Victoria de Acentejo.",
+   "Estar matriculado en estudios universitarios, ciclos formativos, escuelas oficiales de idiomas o modalidades de bachillerato no disponibles en el IES del municipio.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en ninguna de las prohibiciones para obtener subvenciones según la normativa aplicable."
+  ],
+  "tags": [
+   "educación",
+   "becas",
+   "ayudas estudiantes",
+   "la victoria de acentejo",
+   "curso 2026-2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:52:20.706Z"
+ },
+ "iaIntentos": 0
+}

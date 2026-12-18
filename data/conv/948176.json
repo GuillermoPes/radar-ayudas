@@ -5,9 +5,9 @@
  "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-11",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-18",
  "finSolicitud": "2027-01-29",
- "textoInicio": "Desde el día siguiente a la publicación de la resolución en el BOIB.",
+ "textoInicio": null,
  "textoFin": null,
  "abierto": false,
  "beneficiarios": [
@@ -50,28 +50,27 @@
  ],
  "ingestadoEn": "2026-12-11T22:13:12.455Z",
  "ia": {
-  "resumen": "Estas ayudas están destinadas a compensar el sobrecoste del transporte de insumos y productos del sector agrario en las Illes Balears derivado de la guerra en Oriente Medio. Financian el transporte de materias primas agrarias y la comercialización de determinados productos locales mediante un presupuesto máximo de 1.000.000 euros.",
-  "paraQuien": "Titulares de explotaciones agrarias y comercializadores del sector agrario en las Illes Balears.",
-  "cuantia": "Importe máximo de 1.000.000,00 euros para la convocatoria, con un mínimo de 500 euros por beneficiario y límites según el tipo de ayuda (hasta 50.000 o 300.000 euros).",
-  "plazo": "Desde el día siguiente a la publicación en el BOIB hasta el 29 de enero de 2027.",
+  "resumen": "Ayudas de minimis destinadas a compensar el sobrecoste del transporte de insumos y productos del sector agrario en las Illes Balears derivado de la guerra en Oriente Medio. Financia mediante módulos y costes unitarios a los productores agrarios y comercializadores de determinados productos. El presupuesto total de la convocatoria es de 300.000 euros.",
+  "paraQuien": "Titulares de explotaciones agrarias inscritas en el REA y comercializadores en las Illes Balears.",
+  "cuantia": "Importe máximo de la convocatoria de 300.000 euros, con un importe mínimo de 500 euros por beneficiario y límites máximos por ayuda según tipología.",
+  "plazo": "Desde el 18 de diciembre de 2026 hasta el 29 de enero de 2027.",
   "finSolicitud": "2027-01-29",
   "requisitos": [
    "Ser titular de una explotación agraria inscrita en el Registro Autonómico d'Explotacions Agrícoles (REA).",
+   "Cumplir los requisitos específicos de producción o comercialización establecidos para cada línea.",
    "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
-   "Para comercializadores, ser persona jurídica comercializadora de garrova o leche de vaca producidas en las Illes Balears en 2026.",
-   "Cumplir con los límites de las ayudas de minimis."
+   "No incurrir en ninguna de las prohibiciones establecidas en la normativa general de subvenciones."
   ],
   "tags": [
    "agricultura",
    "transporte",
    "illes balears",
-   "subvencion",
-   "minimis",
-   "ganaderia"
+   "ayudas",
+   "minimis"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-11T22:17:34.486Z"
+  "generadoEn": "2026-12-18T11:51:02.245Z"
  },
  "iaIntentos": 0
 }

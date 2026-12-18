@@ -1,0 +1,72 @@
+{
+ "id": "949401",
+ "slug": "resolucion-de-16-12-2026-subvenciones-eell-2027-mantenimiento-de-plazas-y-949401",
+ "titulo": "Resolución de 16/12/2026: subvenciones EELL 2027 mantenimiento de plazas y desarrollo de programas y proyectos de atención a personas mayores",
+ "organo": "DIRECCIÓN GENERAL DE MAYORES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente a su publicación en el DOCM",
+ "textoFin": "10 días hábiles a partir del día siguiente a su publicación en el DOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 23600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm--jccm--es.insuit.net/docm/detalleDocumento.do?idDisposicion=1749449285652610092",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949401",
+ "documentos": [
+  {
+   "id": "1578395",
+   "nombre": "RESOLUCIÓN CONVOCATORIA MAYORES EE.LL 2027_200735.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578395"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:15.053Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia el mantenimiento de plazas en residencias y centros de día, así como programas y proyectos de atención a personas mayores en Castilla-La Mancha. Está dirigida a entidades locales y cuenta con un presupuesto total de 23.600.000 euros. Las cuantías varían según la línea y el tipo de servicio o proyecto.",
+  "paraQuien": "Entidades locales de ámbito territorial inferior al municipio, municipios, mancomunidades y agrupaciones municipales.",
+  "cuantia": "Máximo de 23.600.000 euros en total; importes individualizados según tipo de plaza o proyecto (hasta 2.000.000 de euros por proyecto).",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación de esta convocatoria en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar debidamente autorizado el centro donde se realicen las actuaciones y en funcionamiento en el ejercicio anterior.",
+   "Hallarse al corriente de obligaciones tributarias, frente a la Seguridad Social y de pago por reintegro de subvenciones.",
+   "Disponer de plan de prevención de riesgos laborales cuando proceda y no haber sido sancionado por faltas muy graves.",
+   "Obtener una puntuación mínima de 15 puntos en los criterios de valoración."
+  ],
+  "tags": [
+   "mayores",
+   "castilla la mancha",
+   "residencias",
+   "centros de dia",
+   "ayuntamientos",
+   "servicios sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:58:34.857Z"
+ },
+ "iaIntentos": 0
+}

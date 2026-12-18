@@ -1,0 +1,77 @@
+{
+ "id": "949435",
+ "slug": "resolucion-emt-de-de-2026-por-la-que-se-abre-la-convocatoria-anticipada-para-el-949435",
+ "titulo": "Resolución EMT/ /,de de 2026, por la que se abre la convocatoria anticipada para el año 2027 de ayudas y becas a las personas trabajadoras desempleadas que participan en acciones de formación profesional para el empleo promovidas por",
+ "organo": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-07-30",
+ "textoInicio": null,
+ "textoFin": "30 de noviembre de 2021",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 3000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9024/1996318.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949435",
+ "documentos": [
+  {
+   "id": "1578335",
+   "nombre": "SOC0452027 Ajuts i beques Anticipada 2027_Resolució definitiva_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578335"
+  },
+  {
+   "id": "1578334",
+   "nombre": "ES_SOC0452027_Ayudas_y_becas_2027_Resolució definitiva_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578334"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:54.059Z",
+ "ia": {
+  "resumen": "Convocatoria de ajuts y becas del Servicio Público de Empleo de Cataluña dirigida a personas trabajadoras desempleadas para financiar gastos de transporte, manutención, alojamiento o conciliación durante su participación en acciones de formación profesional para el empleo. La cuantía total máxima de la convocatoria asciende a 3.000.000 de euros.",
+  "paraQuien": "Personas trabajadoras desempleadas que participan en acciones de formación profesional para el empleo promovidas por el SOC.",
+  "cuantia": "Importes variables por día asistido: 1,50 euros por transporte público, 0,19 euros por kilómetro en vehículo propio (máx. 100 km), 12,00 euros por manutención, 80,00 euros por alojamiento y manutención, 75% del IRSC mensual para conciliación, y entre 9,00 y 11,00 euros diarios para becas según la formación.",
+  "plazo": "Del 11 de enero de 2027 a las 9:00 horas hasta el 30 de julio de 2027 a las 15:00 horas.",
+  "finSolicitud": "2027-07-30",
+  "requisitos": [
+   "Estar en situación de desempleo.",
+   "Participar en acciones de formación profesional para el empleo promovidas por el SOC.",
+   "Presentar la solicitud mediante DNI o NIE dentro del plazo establecido.",
+   "Cumplir con los requisitos específicos regulados en la base 4.3 de la Orden EMT/229/2023."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "desempleados",
+   "becas",
+   "cataluña",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:47:39.516Z"
+ },
+ "iaIntentos": 0
+}

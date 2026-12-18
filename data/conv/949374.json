@@ -1,0 +1,77 @@
+{
+ "id": "949374",
+ "slug": "ayudas-ecoomicas-para-el-fomento-del-empleo-949374",
+ "titulo": "Ayudas ecoómicas para el fomento del empleo",
+ "organo": "AYUNTAMIENTO DE TIVISSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Publicación en el BOPT",
+ "textoFin": "1 mes desde la publicación o desde la contractación",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/bopt/web/anunci/133965/bases-i-convocatoria-subvencions-per-a-les-empreses-i-empresaris-individuals-per-promocionar-l-ocupacio-per-a-l-any-2014-termini-presentacio-sol-licituds-ajuntament-tivissa",
+ "urlSede": "www.tivissa.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949374",
+ "documentos": [
+  {
+   "id": "1578103",
+   "nombre": "Anunci convocatòria Ocupació 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578103"
+  },
+  {
+   "id": "1578101",
+   "nombre": "Anuncio Convocatoria Ocupación 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578101"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:32.069Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Tivissa financia el fomento del empleo para empresas y autónomos mediante el 50% del coste de la seguridad social o cuota de autónomo. El importe máximo es de 2.275 euros por una duración máxima de 12 meses. Va dirigida a PYMES y personas físicas que desarrollen actividad económica.",
+  "paraQuien": "Empresas y autónomos que promueven la ocupación en el municipio de Tivissa.",
+  "cuantia": "El 50% del coste empresarial de la seguridad social del contrato o cuota de autónomo, con un máximo de 2.275,00 euros.",
+  "plazo": "Un mes desde la publicación del extracto de la convocatoria en el Butlletí Oficial de la Província.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar la actividad en el ámbito territorial del municipio de Tivissa o cumplir los requisitos de sede y domicilio social.",
+   "Estar al corriente de pago de las obligaciones tributarias con la AEAT y de la Seguridad Social.",
+   "Aportar una memoria y presupuesto detallado de los actos o actividades a desarrollar.",
+   "Presentar la solicitud en el modelo oficial y dentro del plazo establecido."
+  ],
+  "tags": [
+   "empleo",
+   "autónomos",
+   "pymes",
+   "tivissa",
+   "subvención",
+   "seguridad social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:02:49.918Z"
+ },
+ "iaIntentos": 0
+}

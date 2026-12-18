@@ -1,0 +1,95 @@
+{
+ "id": "949379",
+ "slug": "apoyo-a-acciones-vinculadas-al-plan-bilbao-hiri-gaztea-949379",
+ "titulo": "APOYO A ACCIONES VINCULADAS AL PLAN BILBAO HIRI GAZTEA",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El dia siguiente a la publicacion del extracto en el BOB",
+ "textoFin": "El 19 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 10000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949379",
+ "documentos": [
+  {
+   "id": "1578129",
+   "nombre": "LFIE_PAR031_v3_Aurrekon_Presup.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578129"
+  },
+  {
+   "id": "1578130",
+   "nombre": "Declaracio?n responsable para justificación subvenciones 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578130"
+  },
+  {
+   "id": "1578128",
+   "nombre": "LFIE_JUV022_v8_GazteriDirul_SubvJuventud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578128"
+  },
+  {
+   "id": "1578126",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578126"
+  },
+  {
+   "id": "1578125",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578125"
+  },
+  {
+   "id": "1578127",
+   "nombre": "LFIE_PAR008_v9_EskabideOrriaDirul_HojaSolicitudSubv _(003).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578127"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:28.054Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bilbao financia acciones vinculadas al Plan Bilbao Hiri Gaztea para personas jurídicas que no desarrollan actividad económica. El presupuesto total asignado es de 10.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "10000 euros en total.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOB hasta el 19 de febrero de 2027.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Presentar el presupuesto del programa con ingresos y gastos detallados.",
+   "Justificar los gastos totales del programa al finalizar la actividad."
+  ],
+  "tags": [
+   "bilbao",
+   "subvencion",
+   "ayuntamiento",
+   "juventud",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:00:45.006Z"
+ },
+ "iaIntentos": 0
+}

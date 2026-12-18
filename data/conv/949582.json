@@ -1,0 +1,85 @@
+{
+ "id": "949582",
+ "slug": "ayudas-para-el-impulso-de-una-red-de-mercados-excelentes-de-galicia-y-949582",
+ "titulo": "Ayudas para el impulso de una Red de mercados excelentes de Galicia y dinamización y revitalización de las plazas de abastos",
+ "organo": "CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-02-04",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47.5",
+   "nombre": "Comercio al por menor de otros artículos de uso doméstico"
+  },
+  {
+   "codigo": "47.7",
+   "nombre": "Comercio al por menor de otros artículos, excepto vehículos de motor y motocicletas"
+  },
+  {
+   "codigo": "47.2",
+   "nombre": "Comercio al por menor de productos alimenticios, bebidas y tabaco"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 22400,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.xunta.gal/diario-oficial-galicia",
+ "urlSede": "https://sede.xunta.gal/portada",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949582",
+ "documentos": [
+  {
+   "id": "1578756",
+   "nombre": "Orde_IN223A_2027_gal_20261217_144009.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578756"
+  },
+  {
+   "id": "1578755",
+   "nombre": "Orde_IN223A_2027_es_20261217_133925.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578755"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:21.064Z",
+ "ia": {
+  "resumen": "Ayudas para financiar inversiones y actuaciones de dinamización en mercados y plazas de abastos de Galicia. Está destinada a ayuntamientos, federaciones, asociaciones y cooperativas de vendedores con una cuantía global de 22.400 euros según datos específicos de la convocatoria.",
+  "paraQuien": "Ayuntamientos gallegos, federaciones, asociaciones de plazas de abastos y cooperativas de vendedores.",
+  "cuantia": "Presupuesto total de 22.400 euros (con porcentajes de subvención del 80% sobre la inversión máxima según el tipo de entidad beneficiaria).",
+  "plazo": "Un mes a partir del 4 de enero de 2027 a las 09:00h hasta el 4 de febrero de 2027 a las 20:00h.",
+  "finSolicitud": "2027-02-04",
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud obligatoriamente por medios electrónicos en la sede de la Xunta de Galicia.",
+   "Cumplir con los porcentajes mínimos de asociacionismo o contar con el sello de Mercado Excelente según proceda.",
+   "Disponer de contabilidad separada o código contable adecuado para los gastos de la subvención."
+  ],
+  "tags": [
+   "comercio",
+   "galicia",
+   "plazas de abastos",
+   "subvención",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:42:29.508Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,71 @@
+{
+ "id": "949602",
+ "slug": "resolucion-de-16-de-diciembre-de-2026-ayudas-a-la-produccion-de-largometrajes-949602",
+ "titulo": "Resolución de 16 de diciembre de 2026. Ayudas a la producción de largometrajes línea 2",
+ "organo": "AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-27",
+ "textoInicio": "1er día hábil siguiente a la publicación en BOJA",
+ "textoFin": "15 días hábiles posteriores",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "59.1",
+   "nombre": "Actividades cinematográficas, de vídeo y de programas de televisión"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 2565000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2026/92/c02/1",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949602",
+ "documentos": [
+  {
+   "id": "1578723",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578723"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:13.062Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la producción de largometrajes, documentales y obras audiovisuales en Andalucía para fomentar la industria cinematográfica y el talento creativo. Está dirigida a pymes y personas físicas que desarrollan actividad económica en el sector audiovisual. El presupuesto global máximo es de 2.565.000 euros para la línea 2.",
+  "paraQuien": "PYMEs y personas físicas productoras independientes en el sector audiovisual.",
+  "cuantia": "Hasta 450.000 euros por largometraje o película para televisión en la línea 2, sin superar el 35% del presupuesto aceptado.",
+  "plazo": "15 días hábiles",
+  "finSolicitud": "2027-01-27",
+  "requisitos": [
+   "Tener la condición de productor independiente.",
+   "Estar dado de alta en la actividad económica de producción audiovisual y/o registros correspondientes.",
+   "Disponer de un establecimiento o sucursal en Andalucía en el momento en que las ayudas sean efectivas.",
+   "No haber dado inicio al rodaje principal a la fecha de presentación de la solicitud."
+  ],
+  "tags": [
+   "cine",
+   "audiovisual",
+   "andalucia",
+   "produccion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:39:44.945Z"
+ },
+ "iaIntentos": 0
+}

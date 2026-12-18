@@ -1,0 +1,70 @@
+{
+ "id": "949516",
+ "slug": "convocatoria-ayudas-escuela-de-musica-curso-2026-2027-949516",
+ "titulo": "CONVOCATORIA AYUDAS ESCUELA DE MÚSICA CURSO 2026-2027",
+ "organo": "AYUNTAMIENTO DE SANTA MARIA DE PALAUTORDERA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-06-01",
+ "textoInicio": "Dia siguiente  a la publicación al BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 5000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2019&04/022019006186.pdf&1",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949516",
+ "documentos": [
+  {
+   "id": "1578541",
+   "nombre": "CONVO_ESCOLA_DE_MÚSICA_2026-27_CAST.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578541"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:33.070Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Santa Maria de Palautordera destina un presupuesto total de 5.000 euros para financiar las cuotas mensuales de actividades en la Escuela Municipal de Música de Palacio. Está dirigida a usuarios de Servicios Sociales del municipio para el curso escolar 2026/2027.",
+  "paraQuien": "Usuarios de Servicios Sociales del municipio de Santa Maria de Palautordera.",
+  "cuantia": "Importe total de la convocatoria de 5.000,00 euros.",
+  "plazo": "Desde el día siguiente a la publicación en el Boletín Oficial de la Provincia de Barcelona hasta el 1 de junio de 2027.",
+  "finSolicitud": "2027-06-01",
+  "requisitos": [
+   "Ser usuario de Servicios Sociales del municipio de Santa Maria de Palautordera.",
+   "Realizar cualquier actividad musical de la Escuela Municipal de Música de Palacio durante el curso escolar 2026/2027."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "educacion",
+   "musica",
+   "servicios sociales",
+   "barcelona",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:44:35.376Z"
+ },
+ "iaIntentos": 0
+}

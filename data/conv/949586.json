@@ -1,0 +1,81 @@
+{
+ "id": "949586",
+ "slug": "decreto-foral-119-2026-de-17-de-diciembre-de-la-dfb-de-aprobacion-de-bases-949586",
+ "titulo": "DECRETO FORAL 119/2026, de 17 de diciembre, de la DFB de aprobación de bases reguladoras y convocatoria de subvenciones destinadas a varios tipos de empresas para la promoción del uso del euskera durante el ejercicio 2027.",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-03-15",
+ "textoInicio": null,
+ "textoFin": "Hasta las 13:30",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  },
+  {
+   "codigo": "96",
+   "nombre": "Servicios personales"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://web.bizkaia.eus/es/bob",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949586",
+ "documentos": [
+  {
+   "id": "1578701",
+   "nombre": "DLD_EUS_2027_ENPRESAK_KTS_1795007866877_20261207_130324797.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578701"
+  },
+  {
+   "id": "1578700",
+   "nombre": "DLD_EUS_2027_ENPRESAK_KTS_1795007866877_20261207_130324797.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578700"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:18.065Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a pymes, autónomos y entidades de Bizkaia para financiar planes de promoción del euskera, prácticas formativas en euskera y atención presencial en este idioma durante 2027. La subvención cubre un porcentaje del coste depurado de cada proyecto según la modalidad elegida.",
+  "paraQuien": "Sociedades mercantiles, cooperativas (excepto sin ánimo de lucro), autónomos y profesionales con domicilio social en Bizkaia.",
+  "cuantia": "Hasta 35.000 euros para planes de euskera (máximo 30% del presupuesto), hasta 4.000 euros para formación práctica y hasta 1.000 euros (máximo 50%) para hostelería y comercio.",
+  "plazo": "Desde el 18 de enero de 2027 hasta el 15 de marzo de 2027 a las 13:30.",
+  "finSolicitud": "2027-03-15",
+  "requisitos": [
+   "Tener el domicilio social en el Territorio Histórico de Bizkaia y estar debidamente inscritos.",
+   "No encontrarse incursos en las prohibiciones del artículo 12 de la Norma Foral 5/2005.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Garantizar el nivel mínimo de autofinanciación exigido del 35% del presupuesto depurado del proyecto."
+  ],
+  "tags": [
+   "euskera",
+   "bizkaia",
+   "autónomos",
+   "pymes",
+   "subvención",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:41:00.688Z"
+ },
+ "iaIntentos": 0
+}

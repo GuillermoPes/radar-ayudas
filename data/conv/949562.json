@@ -1,0 +1,77 @@
+{
+ "id": "949562",
+ "slug": "convocatoria-val-joguet-2026-949562",
+ "titulo": "CONVOCATORIA VAL JOGUET 2026",
+ "organo": "AYUNTAMIENTO DE VALL D'UIXÓ, LA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2026-12-18",
+ "finSolicitud": "2026-12-24",
+ "textoInicio": "Al dia siguiente de la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": "24 diciembrre de 2026.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88",
+   "nombre": "Actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES522 - Castellón / Castelló"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 12800,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "OTROS INSTRUMENTOS DE AYUDA"
+ ],
+ "urlBases": "https://www.lavallduixo.es/sites/L01121264/files/2023-07/ORDENANZA%20DEL%20OTORGAMIENTO%20DE%20SUBVENCIONES%20_0.pdf",
+ "urlSede": "https://sede.lavallduixo.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269006410472078307121",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949562",
+ "documentos": [
+  {
+   "id": "1578637",
+   "nombre": "TEXTO CONVOCATORIA.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578637"
+  },
+  {
+   "id": "1578636",
+   "nombre": "TEXTO CONVOCATORIA.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578636"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:25.076Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de La Vall d'Uixó financia la entrega de vales de 40 euros para la adquisición de juguetes educativos, material escolar o deportivo destinados a menores en riesgo de exclusión social. Va dirigida a familias sin recursos económicos con menores de entre 0 y 12 años. El presupuesto total asignado es de 12.800 euros.",
+  "paraQuien": "Familias con prestaciones económicas por riesgo de exclusión social con menores de 0 a 12 años, o niños en situación de vulnerabilidad acreditada.",
+  "cuantia": "40 euros por cada vale-juguete (máximo de 320 vales, con un presupuesto total de 12.800,00 €).",
+  "plazo": "Del 18 de diciembre de 2026 al 24 de diciembre de 2026.",
+  "finSolicitud": "2026-12-24",
+  "requisitos": [
+   "Pertenecer a una familia con prestaciones económicas asignadas por riesgo de exclusión social.",
+   "Contar con menores de 0 a 12 años en la unidad familiar.",
+   "Acreditar la situación de vulnerabilidad mediante informe de los técnicos de Servicios Sociales si procede.",
+   "Presentar el DNI o NIE en el momento de la retirada del vale-juguete."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "vales juguete",
+   "navidad",
+   "vall d'uixó",
+   "familias",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:42:50.077Z"
+ },
+ "iaIntentos": 0
+}

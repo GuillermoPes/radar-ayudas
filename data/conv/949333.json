@@ -1,0 +1,77 @@
+{
+ "id": "949333",
+ "slug": "ayudas-a-las-familias-de-0-a-3-anos-para-favorecer-la-conciliacion-familiar-949333",
+ "titulo": "Ayudas a las familias de 0 a 3 años para favorecer la conciliación familiar",
+ "organo": "AYUNTAMIENTO DE TIVISSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 11000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/bopt/web/anunci/105115/bases-d-ajuts-economics-a-les-families-amb-infants-de-0-a-3-anys-per-a-afavorir-la-conciliacio-familiar-versio-castella-ajuntament-tivissa",
+ "urlSede": "www.tivissa.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949333",
+ "documentos": [
+  {
+   "id": "1577999",
+   "nombre": "Anunci Convocatòria families amb infants 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577999"
+  },
+  {
+   "id": "1577997",
+   "nombre": "Anuncio Convocatoria famílias con niños 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577997"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:40.062Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Tivissa financia los costes de matrículas y cuotas de la guardería LLIM Ding Dong para facilitar la conciliación familiar. Va dirigida a familias empadronadas en el municipio con nacimientos o adopciones en 2026. La ayuda es de hasta 1.100 euros por cada hijo.",
+  "paraQuien": "Familias empadronadas en Tivissa con hijos nacidos o adoptados en 2026.",
+  "cuantia": "Hasta 1.100 € por fill o filla biològic/a o adoptat/da.",
+  "plazo": "Un mes desde el nacimiento o adopción.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Unidad familiar empadronada en su totalidad en el municipio de Tivissa.",
+   "Al menos un miembro debe tener una antigüedad mínima de dos años empadronado en Tivissa.",
+   "No ser deudor por ningún concepto del Ayuntamiento de Tivissa.",
+   "Haber tenido o adoptado un hijo durante el año 2026."
+  ],
+  "tags": [
+   "conciliación",
+   "ayuntamiento",
+   "tivissa",
+   "familias",
+   "educación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:49:47.896Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,71 @@
+{
+ "id": "949395",
+ "slug": "ayudas-a-entidades-sin-animo-de-lucro-para-la-transicion-energetica-2027-949395",
+ "titulo": "Ayudas a entidades sin ánimo de lucro para la transición energética 2027",
+ "organo": "DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en BON",
+ "textoFin": "El mismo día en que se produjo la publicación, del mes siguiente",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 110000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/subvenciones-a-entidades-sin-animo-de-lucro-para-la-transicion-energetica",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949395",
+ "documentos": [
+  {
+   "id": "1578176",
+   "nombre": "Resolución BBRR 2741 2027_352E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578176"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:19.067Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Gobierno de Navarra financia proyectos de transición energética para entidades sin ánimo de lucro, abarcando la renovación de alumbrado y la instalación de energías renovables. El presupuesto total es de 110.000 euros y las ayudas cubren un porcentaje de los costes elegibles con un límite máximo por beneficiaria.",
+  "paraQuien": "Entidades sin ánimo de lucro de Navarra legalmente constituidas y con domicilio fiscal en la comunidad.",
+  "cuantia": "Subvención del 60% para alumbrado (máximo 10.000 euros) y del 30% para energías renovables (máximo 10.000 euros). Posibilidad de un 5% adicional por igualdad.",
+  "plazo": "Un mes desde el día siguiente a la publicación en el Boletín Oficial de Navarra (BON).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio fiscal en Navarra y estar legalmente constituida como entidad sin ánimo de lucro.",
+   "No causar perjuicio significativo a objetivos medioambientales (Reglamento de Taxonomía).",
+   "Estar al corriente de obligaciones tributarias y de la Seguridad Social.",
+   "Presentar la solicitud de forma telemática a través de la ficha del Portal del Gobierno de Navarra."
+  ],
+  "tags": [
+   "transicion energetica",
+   "renovables",
+   "alumbrado",
+   "navarra",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:59:07.751Z"
+ },
+ "iaIntentos": 0
+}

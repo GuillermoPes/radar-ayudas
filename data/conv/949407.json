@@ -1,0 +1,92 @@
+{
+ "id": "949407",
+ "slug": "apoyo-a-programas-de-promocion-de-la-salud-949407",
+ "titulo": "APOYO A PROGRAMAS DE PROMOCION DE LA SALUD",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente de la publicación del extracto en el BOB",
+ "textoFin": "El 19 de febrero del 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84",
+   "nombre": "Administración pública y defensa; seguridad social obligatoria"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 92000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949407",
+ "documentos": [
+  {
+   "id": "1578207",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578207"
+  },
+  {
+   "id": "1578208",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578208"
+  },
+  {
+   "id": "1578211",
+   "nombre": "Declaracio?n responsable para justificación subvenciones 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578211"
+  },
+  {
+   "id": "1578210",
+   "nombre": "LFIE_PAR031_v3_Aurrekon_Presup.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578210"
+  },
+  {
+   "id": "1578209",
+   "nombre": "LFIE_PAR008_v9_EskabideOrriaDirul_HojaSolicitudSubv _(003).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578209"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:12.057Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bilbao financia programas y actividades del tejido asociativo orientados a fomentar hábitos de vida saludables y el bienestar emocional. Se dirige a entidades sin ánimo de lucro y cuenta con un presupuesto total de 92.000 euros para el ejercicio 2027. Las cuantías máximas varían según el concepto subvencionable, alcanzando hasta 3.500 euros por programa.",
+  "paraQuien": "Entidades sin ánimo de lucro de naturaleza privada inscritas en el Registro de Entidades de Participación Ciudadana de Bilbao.",
+  "cuantia": "Hasta 3.500 euros por programa según el concepto subvencionable, dentro de un presupuesto total de 92.000 euros.",
+  "plazo": "Desde el día siguiente de la publicación del extracto en el BOB hasta el 19 de febrero de 2027.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Estar inscritas y con datos actualizados en el Registro de Entidades de Participación Ciudadana del Ayuntamiento de Bilbao.",
+   "Hallarse al corriente de las obligaciones fiscales, de la Seguridad Social y tributarias.",
+   "Presentar un máximo de dos programas por asociación a esta línea de subvención.",
+   "Estar constituida como entidad sin ánimo de lucro de naturaleza privada, excluyendo centros escolares y AMPAs."
+  ],
+  "tags": [
+   "salud",
+   "bilbao",
+   "bienestar",
+   "subvencion",
+   "asociaciones",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:58:20.251Z"
+ },
+ "iaIntentos": 0
+}

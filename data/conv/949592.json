@@ -1,0 +1,101 @@
+{
+ "id": "949592",
+ "slug": "subvenciones-que-seconcedan-en-l-2027-por-el-departamento-foral-de-949592",
+ "titulo": "Subvenciones que seconcedan en l 2027 por el Departamento Foral de Administración Pública y Reaciones Institucionales que tienen por finalidad el fomento de inversiones de competencia local destinadas a infraestructuras afectas a usos o servicios públicos",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-02-17",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  },
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  },
+  {
+   "codigo": "86",
+   "nombre": "Actividades sanitarias"
+  },
+  {
+   "codigo": "41",
+   "nombre": "Construcción de edificios"
+  },
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  },
+  {
+   "codigo": "42",
+   "nombre": "Ingeniería civil"
+  },
+  {
+   "codigo": "56",
+   "nombre": "Servicios de comidas y bebidas"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 3000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://WWW.BIZKAIA.EUS/ES/BOB",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949592",
+ "documentos": [
+  {
+   "id": "1578708",
+   "nombre": "21 EU DF.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578708"
+  },
+  {
+   "id": "1578709",
+   "nombre": "21 EU DF.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578709"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:17.069Z",
+ "ia": {
+  "resumen": "Ayuda destinada a cofinanciar inversiones en infraestructuras de competencia local en Bizkaia vinculadas a usos o servicios públicos. Está dirigida a municipios de hasta 7.500 habitantes y entidades locales menores del territorio. Cuenta con un presupuesto total de 3.000.000 euros.",
+  "paraQuien": "Municipios de Bizkaia de hasta 7.500 habitantes y entidades locales menores.",
+  "cuantia": "Máximo de 60.000 euros para municipios de hasta 1.200 habitantes; hasta 100.000 euros para el resto de municipios; y 8.000 euros para entidades locales menores.",
+  "plazo": "Hasta el 17 de febrero de 2027.",
+  "finSolicitud": "2027-02-17",
+  "requisitos": [
+   "Población censada igual o inferior a 7.500 habitantes a 1 de enero de 2026 (para municipios).",
+   "Inversiones sostenibles que no pongan en riesgo la situación económico-financiera futura.",
+   "Obtener una puntuación mínima de 20 puntos en los criterios de valoración.",
+   "Mantener la afección de la inversión al uso o servicio público durante al menos 5 años."
+  ],
+  "tags": [
+   "bizkaia",
+   "infraestructuras",
+   "ayuntamientos",
+   "inversión",
+   "subvención",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:40:52.367Z"
+ },
+ "iaIntentos": 0
+}

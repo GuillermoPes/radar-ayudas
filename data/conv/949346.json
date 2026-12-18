@@ -1,0 +1,76 @@
+{
+ "id": "949346",
+ "slug": "ayudas-economicas-para-facilitar-el-transporte-escolar-949346",
+ "titulo": "Ayudas económicas para facilitar el transporte escolar",
+ "organo": "AYUNTAMIENTO DE TIVISSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Publicación en el BOPT",
+ "textoFin": "1 mes des de la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/bopt/web/anunci/259973/ordenanca-reguladora-de-l-ajut-per-a-les-families-del-nucli-de-darmos-amb-fills-i-filles-que-estiguin-cursant-estudis-de-batxillerat-o-cicles-formatius-en-l-institut-public-de-referencia-per-a-sufragar-part-del",
+ "urlSede": "www.tivissa.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949346",
+ "documentos": [
+  {
+   "id": "1578012",
+   "nombre": "Anunci Convocatòria transport escolar 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578012"
+  },
+  {
+   "id": "1578011",
+   "nombre": "Anuncio Convocatoria transporte escolar 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578011"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:38.151Z",
+ "ia": {
+  "resumen": "Esta ayuda financia parte de los gastos de transporte escolar para familias del núcleo de Darmós con hijos cursando estudios postobligatorios. Está dirigida a estudiantes matriculados en bachillerato o ciclos formativos que se desplazan al instituto público de referencia. La cuantía máxima no supera el 15 por ciento de la diferencia entre ingresos y gastos.",
+  "paraQuien": "Familias del núcleo de Darmós con alumnos matriculados en estudios de bachillerato o ciclos formativos.",
+  "cuantia": "No podrá superar el 15% de la diferencia entre ingresos y gastos de las actividades objeto de la subvención, dentro de un presupuesto total de 1.000 euros.",
+  "plazo": "1 mes desde la publicación de la convocatoria en el Butlletí Oficial de la Província.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en estudios de bachillerato o ciclos formativos en el instituto público de referencia.",
+   "Pertenecer a una familia del núcleo de Darmós.",
+   "Justificar los gastos de desplazamiento mediante transporte público, privado o de familiares.",
+   "Aportar copia del DNI del alumno y copia de la matrícula del curso."
+  ],
+  "tags": [
+   "transporte",
+   "educacion",
+   "ayudas",
+   "tivissa",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:03:09.859Z"
+ },
+ "iaIntentos": 0
+}

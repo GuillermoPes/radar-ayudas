@@ -1,0 +1,74 @@
+{
+ "id": "949380",
+ "slug": "resolucion-de-16-12-2026-por-la-que-se-aprueba-la-convocatoria-publica-de-949380",
+ "titulo": "Resolución de 16/12/2026 por la que se aprueba la convocatoria pública de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. REG (UE) 1408/2013",
+ "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde la fecha de inicio del proyecto.",
+ "textoFin": "Hasta un máx. de dos meses desde el alta en la S.S. del último alumno trabajador",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 95446.98,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2024/08/09/pdf/2024_6382.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949380",
+ "documentos": [
+  {
+   "id": "1578234",
+   "nombre": "RESOLUCION LINEA 5 SECTORIAL CORREGIDA FIRMADA_090618.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578234"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:27.054Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de formación profesional y empleo en sectores estratégicos de Castilla-La Mancha mediante contratación y tutorización de desempleados. Está dirigida a entidades promotoras y empresas adheridas para cubrir costes de formación, gestión, tutoría y contratación. El presupuesto total asciende a 95.446,98 euros según datos oficiales.",
+  "paraQuien": "Entidades promotoras, pymes y personas físicas que desarrollan actividad económica y empresas adheridas en Castilla-La Mancha.",
+  "cuantia": "Subvenciones compuestas por módulos de formación, 25% para gestión, 1,5 euros por hora y alumno para tutorías y 73,18 euros por día laborable para contratación.",
+  "plazo": "Hasta el 31 de octubre de 2027 para formación y gestión; hasta dos meses desde el alta en la S.S. para contratación y tutorización.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Formalizar un acuerdo previo de compromiso de contratación de al menos el 40% del alumnado participante.",
+   "Disponer de instalaciones y recursos humanos suficientes que garanticen la solvencia técnica."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "castilla la mancha",
+   "subvención",
+   "autónomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:00:41.561Z"
+ },
+ "iaIntentos": 0
+}

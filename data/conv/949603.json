@@ -1,0 +1,72 @@
+{
+ "id": "949603",
+ "slug": "resolucion-de-16-de-diciembre-de-2026-ayudas-a-la-produccion-de-documentales-949603",
+ "titulo": "Resolución de 16 de diciembre de 2026. Ayudas a la producción de documentales línea 3",
+ "organo": "AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-27",
+ "textoInicio": "1er día hábil siguiente a la publicación en BOJA",
+ "textoFin": "15 días hábiles posteriores",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "59.1",
+   "nombre": "Actividades cinematográficas, de vídeo y de programas de televisión"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 850000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2026/92/c02/1",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949603",
+ "documentos": [
+  {
+   "id": "1578724",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578724"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:12.066Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar la producción de proyectos de documentales en Andalucía. Va dirigida a productores independientes y cuenta con una dotación global máxima de 850.000 euros para la Línea 3.",
+  "paraQuien": "Personas físicas o jurídicas productoras independientes con establecimiento o sucursal en Andalucía.",
+  "cuantia": "Importe máximo de 125.000,00 euros por documental, sin superar el 40% del presupuesto aceptado.",
+  "plazo": "Del 7 de enero de 2027 al 27 de enero de 2027",
+  "finSolicitud": "2027-01-27",
+  "requisitos": [
+   "Estar dado de alta en la actividad económica de producción audiovisual y/o en el registro administrativo correspondiente.",
+   "Disponer de establecimiento o sucursal en Andalucía en el momento en que las ayudas sean efectivas.",
+   "No haber iniciado el rodaje principal a la fecha de presentación de la solicitud.",
+   "Acreditar el carácter cultural del proyecto."
+  ],
+  "tags": [
+   "documental",
+   "audiovisual",
+   "andalucia",
+   "cultura",
+   "subvencion",
+   "produccion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:38:57.179Z"
+ },
+ "iaIntentos": 0
+}

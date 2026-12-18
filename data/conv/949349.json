@@ -1,0 +1,71 @@
+{
+ "id": "949349",
+ "slug": "bases-reguladoras-especificas-para-la-concesion-de-ayudas-destinadas-al-fomento-949349",
+ "titulo": "Bases reguladoras específicas para la concesión de ayudas destinadas al fomento de la natalidad del Ayuntamiento de Villahermosa del Río para el ejercicio 2026.",
+ "organo": "AYUNTAMIENTO DE VILLAHERMOSA DEL RÍO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en el BOP",
+ "textoFin": "31/12/2026",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 4000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://villahermosadelrio.sedelectronica.es/preview-document/359247d5-dfab-4dc6-b0c2-fcb45872e245/",
+ "urlSede": "https://villahermosadelrio.sedelectronica.es/info.2",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949349",
+ "documentos": [
+  {
+   "id": "1578014",
+   "nombre": "Bases de la convocatoria Ayuda Natalidad 2026 con anexos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578014"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:37.056Z",
+ "ia": {
+  "resumen": "Ayuntamiento de Villahermosa del Río ofrece ayudas para el fomento de la natalidad destinadas a familias con hijos nacidos en el periodo establecido. El presupuesto total es de 4.000 euros y la cuantía máxima es de hasta 1.000 euros por niño.",
+  "paraQuien": "Progenitores o adoptantes empadronados en Villahermosa del Río.",
+  "cuantia": "Hasta un máximo de 1.000 € por niño, sujeto a distribución del presupuesto total de 4.000 euros.",
+  "plazo": "Hasta el 31 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar empadronados en Villahermosa del Río en vivienda habitual en el momento de la solicitud.",
+   "Al menos uno de los progenitores debe estar empadronado de forma continuada desde al menos el 1 de enero de 2025.",
+   "Estar al corriente de las obligaciones con la Seguridad Social y la Administración Tributaria.",
+   "Presentar la solicitud junto con la documentación requerida (certificado de nacimiento, empadronamiento, etc.)."
+  ],
+  "tags": [
+   "natalidad",
+   "ayuntamiento",
+   "villahermosa del rio",
+   "familias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:03:06.732Z"
+ },
+ "iaIntentos": 0
+}

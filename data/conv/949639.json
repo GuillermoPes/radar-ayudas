@@ -1,0 +1,74 @@
+{
+ "id": "949639",
+ "slug": "elaboracion-y-actualizacion-del-inventario-municipal-de-caminos-949639",
+ "titulo": "Elaboración y actualización del inventario municipal de caminos",
+ "organo": "INSTITUT PER AL DESENVOLUPAMENT I LA PROMOCIÓ DE L'ALT PIRINEU I ARAN (IDAPA)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": "20 Dies Naturals",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 125000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1038160",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949639",
+ "documentos": [
+  {
+   "id": "1578811",
+   "nombre": "TE00271_IDA012_2026_convocatoria_v6_IDAPA_CAT_correccio_SG.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578811"
+  },
+  {
+   "id": "1578810",
+   "nombre": "TE00271_IDA012_2026_convocatoria_v6_IDAPA-CAST.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578810"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:03.061Z",
+ "ia": {
+  "resumen": "Subvención destinada a financiar la elaboración y actualización del inventario municipal de caminos en las comarcas del Alt Pirineu i Aran. La cuantía total máxima de la convocatoria es de 125.000 euros, cubriendo hasta el 90% del presupuesto presentado. Está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "El 90% del presupuesto presentado, con un presupuesto total máximo de la convocatoria de 125.000 euros.",
+  "plazo": "20 días naturales a partir del día siguiente de la publicación en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos para obtener la condición de beneficiaria según las bases reguladoras.",
+   "Presentar la solicitud de manera telemática a través de la sede electrónica de la Extranet de les Administracions Catalanes (eacat)."
+  ],
+  "tags": [
+   "inventario",
+   "caminos",
+   "alt pirineu i aran",
+   "subvención",
+   "administración local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:51:20.581Z"
+ },
+ "iaIntentos": 0
+}

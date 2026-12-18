@@ -1,0 +1,72 @@
+{
+ "id": "949440",
+ "slug": "orden-14-de-diciembre-de-2026-para-la-concesion-de-subvenciones-a-las-949440",
+ "titulo": "Orden 14 de diciembre de 2026 para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por el Fondo Europeo Agrícola de Desarrollo Rural (FEA",
+ "organo": "CONSEJERÍA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de su publlicación",
+ "textoFin": "tres meses desde el día siguiente publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "02.1",
+   "nombre": "Silvicultura y otras actividades forestales"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 40057892,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2025/240/3",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949440",
+ "documentos": [
+  {
+   "id": "1578344",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578344"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:51.065Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar inversiones forestales no productivas para la prevención de incendios y la gestión forestal sostenible en terrenos forestales privados en Andalucía. Está destinada a titulares de terrenos forestales en régimen privado y cubre hasta el 100% de los costes subvencionables según los umbrales establecidos para la finca.",
+  "paraQuien": "Personas físicas o jurídicas, comunidades de bienes y otras unidades económicas titulares de terrenos forestales privados en Andalucía.",
+  "cuantia": "Hasta el 100% de los costes subvencionables, con umbrales mínimos de 5.000 € y máximos de hasta 200.000 € según el tamaño forestal, y un límite de 2.500 €/ha.",
+  "plazo": "Tres meses a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Junta de Andalucía.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de terrenos forestales en régimen privado en Andalucía (propietario, copropietario, arrendatario, usufructuario o cesionario).",
+   "Desarrollar las actuaciones en superficies forestales continuas y homogéneas con un tamaño de entre 1 y 20 hectáreas.",
+   "No haber iniciado las actuaciones con anterioridad a la presentación de la solicitud o del Informe Verificación de No Inicio.",
+   "Estar al corriente de las obligaciones fiscales y tributarias y no encontrarse incurso en ninguna de las prohibiciones previstas en la normativa aplicable."
+  ],
+  "tags": [
+   "silvicultura",
+   "prevención incendios",
+   "ayudas forestales",
+   "andalucía",
+   "feader",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:55:44.396Z"
+ },
+ "iaIntentos": 0
+}

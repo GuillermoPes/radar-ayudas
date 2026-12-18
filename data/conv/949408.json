@@ -1,0 +1,107 @@
+{
+ "id": "949408",
+ "slug": "programas-de-apoyo-a-la-educacion-949408",
+ "titulo": "PROGRAMAS DE APOYO A LA EDUCACION",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El dia siguiente a la publicación del extracto en el BOB",
+ "textoFin": "El 19 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 295000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949408",
+ "documentos": [
+  {
+   "id": "1578216",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578216"
+  },
+  {
+   "id": "1578217",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578217"
+  },
+  {
+   "id": "1578218",
+   "nombre": "LFIE_PAR008_v9_EskabideOrriaDirul_HojaSolicitudSubv _(003).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578218"
+  },
+  {
+   "id": "1578223",
+   "nombre": "LF-IE_Declaracio?n responsable para justificación subvenciones 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578223"
+  },
+  {
+   "id": "1578220",
+   "nombre": "LFIE_EyE006_v8_Hezkuntza1Dirul_Educac1Subv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578220"
+  },
+  {
+   "id": "1578221",
+   "nombre": "LFIE_EyE007_v8_Hezkuntza2Dirul_Educac2Subv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578221"
+  },
+  {
+   "id": "1578222",
+   "nombre": "LFIE_PAR032_v5_JustifikaPrograma1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578222"
+  },
+  {
+   "id": "1578219",
+   "nombre": "LFIE_PAR031_v3_Aurrekon_Presup.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578219"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:11.054Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Bilbao convoca ayudas para apoyar actividades e iniciativas educativas, como extraescolares, complementarias, proyectos de valores, innovación y aulas de madrugadores durante el curso escolar 2026/2027. La subvención está destinada a centros educativos públicos y concertados o sus asociaciones de familias en Bilbao. El presupuesto total asciende a 295.000 euros.",
+  "paraQuien": "Centros educativos públicos o concertados de Bilbao y sus asociaciones de familias.",
+  "cuantia": "295.000,00 € en total para la convocatoria, con límites específicos por programa (por ejemplo, hasta 2.000 € por programa en concurrencia competitiva o importes variables por módulos).",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOB hasta el 19 de febrero de 2027.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Estar al corriente de las obligaciones fiscales, de la Seguridad Social y tributarias con el Ayuntamiento de Bilbao.",
+   "Presentar la solicitud acompañada de la documentación requerida (memoria y documento explicativo del programa).",
+   "Las actividades deben desarrollarse en el curso escolar 2026/2027.",
+   "Alcanzar el umbral mínimo de 40 puntos en los criterios de valoración cuando proceda."
+  ],
+  "tags": [
+   "educación",
+   "bilbao",
+   "subvención",
+   "colegios",
+   "extraescolares",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:57:59.211Z"
+ },
+ "iaIntentos": 0
+}

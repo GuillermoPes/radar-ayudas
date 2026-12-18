@@ -1,0 +1,72 @@
+{
+ "id": "949613",
+ "slug": "convocatoria-de-una-beca-de-colaboracion-en-el-area-de-derecho-constitucional-949613",
+ "titulo": "Convocatoria de una beca de colaboración en el área de Derecho Constitucional. Facultad de Derecho de la Universidad de Castilla la Mancha. Año 2027",
+ "organo": "UNIVERSIDAD DE CASTILLA-LA MANCHA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2026-12-17",
+ "finSolicitud": "2027-01-11",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 1345.02,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://abderecho.uclm.es/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949613",
+ "documentos": [
+  {
+   "id": "1578744",
+   "nombre": "Convocatoria-beca_colabor-Dcho_Cnsttcional-FaDrch_AB-27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578744"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:10.064Z",
+ "ia": {
+  "resumen": "Convocatoria de una beca de colaboración en el área de Derecho Constitucional de la Facultad de Derecho de la Universidad de Castilla-La Mancha. Financia un importe mensual bruto de 213,33 euros para un estudiante que colabore 10 horas semanales en tareas de apoyo docente e investigador. El presupuesto total máximo es de 1.345,02 euros.",
+  "paraQuien": "Estudiantes matriculados en el Grado en Derecho o Doble Grado en la UCLM.",
+  "cuantia": "213,33 euros mensuales brutos (presupuesto máximo total de 1.345,02 euros).",
+  "plazo": "Desde el 17 de diciembre de 2026 hasta las 14:00 horas del 11 de enero de 2027.",
+  "finSolicitud": "2027-01-11",
+  "requisitos": [
+   "Estar matriculado/a en enseñanza oficial de Grado en Derecho o Doble Grado Derecho/Economía, Economía/Derecho en la Facultad de Derecho de la UCLM durante el curso 2026/2027.",
+   "No estar en posesión o en disposición legal de obtener un título universitario oficial, salvo que sea el requisito académico de acceso al máster o grado correspondiente.",
+   "Estar al corriente de las obligaciones tributarias.",
+   "No haber disfrutado de becas de colaboración de la UCLM que en su conjunto superen los 22 meses de duración."
+  ],
+  "tags": [
+   "beca",
+   "derecho",
+   "uclm",
+   "educación",
+   "universidad",
+   "castilla la mancha"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:37:53.518Z"
+ },
+ "iaIntentos": 0
+}

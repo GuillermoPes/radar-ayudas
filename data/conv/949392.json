@@ -1,0 +1,79 @@
+{
+ "id": "949392",
+ "slug": "iniciativas-para-promover-la-corresponsabilidad-949392",
+ "titulo": "INICIATIVAS PARA PROMOVER LA CORRESPONSABILIDAD",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "EL DÍA SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO EN EL BOB",
+ "textoFin": "19 DE FEBRERO DE 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "99",
+   "nombre": "Actividades de organizaciones y organismos extraterritoriales"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 25000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949392",
+ "documentos": [
+  {
+   "id": "1578174",
+   "nombre": "LFIE_IGU003_v7_Corresponsabilidad.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578174"
+  },
+  {
+   "id": "1578172",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578172"
+  },
+  {
+   "id": "1578173",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578173"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:20.052Z",
+ "ia": {
+  "resumen": "Ayuda económica del Ayuntamiento de Bilbao para financiar iniciativas que promuevan la corresponsabilidad en las tareas domésticas y de cuidado entre mujeres y hombres. Está dirigida a asociaciones y personas jurídicas sin actividad económica en Bizkaia. El presupuesto total de la convocatoria es de 25.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y asociaciones en Bilbao.",
+  "cuantia": "25000 euros",
+  "plazo": "Hasta el 19 de febrero de 2027",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Estar ubicado o actuar en Bilbao",
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Presentar un proyecto de corresponsabilidad e igualdad"
+  ],
+  "tags": [
+   "bilbao",
+   "igualdad",
+   "corresponsabilidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:59:16.166Z"
+ },
+ "iaIntentos": 0
+}

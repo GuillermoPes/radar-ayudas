@@ -1,0 +1,87 @@
+{
+ "id": "949384",
+ "slug": "apoyo-a-programas-del-mundo-escolar-949384",
+ "titulo": "APOYO A PROGRAMAS DEL MUNDO ESCOLAR",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente a la puclicación del extracto en el BOB",
+ "textoFin": "19 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 35000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949384",
+ "documentos": [
+  {
+   "id": "1578140",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578140"
+  },
+  {
+   "id": "1578143",
+   "nombre": "Aurrekontua-Presupuesto.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578143"
+  },
+  {
+   "id": "1578142",
+   "nombre": "Eskabide orria-Hoja de solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578142"
+  },
+  {
+   "id": "1578141",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578141"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:25.055Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bilbao financia proyectos y actividades complementarias o de refuerzo escolar destinados a fomentar y normalizar el uso del euskera. Va dirigida a centros escolares y asociaciones de madres y padres, con un presupuesto total de 35.000 euros y una asignación fija de 800 euros por programa.",
+  "paraQuien": "Centros escolares y asociaciones de madres y padres de Bilbao.",
+  "cuantia": "800 € por programa (dentro de un presupuesto total de 35.000 euros).",
+  "plazo": "Desde el día siguiente de la publicación del extracto en el Boletín Oficial de Bizkaia hasta el 19 de febrero de 2027.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Pertenecer a centros escolares (Infantil, Primaria, Secundaria) o ser asociaciones de madres y padres de Bilbao.",
+   "Estar inscritas y con datos actualizados en el Registro de Entidades de Participación Ciudadana del Ayuntamiento de Bilbao.",
+   "Hallarse al corriente de las obligaciones fiscales, de la Seguridad Social y tributarias.",
+   "Presentar un programa que obtenga una puntuación mínima de 35 puntos y cuyo presupuesto mínimo de la actividad sea de 800 euros."
+  ],
+  "tags": [
+   "euskera",
+   "bilbao",
+   "educacion",
+   "escolar",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:59:42.289Z"
+ },
+ "iaIntentos": 0
+}

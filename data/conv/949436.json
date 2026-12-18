@@ -1,0 +1,77 @@
+{
+ "id": "949436",
+ "slug": "convocatoria-2026-per-la-concessio-d-ajuts-al-transport-per-els-estudiants-d-949436",
+ "titulo": "CONVOCATORIA 2026 PER LA CONCESSIÓ D`AJUTS AL TRANSPORT PER ELS ESTUDIANTS D`ENSENYAMENTS POSTOBLIGATORIS",
+ "organo": "AYUNTAMIENTO DE CAPELLADES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2026-12-04",
+ "finSolicitud": "2026-12-14",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.diba.cat/anunci/4011033/aprovacio-de-les-bases-especifiques-reguladores-per-a-la-concessio-d-ajuts-al-transport-per-a-estudiants-d-ensenyaments-postobligatoris-ajuntament-de-capellades",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949436",
+ "documentos": [
+  {
+   "id": "1578337",
+   "nombre": "CONVOCATORIA_AJUTS_TRANPORTS_2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578337"
+  },
+  {
+   "id": "1578336",
+   "nombre": "CONVOCATORIA_AYUDAS__TRANSPORTE_2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578336"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:53.055Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Capellades convoca ayudas individuales para contribuir a las gastos de transporte de estudiantes empadronados que cursan estudios postobligatorios fuera del municipio. La cuantía máxima es de 300 euros por estudiante y está destinada a familias que cumplen determinados requisitos económicos y de distancia.",
+  "paraQuien": "Estudiantes empadronados en Capellades que cursan enseñanzas postobligatorias fuera del municipio.",
+  "cuantia": "Máximo de 300 euros por estudiante y curso académico.",
+  "plazo": "Del 4 al 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Estar empadronado en Capellades con una antigüedad mínima de seis meses.",
+   "Estar matriculado en estudios postobligatorios no impartidos en el municipio.",
+   "No superar el límite de renta per cápita familiar establecido.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "ayuntamiento",
+   "capellades",
+   "educacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:55:50.871Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,76 @@
+{
+ "id": "949314",
+ "slug": "ayudas-economicas-para-actividades-deportivas-2026-949314",
+ "titulo": "Ayudas econòmicas para actividades deportivas 2026",
+ "organo": "AYUNTAMIENTO DE TIVISSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Publicación en el BOPT",
+ "textoFin": "1 mes des de la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 11000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/bopt/web/anunci/133931/bases-i-convocatoria-subvencions-per-a-activitats-esportives-per-a-l-any-2014-termini-presentacio-sol-licituds-ajuntament-tivissa",
+ "urlSede": "www.tivissa.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949314",
+ "documentos": [
+  {
+   "id": "1577965",
+   "nombre": "Anunci Convocatòria Esportives 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577965"
+  },
+  {
+   "id": "1577966",
+   "nombre": "Anuncio Convocatoria Deportivas 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577966"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:43.068Z",
+ "ia": {
+  "resumen": "Estas ayudas financian actividades de carácter deportivo realizadas durante el año natural en el municipio de Tivissa. Están dirigidas a entidades que organicen dichos eventos y cubren hasta el 50% de la diferencia entre ingresos y gastos de la actividad.",
+  "paraQuien": "Entidades que realicen actividades de carácter deportivo.",
+  "cuantia": "Hasta el 50% de la diferencia entre ingresos y gastos de las actividades organizadas.",
+  "plazo": "Un mes desde la publicación del extracto de la convocatoria en el Butlletí Oficial de la Província.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar la solicitud en el modelo oficial dirigido a la alcaldía.",
+   "Aportar copia del DNI del representante legal y del CIF y estatutos de la entidad.",
+   "Aportar memoria y presupuesto detallado de los actos a desarrollar.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social, si escau."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "tivissa",
+   "ayuntamiento",
+   "entidades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:03:39.794Z"
+ },
+ "iaIntentos": 0
+}

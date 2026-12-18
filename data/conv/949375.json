@@ -1,0 +1,102 @@
+{
+ "id": "949375",
+ "slug": "subvencion-para-actividades-culturales-949375",
+ "titulo": "SUBVENCION PARA ACTIVIDADES CULTURALES",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente a la publicación del extracto en el BOB",
+ "textoFin": "El 19 de febrero del 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 173200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949375",
+ "documentos": [
+  {
+   "id": "1578108",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578108"
+  },
+  {
+   "id": "1578109",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578109"
+  },
+  {
+   "id": "1578110",
+   "nombre": "1. LFIE_PAR008_v9_EskabideOrriaDirul_HojaSolicitudSubv.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578110"
+  },
+  {
+   "id": "1578114",
+   "nombre": "5. LF-IE_Declaracio?n responsable para justificación subvenciones 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578114"
+  },
+  {
+   "id": "1578112",
+   "nombre": "3. Anexo II Balance ingresos y gastos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578112"
+  },
+  {
+   "id": "1578113",
+   "nombre": "4. LFIE_PAR032_v5_JustifikaPrograma.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578113"
+  },
+  {
+   "id": "1578111",
+   "nombre": "2. LFIE_PAR031_v3_Aurrekon_Presup.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578111"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:31.069Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Bilbao financia actividades y programas de promoción y difusión cultural durante el año 2027. Está dirigida a entidades sin ánimo de lucro y ofrece una ayuda máxima de 7.000 euros por programa, con un presupuesto total de la convocatoria de 173.200 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro interesadas en promover o realizar actividades culturales en Bilbao.",
+  "cuantia": "Máximo de 7.000 euros por programa, según baremo de puntuación.",
+  "plazo": "Hasta el 19 de febrero de 2027.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Estar inscritas y con datos actualizados en el Registro de Entidades de Participación Ciudadana del Ayuntamiento de Bilbao.",
+   "Estar al corriente de las obligaciones fiscales, de la Seguridad Social y tributarias con el Ayuntamiento de Bilbao.",
+   "Presentar un único programa subvencionable que no incluya gastos de inversión.",
+   "Aportar la documentación exigida, incluyendo el documento explicativo y la memoria de actividades del año anterior."
+  ],
+  "tags": [
+   "cultura",
+   "ayuntamiento bilbao",
+   "subvencion",
+   "actividades culturales",
+   "asociaciones",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:02:13.555Z"
+ },
+ "iaIntentos": 0
+}

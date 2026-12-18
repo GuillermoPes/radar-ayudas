@@ -1,0 +1,81 @@
+{
+ "id": "949593",
+ "slug": "bases-para-la-concesion-de-ayudas-destinadas-al-acceso-a-la-vivienda-habitual-y-949593",
+ "titulo": "BASES PARA LA CONCESIÓN DE AYUDAS DESTINADAS AL ACCESO A LA VIVIENDA HABITUAL Y PERMANENTE EN RÉGIMEN DE ALQUILER DE LAS UNIDADES CONVIVENCIALES, EJERCICIO 2026.",
+ "organo": "AYUNTAMIENTO DE ALMUSSAFES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-31",
+ "textoInicio": "10 días desde el día siguiente a la publicación del anuncio en el BOP de Valencia",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 120000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://wp.me/PanQjS-1mG",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949593",
+ "documentos": [
+  {
+   "id": "1578668",
+   "nombre": "Bases subvención alquiler vivienda 2026 modificadas - SEFYCU 8892349.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578668"
+  },
+  {
+   "id": "1578675",
+   "nombre": "Resolución Nº 3440 de 02_12_2026 _Aprueba bases convocatoria subvenciones alquiler vivienda 2026_ - SEGRA 1274210.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578675"
+  },
+  {
+   "id": "1578669",
+   "nombre": "Bases modificades subvenció lloguer vivenda 2026 - SEFYCU 8892360.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578669"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:16.072Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Almussafes convoca ayudas destinadas a subvencionar parcialmente el coste del alquiler de la vivienda habitual y permanente para personas físicas que no desarrollan actividad económica. La cuantía máxima es de 120 euros mensuales por vivienda, con un límite de 1.440 euros por el total del periodo subvencionado.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y cumplen los requisitos de empadronamiento y renta.",
+  "cuantia": "Hasta 120 euros mensuales por vivienda, con un máximo de 1.440 euros.",
+  "plazo": "10 días a contar desde el día siguiente a la publicación del anuncio en el BOP de Valencia.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser mayor de 18 años o menor emancipado y titular de un contrato de arrendamiento conforme a la LAU.",
+   "Estar empadronado en la vivienda y contar con una antigüedad mínima de un año en el municipio de Almussafes.",
+   "Que la vivienda constituya la residencia habitual y permanente ubicada en la zona urbana de Almussafes.",
+   "No ser propietario de otra vivienda en un radio de 50 km ni tener relación de parentesco hasta el segundo grado con el arrendador."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "almussafes",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:40:44.192Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,71 @@
+{
+ "id": "949452",
+ "slug": "convocatoria-de-ayudas-economicas-para-adquirir-e-instalar-medidas-de-proteccion-949452",
+ "titulo": "CONVOCATORIA DE AYUDAS ECONÓMICAS PARA ADQUIRIR E INSTALAR MEDIDAS DE PROTECCIÓN FRENTE A LLUVIAS TORRENCIALES E INUNDACIONES (FONDOS MITECO)",
+ "organo": "AYUNTAMIENTO DE MASSANASSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el 15 de enero de 2.027, una vez publicado el Extracto de la convocatoria en el BOP",
+ "textoFin": "Hasta el 30 de septiembre del 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 2000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dival.es/bop/downloads?anuncioNumReg=2021/00356&lang=va",
+ "urlSede": "https://massanassa.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949452",
+ "documentos": [
+  {
+   "id": "1578347",
+   "nombre": "DECRETO 2026-2538 [RESOLUCION ALCALDIA AYUDAS BARRERAS ANTIINUNDACIONES_9247].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578347"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:48.068Z",
+ "ia": {
+  "resumen": "Esta ayuda financia la adquisición e instalación de barreras antiinundación y válvulas antirretorno en inmuebles de Massanassa. Está dirigida a propietarios, arrendatarios o usufructuarios de viviendas o locales afectados. La cuantía cubre hasta el 50% de la inversión con un límite máximo de 3.000 euros por beneficiario.",
+  "paraQuien": "Propietarios, arrendatarios o usufructuarios de inmuebles en Massanassa destinados a vivienda o actividad económica.",
+  "cuantia": "Hasta el 50% del importe solicitado, con un límite máximo de 3.000 euros por beneficiario.",
+  "plazo": "Del 15 de enero de 2027 al 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Ser propietario, arrendatario o usufructuario de un inmueble en el núcleo poblacional de Massanassa con acceso a nivel de calle.",
+   "Que los locales destinados a actividad económica tengan una superficie inferior a 1.000 m2 y cumplan la normativa urbanística.",
+   "Instalar barreras antiinundación o válvulas antirretorno que cumplan las características técnicas establecidas.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social o presentar declaración responsable según proceda."
+  ],
+  "tags": [
+   "inundaciones",
+   "massanassa",
+   "prevención",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:55:15.214Z"
+ },
+ "iaIntentos": 0
+}

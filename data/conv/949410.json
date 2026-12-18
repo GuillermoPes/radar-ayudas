@@ -1,0 +1,75 @@
+{
+ "id": "949410",
+ "slug": "bases-para-concesion-de-subvenciones-mediante-concurrencia-competitiva-a-949410",
+ "titulo": "BASES PARA CONCESIÓN DE SUBVENCIONES MEDIANTE CONCURRENCIA COMPETITIVA A AYUNTAMIENTOS Y ENTIDADES LOCALES DESTINADAS A LA EJECUCIÓN DE ACTUACIONES PARA LA GARANTÍA DE LA DEPURACIÓN DE AGUAS RESIDUALES URBANAS 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE PALENCIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Dia después de la publicación de las bases en el BOP",
+ "textoFin": "Dos meses desde el día siguiente al de la publicación de la convocatoria en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "37",
+   "nombre": "Recogida y tratamiento de aguas residuales"
+  }
+ ],
+ "regiones": [
+  "ES414 - Palencia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diputaciondepalencia.es/system/files/bop/2014/20140709-bop-82-ordinario.pdf",
+ "urlSede": "http://sede.diputaciondepalencia.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949410",
+ "documentos": [
+  {
+   "id": "1578215",
+   "nombre": "TEC.045.A-II_Ficha_informativa_y_Compromiso-v3.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578215"
+  },
+  {
+   "id": "1578212",
+   "nombre": "1.- Bases_ayu_gara_DEP_27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578212"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:09.055Z",
+ "ia": {
+  "resumen": "Subvención destinada a financiar actuaciones para la garantía de la depuración de aguas residuales urbanas en la provincia de Palencia. Está dirigida a ayuntamientos y entidades locales con un presupuesto total de 150.000 euros. Las solicitudes deben presentarse según los plazos establecidos en la convocatoria.",
+  "paraQuien": "Ayuntamientos y entidades locales de la provincia de Palencia.",
+  "cuantia": "150000 euros",
+  "plazo": "Dos meses desde el día siguiente al de la publicación de la convocatoria en el BOP",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser ayuntamiento o entidad local en la provincia de Palencia",
+   "Presentar la solicitud y la ficha informativa correspondiente",
+   "Comprometerse a comunicar la información relativa a la gestión del agua"
+  ],
+  "tags": [
+   "depuracion",
+   "aguas",
+   "palencia",
+   "ayuntamientos",
+   "medio ambiente"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:57:47.919Z"
+ },
+ "iaIntentos": 0
+}

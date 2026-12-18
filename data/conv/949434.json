@@ -1,0 +1,102 @@
+{
+ "id": "949434",
+ "slug": "ayudas-a-los-ayuntamientos-para-la-realizacion-de-obras-nuevas-y-de-mejora-de-949434",
+ "titulo": "AYUDAS A LOS AYUNTAMIENTOS PARA LA REALIZACIÓN DE OBRAS NUEVAS Y DE MEJORA DE LAS INFRAESTRUCTURAS AGRARIAS EN EL AÑO 2027",
+ "organo": "CONSEJERÍA DE DESARROLLO RURAL, GANADERÍA, PESCA Y ALIMENTACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DIA SIGUIENTE A LA PUBLICACION DEL EXTRACTO EN EL BOC",
+ "textoFin": "1 MES A PARTIR DEL DIA SIGUIENTE A LA PUBLICACION DEL EXTRACTO EN EL BOC",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES130 - Cantabria"
+ ],
+ "ccaa": [
+  "cantabria"
+ ],
+ "presupuesto": 883133.9,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=388184",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949434",
+ "documentos": [
+  {
+   "id": "1578312",
+   "nombre": "ANEXO I.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578312"
+  },
+  {
+   "id": "1578315",
+   "nombre": "ANEXO II.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578315"
+  },
+  {
+   "id": "1578325",
+   "nombre": "ANEXO VI.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578325"
+  },
+  {
+   "id": "1578323",
+   "nombre": "ANEXO IV.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578323"
+  },
+  {
+   "id": "1578324",
+   "nombre": "ANEXO V.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578324"
+  },
+  {
+   "id": "1578305",
+   "nombre": "CONVOCATORIA AYUNTAMIENTOS OBRAS NUEVAS.report (1) (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578305"
+  },
+  {
+   "id": "1578321",
+   "nombre": "ANEXO III.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578321"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:55.062Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a ayuntamientos de Cantabria para financiar obras nuevas y de mejora de infraestructuras agrarias en el año 2027. La subvención máxima por proyecto es de 40.000 euros dentro de un presupuesto total de 883.133,90 euros.",
+  "paraQuien": "Ayuntamientos de Cantabria",
+  "cuantia": "Máximo 40.000 euros por proyecto",
+  "plazo": "1 mes a partir del día siguiente a la publicación del extracto en el BOC",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar la solicitud mediante el modelo oficial de Anexo I",
+   "Adjuntar la certificación de la resolución del órgano local competente",
+   "Aportar el proyecto de la inversión a ejecutar con memoria y planos",
+   "No estar incurso en prohibiciones para obtener subvenciones"
+  ],
+  "tags": [
+   "cantabria",
+   "ayuntamientos",
+   "infraestructuras",
+   "agrarias",
+   "obras",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:55:53.942Z"
+ },
+ "iaIntentos": 0
+}

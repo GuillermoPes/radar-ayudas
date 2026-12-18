@@ -1,0 +1,77 @@
+{
+ "id": "949651",
+ "slug": "concesion-de-subvenciones-en-regimen-de-concurrencia-competitiva-del-area-de-949651",
+ "titulo": "CONCESIÓN DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA DEL ÁREA DE FEMINISMOS E IGUALDAD A FAVOR DE ENTIDADES SIN ÁNIMO DE LUCRO PARA EL AÑO 2027.",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2026-12-28",
+ "finSolicitud": "2027-02-12",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 700000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diba.cat/documents/446885/0/Ordenan%C3%A7a+General+Subvencions+17.pdf/01e71b5c-561b-4c94-a7a9-584247c623e5",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949651",
+ "documentos": [
+  {
+   "id": "1578891",
+   "nombre": "Bases específiques feminismes 2027 - català.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578891"
+  },
+  {
+   "id": "1578890",
+   "nombre": "Bases específiques femenismes 2027- castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578890"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:01.903Z",
+ "ia": {
+  "resumen": "La Diputación de Barcelona convoca subvenciones para financiar proyectos en materia de feminismes e igualdad desarrollados en su demarcación durante 2027. Va dirigida a entidades privadas sin ánimo de lucro y el importe máximo por solicitud es de 10.000 euros, sin superar el 50% del coste total.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro en la demarcación de Barcelona.",
+  "cuantia": "Máximo de 10.000,00 euros por solicitud, sin superar el 50% del coste total del proyecto.",
+  "plazo": "Del 28 de diciembre de 2026 al 12 de febrero de 2027.",
+  "finSolicitud": "2027-02-12",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente.",
+   "Tener el domicilio social o delegación permanente en la demarcación de la Diputación de Barcelona.",
+   "Carecer de ánimo de lucro.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "feminismo",
+   "igualtat",
+   "barcelona",
+   "subvencion",
+   "social",
+   "diputacio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:37:25.588Z"
+ },
+ "iaIntentos": 0
+}

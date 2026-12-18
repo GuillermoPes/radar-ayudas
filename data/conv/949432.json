@@ -1,0 +1,77 @@
+{
+ "id": "949432",
+ "slug": "resolucion-del-16-12-2026-que-establece-las-bases-reguladoras-y-convocatoria-de-949432",
+ "titulo": "Resolución del 16.12.2026 que establece las bases reguladoras y convocatoria de  ayudas conservación entorno paisajistico y lucha contra erosión en viñedos de la Ribeira Sacra 2027. MR5451B",
+ "organo": "AGENCIA GALLEGA DE DESARROLLO RURAL (AGADER)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-02-12",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 1200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20261217&ruta=Indice241_es.html&lang=es",
+ "urlSede": "https://sede.xunta.gal",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949432",
+ "documentos": [
+  {
+   "id": "1578322",
+   "nombre": "ResolucionAxudasPaisaxeRibeiraSacra2027_CAS_20261217_105045.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578322"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:57.077Z",
+ "ia": {
+  "resumen": "Esta ayuda financia la conservación del entorno paisajístico y la lucha contra la erosión en los viñedos de la Ribeira Sacra. Está dirigida a personas viticultoras inscritas en la DOP Ribeira Sacra para compensar los costes del mantenimiento de bancales. La cuantía máxima es de hasta 2.000 euros por hectárea según el sistema de cultivo.",
+  "paraQuien": "Viticultores inscritos en la DOP Ribeira Sacra.",
+  "cuantia": "Hasta 2.000 euros por hectárea para el sistema de cultivo tipo 1 y hasta 1.000 euros por hectárea para el tipo 2, con un límite máximo de 50.000 euros por beneficiario.",
+  "plazo": "Un mes desde el día siguiente al de la publicación de la resolución en el DOG.",
+  "finSolicitud": "2027-02-12",
+  "requisitos": [
+   "Estar inscrito como persona viticultora en los registros del Consejo Regulador que gestiona la DOP Ribeira Sacra a la fecha de publicación.",
+   "Estar al día en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "No tener pendiente de pago ninguna otra deuda con la Administración pública de Galicia.",
+   "Presentar una única solicitud de ayuda por persona beneficiaria."
+  ],
+  "tags": [
+   "agricultura",
+   "viñedos",
+   "ribeira sacra",
+   "subvención",
+   "galicia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:47:55.051Z"
+ },
+ "iaIntentos": 0
+}

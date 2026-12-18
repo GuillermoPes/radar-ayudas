@@ -1,0 +1,87 @@
+{
+ "id": "949398",
+ "slug": "fiestas-de-barrios-949398",
+ "titulo": "FIESTAS DE BARRIOS",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación del extracto en el BOB",
+ "textoFin": "19 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 95000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949398",
+ "documentos": [
+  {
+   "id": "1578186",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578186"
+  },
+  {
+   "id": "1578189",
+   "nombre": "LFIE_PAR031_v3_Aurrekon_Presup.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578189"
+  },
+  {
+   "id": "1578188",
+   "nombre": "LFIE_PAR008_v9_EskabideOrriaDirul_HojaSolicitudSubv _(003).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578188"
+  },
+  {
+   "id": "1578187",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578187"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:18.056Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bilbao financia la organización de fiestas patronales y actividades festivas en los barrios de la villa para el año 2027. Está dirigida a comisiones organizadoras de fiestas sin ánimo de lucro y cuenta con un presupuesto total de 95.000 euros.",
+  "paraQuien": "Comisiones organizadoras de fiestas y asociaciones sin ánimo de lucro inscritas en el registro correspondiente.",
+  "cuantia": "Hasta 2.500 euros para fiestas patronales, 300 euros para carnavales y 200 euros para navidad, según el programa.",
+  "plazo": "Hasta el 19 de febrero de 2027.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Estar inscritas en el Registro de Entidades de Participación Ciudadana del Ayuntamiento de Bilbao o registro público correspondiente.",
+   "Hallarse al corriente de las obligaciones fiscales, de la Seguridad Social y tributarias con el Ayuntamiento de Bilbao.",
+   "Incluir las actividades festivas en el calendario festivo anual aprobado por el área competente.",
+   "Alcanzar un umbral mínimo de 40 puntos en la valoración técnica de los criterios establecidos."
+  ],
+  "tags": [
+   "bilbao",
+   "fiestas",
+   "subvencion",
+   "asociaciones",
+   "cultura",
+   "barrios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:59:02.528Z"
+ },
+ "iaIntentos": 0
+}

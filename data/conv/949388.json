@@ -1,0 +1,77 @@
+{
+ "id": "949388",
+ "slug": "resolucion-de-16-de-diciembre-de-2026-de-la-direccion-general-de-deporte-por-la-949388",
+ "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Deporte, por la que se convocan, para el año 2027, subvenciones destinadas a favorecer la conciliación deportiva y familiar y la formación y actualización de mujeres deportistas de la Comun",
+ "organo": "SECRETARÍA AUTONÓMICA DE POLÍTICA INSTITUCIONAL Y COHESIÓN TERRITORIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-01",
+ "textoInicio": "Al día siguiente de la publicación de la resolución en el DOGV",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93.1",
+   "nombre": "Actividades deportivas"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 250000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/es/resultat-dogv?signatura=2024/10971",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949388",
+ "documentos": [
+  {
+   "id": "1578164",
+   "nombre": "04_Resolucion_CONVOCATORIA_Mujeres deportistas_CS_M-ok_26011783_trad_ANEXO_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578164"
+  },
+  {
+   "id": "1578163",
+   "nombre": "04_Resolucion_CONVOCATORIA_Mujeres deportistas_CS_M_ANEXO_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578163"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:22.069Z",
+ "ia": {
+  "resumen": "Subvenciones destinadas a favorecer la conciliación deportiva y familiar (para mujeres embarazadas o con hijos menores de cuatro años) y a apoyar la formación y actualización académica de deportistas de la Comunitat Valenciana. El presupuesto total estimado es de 250.000 euros.",
+  "paraQuien": "Mujeres deportistas que participan en competiciones internaciones y de las máximas categorías estatales en la Comunitat Valenciana.",
+  "cuantia": "Entre 1.000 y 3.000 euros para ayudas de maternidad, y entre 500 y 1.000 euros para ayudas de formación según el tipo de estudios.",
+  "plazo": "Desde el día siguiente a la publicación en el DOGV hasta el 1 de febrero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Acreditar la condición de deportista de alto rendimiento o pertenecer al primer equipó en ligas nacionales de máxima división.",
+   "Estar empadronada en un municipio de la Comunitat Valenciana.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir los requisitos específicos de maternidad o estar matriculada en los cursos de formación reglada objeto de la ayuda."
+  ],
+  "tags": [
+   "deporte",
+   "maternidad",
+   "conciliación",
+   "formación",
+   "valencia",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:48:51.633Z"
+ },
+ "iaIntentos": 0
+}

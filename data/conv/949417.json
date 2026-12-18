@@ -1,0 +1,96 @@
+{
+ "id": "949417",
+ "slug": "funcionamiento-de-asociaciones-de-personas-inmigrantes-949417",
+ "titulo": "FUNCIONAMIENTO DE ASOCIACIONES DE PERSONAS INMIGRANTES.",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El dia siguiente a la publicacion del extracto en el BOB",
+ "textoFin": "El 19 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949417",
+ "documentos": [
+  {
+   "id": "1578246",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578246"
+  },
+  {
+   "id": "1578247",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578247"
+  },
+  {
+   "id": "1578251",
+   "nombre": "LFIE_PAR008_v9_EskabideOrriaDirul_HojaSolicitudSubv _(003).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578251"
+  },
+  {
+   "id": "1578249",
+   "nombre": "LFIE_PAR032_v5_JustifikaPrograma.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578249"
+  },
+  {
+   "id": "1578250",
+   "nombre": "LFIE_PAR031_v3_Aurrekon_Presup.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578250"
+  },
+  {
+   "id": "1578248",
+   "nombre": "LFIE_INM006_v8_SubvDirulInmig 1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578248"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:06.064Z",
+ "ia": {
+  "resumen": "Ayuntamiento de Bilbao convoca ayudas destinadas a sufragar los gastos corrientes de funcionamiento y mantenimiento de las asociaciones de personas inmigrantes. La dotación presupuestaria total asciende a 15.000 euros bajo el régimen de prorrata por asignación fija.",
+  "paraQuien": "Asociaciones de personas inmigrantes inscritas en el Registro de Entidades de Participación Ciudadana de Bilbao.",
+  "cuantia": "Importe máximo de 600 euros por programa o asociación según disponibilidad presupuestaria.",
+  "plazo": "Finaliza el 19 de febrero de 2027.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Estar inscritas en el Registro de Entidades de Participación Ciudadana del Ayuntamiento de Bilbao con una antigüedad mínima de 1 año.",
+   "Contar con al menos 20 personas socias.",
+   "Contar con un mínimo de 1 año de experiencia acreditada en el desarrollo de programas interculturales.",
+   "Hallarse al corriente de las obligaciones fiscales, de la Seguridad Social y tributarias con el Ayuntamiento de Bilbao."
+  ],
+  "tags": [
+   "ayuntamiento bilbao",
+   "inmigración",
+   "asociaciones",
+   "subvención",
+   "gastos corrientes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:57:01.604Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "949530",
+ "slug": "convocatoria-publica-de-las-ayudas-individuales-dirigidas-a-proporcionar-un-949530",
+ "titulo": "Convocatoria pública de las ayudas individuales dirigidas a proporcionar un medio alternativo de transporte accesible para\npersonas afectadas por graves discapacidades de movilidad. 2027",
+ "organo": "AYUNTAMIENTO DE CIZUR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 10000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://cendeadecizur.sedelectronica.es/transparency/825a6437-b1b0-4fa7-aca4-325476acac75/",
+ "urlSede": "https://cendeadecizur.sedelectronica.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949530",
+ "documentos": [
+  {
+   "id": "1578555",
+   "nombre": "20261216_Otros_BASES CONVOCATORIA AYUDAS A LA MOVILIDAD. BONO TAXI 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578555"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:31.053Z",
+ "ia": {
+  "resumen": "Ayuda individual del Ayuntamiento de la Cendea de Cizur para sufragar desplazamientos en taxi a personas con graves dificultades de movilidad. Está dirigida a residentes con discapacidad y financia hasta 1.500 euros anuales por beneficiario.",
+  "paraQuien": "Personas físicas empadronadas en la Cendea de Cizur con discapacidad motórica grave.",
+  "cuantia": "Máximo 1.500 euros por beneficiario y año, dentro de un presupuesto total de 10.000 euros.",
+  "plazo": "Desde el día siguiente a la publicación hasta el 30 de noviembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar afectado por una discapacidad igual o superior al 33% que dificulte gravemente el uso de transportes colectivos.",
+   "Estar empadronado en la Cendea de Cizur con al menos seis meses de antelación.",
+   "No poseer carné de conducir o no encontrarse en condiciones físicas para conducir debido a la discapacidad.",
+   "No superar los límites de ingresos de la unidad familiar establecidos según el IPREM."
+  ],
+  "tags": [
+   "transporte",
+   "discapacidad",
+   "movilidad",
+   "taxi",
+   "ayuntamiento",
+   "navarra"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:44:25.369Z"
+ },
+ "iaIntentos": 0
+}

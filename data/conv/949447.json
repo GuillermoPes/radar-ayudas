@@ -1,0 +1,72 @@
+{
+ "id": "949447",
+ "slug": "ayudas-a-las-inversiones-para-la-elaboracion-y-comercializacion-de-productos-949447",
+ "titulo": "Ayudas a las inversiones para la elaboración y comercialización de productos vitícolas",
+ "organo": "CONSELLERÍA DEL MEDIO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a su publicación en Diario Oficial de Galicia",
+ "textoFin": "Un mes contado a partir del dia siguiente a publicación en DOG",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.6",
+   "nombre": "Actividades de apoyo a la agricultura, a la ganadería y de preparación posterior a la cosecha"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 7000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.xunta.es/diario-oficial-galicia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949447",
+ "documentos": [
+  {
+   "id": "1578374",
+   "nombre": "AnuncioG0426-301126-0004_es_20261217_112403.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578374"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:49.069Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar inversiones materiales e inmateriales en instalaciones de transformación, infraestructuras vitivinícolas y estructuras de comercialización. Está orientada a empresas y autónomos del sector vitivinícola para mejorar su competitividad y rendimiento global. Los porcentajes máximos de ayuda alcanzan el 40 % para pymes y varían según el tamaño de la empresa.",
+  "paraQuien": "Empresas vitivinícolas, pymes, autónomos y organizaciones de productores del sector en Galicia.",
+  "cuantia": "Porcentajes máximos de ayuda del 40 % para pymes, 20 % para empresas de menos de 750 empleados o volumen inferior a 200 millones de euros, y 10 % para empresas mayores.",
+  "plazo": "Desde el día siguiente a la publicación en el Diario Oficial de Galicia hasta el 31 de marzo de 2027.",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Estar constituidas con anterioridad a la fecha de presentación de la solicitud y realizar actividad en el sector vitivinícola.",
+   "Tener instalaciones ubicadas en Galicia o domicilio fiscal en la comunidad para operaciones de comercialización desvinculadas de bodega.",
+   "Presentar un presupuesto de inversión elegible igual o superior a 100.000 euros.",
+   "No encontrarse en situación de crisis y estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "vitivinícola",
+   "galicia",
+   "subvención",
+   "inversión",
+   "pyme",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:55:24.791Z"
+ },
+ "iaIntentos": 0
+}

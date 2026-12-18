@@ -1,0 +1,75 @@
+{
+ "id": "949629",
+ "slug": "bases-cabalgata-de-reyes-2027-949629",
+ "titulo": "BASES CABALGATA DE REYES 2027",
+ "organo": "AYUNTAMIENTO DE MOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "1 DÍA DESPUÉS PUBLICACIÓN EXTRACTO EN EL BOPPO",
+ "textoFin": "10 DÍAS HABILES DESPUÉS DE LA PUBLICACIÓN EXTRACTO EN BOPPO",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES114 - Pontevedra"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 11000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.mos.es",
+ "urlSede": "https://mos.sedelectronica.gal/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949629",
+ "documentos": [
+  {
+   "id": "1578778",
+   "nombre": "20261217_Outros_BASES APROBADAS CABALGATA 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578778"
+  },
+  {
+   "id": "1578779",
+   "nombre": "20261217_Outros_Bases aprobadas Cabalgata 2027 castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578779"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:05.067Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la participación de entidades asociativas en la Cabalgata de Reis 2027 del Ayuntamiento de Mos mediante la elaboración de carrozas, recreación de un Belén viviente y acompañamiento infantil. Se destinan subvenciones y premios con un crédito máximo de 11.000 euros para fomentar la cultura y tradiciones locales.",
+  "paraQuien": "Asociaciones vecinales y culturales sin ánimo de lucro y agrupación de personas sin personalidad jurídica.",
+  "cuantia": "11.000,00 €",
+  "plazo": "10 días naturales desde el día siguiente a la publicación del extracto en el BOPPO",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir las condiciones de participación establecidas en las bases.",
+   "No estar incursas en prohibiciones para obtener la condición de beneficiaria según la legislación general de subvenciones.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con la Hacienda municipal."
+  ],
+  "tags": [
+   "ayudas",
+   "cultura",
+   "mos",
+   "navidad",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:51:32.958Z"
+ },
+ "iaIntentos": 0
+}

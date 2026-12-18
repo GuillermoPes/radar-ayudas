@@ -1,0 +1,97 @@
+{
+ "id": "949376",
+ "slug": "apoyo-a-programas-y-actividades-dirigidas-a-infancia-adolescencia-y-juventud-949376",
+ "titulo": "APOYO A  PROGRAMAS Y ACTIVIDADES DIRIGIDAS A INFANCIA, ADOLESCENCIA Y JUVENTUD",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El dia siguiente de la publicacion del extracto en el BOB",
+ "textoFin": "El 19 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 25000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949376",
+ "documentos": [
+  {
+   "id": "1578119",
+   "nombre": "LFIE_PAR008_v9_EskabideOrriaDirul_HojaSolicitudSubv _(003).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578119"
+  },
+  {
+   "id": "1578120",
+   "nombre": "LFIE_PAR031_v3_Aurrekon_Presup.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578120"
+  },
+  {
+   "id": "1578123",
+   "nombre": "Declaracio?n responsable para justificación subvenciones 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578123"
+  },
+  {
+   "id": "1578121",
+   "nombre": "LFIE_JUV022_v8_GazteriDirul_SubvJuventud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578121"
+  },
+  {
+   "id": "1578118",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578118"
+  },
+  {
+   "id": "1578117",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578117"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:30.070Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bilbao financia programas y actividades dirigidos a la infancia, adolescencia y juventud. Está destinada a entidades sin ánimo de lucro inscritas en registros oficiales y cuenta con un presupuesto total de 25.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "25000 euros",
+  "plazo": "Hasta el 19 de febrero de 2027",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Estar inscrito en el Registro Municipal de Entidades de Participación Ciudadana del Ayuntamiento de Bilbao u otros registros habilitados.",
+   "No encontrarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Estar al corriente en las obligaciones fiscales con las Haciendas Forales y con la Seguridad Social.",
+   "Presentar la memoria de actividades del año pasado y la documentación específica del programa."
+  ],
+  "tags": [
+   "ayuntamiento bilbao",
+   "infancia",
+   "juventud",
+   "subvencion",
+   "asociaciones",
+   "bizkaia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:02:08.354Z"
+ },
+ "iaIntentos": 0
+}

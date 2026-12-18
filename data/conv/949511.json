@@ -1,0 +1,71 @@
+{
+ "id": "949511",
+ "slug": "bases-reguladoras-de-la-convocatoria-de-subvenciones-del-ayuntamiento-de-cuenca-949511",
+ "titulo": "BASES REGULADORAS DE LA CONVOCATORIA DE SUBVENCIONES DEL AYUNTAMIENTO DE CUENCA PARA PROYECTOS DE COOPERACIÓN INTERNACIONAL AL DESARROLLO, EDUCACIÓN PARA EL DESARROLLO Y SENSIBILIZACIÓN, Y ACCIÓN HUMANITARIA Y DE EMERGENCIA, AÑO 2026",
+ "organo": "AYUNTAMIENTO DE CUENCA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "al día siguiente de la publicación del BOP de Cuenca",
+ "textoFin": "quince días después de la publicación del BOP Cuenca",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES423 - Cuenca"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://cuenca.es",
+ "urlSede": "http://cuenca.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949511",
+ "documentos": [
+  {
+   "id": "1578521",
+   "nombre": "CONVOCATORIA SUBVENCIONES COOP. DES..pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578521"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:36.066Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Cuenca convoca subvenciones destinadas a financiar proyectos de cooperación internacional al desarrollo, educación y sensibilización, y acción humanitaria y de emergencia para el año 2026. El presupuesto total asciende a 100.000 euros dirigidos a entidades sin fines de lucro implantadas en Cuenca.",
+  "paraQuien": "ONGDs implantadas en Cuenca que carecen de fines de lucro.",
+  "cuantia": "100.000 euros en total, con un máximo variable por modalidad y proyecto (por ejemplo, hasta 19.000 euros en Modalidad A).",
+  "plazo": "Quince días a partir del día siguiente al de la publicación de un extracto de la convocatoria en el Boletín Oficial de la Provincia (BOP) de Cuenca a través de la BDNS.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas, con capacidad jurídica y de obrar en España con un año de anterioridad a la publicación.",
+   "Carecer de fines de lucro y no depender económica o institucionalmente de entidades de lucro.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Tener sede central o delegación permanente en la ciudad de Cuenca."
+  ],
+  "tags": [
+   "ayuntamiento de cuenca",
+   "cooperacion internacional",
+   "accion humanitaria",
+   "subvenciones 2026",
+   "ongd"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:54:26.821Z"
+ },
+ "iaIntentos": 0
+}

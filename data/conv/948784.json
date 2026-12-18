@@ -1,0 +1,72 @@
+{
+ "id": "948784",
+ "slug": "real-decreto-851-2026-de-21-de-octubre-por-el-que-se-regula-la-concesion-de-948784",
+ "titulo": "Real Decreto 851/2026, de 21 de octubre, por el que se regula la concesión de subvenciones directas a las comunidades autónomas que hayan declarado zonas de mercado residencial tensionado.",
+ "organo": "DIRECCIÓN GENERAL DE VIVIENDA Y SUELO",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "OCTUBRE DE 2026",
+ "textoFin": "DICIEMBRE DE 2026",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 180000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/rd/2026/10/21/851",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948784",
+ "documentos": [
+  {
+   "id": "1576650",
+   "nombre": "RD 851 2026 Subvenciones MIVAU ZMRT.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576650"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:48.088Z",
+ "ia": {
+  "resumen": "Este real decreto regula la concesión directa de subvenciones a las comunidades autónomas con zonas de mercado residencial tensionado para financiar actuaciones en vivienda asequible, rehabilitación y adquisición de suelo. Cuenta con un presupuesto total de 180.000.000 euros destinado a administraciones autonómicas específicas.",
+  "paraQuien": "Comunidades autónomas que hayan declarado zonas de mercado residencial tensionado.",
+  "cuantia": "180.000.000 euros en total, distribuidos entre las comunidades beneficiarias.",
+  "plazo": "Sin plazo de solicitud abierto al público por tratarse de concesión directa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber declarado zonas de mercado residencial tensionado conforme a la Ley 12/2023.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y de Seguridad Social.",
+   "Destinar las viviendas y soluciones habitacionales a un régimen de protección pública permanente.",
+   "Garantizar la justificación y aplicación de los fondos conforme a la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "vivienda",
+   "subvención directa",
+   "alquiler social",
+   "zonas tensionadas",
+   "comunidades autónomas",
+   "urbanismo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:04:26.437Z"
+ },
+ "iaIntentos": 0
+}

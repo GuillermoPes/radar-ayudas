@@ -1,0 +1,78 @@
+{
+ "id": "949315",
+ "slug": "resolucion-16-12-2026-por-la-que-se-aprueba-la-convocatoria-publica-2027-de-949315",
+ "titulo": "Resolución 16/12/2026 por la que se aprueba la convocatoria pública 2027 de concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. No ayuda de estado.",
+ "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-10-31",
+ "textoInicio": "A partir del día siguiente al de la publicación de la convocatoria y de su extracto en el DOCM",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 4155200.78,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2024/08/09/pdf/2024_6382.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949315",
+ "documentos": [
+  {
+   "id": "1577970",
+   "nombre": "RESOLUCION LINEA 5 SECTORIAL CORREGIDA FIRMADA_184854.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577970"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:42.054Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de formación profesional y empleo en sectores estratégicos de Castilla-La Mancha, incluyendo contratación mediante contratos de formación en alternancia. Va dirigida a grandes empresas, pymes, autónomos y entidades sin ánimo de lucro para mejorar la inserción laboral de personas desempleadas. El presupuesto total asciende a 4.155.200,78 euros según los datos oficiales de la convocatoria.",
+  "paraQuien": "Autónomos, pymes, grandes empresas y entidades promotoras en Castilla-La Mancha.",
+  "cuantia": "13.699.898,98 euros de presupuesto máximo total de crédito (4.155.200,78 euros en datos oficiales específicos), cubriendo costes de formación, gestión, tutorización y contratación.",
+  "plazo": "Desde el día siguiente a la publicación en el DOCM hasta el 31 de octubre de 2027 para formación y gestión; las solicitudes de contratación se presentan hasta dos meses tras el alta del último alumno.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de un plan de prevención de riesgos laborales cuando resulte obligatorio.",
+   "Formalizar un acuerdo previo de compromiso de contratación de al menos el 40% del alumnado participante.",
+   "Cumplir con los plazos de pago según la normativa de lucha contra la morosidad."
+  ],
+  "tags": [
+   "formación profesional",
+   "empleo",
+   "castilla la mancha",
+   "contratación",
+   "pymes",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:49:54.291Z"
+ },
+ "iaIntentos": 0
+}

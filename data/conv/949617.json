@@ -1,0 +1,72 @@
+{
+ "id": "949617",
+ "slug": "subvenciones-a-las-pymes-turisticas-para-ob-tener-o-mantener-certificaciones-de-949617",
+ "titulo": "Subvenciones a las pymes turísticas para ob tener o mantener certificaciones de calidad y para mejorar la comunicación y promoción de productos y servicios",
+ "organo": "DEPARTAMENTO DE CULTURA, DEPORTE Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente al de la publicación en el Boletín Oficial de Navarra",
+ "textoFin": "Un mes a contar desde el día siguiente al de la publicación en el Boletín Oficial de Navarra",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "55",
+   "nombre": "Servicios de alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/subvenciones-para-inversiones-en-accesibilidad-calidad-y-digitalizacion-de-la-empresa-turistica?back=true&pageBackId=5722676",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949617",
+ "documentos": [
+  {
+   "id": "1578747",
+   "nombre": "Orden Foral aprobación BBRR_183E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578747"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:08.061Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a pymes turísticas en Navarra para financiar la obtención o mantenimiento de certificaciones de calidad y proyectos de mejora en comunicación y promoción. La ayuda cubre el 60% de los gastos subvencionables con un límite máximo de 3.000 euros por actuación. El presupuesto total de la convocatoria es de 200.000 euros.",
+  "paraQuien": "Pymes turísticas y personas físicas que desarrollan actividad económica en el sector turístico de Navarra.",
+  "cuantia": "Subvención a fondo perdido del 60% sobre los gastos subvencionables, con un máximo de 3.000 euros por cada actuación.",
+  "plazo": "Un mes a contar desde el día siguiente al de la publicación en el Boletín Oficial de Navarra para 2027, y del 15 de enero al 15 de febrero de 2028 para la convocatoria de 2028.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social, y ser sujeto pasivo de la Hacienda Foral de Navarra.",
+   "Figurar como titular del establecimiento, agencia o empresa en el Registro de Turismo de Navarra.",
+   "Disponer de página web propia adaptada a dispositivos móviles y correo electrónico operativo.",
+   "Tener la consideración de pyme conforme a la normativa europea."
+  ],
+  "tags": [
+   "turismo",
+   "calidad",
+   "navarra",
+   "pymes",
+   "certificaciones",
+   "innovacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:51:55.416Z"
+ },
+ "iaIntentos": 0
+}

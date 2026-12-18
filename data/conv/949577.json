@@ -1,0 +1,95 @@
+{
+ "id": "949577",
+ "slug": "convocatoria-pyme-global-2027-fe-ism-para-empresas-de-la-demarcacion-de-almeria-949577",
+ "titulo": "Convocatoria Pyme Global 2027 FE ISM para empresas de la demarcación de Almería",
+ "organo": "CÁMARA DE COMERCIO DE ALMERÍA",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-08",
+ "textoInicio": "Al día siguiente de la publicación del extracto en el BOP a las 9:00",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  }
+ ],
+ "regiones": [
+  "ES611 - Almería"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 7763.91,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://camaradealmeria.com/categorias-de-la-camara/internacional/",
+ "urlSede": "https://sede.camara.es/sede/almeria",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949577",
+ "documentos": [
+  {
+   "id": "1578654",
+   "nombre": "Anexo I_Tipologia Gastos Elegibles y Justificación empresa beneficiaria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578654"
+  },
+  {
+   "id": "1578655",
+   "nombre": "Anexo II_Declaración responsable empresa Pyme Global.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578655"
+  },
+  {
+   "id": "1578656",
+   "nombre": "Anexo III_Modelo_de_Solicitud_admisión_segundo_participante.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578656"
+  },
+  {
+   "id": "1578713",
+   "nombre": "Convo PYME GLOBAL ISM.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578713"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:23.071Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos de viaje, alojamiento y manutención para la participación agrupada en la feria ISM en Colonia para PYMEs y autónomos de Almería. Cuenta con un presupuesto total de 7.763,91 euros mediante subvención directa.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Almería.",
+  "cuantia": "7763.91 euros",
+  "plazo": "Hasta el 8 de enero de 2027",
+  "finSolicitud": "2027-01-08",
+  "requisitos": [
+   "Estar al corriente en obligaciones tributarias y de Seguridad Social",
+   "Pertenecer a los sectores de agricultura, hostelería o industria manufacturera",
+   "Los proveedores no deben estar vinculados con la empresa beneficiaria",
+   "Desarrollar la actividad económica en Almería"
+  ],
+  "tags": [
+   "almeria",
+   "feria",
+   "internacionalizacion",
+   "pymes",
+   "subvencion",
+   "viaje"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:42:38.572Z"
+ },
+ "iaIntentos": 0
+}

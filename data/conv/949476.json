@@ -1,0 +1,70 @@
+{
+ "id": "949476",
+ "slug": "concurso-carnaval-y-entierro-de-la-sardina-2027-949476",
+ "titulo": "Concurso Carnaval y Entierro de la Sardina 2027",
+ "organo": "AYUNTAMIENTO DE LEGANÉS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de la publicación de la convocatoria en el BOCM",
+ "textoFin": "25 de enero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90.1",
+   "nombre": "Actividades de creación artística"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 54000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://sede.leganes.org",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949476",
+ "documentos": [
+  {
+   "id": "1578436",
+   "nombre": "Resolución Concejales delegados Fiscalizacion .PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578436"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:43.055Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Leganés convoca el Concurso del Desfile de Carnaval y Entierro de la Sardina 2027 para premiar la participación en las diferentes modalidades de carrozas y comparsas. La cuantía total máxima asciende a 54.000 euros distribuidos en premios y accésits según las bases. Está dirigido a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "Máximo de 54.000 euros en total, con premios específicos por modalidad (ej. carrozas hasta 3.000 € para el primer premio).",
+  "plazo": "Hasta el 25 de enero de 2027.",
+  "finSolicitud": "2027-01-25",
+  "requisitos": [
+   "Presentar la solicitud a través del registro electrónico municipal.",
+   "Cumplir con la temática de Carnaval y el Entierro de la Sardina 2027.",
+   "No desarrollar actividad económica (personas jurídicas)."
+  ],
+  "tags": [
+   "carnaval",
+   "leganés",
+   "concurso",
+   "subvención",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:54:57.948Z"
+ },
+ "iaIntentos": 0
+}

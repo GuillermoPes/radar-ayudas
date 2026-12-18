@@ -1,0 +1,71 @@
+{
+ "id": "949399",
+ "slug": "convocatoria-de-prestaciones-economicas-individualizadas-del-ayuntamiento-de-949399",
+ "titulo": "Convocatoria de Prestaciones Económicas Individualizadas del Ayuntamiento de Manises para el año 2027",
+ "organo": "AYUNTAMIENTO DE MANISES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-10-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 600859.21,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://manises.sedipualba.es/carpetaciudadana/documentoinformativo.aspx?id=2303&abrir=True&idioma=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949399",
+ "documentos": [
+  {
+   "id": "1578190",
+   "nombre": "Resolución Nº 4722 de 10_12_2026 _Resolución Convocatoria PEIS 2027_ - SEGRA 1277823.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578190"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:17.063Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Manises convoca prestaciones económicas individualizadas para el año 2027 destinadas a paliar situaciones de urgente necesidad o vulnerabilidad en núcleos familiares. Estas ayudas cubren gastos de vivienda, alimentación, transporte y necesidades básicas. El presupuesto total asciende a 600.859,21 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica o núcleos familiares en situación de vulnerabilidad.",
+  "cuantia": "Hasta 500.000,00 euros de presupuesto específico de convocatoria con un total de 600.859,21 euros, con módulos específicos según el tipo de ayuda solicitada.",
+  "plazo": "Desde el día siguiente a la publicación en el BOPV hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar empadronado en el municipio de Manises con una antigüedad mínima de seis meses ininterrumpidos.",
+   "Disponer de una renta per cápita no superior a la establecida por la normativa autonómica aplicable.",
+   "No disponer de ninguna otra ayuda o prestación para el mismo fin otorgada por otro organismo.",
+   "Haber justificado debidamente las ayudas concedidas con anterioridad."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "emergencia social",
+   "manises",
+   "prestaciones",
+   "servicios sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:48:43.263Z"
+ },
+ "iaIntentos": 0
+}

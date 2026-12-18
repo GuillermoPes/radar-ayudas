@@ -1,0 +1,81 @@
+{
+ "id": "949597",
+ "slug": "decreto-foral-118-2026-de-17-de-diciembre-bases-reguladoras-y-convocatoria-de-949597",
+ "titulo": "Decreto Foral 118/2026 de 17 de diciembre, bases reguladoras y convocatoria de subvenciones a personas jurídicas sin ánimo de lucro que realicen actividades para la promoción, difusión o normalización del uso del euskera durante el ejercicicio 2027",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": null,
+ "textoFin": "13:30",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  },
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 1000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://web.bizkaia.eus/es/bob",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949597",
+ "documentos": [
+  {
+   "id": "1578719",
+   "nombre": "DLD_EUS_2027_Elkarteak_KTS V2_1796644873476_20261207_130122251.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578719"
+  },
+  {
+   "id": "1578718",
+   "nombre": "DLD_EUS_2027_Elkarteak_KTS V2_1796644873476_20261207_130122251.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578718"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:15.062Z",
+ "ia": {
+  "resumen": "Ayudas de la Diputación Foral de Bizkaia para financiar proyectos y actividades sin ánimo de lucro orientados a la promoción, difusión y normalización del uso del euskera durante el año 2027. La subvención cubre un porcentaje del presupuesto depurado del proyecto, con un límite máximo de 95.000 euros por proyecto.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro con domicilio social en Bizkaia y debidamente inscritas.",
+  "cuantia": "Hasta un máximo de 95.000 euros por proyecto, sin superar el 40% del presupuesto depurado.",
+  "plazo": "Desde el 18 de enero de 2027 hasta el 15 de febrero de 2027 a las 13:30.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Tener el domicilio social en el Territorio Histórico de Bizkaia y estar inscrito en el registro correspondiente.",
+   "Garantizar una autofinanciación mínima del presupuesto global depurado (del 45% para comercialización y del 35% para el resto).",
+   "Realizar el proyecto o actividad dentro del Territorio Histórico de Bizkaia durante el ejercicio 2027.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "euskera",
+   "bizkaia",
+   "subvencion",
+   "cultura",
+   "asociaciones",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:40:04.305Z"
+ },
+ "iaIntentos": 0
+}

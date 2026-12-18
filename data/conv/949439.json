@@ -1,0 +1,74 @@
+{
+ "id": "949439",
+ "slug": "resolucion-emt-2026-de-de-por-la-que-se-aprueba-la-convocatoria-anticipada-para-949439",
+ "titulo": "Resolución EMT/    /2026, de de , por la que se aprueba la convocatoria anticipada para el año 2027 en relación con la concesión de becas de alojamiento y manutención a las personas beneficiarias del programa Eurodyssey en Catalunya",
+ "organo": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-02-01",
+ "finSolicitud": "2027-08-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 180000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8673/1908086.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949439",
+ "documentos": [
+  {
+   "id": "1578342",
+   "nombre": "Resolució_definitiva_Eurodyssey_Anticipada_2027_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578342"
+  },
+  {
+   "id": "1578341",
+   "nombre": "ES_SOC0532027_EURODYSSEY_Anticipada_2027_v2_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578341"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:52.071Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Servicio Público de Empleo de Catalunya financia becas de alojamiento y manutención para jóvenes participantes en el programa Eurodyssey. El presupuesto total asciende a 180.000 euros.",
+  "paraQuien": "Personas jóvenes participantes en el programa Eurodyssey en Catalunya.",
+  "cuantia": "1.300 euros mensuales o 42,73 euros diarios.",
+  "plazo": "Del 1 de febrero de 2027 al 31 de agosto de 2027.",
+  "finSolicitud": "2027-08-31",
+  "requisitos": [
+   "Haber sido aceptado por el Servicio Público de Ocupació de Catalunya como participante en el Programa Eurodyssey.",
+   "Cumplir con los requisitos establecidos en las bases reguladoras de la convocatoria."
+  ],
+  "tags": [
+   "empleo juvenil",
+   "movilidad",
+   "catalunya",
+   "eurodyssey",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:47:33.680Z"
+ },
+ "iaIntentos": 0
+}

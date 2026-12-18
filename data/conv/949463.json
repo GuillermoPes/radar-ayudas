@@ -1,0 +1,76 @@
+{
+ "id": "949463",
+ "slug": "convocatoria-subvencion-a-las-afa-para-la-climatizacion-de-las-escuelas-de-949463",
+ "titulo": "Convocatoria subvención a las AFA para la climatización de las escuelas de Palafrugell",
+ "organo": "AYUNTAMIENTO DE PALAFRUGELL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-20",
+ "textoInicio": "Des de la fecha de aprovación",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://ssl4.ddgi.cat/bopV1/pdf/2026/1/20261012133.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949463",
+ "documentos": [
+  {
+   "id": "1578391",
+   "nombre": "Certificat -  Convocatòria subvenció a les AFA per a la climatització de les escoles de Palafrugell.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578391"
+  },
+  {
+   "id": "1578390",
+   "nombre": "Certificat -  Convocatòria subvenció a les AFA per a la climatització de les escoles de Palafrugell - castellà.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578390"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:46.073Z",
+ "ia": {
+  "resumen": "Subvención destinada a las asociaciones de familias de alumnos (AFA) de los centros educativos de Palafrugell para financiar la instalación de equipos de climatización. El presupuesto total asciende a 100.000 euros y se distribuye en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones de familias de alumnos (AFA) legalmente constituidas de escuelas de educación infantil y primaria de Palafrugell.",
+  "cuantia": "Hasta un total de 100.000 euros distribuidos según baremo de puntos e importe máximo disponible.",
+  "plazo": "Desde la aprobación de la convocatoria hasta el 20 de diciembre de 2026.",
+  "finSolicitud": "2026-12-20",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente como AFA.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento.",
+   "Instalar equipos con una eficiencia energética mínima de A++.",
+   "Garantizar que el nivel de presión sonora de las unidades interiores sea inferior a 30 dB."
+  ],
+  "tags": [
+   "climatización",
+   "educación",
+   "palafrugell",
+   "ayudas",
+   "escuelas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:47:00.221Z"
+ },
+ "iaIntentos": 0
+}

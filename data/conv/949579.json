@@ -1,0 +1,81 @@
+{
+ "id": "949579",
+ "slug": "decreto-foral-120-2026-de-17-de-diciembre-de-la-dfb-que-aprueba-bases-949579",
+ "titulo": "DECRETO FORAL 120/2026, de 17 de diciembre, de la DFB, que aprueba bases reguladoras y convocatoria de subvenciones a ayuntamientos, organismos autónomos municipales y Mancomunidades, para  promoción, difusión o normalización del uso del euskera en 2027",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": null,
+ "textoFin": "Hasta las 13:30",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  },
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 700000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://web.bizkaia.eus/es/bob",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949579",
+ "documentos": [
+  {
+   "id": "1578671",
+   "nombre": "DLD_EUS_2027_UDALAK_KTS V2_1795009953366_20261211_082938485.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578671"
+  },
+  {
+   "id": "1578670",
+   "nombre": "DLD_EUS_2027_UDALAK_KTS V2_1795009953366_20261211_082938485.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578670"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:22.072Z",
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Foral de Bizkaia financia proyectos y actividades para la promoción, difusión y normalización del euskera durante el ejercicio 2027. Está destinada a ayuntamientos, organismos autónomos municipales y mancomunidades del territorio. Cuenta con un presupuesto total de 700.000 euros.",
+  "paraQuien": "Ayuntamientos, organismos autónomos municipales y mancomunidades del Territorio Histórico de Bizkaia.",
+  "cuantia": "Hasta el 45% del presupuesto araztuto del proyecto, sujeto a los límites de concurrencia y prorrateo con un límite presupuestario total de 700.000 euros y un mínimo de 400 euros por proyecto.",
+  "plazo": "Desde el 18 de enero de 2027 hasta el 15 de febrero de 2027 a las 13:30.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Pertenecer a los beneficiarios autorizados (ayuntamientos, organismos autónomos municipales y mancomunidades de Bizkaia).",
+   "Los proyectos deben desarrollarse íntegramente durante el ejercicio 2027.",
+   "Presentar la solicitud obligatoriamente a través de la Sede Electrónica de la Diputación Foral de Bizkaia.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "euskera",
+   "bizkaia",
+   "subvencion",
+   "ayuntamientos",
+   "cultura",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:42:35.461Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,77 @@
+{
+ "id": "949642",
+ "slug": "concesion-de-subvenciones-a-favor-de-personas-juridicas-privadas-sin-animo-de-949642",
+ "titulo": "CONCESIÓN DE SUBVENCIONES A FAVOR DE PERSONAS JURÍDICAS PRIVADAS SIN ÁNIMO DE LUCRO PARA CONMEMORACIONES DE ACONTECIMIENTOS, PARA CONMEMORACIONES APROBADAS POR PARTE DE LA GENERALITAT DE CATALUÑA PARA ACTIVIDADES EXCEPCIONALES Y/O SINGULARES - 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-15",
+ "finSolicitud": "2027-02-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diba.cat/documents/446885/0/Ordenan%C3%A7a+General+Subvencions+17.pdf/01e71b5c-561b-4c94-a7a9-584247c623e5",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949642",
+ "documentos": [
+  {
+   "id": "1578809",
+   "nombre": "bases específiques commemoracions 2027 - català.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578809"
+  },
+  {
+   "id": "1578808",
+   "nombre": "bases específiques commemoracions 2027-castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578808"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:02.527Z",
+ "ia": {
+  "resumen": "Subvenciones de la Diputación de Barcelona para financiar proyectos culturales y conmemorativos de interés general realizados en la provincia de Barcelona durante 2027. Va dirigida a entidades privadas sin ánimo de lucro y cubre como máximo el 50% del coste total del proyecto. El presupuesto total de la convocatoria es de 600.000 euros.",
+  "paraQuien": "Personas jurídicas privadas sin ánimo de lucro domiciliadas en Cataluña con actividad en la provincia de Barcelona.",
+  "cuantia": "Máximo del 50% del coste total del proyecto presentado, proporcional a los puntos obtenidos.",
+  "plazo": "Del 15 de enero de 2027 al 18 de febrero de 2027.",
+  "finSolicitud": "2027-02-18",
+  "requisitos": [
+   "Estar domiciliado en Cataluña y realizar la actividad en la provincia de Barcelona.",
+   "Ser persona jurídica privada sin ánimo de lucro.",
+   "No estar afectado por las prohibiciones del artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Presentar la solicitud electrónica junto con la memoria del proyecto y el presupuesto."
+  ],
+  "tags": [
+   "cultura",
+   "barcelona",
+   "subvencion",
+   "asociaciones",
+   "conmemoracion",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:37:30.256Z"
+ },
+ "iaIntentos": 0
+}

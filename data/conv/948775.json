@@ -1,0 +1,71 @@
+{
+ "id": "948775",
+ "slug": "real-decreto-850-2026-de-21-de-octubre-por-el-que-se-regula-la-concesion-directa-948775",
+ "titulo": "Real Decreto 850/2026, de 21 de octubre, por el que se regula la concesión directa de subvenciones en materia de alojamientos universitarios durante el ejercicio presupuestario 2026.",
+ "organo": "DIRECCIÓN GENERAL DE VIVIENDA Y SUELO",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-15",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "OCTUBRE DE 2026",
+ "textoFin": "DICIEMBRE DE 2026",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 45000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/rd/2026/10/21/850",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948775",
+ "documentos": [
+  {
+   "id": "1576633",
+   "nombre": "RD 850 2026 Subvenciones MIVAU alojamientos universitarios.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1576633"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:49.063Z",
+ "ia": {
+  "resumen": "Esta ayuda financia actuaciones de promoción, rehabilitación, adquisición o transformación de inmuebles para incrementar la oferta de alojamientos universitarios asequibles. Está dirigida a universidades y administraciones públicas concretas con importes máximos individualizados que suman un total de 45 millones de euros. La concesión es de carácter directo debido a la singularidad de los beneficiarios.",
+  "paraQuien": "Universidades y administraciones públicas específicas determinadas en la normativa.",
+  "cuantia": "Importes máximos específicos por entidad que oscilan entre 2.974.500 y 13.365.000 euros, con un presupuesto total de 45.000.000 euros.",
+  "plazo": "El plazo máximo de ejecución será igual o inferior a seis años, ampliable hasta tres años más previa solicitud.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Acreditar la titularidad, adscripción, cesión o título jurídico suficiente sobre el suelo o inmueble afectado.",
+   "Someter las viviendas o alojamientos resultantes a un régimen de protección permanente con destino a alojamiento universitario asequible.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Presentar declaración responsable de no estar incurso en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "vivienda",
+   "universidad",
+   "alojamiento",
+   "subvencion",
+   "promocion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:04:47.135Z"
+ },
+ "iaIntentos": 0
+}

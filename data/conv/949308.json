@@ -1,0 +1,76 @@
+{
+ "id": "949308",
+ "slug": "ayudas-economicas-para-actividades-culturales-2026-949308",
+ "titulo": "Ayudas económicas para actividades culturales 2026",
+ "organo": "AYUNTAMIENTO DE TIVISSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Publicación en el BOPT",
+ "textoFin": "1 mes des de la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/bopt/web/anunci/133929/bases-i-convocatoria-subvencions-per-a-activitats-de-caracter-cultural-recreatiu-i-de-lleure-per-a-l-any-2014-termini-presentacio-sol-licituds-ajuntament-tivissa",
+ "urlSede": "www.tivissa.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949308",
+ "documentos": [
+  {
+   "id": "1577945",
+   "nombre": "Anunci Convocatòria Culturals 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577945"
+  },
+  {
+   "id": "1577944",
+   "nombre": "Anuncio Convocatoria Culturales 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577944"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:45.055Z",
+ "ia": {
+  "resumen": "Ayuda económica destinada a financiar actividades de carácter cultural, recreativo y de lleure en el municipio de Tivissa. Está dirigida a entidades que realicen dichas actividades durante el año natural. La cuantía máxima no superará el 50 por ciento de la diferencia entre ingresos y gastos.",
+  "paraQuien": "Entidades que realicen actividades de carácter cultural, recreativo y de lleure.",
+  "cuantia": "No podrá superar el 50 por ciento de la diferencia entre ingresos y despeses de las actividades organizadas.",
+  "plazo": "1 mes desde la publicación de la convocatoria en el Butlletí Oficial de la Província.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Realizar actividades de carácter cultural, recreativo y de lleure en el ámbito territorial o en beneficio del municipio de Tivissa.",
+   "Presentar copia del DNI del representante legal y del CIF y estatutos de la entidad.",
+   "Aportar certificado de estar al corriente de pagos con la AEAT y la Seguridad Social.",
+   "Presentar una memoria y un presupuesto detallado de los actos a desarrollar."
+  ],
+  "tags": [
+   "cultura",
+   "recreativo",
+   "tivissa",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:03:45.668Z"
+ },
+ "iaIntentos": 0
+}

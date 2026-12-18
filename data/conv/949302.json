@@ -1,0 +1,82 @@
+{
+ "id": "949302",
+ "slug": "bases-para-concesion-de-subvenciones-a-ayuntamientos-y-entidades-locales-menores-949302",
+ "titulo": "BASES PARA CONCESIÓN DE SUBVENCIONES A AYUNTAMIENTOS Y ENTIDADES LOCALES MENORES DESTINADAS A LA LIMPIEZA DE FOSAS SÉPTICAS EN LA PROVINCIA DE PALENCIA 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE PALENCIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-09-20",
+ "textoInicio": "Dia después de la publicación de las bases en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "37.0",
+   "nombre": "Recogida y tratamiento de aguas residuales"
+  }
+ ],
+ "regiones": [
+  "ES414 - Palencia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 149000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diputaciondepalencia.es/system/files/bop/2014/20140709-bop-82-ordinario.pdf",
+ "urlSede": "http://sede.diputaciondepalencia.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949302",
+ "documentos": [
+  {
+   "id": "1577931",
+   "nombre": "DECRETO BASES FOSAS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577931"
+  },
+  {
+   "id": "1577937",
+   "nombre": "TEC.004.B-II Certificado de obligaciones reconocidas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577937"
+  },
+  {
+   "id": "1577934",
+   "nombre": "TEC.004. A-II -Ficha informativa Fosas 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577934"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:46.056Z",
+ "ia": {
+  "resumen": "La Diputación Provincial de Palencia convoca subvenciones para financiar la limpieza de fosas sépticas y el control analítico del efluente. Está destinada a municipios de menos de 20.000 habitantes y entidades locales menores de la provincia. La cuantía es de 600 euros por fosa séptica con un presupuesto total de 149.000 euros.",
+  "paraQuien": "Municipios de menos de 20.000 habitantes y entidades locales menores de la provincia de Palencia.",
+  "cuantia": "600 euros por cada fosa séptica limpiada (presupuesto total de la convocatoria de 149.000 euros).",
+  "plazo": "Desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia hasta el 20 de septiembre de 2027 incluido.",
+  "finSolicitud": "2027-09-20",
+  "requisitos": [
+   "Limpieza de la fosa séptica realizada por gestor autorizado inscrito en el Registro de producción y gestión de residuos de Castilla y León.",
+   "Control analítico del efluente a la salida de la fosa realizado por un laboratorio.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud de forma telemática en la sede electrónica de la Diputación de Palencia."
+  ],
+  "tags": [
+   "fosas sépticas",
+   "palencia",
+   "ayuntamientos",
+   "aguas residuales",
+   "medio ambiente",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:50:30.272Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,91 @@
+{
+ "id": "949382",
+ "slug": "fomento-del-uso-del-euskera-949382",
+ "titulo": "FOMENTO DEL USO DEL EUSKERA",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente a la publicación de la convocatoria en el BOB",
+ "textoFin": "19 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 270000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949382",
+ "documentos": [
+  {
+   "id": "1578133",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578133"
+  },
+  {
+   "id": "1578134",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578134"
+  },
+  {
+   "id": "1578137",
+   "nombre": "Declaracio?n responsable para justificación subvenciones 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578137"
+  },
+  {
+   "id": "1578136",
+   "nombre": "Aurrekontua-Presupuesto.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578136"
+  },
+  {
+   "id": "1578135",
+   "nombre": "Eskabide orria-Hoja de solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578135"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:26.056Z",
+ "ia": {
+  "resumen": "Ayuntamiento de Bilbao convoca subvenciones para financiar programas de fomento y normalización del uso del euskera. Va dirigida a asociaciones y personas jurídicas sin ánimo de lucro en Bilbao. El presupuesto total asciende a 270.000 euros.",
+  "paraQuien": "Asociaciones y personas jurídicas sin ánimo de lucro.",
+  "cuantia": "Hasta 10.000 euros por programa para entidades cuyo objetivo principal sea el euskera, y hasta 3.500 euros para otras asociaciones.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el BOB hasta el 19 de febrero de 2027.",
+  "finSolicitud": "2027-02-19",
+  "requisitos": [
+   "Estar inscritas y con datos actualizados en el Registro de Entidades de Participación Ciudadana del Ayuntamiento de Bilbao o registro equivalente.",
+   "Estar al corriente de obligaciones fiscales, tributarias y con la Seguridad Social.",
+   "Estar alineados los programas con el Plan AROA de Bilbao.",
+   "Desarrollar los programas en su totalidad en Bilbao."
+  ],
+  "tags": [
+   "euskera",
+   "bilbao",
+   "subvencion",
+   "asociaciones",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:59:58.825Z"
+ },
+ "iaIntentos": 0
+}

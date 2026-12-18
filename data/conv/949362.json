@@ -1,0 +1,72 @@
+{
+ "id": "949362",
+ "slug": "concurso-regional-de-carrozas-y-comparsas-vid-de-oro-carnaval-2027-949362",
+ "titulo": "Concurso Regional de Carrozas y Comparsas Vid de Oro Carnaval 2027",
+ "organo": "AYUNTAMIENTO DE VALDEPEÑAS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-25",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [],
+ "presupuesto": 23000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.valdepenas.es/festejos/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949362",
+ "documentos": [
+  {
+   "id": "1578057",
+   "nombre": "Bases Concurso Regional de Carrozas y Comparsas Vid de Oro Carnaval 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578057"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:34.070Z",
+ "ia": {
+  "resumen": "Concurso de carrozas y comparsas organizado por el Ayuntamiento de Valdepeñas dirigido a grupos y entidades de Castilla-La Mancha para premiar la creatividad artística en el Carnaval. Se financian premios económicos y a la participación con un presupuesto total de 23.000 euros.",
+  "paraQuien": "Personas jurídicas, pymes y personas físicas de localidades de Castilla-La Mancha que organicen comparsas o carrozas.",
+  "cuantia": "Máximo de 23.000 euros en premios y ayudas a la participación, con cantidades variables según categoría.",
+  "plazo": "Del 7 de enero de 2027 al 25 de enero de 2027",
+  "finSolicitud": "2027-01-25",
+  "requisitos": [
+   "Pertenecer a una localidad de Castilla-La Mancha.",
+   "Presentar modelo de solicitud en la Sede Electrónica o Registro Municipal.",
+   "Aportar póliza de seguro de responsabilidad civil con cobertura mínima de 300.000 euros.",
+   "Estar al corriente de las obligaciones tributarias."
+  ],
+  "tags": [
+   "carnaval",
+   "valdepeñas",
+   "carrozas",
+   "comparsas",
+   "subvencion",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:49:30.848Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,78 @@
+{
+ "id": "949378",
+ "slug": "resolucion-de-15-12-2026-por-la-que-se-aprueba-la-convocatoria-de-subvenciones-949378",
+ "titulo": "Resolución de 15/12/2026, por la que se aprueba la convocatoria de subvenciones para la realización de acciones de formación profesional en el ámbito laboral, dirigidas a personas trabajadoras desempleadas (Modalidad II), con compromiso de contratación, p",
+ "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-11-30",
+ "textoInicio": "Desde el día siguiente al de la publicación de la resolución y de su extracto en el DOCM",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 3650000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2024/07/19/pdf/2024_5810.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949378",
+ "documentos": [
+  {
+   "id": "1578154",
+   "nombre": "CONVOCATORIA M.II CCC-2027 FIRMADA_181347.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578154"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:29.055Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia acciones de formación profesional en el ámbito laboral con compromiso de contratación, dirigidas a personas desempleadas en Castilla-La Mancha. El presupuesto total asciende a 3.650.000,00 euros para el procedimiento simplificado de concurrencia y va destinada a entidades de formación y empresas.",
+  "paraQuien": "Entidades de formación, agrupaciones y empresas o entidades con presencia en Castilla-La Mancha que comprometan contratos.",
+  "cuantia": "Se determina mediante el producto del número de horas, el número de alumnos y el importe del módulo correspondiente.",
+  "plazo": "Desde el día siguiente al de la publicación en el DOCM hasta el 30 de noviembre de 2027.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Estar al corriente en obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de instalaciones y recursos humanos suficientes en Castilla-La Mancha.",
+   "Hallarse al corriente en el pago de obligaciones por reintegro de subvenciones.",
+   "Disponer de un plan de prevención de riesgos laborales cuando corresponda."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "castilla la mancha",
+   "subvención",
+   "desempleados",
+   "contratación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:48:55.052Z"
+ },
+ "iaIntentos": 0
+}

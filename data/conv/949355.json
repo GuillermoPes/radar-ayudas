@@ -1,0 +1,71 @@
+{
+ "id": "949355",
+ "slug": "convocatoria-anticipada-apicultura-2026-949355",
+ "titulo": "CONVOCATORIA ANTICIPADA APICULTURA 2026",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día 13 de enero de 2027",
+ "textoFin": "1 mes",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 85000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.boe.es/boe/dias/2022/10/26",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949355",
+ "documentos": [
+  {
+   "id": "1578051",
+   "nombre": "Documento convocatoria castellano.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578051"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:35.070Z",
+ "ia": {
+  "resumen": "Esta convocatoria destina 85.000 euros a subvencionar la mejora de la producción y comercialización de productos apícolas en Canarias durante el ejercicio 2027. Financia servicios de asesoramiento, inversiones en la lucha contra la varroosis y seguros de responsabilidad civil para apicultores y PYMEs del sector. Las solicitudes se presentan de forma electrónica en la sede del Gobierno de Canarias.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector de la producción ganadera apícola en Canarias.",
+  "cuantia": "85.000,00 euros en total, con porcentajes de subvención del 100% sobre costes específicos y límites por colmena según la línea.",
+  "plazo": "1 mes, a partir del 13 de enero de 2027 hasta el 12 de febrero de 2027.",
+  "finSolicitud": "2027-02-12",
+  "requisitos": [
+   "Tener las explotaciones apícolas inscritas en el Registro de Explotaciones Ganaderas (REGAC).",
+   "Cumplir con los requisitos establecidos en el artículo 4 del Real Decreto 906/2022 y la normativa general de subvenciones.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Contar con la autorización para la dispensación de medicamentos veterinarios en el momento de la solicitud, en el caso de asociaciones que soliciten medicamentos para la varroosis."
+  ],
+  "tags": [
+   "apicultura",
+   "canarias",
+   "subvencion",
+   "ganaderia",
+   "pac"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:03:03.065Z"
+ },
+ "iaIntentos": 0
+}

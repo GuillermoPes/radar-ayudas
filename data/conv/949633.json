@@ -1,0 +1,85 @@
+{
+ "id": "949633",
+ "slug": "ayudas-para-el-impulso-de-una-red-de-mercados-excelentes-de-galicia-y-949633",
+ "titulo": "Ayudas para el impulso de una Red de mercados excelentes de Galicia y dinamización y revitalización de las plazas de abastos",
+ "organo": "CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-02-04",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47.5",
+   "nombre": "Comercio al por menor de otros artículos de uso doméstico"
+  },
+  {
+   "codigo": "47.7",
+   "nombre": "Comercio al por menor de otros artículos, excepto vehículos de motor y motocicletas"
+  },
+  {
+   "codigo": "47.2",
+   "nombre": "Comercio al por menor de productos alimenticios, bebidas y tabaco"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 2190000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.xunta.gal/diario-oficial-galicia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949633",
+ "documentos": [
+  {
+   "id": "1578791",
+   "nombre": "Orde_IN223A_2027_gal_20261217_152744.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578791"
+  },
+  {
+   "id": "1578790",
+   "nombre": "Orde_IN223A_2027_es_20261217_152438.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578790"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:04.064Z",
+ "ia": {
+  "resumen": "Estas ayudas impulsan la Red de Mercados Excelentes de Galicia y la dinamización de las plazas de abastos. Financia actuaciones de modernización, mejora de instalaciones y campañas comerciales para entidades locales y asociaciones. El presupuesto total asciende a 2.190.000 euros.",
+  "paraQuien": "Concellos gallegos, federaciones, asociaciones de plazas de abastos y cooperativas de vendedores.",
+  "cuantia": "Hasta el 80% de los investimentos máximos subvencionables según el tipo de entidad.",
+  "plazo": "Un mes a partir del 4 de enero de 2027.",
+  "finSolicitud": "2027-02-04",
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir con la normativa de contratación pública y contabilidad separada.",
+   "Contar con el sello de Mercado Excelente o estar en proceso de obtenerlo (según el caso).",
+   "Las asociaciones de vendedores deben tener más del 50% de los puestos ocupados asociados."
+  ],
+  "tags": [
+   "galicia",
+   "mercados",
+   "abastos",
+   "comercio",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:37:40.898Z"
+ },
+ "iaIntentos": 0
+}

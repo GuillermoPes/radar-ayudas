@@ -1,0 +1,72 @@
+{
+ "id": "949532",
+ "slug": "convocatoria-de-plazas-de-movilidad-erasmus-estudios-sms-para-estudiantes-de-949532",
+ "titulo": "Convocatoria de plazas de movilidad Erasmus-Estudios (SMS) para estudiantes de grado o máster curso 2027-2028",
+ "organo": "UNIVERSIDAD DE BURGOS",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-18",
+ "textoInicio": "Al día siguiente de la publicación en el BOCYL",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 1,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bocyl.jcyl.es/html/2020/01/15/html/BOCYL-D-15012020-3.do",
+ "urlSede": "https://sede.ubu.es/web/guest/registro-electronico",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949532",
+ "documentos": [
+  {
+   "id": "1578552",
+   "nombre": "Texto Convocatoria_Erasmus 2027-2028.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578552"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:30.056Z",
+ "ia": {
+  "resumen": "Convocatoria de plazas de movilidad Erasmus-Estudios (SMS) para estudiantes de grado o máster de la Universidad de Burgos en el curso 2027-2028. Su objetivo es realizar parte de los estudios en una universidad extranjera con reconocimiento académico, sin garantizar la concesión inicial de ayuda económica directa. La asignación de plazas se realiza en concurrencia competitiva.",
+  "paraQuien": "Estudiantes de una titulación oficial de grado o máster de la Universidad de Burgos.",
+  "cuantia": "No especificado (la convocatoria adjudica plazas de movilidad sin garantizar ayudas económicas iniciales)",
+  "plazo": "Hasta el 18 de enero de 2027 a las 23:59 horas",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Ser estudiante de una titulación oficial de grado o máster de la Universidad de Burgos en el curso 2026-2027.",
+   "Para grado, tener aprobados un mínimo de 48 créditos hasta el curso 2025-2026; para máster, estar matriculado en el curso 2026-2027.",
+   "Cumplir los requisitos académicos y lingüísticos específicos de la plaza de destino.",
+   "No haber superado la duración acumulada de 7 meses de estancias Erasmus en cada ciclo de estudios."
+  ],
+  "tags": [
+   "erasmus",
+   "universidad",
+   "becas",
+   "movilidad",
+   "estudiantes",
+   "burgos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:44:19.777Z"
+ },
+ "iaIntentos": 0
+}

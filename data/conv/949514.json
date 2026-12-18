@@ -1,0 +1,72 @@
+{
+ "id": "949514",
+ "slug": "ayuda-emergencia-por-crisis-en-oriente-proximo-949514",
+ "titulo": "Ayuda emergencia por crisis en Oriente Próximo",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MUNDO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación del extracto de la convocatoria en BOR",
+ "textoFin": "Diez días hábiles a partir del día siguiente a la publicación del extracto de convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES230 - La Rioja"
+ ],
+ "ccaa": [
+  "la-rioja"
+ ],
+ "presupuesto": 447337.13,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.larioja.org",
+ "urlSede": "www.larioja.org",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949514",
+ "documentos": [
+  {
+   "id": "1578539",
+   "nombre": "Orden_ayudas_emergencia_crisis_Oriente_pr_ximo_destinada_a_explotaciones_ganaderas_de_la_CAR.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578539"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:35.055Z",
+ "ia": {
+  "resumen": "Esta ayuda financiera de emergencia compensa el sobrecoste energético soportado por explotaciones ganaderas en La Rioja como consecuencia de la crisis en Oriente Próximo. Está dirigida a autónomos y empresas titulares de explotaciones en sectores específicos, con un importe máximo de 40.000 euros por beneficiario.",
+  "paraQuien": "Titulares de explotaciones ganaderas de porcino intensivo, avicultura y bovino de leche en La Rioja.",
+  "cuantia": "Importes unitarios por UGM (50 € bovino leche, 43 € avicultura huevos, 16 € avicultura carne, 54 € porcino no integrado, 16 € porcino integrado) con un límite máximo de 40.000 € por beneficiario.",
+  "plazo": "Diez días hábiles siguientes a la publicación del extracto de la convocatoria en el Boletín Oficial de La Rioja.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio fiscal en La Rioja y ser titular de una explotación inscrita en el REGA a 1 de enero de 2026 en las orientaciones productivas subvencionadas.",
+   "Cumplir con la condición de explotación prioritaria o ser beneficiario de ayudas para jóvenes agricultores en los últimos dos años.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente en los plazos de pago previstos en la ley de medidas de lucha contra la morosidad si procede."
+  ],
+  "tags": [
+   "ganadería",
+   "la rioja",
+   "energía",
+   "crisis",
+   "subvención",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:54:14.988Z"
+ },
+ "iaIntentos": 0
+}

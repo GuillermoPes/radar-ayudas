@@ -1,0 +1,76 @@
+{
+ "id": "949465",
+ "slug": "decreto-n-219-2026-de-22-de-octubre-por-el-que-se-establecen-las-normas-949465",
+ "titulo": "Decreto n.º 219/2026, de 22 de octubre, por el que se establecen las normas especiales reguladoras de la concesión directa de una subvención a los organizadores de festivales singularmente destacados en la Región de Murcia en sus ediciones de 2026.",
+ "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Ninguno",
+ "textoFin": "Ninguno",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 147000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.borm.es/#/home/anuncio/28-10-2026/5264",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949465",
+ "documentos": [
+  {
+   "id": "1578411",
+   "nombre": "DECRETO 219-2026 BORM 249 28-10-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578411"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:45.054Z",
+ "ia": {
+  "resumen": "Este decreto establece la concesión directa de subvenciones para apoyar la organización de festivales culturales singularmente destacados en la Región de Murcia durante el año 2026. Está dirigido a entidades locales y asociaciones específicas para financiar parte de sus costes. El importe total asciende a 147.000 euros distribuidos entre los diferentes eventos.",
+  "paraQuien": "Ayuntamientos de Cartagena y San Javier, y la Asociación Peña Flamenca Melón de Oro de Roldán.",
+  "cuantia": "147.000,00 euros en total (cantidades específicas por festival entre 20.000 y 52.000 euros).",
+  "plazo": "Ejecución del 1 de enero al 31 de diciembre de 2026; justificación hasta el 31 de marzo de 2027.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No estar incurso en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones.",
+   "No tener deudas tributarias en período ejecutivo con la Comunidad Autónoma.",
+   "Hallarse al corriente de obligaciones tributarias con el Estado.",
+   "Hallarse al corriente de obligaciones con la Seguridad Social."
+  ],
+  "tags": [
+   "festivales",
+   "cultura",
+   "murcia",
+   "subvencion",
+   "ayuntamiento",
+   "flamenco"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:55:09.868Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,76 @@
+{
+ "id": "949326",
+ "slug": "ayudas-economicas-para-la-adquisicion-de-libros-escolares-949326",
+ "titulo": "Ayudas económicas para la adquisición de libros escolares",
+ "organo": "AYUNTAMIENTO DE TIVISSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "junio",
+ "textoFin": "1 mes des de la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/bopt/web/anunci/133940/bases-i-convocatoria-subvencions-per-a-les-families-per-adquirir-els-llibres-escolars-d-ensenyament-obligatori-primaria-i-eso-per-a-l-any-2014-termini-presentacio-sol-licituds-ajuntament-tivissa",
+ "urlSede": "www.tivissa.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949326",
+ "documentos": [
+  {
+   "id": "1577992",
+   "nombre": "Anunci Convocatòria llibres escolars 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577992"
+  },
+  {
+   "id": "1577990",
+   "nombre": "Anuncio Convocatoria libros escolares 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577990"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:31:41.056Z",
+ "ia": {
+  "resumen": "Ayuda económica convocada por el Ayuntamiento de Tivissa destinada a familias para financiar la adquisición de libros escolares de enseñanza obligatoria (Primaria y ESO) para el curso 2026-2027. La cuantía cubre el importe correspondiente a la factura de los libros de texto.",
+  "paraQuien": "Familias empadronadas en el municipio de Tivissa con almenos un año de antigüedad y cuyos hijos cursen estudios obligatorios.",
+  "cuantia": "El importe correspondiente a la factura de los libros de texto.",
+  "plazo": "Del 25 de junio al 11 de julio para alumnos que hayan aprobado el curso anterior, y del 1 al 12 de septiembre para alumnos con exámenes en septiembre.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en su totalidad en el municipio de Tivissa con al menos un año de antigüedad.",
+   "Que los hijos realicen estudios de enseñanza obligatoria en centros públicos, privados o concertados y no sean repetidores.",
+   "Aportar el listado de libros de texto facilitado por el centro escolar.",
+   "Entregar los libros de texto del curso anterior sin ratllar y en buen estado de conservación."
+  ],
+  "tags": [
+   "ayuntamiento de tivissa",
+   "libros escolares",
+   "primaria",
+   "eso",
+   "ayudas familias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T12:03:35.629Z"
+ },
+ "iaIntentos": 0
+}

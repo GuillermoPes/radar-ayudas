@@ -1,0 +1,95 @@
+{
+ "id": "949483",
+ "slug": "orden-de-14-de-diciembre-de-2026-por-la-que-se-establecen-las-bases-reguladoras-949483",
+ "titulo": "Orden de 14 de diciembre de 2026 por la que se establecen las bases reguladoras de las ayudas destinadas a las personas agricultoras jóvenes, en el marco del Plan estratégico de la política agraria común de España 2023-2027, cofinanciadas por el Fondo Eur",
+ "organo": "CONSELLERÍA DEL MEDIO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación en el DOG",
+ "textoFin": "1 mes desde la publicación en el DOG",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.6",
+   "nombre": "Actividades de apoyo a la agricultura, a la ganadería y de preparación posterior a la cosecha"
+  },
+  {
+   "codigo": "01.5",
+   "nombre": "Producción agrícola combinada con la producción ganadera"
+  },
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 44168000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949483",
+ "documentos": [
+  {
+   "id": "1578450",
+   "nombre": "Orden ayudas personas agricultoras jóvenes 2027_20261217_115757.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578450"
+  },
+  {
+   "id": "1578453",
+   "nombre": "Anexo III e VIII_20261217_121653.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578453"
+  },
+  {
+   "id": "1578452",
+   "nombre": "Anexos cast.I_20261217_121630.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578452"
+  },
+  {
+   "id": "1578451",
+   "nombre": "Orde axudas persoas mozas 2027_tramitar_gal_Pablo_final_asinada_20261217_115816.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578451"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:42.055Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a personas agricultoras jóvenes y explotaciones agrarias en Galicia para financiar inversiones en mitigación del cambio climático, modernización e instalación agraria. El presupuesto total asciende a 44.168.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas agricultoras jóvenes, pymes y personas físicas que desarrollan actividad agraria en Galicia.",
+  "cuantia": "Hasta un 75% de los costes elegibles dependiendo de la línea y criterios, con un máximo de 250.000 euros por beneficiaria.",
+  "plazo": "1 mes desde la publicación en el Diario Oficial de Galicia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una persona joven o cumplir los requisitos de la intervención correspondiente.",
+   "Disponer de una contabilidad específica Feader.",
+   "Alcanzar la viabilidad económica y el nivel de renta establecido en el plan empresarial.",
+   "Mantener la actividad agraria y las inversiones cofinanciadas durante los plazos exigidos."
+  ],
+  "tags": [
+   "agricultura",
+   "galicia",
+   "pac",
+   "ayudas",
+   "jovenes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:54:52.087Z"
+ },
+ "iaIntentos": 0
+}

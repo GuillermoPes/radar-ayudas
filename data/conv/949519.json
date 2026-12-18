@@ -1,0 +1,77 @@
+{
+ "id": "949519",
+ "slug": "orde-do-2-de-decembro-de-2026-pola-que-se-establecen-as-bases-reguladoras-das-949519",
+ "titulo": "ORDE do 2 de decembro de 2026, pola que se establecen as bases reguladoras das axudas aos custos derivados da contratación de persoas coidadoras do gando en ganderías, como medida de prevención dos danos que poida ocasionar o lobo e se  convocan  para o a",
+ "organo": "CONSELLERÍA DE MEDIO AMBIENTE Y CAMBIO CLIMÁTICO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2026-12-22",
+ "finSolicitud": "2027-01-22",
+ "textoInicio": "Ao día seguinte á publicación no DOG",
+ "textoFin": "Un mes dende a partir do inicio de prazo ",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 567750,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?lang=es",
+ "urlSede": "https://sede.xunta.gal/detalle-procedemento?codtram=MT809G&ano=2024&numpub=2&lang=es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949519",
+ "documentos": [
+  {
+   "id": "1578546",
+   "nombre": "20261201_DOG_Orde_coidadores_2027_MT809G_gal_20261217_125414.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578546"
+  },
+  {
+   "id": "1578545",
+   "nombre": "20261201_DOG_Orde_coidadores_2027_MT809G_es_20261217_130013.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578545"
+  }
+ ],
+ "ingestadoEn": "2026-12-18T11:30:32.070Z",
+ "ia": {
+  "resumen": "Esta ayuda financia los costes derivados de la contratación de personas cuidadoras de ganado en explotaciones ganaderas extensivas o semiextensivas en Galicia, como medida preventiva frente a los daños del lobo. Está dirigida a autónomos y pymes titulares de explotaciones de ganado bovino, ovino, cabrún y equino. El importe máximo es de hasta 16.500 euros por beneficiario.",
+  "paraQuien": "Titulares de explotaciones ganaderas de bovino, ovino, cabrún y equino en sistemas extensivos o semiextensivos en Galicia.",
+  "cuantia": "Hasta el 100% de los gastos subvencionables con un máximo de 16.500 euros por beneficiario y un límite de 1.500 euros por persona y mes a jornada completa.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación en el Diario Oficial de Galicia.",
+  "finSolicitud": "2027-01-22",
+  "requisitos": [
+   "Estar incluido en el Rexistro Xeral de Explotacións Gandeiras (REGA) de Galicia como sistema extensivo o semiextensivo.",
+   "Estar al corriente de las obligaciones tributarias con el Estado, la Seguridad Social y la Comunidad Autónoma.",
+   "Presentar una única solicitud por solicitante.",
+   "Contratar a una persona cuidadora para pastoreo a jornada completa o proporcional en contratos vigentes entre el 1 de enero y el 30 de noviembre de 2027."
+  ],
+  "tags": [
+   "ganadería",
+   "prevención",
+   "lobo",
+   "galicia",
+   "ayudas",
+   "contratación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-18T11:44:31.459Z"
+ },
+ "iaIntentos": 0
+}
