@@ -1,0 +1,101 @@
+{
+ "id": "949993",
+ "slug": "festival-fant-2027-949993",
+ "titulo": "FESTIVAL FANT 2027",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente a la publicación del extracto en el BOB",
+ "textoFin": "El 28 de marzo de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 15250,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949993",
+ "documentos": [
+  {
+   "id": "1579599",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579599"
+  },
+  {
+   "id": "1579600",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579600"
+  },
+  {
+   "id": "1579601",
+   "nombre": "Bases_FANT_2027_revisadas (002) (002) (002)bdns.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579601"
+  },
+  {
+   "id": "1579605",
+   "nombre": "Declaración responsable IA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579605"
+  },
+  {
+   "id": "1579603",
+   "nombre": "Declaración responsable (ANEXO II).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579603"
+  },
+  {
+   "id": "1579604",
+   "nombre": "Autorización (ANEXO III).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579604"
+  },
+  {
+   "id": "1579602",
+   "nombre": "Declaración responsable GENERAL (ANEXO I).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579602"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:29.020Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bilbao financia los premios y galardones del Festival de Cine Fantástico FANT 2027. Está dirigida a creadores y personas jurídicas del sector audiovisual y reparte un presupuesto total de 15.250 euros.",
+  "paraQuien": "Personas jurídicas y profesionales del sector audiovisual que participen en el Festival FANT 2027.",
+  "cuantia": "15.250 euros en total, repartidos en diferentes premios económicos de hasta 5.000 euros.",
+  "plazo": "El plazo de presentación finaliza el 28 de marzo de 2027.",
+  "finSolicitud": "2027-03-28",
+  "requisitos": [
+   "Participar en las secciones oficiales del Festival FANT 2027.",
+   "Cumplir con las bases reguladoras de la convocatoria.",
+   "Presentar obras o proyectos que se ajusten a la temática fantástica."
+  ],
+  "tags": [
+   "festival",
+   "cine",
+   "bilbao",
+   "premios",
+   "audiovisual",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:11:44.205Z"
+ },
+ "iaIntentos": 0
+}

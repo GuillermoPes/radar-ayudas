@@ -1,0 +1,71 @@
+{
+ "id": "949761",
+ "slug": "resolucion-de-18-de-diciembre-de-la-vicepresidencia-segunda-de-la-junta-de-949761",
+ "titulo": "Resolución de 18 de diciembre de la Vicepresidencia segunda de la Junta de Castilla y León por la que se convoca el bono alquiler joven en la comunidad de Castilla y León",
+ "organo": "VICEPRESIDENCIA SEGUNDA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2026-12-28",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  }
+ ],
+ "regiones": [
+  "ES41 - CASTILLA Y LEON"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 14510241.66,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-802",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949761",
+ "documentos": [
+  {
+   "id": "1579196",
+   "nombre": "RESOLUCION BONO JOVEN 18-12-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579196"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:33.019Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Bono Alquiler Joven financia parte del alquiler de la vivienda habitual para personas jóvenes en Castilla y León. Ofrece una cuantía de 250 euros mensuales por un periodo máximo de dos años. Está destinada a jóvenes con escasos recursos económicos que cumplan los requisitos de renta e ingresos.",
+  "paraQuien": "Personas físicas de hasta 35 años inclusive con residencia en Castilla y León y escasos recursos económicos.",
+  "cuantia": "250 euros mensuales, con un máximo de 24 mensualidades y un límite total acumulado de 6.000 euros por beneficiario.",
+  "plazo": "Del 28 de diciembre de 2026 al 20 de enero de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Tener hasta 35 años inclusive en la fecha de presentación de la solicitud.",
+   "Disponer de una fuente regular de ingresos iguales o inferiores a 3 veces el IPREM.",
+   "Ser titular de un contrato de alquiler o cesión de uso de vivienda con una renta igual o inferior a 600 euros mensuales (o 300 euros para habitaciones).",
+   "No ser propietario o usufructuario de otra vivienda en España salvo excepciones."
+  ],
+  "tags": [
+   "alquiler",
+   "jovenes",
+   "vivienda",
+   "castilla y leon",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:09:13.201Z"
+ },
+ "iaIntentos": 0
+}

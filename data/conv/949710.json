@@ -1,0 +1,76 @@
+{
+ "id": "949710",
+ "slug": "aprobacion-de-las-bases-reguladoras-de-xxxvii-beasain-idazlehiaketa-para-el-949710",
+ "titulo": "Aprobación de las bases reguladoras de XXXVII.  BEASAIN IDAZLEHIAKETA para el curso 2026-2027",
+ "organo": "AYUNTAMIENTO DE BEASAIN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-18",
+ "textoInicio": "A partir del día siguiente a la publicación en el BOG",
+ "textoFin": "18/02/2027 a las 14:00",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 4560,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.beasain.eus/es/dirulaguntzen-plan-estrategikoa-2/7351-plan-estrategico-de-subvenciones-2026-2028",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949710",
+ "documentos": [
+  {
+   "id": "1579000",
+   "nombre": "Oinarriak.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579000"
+  },
+  {
+   "id": "1578999",
+   "nombre": "Oinarriak.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578999"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:51.028Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Beasain convoca el XXXVII Concurso Beasain Idazlehiaketa para fomentar la creación literaria y el uso del euskera entre jóvenes de 9 a 18 años. Se financian premios económicos y trofeos para las mejores obras en prosa, poesía y verso según diferentes niveles educativos. El presupuesto total destinado a esta convocatoria asciende a 4.560,00 euros.",
+  "paraQuien": "Alumnos y jóvenes de 9 a 18 años matriculados en centros de Beasain, Ordizia o Lazkao, o empadronados en Beasain que estudien en otros lugares.",
+  "cuantia": "Premios económicos variables según categoría y galardón (entre 30 € y 210 €), acompañados de trofeos, diplomas y menciones.",
+  "plazo": "Hasta el 18 de febrero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-02-18",
+  "requisitos": [
+   "Los trabajos deben estar redactados correctamente en euskera siguiendo las normas de Euskaltzaindia.",
+   "Las obras deben ser originales, inéditas y no haber sido premiadas en otros concursos.",
+   "Cumplir con los requisitos de edad y escolarización establecidos para cada nivel de participación.",
+   "Los centros escolares deben realizar una primera selección y presentar los trabajos a través de la aplicación web del Ayuntamiento."
+  ],
+  "tags": [
+   "concurso literario",
+   "euskera",
+   "beasain",
+   "juventud",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:10:08.844Z"
+ },
+ "iaIntentos": 0
+}

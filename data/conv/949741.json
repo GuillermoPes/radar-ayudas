@@ -1,0 +1,78 @@
+{
+ "id": "949741",
+ "slug": "orden-por-la-que-se-convoca-para-la-campana-2027-la-ayuda-a-los-productores-de-949741",
+ "titulo": "ORDEN por la que se convoca para la campaña 2027 la “Ayuda a los productores de determinados cultivos forrajeros”, Acción III.12 del Programa Comunitario de Apoyo a las Producciones Agrarias de Canarias",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de su publicación en el BOC",
+ "textoFin": "45 días",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.1",
+   "nombre": "Cultivos no perennes"
+  },
+  {
+   "codigo": "01.2",
+   "nombre": "Cultivos perennes"
+  },
+  {
+   "codigo": "01.3",
+   "nombre": "Propagación de plantas"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 225000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.gobiernodecanarias.org/boc/",
+ "urlSede": "https://sede.gobiernodecanarias.org/sede/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949741",
+ "documentos": [
+  {
+   "id": "1579065",
+   "nombre": "ORDEN CULTIVOS FORRAJEROS 2027 - BDNS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579065"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:43.021Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas directas destinadas a los productores de determinados cultivos forrajeros en la Comunidad Autónoma de Canarias para la campaña 2027. Cuenta con un presupuesto total de 225.000 euros procedentes del FEAGA y busca apoyar la producción destinada a la alimentación animal. El importe unitario máximo asciende a 600 euros por hectárea.",
+  "paraQuien": "Productores y PYMEs que desarrollen actividad agraria en Canarias dedicados al cultivo forrajero.",
+  "cuantia": "600 euros por hectárea con un presupuesto total de 225.000 euros.",
+  "plazo": "45 días naturales a partir del día siguiente a la publicación del extracto en el BOC.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Superficies productivas ubicadas en Canarias con una extensión mínima de 0,3 hectáreas.",
+   "Parcelas identificadas en el SIGPAC con los usos e incidencias admisibles.",
+   "Cumplir con la condición de agricultor activo durante la campaña 2027."
+  ],
+  "tags": [
+   "agricultura",
+   "canarias",
+   "cultivos forrajeros",
+   "posei",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:14:53.930Z"
+ },
+ "iaIntentos": 0
+}

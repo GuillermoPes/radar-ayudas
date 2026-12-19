@@ -1,0 +1,83 @@
+{
+ "id": "949977",
+ "slug": "convocatoria-ayudas-desplazamiento-alumnos-illes-balears-para-estudios-949977",
+ "titulo": "CONVOCATORIA AYUDAS DESPLAZAMIENTO ALUMNOS ILLES BALEARS PARA ESTUDIOS UNIVERSITARIOS EN LA UE 2026-2027",
+ "organo": "DIRECCIÓN GENERAL DE UNIVERSIDADES, INVESTIGACIÓN Y ENSEÑANZAS ARTÍSTICAS SUPERIORES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-03-03",
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": "Finalitza a les 13:00:00 hores del 27 de juny de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  },
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 2265766,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.caib.es/eboibfront/eli/es-ib/o/2025/07/12/20/dof/spa/html",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949977",
+ "documentos": [
+  {
+   "id": "1579541",
+   "nombre": "Convocatòria ajudes desplaçament(català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579541"
+  },
+  {
+   "id": "1579540",
+   "nombre": "Convocatoria ayudas desplazamiento(castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579540"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:38.021Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia parcialmente los costes de desplaçamiento para estudiantes de las Illes Balears empadronados en Mallorca que cursan estudios universitarios oficiales fuera de su isla en la Unión Europea. Está dirigida a estudiantes que cumplen determinados requisitos académicos y de matriculación. La ayuda máxima por beneficiario es de 1.600 euros.",
+  "paraQuien": "Alumnado empadronado en Mallorca que cursa estudios universitarios fuera de la isla en la UE.",
+  "cuantia": "Máximo de 1.600,00 euros por beneficiario.",
+  "plazo": "Del 3 de marzo de 2027 al 25 de junio de 2027 a las 13:00 horas.",
+  "finSolicitud": "2027-06-25",
+  "requisitos": [
+   "Tener nacionalidad española o de un estado miembro de la UE, o acreditar residencia.",
+   "Estar empadronado de forma continuada en Mallorca entre el 1 de septiembre de 2026 y el 30 de junio de 2027.",
+   "Estar matriculado en el curso académico 2026-2027 de un mínimo de 42 créditos en una única titulación universitaria oficial.",
+   "Cursar los estudios en una universidad pública o privada de la Unión Europea (UE-27)."
+  ],
+  "tags": [
+   "universidad",
+   "becas",
+   "desplazamiento",
+   "baleares",
+   "estudiantes",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:12:28.249Z"
+ },
+ "iaIntentos": 0
+}

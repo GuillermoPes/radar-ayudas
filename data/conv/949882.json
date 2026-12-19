@@ -1,0 +1,72 @@
+{
+ "id": "949882",
+ "slug": "resolucion-de-18-de-diciembre-de-2026-l-1-subv-predoct-2026-949882",
+ "titulo": "Resolución de 18 de diciembre de 2026 L.1 SUBV PREDOCT 2026",
+ "organo": "CONSEJERÍA DE UNIVERSIDAD, INDUSTRIA, ENERGÍA E INNOVACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "ONCE DE ENERO DE 2027",
+ "textoFin": "TRES DE FEBRERO DE 2027 a las 18:00 HORAS",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 10969858.04,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/eboja/2023/209/BOJA23-209-00046-16550-01_00291544.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949882",
+ "documentos": [
+  {
+   "id": "1579358",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579358"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:58.028Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la contratación predoctoral de personal investigador en formación y estancias formativas en el extranjero por los agentes del Sistema Andaluz del Conocimiento. Cuenta con un presupuesto total de 10.969.858,04 euros para un total de 97 subvenciones distribuidas en varias áreas científicas.",
+  "paraQuien": "Universidades andaluzas, organismos públicos de investigación y centros o fundaciones de I+D+I inscritos en el Registro Electrónico correspondiente.",
+  "cuantia": "10.969.858,04 euros en total, con módulos específicos para costes laborales anuales e importes únicos de 5.700 euros para estancias internacionales según el país.",
+  "plazo": "Del 11 de enero de 2027 hasta el 3 de febrero de 2027 a las 18:00 horas.",
+  "finSolicitud": "2027-02-03",
+  "requisitos": [
+   "Estar adscrito como Agente del Sistema Andaluz del Conocimiento.",
+   "La persona candidata debe estar en posesión de un título de al menos 240 créditos y cumplir la nota media requerida según su rama de conocimiento.",
+   "Estar matriculado o admitido en un programa de doctorado de una universidad andaluza, o en posesión/matrícula de un máster universitario oficial que dé acceso al doctorado.",
+   "No estar en posesión del título de doctor ni haber disfrutado de un contrato predoctoral superior a doce meses."
+  ],
+  "tags": [
+   "investigación",
+   "doctorado",
+   "andalucía",
+   "subvención",
+   "predoctoral",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:13:13.038Z"
+ },
+ "iaIntentos": 0
+}

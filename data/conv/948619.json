@@ -5,7 +5,7 @@
  "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-15",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-19",
  "finSolicitud": "2027-03-30",
  "textoInicio": "A partir del día siguiente a la publicación del extracto de la resolución de convocatoria en BORM.",
  "textoFin": null,
@@ -49,27 +49,28 @@
  ],
  "ingestadoEn": "2026-12-16T01:26:38.571Z",
  "ia": {
-  "resumen": "Ayudas económicas en régimen de concurrencia competitiva destinadas a financiar la producción de obras audiovisuales como largometrajes y series televisivas en la Región de Murcia. Van dirigidas a pymes y personas físicas con residencia fiscal en la región y el presupuesto total asciende a 700.000,00 euros.",
-  "paraQuien": "Pymes y personas físicas con residencia fiscal en la Región de Murcia que realicen producción audiovisual.",
-  "cuantia": "700.000,00 euros en total (500.000,00€ para Línea A y 200.000,00€ para Línea B), con un límite del 15% del presupuesto del proyecto y máximos de 300.000,00€ (Categoría A) o 100.000,00€ (Categoría B).",
-  "plazo": "Desde el día siguiente a la publicación del extracto de la resolución en el BORM hasta el 30 de marzo de 2027.",
+  "resumen": "Estas ayudas financian la producción de obras audiovisuales para cine, televisión y plataformas digitales en la Región de Murcia. Van destinadas a personas físicas o jurídicas privadas e independientes con residencia fiscal en la región. Cuentan con un presupuesto total de 700.000 euros dividido en dos líneas.",
+  "paraQuien": "Personas físicas o jurídicas privadas e independientes con residencia fiscal en la Región de Murcia.",
+  "cuantia": "Hasta el 15% del presupuesto del proyecto, con un máximo de 300.000 euros para la Línea A y de 100.000 euros para la Línea B.",
+  "plazo": "Del 19 de diciembre de 2026 al 30 de marzo de 2027.",
   "finSolicitud": "2027-03-30",
   "requisitos": [
-   "Tener residencia fiscal en la Región de Murcia y estar de alta en el epígrafe I.A.E. 961.1.",
-   "Estar inscrito en el Registro Administrativo de Empresas Cinematográficas y Audiovisuales o registro autonómico equivalente.",
+   "Tener residencia fiscal en la Región de Murcia y estar dado de alta en el epígrafe I.A.E. 961.1.",
+   "Estar inscrito en el Registro Administrativo de Empresas Cinematográficas y Audiovisuales o registro equivalente.",
    "Hallarse al corriente de las obligaciones fiscales, tributarias y con la Seguridad Social.",
-   "Acreditar el estreno y/o calificación previa de obras anteriores según los mínimos exigidos para cada línea."
+   "Acreditar el estreno previo de obras anteriores según los requisitos de cada línea."
   ],
   "tags": [
    "audiovisual",
    "cine",
    "murcia",
    "produccion",
-   "subvencion"
+   "subvencion",
+   "cultura"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-16T01:38:19.057Z"
+  "generadoEn": "2026-12-19T11:10:39.596Z"
  },
  "iaIntentos": 0
 }

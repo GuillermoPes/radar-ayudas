@@ -1,0 +1,77 @@
+{
+ "id": "949868",
+ "slug": "subvenciones-para-el-apoyo-a-la-ocupacion-de-personas-trabajadoras-con-949868",
+ "titulo": "Subvenciones para el apoyo a la ocupación de personas trabajadoras con discapacidad en centros especiales de empleo (L1- Apoyo salarial a personas con discapacidad contratadas en centros especiales de empleo), para el año 2027 (CETS) -L1 (anticipada)",
+ "organo": "DEPARTAMENT D'EMPRESA I TREBALL  ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-01-28",
+ "textoInicio": null,
+ "textoFin": "Hasta las 15:00 horas del 11 de febrero de 2021",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 44000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1018280",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949868",
+ "documentos": [
+  {
+   "id": "1579337",
+   "nombre": "convocatoriaanticipada2027_cet_smi_primerperiode_cat_23112026_CORRECT_CAT_DOGC_signat_CA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579337"
+  },
+  {
+   "id": "1579336",
+   "nombre": "convocatoriaanticipada2027_cet_smi_primerperiode_cat_23112026_CORRECT_CAST_DOGC.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579336"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:00.021Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a centros especiales de empleo en Cataluña para financiar el apoyo salarial de personas trabajadoras con discapacidad. El presupuesto total de la convocatoria asciende a 44.000.000 euros para contratos vigentes entre el 1 de septiembre de 2026 y el 31 de diciembre de 2026.",
+  "paraQuien": "PYMEs y personas físicas que desarrollen actividad económica en Cataluña como centros especiales de empleo.",
+  "cuantia": "44.000.000,00 euros",
+  "plazo": "Del 18 de enero de 2027 al 28 de enero de 2027",
+  "finSolicitud": "2027-01-28",
+  "requisitos": [
+   "Cumplir con los requisitos establecidos en la base 6 de la Orden EMT/109/2025",
+   "Tener contratadas a personas trabajadoras con discapacidad en centros especiales de empleo",
+   "Acreditar la vigencia de los contratos entre el 1 de septiembre y el 31 de diciembre de 2026",
+   "Presentar la solicitud y la documentación justificativa dentro del plazo establecido"
+  ],
+  "tags": [
+   "discapacidad",
+   "empleo",
+   "cataluña",
+   "subvencion",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:07:13.723Z"
+ },
+ "iaIntentos": 0
+}

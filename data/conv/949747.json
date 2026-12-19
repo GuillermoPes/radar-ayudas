@@ -1,0 +1,72 @@
+{
+ "id": "949747",
+ "slug": "subv-2027-a-empresas-por-la-contratacion-indefinida-de-trabajadores-as-con-949747",
+ "titulo": "Subv 2027 a empresas por la contratación indefinida de trabajadores/as, con financiación de fondos de la Comunidad Autónoma y del Estado, acogidas el Reglamento de minimis 1408/2013, s/ Resolucion de 26 de noviembre de 2026 que las convoca",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicacion de la convocatoria en el DOE",
+ "textoFin": "Un año desde la publicación de la convocatoria en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 1200000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2024/770o/24040044.pdf",
+ "urlSede": "https://www.juntaex.es/w/0684624",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949747",
+ "documentos": [
+  {
+   "id": "1579085",
+   "nombre": "Subv 2027 a empresas por la contratación indefinida de trabajadores/as, con financiación de fondos de la Comunidad Autónoma y del Estado, acogidas el Reglamento de minimis 1408/2013, s/ Resolucion de 26 de noviembre de 2026 que las convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579085"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:39.022Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Servicio Extremeño Público de Empleo financia la contratación indefinida y la transformación de contratos temporales en Extremadura. Está dirigida a PYMEs, autónomos y entidades sin ánimo de lucro para reducir costes laborales. Las cuantías varían según el tipo de contrato, colectivo prioritario y la remuneración bruta anual.",
+  "paraQuien": "PYMEs, autónomos y entidades sin ánimo de lucro con centros de trabajo en Extremadura.",
+  "cuantia": "Entre 5.500 y 16.200 euros para contrataciones a jornada completa, dependiendo del programa y la remuneración anual bruta.",
+  "plazo": "Un año desde el día siguiente a la publicación en el DOE. Las solicitudes deben presentarse en el plazo de dos meses desde el inicio de la contratación o transformación.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Formalizar una contratación indefinida o transformación en Extremadura con personas de colectivos prioritarios.",
+   "Hallarse al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Mantener la contratación indefinida y la jornada objeto de subvención durante un periodo mínimo de dos años.",
+   "Haber formalizado una oferta de empleo previa ante el Centro de Empleo correspondiente (para los programas I, II y III)."
+  ],
+  "tags": [
+   "empleo",
+   "extremadura",
+   "contratacion",
+   "autonomos",
+   "pymes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:14:44.864Z"
+ },
+ "iaIntentos": 0
+}

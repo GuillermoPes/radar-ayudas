@@ -1,0 +1,73 @@
+{
+ "id": "949801",
+ "slug": "orden-de-17-de-diciembre-de-2026-bbrr-subvenion-concurrencia-competitiva-949801",
+ "titulo": "ORDEN DE 17 DE DICIEMBRE DE 2026 BBRR_SUBVENIÓN CONCURRENCIA COMPETITIVA_ACCESIBILIDAD_2026",
+ "organo": "CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde las 9:00 horas del 1 de abril de 2027",
+ "textoFin": "Un mes desde fecha de inicio",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 16900000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/eboja.html",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949801",
+ "documentos": [
+  {
+   "id": "1579199",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579199"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:25.019Z",
+ "ia": {
+  "resumen": "Subvención en concurrencia competitiva destinada a financiar actuaciones de accesibilidad para pymes y personas físicas que desarrollan actividad económica en el sector de la construcción en Andalucía. Cuenta con un presupuesto total de 16.900.000 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector de la construcción en Andalucía.",
+  "cuantia": "No especificado",
+  "plazo": "Desde las 9:00 horas del 1 de abril de 2027 hasta un mes después.",
+  "finSolicitud": "2027-05-01",
+  "requisitos": [
+   "Desarrollar actividad económica en el sector de la construcción",
+   "Estar ubicado en Andalucía",
+   "Cumplir con los requisitos de la convocatoria de concurrencia competitiva"
+  ],
+  "tags": [
+   "accesibilidad",
+   "construccion",
+   "andalucia",
+   "pyme",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:13:52.719Z"
+ },
+ "iaIntentos": 0
+}

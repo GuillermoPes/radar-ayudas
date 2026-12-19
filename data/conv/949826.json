@@ -1,0 +1,72 @@
+{
+ "id": "949826",
+ "slug": "resolucion-de-17-de-diciembre-de-2026-tejido-profesional-flamenco-linea-2-949826",
+ "titulo": "Resolución de 17 de diciembre de 2026. Tejido Profesional Flamenco línea 2",
+ "organo": "AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-27",
+ "textoInicio": "A partir del día indicado en la Convocatoria",
+ "textoFin": "15 días hábiles posteriores",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 40000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://juntadeandalucia.es/boja/2017/60/2",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949826",
+ "documentos": [
+  {
+   "id": "1579247",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579247"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:19.027Z",
+ "ia": {
+  "resumen": "Esta subvención financia la asistencia a festivales y eventos de especial interés cultural para profesionales y pymes del sector del flamenco. Con un presupuesto total de 40.000 euros para esta línea, las ayudas cubren un porcentaje de los gastos subvencionables de la actividad.",
+  "paraQuien": "Personas físicas o jurídicas privadas dedicadas a actividades relacionadas con el flamenco establecidas en la UE o EEE.",
+  "cuantia": "Hasta 30.000,00 euros y máximo el 75% de los gastos subvencionables.",
+  "plazo": "15 días hábiles",
+  "finSolicitud": "2027-01-27",
+  "requisitos": [
+   "Estar establecido en un Estado miembro de la Unión Europea o del Espacio Económico Europeo.",
+   "Dedicarse profesionalmente a la producción, creación, comercialización y/o distribución de espectáculos flamencos.",
+   "No tener la consideración de entidad sin ánimo de lucro.",
+   "Estar dado de alta en el Impuesto de Actividades Económicas correspondiente."
+  ],
+  "tags": [
+   "flamenco",
+   "cultura",
+   "subvencion",
+   "andalucia",
+   "festivales",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:08:38.411Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,97 @@
+{
+ "id": "950009",
+ "slug": "artistas-en-residencia-bilbaoeszena-2027-950009",
+ "titulo": "ARTISTAS EN RESIDENCIA BILBAOESZENA 2027",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente a la publicación del extracto en el BOB",
+ "textoFin": "10 de abril de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 12000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950009",
+ "documentos": [
+  {
+   "id": "1579697",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579697"
+  },
+  {
+   "id": "1579698",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579698"
+  },
+  {
+   "id": "1579702",
+   "nombre": "Autorización (ANEXO III).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579702"
+  },
+  {
+   "id": "1579700",
+   "nombre": "Declaración responsable GENERAL (ANEXO I).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579700"
+  },
+  {
+   "id": "1579701",
+   "nombre": "Declaración responsable (ANEXO II).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579701"
+  },
+  {
+   "id": "1579699",
+   "nombre": "2027_BASES Residencia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579699"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:24.019Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bilbao financia el desarrollo de proyectos de creación o investigación en el ámbito de las artes escénicas. Está dirigida a artistas y entidades del sector, con un presupuesto total de 12.000 euros para conceder entre 3 y 4 becas.",
+  "paraQuien": "Artistas a nivel individual o entidades artísticas que deseen desarrollar procesos de creación o investigación escénica.",
+  "cuantia": "12.000 euros en total, distribuidos en 3 o 4 becas.",
+  "plazo": "El plazo de presentación finaliza el 10 de abril de 2027.",
+  "finSolicitud": "2027-04-10",
+  "requisitos": [
+   "Desarrollar un proceso de creación o investigación en los ámbitos escénicos.",
+   "Enfocarse preferentemente en las nuevas escenas, con interés específico y carácter multidisciplinar.",
+   "Tomar el teatro y/o el movimiento como eje principal.",
+   "Realizar el proyecto en Bilbaoeszena y otros espacios municipales aptos."
+  ],
+  "tags": [
+   "artes escénicas",
+   "bilbao",
+   "becas",
+   "teatro",
+   "creación artística",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:11:31.761Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,77 @@
+{
+ "id": "949740",
+ "slug": "resolucion-por-la-que-se-procede-a-la-convocatoria-del-programa-de-infravivenda-949740",
+ "titulo": "RESOLUCIÓN por la que se procede a la convocatoria del Programa de infravivenda para el año 2027, tramitada como anticipado de gasto (código de procedemento VI406A).",
+ "organo": "INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-06-03",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "41",
+   "nombre": "Construcción de edificios"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 370000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/dog/Publicados/2025/20250117/AnuncioC3Q2-080125-0001_es.html",
+ "urlSede": "último día hábil del mes de noviembre",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949740",
+ "documentos": [
+  {
+   "id": "1579074",
+   "nombre": "01 DOG Infravivenda_gal_20261120_114531.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579074"
+  },
+  {
+   "id": "1579073",
+   "nombre": "01 DOG Infravivienda_cast_20261120_114459.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579073"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:44.024Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto Gallego de la Vivienda y Suelo financia obras de rehabilitación en infravivendas para mejorar la habitabilidad y seguridad. Está dirigida a concellos de Galicia de menos de 10.000 habitantes. La subvención cubre hasta el 95% del presupuesto protegido con un límite de 15.000 euros por vivienda rehabilitada.",
+  "paraQuien": "Concellos de Galicia de menos de 10.000 habitantes.",
+  "cuantia": "Hasta el 95% del presupuesto protegido, con un máximo de 15.000 euros por vivienda rehabilitada.",
+  "plazo": "Desde el 11 de enero de 2027 hasta el 3 de junio de 2027.",
+  "finSolicitud": "2027-06-03",
+  "requisitos": [
+   "Contar con menos de 10.000 habitantes según el padrón municipal.",
+   "Que la edificación o vivienda cuente con un informe municipal que certifique que no reúne las condiciones mínimas de habitabilidad.",
+   "Que las actuaciones no estén iniciadas en el momento de presentar la solicitud.",
+   "Tener cumplido el deber de remisión de las cuentas generales al Consejo de Cuentas de Galicia."
+  ],
+  "tags": [
+   "vivienda",
+   "rehabilitacion",
+   "galicia",
+   "ayudas",
+   "concellos",
+   "habitabilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:09:35.715Z"
+ },
+ "iaIntentos": 0
+}

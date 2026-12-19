@@ -1,0 +1,79 @@
+{
+ "id": "949724",
+ "slug": "ayudas-2027-a-empresas-extremenas-para-el-acceso-a-mercados-exteriores-949724",
+ "titulo": "Ayudas 2027 a empresas extremeñas para el acceso a mercados exteriores denominadas \"Cheque Exporta\",S/ Resolución de 30 de noviembre de 2026, que las convoca",
+ "organo": "DIRECCIÓN GENERAL DE INTELIGENCIA COMPETITIVA Y COMERCIO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-09-15",
+ "textoInicio": "A partir del día siguiente de la publicación de la convocatoria en DOE",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "46",
+   "nombre": "Comercio al por mayor"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2024/1460o/24040114.pdf",
+ "urlSede": "https://www.juntaex.es/w/0687124",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949724",
+ "documentos": [
+  {
+   "id": "1579046",
+   "nombre": "Ayudas 2027 a empresas extremeñas para el acceso a mercados exteriores denominadas \"Cheque Exporta\",S/ Resolución de 30 de noviembre de 2026, que las convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579046"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:48.021Z",
+ "ia": {
+  "resumen": "Estas ayudas financian la elaboración de planes de internacionalización para empresas extremeñas que se inician en mercados exteriores o diversifican su exportación. La subvención cubre el 90% del coste, con una inversión máxima subvencionable de 6.000 euros por expediente y un mínimo de 1.500 euros.",
+  "paraQuien": "Personas físicas y jurídicas, comunidades de bienes u otras unidades económicas con actividad en Extremadura.",
+  "cuantia": "Subvención del 90% del coste de la inversión, con un máximo subvencionable de 6.000 euros y un mínimo de 1.500 euros por expediente.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el DOE hasta el 15 de septiembre de 2027.",
+  "finSolicitud": "2027-09-15",
+  "requisitos": [
+   "Desarrollar en Extremadura actividades de transformación, fabricación, construcción, instalación, producción, comercio al por mayor o servicios.",
+   "Tener un volumen de ventas fuera de España inferior al 80% del total de operaciones en el ejercicio anterior.",
+   "No haber sido beneficiario de esta misma actuación para el mismo mercado en las dos convocatorias anteriores."
+  ],
+  "tags": [
+   "exportación",
+   "internacionalización",
+   "extremadura",
+   "pymes",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:09:51.388Z"
+ },
+ "iaIntentos": 0
+}

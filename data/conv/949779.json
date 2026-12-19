@@ -1,0 +1,71 @@
+{
+ "id": "949779",
+ "slug": "ayudas-2026-2027-mejora-capacidades-avanzadas-pymes-comerciales-segun-949779",
+ "titulo": "Ayudas 2026/2027 mejora capacidades avanzadas pymes comerciales, según convocatoria efectuada por Resolución de 27 de noviembre de 2026",
+ "organo": "DIRECCIÓN GENERAL DE INTELIGENCIA COMPETITIVA Y COMERCIO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-04-30",
+ "textoInicio": "A partir del día siguiente de la publicación de la convocatoria y el extracto en el DOE",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 3000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2024/1980o/24040174.pdf",
+ "urlSede": "https://www.juntaex.es/w/0696424",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949779",
+ "documentos": [
+  {
+   "id": "1579148",
+   "nombre": "Ayudas 2026/2027 mejora capacidades avanzadas pymes comerciales, según convocatoria efectuada por Resolución de 27 de noviembre de 2026.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579148"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:27.020Z",
+ "ia": {
+  "resumen": "Estas ayudas financian planes y proyectos de modernización, digitalización, sostenibilidad y accesibilidad en el sector del comercio minorista de Extremadura. Van dirigidas a pymes y autónomos del sector para mejorar sus capacidades avanzadas y adaptarse a nuevos hábitos de consumo. La subvención cubre el 60% de los gastos elegibles (o el 75% en municipios de menos de 5.000 habitantes), con un límite máximo de 30.000 euros por establecimiento.",
+  "paraQuien": "Pequeñas y medianas empresas (PYMEs) y personas físicas que desarrollen una actividad comercial minorista en Extremadura.",
+  "cuantia": "Subvención del 60% de los gastos elegibles (75% en localidades de menos de 5.000 habitantes) con un límite máximo de 30.000 euros por establecimiento y una inversión mínima aprobada de 1.500 euros.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el DOE hasta el 30 de abril de 2027.",
+  "finSolicitud": "2027-04-30",
+  "requisitos": [
+   "Ejercer una actividad comercial minorista principal incluida en el anexo A de la convocatoria.",
+   "Tener el establecimiento comercial ubicado en la Comunidad Autónoma de Extremadura.",
+   "Estar al corriente de obligaciones tributarias con la administración autonómica, estatal y con la Seguridad Social.",
+   "Realizar una inversión mínima aprobada de 1.500 euros en gastos subvencionables."
+  ],
+  "tags": [
+   "extremadura",
+   "comercio",
+   "pymes",
+   "digitalizacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:09:00.511Z"
+ },
+ "iaIntentos": 0
+}

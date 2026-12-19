@@ -36,7 +36,18 @@
  "urlBases": "http://boib.caib.es/pdf/2010025/mp30.pdf",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949700",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1578975",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578975"
+  },
+  {
+   "id": "1578974",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578974"
+  }
+ ],
  "ingestadoEn": "2026-12-18T11:29:54.792Z",
  "ia": {
   "resumen": "Ayuda autonómica en concurrencia competitiva para la contratación de personal investigador en formación en las Illes Balears. Cuenta con un presupuesto total de 2.917.847,20 euros destinados a entidades que no desarrollan actividad económica. El plazo de presentación es de 20 días hábiles desde la publicación en el BOIB.",

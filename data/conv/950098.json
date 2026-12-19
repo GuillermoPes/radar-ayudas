@@ -1,0 +1,72 @@
+{
+ "id": "950098",
+ "slug": "subvencion-por-nacimiento-acogida-o-adopcion-a-traves-del-cheque-bebe-del-950098",
+ "titulo": "Subvención por nacimiento, acogida o adopción a través del \"Cheque Bebé\" del Ayuntamiento de Casinos correspondiente a 2025-2026",
+ "organo": "AYUNTAMIENTO DE CASINOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "15 días habiles a contar desde el día siguiente a la publicación en Boletín Oficial de la Provincia",
+ "textoFin": "15 días habiles a contar desde el día siguiente a la publicación en Boletín Oficial de la Provincia",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 12900,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://casinos.sede.dival.es/carpetaciudadana/tramite.aspx?idtramite=14549",
+ "urlSede": "Ayuntamiento de Casinos ",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950098",
+ "documentos": [
+  {
+   "id": "1579854",
+   "nombre": "Anexo I.- Convocatoria Cheque Bebé 25-26 - SEFYCU 8968170.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579854"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:10.020Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Casinos convoca el \"Cheque Bebé\" para apoyar a las familias por nacimiento, adopción o acogimiento, dinamizando al mismo tiempo el comercio local. La ayuda ofrece un máximo de 700 euros por menor nacido o adoptado, financiado con un presupuesto total de 12.900 euros.",
+  "paraQuien": "Progenitores, adoptantes o acogedores de menores en el municipio de Casinos.",
+  "cuantia": "Máximo de 700 euros por menor nacido o adoptado.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "La fecha de nacimiento, adopción o acogimiento ha de ser desde el 1 de marzo del año anterior a la convocatoria hasta el último día de febrero del año de la convocatoria.",
+   "El menor debe estar empadronado en Casinos y convivir con el solicitante.",
+   "El solicitante debe tener una antigüedad mínima de 24 meses en el padrón de habitantes de Casinos a la fecha de la solicitud.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "cheque bebé",
+   "nacimiento",
+   "ayuntamiento de casinos",
+   "comercio local",
+   "subvención",
+   "familia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:10:59.803Z"
+ },
+ "iaIntentos": 0
+}

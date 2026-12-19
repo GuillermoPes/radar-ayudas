@@ -1,0 +1,74 @@
+{
+ "id": "949983",
+ "slug": "convocatoria-de-ayudas-sociales-del-ayuntamiento-de-cordoba-en-su-modalidad-de-949983",
+ "titulo": "CONVOCATORIA DE AYUDAS SOCIALES DEL AYUNTAMIENTO DE CÓRDOBA EN SU MODALIDAD DE AYUDAS AL ALQUILER DE VIVIENDA 2027",
+ "organo": "AYUNTAMIENTO DE CÓRDOBA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente de su publicación en BOP",
+ "textoFin": "Periodo de solicitud abierto durante todo el año 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES613 - Córdoba"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 1500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.cordoba.es/el-ayuntamiento/ordenanzas-bandos-y-otros/ordenanzas-y-reglamentos-municipales-no-fiscales/subvenciones-y-patrocinios",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949983",
+ "documentos": [
+  {
+   "id": "1579517",
+   "nombre": "1533-26 Convocatoria Ayudas al Alquiler de Vivienda 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579517"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:35.025Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Córdoba convoca ayudas sociales para el alquiler de vivienda en 2027 con un presupuesto total de 1.500.000 euros. Esta subvención está dirigida exclusivamente a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica en Córdoba.",
+  "cuantia": "1.500.000 euros de presupuesto total para la convocatoria.",
+  "plazo": "Periodo de solicitud abierto durante todo el año 2027 a partir del día siguiente de su publicación en BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Ser persona física",
+   "Cumplir con los requisitos de alquiler de vivienda de la convocatoria"
+  ],
+  "tags": [
+   "alquiler",
+   "ayudas sociales",
+   "córdoba",
+   "vivienda",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:12:06.291Z"
+ },
+ "iaIntentos": 0
+}

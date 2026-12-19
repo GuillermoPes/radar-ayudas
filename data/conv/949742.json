@@ -1,0 +1,76 @@
+{
+ "id": "949742",
+ "slug": "subvenciones-destinadas-a-financiar-las-actuaciones-a-realizar-dentro-de-la-949742",
+ "titulo": "SUBVENCIONES DESTINADAS A FINANCIAR LAS ACTUACIONES A REALIZAR DENTRO DE LA DEMARCACIÓN DE LA DIPUTACIÓN DE BARCELONA DURANTE EL AÑO 2027 POR LAS FEDERACIONES QUE AGRUPAN ENTIDADES DEDICADAS A FOMENTAR Y DIFUNDIR LA CULTURA POPULAR\nY TRADICIONAL",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-15",
+ "textoInicio": "Al día siguiente de la fecha de publicación del extracto de la presente convocatoria en BOPB",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diba.cat/documents/446885/0/Ordenan%C3%A7a+General+Subvencions+17.pdf/01e71b5c-561b-4c94-a7a9-584247c623e5",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949742",
+ "documentos": [
+  {
+   "id": "1579067",
+   "nombre": "bases específiques federacions cultura popular 2027 - català.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579067"
+  },
+  {
+   "id": "1579066",
+   "nombre": "bases específiques federacions cultura popular 2027- castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579066"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:42.026Z",
+ "ia": {
+  "resumen": "Subvenciones destinadas a financiar las actuaciones de federaciones que aglutinan entidades dedicadas a fomentar y difundir la cultura popular y tradicional dentro de la demarcación de la Diputación de Barcelona durante el año 2027. El presupuesto total de la convocatoria asciende a 150.000 euros.",
+  "paraQuien": "Federaciones y coordinadoras de entidades sin ánimo de lucro dedicadas a la cultura popular y tradicional.",
+  "cuantia": "Hasta un máximo de 10.000 euros por proyecto, cubriendo hasta el 50% del coste total.",
+  "plazo": "Desde el día siguiente de la publicación en el BOPB hasta el 15 de febrero de 2027.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Ser federaciones y coordinadoras legalmente constituidas como unión de asociaciones sin ánimo de lucro.",
+   "Tener el carácter cultural acreditado en los estatutos.",
+   "Disponer del domicilio social en la demarcación de Barcelona o contar con al menos un 50% de entidades asociadas de dicha provincia.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cultura popular",
+   "subvencion",
+   "barcelona",
+   "asociaciones",
+   "tradicion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:09:31.533Z"
+ },
+ "iaIntentos": 0
+}

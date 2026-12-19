@@ -1,0 +1,72 @@
+{
+ "id": "949846",
+ "slug": "resolucion-de-17-de-diciembre-de-2026-linea-2-d-949846",
+ "titulo": "Resolución de 17 de diciembre de 2026. Línea 2.d)",
+ "organo": "AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-15",
+ "finSolicitud": "2027-02-04",
+ "textoInicio": "A partir del 15 de enero de 2027",
+ "textoFin": "15 días hábiles posteriores",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 75000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2026/82/2",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949846",
+ "documentos": [
+  {
+   "id": "1579285",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579285"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:11.031Z",
+ "ia": {
+  "resumen": "Esta subvención financia proyectos orientados a la promoción del teatro, la danza y el circo en Andalucía, abarcando desde la creación e investigación hasta la producción, distribución y difusión. Está dirigida a autónomos, pymes y entidades del sector cultural con un presupuesto total de 1.550.000 euros distribuido en varias líneas de ayuda.",
+  "paraQuien": "Personas físicas, pymes y entidades de carácter asociativo y privado que desarrollen actividad económica en el sector cultural.",
+  "cuantia": "Variable según la línea, con un máximo de 125.000 euros para producción bienal y hasta el 75% del presupuesto aceptado del proyecto.",
+  "plazo": "15 días hábiles",
+  "finSolicitud": "2027-02-04",
+  "requisitos": [
+   "Estar dado de alta en el Impuesto de Actividades Económicas (IAE) correspondiente al momento de presentar la solicitud.",
+   "Disponer de un establecimiento o sucursal en Andalucía en el momento de hacerse efectivas las ayudas.",
+   "Obtener una puntuación mínima de 60 puntos en la valoración total del proyecto.",
+   "Presentar la solicitud y la documentación exclusivamente por vía telemática a través de la Ventanilla Electrónica (VEAJA)."
+  ],
+  "tags": [
+   "artes escénicas",
+   "teatro",
+   "danza",
+   "circo",
+   "subvención",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:08:10.124Z"
+ },
+ "iaIntentos": 0
+}

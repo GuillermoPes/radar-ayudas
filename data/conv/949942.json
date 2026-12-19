@@ -1,0 +1,72 @@
+{
+ "id": "949942",
+ "slug": "convocatoria-publica-para-la-concesion-de-subvenciones-para-el-transporte-949942",
+ "titulo": "Convocatoria pública para la concesión de subvenciones para el transporte escolar del curso escolar 2026-2027",
+ "organo": "AYUNTAMIENTO DE AIGUAMÚRCIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "PUBLICACIÓN DE LA CONVOCATORIA EN EL BOLETIN OFICIAL DE LA PROVINCIA DE TARRAGONA ",
+ "textoFin": "AL MES A CONTAR DES DEL DIA SIGUIENTE A LA PUBLICACIÓN DE LA CONVOCATORIA ",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [],
+ "presupuesto": 5800,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://aplicacions.dipta.cat/bopt/web/anuncio/222953/ordenanca-municipal-de-les-bases-reguladores-per-a-la-concessio-d-ajuts-economics-per-al-transport-escolar-aprovacio-definitiva-ajuntament-aiguamurcia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949942",
+ "documentos": [
+  {
+   "id": "1579439",
+   "nombre": "anuncio BDNS CAT26-27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579439"
+  },
+  {
+   "id": "1579438",
+   "nombre": "anuncio_BDNS_CAT26-27_castellano (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579438"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:47.034Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones para financiar el transporte escolar durante el curso 2026-2027 en el municipio de Aiguamúrcia. Va dirigida a particulares y la cuantía varía según el número de hermanos que utilicen el servicio del Consell Comarcal de l'Alt Camp.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "88 euros al trimestre para alumnos sin hermanos, 58,67 euros al trimestre para el segundo hermano y 29,33 euros al trimestre a partir del tercer hermano.",
+  "plazo": "Un mes a contar desde el día siguiente a la publicación de la convocatoria en el BOP de Tarragona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Utilizar el servicio tarifat de transporte escolar prestado por el Consell Comarcal de l'Alt Camp.",
+   "Cumplir con las bases reguladoras específicas aprobadas por el Ayuntamiento."
+  ],
+  "tags": [
+   "transporte escolar",
+   "ayudas",
+   "educación",
+   "ayuntamiento",
+   "aiguamúrcia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:12:38.571Z"
+ },
+ "iaIntentos": 0
+}

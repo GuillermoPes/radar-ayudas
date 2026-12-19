@@ -1,0 +1,70 @@
+{
+ "id": "949948",
+ "slug": "ayudas-al-alquiler-de-vivienda-habitual-en-benalmadena-949948",
+ "titulo": "AYUDAS AL ALQUILER DE VIVIENDA HABITUAL EN BENALMÁDENA",
+ "organo": "AYUNTAMIENTO DE BENALMÁDENA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "20 DIAS HÁBILES TRAS PUBLICACION BOLETIN OFICIAL",
+ "textoFin": "TRANSCURRIDOS 20 DÍAS HÁBILES DESDE PUBLICACIÓN BOLETÍN OFICIAL",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES617 - Málaga"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 0,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.benalmadena.es/contenido_transparencia.php?m=benalmadena-transparencia&s=subvenciones",
+ "urlSede": "https://sede.benalmadena.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949948",
+ "documentos": [
+  {
+   "id": "1579463",
+   "nombre": "RESOLUCIÓN CONVOCATORIA SUBVENCIONES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579463"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:44.025Z",
+ "ia": {
+  "resumen": "Ayudas destinadas al fomento del alquiler de vivienda habitual en Benalmádena a través de tres líneas de actuación para inquilinos y propietarios. El presupuesto total asciende a un millón de euros.",
+  "paraQuien": "Personas físicas arrendatarias o arrendadoras de vivienda habitual en Benalmádena.",
+  "cuantia": "Variable según la línea: hasta 3.600 € anuales para Línea 1, dos o tres mensualidades para Línea 2, y el importe de la prima anual del seguro de impago para Línea 3.",
+  "plazo": "20 días hábiles desde la última publicación del extracto de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en la vivienda arrendada con una antigüedad igual o superior a 6 meses.",
+   "Que la renta mensual pactada no supere los 1.500 euros.",
+   "No ser titular del pleno dominio de otra vivienda disponible en el municipio.",
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "benalmadena",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:12:34.764Z"
+ },
+ "iaIntentos": 0
+}

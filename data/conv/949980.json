@@ -1,0 +1,77 @@
+{
+ "id": "949980",
+ "slug": "organizacion-de-actividades-de-difusion-cientifica-congresos-y-seminarios-949980",
+ "titulo": "Organización de actividades de difusión científica, congresos y seminarios científicos",
+ "organo": "DIRECCIÓN GENERAL DE UNIVERSIDADES, INVESTIGACIÓN Y ENSEÑANZAS ARTÍSTICAS SUPERIORES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "L'endemà de la publicació de la Resolució en el BOIB",
+ "textoFin": "31.03.2029",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 130000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://boib.caib.es/pdf/2010025/mp30.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949980",
+ "documentos": [
+  {
+   "id": "1579546",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579546"
+  },
+  {
+   "id": "1579545",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579545"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:36.017Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la organización de congresos y reuniones científicas en las Illes Balears para fomentar la difusión del conocimiento y la investigación. Está dirigida a centros públicos de R+D y asociaciones sin ánimo de lucro del sector. Las cuantías máximas son de 15.000 euros para congresos y 10.000 euros para reuniones científicas.",
+  "paraQuien": "Centros públicos de R+D y asociaciones sin ánimo de lucro con objetivos de I+D en las Illes Balears.",
+  "cuantia": "Hasta 15.000 euros para congresos científicos y hasta 10.000 euros para reuniones científicas.",
+  "plazo": "Desde el día siguiente a la publicación en el BOIB hasta el 31 de marzo de 2029.",
+  "finSolicitud": "2029-03-31",
+  "requisitos": [
+   "Tener una oficina o domicilio social en el ámbito territorial de las Illes Balears.",
+   "Estar válidamente constituidas e inscritas en el registro correspondiente con capacidad suficiente.",
+   "Presentar la solicitud mediante el trámite telemático en la Sede Electrónica de la CAIB.",
+   "Aportar la memoria descriptiva y la documentación institucional requerida."
+  ],
+  "tags": [
+   "ciencia",
+   "congresos",
+   "investigación",
+   "illes balears",
+   "subvención",
+   "i+d"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:12:12.846Z"
+ },
+ "iaIntentos": 0
+}

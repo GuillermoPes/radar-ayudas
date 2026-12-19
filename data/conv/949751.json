@@ -1,0 +1,77 @@
+{
+ "id": "949751",
+ "slug": "bases-reguladoras-de-ayudas-de-caracter-social-del-ayuntamiento-de-beasain-ano-949751",
+ "titulo": "BASES REGULADORAS DE AYUDAS DE CARÁCTER SOCIAL DEL AYUNTAMIENTO DE BEASAIN. AÑO 2027",
+ "organo": "AYUNTAMIENTO DE BEASAIN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-12-11",
+ "textoInicio": "A partir del día siguiente a la publicación en el BOG",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 7500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.beasain.eus/es/dirulaguntzen-plan-estrategikoa-2/7351-plan-estrategico-de-subvenciones-2026-2028",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949751",
+ "documentos": [
+  {
+   "id": "1579087",
+   "nombre": "Oinarriak GILE.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579087"
+  },
+  {
+   "id": "1579086",
+   "nombre": "Oinarriak GILE.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579086"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:38.026Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Beasain convoca ayudas de carácter social destinadas a cubrir gastos de primera necesidad para personas con escasez de recursos económicos. El presupuesto total asciende a 7.500 euros y las cuantías varían según las necesidades específicas de los beneficiarios.",
+  "paraQuien": "Personas físicas empadronadas y residentes en Beasain con al menos 3 meses de antelación que carezcan de recursos económicos suficientes.",
+  "cuantia": "7.500 € en total para la convocatoria, con importes determinados por cada necesidad concreta justificada.",
+  "plazo": "Desde el día siguiente a la publicación en el BOG hasta el 11 de diciembre de 2027.",
+  "finSolicitud": "2027-12-11",
+  "requisitos": [
+   "Estar empadronado y residir en Beasain con una antelación mínima de 3 meses.",
+   "Econtrarse en situación de carencia de recursos económicos.",
+   "Destinar la ayuda a gastos de primera necesidad considerados subvencionables.",
+   "No ser beneficiario de otras ayudas incompatibles para la misma finalidad."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "beasain",
+   "emergencia social",
+   "gipuzkoa",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:09:22.803Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,75 @@
+{
+ "id": "950015",
+ "slug": "preparar-el-acceso-por-el-turno-libre-a-las-carreras-judicial-y-fiscal-950015",
+ "titulo": "Preparar el acceso, por el turno libre, a las carreras judicial y fiscal",
+ "organo": "CENTRE D'ESTUDIS JURÍDICS I FORMACIÓ ESPECIALITZADA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": "20 Dies Hàbils",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2557440,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1011488",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950015",
+ "documentos": [
+  {
+   "id": "1579709",
+   "nombre": "26D262_Res_cat_AG_JUS0006_0001_revAJ.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579709"
+  },
+  {
+   "id": "1579708",
+   "nombre": "Traduit_Proposta 26D262_Res_cat_AG_JUS0006_0001_revAJ.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579708"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:23.023Z",
+ "ia": {
+  "resumen": "Convocatoria de becas para financiar la preparación de oposiciones por el turno libre a las carreras judicial y fiscal, así como al cuerpo de letrados de la Administración de justicia en Cataluña. El importe por persona beneficiaria es de 56.832 euros, abonados de forma mensual.",
+  "paraQuien": "Personas físicas graduadas en Derecho que preparan el acceso a las carreras judicial y fiscal o al cuerpo de letrados de la Administración de justicia en Cataluña.",
+  "cuantia": "56.832 euros por persona beneficiaria (a razón de 1.184 euros mensuales).",
+  "plazo": "20 días hábiles a partir del día siguiente de la publicación de la resolución en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de los requisitos exigidos en las bases reguladoras.",
+   "Graduados en Derecho residentes en Cataluña.",
+   "Presentar la solicitud dentro del plazo establecido de forma telemática o presencial según corresponda."
+  ],
+  "tags": [
+   "oposiciones",
+   "justicia",
+   "becas",
+   "cataluña",
+   "derecho"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:11:27.284Z"
+ },
+ "iaIntentos": 0
+}

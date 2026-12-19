@@ -1,0 +1,76 @@
+{
+ "id": "950080",
+ "slug": "convocatoria-de-subvencions-anticipades-als-ens-locals-adherits-a-la-xarxa-de-950080",
+ "titulo": "Convocatòria de subvencions anticipades als ens locals adherits a la Xarxa de Serveis Locals d¿Habitatge per al finançament dels serveis locals any 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE GIRONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": "es poden presentar a partir del 4 de gener de 2027",
+ "textoFin": "fins al dia 15 de febrer de 2027 (ambdós inclosos)",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 660000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.ddgi.cat/basescast/2025/bases_subvenciones_Red_Servicios_Locales_Vivienda.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950080",
+ "documentos": [
+  {
+   "id": "1579816",
+   "nombre": "1._Convo_subvencions_XSLH_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579816"
+  },
+  {
+   "id": "1579815",
+   "nombre": "Convocatoria_castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579815"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:11.019Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entes locales de la provincia de Girona para financiar los servicios locales de vivienda adheridos a la Xarxa de Serveis Locals d'Habitatge. El presupuesto total asciende a 660.000 euros y cubre diversas acciones como gestión de parques de vivienda, intermediación, inspección y pobreza energética.",
+  "paraQuien": "Entes locales adheridos a la Xarxa de Serveis Locals d'Habitatge de la Diputación de Girona.",
+  "cuantia": "660.000,00 € (con posibilidad de ampliación de hasta 330.000,00 €)",
+  "plazo": "Del 4 de enero de 2027 al 15 de febrero de 2027",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Estar adherido a la Xarxa de Serveis Locals d'Habitatge de la Diputació de Girona",
+   "Presentar una única solicitud de subvención por ente local",
+   "Firmar digitalmente la solicitud con los sistemas electrónicos aceptados",
+   "Disponer de los servicios o programas activos y aprobados en el ámbito administrativo local"
+  ],
+  "tags": [
+   "vivienda",
+   "entes locales",
+   "girona",
+   "subvencion",
+   "intermediacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:05:14.937Z"
+ },
+ "iaIntentos": 0
+}

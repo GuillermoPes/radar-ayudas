@@ -1,0 +1,72 @@
+{
+ "id": "949895",
+ "slug": "resolucion-de-18-de-diciembre-de-2026-l2-postdoc-2026-949895",
+ "titulo": "Resolución de 18 de diciembre de 2026 L2 POSTDOC 2026",
+ "organo": "CONSEJERÍA DE UNIVERSIDAD, INDUSTRIA, ENERGÍA E INNOVACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "ONCE DE ENERO DE 2027",
+ "textoFin": "TRES DE FEBRERO DE 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 9011925,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/eboja/2023/209/BOJA23-209-00046-16550-01_00291544.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949895",
+ "documentos": [
+  {
+   "id": "1579377",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579377"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:55.023Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la contratación laboral de personal investigador doctor para su incorporación a grupos de investigación de los agentes del Sistema Andaluz del Conocimiento. Está destinada a entidades públicas y privadas de I+D+I en Andalucía y cuenta con una cuantía de 138.645 euros por ayuda para un periodo completo de tres años.",
+  "paraQuien": "Universidades andaluzas, organismos públicos de investigación y centros, institutos o fundaciones de investigación e innovación.",
+  "cuantia": "138.645,00 euros por ayuda para un periodo completo de 3 años (46.215,00 euros anuales).",
+  "plazo": "Del 11 de enero de 2027 al 3 de febrero de 2027 a las 18:00 horas.",
+  "finSolicitud": "2027-02-03",
+  "requisitos": [
+   "Estar en posesión del grado de doctor sin que hayan transcurrido más de cinco años desde su obtención.",
+   "Acreditar un periodo mínimo de doce meses de estancias o vinculación laboral en universidades o centros de I+D+I de países distintos al de la obtención del título.",
+   "Las entidades solicitantes deben ser agentes del Sistema Andaluz del Conocimiento e inscritas en su registro.",
+   "Incluir a una persona investigadora tutora en la solicitud que forme parte del grupo de investigación de adscripción."
+  ],
+  "tags": [
+   "investigación",
+   "doctor",
+   "andalucía",
+   "subvención",
+   "contratación",
+   "i+d+i"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:13:03.156Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,76 @@
+{
+ "id": "949909",
+ "slug": "resolucion-de-la-vicepresidencia-primera-y-conselleria-de-vivienda-empleo-949909",
+ "titulo": "RESOLUCIÓN de la Vicepresidencia Primera y Conselleria de Vivienda, Empleo, Juventud e Igualdad, por la que se aprueban las bases reguladoras de las ayudas para la movilización de viviendas vacías y fomento del alquiler de vivienda habitual",
+ "organo": "SECRETARÍA AUTONÓMICA DE VIVIENDA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2026-12-21",
+ "finSolicitud": "2027-03-01",
+ "textoInicio": "21/12/2026",
+ "textoFin": "01/03/2026",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "77",
+   "nombre": "Actividades de alquiler"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 1000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "sede.gva.es/proc116072",
+ "urlSede": "https://sede.gva.es/es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949909",
+ "documentos": [
+  {
+   "id": "1579418",
+   "nombre": "Resoluc. Ajudes MOVIVA_trad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579418"
+  },
+  {
+   "id": "1579417",
+   "nombre": "Resoluc. Ayudas MOVIVA_cast_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579417"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:52.026Z",
+ "ia": {
+  "resumen": "Esta subvención financia gastos de reparación y la prima del primer año de un seguro de impago para movilizar viviendas vacías destinándolas al alquiler habitual. Está dirigida a personas físicas propietarias o usufructuarias en la Comunidad Valenciana. Ofrece hasta 5.000 euros para reparaciones y el 100% de la prima del seguro hasta 600 euros por vivienda.",
+  "paraQuien": "Personas físicas propietarias o usufructuarias de viviendas en la Comunidad Valenciana que hayan permanecido vacías al menos seis meses.",
+  "cuantia": "Hasta 5.000 euros para gastos de reparación y hasta 600 euros para la prima del seguro de impago.",
+  "plazo": "Del 21 de diciembre de 2026 al 1 de marzo de 2027.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Ser propietario o usufructuario de una vivienda en la Comunidad Valenciana que haya permanecido vacía al menos seis meses.",
+   "Destinar la vivienda al arrendamiento como vivienda habitual durante un período mínimo de un año.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "vivienda",
+   "alquiler",
+   "reparación",
+   "seguro",
+   "comunidad valenciana",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:06:59.088Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "949825",
+ "slug": "resolucion-de-17-de-diciembre-de-2026-tejido-profesional-flamenco-linea-1-949825",
+ "titulo": "Resolución de 17 de diciembre de 2026. Tejido Profesional Flamenco línea 1",
+ "organo": "AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-27",
+ "textoInicio": "A partir del día indicado en la Convocatoria",
+ "textoFin": "15 días hábiles posteriores",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 210000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://juntadeandalucia.es/boja/2017/60/2",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949825",
+ "documentos": [
+  {
+   "id": "1579246",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579246"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:20.028Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la producción y creación de espectáculos de flamenco en Andalucía, dirigida a profesionales y pymes del sector. Cuenta con un presupuesto total de 210.000 euros para la línea 1 y las ayudas cubren hasta un máximo del 75% de los gastos subvencionables, con un límite de 50.000 euros por proyecto.",
+  "paraQuien": "Autónomos y pymes dedicadas a la producción de espectáculos flamencos establecidos en la Unión Europea o el Espacio Económico Europeo.",
+  "cuantia": "Hasta 50.000 euros, sin superar el 75% de los gastos subvencionables.",
+  "plazo": "15 días hábiles",
+  "finSolicitud": "2027-01-27",
+  "requisitos": [
+   "Estar dedicado profesionalmente a la producción de espectáculos flamencos (cante, toque y baile).",
+   "Estar establecido en un Estado miembro de la Unión Europea o del Espacio Económico Europeo.",
+   "Estar dado de alta en el Impuesto de Actividades Económicas (IAE) correspondiente.",
+   "Obtener una puntuación mínima de 50 puntos en la valoración total del proyecto."
+  ],
+  "tags": [
+   "flamenco",
+   "cultura",
+   "andalucia",
+   "subvencion",
+   "espectaculos",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:08:43.448Z"
+ },
+ "iaIntentos": 0
+}

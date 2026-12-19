@@ -1,0 +1,82 @@
+{
+ "id": "950101",
+ "slug": "convocatoria-de-subvenciones-al-sector-ganadero-y-agrario-del-municipio-de-950101",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES AL SECTOR GANADERO Y AGRARIO DEL MUNICIPIO DE BETANCURIA (EJERCICIO 2026).",
+ "organo": "AYUNTAMIENTO DE BETANCURIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en el Boletín Oficial de la Provincia de Las palmas",
+ "textoFin": "10 DÍAS HÁBILES A PARTIR DEl día siguiente a SU PUBLICACIÓN EN EL B.O.P.LP",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES704 - Fuerteventura"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 40000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boplaspalmas.net/nbop2/index.php",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950101",
+ "documentos": [
+  {
+   "id": "1579862",
+   "nombre": "4. DILIGENCIA TEXTO CONVOCATORIA SUBVENCIONES GANADERÍA y AGRICULTURA 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579862"
+  },
+  {
+   "id": "1579859",
+   "nombre": "Anexo II.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579859"
+  },
+  {
+   "id": "1579857",
+   "nombre": "Anexo I.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579857"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:09.023Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Betancuria convoca subvenciones dirigidas al sector ganadero y agrario para financiar inversiones en mejoras, mantenimiento, maquinaria y eficiencia energética o hídrica. Las ayudas cubren hasta el 100% del coste de los proyectos, con un límite máximo de 8.000 euros por beneficiario.",
+  "paraQuien": "Autónomos y empresas dedicadas al sector ganadero o agrario con sede o empadronamiento mínimo de seis meses en Betancuria.",
+  "cuantia": "Hasta el 100% del proyecto con un límite máximo de 8.000 euros por solicitante (presupuesto total de 40.000 euros).",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación en el Boletín Oficial de la Provincia de Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Betancuria con una antigüedad mínima ininterrumpida de seis meses (para autónomos) o tener sede social en el municipio (para empresas).",
+   "Estar dado de alta en epígrafes relacionados con la actividad económica del sector ganadero o agrario.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "No tener deudas por reintegro de subvenciones ni pendiente la justificación de ayudas anteriores."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "betancuria",
+   "fuerteventura",
+   "ayudas",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:10:56.470Z"
+ },
+ "iaIntentos": 0
+}

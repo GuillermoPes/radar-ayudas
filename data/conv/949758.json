@@ -1,0 +1,81 @@
+{
+ "id": "949758",
+ "slug": "programa-de-apoyo-para-policias-locales-para-2027-personal-949758",
+ "titulo": "PROGRAMA DE APOYO PARA POLICÍAS LOCALES PARA 2027 PERSONAL",
+ "organo": "AGENCIA DE SEGURIDAD Y EMERGENCIAS MADRID 112 (ASEM)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A PARTIR DEL DIA SIGUIENTE DE LA PUBLICACIÓN DEL EXTRACTO DEL ACG EN EL BOCM",
+ "textoFin": "1 MES",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 67864324.6,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2025/12/30/BOCM-20251230-25.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949758",
+ "documentos": [
+  {
+   "id": "1579105",
+   "nombre": "Texto Convocatoria BDNS  ACG DE LAS CUANTÍAS 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579105"
+  },
+  {
+   "id": "1579107",
+   "nombre": "Otros documentos  Certificado de las cuantías.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579107"
+  },
+  {
+   "id": "1579106",
+   "nombre": "Otros documentos  PROGRAMA DE APOYO A POLICÍAS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579106"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:35.026Z",
+ "ia": {
+  "resumen": "Este programa de apoyo financia los gastos de personal de los cuerpos de policía local en los municipios de la Comunidad de Madrid para la anualidad 2027. Está dirigido a entidades locales y cuenta con un presupuesto total de 67.864.324,60 euros distribuidos en función de criterios poblacionales y de ratios policiales.",
+  "paraQuien": "Municipios de la Comunidad de Madrid para gastos de personal de sus cuerpos de policía local.",
+  "cuantia": "67.864.324,60 euros en total, con cuantías máximas específicas para cada municipio según el anexo.",
+  "plazo": "1 mes a contar desde el día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un municipio beneficiario incluido en el anexo de la convocatoria.",
+   "Cumplir con los objetivos establecidos de seguridad ciudadana, vial y prevención.",
+   "Formalizar la aceptación de la subvención en el plazo establecido a través de la sede electrónica."
+  ],
+  "tags": [
+   "policia local",
+   "madrid",
+   "personal",
+   "seguridad",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:14:20.315Z"
+ },
+ "iaIntentos": 0
+}

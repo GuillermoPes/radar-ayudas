@@ -1,0 +1,75 @@
+{
+ "id": "950068",
+ "slug": "convocatoria-de-subvenciones-en-materia-de-educacion-del-ayuntamiento-de-950068",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES EN MATERIA DE EDUCACIÓN DEL AYUNTAMIENTO DE BETANCURIA PARA EL CURSO ACADÉMICO 2026/2027",
+ "organo": "AYUNTAMIENTO DE BETANCURIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en el Boletín Oficial de la Provincia de Las palmas",
+ "textoFin": "Plazo de 10 días hábiles desde que se publique en el Boletín Oficial de Las Palmas",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES704 - Fuerteventura"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 14500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boplaspalmas.net/nbop2/index.php",
+ "urlSede": "https://betancuria.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950068",
+ "documentos": [
+  {
+   "id": "1579770",
+   "nombre": "ANEXO I. MODELO DE SOLICITUD NORMALIZADA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579770"
+  },
+  {
+   "id": "1579769",
+   "nombre": "DILIGENCIA TEXTO CONVOCATORIA AYUDAS DE EDUCACIÓN CURSO ACADÉMICO 2026-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579769"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:17.019Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Betancuria financia gastos en materia de educación para el curso académico 2026/2027, incluyendo desplazamientos, material escolar y comedor escolar. Está destinada a personas físicas que no desarrollan actividad económica, con un presupuesto total de 14.500 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Presupuesto total de la convocatoria de 14.500 euros.",
+  "plazo": "Plazo de 10 días hábiles desde que se publique en el Boletín Oficial de Las Palmas.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en el curso académico 2026/2027.",
+   "No desarrollar actividad económica.",
+   "Aportar la documentación acreditativa según la modalidad solicitada (desplazamientos, material escolar o comedor)."
+  ],
+  "tags": [
+   "educacion",
+   "ayudas",
+   "betancuria",
+   "fuerteventura",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:11:07.777Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,76 @@
+{
+ "id": "950062",
+ "slug": "convocatoria-anticipada-de-subvencions-als-ajuntaments-i-consells-comarcals-per-950062",
+ "titulo": "Convocatòria anticipada de subvencions als ajuntaments i consells comarcals per a estudis, plans, programes i projectes locals en l¿àmbit de les polítiques d¿habitatge any 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE GIRONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": "es poden presentar a partir del 4 de gener de 2027",
+ "textoFin": "fins al dia 15 de febrer de 2027 (ambdós inclosos)",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 340000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.ddgi.cat/basescast/2025/bases_subvenciones_ayudas_estudios_planes_programas_y_proyectos_locales.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950062",
+ "documentos": [
+  {
+   "id": "1579766",
+   "nombre": "1.Convo_subvencions_locals_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579766"
+  },
+  {
+   "id": "1579765",
+   "nombre": "2._(cast)convocatòria_subvenciones_estudios_politicas_vivienda.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579765"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:20.022Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a ayuntamientos y consejos comarcales para financiar estudios, planes, programas y proyectos locales en el ámbito de las políticas de vivienda. La cuantía máxima es de 10.000 euros y la mínima de 1.500 euros por solicitud, con un presupuesto total de 340.000 euros.",
+  "paraQuien": "Ayuntamientos y consejos comarcales de la provincia de Girona.",
+  "cuantia": "Entre 1.500 y 10.000 euros por solicitud, cubriendo entre el 50% y el 100% de los gastos según el tramo de población.",
+  "plazo": "Del 4 de enero de 2027 al 15 de febrero de 2027.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Ser un ayuntamiento o consejo comarcal.",
+   "Presentar una única solicitud por entidad.",
+   "Realizar la actuación durante el año 2027.",
+   "Obtener una puntuación mínima de 5 puntos en la valoración."
+  ],
+  "tags": [
+   "vivienda",
+   "girona",
+   "ayuntamientos",
+   "subvencion",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:05:46.294Z"
+ },
+ "iaIntentos": 0
+}

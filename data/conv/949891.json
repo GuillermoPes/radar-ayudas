@@ -1,0 +1,71 @@
+{
+ "id": "949891",
+ "slug": "orden-de-11-de-diciembre-de-2026-por-la-que-se-establecen-las-bases-reguladoras-949891",
+ "titulo": "ORDEN de 11 de diciembre de 2026 por la que se establecen las bases reguladoras y se convocan subvenciones para la creación y/o mejora de las infraestructuras, dotaciones, instalaciones y equipamientos vinculados a la prestación de servicios municipales, ",
+ "organo": "CONSELLERÍA DE PRESIDENCIA, JUSTICIA Y DEPORTES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2026-12-24",
+ "finSolicitud": "2027-01-25",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 3500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20261218&ruta=Indice242_es.html&lang=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949891",
+ "documentos": [
+  {
+   "id": "1579373",
+   "nombre": "Texto de la orden con anexos_PR486A_20261218_121742.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579373"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:56.031Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Xunta de Galicia financia la creación, mejora, ampliación o rehabilitación de infraestructuras, dotaciones, instalaciones y equipamientos vinculados a servicios municipales. Está destinada a ayuntamientos gallegos con menos de 30.000 habitantes, de forma individual o mediante gestión compartida. La ayuda cubre hasta el 80% del presupuesto de la obra o equipamiento, con límites específicos por tipo de solicitud.",
+  "paraQuien": "Ayuntamientos de Galicia con menos de 30.000 habitantes, de forma individual o agrupados.",
+  "cuantia": "Financia hasta el 80% del presupuesto con un límite de 40.000 euros para solicitudes individuales y 50.000 euros para conjuntas o de fusión municipal.",
+  "plazo": "Un mes contado a partir del día siguiente al de la publicación de la orden en el Diario Oficial de Galicia.",
+  "finSolicitud": "2027-01-25",
+  "requisitos": [
+   "Tener menos de 30.000 habitantes según el padrón municipal.",
+   "Haber remitido la cuenta general de 2025 al Consejo de Cuentas antes del fin del plazo de presentación.",
+   "Tener plena disponibilidad sobre los terrenos o predios donde se realizarán las actuaciones.",
+   "Acuerdo del ayuntamiento solicitando la subvención y aceptando las condiciones de financiación."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "galicia",
+   "infraestructuras",
+   "servicios municipales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:07:04.485Z"
+ },
+ "iaIntentos": 0
+}

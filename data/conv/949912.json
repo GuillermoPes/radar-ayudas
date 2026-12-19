@@ -1,0 +1,81 @@
+{
+ "id": "949912",
+ "slug": "convocatoria-de-ayudas-sociales-del-ayuntamiento-de-cordoba-en-su-modalidad-de-949912",
+ "titulo": "CONVOCATORIA DE AYUDAS SOCIALES DEL AYUNTAMIENTO DE CÓRDOBA EN SU MODALIDAD DE AYUDAS DE EMERGENCIA SOCIAL 2027",
+ "organo": "AYUNTAMIENTO DE CÓRDOBA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente de su publicación en B.O.P.",
+ "textoFin": "Periodo de solicitud abierto durante todo el año 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES613 - Córdoba"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 1501000.32,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dipucordoba.es/visor-pdf/20-06-2018/BOP-A-2018-2073.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949912",
+ "documentos": [
+  {
+   "id": "1579607",
+   "nombre": "Convocatoria Ayudas Emergencia Social 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579607"
+  },
+  {
+   "id": "1579390",
+   "nombre": "1535-26 Convocatoria Ayudas Emergencia Social 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579390"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:51.025Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Córdoba convoca ayudas sociales de emergencia para personas físicas en situaciones excepcionales, con un presupuesto total de 1.501.000,32 euros. Estas subvenciones de concesión directa están gestionadas por la Delegación de Servicios Sociales. No están dirigidas al desarrollo de actividades económicas.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y se encuentran en circunstancias excepcionales.",
+  "cuantia": "1.501.000,32 € de importe máximo destinado a la convocatoria.",
+  "plazo": "Periodo de solicitud abierto durante todo el año 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Reunir los requisitos establecidos en las Bases reguladoras del Programa de Ayudas Sociales del Ayuntamiento de Córdoba.",
+   "Concertar cita previa con la persona Trabajadora Social en el Centro de Servicios Sociales Comunitarios correspondiente.",
+   "Presentar la solicitud de ayuda conforme al modelo establecido tras la entrevista concertada.",
+   "Justificar la realidad del gasto en el plazo de dos meses desde la percepción de la ayuda."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "córdoba",
+   "emergencia",
+   "social",
+   "subvención",
+   "ayuda"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:12:46.774Z"
+ },
+ "iaIntentos": 0
+}

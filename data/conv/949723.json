@@ -1,0 +1,84 @@
+{
+ "id": "949723",
+ "slug": "ayudas-2027-a-grandes-empresas-para-la-presencia-de-grandes-empresas-en-ferias-949723",
+ "titulo": "Ayudas 2027 a Grandes Empresas para la presencia de grandes empresas en Ferias Internacionales, S/ Resolución de 30 de noviembre de 2026, que la convoca",
+ "organo": "DIRECCIÓN GENERAL DE INTELIGENCIA COMPETITIVA Y COMERCIO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-09-30",
+ "textoInicio": "A partir del día siguiente de la publicación de la convocatoria en DOE",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "46",
+   "nombre": "Comercio al por mayor"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 450000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2025/1850o/25040203.pdf",
+ "urlSede": "https://www.juntaex.es/w/0721225",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949723",
+ "documentos": [
+  {
+   "id": "1579045",
+   "nombre": "Ayudas 2027 a Grandes Empresas para la presencia de grandes empresas en Ferias Internacionales, S/ Resolución de 30 de noviembre de 2026, que la convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579045"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:49.021Z",
+ "ia": {
+  "resumen": "Estas ayudas financian la participación de grandes empresas extremeñas como expositoras en ferias comerciales internacionales para impulsar su presencia en mercados exteriores. La subvención cubre el 60% de los gastos elegibles (o el 75% si han exportado a Estados Unidos), con un límite máximo de 30.000 euros por expediente y un presupuesto total de 450.000 euros.",
+  "paraQuien": "Grandes empresas que ejerzan una actividad económica en Extremadura en sectores de transformación, fabricación, construcción, instalación, producción, comercio al por mayor o servicios.",
+  "cuantia": "Subvención general del 60% de los gastos elegibles (75% si se ha exportado a EE.UU.), con un máximo de 30.000 euros por expediente. Inversión mínima subvencionable de 5.000 euros.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el DOE hasta el 30 de septiembre de 2027 o agotar el crédito.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Tener la consideración de gran empresa.",
+   "Desarrollar actividades de transformación, fabricación, construcción, instalación, producción, comercio al por mayor o servicios en Extremadura.",
+   "Alcanzar una inversión mínima subvencionable de 5.000 euros.",
+   "Cumplir con los requisitos generales de la Ley de Subvenciones de Extremadura."
+  ],
+  "tags": [
+   "internacionalizacion",
+   "ferias",
+   "extremadura",
+   "gran empresa",
+   "subvencion",
+   "comercio exterior"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:09:56.636Z"
+ },
+ "iaIntentos": 0
+}

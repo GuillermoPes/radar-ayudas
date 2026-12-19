@@ -1,0 +1,76 @@
+{
+ "id": "949509",
+ "slug": "subvencio-nominativa-al-consorci-de-les-vies-verdes-per-a-reparacio-dels-danys-949509",
+ "titulo": "Subvenció nominativa al Consorci de les Vies Verdes per a reparació dels danys ocasionats per les pluges d¿octubre de 2026 a les Vies Verdes",
+ "organo": "DIPUTACIÓN PROVINCIAL DE GIRONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-08",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 225000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ddgi.cat/basescast/2023/ordenanza_general_subvenciones_SL_16_1scc.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949509",
+ "documentos": [
+  {
+   "id": "1578528",
+   "nombre": "Ordenança_general_de_subvencions.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578528"
+  },
+  {
+   "id": "1578527",
+   "nombre": "Ordenanza_general_de_subvenciones.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578527"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:55.025Z",
+ "ia": {
+  "resumen": "Esta subvención financia la reparación de los daños causados por las lluvias de octubre de 2026 en las Vies Verdes. Está destinada a personas jurídicas que no desarrollan actividad económica en Girona. El presupuesto total asciende a 225.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "225000 euros",
+  "plazo": "Del 2026-01-01 al 2026-12-08",
+  "finSolicitud": "2026-12-08",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Estar ubicado en Girona",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social",
+   "No encontrarse incurso en prohibiciones para obtener la condición de beneficiario"
+  ],
+  "tags": [
+   "subvencion",
+   "girona",
+   "reparacion",
+   "lluvias",
+   "vies verdes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:15:05.126Z"
+ },
+ "iaIntentos": 0
+}

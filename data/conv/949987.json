@@ -1,0 +1,100 @@
+{
+ "id": "949987",
+ "slug": "xxxix-edicion-del-concurso-de-bilbainadas-2027-949987",
+ "titulo": "XXXIX EDICION DEL CONCURSO DE BILBAINADAS 2027",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "14 de abril de 2027",
+ "textoFin": "1 de junio de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 5270,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949987",
+ "documentos": [
+  {
+   "id": "1579571",
+   "nombre": "Declaración responsable IA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579571"
+  },
+  {
+   "id": "1579568",
+   "nombre": "Declaración responsable (ANEXO II).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579568"
+  },
+  {
+   "id": "1579566",
+   "nombre": "2027_BASES Bilbainadas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579566"
+  },
+  {
+   "id": "1579570",
+   "nombre": "Autorización (ANEXO III).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579570"
+  },
+  {
+   "id": "1579565",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579565"
+  },
+  {
+   "id": "1579564",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579564"
+  },
+  {
+   "id": "1579567",
+   "nombre": "Declaración responsable GENERAL (ANEXO I).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579567"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:33.028Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bilbao financia la creación artística en el ámbito de las bilbaínias para el año 2027. Cuenta con un presupuesto total de 5.270 euros en régimen de concurrencia competitiva. Está dirigida a entidades y personas que cumplan los requisitos de la convocatoria.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "5.270 euros",
+  "plazo": "Del 14 de abril de 2027 al 1 de junio de 2027",
+  "finSolicitud": "2027-06-01",
+  "requisitos": [
+   "Presentar una obra original e inédita.",
+   "No haber generado la obra mediante herramientas de inteligencia artificial generativa que sustituyan la creación intelectual humana.",
+   "Aportar la declaración responsable de autoría y no utilización de inteligencia artificial."
+  ],
+  "tags": [
+   "bilbao",
+   "bilbainadas",
+   "cultura",
+   "creacion",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:11:52.822Z"
+ },
+ "iaIntentos": 0
+}

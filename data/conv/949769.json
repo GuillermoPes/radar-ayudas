@@ -1,0 +1,76 @@
+{
+ "id": "949769",
+ "slug": "subv-2027-a-organizaciones-sindicales-y-empresariales-para-la-realizacion-de-949769",
+ "titulo": "Subv. 2027 a organizaciones sindicales y empresariales para la realización de planes de formación para el desarrollo de funciones relacionadas con el dialogo social y la negociación colectiva, s/ Resolución de 27/11/2026 que convoca",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al de la publicación de la resolución de convocatoria y extracto en el DOE",
+ "textoFin": "15 días hábiles desde día siguiente a la publicación convocatoria y extracto en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.1",
+   "nombre": "Actividades de organizaciones empresariales, profesionales y patronales"
+  },
+  {
+   "codigo": "94.2",
+   "nombre": "Actividades sindicales"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 224000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://doe.juntaex.es/pdfs/doe/2021/2240o/21050195.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949769",
+ "documentos": [
+  {
+   "id": "1579139",
+   "nombre": "Subv_ 2027 a organizaciones sindicales y empresariales para la realización de planes de formación para el desarrollo de funciones relacionadas con el dialogo social y la negociación colectiva, s/ Resolución de 27/11/2026 que convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579139"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:30.027Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar planes de formación para la capacitación en diálogo social y negociación colectiva en Extremadura. El presupuesto total es de 280.000 euros distribuidos en dos anualidades para organizaciones sindicales y empresariales.",
+  "paraQuien": "Organizaciones sindicales y empresariales de Extremadura, así como fundaciones constituidas por estas.",
+  "cuantia": "280.000,00 euros",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación de la convocatoria en el DOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el correspondiente registro con carácter previo a la presentación de la solicitud.",
+   "Hallarse al corriente en el cumplimiento de obligaciones fiscales y tributarias con el Estado, Seguridad Social y Hacienda autonómica.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley de Subvenciones de Extremadura.",
+   "No haber sido sancionado mediante resolución firme por infracción grave o muy grave en materia de formación profesional para el empleo."
+  ],
+  "tags": [
+   "formación",
+   "diálogo social",
+   "negociación colectiva",
+   "extremadura",
+   "empleo",
+   "sindicatos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:14:15.308Z"
+ },
+ "iaIntentos": 0
+}

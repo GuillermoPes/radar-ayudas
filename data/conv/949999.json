@@ -1,0 +1,100 @@
+{
+ "id": "949999",
+ "slug": "premio-de-poesia-blas-de-otero-angela-figuera-2027-949999",
+ "titulo": "PREMIO DE POESIA BLAS DE OTERO-ANGELA FIGUERA 2027",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-03-15",
+ "finSolicitud": "2027-05-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 11000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949999",
+ "documentos": [
+  {
+   "id": "1579670",
+   "nombre": "Declaración responsable GENERAL (ANEXO I).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579670"
+  },
+  {
+   "id": "1579668",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579668"
+  },
+  {
+   "id": "1579669",
+   "nombre": "2027_BASES - Blas de Otero - Ángela Figuera.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579669"
+  },
+  {
+   "id": "1579673",
+   "nombre": "Declaración responsable IA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579673"
+  },
+  {
+   "id": "1579671",
+   "nombre": "Declaración responsable (ANEXO II).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579671"
+  },
+  {
+   "id": "1579672",
+   "nombre": "Autorización (ANEXO III).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579672"
+  },
+  {
+   "id": "1579667",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579667"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:26.019Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bilbao financia el Premio de Poesía Blas de Otero-Ángela Figuera 2027. Va dirigida a personas jurídicas que no desarrollan actividad económica en el sector de la creación artística. El presupuesto total es de 11.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica dedicadas a la creación artística.",
+  "cuantia": "11.000 euros",
+  "plazo": "Del 15 de marzo de 2027 al 30 de mayo de 2027",
+  "finSolicitud": "2027-05-30",
+  "requisitos": [
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario previstas en el artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Cumplir con las obligaciones del artículo 23.2 del Decreto Legislativo 1/2023 para la igualdad de mujeres y hombres.",
+   "No oponerse a las verificaciones del Ayuntamiento de Bilbao sobre deudas pendientes."
+  ],
+  "tags": [
+   "poesia",
+   "bilbao",
+   "cultura",
+   "premios",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:05:58.144Z"
+ },
+ "iaIntentos": 0
+}

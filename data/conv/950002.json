@@ -1,0 +1,76 @@
+{
+ "id": "950002",
+ "slug": "anuncio-950002",
+ "titulo": "ANUNCIO",
+ "organo": "AYUNTAMIENTO DE XERMADE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2026-12-16",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES112 - Lugo"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 225,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://concelloxermade.sedelectronica.es/info.0",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950002",
+ "documentos": [
+  {
+   "id": "1579656",
+   "nombre": "20261218_Comunicación_Anuncio BNS galego.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579656"
+  },
+  {
+   "id": "1579655",
+   "nombre": "20261218_Comunicación_Anuncio BNS castelán.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579655"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:25.020Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Xermade financia la adquisición de lotes de libros por un importe total de 225 euros para el certamen de poesía infantil Nadal 2026. Está dirigida a personas físicas que no desarrollan actividad económica y busca premiar obras literarias infantiles en gallego. Los premiados reciben un diploma acreditativo y un lote de libros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica (niños y jóvenes de hasta 16 años).",
+  "cuantia": "225,00 euros destinados a la adquisición de lotes de libros para los premios.",
+  "plazo": "Hasta el 22 de diciembre de 2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Tener una edad de hasta 16 años.",
+   "Presentar un poema redactado en gallego sobre la temática navideña.",
+   "Extensión máxima de un folio por una sola cara, escrito a ordenador o a mano con bolígrafo.",
+   "Entregar la solicitud y el trabajo en la Biblioteca Pública Municipal de Xermade."
+  ],
+  "tags": [
+   "poesia",
+   "infantil",
+   "xermade",
+   "cultura",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:05:53.683Z"
+ },
+ "iaIntentos": 0
+}

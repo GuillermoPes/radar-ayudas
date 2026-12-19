@@ -1,0 +1,78 @@
+{
+ "id": "949953",
+ "slug": "convocatoria-de-ayudas-sociales-del-ayuntamiento-de-cordoba-en-su-modalidad-de-949953",
+ "titulo": "CONVOCATORIA DE AYUDAS SOCIALES DEL AYUNTAMIENTO DE CÓRDOBA EN SU MODALIDAD DE AYUDAS ECONÓMICAS FAMILIARES 2027",
+ "organo": "AYUNTAMIENTO DE CÓRDOBA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente de su publicación en BOP",
+ "textoFin": "Periodo de solicitud abierto durante todo el año 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES613 - Córdoba"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dipucordoba.es/visor-pdf/20-06-2018/BOP-A-2018-2073.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949953",
+ "documentos": [
+  {
+   "id": "1579480",
+   "nombre": "Convocatoria AEF 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579480"
+  },
+  {
+   "id": "1579470",
+   "nombre": "1534-26 Convocatoria Ayudas Económicas Familiares 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579470"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:41.027Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Córdoba convoca ayudas sociales en la modalidad de ayudas económicas familiares para el año 2027. Financia necesidades básicas mediante un importe máximo inicial de 500.000 euros destinado a personas físicas que cumplan los requisitos establecidos.",
+  "paraQuien": "Personas físicas residentes en el municipio de Córdoba que reúnan los requisitos específicos.",
+  "cuantia": "500.000 euros de importe máximo inicial.",
+  "plazo": "Durante todo el año 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Estar empadronado y ser residente en el municipio de Córdoba.",
+   "Reunir las condiciones específicas establecidas en el Programa de Ayudas Sociales."
+  ],
+  "tags": [
+   "ayudas sociales",
+   "córdoba",
+   "familiares",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:12:30.371Z"
+ },
+ "iaIntentos": 0
+}

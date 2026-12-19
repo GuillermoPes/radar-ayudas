@@ -1,0 +1,71 @@
+{
+ "id": "949752",
+ "slug": "subvencion-2027-entidades-privadas-sin-fin-de-lucro-para-desarrollo-de-programas-949752",
+ "titulo": "Subvención 2027 entidades privadas sin fin de lucro para desarrollo de programas de atención a personas con trastorno mental grave convocadas por Resolución de 18 de diciembre de 2026",
+ "organo": "SERVICIO EXTREMEÑO DE PROMOCIÓN DE LA AUTONOMÍA Y ATENCIÓN A LA DEPENDENCIA  (SEPAD)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación de la convocatoria en el DOE",
+ "textoFin": "Diez días hábiles contados a partir del día siguiente a la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88",
+   "nombre": "Actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 1500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2023/1090o/23050150.pdf",
+ "urlSede": "https://www.juntaex.es/w/0669523",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949752",
+ "documentos": [
+  {
+   "id": "1579097",
+   "nombre": "Subvención 2027 entidades privadas sin fin de lucro para desarrollo de programas de atención a personas con trastorno mental grave convocadas por Resolución de 18 de diciembre.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579097"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:37.019Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de atención a personas con trastorno mental grave o enfermedad mental grave en Extremadura. Está dirigida a entidades privadas sin fines de lucro para modalidades como apoyo residencial, integración laboral y social, y sensibilización. El presupuesto total asciende a 1.500.000 euros.",
+  "paraQuien": "Entidades privadas sin fin de lucro en Extremadura con atención a personas con trastorno mental grave como finalidad principal.",
+  "cuantia": "Hasta 1.500.000 euros en total, con límites según la modalidad (ej. Apoyo Residencial hasta 62.972 euros, Integración Laboral hasta 94.457 euros).",
+  "plazo": "Diez días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como entidad privada sin ánimo de lucro en Extremadura.",
+   "Incluir en los estatutos la atención a personas con trastorno mental grave como finalidad principal.",
+   "Presentar proyecto técnico detallado y presupuesto adaptado.",
+   "Cumplir con los requisitos mínimos de recursos humanos y ratios según la modalidad."
+  ],
+  "tags": [
+   "salud mental",
+   "extremadura",
+   "subvencion",
+   "servicios sociales",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:14:38.677Z"
+ },
+ "iaIntentos": 0
+}

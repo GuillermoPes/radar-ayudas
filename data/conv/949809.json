@@ -1,0 +1,69 @@
+{
+ "id": "949809",
+ "slug": "subvencion-ii-jornadas-de-ecoturismo-en-sepulveda-segovia-949809",
+ "titulo": "SUBVENCION II JORNADAS DE ECOTURISMO EN SEPULVEDA(SEGOVIA)",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 700,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://prodestur.sedelectronica.es/info.0",
+ "urlSede": "https://prodestur.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949809",
+ "documentos": [
+  {
+   "id": "1579208",
+   "nombre": "[CONVENIO ECOTURISMO 26].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579208"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:23.022Z",
+ "ia": {
+  "resumen": "Esta subvención de concesión directa financia los gastos de las II Jornadas de Ecoturismo celebradas en Sepúlveda. Está destinada a la entidad beneficiaria designada para fomentar el ecoturismo y la promoción turística en la comarca del Nordeste de Segovia. El importe asciende a 700 euros.",
+  "paraQuien": "Centro de Iniciativas Turísticas Ecoturismo del Nordeste de Segovia.",
+  "cuantia": "700 euros",
+  "plazo": "Hasta el 31 de octubre de 2026 para la presentación de la justificación.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Realizar la actividad subvencionada y presentar la justificación en plazo.",
+   "Incluir el logotipo de Prodestur Segovia en los materiales gráficos y de difusión."
+  ],
+  "tags": [
+   "ecoturismo",
+   "segovia",
+   "turismo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:08:51.502Z"
+ },
+ "iaIntentos": 0
+}

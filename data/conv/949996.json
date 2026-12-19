@@ -1,0 +1,102 @@
+{
+ "id": "949996",
+ "slug": "xxx-certamen-de-teatro-escolar-2027-949996",
+ "titulo": "XXX CERTAMEN DE TEATRO ESCOLAR 2027",
+ "organo": "AYUNTAMIENTO DE BILBAO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "el día siguiente al de su publicación en BOB",
+ "textoFin": "12/03/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 8000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+ "urlSede": "www.bilbao.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949996",
+ "documentos": [
+  {
+   "id": "1579613",
+   "nombre": "Declaración responsable GENERAL (ANEXO I).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579613"
+  },
+  {
+   "id": "1579614",
+   "nombre": "Declaración responsable (ANEXO II).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579614"
+  },
+  {
+   "id": "1579612",
+   "nombre": "2027_BASES Teatro Escolar-Eskola arteko antzerkia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579612"
+  },
+  {
+   "id": "1579616",
+   "nombre": "Declaración responsable IA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579616"
+  },
+  {
+   "id": "1579615",
+   "nombre": "Autorización (ANEXO III).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579615"
+  },
+  {
+   "id": "1579611",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579611"
+  },
+  {
+   "id": "1579610",
+   "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579610"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:28.022Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Bilbao financia actividades de creación artística y artes escénicas en régimen de concurrencia competitiva. Cuenta con un presupuesto total de 8.000 euros destinado a personas jurídicas que no desarrollan actividad económica. El plazo de presentación de solicitudes finaliza el 12 de marzo de 2027.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "8.000 euros de presupuesto total.",
+  "plazo": "Hasta el 12 de marzo de 2027.",
+  "finSolicitud": "2027-03-12",
+  "requisitos": [
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley 38/2003 General de Subvenciones.",
+   "Cumplir con la normativa de igualdad de mujeres y hombres.",
+   "No oponerse a las verificaciones de deudas pendientes con el Ayuntamiento de Bilbao.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "teatro",
+   "bilbao",
+   "ayuntamiento",
+   "subvencion",
+   "artes escenicas",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:11:37.989Z"
+ },
+ "iaIntentos": 0
+}

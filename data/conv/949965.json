@@ -1,0 +1,76 @@
+{
+ "id": "949965",
+ "slug": "subvenciones-de-apoyo-a-los-transportistas-para-adaptacion-de-sus-vehiculos-949965",
+ "titulo": "Subvenciones de apoyo a los transportistas para adaptación de sus vehículos",
+ "organo": "AYUNTAMIENTO DE VILLAVICIOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-28",
+ "textoInicio": "PUBLICACION DE ANUNCIO EN EL BOPA",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES120 - Asturias"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 6000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://miprincipado.asturias.es/bopa/2026/09/03/2026-07158.pdf",
+ "urlSede": "WWW.VILLAVICIOSA.ES",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949965",
+ "documentos": [
+  {
+   "id": "1579514",
+   "nombre": "Aprueba convocatoria subvenciones taxi adaptado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579514"
+  },
+  {
+   "id": "1579512",
+   "nombre": "convocatoria subvenciones taxi adaptado 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579512"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:39.741Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Villaviciosa financia la adaptación de vehículos del sector del taxi para el transporte de personas con movilidad reducida. Cuenta con un presupuesto total de 6.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Transportistas y PYMES del sector del taxi en el concejo de Villaviciosa.",
+  "cuantia": "6.000 euros de presupuesto total para la convocatoria.",
+  "plazo": "Hasta el 28 de diciembre de 2026.",
+  "finSolicitud": "2026-12-28",
+  "requisitos": [
+   "Pertenecer al sector del taxi del concejo de Villaviciosa",
+   "Adaptar el vehículo para el transporte de personas con movilidad reducida",
+   "Cumplir con las bases reguladoras de la convocatoria"
+  ],
+  "tags": [
+   "transporte",
+   "taxi",
+   "movilidad reducida",
+   "villaviciosa",
+   "asturias",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:06:10.274Z"
+ },
+ "iaIntentos": 0
+}

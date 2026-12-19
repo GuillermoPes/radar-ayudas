@@ -1,0 +1,72 @@
+{
+ "id": "949949",
+ "slug": "bases-reguladoras-y-convocatoria-del-sorteo-de-bonos-de-consumo-local-con-motivo-949949",
+ "titulo": "Bases reguladoras y Convocatoria del sorteo de bonos de consumo local con motivo de la campaña de Navidad «VILLANAVIDAD 2026»",
+ "organo": "AYUNTAMIENTO VILLAFRANCA DE LOS BARROS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2026-12-04",
+ "finSolicitud": "2027-01-02",
+ "textoInicio": "4 diciembre 2026",
+ "textoFin": "2 enero 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  }
+ ],
+ "regiones": [
+  "ES431 - Badajoz"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 12351.85,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.villafrancadelosbarros.es/portal/noEstatica.do?opc_id=268&ent_id=49&idioma=1",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949949",
+ "documentos": [
+  {
+   "id": "1579462",
+   "nombre": "CERTIFICADO DE APROBACION BASES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579462"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:43.019Z",
+ "ia": {
+  "resumen": "Ayuntamiento de Villafranca de los Barros convoca un sorteo de bonos de consumo local para incentivar las compras navideñas en comercios, servicios y hostelería adheridos. La dotación máxima es de 12.351,85 euros distribuidos en 153 bonos gratuitos para los clientes.",
+  "paraQuien": "Establecimientos comerciales, de servicios y hostelería de Villafranca de los Barros.",
+  "cuantia": "12.351,85 euros en total, con bonos de 50, 100, 500 y 1.000 euros.",
+  "plazo": "Del 4 de diciembre de 2026 al 2 de enero de 2027.",
+  "finSolicitud": "2027-01-02",
+  "requisitos": [
+   "Estar ubicado en Villafranca de los Barros.",
+   "Pertenecer a los sectores de comercio, servicios u hostelería.",
+   "Haberse adherido previamente a la campaña Villanavidad 2026.",
+   "Entregar papeletas de participación a clientes por compras superiores a 10 euros."
+  ],
+  "tags": [
+   "comercio",
+   "hostelería",
+   "bonos consumo",
+   "navidad",
+   "ayuntamiento",
+   "badajoz"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:06:32.666Z"
+ },
+ "iaIntentos": 0
+}

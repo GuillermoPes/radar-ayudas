@@ -1,0 +1,71 @@
+{
+ "id": "949712",
+ "slug": "convocatoria-prestaciones-sociales-economicas-individualizadas-en-materia-de-949712",
+ "titulo": "CONVOCATORIA PRESTACIONES SOCIALES ECONÓMICAS INDIVIDUALIZADAS EN MATERIA DE SERVICIOS SOCIALES 2027",
+ "organo": "AYUNTAMIENTO DE BÉTERA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-10-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.betera.es/va",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949712",
+ "documentos": [
+  {
+   "id": "1579005",
+   "nombre": "Decreto 2992-2026 de 16-12-26 aprobación convocatoria PEIS 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579005"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:50.021Z",
+ "ia": {
+  "resumen": "Convocatoria de prestaciones sociales económicas individualizadas del Ayuntamiento de Bétera para prevenir situaciones de riesgo o exclusión social y atender necesidades básicas. Va dirigida a personas físicas que no desarrollan actividad económica en el municipio. Cuenta con un presupuesto total de 200.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "Presupuesto total de 200.000 euros (cuantías variables según el tipo de ayuda y los módulos económicos aplicables).",
+  "plazo": "Del 1 de enero de 2027 hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Cumplir con los límites de ingresos de la unidad familiar establecidos según el IPREM.",
+   "Estar empadronado y cumplir los requisitos específicos de la Ordenanza reguladora.",
+   "Acreditar la situación de necesidad o emergencia social."
+  ],
+  "tags": [
+   "ayuntamiento de bétera",
+   "servicios sociales",
+   "emergencia social",
+   "ayudas económicas",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:10:04.708Z"
+ },
+ "iaIntentos": 0
+}

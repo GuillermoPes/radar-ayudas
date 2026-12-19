@@ -5,7 +5,7 @@
  "organo": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-16",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-19",
  "finSolicitud": "2026-12-30",
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": null,
@@ -40,22 +40,22 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949031",
  "documentos": [
   {
-   "id": "1577217",
+   "id": "1579011",
    "nombre": "RESOLUCIÓ DE PROMOCIÓ DE VINS.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577217"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579011"
   },
   {
-   "id": "1577216",
+   "id": "1579010",
    "nombre": "RESOLUCIÓN PROMOCIÓN DE VINOS.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577216"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579010"
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:56.691Z",
  "ia": {
-  "resumen": "Esta subvención financia acciones de promoción y comunicación de productos vinícolas en mercados de terceros países para mejorar la competitividad del sector. Está dirigida a empresas y autónomos del sector vitivinícola en Cataluña. Cuenta con un presupuesto total de 8.000.000 de euros.",
-  "paraQuien": "Empresas y personas físicas que desarrollan actividad económica en el sector vitivinícola en Cataluña.",
-  "cuantia": "La cuantía máxima por beneficiario no puede superar el 5% del presupuesto destinat a la intervención de promoción.",
-  "plazo": "Desde el día siguiente de la publicación de la convocatoria hasta el 30 de diciembre de 2026.",
+  "resumen": "Ayudas dirigidas a financiar actividades de promoción y comunicación de productos vinícolas en mercados de terceros países para la campaña 2027-2028. El objetivo es mejorar la competitividad y abrir nuevos mercados exteriores para las empresas del sector. El presupuesto total de la convocatoria es de 8.000.000 de euros.",
+  "paraQuien": "Grandes empresas, pymes y personas físicas que desarrollan actividad económica en el sector de fabricación de bebidas en Cataluña.",
+  "cuantia": "8.000.000 de euros (2.000.000 de euros para el año 2027 y 6.000.000 de euros para el año 2028), con un límite máximo por beneficiario del 5% del presupuesto de la intervención para empresas vinícolas.",
+  "plazo": "Del 19 de diciembre de 2026 al 30 de diciembre de 2026.",
   "finSolicitud": "2026-12-30",
   "requisitos": [
    "Cumplir los requisitos establecidos en el artículo 60 del Real Decreto 905/2022.",
@@ -64,14 +64,15 @@
   ],
   "tags": [
    "vino",
-   "promocion",
+   "promocion exterior",
    "cataluña",
-   "exportacion",
-   "subvencion"
+   "subvencion",
+   "pac",
+   "bebidas"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-16T21:20:21.910Z"
+  "generadoEn": "2026-12-19T11:10:34.654Z"
  },
  "iaIntentos": 0
 }

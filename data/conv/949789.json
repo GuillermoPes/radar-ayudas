@@ -1,0 +1,76 @@
+{
+ "id": "949789",
+ "slug": "bases-reguladoras-de-subvenciones-para-el-programa-auzo-taxi-para-el-ano-2027-949789",
+ "titulo": "BASES REGULADORAS DE SUBVENCIONES PARA EL PROGRAMA AUZO-TAXI PARA EL AÑO 2027",
+ "organo": "AYUNTAMIENTO DE BEASAIN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación en el BOG",
+ "textoFin": "31/12/2027 o hasta que se termine la partida",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 6000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.beasain.eus/es/dirulaguntzen-plan-estrategikoa-2/7351-plan-estrategico-de-subvenciones-2026-2028",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949789",
+ "documentos": [
+  {
+   "id": "1579166",
+   "nombre": "Auzotaxi oinarriak.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579166"
+  },
+  {
+   "id": "1579165",
+   "nombre": "Auzotaxi oinarriak.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579165"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:26.026Z",
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Beasain dirigidas a autónomos y pymes bajo el programa Auzo-Taxi para el año 2027. Cuenta con un presupuesto total de 6.000 euros para financiar actividades del sector de servicios en Gipuzkoa.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector de otros servicios en Gipuzkoa.",
+  "cuantia": "6000 euros",
+  "plazo": "Desde el día siguiente a la publicación en el BOG hasta el 31/12/2027 o agotar presupuesto.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Ser PYME o persona física que desarrolla actividad económica",
+   "Pertenecer al sector de otros servicios",
+   "Desarrollar la actividad en Gipuzkoa"
+  ],
+  "tags": [
+   "taxi",
+   "beasain",
+   "ayudas",
+   "autonomos",
+   "pyme",
+   "transporte"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:13:56.644Z"
+ },
+ "iaIntentos": 0
+}

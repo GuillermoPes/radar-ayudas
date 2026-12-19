@@ -1,0 +1,70 @@
+{
+ "id": "949018",
+ "slug": "ayudas-a-deportistas-federados-de-saucedilla-2026-949018",
+ "titulo": "Ayudas a deportistas federados de Saucedilla 2026",
+ "organo": "AYUNTAMIENTO DE SAUCEDILLA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-16",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente al de la publicación del extracto de la convocatoria en el BOP de Cáceres",
+ "textoFin": "Diez días hábiles contados desde el día siguiente al de la publicación en el BOP de Cáceres",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 6000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dip-caceres.es/bop/index.html",
+ "urlSede": "https://saucedilla.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949018",
+ "documentos": [
+  {
+   "id": "1577113",
+   "nombre": "20261215_Resolución_Decreto_Resolución Alcaldía para la regularización del expediente.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577113"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:58.026Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Saucedilla convoca ayudas destinadas a deportistas federados para financiar el coste de sus licencias federativas del año 2026. El presupuesto total asciende a 6.000 euros y se concede en régimen de concurrencia competitiva.",
+  "paraQuien": "Deportistas federados empadronados en Saucedilla.",
+  "cuantia": "Máximo la cuota federativa anual correspondiente a 2026 (límite presupuestario global de 6.000 euros).",
+  "plazo": "Diez días hábiles contados desde el día siguiente al de la publicación en el BOP de Cáceres.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el término municipal de Saucedilla al menos seis meses antes de la aprobación de la convocatoria.",
+   "Estar federado en una federación deportiva en la fecha de la publicación de la convocatoria.",
+   "No tener deudas pendientes con el Ayuntamiento de Saucedilla, Hacienda y la Seguridad Social."
+  ],
+  "tags": [
+   "deportistas",
+   "saucedilla",
+   "subvencion",
+   "federados",
+   "deporte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:15:08.692Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,76 @@
+{
+ "id": "949774",
+ "slug": "acuerdo-de-la-junta-comarcal-de-gobierno-del-consejo-comarcal-del-alt-camp-de-25-949774",
+ "titulo": "Acuerdo de la Junta Comarcal de Gobierno del Consejo Comarcal del Alt Camp, de 25 de noviembre de 2026, por el que se aprueba la convocatoria de ayudas individuales de transporte para personas con discapacidad que queden fuera de las rutas",
+ "organo": "CONSELL COMARCAL DE ALT CAMP",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2026-12-14",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 6000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dipta.cat/bopt/web/anunci/336426/bases-que-regulen-el-procediment-de-concessio-de-subvencions-individuals-de-transport-per-a-persones-amb-discapacitat-que-quedin-fora-de-les-rutes-de-transport-adaptat-organitzades-pel-consell-comarcal-text-apr",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949774",
+ "documentos": [
+  {
+   "id": "1579111",
+   "nombre": "Acord_2_8100170005_2026_0004193.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579111"
+  },
+  {
+   "id": "1579110",
+   "nombre": "Acord_2_8100170005_2026_0004193.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579110"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:28.020Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas individuales de transporte para personas con discapacidad que quedan fuera de las rutas de transportes adaptados organizadas por el Consell Comarcal de l'Alt Camp. El importe total de la subvención es de 6.000,00 euros y está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, en concreto personas con discapacidad con problemas de movilidad en la comarca de l'Alt Camp.",
+  "cuantia": "Se calcula multiplicando la distancia en kilómetros desde el domicilio hasta el centro de destino por 0,19 euros por kilómetro y por el número de días de asistencia acreditados, con un máximo de dos trayectos diarios.",
+  "plazo": "Del 1 de diciembre de 2026 hasta el 14 de diciembre de 2026.",
+  "finSolicitud": "2026-12-14",
+  "requisitos": [
+   "Ser mayor de 18 años y estar empadronado en una población de la comarca de l'Alt Camp.",
+   "No haber obtenido plaza en el servicio de transportes adaptado que presta el Consell Comarcal.",
+   "Tener reconocida la condición de persona con discapacidad mediante certificado del ICASS y tener reconocido el barem de movilidad reducida y/o el de acompañante.",
+   "Tener plaza reconecuda para asistir en un servicio social especializado de la red pública y no percibir otras ayudas por el mismo concepto."
+  ],
+  "tags": [
+   "discapacidad",
+   "transporte",
+   "alt camp",
+   "ayudas sociales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:14:05.119Z"
+ },
+ "iaIntentos": 0
+}

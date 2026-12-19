@@ -1,0 +1,72 @@
+{
+ "id": "949641",
+ "slug": "resolucion-r0000142768-de-16-12-2026-por-la-que-se-aprueba-la-concesion-directa-949641",
+ "titulo": "Resolución R0000142768 de 16/12/2026 por la que se aprueba la Concesión directa no nominativa de subvención para la ejecución del proyecto \"Los residuos textiles y calzado: preparación para la reutilización y el reciclaje. Equipamiento para valorizar\"",
+ "organo": "CABILDO INSULAR DE TENERIFE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-17",
+ "inicioSolicitud": "2026-12-16",
+ "finSolicitud": "2026-12-19",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES709 - Tenerife"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 500000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.tenerife.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949641",
+ "documentos": [
+  {
+   "id": "1578807",
+   "nombre": "R0000142768 16-12-2026 Concesión Subvención para equipamiento valoriz- E2026005674.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578807"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:54.028Z",
+ "ia": {
+  "resumen": "Esta subvención directa financia la ejecución del proyecto de tratamiento y valorización de residuos textiles y calzado en Tenerife. Está destinada a la Fundación ATARETACO para la adquisición e instalación de equipamiento industrial. El importe total asciende a 500.000 euros.",
+  "paraQuien": "Fundación Canaria para la Formación Integral e Inserción Socio-laboral ATARETACO",
+  "cuantia": "500.000 euros",
+  "plazo": "Hasta el 31 de octubre de 2027",
+  "finSolicitud": "2026-12-19",
+  "requisitos": [
+   "Estar al corriente con las obligaciones tributarias y de Seguridad Social",
+   "Estar inscrito en el registro de fundaciones de Canarias",
+   "No incurrir en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones",
+   "Disponer de contabilidad y libros auditados según la legislación mercantil"
+  ],
+  "tags": [
+   "subvencion",
+   "residuos",
+   "textil",
+   "reciclaje",
+   "tenerife",
+   "economia circular"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:10:20.813Z"
+ },
+ "iaIntentos": 0
+}

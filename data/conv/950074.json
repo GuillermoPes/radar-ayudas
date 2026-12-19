@@ -1,0 +1,76 @@
+{
+ "id": "950074",
+ "slug": "convocatoria-anticipada-de-subvencions-als-ajuntaments-per-a-inversions-en-950074",
+ "titulo": "Convocatòria anticipada de subvencions als ajuntaments per a inversions en habitatges destinats a polítiques socials, any 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE GIRONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": "a partir del 4 de gener de 2027",
+ "textoFin": "2027 i fins al dia 15 de febrer de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1275000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ddgi.cat/basescast/2026/Bases_ayuntamientos_inversiones_vivienda_politicas_sociales.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950074",
+ "documentos": [
+  {
+   "id": "1579804",
+   "nombre": "1._convocatòria_subvencions_ajuntaments_inversions_habitatges_socials_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579804"
+  },
+  {
+   "id": "1579803",
+   "nombre": "1.2._Convocatòria_castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579803"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:13.033Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entes locales y mancomunidades para financiar inversiones en viviendas de propiedad municipal o cedidas destinadas a políticas sociales. El presupuesto total asciende a 1.275.000,00 euros. Las ayudas cubren un porcentaje de la inversión según el tramo de población.",
+  "paraQuien": "Ens locals municipals i mancomunitats de municipis de la província de Girona.",
+  "cuantia": "Máximo de 25.000 € por vivienda municipal y 10.000 € para viviendas cedidas (mínimo de 2.500 € en ambos casos).",
+  "plazo": "Del 4 de gener de 2027 fins al dia 15 de febrer de 2027",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Destinar las inversiones a viviendas de propiedad municipal o cedidas para políticas sociales.",
+   "Presentar un máximo de cinco viviendas o actuaciones agrupadas por municipio y convocatoria.",
+   "Obtener una puntuación mínima de 10 puntos en los criterios de valoración.",
+   "Firmar digitalmente las solicitudes a través del Portal de subvenciones de la Diputació de Girona."
+  ],
+  "tags": [
+   "vivienda social",
+   "girona",
+   "ayuntamientos",
+   "inversión",
+   "eficiencia energética"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:05:21.650Z"
+ },
+ "iaIntentos": 0
+}

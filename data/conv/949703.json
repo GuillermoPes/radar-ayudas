@@ -1,0 +1,77 @@
+{
+ "id": "949703",
+ "slug": "concesion-de-subvenciones-destinadas-a-financiar-actividades-de-cultura-popular-949703",
+ "titulo": "CONCESIÓN DE SUBVENCIONES DESTINADAS A FINANCIAR ACTIVIDADES DE CULTURA POPULAR Y TRADICIONAL A REALIZAR DENTRO DE LA DEMARCACIÓN DE LA DIPUTACIÓN DE BARCELONA DURANTE EL AÑO 2027, ORGANIZADAS POR ENTIDADES CULTURALES SIN ÁNIMO DE LUCRO",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-15",
+ "textoInicio": "Al día siguiente de la fecha de publicación del extracto de la presente convocatoria en BOPB",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 475000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diba.cat/documents/446885/0/Ordenan%C3%A7a+General+Subvencions+17.pdf/01e71b5c-561b-4c94-a7a9-584247c623e5",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949703",
+ "documentos": [
+  {
+   "id": "1578987",
+   "nombre": "Bases específiques Entitats Cultura Popular 2027 - Català.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578987"
+  },
+  {
+   "id": "1578986",
+   "nombre": "bases específiques entitats cultura popular 2027-castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578986"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:52.023Z",
+ "ia": {
+  "resumen": "Subvenciones destinadas a financiar actividades de cultura popular y tradicional organizadas por entidades culturales sin ánimo de lucro dentro de la demarcación de la Diputación de Barcelona durante el año 2027. El presupuesto total es de 475.000 euros y cubre hasta el 50% del coste total del proyecto con un límite máximo de 5.000 euros por ayuda.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro y sociedades cooperativas de carácter cultural con sede en la provincia de Barcelona.",
+  "cuantia": "Máximo 5.000 euros por proyecto, sin superar el 50% del coste total de la actividad.",
+  "plazo": "Hasta el 15 de febrero de 2027.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Tener la sede social o delegación permanente en la demarcación de Barcelona.",
+   "Estar legalmente constituida como entidad sin ánimo de lucro de carácter cultural o sociedad cooperativa bajo la normativa aplicable.",
+   "Presentar una única solicitud que incluya un proyecto con un coste total de actuación superior a 1.000 euros.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cultura popular",
+   "subvencion",
+   "barcelona",
+   "tradicion",
+   "entidades sin animo de lucro",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:10:15.538Z"
+ },
+ "iaIntentos": 0
+}

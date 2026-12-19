@@ -1,0 +1,76 @@
+{
+ "id": "950071",
+ "slug": "convocatoria-anticipada-de-subvencions-a-ajuntaments-i-consells-comarcals-per-a-950071",
+ "titulo": "Convocatòria anticipada de subvencions a ajuntaments i consells comarcals per a la compra de material per contribuir a la lluita contra la pobresa energètica ¿ any 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE GIRONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": "es poden presentar a partir del dia 4 de gener de 2027",
+ "textoFin": "fins el dia 15 de febrerde 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.ddgi.cat/basescast/2025/bases_subvenciones_compra_material_lucha_pobreza_energetica.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950071",
+ "documentos": [
+  {
+   "id": "1579799",
+   "nombre": "1._convo_subvencions_compra_material_lluita_pobresa_energètica_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579799"
+  },
+  {
+   "id": "1579798",
+   "nombre": "2._(cast)convocatòria_subvencions_compra_material_pobresa_energètica_822069105_(CAST)_T_28_11_27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579798"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:15.027Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a ayuntamientos y consejos comarcales de la provincia de Girona para financiar la compra de material destinado a combatir la pobreza energética. El presupuesto total asciende a 50.000 euros, con cuantías por solicitud que varían entre 1.500 y 10.000 euros.",
+  "paraQuien": "Ayuntamientos y consejos comarcales de la demarcación de Girona.",
+  "cuantia": "Entre 1.500 euros y 10.000 euros por solicitud.",
+  "plazo": "Del 4 de enero de 2027 al 15 de febrero de 2027.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Ser un ayuntamiento o consejo comarcal de la demarcación de Girona.",
+   "Presentar una única solicitud por entidad a través del Portal de subvenciones de la Diputació de Girona.",
+   "Obtener una puntuación mínima de 3 puntos en los criterios de valoración de necesidades de los usuarios y de los habitatges.",
+   "Justificar las acciones subvencionadas antes del 30 de noviembre de 2027."
+  ],
+  "tags": [
+   "pobreza energética",
+   "girona",
+   "ayuntamientos",
+   "subvención",
+   "eficiencia energética"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:05:33.091Z"
+ },
+ "iaIntentos": 0
+}

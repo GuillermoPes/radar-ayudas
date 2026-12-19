@@ -1,0 +1,82 @@
+{
+ "id": "949915",
+ "slug": "convocatoria-de-ayudas-sociales-individuales-destinadas-a-proporcionar-mediante-949915",
+ "titulo": "Convocatoria de ayudas sociales individuales destinadas a proporcionar mediante la utilización de Bonotaxi, un medio alternativo  de transporte adaptado a personas afectadas por graves dificultades de acceso al transporte colectivo durante el año 2027",
+ "organo": "AYUNTAMIENTO DE BERRIOZAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-10-15",
+ "textoInicio": "Desde el día siguiente de la publicación en BON",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES220 - Navarra"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 8000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bon.navarra.es/es/",
+ "urlSede": "https://sedeelectronica.berriozar.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949915",
+ "documentos": [
+  {
+   "id": "1579419",
+   "nombre": "BASES CONVOCATORIA BERRIOZAR 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579419"
+  },
+  {
+   "id": "1579422",
+   "nombre": "bonotaxi_eskaera.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579422"
+  },
+  {
+   "id": "1579421",
+   "nombre": "BASES CONVOCATORIA BERRIOZAR 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579421"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:50.029Z",
+ "ia": {
+  "resumen": "Ayuda económica en forma de tarjeta Bono Taxi destinada a personas con discapacidad y dificultades de acceso al transporte colectivo en Berriozar. Financia los desplazamientos urbanos e interurbanos con una ayuda mínima mensual de 40 euros por persona. El presupuesto total máximo asciende a 8.000 euros.",
+  "paraQuien": "Personas físicas empadronadas en Berriozar con discapacidad igual o superior al 33% y dificultades graves de acceso al transporte colectivo.",
+  "cuantia": "Ayuda individual mensual mínima de 40 euros por persona, con un presupuesto total de la convocatoria de 8.000 euros.",
+  "plazo": "Desde el día siguiente de la publicación en el BON hasta el 15 de octubre de 2027.",
+  "finSolicitud": "2027-10-15",
+  "requisitos": [
+   "Estar empadronado en el municipio de Berriozar con una antigüedad de al menos 6 meses.",
+   "Estar afectado por una discapacidad en grado igual o superior al 33% que dificulte gravemente el acceso al transporte colectivo.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y municipales.",
+   "No superar los límites de ingresos y patrimonio establecidos para la unidad familiar."
+  ],
+  "tags": [
+   "bonotaxi",
+   "transporte",
+   "discapacidad",
+   "berriozar",
+   "movilidad",
+   "ayudas sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:06:54.610Z"
+ },
+ "iaIntentos": 0
+}

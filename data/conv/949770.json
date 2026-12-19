@@ -1,0 +1,76 @@
+{
+ "id": "949770",
+ "slug": "subv-2027-a-organizaciones-sindicales-y-empresariales-para-la-realizacion-de-949770",
+ "titulo": "Subv. 2027 a organizaciones sindicales y empresariales para la realización de planes de formación para el desarrollo de funciones relacionadas con la negociación colectiva, s/ Resolución de 27/11/2026 que convoca",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al de la publicación de la resolución de convocatoria y extracto en el DOE",
+ "textoFin": "15 días hábiles desde día siguiente a la publicación convocatoria y extracto en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.1",
+   "nombre": "Actividades de organizaciones empresariales, profesionales y patronales"
+  },
+  {
+   "codigo": "94.2",
+   "nombre": "Actividades sindicales"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 56000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://doe.juntaex.es/pdfs/doe/2021/2240o/21050195.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949770",
+ "documentos": [
+  {
+   "id": "1579140",
+   "nombre": "Subv_ 2027 a organizaciones sindicales y empresariales para la realización de planes de formación para el desarrollo de funciones relacionadas con la negociación colectiva, s/ Resolución de 27/11/2026 que convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579140"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:29.040Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del SEXPE destinadas a financiar planes de formación para el desarrollo de funciones relacionadas con el diálogo social y la negociación colectiva en Extremadura. Va dirigida a organizaciones sindicales y empresariales. El presupuesto total asciende a 56000 euros.",
+  "paraQuien": "Organizaciones sindicales y empresariales en Extremadura.",
+  "cuantia": "56000 euros",
+  "plazo": "15 días hábiles desde día siguiente a la publicación convocatoria y extracto en el DOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el correspondiente registro con carácter previo a la presentación de la solicitud.",
+   "Hallarse al corriente en el cumplimiento de obligaciones fiscales y tributarias con el Estado, Seguridad Social y Hacienda autonómica.",
+   "No hallarse incursas en las prohibiciones para obtener la condición de beneficiarias según la Ley 6/2011.",
+   "No haber sido sancionadas mediante resolución firme por infracción grave o muy grave en materia de formación profesional para el empleo."
+  ],
+  "tags": [
+   "formación",
+   "diálogo social",
+   "negociación colectiva",
+   "extremadura",
+   "sindicatos",
+   "empresas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:14:11.627Z"
+ },
+ "iaIntentos": 0
+}

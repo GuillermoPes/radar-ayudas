@@ -1,0 +1,77 @@
+{
+ "id": "949738",
+ "slug": "resolucion-por-la-que-se-modifica-la-resolucion-de-22-de-diciembre-de-2025-por-949738",
+ "titulo": "Resolución por la que se modifica la Resolución de 22 de diciembre de 2025, por la que se establecen las bases reguladoras aplicables a la concesión de las subvenciones para rehabilitar edificaciones y viviendas públicas de titularidad municipal",
+ "organo": "INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-06-03",
+ "textoInicio": "11/01/2027",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "41",
+   "nombre": "Construcción de edificios"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 2162477,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/dog/Publicados/2026/20260115/AnuncioC3Q2-070126-0002_es.html",
+ "urlSede": "30 de octubre de la anualidad a justificar",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949738",
+ "documentos": [
+  {
+   "id": "1579071",
+   "nombre": "01 DOG Viv Tit Municipal_gal_20261120_113402.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579071"
+  },
+  {
+   "id": "1579070",
+   "nombre": "01 DOG Viv Tit Municipal_cast_20261120_113257.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579070"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:45.025Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto Gallego de la Vivenda e Solo financia la rehabilitación y ampliación de edificaciones y viviendas públicas de titularidad municipal. Está dirigida a ayuntamientos gallegos con menos de 30.000 habitantes para incrementar el parque público de alquiler o impulsar el demográfico. Las ayudas cubren hasta el 95% del presupuesto protegido de las obras con límites máximos establecidos.",
+  "paraQuien": "Concellos de Galicia con menos de 30.000 habitantes.",
+  "cuantia": "Hasta el 95% del presupuesto protegido, con un límite general de 65.000 euros por vivienda o edificación (68.000 euros en ámbitos históricos o protegidos).",
+  "plazo": "Del 11 de enero de 2027 al 3 de junio de 2027.",
+  "finSolicitud": "2027-06-03",
+  "requisitos": [
+   "Ser un ayuntamiento de Galicia con menos de 30.000 habitantes.",
+   "Cumplir con el deber de remisión de las cuentas generales al Consello de Contas de Galicia.",
+   "Las actuaciones no deben estar finalizadas en la fecha de presentación de la solicitud.",
+   "Las viviendas resultantes deben destinarse al alquiler o a impulsar la población según corresponda."
+  ],
+  "tags": [
+   "vivienda",
+   "rehabilitacion",
+   "galicia",
+   "ayuntamientos",
+   "municipal",
+   "alquiler"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:09:39.539Z"
+ },
+ "iaIntentos": 0
+}

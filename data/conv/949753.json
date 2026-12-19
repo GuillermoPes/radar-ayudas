@@ -1,0 +1,71 @@
+{
+ "id": "949753",
+ "slug": "subvenciones-2027-para-el-desarrollo-de-programas-de-inclusion-social-para-949753",
+ "titulo": "Subvenciones 2027 para el desarrollo de programas de inclusión social para colectivos excluidos o en riesgo de exclusión social, Resolución de 23 de noviembre de 2026",
+ "organo": "DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "a patir del día siguiente a la publicación de la convocatoria en el DOE",
+ "textoFin": "15 DÍAS HÁBILES CONTADOS A PARTIR DEL DÍA SIGUIENTE AL DE LA PUBLICACIÓN DE LA CONVOCATORÍ",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.9",
+   "nombre": "Otras actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 800000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://doe.gobex.es/pdfs/doe/2021/1010o/21050083.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949753",
+ "documentos": [
+  {
+   "id": "1579099",
+   "nombre": "RESOLUCIÓN del Secretario General de la Vicepresidencia y Consejería de Desregulación,.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579099"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:36.020Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar programas de inclusión social dirigidos a colectivos en situación o riesgo de exclusión social en Extremadura para el año 2027. La subvención cubre de forma total o parcial los costes de programas desarrollados por entidades del Tercer Sector Social y Cruz Roja Española. El presupuesto total asciende a 800.000 euros con un límite máximo por beneficiaria de 40.000 euros.",
+  "paraQuien": "Entidades del Tercer Sector Social y Cruz Roja Española en Extremadura.",
+  "cuantia": "Máximo de 40.000 euros por beneficiaria, con un presupuesto total de 800.000 euros.",
+  "plazo": "15 días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas con una antigüedad mínima de dos años.",
+   "Tener fines estatutarios adecuados para la realización del programa.",
+   "Disponer de sede o delegación en la Comunidad Autónoma de Extremadura.",
+   "Haber ejecutado proyectos sociales de similares características en colaboración con administraciones públicas dentro de los dos años anteriores."
+  ],
+  "tags": [
+   "inclusión social",
+   "extremadura",
+   "tercer sector",
+   "subvenciones",
+   "servicios sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:14:28.844Z"
+ },
+ "iaIntentos": 0
+}

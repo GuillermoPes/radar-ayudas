@@ -1,0 +1,71 @@
+{
+ "id": "949945",
+ "slug": "gc-convocatoria-de-subvenciones-para-asociaciones-de-madres-y-padres-de-alumnas-949945",
+ "titulo": "GC  Convocatoria de subvenciones para Asociaciones de Madres y Padres de Alumnas y Alumnos de centros de enseñanza de Gran Canaria para el apoyo y fomento de acciones educativas y actividades extraescolares, curso 2027/2028.",
+ "organo": "CABILDO INSULAR DE GRAN CANARIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-12",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES705 - Gran Canaria"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 470000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://cabildogc.grancanaria.com/documents/10180/11297340/Ordenanza+General+de+Subvenciones+del+Cabildo+de+Gran+Canaria/33077d88-3822-4049-bca7-af8199d49ef4",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949945",
+ "documentos": [
+  {
+   "id": "1579469",
+   "nombre": "00. CONVOCATORIA_Y_ANEXOS_ACTIVIDADES_EXTRAESCOLARES 2027-2028.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579469"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:46.026Z",
+ "ia": {
+  "resumen": "Subvenciones del Cabildo Insular de Gran Canaria dirigidas a asociaciones de madres y padres de alumnos (AMPAS) para financiar proyectos de actividades extraescolares y complementarias durante el curso 2027/2028. Se financia el 100% de los gastos corrientes del proyecto con un límite máximo de 5.000 euros por beneficiario.",
+  "paraQuien": "Asociaciones de madres y padres de alumnos (AMPAS) de centros de enseñanza sostenidos con fondos públicos en Gran Canaria.",
+  "cuantia": "Hasta el 100% del coste del proyecto con un límite máximo de 5.000 euros por beneficiario (presupuesto total de la convocatoria: 470.000 euros).",
+  "plazo": "Del 18 de enero al 12 de febrero de 2027 (20 días hábiles).",
+  "finSolicitud": "2027-02-12",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita con la junta directiva actualizada en el Registro de Asociaciones de la Consejería de Educación.",
+   "Presentar un proyecto de actividades extraescolares o complementarias contempladas en la Programación General Anual (PGA) y aprobadas por el Consejo Escolar.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Disponer de firma electrónica como representante legal para la presentación telemática en la Sede Electrónica del Cabildo de Gran Canaria."
+  ],
+  "tags": [
+   "ampas",
+   "educacion",
+   "extraescolares",
+   "gran canaria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:06:42.175Z"
+ },
+ "iaIntentos": 0
+}

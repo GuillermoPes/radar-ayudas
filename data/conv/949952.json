@@ -1,0 +1,77 @@
+{
+ "id": "949952",
+ "slug": "subvenciones-para-inversiones-estrategicas-en-la-transformacion-comercializacion-949952",
+ "titulo": "Subvenciones para inversiones estratégicas en la transformación, comercialización y desarrollo de productos agroalimentarios del año 2026",
+ "organo": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-03-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 5250000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.caib.es/eboibfront/eli/es-ib/o/2023/04/05/10/dof/spa/html",
+ "urlSede": "http://www.caib.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949952",
+ "documentos": [
+  {
+   "id": "1579474",
+   "nombre": "AJ_65.26_ITC_ESTRATÈGIC_2026_v.8_OK_ES_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579474"
+  },
+  {
+   "id": "1579477",
+   "nombre": "AJ_65.26_ITC_ESTRATÈGIC_2026_v.8_OK_REV_OK_imprimible.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579477"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:55:42.021Z",
+ "ia": {
+  "resumen": "Subvenciones para inversiones estratégicas en transformación, comercialización y desarrollo de productos agroalimentarios en las Illes Balears para 2026. Financia inversiones materiales e inmateriales en los sectores lechero, cerealista y agroalimentario estratégico. El presupuesto total es de 5.250.000 euros.",
+  "paraQuien": "Empresas agrarias y transformadoras agroalimentarias, así como agrupaciones en las Illes Balears.",
+  "cuantia": "Hasta el 40-60% de los costes elegibles, con un límite máximo de inversión auxiliable de 4.500.000 euros por beneficiario.",
+  "plazo": "Del 7 de enero de 2027 al 31 de marzo de 2027.",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Ser titular de una empresa dedicada a la transformación, comercialización y desarrollo de productos agroalimentarios del anexo I del TFUE en Illes Balears.",
+   "Presentar una memoria agronómica que demuestre la viabilidad técnica y económica.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Aportar un mínimo de tres ofertas de proveedores para gastos iguales o superiores a 5.000 euros."
+  ],
+  "tags": [
+   "agroalimentaria",
+   "illes balears",
+   "subvencion",
+   "inversion",
+   "agricultura",
+   "industria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:06:29.647Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,70 @@
+{
+ "id": "949827",
+ "slug": "subvencion-feria-de-naturcyl-2026-949827",
+ "titulo": "SUBVENCION FERIA DE NATURCYL 2026",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://prodestur.sedelectronica.es/info.0",
+ "urlSede": "SEDE ELECTRONICA PRODESTUR SEGOVIA",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949827",
+ "documentos": [
+  {
+   "id": "1579243",
+   "nombre": "CONVENIO NATURCYL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579243"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:18.027Z",
+ "ia": {
+  "resumen": "Esta subvención financia parcialmente los gastos de organización y desarrollo de la Feria de Naturcyl 2026. Está destinada a la empresa Náyade Servicios Turísticos S.L. con una cuantía total de 15.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica.",
+  "cuantia": "15.000 euros",
+  "plazo": "Del 2026-01-01 al 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Realizar la actividad subvencionada y presentar la justificación en el plazo establecido.",
+   "Cumplir con la finalidad de la subvención y los requisitos de difusión exigidos."
+  ],
+  "tags": [
+   "subvención",
+   "turismo",
+   "segovia",
+   "feria",
+   "naturcyl"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:08:33.120Z"
+ },
+ "iaIntentos": 0
+}

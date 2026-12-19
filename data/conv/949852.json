@@ -1,0 +1,79 @@
+{
+ "id": "949852",
+ "slug": "resolucion-de-convocatoria-para-la-concesion-de-subvenciones-en-regimen-de-949852",
+ "titulo": "Resolución de convocatoria para la concesión de subvenciones, en régimen de concurrencia competitiva, para la edición de libros de especial interés cultural o de temáticas y géneros poco difundidos en lengua catalana u occitana",
+ "organo": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-12",
+ "finSolicitud": "2027-02-04",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "58.1",
+   "nombre": "Edición de libros, periódicos y otras actividades editoriales, excepto la edición de programas informáticos"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 800000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8355/1838666.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949852",
+ "documentos": [
+  {
+   "id": "1579292",
+   "nombre": "Producció editorial especial interès cultural_catsigned.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579292"
+  },
+  {
+   "id": "1579291",
+   "nombre": "Producció editiorial especial interès cultural_cast.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579291"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:05.020Z",
+ "ia": {
+  "resumen": "Esta ayuda financia la edición de libros de especial interés cultural o de temáticas y géneros poco difusos en lengua catalana u occitana. Está dirigida a empresas y autónomos del sector editorial en Cataluña. Cuenta con un presupuesto total de 800.000 euros para las diferentes modalidades establecidas.",
+  "paraQuien": "Grandes empresas, pymes y personas físicas que desarrollan actividad económica en el sector editorial en Cataluña.",
+  "cuantia": "800.000,00 euros en total, distribuidos entre 570.000,00 euros para disciplina del conocimiento y 230.000,00 euros para cómic y novela gráfica.",
+  "plazo": "Del 12 de enero al 4 de febrero de 2027.",
+  "finSolicitud": "2027-02-04",
+  "requisitos": [
+   "Desarrollar actividad económica en el sector de edición de libros.",
+   "Presentar la solicitud y trámites asociados por medios telemáticos.",
+   "Cumplir con las bases reguladoras generales y específicas de la convocatoria.",
+   "Editar libros en lengua catalana u occitana de interés cultural especial o géneros poco difusos."
+  ],
+  "tags": [
+   "cultura",
+   "libros",
+   "cataluña",
+   "catalán",
+   "edición",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:07:29.187Z"
+ },
+ "iaIntentos": 0
+}

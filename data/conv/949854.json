@@ -1,0 +1,83 @@
+{
+ "id": "949854",
+ "slug": "convocatoria-de-las-subvenciones-destinadas-a-federaciones-deportivas-clubes-949854",
+ "titulo": "Convocatoria de las subvenciones destinadas a federaciones deportivas, clubes deportivos y deportistas individuales para Ayuda al desplazamiento a competiciones deportivas oficiales de carácter nacional e internacional, periodo septiembre-diciembre 2026",
+ "organo": "CABILDO INSULAR DE TENERIFE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-18",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-27",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93.1",
+   "nombre": "Actividades deportivas"
+  }
+ ],
+ "regiones": [
+  "ES709 - Tenerife"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 310000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "sede.tenerife.es",
+ "urlSede": "sede.tenerife.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949854",
+ "documentos": [
+  {
+   "id": "1579276",
+   "nombre": "11 EXTRACTO CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579276"
+  },
+  {
+   "id": "1579294",
+   "nombre": "5_A_2026010427_CONVOCATORIA_AYUDA_AL_DESPLAZAMIENTO_SEP (2).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579294"
+  },
+  {
+   "id": "1579293",
+   "nombre": "5 A_2026010424_AYUDA_AL_DESPLAZAMIENTO_SEP_A_DIC_26 (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579293"
+  }
+ ],
+ "ingestadoEn": "2026-12-19T10:56:03.021Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos de desplazamiento a competiciones deportivas oficiales de ámbito nacional e internacional para clubes, federaciones y deportistas individuales de Tenerife. El presupuesto total asciende a 310.000 euros para desplazamientos realizados entre septiembre y diciembre de 2026.",
+  "paraQuien": "Clubes deportivos tinerfeños, federaciones canarias o insulares de Tenerife y deportistas individuales residentes en Tenerife.",
+  "cuantia": "310.000,00 € en total, con módulos de 70 euros para competiciones nacionales y 100 euros para internacionales.",
+  "plazo": "Del 7 de enero de 2027 al 27 de enero de 2027",
+  "finSolicitud": "2027-01-27",
+  "requisitos": [
+   "Estar inscrito en el Registro de Entidades Deportivas de Canarias (para clubes y federaciones) o ser residente en Tenerife (para deportistas individuales).",
+   "Participar en competiciones deportivas oficiales de ámbito nacional o internacional incluidas en el calendario de la federación correspondiente.",
+   "No estar incurso en las causas de exclusión previstas, como la participación en ligas o competiciones de carácter profesional especificadas.",
+   "Presentar la solicitud mediante el modelo oficial del Cabildo Insular de Tenerife dentro del plazo establecido."
+  ],
+  "tags": [
+   "deportes",
+   "tenerife",
+   "subvencion",
+   "desplazamientos",
+   "competicion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-19T11:07:21.984Z"
+ },
+ "iaIntentos": 0
+}
