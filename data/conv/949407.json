@@ -38,14 +38,19 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949407",
  "documentos": [
   {
-   "id": "1578211",
-   "nombre": "Declaracio?n responsable para justificación subvenciones 2027.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578211"
-  },
-  {
    "id": "1578207",
    "nombre": "TEXTO COMPLETO CASTELLANO.pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578207"
+  },
+  {
+   "id": "1578208",
+   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578208"
+  },
+  {
+   "id": "1578211",
+   "nombre": "Declaracio?n responsable para justificación subvenciones 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578211"
   },
   {
    "id": "1578210",
@@ -56,11 +61,6 @@
    "id": "1578209",
    "nombre": "LFIE_PAR008_v9_EskabideOrriaDirul_HojaSolicitudSubv _(003).pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578209"
-  },
-  {
-   "id": "1578208",
-   "nombre": "TEXTO COMPLETO EUSKERA.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578208"
   }
  ],
  "ingestadoEn": "2026-12-18T11:31:12.057Z",

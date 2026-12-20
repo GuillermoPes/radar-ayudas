@@ -1,0 +1,71 @@
+{
+ "id": "950111",
+ "slug": "convocatoria-de-subvenciones-del-ayuntamiento-de-herrera-del-duque-destinadas-a-950111",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES DEL AYUNTAMIENTO DE HERRERA DEL DUQUE DESTINADAS A DEPORTISTAS DE ALTO RENDIMIENTO DEL MUNICIPIO.",
+ "organo": "AYUNTAMIENTO DE HERRERA DEL DUQUE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-19",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "1 mes desde la publicación del Extracto en el Boletín Oficial de la provincia de Badajoz",
+ "textoFin": "1 mes desde la publicación del Extracto en el Boletín Oficial de la provincia de Badajoz",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES431 - Badajoz"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 4000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dip-badajoz.es/bop/ventana_anuncio.php?id_anuncio=165694&FechaSolicitada=20261218000000",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950111",
+ "documentos": [
+  {
+   "id": "1579935",
+   "nombre": "Bases de la convoctoria deportistas alto rendimiento.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579935"
+  }
+ ],
+ "ingestadoEn": "2026-12-20T10:58:45.973Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Herrera del Duque dirigidas a deportistas de alto rendimiento para financiar gastos corrientes de su práctica deportiva durante 2027. La cuantía total máxima de la convocatoria es de 4.000 euros, distribuyéndose según baremo de nivel deportivo.",
+  "paraQuien": "Deportistas de alto rendimiento de modalidad individual en el Municipio de Herrera del Duque.",
+  "cuantia": "4.000 euros (presupuesto total máximo).",
+  "plazo": "1 mes desde la publicación del Extracto en el Boletín Oficial de la provincia de Badajoz.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener residencia legal en el Municipio de Herrera del Duque al menos desde el 1 de enero de 2025.",
+   "Tener la consideración de deportista de alto rendimiento de la Comunidad Autónoma de Extremadura en vigor.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Practicar una modalidad deportiva de carácter individual."
+  ],
+  "tags": [
+   "deportes",
+   "alto rendimiento",
+   "subvención",
+   "badajoz",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-20T11:06:08.571Z"
+ },
+ "iaIntentos": 0
+}

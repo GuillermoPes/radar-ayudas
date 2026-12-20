@@ -1,0 +1,98 @@
+{
+ "id": "950115",
+ "slug": "convocatoria-de-subvenciones-del-programa-bono-consumo-orihuela-2026-950115",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES DEL PROGRAMA BONO CONSUMO ORIHUELA 2026",
+ "organo": "AYUNTAMIENTO DE ORIHUELA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-19",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-31",
+ "textoInicio": "A partir del día siguiente al de la publicación del extracto de la convocatoria en el BOPA.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 1236833,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/10_235/2026_009534.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950115",
+ "documentos": [
+  {
+   "id": "1579967",
+   "nombre": "46100-2026 Certif.- JGL_15-12-26_ CONVENIO Y CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579967"
+  }
+ ],
+ "ingestadoEn": "2026-12-20T10:58:45.310Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Orihuela promueve el programa Bono Consumo Orihuela 2026 para incentivar las compras en el comercio local mediante la emisión de bonos de descuento. La ayuda financia el 50% del valor nominal de los bonos para personas consumidoras, con un presupuesto total de 1.236.833,00 euros.",
+  "paraQuien": "Personas físicas mayores de edad con DNI o NIE que adquieran y canjeen bonos en establecimientos adheridos.",
+  "cuantia": "Hasta 100 euros de subvención por persona beneficiaria, cubriendo el 50% del valor nominal de los bonos.",
+  "plazo": "Campaña durante diciembre de 2026 con una duración máxima de dos semanas.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser mayor de edad y disponer de DNI o NIE.",
+   "Reunir los requisitos del artículo 13 de la Ley General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "bono consumo",
+   "orihuela",
+   "comercio local",
+   "subvencion",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-20T11:06:03.674Z"
+ },
+ "iaIntentos": 0
+}
