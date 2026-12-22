@@ -1,0 +1,72 @@
+{
+ "id": "950332",
+ "slug": "becas-europeas-de-investigacion-y-movilidad-en-estudios-europeos-premio-europeo-950332",
+ "titulo": "Becas europeas de investigación y movilidad en estudios europeos Premio Europeo Carlos V - Josep Borrell",
+ "organo": "FUNDACIÓN ACADEMIA EUROPEA E IBEROAMERICANA DE YUSTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente de la publicación en el Diario Oficial de Extremadura",
+ "textoFin": "30 días hábiles a contar desde el día siguente de la publicación en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72.2",
+   "nombre": "Investigación y desarrollo experimental en ciencias sociales y humanidades"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 40000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://doe.gobex.es/pdfs/doe/2018/920o/18040064.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950332",
+ "documentos": [
+  {
+   "id": "1580442",
+   "nombre": "Resolución Convocatoria.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580442"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:49.996Z",
+ "ia": {
+  "resumen": "La Fundación Academia Europea e Yuste convoca 16 becas de investigación y movilidad en estudios europeos sobre la autonomía estratégica y defensa de Europa. Van dirigidas a investigadores matriculados en programas de doctorado que cumplan los requisitos de nacionalidad y perfil académico. Cada beca cuenta con una dotación individual de 2.500 euros para financiar estudios documentales y participación en seminarios.",
+  "paraQuien": "Estudiantes matriculados en programas de doctorado en disciplinas de ciencias humanas, sociales y otras ramas afines.",
+  "cuantia": "2.500 euros por beca (importe total de la convocatoria: 40.000 euros)",
+  "plazo": "30 días hábiles a contar desde el día siguiente de la publicación en el DOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en un programa de doctorado de una universidad elegible y en fase de preparación de tesis.",
+   "Poseer nacionalidad de un país miembro de la UE o de los países admitidos, o acreditar residencia.",
+   "Acreditar nivel B2 o superior en inglés o español si no es la lengua materna.",
+   "No haber recibido esta misma beca de investigación en convocatorias anteriores."
+  ],
+  "tags": [
+   "becas",
+   "investigación",
+   "doctorado",
+   "europa",
+   "defensa",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:28:27.965Z"
+ },
+ "iaIntentos": 0
+}

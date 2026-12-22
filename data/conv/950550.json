@@ -1,0 +1,72 @@
+{
+ "id": "950550",
+ "slug": "convocatoria-de-ayudas-a-la-movilidad-para-personas-con-diversidade-funcional-y-950550",
+ "titulo": "CONVOCATORIA DE AYUDAS  A LA MOVILIDAD PARA PERSONAS CON DIVERSIDADE FUNCIONAL Y/O DEPENDENCIA ACREDITADA PARA  EJERCICIO 2027",
+ "organo": "AYUNTAMIENTO DE ARTEIXO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-10-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.1",
+   "nombre": "Actividades de servicios sociales sin alojamiento para personas mayores o con discapacidad"
+  }
+ ],
+ "regiones": [
+  "ES111 - A Coruña"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/07/2026_0000007948.html",
+ "urlSede": "https://sede.arteixo.org/sxc/es/index.html",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950550",
+ "documentos": [
+  {
+   "id": "1580909",
+   "nombre": "Aprobación Bases.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580909"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:04.985Z",
+ "ia": {
+  "resumen": "Ayuda económica destinada a financiar los gastos de desplazamiento en medios alternativos de transporte público (taxis) para acudir a centros asistenciais, formativos o terapéuticos. Está dirigida a personas físicas con diversidad funcional o dependencia acreditada en el municipio de Arteixo, con una cuantía máxima de hasta 4.900 euros anuales según la renta.",
+  "paraQuien": "Personas físicas con diversidad funcional y/o dependencia acreditada empadronadas en Arteixo.",
+  "cuantia": "Hasta 4.900 euros anuales según baremo de renta per cápita y kilómetros recorridos.",
+  "plazo": "Del 2027-01-01 al 2027-10-31",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar empadronado y residir en el municipio de Arteixo con una antigüidade mínima de un año.",
+   "Tener reconocida la condición legal de diversidad funcional en grado igual o superior al 33% y/o situación legal de dependencia.",
+   "Tener reconocido legalmente el certificado de movilidad reducida o dificultades en el uso de transporte público.",
+   "No superar una renta per cápita mensual superior al 175% del IPREM."
+  ],
+  "tags": [
+   "movilidad",
+   "discapacidad",
+   "dependencia",
+   "transporte",
+   "arteixo",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:02:10.547Z"
+ },
+ "iaIntentos": 0
+}

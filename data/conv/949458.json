@@ -5,7 +5,7 @@
  "organo": "DIPUTACIÓN PROVINCIAL DE PALENCIA",
  "nivel": "LOCAL",
  "fechaPublicacion": "2026-12-17",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-19",
  "finSolicitud": "2027-04-26",
  "textoInicio": "DÍA SIGUIENTE AL DE LA PUBLICACIÓN DE LA CONVOCATORIA EN BOP",
  "textoFin": null,
@@ -45,27 +45,27 @@
  ],
  "ingestadoEn": "2026-12-18T11:30:47.068Z",
  "ia": {
-  "resumen": "Esta convocatoria financia un premio para trabajos de investigación inéditos sobre Derecho Administrativo y su historia. Está dirigida a personas físicas y ofrece una cuantía única de 4.000 euros para el ganador.",
-  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "resumen": "La Diputación Provincial de Palencia convoca el II Premio Alejandro Nieto para financiar un estudio inédito de Derecho Administrativo y su historia. Está dirigido a personas físicas y ofrece un premio único de 4.000 euros para el trabajo ganador.",
+  "paraQuien": "Personas físicas de nacionalidad española.",
   "cuantia": "4.000 euros",
   "plazo": "Hasta el 26 de abril de 2027",
   "finSolicitud": "2027-04-26",
   "requisitos": [
-   "Poseer nacionalidad española y no estar incurso en prohibiciones de la Ley General de Subvenciones.",
-   "Presentar un trabajo original, inédito y escrito en castellano sobre Derecho Administrativo y su historia.",
-   "El trabajo debe tener una extensión mínima de 80 páginas y máxima de 100.",
-   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+   "Presentar un trabajo inédito, escrito en castellano y firmado con seudónimo.",
+   "Extensión mínima de 80 páginas y máxima de 100 en formato DIN A4 a doble espacio.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones."
   ],
   "tags": [
    "premio",
-   "derecho",
-   "investigación",
+   "derecho administrativo",
    "palencia",
+   "estudio",
    "subvención"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-18T11:47:18.662Z"
+  "generadoEn": "2026-12-22T13:16:42.792Z"
  },
  "iaIntentos": 0
 }

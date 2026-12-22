@@ -1,0 +1,76 @@
+{
+ "id": "950178",
+ "slug": "resolucion-de-17-12-2026-de-la-direccion-general-de-empleo-por-la-que-se-950178",
+ "titulo": "Resolución de 17/12/2026, de la Dirección General de Empleo, por la que se publican los créditos disponibles en el ejercicio 2027, para la concesión de las subvenciones previstas en el Decreto 41/2026, de 21 de julio.",
+ "organo": "DIRECCIÓN GENERAL DE EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente al de publicación de la Resolución y de su extracto en el D.O.C.M.",
+ "textoFin": "2 meses desde el día siguiente al de publicación de la Resolución y de su extracto en el D.O.C.M.",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 5375000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/11/25/pdf/2026_8374.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950178",
+ "documentos": [
+  {
+   "id": "1580085",
+   "nombre": "RESOLUCIÓN INVESTIGO 2027-FIRMADA_090707.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580085"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:54:13.002Z",
+ "ia": {
+  "resumen": "Esta convocatoria destina créditos para financiar contrataciones indefinidas de personas jóvenes en el marco del Programa Investigo en Castilla-La Mancha. Va dirigida a empresas, autónomos y entidades que contraten a jóvenes de entre 16 y 29 años para tareas de investigación. El presupuesto total para el ejercicio 2027 asciende a 5.375.000 euros.",
+  "paraQuien": "Autónomos, pymes, grandes empresas y entidades que contraten a jóvenes para la investigación.",
+  "cuantia": "5.375.000,00 euros de presupuesto total para el ejercicio 2027.",
+  "plazo": "2 meses desde el día siguiente al de publicación de la Resolución y de su extracto en el D.O.C.M.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Contratar a personas jóvenes con edades comprendidas entre los 16 y 29 años.",
+   "Formalizar contratos de carácter indefinido vinculados a la investigación.",
+   "Presentar la solicitud de forma telemática con firma electrónica a través de la sede electrónica de la Junta de Comunidades de Castilla-La Mancha.",
+   "Cumplir con los requisitos establecidos en el Decreto 41/2026."
+  ],
+  "tags": [
+   "empleo",
+   "jovenes",
+   "investigacion",
+   "castilla la mancha",
+   "contratacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:31:04.544Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,77 @@
+{
+ "id": "950398",
+ "slug": "decreto-de-fecha-13-de-noviembre-de-2026-de-la-delegada-del-area-de-gobierno-de-950398",
+ "titulo": "Decreto de fecha 13 de noviembre de 2026 de la Delegada del Área de Gobierno de Cultura, Turismo y Deporte, por el que se aprueba la convocatoria pública de subvenciones, en régimen de concurrencia competitiva, destinadas a ayudas a entidades productoras",
+ "organo": "ÁREA DE GOBIERNO DE CULTURA, TURISMO Y DEPORTE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A PARTIR DEL DÍA SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "textoFin": "10 DÍAS HÁBILES DESPUÉS DEL DÍA SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 835000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950398",
+ "documentos": [
+  {
+   "id": "1580779",
+   "nombre": "RESOLUCIÓN APROBACIÓN AJUSTE.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580779"
+  },
+  {
+   "id": "1580778",
+   "nombre": "BASES DE LA CONVOCATORIA CONV.SUB.ENT.PROD.TEATROS,CIRCO,DANZA Y TÍTERES 27.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580778"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:30.988Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Madrid financia gastos estructurales y de funcionamiento de entidades productoras de teatro, circo, danza y títeres para el año 2027. Va dirigida a empresas privadas y autónomos del sector con sede en Madrid. La cuantía máxima por beneficiario es de 15.000 euros dentro de un presupuesto total de 835.000 euros.",
+  "paraQuien": "Empresas privadas, personas físicas (autónomos) y entidades sin ánimo de lucro dedicadas a las artes escénicas en Madrid.",
+  "cuantia": "Máximo de 15.000 euros por beneficiario, hasta agotar el presupuesto total de 835.000 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dedicado a la creación de producciones escénicas y tener domicilio fiscal o sede social en el municipio de Madrid.",
+   "Acreditar la estabilidad por trayectoria en actividad continuada en los años anteriores requeridos según la disciplina.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "madrid",
+   "cultura",
+   "teatro",
+   "danza",
+   "circo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:25:58.201Z"
+ },
+ "iaIntentos": 0
+}

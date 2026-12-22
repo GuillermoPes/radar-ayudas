@@ -1,0 +1,72 @@
+{
+ "id": "950477",
+ "slug": "bases-convocatoria-concurso-eleccion-reina-y-damas-de-honor-fiestas-de-san-juan-950477",
+ "titulo": "BASES CONVOCATORIA CONCURSO ELECCIÓN REINA Y DAMAS DE HONOR FIESTAS DE SAN JUAN DE CORIA 2027",
+ "organo": "AYUNTAMIENTO DE CORIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2026-12-16",
+ "finSolicitud": "2027-03-12",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 900,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.coria.org/PortalCiudadano/menus/wfrBienvenida.aspx?param=MTAmMDY3&doctram=MjAxOTc1",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950477",
+ "documentos": [
+  {
+   "id": "1580777",
+   "nombre": "ANUNCIO BASES CONCURSO ELECCIÓN REINA Y DAMAS FIESTAS SAN JUAN 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580777"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:15.987Z",
+ "ia": {
+  "resumen": "Convocatoria del Ayuntamiento de Coria para elegir a la Reina y Damas de Honor de las Fiestas de San Juan 2027 mediante concurso público. Está dirigida a personas físicas que cumplan los requisitos de empadronamiento y edad. Otorga tres premios en metálico de 300 euros cada uno.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica (mujeres empadronadas en Coria de entre 16 y 35 años).",
+  "cuantia": "900 euros en total (300 euros por cada uno de los tres premios).",
+  "plazo": "Del 16 de diciembre de 2026 hasta el 12 de marzo de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-03-12",
+  "requisitos": [
+   "Estar empadronadas en la Ciudad de Coria con una antigüedad mínima de al menos 1 año.",
+   "Tener una edad comprendida entre los 16 y los 35 años, ambos inclusive, en la fecha de la Gala de Elección.",
+   "No haber ostentado anteriormente la representatividad de Reina o Damas de Honor en certámenes del Ayuntamiento de Coria.",
+   "Presentar el modelo de solicitud cumplimentado junto con una copia del DNI."
+  ],
+  "tags": [
+   "ayuntamiento coria",
+   "fiestas san juan",
+   "reina y damas",
+   "concurso",
+   "cáceres",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:03:23.141Z"
+ },
+ "iaIntentos": 0
+}

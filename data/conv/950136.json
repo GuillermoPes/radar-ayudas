@@ -1,0 +1,71 @@
+{
+ "id": "950136",
+ "slug": "subvenciones-catastrofes-naturales-2026-municipos-menos-20000-habitantes-950136",
+ "titulo": "SUBVENCIONES CATÁSTROFES NATURALES 2026 MUNICIPOS MENOS 20000 HABITANTES - CATÁSTROFE PRODUCIDA POR LLUVIAS DEL 29 AL 5 DE OCTUBRE DE 2026",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CASTELLÓ/CASTELLÓN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-09-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "42.2",
+   "nombre": "Construcción de redes"
+  }
+ ],
+ "regiones": [
+  "ES522 - Castellón / Castelló"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio?idAnuncio=163677&idioma=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950136",
+ "documentos": [
+  {
+   "id": "1580005",
+   "nombre": "textoConvocatoria14048.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580005"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:54:23.982Z",
+ "ia": {
+  "resumen": "Subvenciones de la Diputación Provincial de Castellón dirigidas a municipios de menos de 20.000 habitantes afectados por las lluvias de 2026. Financia gastos corrientes y de inversión para la reparación de infraestructuras y servicios municipales dañados con un presupuesto total de 200.000 euros.",
+  "paraQuien": "Municipios de menos de 20.000 habitantes de la provincia de Castellón afectados por las lluvias.",
+  "cuantia": "200.000 euros en total (100.000 euros de naturaleza corriente y 100.000 euros de naturaleza de inversión).",
+  "plazo": "Cinco días naturales a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Castellón.",
+  "finSolicitud": "2026-09-30",
+  "requisitos": [
+   "Ser un municipio de menos de 20.000 habitantes de la provincia de Castellón incluido en el listado de beneficiarios.",
+   "Haber sufrido daños por las lluvias producidas entre el 29 de septiembre y el 5 de octubre de 2026.",
+   "Presentar la solicitud por vía telemática a través de la Sede Electrónica de la Diputación Provincial de Castellón.",
+   "Estar al corriente de las obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "castellón",
+   "catástrofe natural",
+   "ayuntamientos",
+   "infraestructuras",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:33:24.759Z"
+ },
+ "iaIntentos": 0
+}

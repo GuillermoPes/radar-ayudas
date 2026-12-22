@@ -1,0 +1,149 @@
+{
+ "id": "950554",
+ "slug": "resolucion-de-21-de-diciembre-por-la-que-se-abre-la-convocatoria-anticipada-para-950554",
+ "titulo": "Resolución de 21 de diciembre, por la que se abre la convocatoria anticipada para el año 2027 de ayudas y becas a las personas trabajadoras desempleadas que participan en acciones de formación promovidas por el CFCC  (Ref. BDNS xxxxx).",
+ "organo": "CONSORCI PER A LA FORMACIÓ CONTÍNUA DE CATALUNYA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-01-30",
+ "finSolicitud": "2027-10-01",
+ "textoInicio": null,
+ "textoFin": "31 de diciembre de 2022",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "V",
+   "nombre": "ORGANISMOS EXTRATERRITORIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 45000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=991393",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950554",
+ "documentos": [
+  {
+   "id": "1580950",
+   "nombre": "20261221_Resolucio_convocatoria_beques_anticipada_2027_signed.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580950"
+  },
+  {
+   "id": "1580949",
+   "nombre": "20261221_Resolució convocatòria beques anticipada 2027_ES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580949"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:03.998Z",
+ "ia": {
+  "resumen": "Esta convocatoria ofrece ayudas y beques a personas trabajadoras desempleadas en Cataluña que participen en acciones de formación profesional para el empleo. Financia gastos como transporte, manutención, alojamiento, conciliación o discapacidad con un presupuesto total de 45.000 euros.",
+  "paraQuien": "Personas físicas trabajadoras desempleadas que participan en acciones de formación promovidas por el CFCC en Cataluña.",
+  "cuantia": "Importes máximos diarios: 1,50 euros para transporte público, 0,19 euros por kilómetro para vehículo propio, 12,00 euros para manutención, 80,00 euros para alojamiento y manutención, 15,36 euros para conciliación y 9,00 euros para personas con discapacidad.",
+  "plazo": "Del 30 de enero de 2027 a las 09:00 horas hasta el 1 de octubre de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-10-01",
+  "requisitos": [
+   "Estar en posesión de los requisitos para obtener la condición de persona beneficiaria según la normativa.",
+   "Participar en acciones de formación profesional subvencionadas que finalicen como muy tarde el 1 de octubre de 2027.",
+   "No incurrir en más del 25% de faltas de asistencia en toda la acción formativa.",
+   "No superar el límite de incompatibilidades con prestaciones o subsidios por atur u otros ajuts."
+  ],
+  "tags": [
+   "formación",
+   "desempleo",
+   "becas",
+   "cataluña",
+   "empleo",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:02:04.110Z"
+ },
+ "iaIntentos": 0
+}

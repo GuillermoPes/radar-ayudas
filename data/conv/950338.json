@@ -1,0 +1,70 @@
+{
+ "id": "950338",
+ "slug": "convocatoria-de-ayudas-para-la-adquisicion-de-material-escolar-del-segundo-ciclo-950338",
+ "titulo": "Convocatoria de ayudas para la adquisición de material escolar del segundo ciclo infantil del CEIP Cervantes curso 2026/27",
+ "organo": "AYUNTAMIENTO DE POBLA DE FARNALS, LA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del siguiente a aquel en se publique la convocatoria en el BOP",
+ "textoFin": "Vigésimo día natural a partir del siguiente a aquel en se publique la convocatoria en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 4500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://lapobladefarnals.sedelectronica.es/transparency/ce439365-4f7b-4c6b-a3b6-1d07f5d1d016/",
+ "urlSede": "www.lapobladefarnals.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950338",
+ "documentos": [
+  {
+   "id": "1580439",
+   "nombre": "Decreto convocatoria material escolar del segundo ciclo infantil del CEIP Cervantes 2026 - 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580439"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:47.985Z",
+ "ia": {
+  "resumen": "Ayuda económica destinada a la adquisición de material escolar para el alumnado del segundo ciclo de educación infantil en el CEIP Cervantes. Financia parcialmente los gastos de material escolar con un importe fijo de 50 euros por beneficiario. Está dirigida a menores escolarizados en dicho centro en el curso 2026/27.",
+  "paraQuien": "Menores escolarizados en el segundo ciclo de Educación Infantil en el CEIP Cervantes de La Pobla de Farnals.",
+  "cuantia": "50 euros por solicitante.",
+  "plazo": "20 días naturales contados a partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia de Valencia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar escolarizado en el segundo ciclo de Educación Infantil en el CEIP Cervantes de La Pobla de Farnals.",
+   "Presentar la solicitud en el modelo normalizado facilitado por el Ayuntamiento.",
+   "Aportar la documentación requerida en las Bases de la convocatoria."
+  ],
+  "tags": [
+   "material escolar",
+   "educacion infantil",
+   "ayuntamiento",
+   "valencia",
+   "ceip cervantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:27:24.630Z"
+ },
+ "iaIntentos": 0
+}

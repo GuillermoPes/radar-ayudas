@@ -1,0 +1,79 @@
+{
+ "id": "950318",
+ "slug": "bases-del-concurso-municipal-de-patios-en-su-edicion-del-ano-2027-950318",
+ "titulo": "BASES  DEL CONCURSO MUNICIPAL DE PATIOS EN SU EDICIÓN DEL AÑO 2027",
+ "organo": "AYUNTAMIENTO DE CÓRDOBA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente de su publicación en BOP",
+ "textoFin": "10 días hábiles contados a partir del día siguiente de su publicación en BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES613 - Córdoba"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.cordoba.es/el-ayuntamiento/ordenanzas-bandos-y-otros/ordenanzas-y-reglamentos-municipales-no-fiscales-/subvenciones-y-patrocinios",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950318",
+ "documentos": [
+  {
+   "id": "1580386",
+   "nombre": "Bases Concurso de Patios 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580386"
+  },
+  {
+   "id": "1580384",
+   "nombre": "1516-26-Bases Concurso Patios 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580384"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:51.998Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Córdoba convoca el Concurso Municipal de Patios 2027 para premiar y mantener la conservación de los tradicionales patios cordobeses. La iniciativa está dirigida a propietarios y entidades que mantengan un patio habitable dentro del casco histórico con los requisitos establecidos. El presupuesto total destinado a premios y accésits asciende a 300.000 euros.",
+  "paraQuien": "Propietarios y entidades con patios habitables situados en el casco histórico de Córdoba.",
+  "cuantia": "Hasta 300.000 euros en total, con premios individuales de hasta 3.000 euros y accésits por participación según la superficie del patio.",
+  "plazo": "Del 11 al 31 de enero de 2027.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "El patio debe estar situado dentro del casco histórico delimitado de Córdoba.",
+   "La casa-patio debe estar habitada y el patio permanecer cuidado durante todo el año.",
+   "La superficie de planta del patio debe ser igual o superior a 19 m2.",
+   "La ornamentación debe componerse exclusivamente de elementos naturales y florales del tiempo en recipientes adecuados."
+  ],
+  "tags": [
+   "patios",
+   "córdoba",
+   "cultura",
+   "turismo",
+   "ayuntamiento",
+   "concurso"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:28:40.650Z"
+ },
+ "iaIntentos": 0
+}

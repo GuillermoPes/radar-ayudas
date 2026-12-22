@@ -1,0 +1,82 @@
+{
+ "id": "950415",
+ "slug": "bases-para-la-concesion-de-subvenciones-mediante-concurrencia-competitiva-a-950415",
+ "titulo": "BASES PARA LA CONCESIÓN DE SUBVENCIONES MEDIANTE CONCURRENCIA COMPETITIVA A AYUNTAMIENTOS Y ENTIDADES LOCALES MENORES DESTINADAS A LA PROMOCIÓN DE VOLUNTARIADO AMBIENTAL EN LA PROVINCIA DE PALENCIA. \"PALENCIA A HUEBRA 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE PALENCIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Dia después de la publicación de las bases en el BOP",
+ "textoFin": "Dos meses desde el día siguiente al de la publicación de la convocatoria en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES414 - Palencia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 210000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diputaciondepalencia.es/system/files/bop/2014/20140709-bop-82-ordinario.pdf",
+ "urlSede": "http://sede.diputaciondepalencia.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950415",
+ "documentos": [
+  {
+   "id": "1580615",
+   "nombre": "bases de para la concesion de subvenciones a huebra 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580615"
+  },
+  {
+   "id": "1580623",
+   "nombre": "TEC.006.A-III_Compromiso_participacion_vecinal_editable.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580623"
+  },
+  {
+   "id": "1580622",
+   "nombre": "TEC_006_A_II_Formulario_final_autorrellenable.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580622"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:29.999Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a ayuntamientos y entidades locales menores de la provincia de Palencia para promover acciones de voluntariado ambiental destinadas a la mejora y mantenimiento de espacios comunes. Financia hasta el 100% del presupuesto con un importe máximo de 5.000 euros por iniciativa, o hasta 8.000 euros para programas de compostaje comunitario.",
+  "paraQuien": "Ayuntamientos de población inferior a 20.000 habitantes y entidades locales menores de la provincia de Palencia.",
+  "cuantia": "Hasta el 100% del presupuesto aceptado, con un máximo de 5.000,00 euros por iniciativa (o hasta 8.000,00 euros para compostaje comunitario).",
+  "plazo": "Dos meses desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a un ayuntamiento de menos de 20.000 habitantes o ser entidad local menor de la provincia de Palencia.",
+   "Contar con la implicación vecinal como condición imprescindible para participar.",
+   "Disponer de la financiación necesaria y acreditar crédito adecuado y suficiente en el presupuesto de la entidad.",
+   "Presentar la solicitud de forma telemática en la sede electrónica de la Diputación de Palencia mediante el formulario correspondiente."
+  ],
+  "tags": [
+   "voluntariado ambiental",
+   "ayuntamientos",
+   "palencia",
+   "compostaje",
+   "sostenibilidad",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:25:14.595Z"
+ },
+ "iaIntentos": 0
+}

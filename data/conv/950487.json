@@ -1,0 +1,71 @@
+{
+ "id": "950487",
+ "slug": "convocatoria-anticipada-2026-razas-autoctonas-canarias-950487",
+ "titulo": "CONVOCATORIA ANTICIPADA 2026 RAZAS AUTOCTONAS CANARIAS",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-02-05",
+ "textoInicio": "A partir del día 4 de enero de 2027",
+ "textoFin": "Último día para presentar las solicitudes el día 5 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 251000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/rd/2025/12/10/1133",
+ "urlSede": "https://sede.gobiernodecanarias.org/sede/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950487",
+ "documentos": [
+  {
+   "id": "1580806",
+   "nombre": "Documento convocatoria castellano.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580806"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:13.988Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades para el fomento, conservación y control de rendimiento de las razas autóctonas canarias. Está dirigida a asociaciones de criadores y pymes del sector ganadero en Canarias, con un presupuesto total de 251.000 euros.",
+  "paraQuien": "Asociaciones de criadores y PYME titulares de explotaciones ganaderas en Canarias.",
+  "cuantia": "251.000,00 €",
+  "plazo": "Un mes contado a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Canarias.",
+  "finSolicitud": "2027-02-05",
+  "requisitos": [
+   "Estar oficialmente reconocidas para la gestión del Libro o Libros Genealógicos de la raza o razas autóctonas canarias.",
+   "Tener cargados en el Sistema Nacional de Información de Razas (ARCA) los datos obligatorios exigidos antes de la concesión definitiva.",
+   "Cumplir con la condición de PYME en las explotaciones integradas o estar sujeto a los requisitos de entidades elegibles.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ganadería",
+   "canarias",
+   "razas autóctonas",
+   "subvención",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:03:01.776Z"
+ },
+ "iaIntentos": 0
+}

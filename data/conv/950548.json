@@ -1,0 +1,71 @@
+{
+ "id": "950548",
+ "slug": "ayudas-a-la-contratacion-de-personal-especializado-en-transferencia-y-950548",
+ "titulo": "Ayudas a la contratación de personal especializado en transferencia y valorización del conocimiento 2027",
+ "organo": "DEPARTAMENTO DE UNIVERSIDAD, INNOVACION Y TRANSFORMACION DIGITAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "comenzará el día siguiente al de la  publicación de la convocatoria en el Boletín Oficial de Navarra",
+ "textoFin": " finalizará en el momento en que se agote el crédito disponible",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72.1",
+   "nombre": "Investigación y desarrollo experimental en ciencias naturales y técnicas"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 165000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950548",
+ "documentos": [
+  {
+   "id": "1580908",
+   "nombre": "Resolución de aprobación de las BBRR_Transferólogos27_420E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580908"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:06.000Z",
+ "ia": {
+  "resumen": "Esta ayuda financia los costes laborales y salariales de la contratación de personal especializado en transferencia y valorización del conocimiento. Está dirigida a agentes del Sistema Navarro de I+D+i para impulsar la transferencia al tejido productivo y social. La cuantía fija es de 27.500 euros por año de contratación.",
+  "paraQuien": "Agentes del Sistema Navarro de I+D+i (universidades, centros de investigación, institutos de investigación sanitaria y centros tecnológicos).",
+  "cuantia": "27.500 euros por año de contratación para los grupos de cotización 1 o 2.",
+  "plazo": "Comenzará el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra y finalizará en el momento en que se agote el crédito disponible, siendo el límite el 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Estar acreditado y encuadrado como universidad, centro de investigación, instituto de investigación sanitaria o centro tecnológico en el SINAIDi.",
+   "La persona contratada debe contar con titulación universitaria y estar inscrita como demandante de empleo.",
+   "El contrato debe ser a tiempo completo, con una duración mínima de 12 meses y un salario bruto anual mínimo de 27.000 euros.",
+   "Presentar la solicitud telemáticamente junto con la memoria de actuaciones."
+  ],
+  "tags": [
+   "navarra",
+   "investigacion",
+   "contratacion",
+   "innovacion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:21:02.189Z"
+ },
+ "iaIntentos": 0
+}

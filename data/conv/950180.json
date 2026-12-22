@@ -1,0 +1,79 @@
+{
+ "id": "950180",
+ "slug": "linea-de-subvencion-6-4-fiestas-patronales-madalenas-2027-950180",
+ "titulo": "LINEA DE SUBVENCIÓN 6.4: FIESTAS PATRONALES-MADALENAS-2027",
+ "organo": "AYUNTAMIENTO DE ERRENTERIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-02-16",
+ "finSolicitud": "2027-03-10",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES21 - PAIS VASCO"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 95000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://errenteria.eus/es/zu/subvenciones/#cultura",
+ "urlSede": "https://errenteria.eus/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950180",
+ "documentos": [
+  {
+   "id": "1580077",
+   "nombre": "deialdia_sinatuta.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580077"
+  },
+  {
+   "id": "1580080",
+   "nombre": "6_4_oinarri espezifikoak.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580080"
+  },
+  {
+   "id": "1580078",
+   "nombre": "deialdia_sinatuta.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580078"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:54:11.996Z",
+ "ia": {
+  "resumen": "Esta línea de subvención del Ayuntamiento de Errenteria financia actividades relacionadas con las Fiestas Patronales de Madalenas 2027. Cuenta con un presupuesto total de 95.000 euros dirigido a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "95.000 euros",
+  "plazo": "Del 16 de febrero de 2027 al 10 de marzo de 2027",
+  "finSolicitud": "2027-03-10",
+  "requisitos": [
+   "Tener la condición de persona jurídica que no desarrolla actividad económica",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "subvencion",
+   "cultura",
+   "fiestas",
+   "errenteria",
+   "pais vasco"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:13:25.682Z"
+ },
+ "iaIntentos": 0
+}

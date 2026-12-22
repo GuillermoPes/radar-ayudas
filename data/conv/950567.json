@@ -1,0 +1,79 @@
+{
+ "id": "950567",
+ "slug": "subvencion-clubes-y-asociaciones-deportivas-2026-950567",
+ "titulo": "Subvención clubes y asociaciones deportivas 2026",
+ "organo": "AYUNTAMIENTO DE PEDREZUELA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Dia siguiente a su publicación",
+ "textoFin": "10 días naturales desde publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 12000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://pedrezuela.info/areas/deportes/",
+ "urlSede": "https://pedrezuela.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950567",
+ "documentos": [
+  {
+   "id": "1581019",
+   "nombre": "SOLICITUD subvencion deportes.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581019"
+  },
+  {
+   "id": "1581018",
+   "nombre": "BASES REGULADORAS 2026 clubes y asociaciones deportivas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581018"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:52:59.999Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Pedrezuela financia los gastos de funcionamiento y actividades de clubes y asociaciones deportivas para el año 2026 o temporada 2025/2026. Está dirigida a entidades sin ánimo de lucro y cuenta con un presupuesto total de 12.000 euros.",
+  "paraQuien": "Clubes y asociaciones deportivas de Pedrezuela.",
+  "cuantia": "Hasta agotar el presupuesto total de la convocatoria de 12.000 euros.",
+  "plazo": "10 días naturales desde su publicación.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un club o asociación deportiva.",
+   "Presentar la solicitud junto con la documentación requerida (Anexos 1 al 5).",
+   "Desarrollar actividades durante el año 2026 o temporada 2025/2026."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "pedrezuela",
+   "asociaciones",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:17:34.227Z"
+ },
+ "iaIntentos": 0
+}

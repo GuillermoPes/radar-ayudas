@@ -1,0 +1,72 @@
+{
+ "id": "950465",
+ "slug": "subvencions-previstas-nominativamente-no-orzamento-do-concello-de-baiona-a-favor-950465",
+ "titulo": "SUBVENCIÓNS PREVISTAS NOMINATIVAMENTE NO ORZAMENTO DO CONCELLO DE BAIONA A FAVOR DAS ANPAS",
+ "organo": "AYUNTAMIENTO DE BAIONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES114 - Pontevedra"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 16200,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://baiona.sedelectronica.gal/transparency/dad9204c-21e2-4e7f-bda3-35cbfc27b7d6/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950465",
+ "documentos": [
+  {
+   "id": "1580744",
+   "nombre": "20261203_Certificado_Certificado Xunta de Goberno_CERTIFICADO 2026-1125 [CERT 2624 ASOCIACIONES].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580744"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:21.989Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Baiona concede subvenciones nominativas directas para financiar los gastos del programa de comedor escolar gestionado por asociaciones de madres y padres. El presupuesto total asciende a 16.200 euros, repartidos en 4.050 euros para cada entidad beneficiaria. Esta ayuda está dirigida a personas jurídicas sin actividad económica en el ámbito de la educación.",
+  "paraQuien": "Asociaciones de madres y padres de alumnos (ANPA y AFA) del municipio de Baiona.",
+  "cuantia": "4.050,00 euros por entidad beneficiaria, con un presupuesto total de 16.200,00 euros.",
+  "plazo": "No especificado",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No tener deudas de ningún tipo con el Ayuntamiento de Baiona.",
+   "Aportar la documentación acreditativa de la entidad, CIF y estatutos.",
+   "Presentar declaración jurada de otras ayudas obtenidas para la misma finalidad."
+  ],
+  "tags": [
+   "ayuntamiento de baiona",
+   "comedor escolar",
+   "anpa",
+   "subvencion nominativa",
+   "pontevedra",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:04:22.548Z"
+ },
+ "iaIntentos": 0
+}

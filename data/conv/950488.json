@@ -1,0 +1,71 @@
+{
+ "id": "950488",
+ "slug": "sostenible-paces-de-la-comunidad-autonoma-de-canarias-en-su-modalidad-1-subv-950488",
+ "titulo": "Sostenible (PACES) de la Comunidad Autónoma de Canarias en su MODALIDAD 1.SUBV. elaboración, modificación y desarrollo de los Planes Municipales de Acció",
+ "organo": "CONSEJERÍA DE TRANSICIÓN ECOLÓGICA Y ENERGÍA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 65764.58,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTP://GOBIERNODECANARIAS.ORG",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950488",
+ "documentos": [
+  {
+   "id": "1580807",
+   "nombre": "Documento convocatoria castellano.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580807"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:12.985Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la elaboración, modificación y desarrollo de Planes Municipales de Acción para el Clima y la Energía (PACES) en Canarias. Está destinada a ayuntamientos y entidades supramunicipales para apoyar la transición energética local. Las cuantías varían según el número de habitantes y el tipo de actuación.",
+  "paraQuien": "Ayuntamientos de Canarias y entidades de gestión territorial supramunicipal o mancomunidades de municipios.",
+  "cuantia": "Hasta el 100% de los costes subvencionables según la población (desde el 100% en municipios de hasta 5.000 habitantes hasta el 70% en los de más de 50.000), con un máximo de 50.000 euros por actividad por regla general.",
+  "plazo": "Desde el 1 de enero del año de la convocatoria hasta el 20 de octubre del ejercicio siguiente.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un ayuntamiento o entidad supramunicipal en Canarias.",
+   "Haberse adherido al Pacto de las Alcaldías para el Clima y la Energía.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse en ninguna de las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "canarias",
+   "clima",
+   "energia",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:02:27.587Z"
+ },
+ "iaIntentos": 0
+}

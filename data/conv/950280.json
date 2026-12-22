@@ -1,0 +1,76 @@
+{
+ "id": "950280",
+ "slug": "bases-reguladoras-de-la-concesion-de-ayudas-para-el-transporte-escolar-durante-950280",
+ "titulo": "Bases reguladoras de la concesión de ayudas para el transporte escolar durante el curso académico 2025-2026 del municipio de Orba",
+ "organo": "AYUNTAMIENTO DE ORBA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Pr",
+ "textoFin": "Diez días hábiles a contar desde el día siguiente al de la publicación del extracto convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://orba.sedelectronica.es/board",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950280",
+ "documentos": [
+  {
+   "id": "1580318",
+   "nombre": "20260508_Uns altres_ANEXO I 25 25 AYUDAS PARA EL TRANSPORTE ESCOLAR.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580318"
+  },
+  {
+   "id": "1580315",
+   "nombre": "20260508_Uns altres_BASES 25 26 AYUDAS PARA EL TRANSPORTE ESCOLAR.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580315"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:59.985Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Orba financia parcialmente los gastos de transporte escolar para estudiantes que cursan estudios fuera del municipio durante el curso 2025-2026. La ayuda está destinada a personas físicas que no desarrollan actividad económica y cubre entre un 10% y un 100% de las mensualidades según baremo socioeconómico. El presupuesto total asciende a 3.000 euros.",
+  "paraQuien": "Alumnado empadronado en Orba que cursa estudios fuera del municipio (secundaria, bachillerato, ciclos formativos y FP).",
+  "cuantia": "Hasta el 100% de las mensualidades del curso escolar (nueve meses), según la puntuación obtenida en el baremo.",
+  "plazo": "Diez días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Orba desde hace más de un año junto con los progenitores o representantes legales.",
+   "Estar matriculado en al menos el 50% de un curso lectivo oficial fuera del municipio para el curso 2025-2026.",
+   "La distancia al centro de estudios debe ser superior a 2,5 km desde el Ayuntamiento de Orba.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "transporte escolar",
+   "educación",
+   "ayuntamiento de orba",
+   "estudiantes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:29:11.446Z"
+ },
+ "iaIntentos": 0
+}

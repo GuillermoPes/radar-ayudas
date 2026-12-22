@@ -1,0 +1,70 @@
+{
+ "id": "950390",
+ "slug": "convenio-de-colaboracion-entre-el-ayuntamiento-de-argentona-i-la-escuela-sant-950390",
+ "titulo": "CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ARGENTONA I LA ESCUELA  SANT MIQUEL DEL CROS PARA EL AÑO 2026.",
+ "organo": "AYUNTAMIENTO DE ARGENTONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 14000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anunci/3799478/aprovacio-definitiva-de-l-ordenanca-de-subvencions-de-l-ajuntament-d-argentona-ajuntament-d-argentona",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950390",
+ "documentos": [
+  {
+   "id": "1580600",
+   "nombre": "Convenio_de_col·laboració_per_a_lany_2026_entre_lAjuntament_dArgentona_i_lEscola_Sant_Miquel_del_Cros.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580600"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:32.006Z",
+ "ia": {
+  "resumen": "Ayuda directa concedida por el Ayuntamiento de Argentona a la Escuela Sant Miquel del Cros para el año 2026. Cuenta con un presupuesto total de 14.000 euros destinado a entidades que no desarrollan actividad económica en el sector de actividades artísticas, deportivas y de entretenimiento.",
+  "paraQuien": "Escuela Sant Miquel del Cros",
+  "cuantia": "14000 euros",
+  "plazo": "Desde el 1 de enero de 2026 hasta el 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Pertenecer al sector de actividades artísticas, deportivas y de entretenimiento",
+   "Estar adscrito al ámbito territorial de Barcelona"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "argentona",
+   "subvencion",
+   "barcelona",
+   "2026"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:05:21.004Z"
+ },
+ "iaIntentos": 0
+}

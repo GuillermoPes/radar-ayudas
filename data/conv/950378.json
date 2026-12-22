@@ -1,0 +1,82 @@
+{
+ "id": "950378",
+ "slug": "decreto-de-fecha-6-de-noviembre-de-2026-de-la-delegada-del-area-de-gobierno-de-950378",
+ "titulo": "Decreto de fecha 6 de noviembre de 2026 de la Delegada del Área de Gobierno de Cultura, Turismo y Deporte, por el que se aprueba la convocatoria pública de subvenciones, en régimen de concurrencia competitiva, destinadas a espacios de formato medio y gran",
+ "organo": "ÁREA DE GOBIERNO DE CULTURA, TURISMO Y DEPORTE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DESDE EL DÍA SIGUIENTE A LA PUBLICACIÓN DE LA CONVOCATORIA EN EL BOCM",
+ "textoFin": "10 DIAS HÁBILES CONTADOS A PARTIR DEL DIA SIGUIENTE A LA PUBLICACIÓN EN EL BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 1755000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950378",
+ "documentos": [
+  {
+   "id": "1580785",
+   "nombre": "BASES DE LA CONVOCATORIA CONV.SUBV.ESPACIOS ACTIV. ESCÉNICA Y SALAS CINE 27.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580785"
+  },
+  {
+   "id": "1580787",
+   "nombre": "RESOLUCIÓN APROBACIÓN AJUSTE.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580787"
+  },
+  {
+   "id": "1580786",
+   "nombre": "RESOLUCIÓN APROBACIÓN AJUSTE.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580786"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:33.989Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Madrid destinada a financiar gastos de actividad, promoción y sostenibilidad de salas de actividad escénica y de exhibición cinematográfica de formato medio y grande. Va dirigida a empresas privadas que gestionen estos espacios en Madrid con una cuantía máxima de hasta el 30% del presupuesto subvencionable presentado.",
+  "paraQuien": "Empresas privadas (personas físicas o jurídicas) titulares de la gestión de salas de actividad escénica o de exhibición cinematográfica en Madrid.",
+  "cuantia": "El importe de la ayuda cubre como máximo el 30% del presupuesto de gastos subvencionables, con un límite máximo de 150.000 euros para salas de actividad escénica y 50.000 euros para salas de cine.",
+  "plazo": "10 días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ostentar la titularidad de la gestión de la sala o espacio mediante propiedad, arrendamiento, cesión u otro título jurídico válido.",
+   "Comprometerse mediante declaración responsable a mantener la actividad del espacio abierta al público con programación estable y continua durante todo el periodo subvencionable.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social, así como no tener deudas pendientes con el Ayuntamiento de Madrid.",
+   "No encontrarse incurso en ninguna de las prohibiciones establecidas en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "cultura",
+   "teatro",
+   "cine",
+   "madrid",
+   "ayudas",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:26:21.682Z"
+ },
+ "iaIntentos": 0
+}

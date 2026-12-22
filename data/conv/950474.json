@@ -1,0 +1,72 @@
+{
+ "id": "950474",
+ "slug": "bases-reguladoras-y-convocatoria-de-subvenciones-para-la-promocion-y-fomento-de-950474",
+ "titulo": "Bases reguladoras y Convocatoria de Subvenciones para la Promoción y Fomento de la Dinamización Demográfica en las Entidades Locales de la provincia de Toledo en riesgo, intensa y extrema despoblación durante el ejercicio 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE TOLEDO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-01-15",
+ "finSolicitud": "2028-01-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.9",
+   "nombre": "Otras actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES425 - Toledo"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diputoledo.es/global/ver-pdf/36599",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950474",
+ "documentos": [
+  {
+   "id": "1580773",
+   "nombre": "71. Bases y Conv Subv Dinamización Demografica Entidades Locales Toledo 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580773"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:17.000Z",
+ "ia": {
+  "resumen": "Esta ayuda de la Diputación Provincial de Toledo financia gastos derivados del nacimiento o adopción de hijos en municipios con problemas de despoblación. Está dirigida a familias empadronadas en dichas localidades y ofrece una cuantía máxima individualizada de hasta 1.500 euros según el orden del hijo.",
+  "paraQuien": "Familias empadronadas en municipios de la provincia de Toledo afectados por despoblación que tengan hijos nacidos o adoptados en 2027.",
+  "cuantia": "1.000 euros para el primer hijo, 1.200 euros para el segundo y 1.500 euros para el tercer hijo o siguientes.",
+  "plazo": "Desde el 15 de enero de 2027 hasta el 15 de enero de 2028.",
+  "finSolicitud": "2028-01-15",
+  "requisitos": [
+   "Estar empadronado al menos un progenitor de forma continuada con una antigüedad mínima de un año anterior al nacimiento o adopción en un municipio de Toledo en riesgo, intensa o extrema despoblación.",
+   "Que el hijo nazca o sea adoptado entre el 1 de enero de 2027 y el 31 de diciembre de 2027.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y no ser deudor por reintegro de subvenciones.",
+   "El hijo nacido o adoptado debe estar empadronado en la entidad local en la fecha de presentación de la solicitud."
+  ],
+  "tags": [
+   "despoblación",
+   "natalidad",
+   "toledo",
+   "ayuda familiar",
+   "nacimiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:03:28.618Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,71 @@
+{
+ "id": "950447",
+ "slug": "resolucion-de-21-de-dic-de-2026-fom-trab-aut-l-2-orden-29-06-23-i-activ-950447",
+ "titulo": "RESOLUCIÓN DE 21 DE DIC DE 2026 Fom.Trab.Aut. L.2 Orden 29.06.23 I.Activ",
+ "organo": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-05-03",
+ "finSolicitud": "2027-06-30",
+ "textoInicio": "dia siguiente de la publicacion",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 12500000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/eboja/2023/125/BOJA23-125-00028-11351-01_00286376.pdf",
+ "urlSede": "https://juntadeandalucia.es/organismos/empleoformacionytrabajoautonomo/servicios/procedimientos.html",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950447",
+ "documentos": [
+  {
+   "id": "1580726",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580726"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:24.989Z",
+ "ia": {
+  "resumen": "Esta convocatoria de subvenciones de la Junta de Andalucía financia a tanto alzado la puesta en marcha de nuevos autónomos que disfrutan de la cuota reducida de la Seguridad Social. Ofrece importes de entre 3.800 y 5.500 euros según el colectivo y si la actividad se realiza en municipios pequeños. Está dirigida a personas trabajadoras autónomas que hayan iniciado su actividad entre el 1 de octubre de 2026 y el 30 de abril de 2027.",
+  "paraQuien": "Personas trabajadoras autónomas beneficiarias de la cuota reducida de la Seguridad Social en Andalucía.",
+  "cuantia": "Entre 3.800 y 5.500 euros a tanto alzado, con incrementos para municipios de menos de 10.000 habitantes.",
+  "plazo": "Del 3 de mayo al 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Estar dado de alta en el RETA o en el grupo primero del Régimen Especial del Mar.",
+   "Ser beneficiario de la cuota reducida del artículo 38 ter de la Ley 20/2007.",
+   "Desarrollar la actividad económica o profesional en Andalucía.",
+   "Contar con un plan de viabilidad con resultado positivo antes de impuestos en todas las anualidades."
+  ],
+  "tags": [
+   "autónomos",
+   "andalucía",
+   "subvención",
+   "emprendimiento",
+   "cuota reducida"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:04:26.684Z"
+ },
+ "iaIntentos": 0
+}

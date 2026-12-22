@@ -1,0 +1,77 @@
+{
+ "id": "950267",
+ "slug": "orden-de-14-de-diciembre-de-2026-por-la-que-se-establecen-las-bases-reguladoras-950267",
+ "titulo": "Orden de 14 de diciembre de 2026 por la que se establecen las bases reguladoras para la concesión de ayudas para la adquisición de vehículos adaptados a personas con movilidad reducida (EUROTAXI), vehículos taxi de emisiones CERO y vehículos taxi ECO y se",
+ "organo": "CONSELLERÍA DE PRESIDENCIA, JUSTICIA Y DEPORTES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-10-14",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "49.3",
+   "nombre": "Otro transporte terrestre de pasajeros"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 500000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20261221&ruta=Indice243_es.html&lang=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950267",
+ "documentos": [
+  {
+   "id": "1580298",
+   "nombre": "Orde taxis_2027_IF303A.G_20261221_105130.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580298"
+  },
+  {
+   "id": "1580297",
+   "nombre": "Orden taxis_2027_IF303A_C_20261221_105058.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580297"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:54:00.998Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la adquisición de vehículos nuevos adaptados para personas con movilidad reducida (Eurotaxi), así como vehículos taxi de emisiones cero y ECO. Está dirigida a personas físicas titulares de autorizaciones de transporte VT-N domiciliadas en Galicia para fomentar la modernización y accesibilidad del sector. Las cuantías de la ayuda varían desde 1.000 euros hasta 10.000 euros según la tipología del vehículo.",
+  "paraQuien": "Personas físicas titulares de autorizaciones de transporte de la serie VT-N domiciliadas en Galicia.",
+  "cuantia": "10.000 euros para taxi adaptado (Eurotaxi), 4.000 euros para taxi de cero emisiones y 1.000 euros para taxi ECO.",
+  "plazo": "Del 11 de enero de 2027 al 14 de octubre de 2027.",
+  "finSolicitud": "2027-10-14",
+  "requisitos": [
+   "Ser titular de una autorización de transporte de la serie VT-N domiciliada en Galicia y en vigor.",
+   "Adquirir un vehículo nuevo adaptado (Eurotaxi), de emisiones cero o ECO, sin admitir vehículos de segunda mano ni de renting.",
+   "No haber sido beneficiario de una ayuda análoga de la Xunta de Galicia desde el año 2021 para la misma autorización VT-N, según los criterios específicos.",
+   "Mantener la titularidad del vehículo y su destino efectivo a la actividad de taxi durante al menos cinco años."
+  ],
+  "tags": [
+   "taxi",
+   "galicia",
+   "movilidad",
+   "ecologico",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:11:31.859Z"
+ },
+ "iaIntentos": 0
+}

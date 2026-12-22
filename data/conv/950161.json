@@ -1,0 +1,72 @@
+{
+ "id": "950161",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-a-entidades-ciudadanas-para-la-950161",
+ "titulo": "Convocatoria para la concesión de subvenciones a entidades ciudadanas para la participación en el desfile de carnaval 2027",
+ "organo": "AYUNTAMIENTO DE PARLA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "día siguiente de su publicación en BOCM",
+ "textoFin": "Quince días Hábiles a partir de su publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.ayuntamientoparla.es/portal/sede/RecursosWeb/DOCUMENTOS/1/0_753_1.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950161",
+ "documentos": [
+  {
+   "id": "1580047",
+   "nombre": "CONVOCATORIA_SUBVENCIONES_CARNAVAL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580047"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:54:17.995Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Parla financia la participación de entidades ciudadanas en el desfile de carnaval de 2027. Va dirigida a asociaciones y entidades sin ánimo de actividad económica inscritas en el registro municipal antes del 31 de diciembre de 2025. El presupuesto total asciende a 15.000 euros distribuidos en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones, partidos políticos y entidades ciudadanas legalmente constituidas e inscritas en el registro municipal.",
+  "cuantia": "15.000 euros en total, repartidos según los puntos obtenidos por cada comparsa participante.",
+  "plazo": "Quince días hábiles a partir de su publicación en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar registradas en el Registro de Asociaciones del Ayuntamiento con anterioridad al 31 de diciembre de 2025.",
+   "Participar con una comparsa de al menos doce componentes disfrazados.",
+   "No estar incursa en las causas de incapacidad del artículo 13.2 de la Ley General de Subvenciones.",
+   "Presentar la solicitud acompañada del proyecto y las declaraciones responsables requeridas."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura",
+   "parla",
+   "subvencion",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:31:43.548Z"
+ },
+ "iaIntentos": 0
+}

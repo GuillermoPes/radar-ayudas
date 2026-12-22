@@ -1,0 +1,75 @@
+{
+ "id": "950163",
+ "slug": "convocatoria-de-prestaciones-economicas-individualizadas-de-emergencia-social-950163",
+ "titulo": "Convocatoria de prestaciones económicas individualizadas de emergencia social, del Ayuntamiento de Massanassa para el ejercicio 2027",
+ "organo": "AYUNTAMIENTO DE MASSANASSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de la publicación en el BOP del extracto de la convocatoria",
+ "textoFin": "31/10/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dival.es/bop/downloads?anuncioNumReg=2021/00356&lang=va",
+ "urlSede": "https://massanassa.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950163",
+ "documentos": [
+  {
+   "id": "1580048",
+   "nombre": "DECRETO 2026-2581 [RESOLUCION PEISS 2027 EXPTE 9211_2026].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580048"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:54:16.984Z",
+ "ia": {
+  "resumen": "Convocatoria de prestaciones económicas de emergencia social del Ayuntamiento de Massanassa para el ejercicio 2027. Financia necesidades básicas, suministros energéticos, alquiler e hipoteca, y otras situaciones de urgente necesidad a personas en situación de vulnerabilidad. Cuenta con un presupuesto total de 100.000 euros.",
+  "paraQuien": "Personas físicas o unidades familiares en situación de grave necesidad y con insuficiencia de recursos económicos en Massanassa.",
+  "cuantia": "Variable según la modalidad de la ayuda y la puntuación obtenida, con un límite máximo vinculado al IPREM vigente.",
+  "plazo": "Desde el día siguiente de la publicación en el BOP hasta el 31/10/2027 (con carácter extraordinario hasta el 30/11/2027).",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar empadronado y residir habitualmente en Massanassa con una antigüedad mínima de 12 meses.",
+   "Que la renta per cápita anual de la unidad familiar no exceda de 1,5 veces el IPREM vigente.",
+   "No disponer de recursos o ingresos suficientes para afrontar los gastos de la situación de emergencia.",
+   "Haber justificado debidamente ayudas anteriores y cumplir con las obligaciones del programa de intervención social."
+  ],
+  "tags": [
+   "emergencia social",
+   "ayudas municipales",
+   "massanassa",
+   "servicios sociales",
+   "valencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:31:35.211Z"
+ },
+ "iaIntentos": 0
+}

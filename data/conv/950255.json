@@ -1,0 +1,86 @@
+{
+ "id": "950255",
+ "slug": "orden-de-10-de-diciembre-de-2026-por-la-que-se-establecen-las-bases-reguladoras-950255",
+ "titulo": "Orden de 10 de diciembre de 2026 por la que se establecen las bases reguladoras y se convocan ayudas de movilidad, complementarias a las concedidas por la Unión Europea, para el alumnado de las universidades del Sistema universitario de Galicia que partic",
+ "organo": "CONSELLERÍA DE EDUCACIÓN, CIENCIA, UNIVERSIDADES E FORMACIÓN PROFESIONAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-01-05",
+ "finSolicitud": "2027-02-04",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 1864450,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950255",
+ "documentos": [
+  {
+   "id": "1580276",
+   "nombre": "ORDEN ERASMUS 2027 castellano_20261221_103751.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580276"
+  },
+  {
+   "id": "1580279",
+   "nombre": "ED417A-G_20261221_103916.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580279"
+  },
+  {
+   "id": "1580278",
+   "nombre": "ED417A-C_20261221_103849.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580278"
+  },
+  {
+   "id": "1580277",
+   "nombre": "ORDE DOG ERASMUS 2027 gallego_20261221_103816.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580277"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:54:01.982Z",
+ "ia": {
+  "resumen": "Esta convocatoria ofrece ayudas de movilidad complementarias a las de la Unión Europea para estudiantes universitarios gallegos que participan en el programa Erasmus+ Estudios durante el curso 2026/2027. La cuantía varía entre 100 y 175 euros al mes según el país de destino, con un presupuesto total de 1.864.450 euros.",
+  "paraQuien": "Alumnado matriculado en universidades del Sistema universitario de Galicia que participa en Erasmus Estudios.",
+  "cuantia": "Entre 100 y 175 euros mensuales según el grupo de país de destino, para estancias de entre dos y nueve meses.",
+  "plazo": "Un mes desde el día siguiente al de la publicación de la convocatoria en el Diario Oficial de Galicia.",
+  "finSolicitud": "2027-02-04",
+  "requisitos": [
+   "Estar matriculado en el curso 2026/2027 en una universidad del Sistema universitario de Galicia para estudios oficiales de grado.",
+   "Participar en el programa Erasmus Estudios en países del programa con autorización de la universidad de origen y ser beneficiario de la ayuda Erasmus+.",
+   "No haber disfrutado de esta ayuda complementaria en convocatorias anteriores.",
+   "Realizar una estancia de un mínimo de dos meses y un máximo de nueve meses."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "universidad",
+   "galicia",
+   "movilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:11:54.894Z"
+ },
+ "iaIntentos": 0
+}

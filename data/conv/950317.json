@@ -1,0 +1,86 @@
+{
+ "id": "950317",
+ "slug": "convocatoria-de-subvenciones-en-regimen-de-evaluacion-individualizada-destinadas-950317",
+ "titulo": "Convocatoria de Subvenciones en Régimen de Evaluación Individualizada destinadas a regular la subsidiación de alquileres a familias en situación de crisis u otras situaciones. Programa provivienda 2027",
+ "organo": "AYUNTAMIENTO DE PAMPLONA/IRUÑA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-10-31",
+ "textoInicio": "AL DIA SIGUIENTE DE LA PUBLICACIÓN BON",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "77",
+   "nombre": "Actividades de alquiler"
+  }
+ ],
+ "regiones": [
+  "ES220 - Navarra"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sedeelectronica.pamplona.es/buscadortramites.aspx?cat=3&subcat=2&pagina=0&enlace=LiConcAyudasSubvenciones",
+ "urlSede": "https://sedeelectronica.pamplona.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950317",
+ "documentos": [
+  {
+   "id": "1580395",
+   "nombre": "BASES CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580395"
+  },
+  {
+   "id": "1580398",
+   "nombre": "ANEXOS EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580398"
+  },
+  {
+   "id": "1580397",
+   "nombre": "ANEXOS CASTELLANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580397"
+  },
+  {
+   "id": "1580396",
+   "nombre": "BASES EUSKERA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580396"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:52.987Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Pamplona financia parcialmente el coste del alquiler de la vivienda habitual o habitación para familias en situación de crisis socioeconómica o vulnerabilidad. Está destinada a personas físicas que participan en un itinerario de inclusión social municipal. La cuantía cubre entre el 50% y el 70% del alquiler real según la renta per cápita.",
+  "paraQuien": "Personas físicas en situación de vulnerabilidad o crisis socioeconómica que participan en un itinerario de inclusión social.",
+  "cuantia": "Entre el 50% y el 70% del coste real del alquiler mensual, con un tope máximo de 700 euros para viviendas y 300 euros para habitaciones.",
+  "plazo": "Hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar empadronado en Pamplona con una antigüedad mínima de 6 meses.",
+   "Ser titular o cotitular del contrato de alquiler en el municipio.",
+   "Participar y cumplir un plan consensuado de inclusión social en vivienda con los servicios sociales municipales.",
+   "Cumplir con los límites de ingresos y bienes establecidos en la convocatoria."
+  ],
+  "tags": [
+   "alquiler",
+   "vivienda",
+   "ayuntamiento de pamplona",
+   "inclusion social",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:10:00.857Z"
+ },
+ "iaIntentos": 0
+}

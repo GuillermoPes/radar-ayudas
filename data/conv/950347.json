@@ -1,0 +1,72 @@
+{
+ "id": "950347",
+ "slug": "resolucion-de-21-de-diciembre-de-2026-linea-2-950347",
+ "titulo": "Resolución de 21 de diciembre de 2026. Línea 2",
+ "organo": "AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-27",
+ "textoInicio": "A partir del 7 de enero de 2027",
+ "textoFin": "15 días hábiles posteriores",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 125000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2026/82/3",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950347",
+ "documentos": [
+  {
+   "id": "1580482",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580482"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:44.999Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Agencia Andaluza de Instituciones Culturales financia proyectos de apoyo a la producción de conciertos y espectáculos musicales. Va dirigida a pymes y personas físicas que desarrollan actividad económica en el sector. Cuenta con un presupuesto total de 125.000 euros para esta línea.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector de la música y las artes escénicas en Andalucía.",
+  "cuantia": "Cuantía máxima de subvención por proyecto de 40.000,00 euros, sin superar el 75% del presupuesto aceptado.",
+  "plazo": "15 días hábiles",
+  "finSolicitud": "2027-01-27",
+  "requisitos": [
+   "Estar dado de alta en alguna de las actividades económicas correspondientes al ámbito profesional.",
+   "Disponer de un establecimiento o sucursal en Andalucía en el momento en que las ayudas se hagan efectivas.",
+   "Dedicarse profesionalmente a actividades relacionadas con la música.",
+   "Obtener una puntuación total mínima de 60 puntos en la valoración de los criterios."
+  ],
+  "tags": [
+   "música",
+   "conciertos",
+   "espectáculos",
+   "subvención",
+   "andalucía",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:09:13.451Z"
+ },
+ "iaIntentos": 0
+}

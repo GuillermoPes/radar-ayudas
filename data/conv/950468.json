@@ -1,0 +1,72 @@
+{
+ "id": "950468",
+ "slug": "bases-convocatoria-concurso-de-carteles-fiestas-de-san-juan-2027-950468",
+ "titulo": "BASES CONVOCATORIA CONCURSO DE CARTELES FIESTAS DE SAN JUAN 2027",
+ "organo": "AYUNTAMIENTO DE CORIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2026-12-16",
+ "finSolicitud": "2027-03-05",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 1200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.coria.org/PortalCiudadano/menus/wfrBienvenida.aspx?param=MTAmMDY3&doctram=MjAxOTcw",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950468",
+ "documentos": [
+  {
+   "id": "1580748",
+   "nombre": "ANUNCIO BASES CONCURSO CARTELES FIESTAS SAN JUAN 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580748"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:19.995Z",
+ "ia": {
+  "resumen": "Convocatoria del concurso para seleccionar el cartel oficial de las Fiestas de San Juan 2027 en Coria. Está dirigida a personas físicas mayores de edad e incluye un premio en metálico para la obra ganadora.",
+  "paraQuien": "Personas físicas mayores de edad, nacionales o extranjeras.",
+  "cuantia": "1.200 euros",
+  "plazo": "Hasta el 5 de marzo de 2027 a las 14:00 horas",
+  "finSolicitud": "2027-03-05",
+  "requisitos": [
+   "Presentar un trabajo original e inédito en formato de 50 cm x 70 cm montado sobre cartón pluma.",
+   "Incluir la rotulación obligatoria y el Escudo Oficial del Ayuntamiento de Coria.",
+   "Aportar la solicitud de inscripción, declaración de originalidad y fotocopia del DNI.",
+   "Hallarse al corriente en obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "concurso",
+   "carteles",
+   "fiestas",
+   "coria",
+   "arte",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:03:46.699Z"
+ },
+ "iaIntentos": 0
+}

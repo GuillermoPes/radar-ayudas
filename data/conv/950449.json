@@ -1,0 +1,72 @@
+{
+ "id": "950449",
+ "slug": "convocatoria-de-subvenciones-de-concesion-directa-a-municipios-de-la-provincia-950449",
+ "titulo": "Convocatoria de Subvenciones de Concesión Directa a municipios de la provincia de Cáceres de menos de 20.000 hab para la contratación y/o mantenimiento de personal informador y dinamizador turístico en los centros de interpretación adscritos a la Red",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CÁCERES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "desde el día siguiente de la publicación del extracto",
+ "textoFin": "último día hábil, transcurrido 15 días hábiles desde el día siguiente a la publicación del extracto",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 1420000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlSede": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950449",
+ "documentos": [
+  {
+   "id": "1580719",
+   "nombre": "Res Centro de Interpretacion.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580719"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:23.987Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación de Cáceres financia los costes salariales y de seguridad social para la contratación o mantenimiento de personal informador y dinamizador turístico en centros de interpretación municipales. Está dirigida a ayuntamientos de municipios de menos de 20.000 habitantes de la provincia. El presupuesto total asciende a 1.420.000 euros.",
+  "paraQuien": "Ayuntamientos de la provincia de Cáceres con menos de 20.000 habitantes titulares de centros de interpretación adscritos a la red provincial.",
+  "cuantia": "Cantidad fija de 18.529,41 euros por jornada completa y 9.264,70 euros por jornada parcial (al menos 50%) durante 12 meses, con un máximo de 40.000 euros por entidad.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenencia del Centro de Interpretación a la Red de Centros de Interpretación Turística de la Diputación de Cáceres.",
+   "Mantener el Centro de Interpretación adscrito a la red hasta el momento de la justificación.",
+   "Titulación académica mínima de Bachillerato o Formación Profesional de Grado Medio relacionada con la temática del centro.",
+   "No incurrir en las prohibiciones previstas en el artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "turismo",
+   "empleo",
+   "ayuntamientos",
+   "cáceres",
+   "subvención",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:24:47.243Z"
+ },
+ "iaIntentos": 0
+}

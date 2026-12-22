@@ -1,0 +1,72 @@
+{
+ "id": "950350",
+ "slug": "resolucion-de-21-de-diciembre-de-2026-linea-4-a-950350",
+ "titulo": "Resolución de 21 de diciembre de 2026. Línea 4.a)",
+ "organo": "AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-27",
+ "textoInicio": "A partir del 7 de enero de 2027",
+ "textoFin": "15 días hábiles posteriores",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2026/82/3",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950350",
+ "documentos": [
+  {
+   "id": "1580485",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580485"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:41.986Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos para la promoción de la música en Andalucía, incluyendo producción, distribución, conciertos y actividades de difusión. Va dirigida a autónomos y pymes del sector musical. La cuantía máxima varía según la línea de actuación.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica en el sector musical.",
+  "cuantia": "Hasta 50.000,00 euros de presupuesto total de la línea (con límites máximos por proyecto según cada categoría).",
+  "plazo": "15 días hábiles",
+  "finSolicitud": "2027-01-27",
+  "requisitos": [
+   "Estar dado de alta en alguna de las actividades económicas correspondientes al ámbito profesional de la música.",
+   "Disponer de un establecimiento o sucursal en Andalucía en el momento en que las ayudas se hagan efectivas.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social.",
+   "Obtener una puntuación total mínima de 60 puntos en la valoración del proyecto."
+  ],
+  "tags": [
+   "cultura",
+   "musica",
+   "andalucia",
+   "subvencion",
+   "autonomos",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:07:56.042Z"
+ },
+ "iaIntentos": 0
+}

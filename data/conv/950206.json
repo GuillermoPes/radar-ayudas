@@ -1,0 +1,77 @@
+{
+ "id": "950206",
+ "slug": "orden-por-la-que-se-establecen-las-bases-reguladoras-para-conceder-ayudas-para-950206",
+ "titulo": "Orden por la que se establecen las bases reguladoras para conceder ayudas para la formación en el ámbito del transporte por carretera en Galicia, y se convocan para 2027 (tramitación anticipada) (código de procedimiento IF318A)",
+ "organo": "CONSELLERÍA DE PRESIDENCIA, JUSTICIA Y DEPORTES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2026-12-29",
+ "finSolicitud": "2027-01-29",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "49.4",
+   "nombre": "Transporte de mercancías por carretera y servicios de mudanza"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20261221&ruta=Indice243_es.html&lang=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950206",
+ "documentos": [
+  {
+   "id": "1580138",
+   "nombre": "Orde formación transporte_IF3018A_G_20261221_095420.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580138"
+  },
+  {
+   "id": "1580137",
+   "nombre": "Orden formación transporte_IF318A_C_20261221_095355.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580137"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:54:06.991Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Xunta de Galicia financia planes de formación dirigidos a profesionales del sector del transporte por carretera. Las ayudas cubren hasta el 100% de los costes de los cursos presenciales incluidos en la programación aprobada. El presupuesto total asignado para 2027 es de 500.000 euros.",
+  "paraQuien": "Asociaciones profesionales de transportistas o de empresas auxiliares del transporte y sus federaciones en Galicia.",
+  "cuantia": "Hasta el 100% del coste total del plan formativo, con un presupuesto total de 500.000 euros.",
+  "plazo": "Un mes desde el día siguiente al de la publicación de la orden en el Diario Oficial de Galicia.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar integrado en el Comité Galego de Transportes por Estrada con la representatividade acreditada.",
+   "Presentar un plan formativo completo ajustado a los cursos subvencionables.",
+   "No estar incurso en las prohibiciones del artículo 10 de la Ley de subvenciones de Galicia.",
+   "Disponer de los medios electrónicos necesarios para la tramitación telemática."
+  ],
+  "tags": [
+   "transporte",
+   "formación",
+   "galicia",
+   "subvención",
+   "empleo",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:13:13.614Z"
+ },
+ "iaIntentos": 0
+}

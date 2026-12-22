@@ -1,0 +1,125 @@
+{
+ "id": "950365",
+ "slug": "resolucion-de-09-12-2026-por-la-que-se-publican-los-creditos-disponibles-en-el-950365",
+ "titulo": "Resolución de 09/12/2026, por la que se publican los créditos disponibles, en el ejercicio 2027, para la financiación de las subvenciones previstas en el Decreto 91/2022, de 16 de agosto.",
+ "organo": "DIRECCIÓN GENERAL DE AUTÓNOMOS, TRABAJO Y ECONOMÍA SOCIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente al de la publicación de la Resolución y de su extracto en el D.O.C.M.",
+ "textoFin": "Seis meses desde el día siguiente al de la publicación de la Resolución y su extracto en el D.O.C.M.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 2485000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2022/08/23/pdf/2022_7821.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950365",
+ "documentos": [
+  {
+   "id": "1580518",
+   "nombre": "RESOLUCIÓN FIRMADA 9-12-2026_123402.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580518"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:35.990Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas destinadas a la promoción, incorporación de socios trabajadores, formación y asistencia técnica en cooperativas y sociedades laborales en Castilla-La Mancha. El presupuesto total asciende a 2.485.000 euros para el ejercicio 2027.",
+  "paraQuien": "Cooperativas y sociedades laborales de Castilla-La Mancha.",
+  "cuantia": "2.485.000 euros en total, distribuidos en cuatro líneas de subvención.",
+  "plazo": "Seis meses desde el día siguiente al de la publicación de la Resolución y su extracto en el D.O.C.M.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Desarrollar la actividad económica dentro del territorio de Castilla-La Mancha.",
+   "Disponer de un plan de prevención de riesgos laborales, siempre que estuvieran obligados a ello.",
+   "Estar constituidas e inscritas en el registro correspondiente en el caso de cooperativas y sociedades laborales."
+  ],
+  "tags": [
+   "cooperativas",
+   "sociedades laborales",
+   "castilla la mancha",
+   "empleo",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:26:47.450Z"
+ },
+ "iaIntentos": 0
+}

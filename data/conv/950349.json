@@ -1,0 +1,72 @@
+{
+ "id": "950349",
+ "slug": "resolucion-de-21-de-diciembre-de-2026-linea-3-b-950349",
+ "titulo": "Resolución de 21 de diciembre de 2026. Línea 3.b)",
+ "organo": "AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-01-27",
+ "textoInicio": "A partir del 7 de enero de 2027",
+ "textoFin": "15 días hábiles posteriores",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2026/82/3",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950349",
+ "documentos": [
+  {
+   "id": "1580484",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580484"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:42.986Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de distribución de la música, incluyendo giras, asistencia a festivales, ferias y eventos de exhibición. Está dirigida a profesionales y pymes del sector musical con establecimiento en Andalucía. Cuenta con un presupuesto total estimado de 50.000 euros para esta línea específica.",
+  "paraQuien": "Personas físicas y jurídicas privadas y entidades asociativas con establecimiento en Andalucía que desarrollen actividad económica en el sector musical.",
+  "cuantia": "Máximo de 25.000 euros para giras y festivales (hasta el 70% del presupuesto), y máximo de 10.000 euros para asistencia a mercados y ferias (hasta el 70% del presupuesto).",
+  "plazo": "15 días hábiles a partir del 7 de enero de 2027.",
+  "finSolicitud": "2027-01-27",
+  "requisitos": [
+   "Disponer de un establecimiento o sucursal en Andalucía en el momento en que las ayudas se hagan efectivas.",
+   "Estar dado de alta en alguna de las actividades económicas correspondientes al ámbito profesional de la música.",
+   "Obtener una puntuación total mínima de 60 puntos en la valoración de la solicitud.",
+   "Presentar la solicitud obligatoriamente por medios electrónicos a través de la Ventanilla Electrónica de la Junta de Andalucía (VEAJA)."
+  ],
+  "tags": [
+   "musica",
+   "andalucia",
+   "subvencion",
+   "gira",
+   "cultura",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:08:05.135Z"
+ },
+ "iaIntentos": 0
+}

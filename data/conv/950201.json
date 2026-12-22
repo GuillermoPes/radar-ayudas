@@ -1,0 +1,73 @@
+{
+ "id": "950201",
+ "slug": "resolucion-de-18-12-2026-de-la-direccion-general-de-ordenacion-agropecuaria-por-950201",
+ "titulo": "Resolución de 18/12/2026, de la Dirección General de Ordenación Agropecuaria, por la que se convocan para el año 2027, por el procedimiento de tramitación anticipada, las subvenciones al control del rendimiento lechero en Castilla-La Mancha",
+ "organo": "DIRECCION GENERAL ORDENACION AGROPECUARIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación de esta resolución y de su extracto en el Diario Ofic",
+ "textoFin": "20 días hábiles  contar desde el día siguiente a la publicación de esta resolución y de su extracto",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 320000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2024/07/26/pdf/2024_6062.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950201",
+ "documentos": [
+  {
+   "id": "1580120",
+   "nombre": "RESOLUCIÓN CONVOCATORIA CRL 2027_075011.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580120"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:54:07.988Z",
+ "ia": {
+  "resumen": "Estas ayudas financian los costes de las actividades de control del rendimiento lechero en explotaciones ganaderas de Castilla-La Mancha para mejorar la eficiencia y competitividad del sector. Están dirigidas a entidades de control de rendimiento lechero y asociaciones de criadores. El presupuesto total estimado asciende a 320.000 euros para las anualidades 2027 y 2028.",
+  "paraQuien": "Entidades de control de rendimiento lechero y asociaciones u organizaciones de criadores en Castilla-La Mancha.",
+  "cuantia": "320.000 euros distribuidos en las anualidades 2027 y 2028.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación de la resolución y de su extracto en el Diario Oficial de Castilla-La Mancha.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad de control de rendimiento lechero o asociación u organización de criadores.",
+   "Cumplir los requisitos establecidos en el artículo 2 de la orden de bases.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud y la memoria explicativa de las actuaciones de forma telemática."
+  ],
+  "tags": [
+   "ganadería",
+   "leche",
+   "castilla-la mancha",
+   "subvención",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:29:49.496Z"
+ },
+ "iaIntentos": 0
+}

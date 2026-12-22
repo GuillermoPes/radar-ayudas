@@ -1,0 +1,72 @@
+{
+ "id": "950544",
+ "slug": "ayudas-a-proyectos-de-innovacion-social-950544",
+ "titulo": "Ayudas a proyectos de innovación social",
+ "organo": "DEPARTAMENTO DE UNIVERSIDAD, INNOVACION Y TRANSFORMACION DIGITAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "comenzará el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra",
+ "textoFin": "finalizará el mismo día en que se produjo la publicación en el mes de vencimiento.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72.2",
+   "nombre": "Investigación y desarrollo experimental en ciencias sociales y humanidades"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950544",
+ "documentos": [
+  {
+   "id": "1580951",
+   "nombre": "Resolución de aprobación de las BBRR_421E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580951"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:07.003Z",
+ "ia": {
+  "resumen": "Estas ayudas financian proyectos de innovación social con un componente tecnológico en Navarra orientados a la salud, bienestar, inclusión social y calidad de vida. Están dirigidas a entidades sin ánimo de lucro que presten servicios sociales o sanitarios, cubriendo hasta el 100% del presupuesto aceptado con un límite de 25.000 euros por proyecto.",
+  "paraQuien": "Entidades sin ánimo de lucro con objeto social de carácter social o sanitario.",
+  "cuantia": "Hasta el 100% del presupuesto aceptado con un importe máximo de 25.000 euros.",
+  "plazo": "Un mes a contar desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y registradas en el registro público correspondiente.",
+   "Contar obligatoriamente con la colaboración de un Agente del SINAIDi registrado.",
+   "Subcontratar un gasto entre el 30% y el 70% del presupuesto presentado con el Agente SINAIDi.",
+   "Disponer de Dirección Electrónica Habilitada Única (DEHÚ) para notificaciones telemáticas."
+  ],
+  "tags": [
+   "innovacion social",
+   "tecnologia",
+   "navarra",
+   "salud",
+   "inclusion social",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:21:18.939Z"
+ },
+ "iaIntentos": 0
+}

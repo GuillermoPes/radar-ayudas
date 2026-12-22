@@ -1,0 +1,74 @@
+{
+ "id": "950344",
+ "slug": "tramitacion-anticipada-ayudas-fomento-sistemas-aereos-no-tripulados-2027-950344",
+ "titulo": "TRAMITACIÓN ANTICIPADA AYUDAS FOMENTO SISTEMAS AÉREOS NO TRIPULADOS - 2027",
+ "organo": "CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DÍA HÁBIL SIGUIENTE AL DE PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "textoFin": "UN MES A PARTIR DEL DÍA SIGUIENTE AL DE PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 1450000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/06/19/BOCM-20260619-17.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950344",
+ "documentos": [
+  {
+   "id": "1580477",
+   "nombre": "Texto Convocatoria BDNS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580477"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:46.989Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Comunidad de Madrid financia inversiones productivas, consultoría, acreditación y participación en ferias relacionadas con sistemas aéreos no tripulados (drones). Está dirigida a pequeñas y medianas empresas y midcaps con centro de trabajo o domicilio social en la región. El presupuesto inicial es de 1.450.000 euros con intensidades de ayuda variables según el tipo de empresa y zona.",
+  "paraQuien": "Pequeñas y medianas empresas (pymes) y midcaps con centro de trabajo o domicilio social en la Comunidad de Madrid.",
+  "cuantia": "Hasta 350.000 euros para inversión productiva, 150.000 euros para consultoría y acreditación, y 100.000 euros para ferias y eventos, con porcentajes subvencionables específicos según el tipo de entidad.",
+  "plazo": "Un mes a partir del día hábil siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Comunidad de Madrid.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener la condición de pyme o midcap con domicilio social o centro de trabajo en la Comunidad de Madrid.",
+   "Estar al corriente de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No encontrarse en situación de empresa en crisis ni sujeta a orden de recuperación pendiente.",
+   "Disponer de certificado electrónico y presentar la solicitud de forma telemática."
+  ],
+  "tags": [
+   "drones",
+   "madrid",
+   "pymes",
+   "midcaps",
+   "tecnología",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:27:18.069Z"
+ },
+ "iaIntentos": 0
+}

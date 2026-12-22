@@ -1,0 +1,71 @@
+{
+ "id": "950429",
+ "slug": "convocatoria-subvenciones-fomento-asociacionismo-2027-distrito-san-blas-950429",
+ "titulo": "CONVOCATORIA SUBVENCIONES FOMENTO ASOCIACIONISMO 2027 DISTRITO SAN BLAS CANILLEJAS",
+ "organo": "DISTRITO DE SAN BLAS-CANILLEJAS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DESDE EL SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO DE LA CONVOCATORIA EN EL BOCAM",
+ "textoFin": "15 DÍAS HÁBILES DESDE DEL SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO DE LA CONVOCATORIA EN EL BOCAM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 70000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950429",
+ "documentos": [
+  {
+   "id": "1580680",
+   "nombre": "BASES DE LA CONVOCATORIA CONVOCATORIA SUBVENCIONES FOMENTO ASOCIACIONISMO 2027.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580680"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:27.997Z",
+ "ia": {
+  "resumen": "Subvenciones del Distrito de San Blas-Canillejas para financiar proyectos de asociacionismo o gastos de funcionamiento de sedes sociales. Dirigido a asociaciones de base sin ánimo de lucro inscritas en el Censo Municipal con sede en el distrito. El presupuesto total es de 70.000 euros.",
+  "paraQuien": "Asociaciones de base sin ánimo de lucro con sede social en el distrito de San Blas-Canillejas.",
+  "cuantia": "Hasta 1.250 euros para proyectos y hasta 4.500 euros para gastos de funcionamiento.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOCAM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en la sección 1ª del Censo Municipal de Entidades y Colectivos Ciudadanos del Ayuntamiento de Madrid y tener sede social en el distrito.",
+   "Estar al corriente de pago en obligaciones tributarias y de Seguridad Social.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias con el Ayuntamiento de Madrid.",
+   "Hallar al corriente de pago de obligaciones por reintegro de subvenciones."
+  ],
+  "tags": [
+   "asociacionismo",
+   "madrid",
+   "san blas",
+   "subvencion",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:25:01.323Z"
+ },
+ "iaIntentos": 0
+}

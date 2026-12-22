@@ -1,0 +1,77 @@
+{
+ "id": "950420",
+ "slug": "resolucion-por-la-que-se-establecen-las-bases-reguladoras-aplicables-a-la-950420",
+ "titulo": "Resolución por la que se establecen las bases reguladoras aplicables a la concesión de las subvenciones del programa de ayudas de rehabilitación de viviendas en el rural y se procede a su convocatoria para el año 2027, con carácter plurianual.",
+ "organo": "INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-03-11",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "41",
+   "nombre": "Construcción de edificios"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 5000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20261124&ruta=Indice225_es.html",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950420",
+ "documentos": [
+  {
+   "id": "1580667",
+   "nombre": "1 DOG VIVENDAS RURAIS_gal_20261124_132343.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580667"
+  },
+  {
+   "id": "1580666",
+   "nombre": "2 DOG VIVENDAS RURAIS_cas_20261124_132309.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580666"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:28.989Z",
+ "ia": {
+  "resumen": "Subvenciones destinadas a financiar obras de rehabilitación, terminación y ampliación de viviendas vacías, así como el cambio de uso de locales y entreplantas, situadas en municipios de Galicia de menos de 5.000 habitantes. La ayuda cubre el 75% del presupuesto protexido de las obras con un límite máximo de 30.000 euros por vivienda.",
+  "paraQuien": "Personas físicas propietarias o usufrutuarias de inmuebles en municipios gallegos de menos de 5.000 habitantes.",
+  "cuantia": "El 75% del presupuesto protexido de las obras, con un máximo de 30.000 euros por vivienda.",
+  "plazo": "Desde el 11 de enero de 2027 hasta el 11 de marzo de 2027.",
+  "finSolicitud": "2027-03-11",
+  "requisitos": [
+   "Estar situados en un concello de Galicia con población inferior a 5.000 habitantes y encontrarse vacíos en el momento de la solicitud.",
+   "No haber iniciado las actuaciones subvencionables antes de la fecha de publicación de la convocatoria.",
+   "Destinar la vivienda a residencia habitual y permanente o a alquiler durante un plazo mínimo de cinco años.",
+   "Acreditar ingresos no superiores a 6,5 veces el IPREM en el caso de residencia habitual (no aplicable si se destina a alquiler)."
+  ],
+  "tags": [
+   "rehabilitacion",
+   "vivienda",
+   "rural",
+   "galicia",
+   "igvs",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:05:19.691Z"
+ },
+ "iaIntentos": 0
+}

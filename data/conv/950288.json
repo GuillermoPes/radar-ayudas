@@ -1,0 +1,72 @@
+{
+ "id": "950288",
+ "slug": "subvenciones-2027-mantenimiento-reg-minimis-1408-2013-para-la-integracion-social-950288",
+ "titulo": "Subvenciones 2027 (Mantenimiento), Reg. Mínimis 1408/2013, para la integración social de jóvenes del Sistema de Protección de Extremadura, por Resolución de 3 de diciembre de 2026",
+ "organo": "DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-11-30",
+ "textoInicio": "Día siguiente a la publicación en DOE de la convocatoria y su extracto",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 4500,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2024/460o/24050023.pdf",
+ "urlSede": "https://tramites.juntaex.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950288",
+ "documentos": [
+  {
+   "id": "1580339",
+   "nombre": "Subvenciones 2027 (Mantenimiento), Reg_ Mínimis 1408/2013, para la integración social de jóvenes del Sistema de Protección de Extremadura, por Resolución de 3 de diciembre de 2026.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580339"
+  }
+ ],
+ "ingestadoEn": "2026-12-22T12:53:54.996Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a empresas y entidades en Extremadura para financiar la contratación a jornada completa de jóvenes del Sistema de Protección de Menores. La ayuda cubre el 100% del Salario Mínimo Interprofesional durante un máximo de 12 meses.",
+  "paraQuien": "Empresas privadas, entidades sin ánimo de lucro y ayuntamientos en Extremadura que contraten a jóvenes del sistema de protección de menores.",
+  "cuantia": "El 100% del Salario Mínimo Interprofesional Bruto vigente para 2027.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el DOE hasta el 30 de noviembre de 2027.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Ejercer la actividad económica en el ámbito territorial de Extremadura.",
+   "Contratar a un joven de entre 16 y 25 años procedente del sistema de protección de menores a jornada completa.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Que el puesto de trabajo radique en Extremadura y esté dado de alta en Cáceres o Badajoz."
+  ],
+  "tags": [
+   "empleo",
+   "jovenes",
+   "extremadura",
+   "contratacion",
+   "autonomos",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T13:10:42.701Z"
+ },
+ "iaIntentos": 0
+}

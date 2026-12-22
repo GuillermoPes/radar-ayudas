@@ -5,7 +5,7 @@
  "organo": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-16",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-22",
  "finSolicitud": "2027-08-02",
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": null,
@@ -42,40 +42,40 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949134",
  "documentos": [
   {
-   "id": "1577452",
+   "id": "1579989",
    "nombre": "SOC0292027_Integral Plus línia 2 Anticipada 2027_Esborrany2_v5_3_1.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577452"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579989"
   },
   {
-   "id": "1577451",
+   "id": "1579988",
    "nombre": "ES_SOC0292027_Integral_Plus_Linea_2_Anticipada_2027_Resolució definitiva.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577451"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579988"
   }
  ],
  "ingestadoEn": "2026-12-16T16:11:36.685Z",
  "ia": {
-  "resumen": "Subvenciones dirigidas a empresas, autónomos y entidades para fomentar la inserción laboral mediante contratos indefinidos a personas en situación de desempleo. Financian parte del coste salarial y de seguridad social mediante un módulo mensual de 993,49 euros para jornadas completas durante un periodo de entre 9 y 12 meses.",
-  "paraQuien": "Empresas, autónomos, sociedades civiles y entidades sin ánimo de lucro en Cataluña con establecimiento operativo.",
-  "cuantia": "993,49 euros mensuales por trabajador a jornada completa (o parte proporcional en jornada parcial), con un límite de 10 contratos por entidad.",
-  "plazo": "Desde el día siguiente a la publicación hasta el 2 de agosto de 2027 a las 15:00 horas.",
+  "resumen": "Esta convocatoria del Servicio Público de Empleo de Cataluña financia la contratación laboral indefinida de personas en desempleo pertenecientes a colectivos con dificultades de inserción. Está dirigida a empresas, autónomos y entidades en Cataluña, ofreciendo un módulo económico mensual de 993,49 euros por jornada completa durante un periodo de entre 9 y 12 meses.",
+  "paraQuien": "Empresas, autónomos, sociedades civiles y entidades sin ánimo de lucro con establecimiento operativo en Cataluña.",
+  "cuantia": "993,49 euros mensuales por jornada completa (o parte proporcional en jornada parcial) para contratos de entre 9 y 12 meses.",
+  "plazo": "Desde el 22 de diciembre de 2026 hasta el 2 de agosto de 2027.",
   "finSolicitud": "2027-08-02",
   "requisitos": [
-   "Estar seleccionado previamente por las entidades promotoras del Programa Integral Plus.",
-   "Formalizar un contrato indefinido con una duración subvencionable de entre 9 y 12 meses.",
-   "Establecer una jornada mínima de 30 horas semanales o la jornada ordinaria completa.",
-   "No tener vínculos familiares directos o de administración con la persona destinataria contratada."
+   "Estar constituido legalmente y contar con establecimiento operativo en Cataluña.",
+   "Haber seleccionado a las personas trabajadoras participantes a través de las entidades promotoras del programa.",
+   "Formalizar contratos indefinidos a tiempo completo (mínimo 30 horas semanales) o la parte proporcional en jornada parcial.",
+   "No mantener relación de parentesco o vinculación societaria excluyente con la persona destinataria del contrato."
   ],
   "tags": [
    "empleo",
-   "contratación",
-   "autónomos",
-   "cataluña",
-   "subvención",
-   "inserción"
+   "subvencion",
+   "autonomos",
+   "contratacion",
+   "catalunya",
+   "pyme"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-16T16:19:39.362Z"
+  "generadoEn": "2026-12-22T13:17:03.466Z"
  },
  "iaIntentos": 0
 }
