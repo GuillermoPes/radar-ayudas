@@ -49,6 +49,29 @@
   }
  ],
  "ingestadoEn": "2026-12-22T12:54:05.987Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Xove premia a los participantes en el concurso de disfraces del desfile de entroido. Se financian premios económicos para diferentes categorías como carrozas, comparsas, grupos, parejas e individuales. El presupuesto total destinado a estos galardones asciende a 5.385,66 euros.",
+  "paraQuien": "Particulares, asociaciones o entidades legalmente constituidas y grupos ocasionales participantes en el desfile de entroido.",
+  "cuantia": "Premios variables según categoría, desde 30 euros hasta 500 euros netos.",
+  "plazo": "Hasta el viernes anterior al desfile o el mismo día en el punto de saída hasta media hora antes del inicio.",
+  "finSolicitud": "2027-02-06",
+  "requisitos": [
+   "Presentar la ficha de inscripción establecida al efecto en los plazos indicados.",
+   "Aportar la documentación requerida según se trate de particulares, asociaciones o grupos ocasionales.",
+   "Cumplir las normas del desfile relativas a colocación, seguridad y participación.",
+   "Asistir a la ceremonia de entrega de premios ataviados con el disfraz."
+  ],
+  "tags": [
+   "carnaval",
+   "premios",
+   "xove",
+   "cultura",
+   "concurso",
+   "disfraces"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-22T19:33:29.098Z"
+ },
  "iaIntentos": 0
 }
