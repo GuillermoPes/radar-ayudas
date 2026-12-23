@@ -1,0 +1,79 @@
+{
+ "id": "950968",
+ "slug": "extracto-de-la-resolucion-de-21-12-2026-del-director-del-instituto-de-fomento-de-950968",
+ "titulo": "Extracto de la resolución de 21/12/2026, del Director del Instituto de Fomento de la R.de Murcia, de convocatoria de ayudas del INFO para I+D+I dirigidas a los Centros Tecnológicos. Infraestructuras de ensayo y experimentación.",
+ "organo": "INSTITUTO DE FOMENTO DE LA REGIÓN DE MURCIA (INFO)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde las 9 horas del día siguiente de la publicación del extracto en el BORM.",
+ "textoFin": "Hasta 2 meses desde la publicación del extracto.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.1",
+   "nombre": "Actividades de organizaciones empresariales, profesionales y patronales"
+  },
+  {
+   "codigo": "72.1",
+   "nombre": "Investigación y desarrollo experimental en ciencias naturales y técnicas"
+  },
+  {
+   "codigo": "74.9",
+   "nombre": "Otras actividades profesionales, científicas y técnicas n.c.o.p."
+  }
+ ],
+ "regiones": [
+  "ES620 - Murcia"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 10000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://borm.es/services/anuncio/ano/2026/numero/5798/pdf?id=846480",
+ "urlSede": "https://sede.institutofomentomurcia.es/infodirecto",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950968",
+ "documentos": [
+  {
+   "id": "1581953",
+   "nombre": "4-CG_Convocatoria_CCTT_infraestructuras (redef).copia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581953"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:34.754Z",
+ "ia": {
+  "resumen": "Esta convocatoria del INFO financia proyectos de inversión y adquisición de equipamiento de ensayo y experimentación dirigidos a centros tecnológicos en la Región de Murcia. La ayuda cubre entre el 25% y el 50% de los costes subvencionables, con un presupuesto total de 10.000.000 euros.",
+  "paraQuien": "Centros tecnológicos de la Región de Murcia.",
+  "cuantia": "Hasta el 50% de los costes subvencionables con un máximo de 5.000.000 euros por beneficiario.",
+  "plazo": "Hasta 2 meses desde la publicación del extracto en el BORM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Alineación con las líneas prioritarias de la RIS4 de la Región de Murcia.",
+   "Inversión elegible mínima de 750.000 euros por solicitud.",
+   "Cumplimiento del régimen de exención por categorías del Reglamento (UE) nº 651/2014.",
+   "Presentación de la solicitud mediante los modelos normalizados del INFO."
+  ],
+  "tags": [
+   "murcia",
+   "i+d+i",
+   "centros tecnológicos",
+   "feder",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:52:50.210Z"
+ },
+ "iaIntentos": 0
+}

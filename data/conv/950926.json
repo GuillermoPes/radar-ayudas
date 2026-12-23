@@ -1,0 +1,86 @@
+{
+ "id": "950926",
+ "slug": "resolucion-de-22-de-diciembre-de-2026-de-la-secretaria-de-estado-de-vivienda-y-950926",
+ "titulo": "Resolución de 22 de diciembre de 2026 de la Secretaría de Estado de Vivienda y Agenda Urbana por la que se convocan los premios de la Casa de la Arquitectura correspondientes al año 2027.",
+ "organo": "SECRETARÍA GENERAL DE AGENDA URBANA, VIVIENDA Y ARQUITECTURA",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2026-12-28",
+ "finSolicitud": "2027-02-09",
+ "textoInicio": "28/12/2026",
+ "textoFin": "09/02/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91.2",
+   "nombre": "Actividades de museos, colecciones de arte, sitios históricos y monumentos"
+  },
+  {
+   "codigo": "71.1",
+   "nombre": "Servicios técnicos de arquitectura e ingeniería y otras actividades relacionadas con el asesoramiento técnico"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 90000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/o/2024/10/21/vau1186",
+ "urlSede": "https://mivau.sede.gob.es/procedimiento/portada?idProc=131986",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950926",
+ "documentos": [
+  {
+   "id": "1581811",
+   "nombre": "report_Convocatoria premios LCA 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581811"
+  },
+  {
+   "id": "1581981",
+   "nombre": "ANEXO I Convocatoria Premios LCA 2027 rellenable.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581981"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:42.762Z",
+ "ia": {
+  "resumen": "Se convocan los premios de la Casa de la Arquitectura correspondientes al año 2027 para otorgar reconocimiento público a profesionales y empresas que hayan contribuido al prestigio de la arquitectura española. La dotación total asciende a 90.000 euros dividida en seis categorías con 15.000 euros cada una.",
+  "paraQuien": "Profesionales y empresas vinculadas con la arquitectura que cumplan los requisitos de la convocatoria.",
+  "cuantia": "90.000 euros en total, con 15.000 euros para cada una de las seis categorías.",
+  "plazo": "Treinta días hábiles contados a partir del día siguiente a la fecha de publicación del extracto de la convocatoria en el Boletín Oficial del Estado.",
+  "finSolicitud": "2027-02-09",
+  "requisitos": [
+   "Ser persona física de nacionalidad española o con residencia legal y efectiva en España, o persona jurídica privada legalmente constituida vinculada con la arquitectura.",
+   "La persona titular de la candidatura debe ser autora o coautora de la obra o trabajo presentado.",
+   "Obras o trabajos finalizados entre el 1 de enero de 2026 y el 31 de diciembre de 2026.",
+   "Disponer de titulación académica que habilite para el ejercicio de la profesión de arquitecto/a en España o la autorización expresa para su consulta."
+  ],
+  "tags": [
+   "arquitectura",
+   "premios",
+   "vivienda",
+   "subvencion",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:44:48.157Z"
+ },
+ "iaIntentos": 0
+}

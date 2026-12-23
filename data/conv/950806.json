@@ -1,0 +1,71 @@
+{
+ "id": "950806",
+ "slug": "orden-de-11-de-diciembre-de-2026-por-la-que-se-establecen-las-bases-reguladoras-950806",
+ "titulo": "Orden de 11 de diciembre de 2026 por la que se establecen las bases reguladoras que regirán las ayudas destinadas a centros museísticos de la Comunidad Autónoma de Galicia y por la que se procede a su convocatoria para el año 2027 (código d",
+ "organo": "CONSELLERÍA DE CULTURA, LENGUA Y JUVENTUD",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-01-08",
+ "finSolicitud": "2027-02-08",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950806",
+ "documentos": [
+  {
+   "id": "1581628",
+   "nombre": "ORDE CAST. TEXTO DOG CT110C_27_20261222_122154.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581628"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:51.751Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actuaciones y actividades en centros museísticos de Galicia para facilitar su conservación, seguridad, documentación, investigación y difusión. Está dirigida a entes locales y entidades privadas sin fin de lucro gallegas titulares de centros inscritos. La ayuda máxima es de hasta 8.000 euros por proyecto y no puede superar el 80% del presupuesto total.",
+  "paraQuien": "Entes locales y entidades privadas sin fin de lucro gallegas titulares de museos y centros museísticos inscritos.",
+  "cuantia": "Máximo de 8.000 euros por proyecto, sin superar el 80% del presupuesto total (presupuesto total de la convocatoria de 200.000 euros).",
+  "plazo": "Un mes desde el día siguiente al de la publicación de la convocatoria en el Diario Oficial de Galicia.",
+  "finSolicitud": "2027-02-08",
+  "requisitos": [
+   "Estar inscrito en el Registro General de Centros Museísticos de Galicia.",
+   "Cumplir con el deber de remitir al Servicio de Centros Museísticos las estadísticas solicitadas.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud obligatoriamente por medios electrónicos a través de la sede electrónica de la Xunta de Galicia."
+  ],
+  "tags": [
+   "museos",
+   "cultura",
+   "galicia",
+   "subvencion",
+   "patrimonio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:45:44.878Z"
+ },
+ "iaIntentos": 0
+}

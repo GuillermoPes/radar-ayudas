@@ -1,0 +1,75 @@
+{
+ "id": "950946",
+ "slug": "resolucion-rectoral-por-la-que-se-hace-publica-la-convocatoria-2027-de-ayudas-950946",
+ "titulo": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS PARA LA PARTICIPACIÓN EN CONGRESOS, CURSOS Y JORNADAS Y PARA\nESTANCIAS BREVES DE ESTUDIANTES DE DOCTORADO",
+ "organo": "UNIVERSIDAD DE VALLADOLID",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2026-12-16",
+ "finSolicitud": "2027-01-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES414 - Palencia",
+  "ES416 - Segovia",
+  "ES417 - Soria",
+  "ES418 - Valladolid"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 130000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bocyl.jcyl.es/boletines/2025/03/03/pdf/BOCYL-D-03032025-8.pdf",
+ "urlSede": "https://sede.uva.es,",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950946",
+ "documentos": [
+  {
+   "id": "1581884",
+   "nombre": "Convocatoria_movilidad_estudiantes_doctorado_UVa_2027 anexos.report.pdf.pdf.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581884"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:40.750Z",
+ "ia": {
+  "resumen": "Ayudas de la Universidad de Valladolid para la participación en congresos, cursos y jornadas, y para estancias breves de estudiantes de doctorado. Financia gastos de desplazamiento, inscripción, alojamiento y manutención hasta un máximo de 5.000 euros por ayuda.",
+  "paraQuien": "Estudiantes de doctorado de la Universidad de Valladolid o investigadores en periodo de orientación postdoctoral (POP).",
+  "cuantia": "Presupuesto total de 130.000 euros, con un límite máximo de 5.000 euros por ayuda.",
+  "plazo": "20 días hábiles (modalidad E y primer plazo de modalidad D desde el 16 de diciembre de 2026; segundo plazo de modalidad D desde el 15 de abril de 2027).",
+  "finSolicitud": "2027-01-15",
+  "requisitos": [
+   "Estar matriculado en un programa de doctorado de la UVa o en periodo de orientación postdoctoral (POP) asociado a un contrato predoctoral de la UVa.",
+   "No estar en posesión del grado de doctor en las fechas de la actividad, salvo excepciones por contrato predoctoral.",
+   "Presentar la solicitud de forma electrónica en la Sede Electrónica de la UVa aportando la documentación requerida.",
+   "Cumplir con las obligaciones generales de los beneficiarios de subvenciones públicas."
+  ],
+  "tags": [
+   "universidad",
+   "doctorado",
+   "investigación",
+   "movilidad",
+   "becas",
+   "valladolid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:44:15.153Z"
+ },
+ "iaIntentos": 0
+}

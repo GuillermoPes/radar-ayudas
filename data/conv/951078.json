@@ -1,0 +1,163 @@
+{
+ "id": "951078",
+ "slug": "bases-reguladoras-fast-track-2027-concurrencia-no-competitiva-reg-ue-651-2014-951078",
+ "titulo": "Bases reguladoras Fast Track 2027, concurrencia no competitiva, REG. (UE) 651/2014",
+ "organo": "INSTITUTO GALLEGO DE PROMOCIÓN ECONÓMICA (IGAPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-01-21",
+ "finSolicitud": "2027-03-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "U",
+   "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "V",
+   "nombre": "ORGANISMOS EXTRATERRITORIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 2500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.xunta.gal/diario-oficial-galicia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951078",
+ "documentos": [
+  {
+   "id": "1582168",
+   "nombre": "IG408R-C_20261222_152226.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582168"
+  },
+  {
+   "id": "1582167",
+   "nombre": "50_IG408R_FAST TRACK_ca_20261222_152139.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582167"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:22.754Z",
+ "ia": {
+  "resumen": "Esta convocatoria del IGAPE financia proyectos de innovación y desarrollo empresarial en Galicia bajo el programa Fast Track Innova. Está dirigida a empresas y personas físicas con actividad económica para apoyar inversiones y actividades de I+D. La ayuda máxima puede alcanzar los 500.000 euros según los límites establecidos.",
+  "paraQuien": "Grandes empresas, pymes y personas físicas que desarrollan actividad económica en Galicia.",
+  "cuantia": "Máximo 500.000 euros (mínimo 100.000 euros según bases), con un presupuesto total de 2.500.000 euros.",
+  "plazo": "Del 21 de enero de 2027 al 30 de marzo de 2027.",
+  "finSolicitud": "2027-03-30",
+  "requisitos": [
+   "Estar dado de alta y disponer de centro de trabajo en Galicia.",
+   "Presentar memoria breve de ejecución y presupuesto detallado del proyecto.",
+   "Cumplir con la normativa en materia de plazos de pago a proveedores cuando proceda.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "innovacion",
+   "galicia",
+   "igape",
+   "pymes",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:42:27.170Z"
+ },
+ "iaIntentos": 0
+}

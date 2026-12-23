@@ -1,0 +1,77 @@
+{
+ "id": "950684",
+ "slug": "subvenciones-a-conceder-por-la-fsclm-para-entidades-sin-animo-de-lucro-950684",
+ "titulo": "Subvenciones a conceder por la FSCLM para entidades sin ánimo de lucro existentes de C-LM, para proyectos de atención a personas con enf. neuromusculares, degenerativa, neurodivergencia y ttnos lenguaje y comunicación y enfermedades oncológicas 2026",
+ "organo": "FUNDACIÓN SOCIOSANITARIA DE CASTILLA-LA MANCHA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al días siguiente de su publicación en el DOCM",
+ "textoFin": "10 días hábiles a contar desde el día siguiente a su publicación en el DOCM.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 380000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.docm.jccm.es",
+ "urlSede": "www.fsclm.com",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950684",
+ "documentos": [
+  {
+   "id": "1581804",
+   "nombre": "20261222_OrdenSociosanitaria2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581804"
+  },
+  {
+   "id": "1581820",
+   "nombre": "2026_Solicitud_Sociosanitarios.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581820"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:15.753Z",
+ "ia": {
+  "resumen": "Ayudas de la Fundación Sociosanitaria de Castilla-La Mancha destinadas a entidades sin ánimo de lucro para financiar proyectos de atención a personas con enfermedades neuromusculares, degenerativas, neurodivergencia, trastornos del lenguaje y oncológicas. El presupuesto total es de 380.000 euros, pudiendo cubrir hasta el 100% del coste del proyecto con un límite máximo de 20.000 euros por beneficiaria.",
+  "paraQuien": "Entidades sin ánimo de lucro existentes en la Comunidad Autónoma de Castilla-La Mancha.",
+  "cuantia": "Hasta el 100% del coste total del proyecto con un límite máximo de 20.000 euros por entidad.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a su publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en los registros oficiales que corresponda y carecer de ánimo de lucro.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, estatales y autonómicas, y frente a la Seguridad Social.",
+   "No haber obtenido para el proyecto presentado subvención en ninguna otra convocatoria de cualquier administración u organismo público.",
+   "Disponer de un plan de prevención de riesgos laborales cuando proceda y no haber sido sancionadas por infracción muy grave."
+  ],
+  "tags": [
+   "castilla-la mancha",
+   "salud",
+   "subvencion",
+   "asociaciones",
+   "tercer sector",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:55:28.926Z"
+ },
+ "iaIntentos": 0
+}

@@ -5,8 +5,8 @@
  "organo": "DIPUTACIÓN PROVINCIAL DE MÁLAGA",
  "nivel": "LOCAL",
  "fechaPublicacion": "2026-12-16",
- "inicioSolicitud": null,
- "finSolicitud": null,
+ "inicioSolicitud": "2026-12-23",
+ "finSolicitud": "2027-01-08",
  "textoInicio": "Desde el día siguiente al de la publicación del extracto de la Convocatoria en el BOPMA ",
  "textoFin": "Diez días hábiles a partir del día siguiente a la publicación de la Convocatoria en el BOPMA",
  "abierto": false,
@@ -47,28 +47,28 @@
  ],
  "ingestadoEn": "2026-12-16T16:11:40.687Z",
  "ia": {
-  "resumen": "La Diputación de Málaga convoca el XXV Premio a los mejores aceites de oliva virgen extra de la provincia para la cosecha 2026-2027. Financia la adquisición institucional de los aceites ganadores y accésits para acciones promocionales con un presupuesto total de 31.350 euros.",
-  "paraQuien": "Almazaras y empresas productoras de aceite de oliva virgen extra inscritas en registros sanitarios de Andalucía con producción en Málaga.",
-  "cuantia": "9.500 euros por cada aceite ganador en cada categoría y 2.850 euros para accésits, con un presupuesto total máximo de 31.350 euros.",
+  "resumen": "Convocatoria del XXV Premio a los mejores aceites de oliva virgen extra de la provincia de Málaga (cosecha 2026-2027) para promocionar y estimular la producción de aceites de calidad. La ayuda consiste en la adquisición por parte de los organizadores de los aceites ganadores por una cuantía máxima de 9.500 euros por categoría, con un presupuesto total estimado de 31.350 euros.",
+  "paraQuien": "Almazaras y empresas productoras de aceite de oliva virgen extra en la provincia de Málaga.",
+  "cuantia": "31.350,00 € en total, con un máximo de 9.500,00 € por categoría y 2.850,00 € para posibles accésits.",
   "plazo": "Diez días hábiles a partir del día siguiente a la publicación de la Convocatoria en el BOPMA.",
-  "finSolicitud": null,
+  "finSolicitud": "2027-01-08",
   "requisitos": [
-   "Estar inscrito en el Registro General Sanitario de Empresas Alimentarias y Alimentos de la Junta de Andalucía y en el de Industrias Agroalimentarias de Andalucía.",
-   "Presentar aceites de oliva virgen extra procedentes de aceitunas recolectadas en la provincia de Málaga durante la campaña 2026-2027.",
+   "Estar inscritas en el Registro General Sanitario de Empresas Alimentarias y Alimentos de la Junta de Andalucía y en el Registro de Industrias Agroalimentarias de Andalucía.",
+   "El aceite presentado debe proceder de aceitunas recolectadas en la provincia de Málaga durante la campaña 2026-2027.",
    "El lote del que proceda la muestra debe tener un volumen mínimo de 3.000 litros.",
-   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+   "La aceituna debe haber sido molturada en la provincia de Málaga."
   ],
   "tags": [
    "aceite",
+   "málaga",
    "premio",
-   "malaga",
    "agricultura",
-   "pyme",
-   "subvencion"
+   "almazaras",
+   "subvención"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-16T21:26:03.133Z"
+  "generadoEn": "2026-12-23T12:52:04.101Z"
  },
  "iaIntentos": 0
 }

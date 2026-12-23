@@ -1,0 +1,71 @@
+{
+ "id": "950595",
+ "slug": "subvenciones-2026-2027-proyectos-educativos-federaciones-y-confederaciones-ampa-950595",
+ "titulo": "SUBVENCIONES 2026/2027 PROYECTOS EDUCATIVOS FEDERACIONES Y CONFEDERACIONES AMPA CENTROS DOCENTES PÚBLICOS",
+ "organo": "SECRETARÍA GENERAL DE EDUCACIÓN, CULTURA Y DEPORTES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente al de la publicación de la convocatoria en el DOCM",
+ "textoFin": "10 días hábiles a contar desde el siguiente al de publicación de la convocatoria y extracto en DOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 30000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/eli/es-cm/o/2020/11/20/187",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950595",
+ "documentos": [
+  {
+   "id": "1581076",
+   "nombre": "RESOLUCIÓN CONVOCATORIA FEDERACIONES Y CONFEDERACIONES 2026_184652.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581076"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:35.764Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos educativos de federaciones y confederaciones de asociaciones de madres y padres de alumnos en Castilla-La Mancha para el curso 2026-2027. La dotación presupuestaria total es de 30.000 euros, con un máximo de 10.000 euros por entidad beneficiaria.",
+  "paraQuien": "Federaciones y confederaciones de asociaciones de madres y padres de alumnos de centros docentes públicos de Castilla-La Mancha.",
+  "cuantia": "Máximo de 10.000 euros por beneficiaria dentro de un presupuesto total de 30.000 euros.",
+  "plazo": "10 días hábiles a contar desde el día siguiente al de la publicación de la convocatoria y extracto en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente de la consejería competente.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de un plan de prevención de riesgos laborales y no haber sido sancionadas por falta muy grave.",
+   "No haber sido sancionadas por prácticas laborales discriminatorias."
+  ],
+  "tags": [
+   "educación",
+   "ampas",
+   "castilla-la mancha",
+   "subvención",
+   "proyectos educativos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:57:27.627Z"
+ },
+ "iaIntentos": 0
+}

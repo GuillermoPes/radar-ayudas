@@ -1,0 +1,77 @@
+{
+ "id": "950649",
+ "slug": "concesion-de-subvenciones-para-la-ocupacion-de-plazas-residenciales-en-950649",
+ "titulo": "Concesión de subvenciones para la ocupación de plazas residenciales en dispositivos ubicados en C-LM gestionados por entidades privadas sin ánimo de lucro, destinados a la atención a personas con TMG, situación exclusión social y adicciones 2027",
+ "organo": "FUNDACIÓN SOCIOSANITARIA DE CASTILLA-LA MANCHA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de su publicación en el DOCM",
+ "textoFin": "15 días hábiles a contar a partir el día siguiente a su publicación en el DOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 5587013.3,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.docm.jccm.es",
+ "urlSede": "www.fsclm.com",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950649",
+ "documentos": [
+  {
+   "id": "1581836",
+   "nombre": "2027_ConvocatoriaPlazas_FSCLM.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581836"
+  },
+  {
+   "id": "1581492",
+   "nombre": "2027_Solicitud_Plazas.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581492"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:23.750Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la ocupación de plazas residenciales en Castilla-La Mancha destinadas a personas con trastorno mental grave, exclusión social o adicciones. Está dirigida a entidades privadas sin ánimo de lucro con una cuantía total de 5.587.013,30 euros.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro con centros residenciales en Castilla-La Mancha.",
+  "cuantia": "5.587.013,30 euros en total, con un máximo de 1.500.000,00 euros por proyecto en la Línea 1 y 1.000.000,00 euros en la Línea 2.",
+  "plazo": "15 días hábiles a contar a partir del día siguiente a su publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Oficial correspondiente.",
+   "Carecer de fin de lucro y disponer de capacidad jurídica y de obrar en España.",
+   "Disponer de vivienda o centro en Castilla-La Mancha con una antigüedad mínima de dos años.",
+   "Hallarse al corriente en obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "castilla la mancha",
+   "subvencion",
+   "social",
+   "residencial",
+   "salud mental",
+   "adicciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:56:09.461Z"
+ },
+ "iaIntentos": 0
+}

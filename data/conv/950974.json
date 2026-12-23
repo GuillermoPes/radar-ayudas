@@ -1,0 +1,81 @@
+{
+ "id": "950974",
+ "slug": "convocatoria-de-la-linea-de-prestamos-participativos-para-financiar-proyectos-de-950974",
+ "titulo": "Convocatoria de la línea de préstamos participativos para financiar proyectos de inversión de base tecnológica desarrollados por pequeñas y medianas empresas (pymes) en las Islas Baleares.",
+ "organo": "AGENCIA DE DESARROLLO REGIONAL DE LAS ILLES BALEARS (ADRBALEARS)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-01-29",
+ "finSolicitud": "2027-10-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 1865000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "PRÉSTAMO"
+ ],
+ "urlBases": "https://www.caib.es/seucaib/es/201/empresas/tramites/tramite/6593041",
+ "urlSede": "https://www.caib.es/seucaib/es/201/empresas/tramites/tramite/6593041",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950974",
+ "documentos": [
+  {
+   "id": "1581879",
+   "nombre": "07 BOIB Resolución convocatoria_cat.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581879"
+  },
+  {
+   "id": "1581878",
+   "nombre": "07 BOIB Resolución convocatoria_cast.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581878"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:30.810Z",
+ "ia": {
+  "resumen": "Esta convocatoria ofrece préstamos participativos para financiar proyectos de inversión de base tecnológica desarrollados por pequeñas y medianas empresas en las Illes Balears. Está dirigida a pymes y personas físicas con actividad económica que busquen reforzar su capacidad financiera e impulsar la innovación. El presupuesto total asignado para la iniciativa asciende a 1.865.000 euros.",
+  "paraQuien": "Pequeñas y medianas empresas (pymes) y personas físicas que desarrollan actividad económica.",
+  "cuantia": "Entre 50.000 y 125.000 euros según la modalidad de coinversión.",
+  "plazo": "Desde el 29 de enero de 2027 hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Estar constituida como persona jurídica privada debidamente inscrita en el Registro Mercantil con una antigüedad máxima de 48 mesos.",
+   "Tener el domicilio social en España y disponer al menos de un centro de trabajo en el territorio de las Illes Balears.",
+   "Cumplir con la definición de pyme del Reglamento (UE) 651/2014 y no cotizar en ningún mercado organizado.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "préstamos",
+   "tecnología",
+   "innovación",
+   "balears",
+   "pymes",
+   "inversión"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:43:03.599Z"
+ },
+ "iaIntentos": 0
+}

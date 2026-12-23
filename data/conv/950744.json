@@ -1,0 +1,72 @@
+{
+ "id": "950744",
+ "slug": "convocatoria-2027-prestaciones-economicas-de-emergencia-social-950744",
+ "titulo": "CONVOCATORIA 2027 PRESTACIONES ECONOMICAS DE EMERGENCIA SOCIAL",
+ "organo": "AYUNTAMIENTO DE VALL D'UIXÓ, LA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-01-31",
+ "textoInicio": "Se concederá, por razones de carácter social, a todos los que cumplan los requisitos de las bases",
+ "textoFin": "Mes de diciembrre de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.9",
+   "nombre": "Otras actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES522 - Castellón / Castelló"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 450000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.lavallduixo.es/sites/L01121264/files/2023-07/ORDENANZA%20DEL%20OTORGAMIENTO%20DE%20SUBVENCIONES%20_0.pdf",
+ "urlSede": "https://sede.lavallduixo.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269006458108155407121",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950744",
+ "documentos": [
+  {
+   "id": "1581445",
+   "nombre": "TEXTO CONVOCATORIA\n.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581445"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:00.753Z",
+ "ia": {
+  "resumen": "Convocatoria de prestaciones económicas de emergencia social del Ayuntamiento de La Vall d'Uixó para 2027 orientada a paliar situaciones de necesidad o mejorar la autonomía de personas mayores. Cuenta con un presupuesto inicial de 450.000 euros destinado a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, unidades familiares o personas mayores.",
+  "cuantia": "Hasta 420 euros al mes para emergencia social y ayudas específicas de hasta 1.380 euros para mayores.",
+  "plazo": "Del 2027-01-01 al 2027-01-31",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Tener residencia efectiva en el municipio de La Vall d'Uixó con una antigüedad mínima de 9 meses.",
+   "Ser mayor de 18 años, estar emancipado o cumplir los supuestos excepcionales previstos.",
+   "Disponer de una renta per cápita bruta no superior a la establecida por la Conselleria competente.",
+   "No disponer de bienes muebles o inmuebles suficientes distintos de la vivienda habitual."
+  ],
+  "tags": [
+   "emergencia social",
+   "ayuntamiento",
+   "ayudas sociales",
+   "vallduixo",
+   "mayores",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:46:23.228Z"
+ },
+ "iaIntentos": 0
+}

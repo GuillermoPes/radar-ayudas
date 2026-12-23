@@ -1,0 +1,96 @@
+{
+ "id": "950998",
+ "slug": "convocatoria-subvencion-instalaciones-fotovoltaicas-2027-950998",
+ "titulo": "Convocatoria subvención instalaciones fotovoltaicas 2027",
+ "organo": "AYUNTAMIENTO DE ARRÓNIZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir de la publicación del extracto en el Boletín Oficial de Navarra",
+ "textoFin": "31 octubre 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 10000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://arroniz.org/documents/335_01+CONVOCATORIA+SUBV.+INSTALACIONES+FOTOVOLTAICAS+2026.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950998",
+ "documentos": [
+  {
+   "id": "1581985",
+   "nombre": "01 CONVOCATORIA SUBV. INSTALACIONES FOTOVOLTAICAS 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581985"
+  },
+  {
+   "id": "1581997",
+   "nombre": "01.1 ANEXO I.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581997"
+  },
+  {
+   "id": "1582011",
+   "nombre": "01.5 ANEXO V SOLICITUD ABONO POR TRANSFERENCIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582011"
+  },
+  {
+   "id": "1582004",
+   "nombre": "01.3 ANEXO III.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582004"
+  },
+  {
+   "id": "1582009",
+   "nombre": "01.4 ANEXO IV.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582009"
+  },
+  {
+   "id": "1582002",
+   "nombre": "01.2 ANEXO II.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582002"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:25.761Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Arr3niz financia inversiones en instalaciones de energ3a el3ctrica fotovoltaica para autoconsumo destinadas a personas f3sicas sin actividad econ3mica. Cubre hasta el 50% del gasto subvencionable con un l3mite de 1.000 a 1.500 euros seg3n la tipolog3a.",
+  "paraQuien": "Personas f3sicas que no desarrollan actividad econ3mica ubicadas en Arr3niz.",
+  "cuantia": "Hasta el 50% del gasto subvencionable, con un m3ximo de 1.000 o 1.500 euros seg3n el tipo de instalaci3n.",
+  "plazo": "Desde el d3a de la publicaci3n en el Bolet3n Oficial de Navarra hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Ser propietario del inmueble objeto de la instalaci3n.",
+   "Estar empadronado en Arr3niz desde al menos el 31 de diciembre de 2026.",
+   "Realizar una inversi3n subvencionable no inferior a 2.000 euros.",
+   "Finalizar, facturar y legalizar la instalaci3n antes del 31 de octubre de 2027."
+  ],
+  "tags": [
+   "fotovoltaica",
+   "autoconsumo",
+   "energias renovables",
+   "ayudas locales",
+   "arr3niz"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:52:34.150Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,89 @@
+{
+ "id": "950266",
+ "slug": "subvencion-para-la-recuperacion-de-tierras-agricolas-en-alcalali-a-traves-del-950266",
+ "titulo": "Subvención para la recuperación de tierras agrícolas en Alcalalí a través del cultivo del algarrobo",
+ "organo": "AYUNTAMIENTO DE ALCALALÍ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-21",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-29",
+ "textoInicio": "A partir del día siguiente de la publicación del extracto en BOP de Alicante",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://alcalali.sedelectronica.es",
+ "urlSede": "https://alcalali.sedelectronica.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950266",
+ "documentos": [
+  {
+   "id": "1581849",
+   "nombre": "Anexo I Solicitud Específica.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581849"
+  },
+  {
+   "id": "1581853",
+   "nombre": "Anexo III Memoria descriptiva presupuesto.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581853"
+  },
+  {
+   "id": "1581851",
+   "nombre": "Anexo II Mantenimiento de terceros.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581851"
+  },
+  {
+   "id": "1580290",
+   "nombre": "Bases específicas de subvenciones para la recuperación.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580290"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:40.764Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Alcalalí financia la recuperación de tierras agrícolas mediante el cultivo del algarrobo. Va dirigida a personas físicas y pymes que gestionen explotaciones agrarias en el municipio. El presupuesto total de la convocatoria es de 20.000 euros.",
+  "paraQuien": "Personas físicas y pymes que desarrollen o no actividad económica y posean derechos de explotación sobre parcelas agrícolas en Alcalalí.",
+  "cuantia": "No especificado",
+  "plazo": "A partir del día siguiente de la publicación del extracto en el BOP de Alicante hasta el 2027-01-29",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Disponer de un título que habilite para gestionar y explotar las parcelas agrícolas",
+   "Aportar la certificación catastral de las parcelas objeto de recuperación",
+   "Presentar la memoria descriptiva y presupuesto",
+   "Aportar autorización expresa de la propiedad en caso de no ser el titular"
+  ],
+  "tags": [
+   "agricultura",
+   "algarrobo",
+   "alcalalí",
+   "ayudas",
+   "subvención",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:51:19.211Z"
+ },
+ "iaIntentos": 0
+}

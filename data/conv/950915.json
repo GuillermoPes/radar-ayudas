@@ -1,0 +1,76 @@
+{
+ "id": "950915",
+ "slug": "orden-de-la-consejeria-de-agricultura-ganaderia-pesca-y-soberania-alimentaria-950915",
+ "titulo": "ORDEN de la Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria por la que se convocan para la campaña 2027, las ayudas de la Acción III.10 “Ayuda para la producción de miel de calidad procedente de la raza autóctona de abeja negra”",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de la publicación del Extracto en el BOC",
+ "textoFin": "1 mes",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  },
+  {
+   "codigo": "01.3",
+   "nombre": "Propagación de plantas"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 539464,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.gobiernodecanarias.org/boc/",
+ "urlSede": "https://sede.gobiernodecanarias.org/sede/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950915",
+ "documentos": [
+  {
+   "id": "1581815",
+   "nombre": "ORDEN (V. FINAL).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581815"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:46.751Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la producción de miel de calidad de la raza autóctona de abeja negra en Canarias, destinada a mantener su censo estable. Está dirigida a asociaciones de apicultores cuyos asociados cumplan con los requisitos de explotación. La cuantía es de 32,50 euros por colmena en producción.",
+  "paraQuien": "Asociaciones de apicultores en Canarias",
+  "cuantia": "32,50 euros por colmena en producción",
+  "plazo": "1 mes a partir del día siguiente al de la publicación del extracto en el Boletín Oficial de Canarias",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de una explotación apícola correctamente inscrita en el REGA con colmenas identificadas en sitio visible.",
+   "Mantener en los asentamientos habituales el número de colmenas de abejas negras en producción solicitado hasta el 30/06/2027.",
+   "Comunicar al órgano instructor cualquier variación del número de colmenas o su traslado.",
+   "Presentar la documentación requerida incluyendo relación de apicultores y certificado bancario."
+  ],
+  "tags": [
+   "apicultura",
+   "miel",
+   "canarias",
+   "posei",
+   "ganaderia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:53:16.250Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,74 @@
+{
+ "id": "950967",
+ "slug": "2027-bases-especificas-reguladoras-del-programa-de-bonos-zuekin-azoka-dirigidas-950967",
+ "titulo": "2027 ·BASES ESPECIFICAS REGULADORAS DEL PROGRAMA DE BONOS ZUEKIN AZOKA DIRIGIDAS A INCENTIVAR EL CONSUMO DIRECTO Y AYUDAR A TRACCIONAR EL GASTO EN LA AZOKA SEMANAL DE\nZUMARRAGA",
+ "organo": "AYUNTAMIENTO DE ZUMARRAGA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-18",
+ "textoInicio": "La solicitud de adhesión de los puestos inicia al día siguiente de la publicación de las bases",
+ "textoFin": "El plazo de adhesión hasta el 18 de enero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 16000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://uzt.gipuzkoa.eus/PortalV/7.00/SolicitudesCategorias.aspx?IDCategoria=1&idioma=eu-ES",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950967",
+ "documentos": [
+  {
+   "id": "1581923",
+   "nombre": "Zuekin Azoka 2027 - Oinarriak Baseak.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581923"
+  },
+  {
+   "id": "1581920",
+   "nombre": "Zuekin Azoka 2027 - Oinarriak Baseak.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581920"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:35.770Z",
+ "ia": {
+  "resumen": "Programa de bonos Zuekin Azoka destinado a incentivar el consumo directo y ayudar a traccionar el gasto en la azoka semanal de Zumarraga. La subvención cuenta con un presupuesto total de 16000 euros para el Ayuntamiento de Zumarraga.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y puestos de la azoka semanal.",
+  "cuantia": "Hasta agotar el presupuesto total de 16000 euros.",
+  "plazo": "Desde el día siguiente de la publicación de las bases hasta el 18 de enero de 2027.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Presentar la solicitud de adhesión dentro del plazo establecido.",
+   "Participar en la azoka semanal de Zumarraga."
+  ],
+  "tags": [
+   "bonos",
+   "comercio",
+   "zumarraga",
+   "gipuzkoa",
+   "consumo"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:43:49.246Z"
+ },
+ "iaIntentos": 0
+}

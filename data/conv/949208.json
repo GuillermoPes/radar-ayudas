@@ -5,7 +5,7 @@
  "organo": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-16",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-23",
  "finSolicitud": "2027-03-31",
  "textoInicio": "A partir del día siguiente a la publicación del extracto de la Resolución de convocatoria en BORM.",
  "textoFin": null,
@@ -49,27 +49,28 @@
  ],
  "ingestadoEn": "2026-12-16T16:11:20.682Z",
  "ia": {
-  "resumen": "Estas ayudas financian los costes de producción, grabación y postproducción de videoclips profesionales para obras musicales originales de artistas o grupos de la Región de Murcia. Van dirigidas a autónomos y pymes del sector cultural y musical con residencia fiscal en dicha comunidad. La cuantía máxima por beneficiario es de 20.000 euros sin superar el 80% del coste total.",
-  "paraQuien": "Profesionales y sociedades con domicilio fiscal en la Región de Murcia dados de alta en epígrafes del IAE de música o audiovisual.",
-  "cuantia": "Máximo 20.000 euros por beneficiario y hasta el 80% del coste total del proyecto, con un presupuesto global de 150.000 euros.",
-  "plazo": "Desde el día siguiente a la publicación en el BORM hasta el 31 de marzo de 2027.",
+  "resumen": "Esta convocatoria financia los costes de producción, grabación y postproducción de videoclips profesionales para obras musicales de artistas o grupos de la Región de Murcia. Está dirigida a autónomos y pymes del sector musical o audiovisual y cuenta con un presupuesto total de 150.000 euros. La ayuda máxima por beneficiario es de 20.000 euros sin superar el 80 por ciento del coste total del proyecto.",
+  "paraQuien": "Profesionales y sociedades con domicilio fiscal en la Región de Murcia inscritos en epígrafes IAE del sector musical o audiovisual.",
+  "cuantia": "Máximo de 20.000,00 euros por beneficiario y hasta el 80 por ciento del coste total del proyecto.",
+  "plazo": "Desde el 23 de diciembre de 2026 hasta el 31 de marzo de 2027.",
   "finSolicitud": "2027-03-31",
   "requisitos": [
-   "Tener domicilio fiscal o sede social en la Región de Murcia a la fecha de la convocatoria.",
-   "Estar dado de alta en los epígrafes del IAE especificados relacionados con el sector musical o audiovisual.",
+   "Estar dado de alta en los epígrafes de IAE exigidos a la fecha de publicación.",
+   "Tener la residencia fiscal o sede social en la Región de Murcia.",
    "La obra musical promocionada debe ser original e inédita o de reciente publicación.",
-   "Obtener un mínimo de 50 puntos en la valoración total del proyecto y al menos 15 en calidad artística."
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
   ],
   "tags": [
    "videoclips",
+   "musica",
    "murcia",
    "cultura",
-   "musica",
-   "subvencion"
+   "subvencion",
+   "autonomos"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-16T16:18:41.769Z"
+  "generadoEn": "2026-12-23T12:51:59.253Z"
  },
  "iaIntentos": 0
 }

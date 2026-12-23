@@ -38,7 +38,18 @@
  "urlBases": "https://www.caib.es/eboibfront/eli/es-ib/o/2025/07/12/20/dof/spa/html",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950570",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1581025",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581025"
+  },
+  {
+   "id": "1581024",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581024"
+  }
+ ],
  "ingestadoEn": "2026-12-22T12:52:59.356Z",
  "ia": {
   "resumen": "Ayudas destinadas a financiar proyectos de innovación y transferencia del conocimiento en la Formación Profesional para el curso 2026-2027 en las Illes Balears. La convocatoria cuenta con un presupuesto total de 150.000 euros aportados por el MEFPD y el Fondo Social Europeo Plus.",

@@ -1,0 +1,71 @@
+{
+ "id": "950760",
+ "slug": "convocatoria-2027-becas-itinerarios-integrados-de-insercion-social-950760",
+ "titulo": "CONVOCATORIA 2027 BECAS ITINERARIOS INTEGRADOS DE INSERCIÓN SOCIAL",
+ "organo": "AYUNTAMIENTO DE VALL D'UIXÓ, LA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": "Se concederá, por razones de carácter social, a todos los que cumplan los requisitos de las bases",
+ "textoFin": "Mes de diciembrre de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.9",
+   "nombre": "Otras actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES522 - Castellón / Castelló"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 13600,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "OTROS INSTRUMENTOS DE AYUDA"
+ ],
+ "urlBases": "https://www.lavallduixo.es/sites/L01121264/files/2023-07/ORDENANZA%20DEL%20OTORGAMIENTO%20DE%20SUBVENCIONES%20_0.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950760",
+ "documentos": [
+  {
+   "id": "1581476",
+   "nombre": "TEXTO CONVOCATORIA.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581476"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:56.753Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de La Vall d'Uixó financia becas y ayudas destinadas a facilitar la asistencia y participación en itinerarios integrados de inserción sociolaboral, así como cursos de formación para la mejora de la empleabilidad. Va dirigida a personas en situación o riesgo de exclusión social y cuenta con un presupuesto máximo de 13.600 euros.",
+  "paraQuien": "Participantes de itinerarios integrados para la inclusión social en situación o riesgo de exclusión.",
+  "cuantia": "Máximo de 10 €/día (hasta 660 € al año) para asistencia y hasta 1.500 € para cursos de formación.",
+  "plazo": "Del 1 de enero de 2027 al 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Ser destinatario de la Renta Valenciana de Inclusión o estar en situación de vulnerabilidad o riesgo de exclusión social acreditada por Servicios Sociales.",
+   "Estar registrado en la Aplicación Repositorio Indicadores FSE (ARIO 2021-2027).",
+   "Ser mayor de 18 años, estar emancipado legalmente o haber iniciado el trámite, con excepciones para menores con cargas, huérfanos o procedentes de protección."
+  ],
+  "tags": [
+   "empleabilidad",
+   "insercion social",
+   "ayuntamiento",
+   "formacion",
+   "vulnerabilidad",
+   "becas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:45:57.307Z"
+ },
+ "iaIntentos": 0
+}

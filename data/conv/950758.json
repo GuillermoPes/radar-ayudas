@@ -1,0 +1,82 @@
+{
+ "id": "950758",
+ "slug": "convocatoria-anticipada-de-subvenciones-a-ee-ll-provincia-de-burgos-con-950758",
+ "titulo": "Convocatoria anticipada de subvenciones a EE.LL. provincia de Burgos con población inferior a 20.000 habitantes para nueva construcción, ampliación, reparación o conservación de inst. deportivas de titularidad municipal durante el año 2027",
+ "organo": "INSTITUTO PARA EL DEPORTE Y JUVENTUD",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "al día siguiente  de su publicación en el BOPBUR",
+ "textoFin": "veinte días naturales a contar desde el día siguiente al de la publicación en BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 1500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.burgos.es",
+ "urlSede": "https://registro.diputaciondeburgos.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950758",
+ "documentos": [
+  {
+   "id": "1581465",
+   "nombre": "Bases Plan Inst. Deportivas 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581465"
+  },
+  {
+   "id": "1581468",
+   "nombre": "Instrucciones para cumplimentar Anexos(Inst. Deportivas 2027).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581468"
+  },
+  {
+   "id": "1581467",
+   "nombre": "Anexos (Inst.Deportivas 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581467"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:57.752Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia obras de construcción, ampliación, reparación o conservación de instalaciones deportivas municipales en la provincia de Burgos. Está dirigida a entidades locales con población inferior a 20.000 habitantes y cuenta con un presupuesto total de 1.500.000 euros. Las ayudas cubren inicialmente el 60% de la inversión solicitada.",
+  "paraQuien": "Ayuntamientos y entidades locales menores de la provincia de Burgos con menos de 20.000 habitantes.",
+  "cuantia": "Hasta el 60% de la inversión solicitada, con un límite máximo de 200.000 euros por proyecto.",
+  "plazo": "20 días naturales a contar desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a municipios de la provincia de Burgos con población inferior a 20.000 habitantes.",
+   "Cumplir con las Normas NIDE del Consejo Superior de Deportes y la normativa urbanística aplicable.",
+   "Disponer de los terrenos, autorizaciones o concesiones administrativas necesarias para el inicio de la obra.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "subvencion",
+   "deportes",
+   "burgos",
+   "obras",
+   "ayuntamiento",
+   "municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:54:00.367Z"
+ },
+ "iaIntentos": 0
+}

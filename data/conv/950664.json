@@ -1,0 +1,76 @@
+{
+ "id": "950664",
+ "slug": "concesion-de-subvenciones-destinadas-a-entidades-sin-animo-de-lucro-existentes-950664",
+ "titulo": "Concesión de subvenciones destinadas a entidades sin ánimo de lucro existentes en Castilla-La Mancha, para la realización de programas de promoción, prevención y atención de problemas de salud mental para el ejercicio 2027.",
+ "organo": "FUNDACIÓN SOCIOSANITARIA DE CASTILLA-LA MANCHA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de su publicación en el DOCM",
+ "textoFin": "15 días hábiles, a contar a partir del día siguiente de su publicación en el DOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 400000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.docm.jccm.es",
+ "urlSede": "www.fsclm.com",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950664",
+ "documentos": [
+  {
+   "id": "1581848",
+   "nombre": "2027_Solicitud_Prevencion.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581848"
+  },
+  {
+   "id": "1581846",
+   "nombre": "2027_ConvocatoriaPyP_FSCLM.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581846"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:18.751Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia programas de promoción, prevención y atención de problemas de salud mental en Castilla-La Mancha. Está dirigida a entidades sin ánimo de lucro y cubre hasta el 100% del coste del proyecto, con un límite máximo de 55.000 euros por proyecto.",
+  "paraQuien": "Entidades sin ánimo de lucro existentes en Castilla-La Mancha.",
+  "cuantia": "Hasta 55.000,00 euros por proyecto, financiando hasta el 100% del coste total.",
+  "plazo": "15 días hábiles, a contar a partir del día siguiente de su publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Oficial correspondiente.",
+   "Carecer de fin de lucro y gozar de capacidad jurídica y de obrar en España.",
+   "Tener fines institucionales adecuados recogidos en sus estatutos para la realización de los programas.",
+   "Acreditar experiencia y especialización en la atención al colectivo y disponer de estructura y capacidad suficiente en Castilla-La Mancha."
+  ],
+  "tags": [
+   "salud mental",
+   "castilla-la mancha",
+   "subvenciones",
+   "tercer sector",
+   "prevención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:55:45.881Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,71 @@
+{
+ "id": "951015",
+ "slug": "subvenciones-para-la-promocion-de-viviendas-colaborativas-2027-951015",
+ "titulo": "Subvenciones para la promoción de viviendas colaborativas 2027",
+ "organo": "DEPARTAMENTO DE VIVIENDA, JUVENTUD Y POLÍTICAS MIGRATORIAS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-07-31",
+ "textoInicio": "A partir del día siguiente a su publicación en el BON",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "41",
+   "nombre": "Construcción de edificios"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/subvenciones-para-la-promocion-de-viviendas-colaborativas?back=true&pageBackId=5722676",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951015",
+ "documentos": [
+  {
+   "id": "1582050",
+   "nombre": "Resolución de aprobación de las BBRR vivienda colaborativa 2027_4844E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582050"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:24.751Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos para la promoción de viviendas colaborativas en Navarra, subvencionando gastos de asesoramiento, contratación de personal, creación de herramientas digitales o constitución de cooperativas. Las ayudas están dirigidas a entidades representativas del sector y cooperativas de vivienda en Navarra con un presupuesto total de 100.000 euros.",
+  "paraQuien": "Entidades sociales sin ánimo de lucro representativas del sector cooperativo de vivienda en Navarra y cooperativas de vivienda colaborativa.",
+  "cuantia": "Máximo de 25.000 euros por beneficiaria para la medida 1 y máximo de 10.000 euros para la medida 2, cubriendo hasta el 75% del total del gasto.",
+  "plazo": "Desde el día siguiente a su publicación en el BON hasta el 31 de julio de 2027.",
+  "finSolicitud": "2027-07-31",
+  "requisitos": [
+   "Tener personalidad jurídica propia y ámbito de actuación en la Comunidad Foral de Navarra o estar legalmente constituida e inscrita en el registro correspondiente.",
+   "No estar incurso en las prohibiciones para ser beneficiario de subvenciones según la Ley Foral 11/2005.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No tener pendientes obligaciones de reintegro de subvenciones o ayudas con la Administración."
+  ],
+  "tags": [
+   "vivienda",
+   "cooperativas",
+   "navarra",
+   "subvencion",
+   "vivienda colaborativa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:42:38.329Z"
+ },
+ "iaIntentos": 0
+}

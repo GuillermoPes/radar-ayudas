@@ -1,0 +1,72 @@
+{
+ "id": "950601",
+ "slug": "becas-y-ayudas-2027-a-personas-desempleadas-participantes-en-acciones-950601",
+ "titulo": "Becas y ayudas 2027 a personas desempleadas participantes en acciones conducentes a certificados profesionales de la oferta del SEXPE dirigida a personas trabajadoras ocupadas, s/ Resolución de 3/12/2026 que convoca",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al de la publicación de la resolución de convocatoria y extracto en el DOE",
+ "textoFin": "Un año desde la publicación de la convocatoria y el extracto en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2026/200o/25040310.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950601",
+ "documentos": [
+  {
+   "id": "1581088",
+   "nombre": "Becas y ayudas 2027 a personas desempleadas participantes en acciones conducentes a certificados profesionales de la oferta del SEXPE dirigida a personas trabajadoras ocupadas.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581088"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:33.753Z",
+ "ia": {
+  "resumen": "Esta convocatoria del SEXPE financia becas y ayudas complementarias para personas desempleadas que participen en acciones formativas y formación en empresa en Extremadura. La cuantía total asciende a 200.000 euros para cubrir gastos de transporte, manutención, alojamiento y conciliación, así como becas específicas.",
+  "paraQuien": "Personas trabajadoras desempleadas participantes en acciones formativas en Extremadura.",
+  "cuantia": "200.000,00 euros en total, con cuantías individuales variables según el tipo de beca o ayuda (por ejemplo, 9 €/día por discapacidad o hasta 80 €/día por alojamiento).",
+  "plazo": "Un año desde la publicación de la convocatoria y el extracto en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en situación de desempleo al inicio de la acción formativa o período de práctica.",
+   "Participar en las acciones formativas o programas incluidos en la oferta del SEXPE.",
+   "Cumplir con los requisitos específicos para acceder a cada modalidad de beca o ayuda (discapacidad, violencia de género, transporte, etc.).",
+   "Presentar la solicitud en el plazo de quince días hábiles desde la finalización del curso o abandono justificado."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "extremadura",
+   "sexpe",
+   "becas",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:57:19.013Z"
+ },
+ "iaIntentos": 0
+}

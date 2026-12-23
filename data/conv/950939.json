@@ -1,0 +1,72 @@
+{
+ "id": "950939",
+ "slug": "convocatoria-de-subvenciones-de-la-accion-estrategica-en-salud-2027-lineas-950939",
+ "titulo": "Convocatoria de Subvenciones de la Acción Estratégica en Salud 2027 (Líneas Estratégicas de Investigación en Salud 2024-2027).",
+ "organo": "INSTITUTO DE SALUD CARLOS III (ISCIII)",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-02-09",
+ "finSolicitud": "2027-10-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 156814440,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://boe.es/boe/dias/2024/11/21/pdfs/BOE-A-2024-24330.pdf",
+ "urlSede": "https://sede.isciii.gob.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950939",
+ "documentos": [
+  {
+   "id": "1581858",
+   "nombre": "AES_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581858"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:41.764Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Instituto de Salud Carlos III para financiar la Acción Estratégica en Salud (AES 2027) en investigación, desarrollo tecnológico e innovación sanitaria. Va dirigida a entidades y personas jurídicas de investigación y sanitarias que no desarrollan actividad económica, con un presupuesto total de 156.814.440 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, centros sanitarios y de investigación.",
+  "cuantia": "156.814.440,00 euros",
+  "plazo": "Varía según la actuación (entre febrero y marzo de 2027 para recursos humanos e investigación, y hasta octubre de 2027 para colaboración internacional).",
+  "finSolicitud": "2027-10-28",
+  "requisitos": [
+   "No desarrollar actividad económica según la normativa de ayudas de Estado.",
+   "Cumplir con los requisitos específicos de cada modalidad y tipo de contrato o proyecto.",
+   "Presentar la documentación a través de la sede electrónica del ISCIII con certificado digital.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "salud",
+   "investigación",
+   "subvención",
+   "sanidad",
+   "i+d+i",
+   "isciii"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:44:41.172Z"
+ },
+ "iaIntentos": 0
+}

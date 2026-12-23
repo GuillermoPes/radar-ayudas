@@ -1,0 +1,72 @@
+{
+ "id": "950984",
+ "slug": "bases-reguladoras-del-ano-2027-y-convocatoria-para-la-concesion-de-subvenciones-950984",
+ "titulo": "Bases reguladoras del año 2027 y convocatoria para la concesión de subvenciones para tolosarras que estudian euskera",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al de la publicación en el BOG",
+ "textoFin": "Cursos finalizados antes del 30/06: 15/07. Cursos finalizados antes del 30/09: 15/10",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 40000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950984",
+ "documentos": [
+  {
+   "id": "1582005",
+   "nombre": "Dekretua.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582005"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:26.767Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Tolosa convoca subvenciones destinadas a fomentar el aprendizaje del euskera por parte de la ciudadanía. La ayuda financia los gastos de matrícula en cursos de euskera homologados por HABE para personas empadronadas en el municipio. El presupuesto total asciende a 40.000 euros.",
+  "paraQuien": "Personas físicas empadronadas en Tolosa que estudian euskera.",
+  "cuantia": "Cubre entre el 50% y el 95% del coste de la matrícula según el nivel (hasta un máximo de 1.000 euros para niveles A1 a B2, 800 euros para C1 y 600 euros para C2), pudiendo alcanzar el 100% en determinados supuestos socioeconómicos.",
+  "plazo": "Cursos finalizados antes del 30/06: hasta el 15/07/2027. Cursos finalizados antes del 30/09: hasta el 15/10/2027.",
+  "finSolicitud": "2027-10-15",
+  "requisitos": [
+   "Estar empadronado/a en Tolosa.",
+   "Haberse matriculado en un curso de euskera en un euskaltegi homologado por HABE.",
+   "Acreditar una asistencia mínima del 85 %.",
+   "Tener un informe favorable del euskaltegi sobre el rendimiento."
+  ],
+  "tags": [
+   "euskera",
+   "tolosa",
+   "formación",
+   "subvención",
+   "idiomas",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:52:41.411Z"
+ },
+ "iaIntentos": 0
+}

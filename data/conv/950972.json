@@ -1,0 +1,77 @@
+{
+ "id": "950972",
+ "slug": "subvenciones-para-promover-la-construccion-rehabilitacion-y-adquisicion-de-950972",
+ "titulo": "Subvenciones para promover la construcción, rehabilitación y adquisición de vivienda para jovenes",
+ "organo": "AYUNTAMIENTO DE SANT JAUME DELS DOMENYS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-06-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 6500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://santjaumedelsdomenys.eadministracio.cat/transparency/3ed01aa9-c9cb-463f-888c-18f7d4b4b02d/",
+ "urlSede": "https://santjaumedelsdomenys.eadministracio.cat/info.8",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950972",
+ "documentos": [
+  {
+   "id": "1581983",
+   "nombre": "Anunci convocatòria de subvencions any 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581983"
+  },
+  {
+   "id": "1581982",
+   "nombre": "Anuncio convocatoria de subvenciones año 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581982"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:31.767Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Sant Jaume dels Domenys financia la construcción, rehabilitación y adquisición de vivienda para jóvenes. Cuenta con un presupuesto total de 6.500 euros y está dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica, específicamente jóvenes.",
+  "cuantia": "6.500 euros de presupuesto total",
+  "plazo": "Del 1 de enero al 30 de junio de 2027",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Ser joven",
+   "Cumplir con los requisitos establecidos en las bases aprobadas",
+   "Existencia de consignación presupuestaria adecuada"
+  ],
+  "tags": [
+   "vivienda",
+   "jóvenes",
+   "construcción",
+   "rehabilitación",
+   "ayuntamiento",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:43:05.559Z"
+ },
+ "iaIntentos": 0
+}

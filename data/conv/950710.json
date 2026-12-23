@@ -1,0 +1,77 @@
+{
+ "id": "950710",
+ "slug": "resolucion-emt-2026-de-de-por-la-que-se-aprueba-la-convocatoria-anticipada-de-950710",
+ "titulo": "Resolución EMT/   /2026, de   de  , por la que se aprueba la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa Trabajo y Formación, para la participación de las entidades locales (SOC-TRFO EELL)",
+ "organo": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-02-16",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 48109719.6,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9202/2037766.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950710",
+ "documentos": [
+  {
+   "id": "1581305",
+   "nombre": "SOC0262027_TRFO-EELL_Ant2027_Resolució_Definitiva_1_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581305"
+  },
+  {
+   "id": "1581304",
+   "nombre": "ES_SOC0262027_TRFO-EELL_Ant2027_Resolución_Definitiva.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581304"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:05.754Z",
+ "ia": {
+  "resumen": "Esta subvención financia actuaciones del programa Treball i Formació orientadas a la contratación laboral, formación y acompañamiento de personas desempleadas vulnerables en Cataluña. Está dirigida a las entidades locales de Cataluña y cuenta con un presupuesto total de 48.109.719,60 euros. Las ayudas se determinan mediante módulos económicos específicos para cada tipología de actuación.",
+  "paraQuien": "Administraciones locales de Catalunya y sus organismos autónomos o entidades vinculadas.",
+  "cuantia": "48.109.719,60 euros en total, calculada mediante módulos económicos por contratación, formación y acompañamiento.",
+  "plazo": "Del 11 de enero de 2027 a las 09:00 horas al 16 de febrero de 2027 a las 15:00 horas.",
+  "finSolicitud": "2027-02-16",
+  "requisitos": [
+   "Ser una administración local de Cataluña, organismo autónomo o entidad dependiente con competencias en políticas activas de empleo.",
+   "Cumplir los requisitos generales para obtener la condición de entidad beneficiaria mediante declaración responsable.",
+   "Presentar la solicitud dentro del plazo establecido a través de los medios indicados.",
+   "Destinar las ayudas a la contratación y formación de personas en situación de desocupación y vulnerabilidad conforme a los colectivos subvencionables."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "ayuntamientos",
+   "cataluña",
+   "vulnerabilidad",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:47:46.207Z"
+ },
+ "iaIntentos": 0
+}

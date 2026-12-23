@@ -1,0 +1,72 @@
+{
+ "id": "950589",
+ "slug": "resolucion-de-16-12-2026-por-la-que-se-aprueba-la-convocatoria-de-subvenciones-950589",
+ "titulo": "Resolución de 16/12/2026, por la que se aprueba la convocatoria de subvenciones destinadas a la financiación de planes de formación, dirigidos a la mejora del diálogo social y la negociación colectiva en Castilla-La Mancha, para el ejercicio 2027.",
+ "organo": "DIRECCIÓN GENERAL DE AUTÓNOMOS, TRABAJO Y ECONOMÍA SOCIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente al de la publicación de la resolución y su extracto en el D.O.C.M.",
+ "textoFin": "20 días desde el día siguiente al de la publicación de la resolución y su extracto en el D.O.C.M.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.2",
+   "nombre": "Actividades sindicales"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 460000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2019/12/10/pdf/2019_11074.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950589",
+ "documentos": [
+  {
+   "id": "1581061",
+   "nombre": "RESOLUCIÓN CONVOCATORIA DE SUBVENCIONES DESTINADAS A LA FINANCIACIÓN DE PLANES DE FORMACIÓN DE DS-NC 2027_FIRMADA_135433.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581061"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:37.764Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar planes de formación para mejorar el diálogo social y la negociación colectiva en Castilla-La Mancha durante el ejercicio 2027. Van dirigidas a organizaciones sindicales, asociaciones empresariales y entidades vinculadas. El presupuesto total asciende a 460.000 euros.",
+  "paraQuien": "Organizaciones sindicales, asociaciones empresariales y fundaciones o entidades constituidas por las mismas en Castilla-La Mancha.",
+  "cuantia": "460.000 euros en total, con un máximo por solicitud de 50.000 euros para la línea 2.",
+  "plazo": "20 días desde el día siguiente al de la publicación de la resolución y su extracto en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social, y de pago por reintegro de subvenciones.",
+   "Disponer de un plan de prevención de riesgos laborales y no haber sido sancionado por falta muy grave en el año anterior.",
+   "Disponer de instalaciones y recursos humanos suficientes que garanticen la solvencia técnica en Castilla-La Mancha.",
+   "Estar inscrito en el registro correspondiente en atención al tipo de entidad."
+  ],
+  "tags": [
+   "formacion",
+   "dialogo social",
+   "negociacion colectiva",
+   "castilla-la mancha",
+   "sindicatos",
+   "empresas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:57:51.773Z"
+ },
+ "iaIntentos": 0
+}

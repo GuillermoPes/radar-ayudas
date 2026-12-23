@@ -1,0 +1,70 @@
+{
+ "id": "950688",
+ "slug": "bases-de-convocatoria-para-la-concesion-en-regimen-de-concurrencia-competitiva-950688",
+ "titulo": "BASES DE CONVOCATORIA PARA LA CONCESIÓN EN REGIMEN DE CONCURRENCIA COMPETITIVA DE BECAS A DEPORTISTAS LOCALES AÑO 2026.",
+ "organo": "AYUNTAMIENTO DE MEDINA DEL CAMPO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a su publicación en el Boletín Oficial de la Provincia (BOP) de Valladolid (VA)",
+ "textoFin": " 15 días naturales siguientes a la fecha de publicación en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES41 - CASTILLA Y LEON"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ayto-medinadelcampo.es/",
+ "urlSede": "https://sede.medinadelcampo.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950688",
+ "documentos": [
+  {
+   "id": "1581242",
+   "nombre": "Certificado_de_acuerdo JLG.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581242"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:13.764Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Medina del Campo financia becas para deportistas locales en régimen de concurrencia competitiva. El importe total estimado de la convocatoria es de 3.000 euros. Está destinada a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Deportistas locales que no desarrollan actividad económica.",
+  "cuantia": "3.000 euros (importe estimado en presupuesto).",
+  "plazo": "15 días naturales siguientes a la fecha de publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser deportista local de Medina del Campo.",
+   "No desarrollar actividad económica.",
+   "Cumplir con las bases específicas de la convocatoria."
+  ],
+  "tags": [
+   "deportistas",
+   "becas",
+   "medina del campo",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:55:16.782Z"
+ },
+ "iaIntentos": 0
+}

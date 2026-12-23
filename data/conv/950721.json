@@ -1,0 +1,77 @@
+{
+ "id": "950721",
+ "slug": "2027-premios-ifest-convocatoria-anticipada-950721",
+ "titulo": "2027 - Premios iFest (convocatoria anticipada)",
+ "organo": "DEPARTAMENT D'EMPRESA I TREBALL  ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-01-25",
+ "finSolicitud": "2027-02-08",
+ "textoInicio": null,
+ "textoFin": "31 de diciembre de 2021",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 35769.26,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/?documentId=971780",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950721",
+ "documentos": [
+  {
+   "id": "1581350",
+   "nombre": "esborrany_convocatoria_premis_ifest_2027_v_pl_signed_CA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581350"
+  },
+  {
+   "id": "1581349",
+   "nombre": "esborrany_convocatoria_premis_ifest_2027_v_cast_pl_signed.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581349"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:02.762Z",
+ "ia": {
+  "resumen": "Los Premios iFest 2027 impulsan la innovación y el emprendimiento juvenil reconociendo las mejores soluciones a retos planteados por diversas entidades. La ayuda consiste en estancias de preacceleración y formación en Cataluña o el extranjero para los equipos ganadores, con un presupuesto total de 35.769,26 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica (jóvenes participantes en equipos y docentes).",
+  "cuantia": "35.769,26 euros en total para la convocatoria, otorgando estancias de preacceleración y mentoría en premios en especie (sin dotación económica directa para los equipos).",
+  "plazo": "Del 25 de enero de 2027 a las 09:00 horas hasta el 8 de febrero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-02-08",
+  "requisitos": [
+   "Cumplir con los requisitos establecidos en la base 5 de las bases reguladores de los Premios iFest.",
+   "Presentar la solicitud de manera telemática a través de la Seu electrònica de la Generalitat de Catalunya.",
+   "Aportar la información obligatoria que exige la base 8 de la Orden EMT/242/2023.",
+   "Formar parte de un equipo que dé respuesta a uno de los retos de la convocatoria."
+  ],
+  "tags": [
+   "premios",
+   "innovacion",
+   "juventud",
+   "emprendimiento",
+   "cataluña",
+   "tecnologia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:46:49.140Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,79 @@
+{
+ "id": "950579",
+ "slug": "resolucion-6928-de-18-12-2026-convocando-subvenciones-para-realizar-obras-en-950579",
+ "titulo": "RESOLUCION 6928, DE 18/12/2026, CONVOCANDO SUBVENCIONES PARA REALIZAR OBRAS EN FACHADAS DE LAS EDIFICACIONES DE CARACTER RESIDENCIAL Y DE LOS EDIFICIOS INCLUIDOS EN EL PLAN ESPECIAL DE PROTECCION Y CATALOGACION DEL PATRIMONIO ARQUITECTONICO DE TORRELAVEGA",
+ "organo": "AYUNTAMIENTO DE TORRELAVEGA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "1 mes (a partir de su publicación en el B.O.C.)",
+ "textoFin": "1 mes (después de su publicación en el B.O.C.)",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "43.3",
+   "nombre": "Acabado de edificios"
+  }
+ ],
+ "regiones": [
+  "ES130 - Cantabria"
+ ],
+ "ccaa": [
+  "cantabria"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=7156",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950579",
+ "documentos": [
+  {
+   "id": "1581040",
+   "nombre": "Modificación Ordenanza Fachadas - BOC 22.06.2018.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581040"
+  },
+  {
+   "id": "1581039",
+   "nombre": "Extracto_convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581039"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:38.767Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Torrelavega para realizar obras de restauración, conservación o mantenimiento en fachadas de edificios residenciales y catalogados. La financiación varía según el grado de protección del inmueble y el tipo de actuación. El presupuesto total de la convocatoria es de 50.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas que no desarrollan actividad económica, propietarias de inmuebles en Torrelavega.",
+  "cuantia": "Entre el 20% y el 66% del presupuesto de la obra, con límites máximos que van desde 2.500 hasta 12.000 euros según la tipología del edificio.",
+  "plazo": "1 mes a partir de su publicación en el Boletín Oficial de Cantabria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No iniciar las obras con anterioridad a la concesión de la subvención.",
+   "El inmueble no debe encontrarse desocupado en la totalidad de sus plantas de piso.",
+   "Los inmuebles deben pertenecer como mínimo a propietarios distintos en un número igual o superior a la mitad de las viviendas, excepto en viviendas unifamiliares.",
+   "Presentar la solicitud junto con la documentación técnica y administrativa requerida en el plazo establecido."
+  ],
+  "tags": [
+   "torrelavega",
+   "fachadas",
+   "obras",
+   "vivienda",
+   "subvencion",
+   "cantabria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:58:07.191Z"
+ },
+ "iaIntentos": 0
+}

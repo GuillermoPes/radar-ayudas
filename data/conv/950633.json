@@ -1,0 +1,72 @@
+{
+ "id": "950633",
+ "slug": "resolucion-de-la-universidad-rey-juan-carlos-por-la-que-se-aprueba-la-950633",
+ "titulo": "RESOLUCIÓN DE LA UNIVERSIDAD REY JUAN CARLOS POR LA QUE SE APRUEBA LA CONVOCATORIA DE LAS AYUDAS KA171 A LA MOVILIDAD INTERNACIONAL DE ESTUDIANTES FINANCIADA CON FONDOS DE POLÍTICA EXTERIOR PARA REALIZAR ESTUDIOS EN EL CURSO ACADÉMICO 2026/2027",
+ "organo": "UNIVERSIDAD REY JUAN CARLOS",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación del extracto en el BOCM",
+ "textoFin": "10 días hábiles a partir del día siguiente a la publicación del extracto en el BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 108119,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.urjc.es/tablon-oficial",
+ "urlSede": "https://sede.urjc.es/convocatorias",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950633",
+ "documentos": [
+  {
+   "id": "1581142",
+   "nombre": "Convocatoria Ayudas E+ KA171- curso 26-27_Fda.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581142"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:26.752Z",
+ "ia": {
+  "resumen": "La Universidad Rey Juan Carlos convoca 19 ayudas de movilidad internacional Erasmus+ KA171 para estudiantes de Grado en el curso 2026/2027. Financia los costes de vida superior en el extranjero con una dotación individual de 700 euros mensuales más ayudas de viaje.",
+  "paraQuien": "Estudiantes universitarios matriculados en la Universidad Rey Juan Carlos cursando títulos oficiales de Grado.",
+  "cuantia": "700 euros al mes para manutención y alojamiento, más una cantidad fija para gastos de viaje según destino (y 250 euros mensuales adicionales para estudiantes con menos oportunidades).",
+  "plazo": "10 días hábiles a partir del día siguiente a la publicación del extracto en el BOCM",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar matriculado en la URJC en programas conducentes a la obtención de títulos oficiales de Grado en el momento de la solicitud y hasta la finalización de la movilidad.",
+   "Tener concedida una movilidad internacional dentro de la convocatoria de Movilidad Internacional de estudiantes para realizar estudios en el curso académico 2026/2027.",
+   "Cumplimentar obligatoriamente el formulario electrónico de solicitud a través de la Sede Electrónica de la URJC aportando la documentación requerida.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social cuando proceda."
+  ],
+  "tags": [
+   "becas",
+   "movilidad",
+   "internacional",
+   "estudiantes",
+   "universidad",
+   "madrid"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:56:33.394Z"
+ },
+ "iaIntentos": 0
+}

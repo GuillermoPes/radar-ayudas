@@ -1,0 +1,83 @@
+{
+ "id": "950776",
+ "slug": "bases-reguladoras-del-ano-2027-y-convocatoria-para-la-concesion-de-subvenciones-950776",
+ "titulo": "Bases reguladoras del año 2027 y convocatoria para la concesión de subvenciones a personas voluntarias en cooperación internacional.",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente al de publicación de la convocatoria en el BOG.",
+ "textoFin": "20 días hábiles a partir del día siguiente al de publicación de la convocatoria en el BOG.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [],
+ "presupuesto": 2000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29_0.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950776",
+ "documentos": [
+  {
+   "id": "1581488",
+   "nombre": "KOOPERANTEAK_zuz.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581488"
+  },
+  {
+   "id": "1581506",
+   "nombre": "Dekretua_kooperanteak_sinatuta.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581506"
+  },
+  {
+   "id": "1581490",
+   "nombre": "KOOPERANTEAK_zuz.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581490"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:55.762Z",
+ "ia": {
+  "resumen": "Ayudas del Ayuntamiento de Tolosa dirigidas a personas físicas para apoyar su labor de voluntariado en cooperación internacional al desarrollo. Financia gastos como viajes, visados, seguros, vacunas y alojamiento con un presupuesto total de 2.000 euros.",
+  "paraQuien": "Personas físicas mayores de edad empadronadas en Tolosa que realicen voluntariado en cooperación internacional a través de una ONGD.",
+  "cuantia": "Máximo de 1.000 euros por proyecto, cubriendo el 100% o el 75% de la ayuda según la puntuación obtenida.",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación de la convocatoria en el BOG.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser mayor de edad en el momento de presentar la solicitud.",
+   "Estar empadronada en Tolosa como mínimo un año antes de la presentación de la solicitud.",
+   "No tener relación laboral con una ONGD.",
+   "Tener un compromiso de colaboración o aval firmado por una ONGD."
+  ],
+  "tags": [
+   "ayuntamiento de tolosa",
+   "cooperación internacional",
+   "voluntariado",
+   "subvención",
+   "ayudas sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:53:42.506Z"
+ },
+ "iaIntentos": 0
+}

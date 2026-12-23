@@ -1,0 +1,76 @@
+{
+ "id": "950970",
+ "slug": "subvenciones-para-promover-la-mejora-y-embellecimiento-de-las-viviendas-950970",
+ "titulo": "Subvenciones para promover la mejora y embellecimiento de las viviendas",
+ "organo": "AYUNTAMIENTO DE SANT JAUME DELS DOMENYS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 6500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://santjaumedelsdomenys.eadministracio.cat/transparency/3ed01aa9-c9cb-463f-888c-18f7d4b4b02d/",
+ "urlSede": "https://santjaumedelsdomenys.eadministracio.cat/info.8",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950970",
+ "documentos": [
+  {
+   "id": "1581963",
+   "nombre": "Anunci convocatòria de subvencions any 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581963"
+  },
+  {
+   "id": "1581962",
+   "nombre": "Anuncio convocatoria de subvenciones año 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581962"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:32.763Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sant Jaume dels Domenys financia actuaciones para promover la mejora y el embellecimiento de las viviendas en el municipio. El presupuesto total asignado es de 6.500 euros y se dirige a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "6.500 euros de presupuesto total",
+  "plazo": "Del 1 de enero al 31 de diciembre de 2027",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Cumplir con los requisitos establecidos en las bases reguladoras de la subvención.",
+   "Existencia de consignación presupuestaria adecuada.",
+   "Presentar la solicitud dentro del plazo establecido."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "vivienda",
+   "embellecimiento",
+   "mejora",
+   "tarragona",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:43:20.171Z"
+ },
+ "iaIntentos": 0
+}

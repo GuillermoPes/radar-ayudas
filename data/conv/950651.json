@@ -1,0 +1,68 @@
+{
+ "id": "950651",
+ "slug": "convocatoria-beca-burriac-2024-950651",
+ "titulo": "CONVOCATORIA BECA BURRIAC 2024",
+ "organo": "AYUNTAMIENTO DE ARGENTONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-01-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anunci/1411434/bases-reguladores-dels-premis-que-es-promouen-des-de-les-regidories-de-cultura-i-festes-ajuntament-d-argentona",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950651",
+ "documentos": [
+  {
+   "id": "1581176",
+   "nombre": "CONVOCATORIA_BECA_BURRIAC_2024_EN_CASTELLANO.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581176"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:22.765Z",
+ "ia": {
+  "resumen": "Esta ayuda financia la Beca Burriac 2024 convocada por el Ayuntamiento de Argentona destinada a actividades artísticas, deportivas y de entretenimiento. Cuenta con un presupuesto total de 2500 euros y se otorga mediante concurrencia competitiva.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "2500 euros",
+  "plazo": "Del 2026-01-01 al 2026-01-15",
+  "finSolicitud": "2026-01-15",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Pertenecer al sector de actividades artísticas, deportivas y de entretenimiento"
+  ],
+  "tags": [
+   "argentona",
+   "beca",
+   "cultura",
+   "ayuntamiento"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:56:02.469Z"
+ },
+ "iaIntentos": 0
+}

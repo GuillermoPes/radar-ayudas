@@ -1,0 +1,77 @@
+{
+ "id": "950911",
+ "slug": "resolucion-rectoral-por-la-que-se-convoca-la-xv-edicion-del-programa-incuvi-950911",
+ "titulo": "Resolución Rectoral por la que se convoca la XV Edición del programa INCUVI-Emprende de la Universidad de Vigo",
+ "organo": "UNIVERSIDAD DE VIGO",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2026-12-23",
+ "finSolicitud": "2027-01-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 12000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://secretaria.uvigo.gal/uv/web/convocatoria/public/show/1976",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950911",
+ "documentos": [
+  {
+   "id": "1581773",
+   "nombre": "20261222_Emprende_26_27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581773"
+  },
+  {
+   "id": "1581772",
+   "nombre": "Emprende_26_27_CAST.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581772"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:47.767Z",
+ "ia": {
+  "resumen": "El programa INCUVI-Emprende de la Universidad de Vigo financia servicios de formación y titorización para equipos emprendedores con el fin de desarrollar un modelo de negocio. Está dirigido a estudiantes y titulados recientes, ofreciendo apoyo en especie valorado en un máximo de 1.000 euros por proyecto sobre un presupuesto total de 12.000 euros.",
+  "paraQuien": "Estudiantado de la Universidad de Vigo u otras universidades españolas y personas recientemente tituladas.",
+  "cuantia": "Ayuda en especie de hasta 1.000 euros por proyecto (coste máximo de contratación de servicios de formación y titorización), con un presupuesto total máximo de 12.000 euros.",
+  "plazo": "Desde el 23 de diciembre de 2026 hasta el 18 de enero de 2027.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Los miembros de los equipos promotores deben ser estudiantes matriculados en la Universidad de Vigo, personas tituladas en la UVigo (curso 2023/2024 o posteriores), o estudiantes y titulados de otras universidades españolas (estos últimos sin superar el 50% del equipo).",
+   "Presentar la idea de manera individual o en equipo de máximo 4 personas, ostentando la autoría intelectual o permisos correspondientes.",
+   "No haber sido premiado en anteriores convocatorias de INCUVI.",
+   "No presentar más de un proyecto ni pertenecer a varios equipos emprendedores."
+  ],
+  "tags": [
+   "universidad de vigo",
+   "emprendimiento",
+   "incubadora",
+   "formación",
+   "galicia",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:45:13.759Z"
+ },
+ "iaIntentos": 0
+}

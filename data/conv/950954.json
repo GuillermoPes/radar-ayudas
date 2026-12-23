@@ -1,0 +1,79 @@
+{
+ "id": "950954",
+ "slug": "convocatoria-prestaciones-de-urgencia-social-dentro-del-cada-ejercicio-economico-950954",
+ "titulo": "Convocatoria prestaciones de urgencia social, dentro del cada ejercicio economico",
+ "organo": "AYUNTAMIENTO DE SANT JAUME DELS DOMENYS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2026-12-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 5000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://santjaumedelsdomenys.eadministracio.cat/transparency/3ed01aa9-c9cb-463f-888c-18f7d4b4b02d/",
+ "urlSede": "https://santjaumedelsdomenys.eadministracio.cat/info.8",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950954",
+ "documentos": [
+  {
+   "id": "1581911",
+   "nombre": "Anunci convocatòria de subvencions any 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581911"
+  },
+  {
+   "id": "1581910",
+   "nombre": "Anuncio convocatoria de subvenciones año 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581910"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:39.751Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Sant Jaume dels Domenys financia prestaciones de urgencia social dentro de cada ejercicio económico. El presupuesto total asignado es de 5.000 euros para los beneficiarios elegibles. El plazo de presentación abarca desde el 1 de diciembre de 2026 hasta el 31 de diciembre de 2027.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "5.000 euros de presupuesto total.",
+  "plazo": "Del 1 de desembre al 15 de desembre de 2027 (según documento) / Oficial BDNS: 2026-12-01 a 2027-12-31",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir los requisitos establecidos en las bases aprobadas",
+   "Existencia de consignación presupuestaria adecuada"
+  ],
+  "tags": [
+   "urgencia social",
+   "ayuntamiento",
+   "sant jaume dels domenys",
+   "prestaciones",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:44:07.162Z"
+ },
+ "iaIntentos": 0
+}

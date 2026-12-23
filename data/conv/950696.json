@@ -1,0 +1,77 @@
+{
+ "id": "950696",
+ "slug": "resolucion-emt-2026-de-por-la-que-se-aprueba-la-convocatoria-anticipada-para-el-950696",
+ "titulo": "Resolución EMT/   /2026, de , por la que se aprueba la convocatoria anticipada para el año 2027 en relación con la concesión de subvenciones para movilidades al extranjero para el aprendizaje para las personas participantes en el Programa Erasmus+ IT",
+ "organo": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-02-15",
+ "finSolicitud": "2027-07-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 123872,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8720/1921481.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950696",
+ "documentos": [
+  {
+   "id": "1581279",
+   "nombre": "SOC0852027_ERASMUS+ ITER MOBILITY Anticipada_Resolució_Definitiva_1_2.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581279"
+  },
+  {
+   "id": "1581278",
+   "nombre": "ES_SOC0852027_ERASMUS+ ITER MOBILITY Anticipada_Resolución_Definitiva_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581278"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:10.756Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Servicio Público de Empleo de Cataluña financia estancias de movilidad internacional y aprendizaje en el extranjero para participantes del programa Erasmus+ ITER Mobility. Está dirigida a personas físicas que no desarrollan actividad económica, cubriendo gastos de viaje, alojamiento y formación lingüística. La cuantía total máxima de la convocatoria es de 123.872,00 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y participan en el programa Erasmus+ ITER Mobility.",
+  "cuantia": "123.872,00 euros en total, con ayudas calculadas mediante módulos para viajes, soporte individual y 150 euros para formación lingüística.",
+  "plazo": "Del 15 de febrero de 2027 al 30 de julio de 2027.",
+  "finSolicitud": "2027-07-30",
+  "requisitos": [
+   "Haber cursado un certificado de profesionalidad en centros miembros del Consorci ITER Mobility o estar vinculado a ellos como personal profesional.",
+   "No estar matriculado en un cicle formativo de grado superior o grado universitario para los titulados en certificados de profesionalidad.",
+   "Acreditar el cumplimiento de los requisitos mediante declaraciones responsables incluidas en la solicitud.",
+   "Presentar la solicitud de forma telemática o presencial en los plazos establecidos."
+  ],
+  "tags": [
+   "erasmus",
+   "empleo",
+   "movilidad",
+   "cataluña",
+   "formación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:49:51.402Z"
+ },
+ "iaIntentos": 0
+}

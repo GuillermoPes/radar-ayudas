@@ -1,0 +1,81 @@
+{
+ "id": "950740",
+ "slug": "convocatoria-anticipada-de-subvenciones-a-ee-ll-de-la-provincia-de-burgos-con-950740",
+ "titulo": "Convocatoria anticipada de subvenciones a EE.LL. de la provincia de Burgos con población inferior a 20.000 habitantes para la realización de actividades juveniles  durante 2027",
+ "organo": "INSTITUTO PARA EL DEPORTE Y JUVENTUD",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "al día siguiente  de su publicación en el BOPBUR",
+ "textoFin": "veinte días naturales a contar desde el día siguiente al de la publicación en BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 55000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.burgos.es",
+ "urlSede": "https://registro.diputaciondeburgos.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950740",
+ "documentos": [
+  {
+   "id": "1581425",
+   "nombre": "BASES Act. Juveniles 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581425"
+  },
+  {
+   "id": "1581430",
+   "nombre": "Instrucciones para cumplimentar anexos. (Actividades Juveniles).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581430"
+  },
+  {
+   "id": "1581429",
+   "nombre": "Anexos ACTIVIDADES JUVENILES 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581429"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:01.763Z",
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona la organización de actividades juveniles durante el año 2027 en municipios de la provincia de Burgos con menos de 20.000 habitantes. El presupuesto total es de 55.000 euros y se dirige a entidades locales para fomentar la participación de jóvenes.",
+  "paraQuien": "Municipios de la provincia de Burgos con población inferior a 20.000 habitantes y Entidades Locales Menores.",
+  "cuantia": "55.000 euros en total, con un límite máximo del 50% del importe subvencionable del proyecto.",
+  "plazo": "20 días naturales a contar desde el día siguiente al de la publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a un municipio de la provincia de Burgos con menos de 20.000 habitantes o ser entidad local menor dependiente.",
+   "Presentar una única solicitud por ayuntamiento o entidad local menor.",
+   "Dirigir las actividades a la población juvenil comprendida entre los 12 y 35 años.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "burgos",
+   "juventud",
+   "subvencion",
+   "ayuntamientos",
+   "actividades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:54:10.606Z"
+ },
+ "iaIntentos": 0
+}

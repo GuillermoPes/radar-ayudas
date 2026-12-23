@@ -1,0 +1,76 @@
+{
+ "id": "950629",
+ "slug": "concesion-de-subvenciones-destinadas-a-entidades-sin-animo-de-lucro-existentes-950629",
+ "titulo": "Concesión de subvenciones destinadas a entidades sin ánimo de lucro existentes en Castilla-La Mancha, para el mantenimiento de CRPSL durante el año 2027.",
+ "organo": "FUNDACIÓN SOCIOSANITARIA DE CASTILLA-LA MANCHA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de su publicación en el DOCM",
+ "textoFin": "15 días hábiles",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 2200000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.docm.jccm.es",
+ "urlSede": "www.fsclm.com",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950629",
+ "documentos": [
+  {
+   "id": "1581489",
+   "nombre": "2027_Solicitud_CRPSL.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581489"
+  },
+  {
+   "id": "1581830",
+   "nombre": "2027_ConvocatoriaCRPSL_FSCLM.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581830"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:27.754Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia el mantenimiento de centros de rehabilitación psicosocial y laboral (CRPSL) para personas con trastorno mental grave en Castilla-La Mancha. Está dirigida a entidades sin ánimo de lucro y cubre hasta el 100% del coste del proyecto con un límite de 650.000 euros por proyecto, con un presupuesto total de 2.200.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro en Castilla-La Mancha con un CRPSL.",
+  "cuantia": "Hasta el 100% del coste del proyecto con un límite máximo de 650.000,00 euros por proyecto.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el Registro Oficial correspondiente de Castilla-La Mancha.",
+   "Carecer de fin de lucro y disponer de capacidad jurídica y de obrar en España.",
+   "Disponer de un centro de rehabilitación psicosocial y laboral ubicado en Castilla-La Mancha con una antigüedad mínima de dos años.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, frente a la Seguridad Social y con la Junta de Comunidades de Castilla-La Mancha."
+  ],
+  "tags": [
+   "salud mental",
+   "castilla-la mancha",
+   "subvencion",
+   "tercer sector",
+   "centros sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:56:38.082Z"
+ },
+ "iaIntentos": 0
+}

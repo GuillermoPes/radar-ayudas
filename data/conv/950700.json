@@ -1,0 +1,81 @@
+{
+ "id": "950700",
+ "slug": "ayudas-economicas-para-la-asistencia-a-las-actividades-de-tiempo-libre-950700",
+ "titulo": "Ayudas económicas para la asistencia a las actividades de tiempo libre impartidas en el municipio de Orba durante el curso 2025-2026.",
+ "organo": "AYUNTAMIENTO DE ORBA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la ",
+ "textoFin": "Transcurridos 10 días hábiles, contados desde el día siguiente a la publicación del extracto de la c",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://orba.sedelectronica.es/board",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950700",
+ "documentos": [
+  {
+   "id": "1581266",
+   "nombre": "20260508_Uns altres_ANEXO I - SOLICITUD ACTIVIDADES TIEMPO LIBRE CURSO 25 26.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581266"
+  },
+  {
+   "id": "1581259",
+   "nombre": "20260508_Uns altres_BASES ACTIVIDADES TIEMPO LIBRE CURSO 25 26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581259"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:08.767Z",
+ "ia": {
+  "resumen": "Ayudas económicas del Ayuntamiento de Orba para financiar total o parcialmente el coste de la Escuela Municipal de Música, escuelas deportivas y otras actividades de tiempo libre durante el curso 2025-2026. La cuantía total asciende a 3.000 euros y se asigna según baremos de renta y condiciones socioeconómicas.",
+  "paraQuien": "Alumnado matriculado en actividades de tiempo libre en Orba.",
+  "cuantia": "Hasta el 100% de las mensualidades según baremo de puntos (presupuesto total de 3.000 euros).",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Alicante.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Orba desde un año antes de la convocatoria.",
+   "Asistencia habitual a la actividad objeto de la ayuda.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones.",
+   "Estar al corriente de obligaciones tributarias y de la seguridad social."
+  ],
+  "tags": [
+   "ayudas",
+   "orba",
+   "educacion",
+   "deporte",
+   "musica",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:55:07.074Z"
+ },
+ "iaIntentos": 0
+}

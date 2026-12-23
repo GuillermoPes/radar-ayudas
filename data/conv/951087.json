@@ -1,0 +1,72 @@
+{
+ "id": "951087",
+ "slug": "subvencion-entidades-sin-animo-de-lucro-actuaciones-en-materia-memoria-951087",
+ "titulo": "SUBVENCION ENTIDADES SIN ANIMO DE LUCRO, ACTUACIONES EN MATERIA MEMORIA DEMOCRATICA",
+ "organo": "CONSEJERÍA ORDENACIÓN DE TERRITORIO, URBANISMO, VIVIENDA Y DERECHOS CIUDADANOS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.2",
+   "nombre": "Prestación de servicios a la comunidad en general"
+  }
+ ],
+ "regiones": [
+  "ES120 - Asturias"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 30000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://miprincipado.asturias.es/bopa/2026/04/09/2026-02581.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951087",
+ "documentos": [
+  {
+   "id": "1582176",
+   "nombre": "Resolucion_Consejeria_Ordenacion_del_Territorio__Urbanismo__Firma_Consejero (83).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582176"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:20.831Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Principado de Asturias financia proyectos de entidades sin ánimo de lucro orientados a la recuperación, difusión y conocimiento de la Memoria Democrática. Se subvencionan exposiciones, audiovisuales, investigaciones y actuaciones de sensibilización con un presupuesto total de 30.000 euros. El importe máximo por entidad solicitante es de 5.500 euros.",
+  "paraQuien": "Asociaciones, fundaciones y entidades privadas sin ánimo de lucro con actividad en Asturias.",
+  "cuantia": "Hasta un máximo de 5.500 euros por entidad solicitante.",
+  "plazo": "20 días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial del Principado de Asturias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ostentar personalidad jurídica y estar registradas como entidades sin ánimo de lucro.",
+   "Tener entre sus fines la realización de actividades para la recuperación de la memoria democrática en Asturias.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No incurrir en ninguna de las circunstancias previstas en los apartados 2 y 3 del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "memoria democrática",
+   "subvención",
+   "asturias",
+   "entidades sin ánimo de lucro",
+   "cultura",
+   "investigación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:42:21.004Z"
+ },
+ "iaIntentos": 0
+}

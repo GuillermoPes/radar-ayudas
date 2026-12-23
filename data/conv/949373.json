@@ -5,8 +5,8 @@
  "organo": "AYUNTAMIENTO DE DOS HERMANAS",
  "nivel": "LOCAL",
  "fechaPublicacion": "2026-12-17",
- "inicioSolicitud": "2026-12-22",
- "finSolicitud": "2027-01-15",
+ "inicioSolicitud": "2026-12-23",
+ "finSolicitud": "2027-01-16",
  "textoInicio": null,
  "textoFin": null,
  "abierto": false,
@@ -45,27 +45,28 @@
  ],
  "ingestadoEn": "2026-12-19T10:56:56.025Z",
  "ia": {
-  "resumen": "El Ayuntamiento de Dos Hermanas convoca el III Concurso de Agrupaciones Carnavalescas 2027 para premiar a agrupaciones locales en las modalidades de chirigotas y comparsas. Se financian premios económicos y trofeos que van desde los 1.200 € hasta los 4.500 €, además de galardones especiales de 750 €. La iniciativa busca fomentar la creación artística y cultural del municipio.",
-  "paraQuien": "Personas jurídicas y asociaciones sin actividad económica que formen agrupaciones carnavalescas (chirigotas y comparsas).",
-  "cuantia": "Premios de hasta 4.500 € para el primer puesto, 2.500 € para el segundo, 1.200 € para el tercero y 750 € para premios especiales, con un presupuesto total de 17.900 €.",
-  "plazo": "15 días hábiles a partir del día siguiente de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Sevilla.",
-  "finSolicitud": "2027-01-15",
+  "resumen": "El Ayuntamiento de Dos Hermanas convoca el III Concurso de Agrupaciones Carnavalescas 2027 para premiar a agrupaciones locales en las modalidades de chirigotas y comparsas. Se conceden premios económicos y trofeos que van desde los 1.200 € hasta los 4.500 €, además de galardones especiales al mejor pasodoble y cuplé.",
+  "paraQuien": "Agrupaciones carnavalescas (personas jurídicas que no desarrollan actividad económica) de chirigotas y comparsas.",
+  "cuantia": "Premios de 4.500 € (1º), 2.500 € (2º) y 1.200 € (3º) para cada modalidad, más premios especiales de 750 € al mejor pasodoble y mejor cuplé.",
+  "plazo": "15 días hábiles a partir del día siguiente de la publicación del extracto de la convocatoria en el BOP de Sevilla.",
+  "finSolicitud": "2027-01-16",
   "requisitos": [
-   "Disponer de nacionalidad o residencia española y cumplir los requisitos de la Ley General de Subvenciones.",
-   "Inscribirse en tiempo y forma a través de la Sede Electrónica del Ayuntamiento de Dos Hermanas utilizando certificado digital de la agrupación.",
-   "Contar con una edad mínima de 16 años en los participantes, con autorización expresa para menores.",
-   "Presentar la documentación requerida incluyendo ficha de alta a terceros, NIF, estatutos y certificado de composición de la Junta Directiva."
+   "Nacionalidad o residencia española de los participantes, con edad mínima de 16 años.",
+   "Presentación de la solicitud y documentación en la Sede Electrónica del Ayuntamiento con certificado digital.",
+   "Disponer de certificado digital de persona jurídica (asociación).",
+   "Aportar ficha de alta a terceros, NIF de la asociación, estatutos y certificado de composición de junta directiva."
   ],
   "tags": [
    "carnaval",
+   "concurso",
    "cultura",
-   "ayudas",
-   "andalucia",
-   "premios"
+   "subvencion",
+   "ayuntamiento",
+   "dos hermanas"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-19T11:10:25.816Z"
+  "generadoEn": "2026-12-23T12:51:49.193Z"
  },
  "iaIntentos": 0
 }

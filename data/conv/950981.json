@@ -1,0 +1,74 @@
+{
+ "id": "950981",
+ "slug": "suvbenciones-para-la-adquisicion-de-libros-de-texto-950981",
+ "titulo": "Suvbenciones para la adquisición de libros de texto",
+ "organo": "AYUNTAMIENTO DE SANT JAUME DELS DOMENYS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al dia siguiente de la publicación en el Boletín Oficial de la Provincia",
+ "textoFin": "1 mes des de la publicación de la convocatoria en el Boletín Oficial de la Provincia",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 12000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://santjaumedelsdomenys.eadministracio.cat/transparency/3ed01aa9-c9cb-463f-888c-18f7d4b4b02d/",
+ "urlSede": "https://santjaumedelsdomenys.eadministracio.cat/info.8",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950981",
+ "documentos": [
+  {
+   "id": "1582001",
+   "nombre": "Anunci convocatòria de subvencions any 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582001"
+  },
+  {
+   "id": "1582000",
+   "nombre": "Anuncio convocatoria de subvenciones año 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582000"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:27.773Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Sant Jaume dels Domenys financia la adquisición de libros de texto para el año 2027. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 12.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "12.000 euros de presupuesto total.",
+  "plazo": "1 mes desde la publicación de la convocatoria en el Butlletí Oficial de la Província.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No desarrollar actividad económica.",
+   "Cumplir con los requisitos establecidos en las bases aprobadas.",
+   "Existencia de consignación presupuestaria adecuada."
+  ],
+  "tags": [
+   "educacion",
+   "libros",
+   "ayuntamiento",
+   "tarragona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:52:43.903Z"
+ },
+ "iaIntentos": 0
+}

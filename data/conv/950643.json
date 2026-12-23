@@ -1,0 +1,72 @@
+{
+ "id": "950643",
+ "slug": "orden-aga-2026-de-15-de-diciembre-por-la-que-se-convocan-subvenciones-para-la-950643",
+ "titulo": "ORDEN AGA/  /2026, de 15 de diciembre, por la que se convocan subvenciones para la prestación de servicios de asesoramiento agrario, en el marco del Plan Estratégico Nacional de la PAC 2023-2027, para Aragón, para el año 2027",
+ "organo": "DIRECCIÓN GENERAL DE DESARROLLO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente de la publicación de la convocatoria",
+ "textoFin": "20 días hábiles contados a partir del día siguiente al de la publicación ",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES24 - ARAGON"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 2000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1245303623939",
+ "urlSede": "http://www.aragon.es/tramites",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950643",
+ "documentos": [
+  {
+   "id": "1581151",
+   "nombre": "CSV886SD5T3KD130XFIL 14050 Orden por la que se convocan subvenciones para la prestación de servicios de asesoramiento agrario-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581151"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:25.763Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la prestación de servicios de asesoramiento agrario en Aragón para el año 2027 en el marco del PEPAC. Está dirigida a entidades seleccionadas para que presten apoyo a agricultores, ganaderos y gestores de tierras. El presupuesto total es de 2.000.000 euros con una cuantía máxima de subvención de 500 euros por servicio prestado.",
+  "paraQuien": "Entidades de asesoramiento agrario seleccionadas previamente en Aragón.",
+  "cuantia": "Máximo de 500 euros por servicio de asesoramiento prestado (80% de un importe unitario máximo de 625 euros), con un presupuesto total de 2.000.000 euros.",
+  "plazo": "20 días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Aragón.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar seleccionado como entidad de asesoramiento agrario en Aragón.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de sistemas de firma electrónica habilitados en Aragón para la tramitación telemática.",
+   "No encontrarse incurso en las prohibiciones previstas en la legislación general de subvenciones."
+  ],
+  "tags": [
+   "asesoramiento agrario",
+   "pac",
+   "aragón",
+   "agricultura",
+   "ganadería",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:56:29.127Z"
+ },
+ "iaIntentos": 0
+}

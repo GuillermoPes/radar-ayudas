@@ -1,0 +1,76 @@
+{
+ "id": "950626",
+ "slug": "bases-reguladoras-del-ano-2027-y-convocatoria-para-la-concesion-de-subvenciones-950626",
+ "titulo": "Bases reguladoras del año 2027 y convocatoria para la concesión de subvenciones para fomentar el uso del euskera en el ámbito laboral",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Un mes a partir del día siguiente al de la publicación en el BOG",
+ "textoFin": "Un mes a partir del día siguiente al de la publicación en el BOG",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 5000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950626",
+ "documentos": [
+  {
+   "id": "1581139",
+   "nombre": "Dekretua.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581139"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:29.765Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a entidades jurídicas privadas y autónomos en Tolosa para fomentar el uso del euskera en el ámbito laboral. Financia la elaboración de planes de euskera, cursos de competencia lingüística y actividades de sensibilización. El importe máximo es de hasta el 50% del gasto subvencionable con un límite de 3.000 euros.",
+  "paraQuien": "Empresas y personas físicas que desarrollan actividad económica con sede y locales en Tolosa.",
+  "cuantia": "Máximo de 3.000 euros por proyecto, cubriendo hasta el 50% del gasto subvencionable.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación en el BOG.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social.",
+   "Ejercer la actividad económica en locales sitos en Tolosa y tener la sede social en el municipio.",
+   "Disponer de permiso de actividad otorgado por el Ayuntamiento de Tolosa.",
+   "Estar al corriente de pagos con el Ayuntamiento de Tolosa y no mantener deudas o sanciones en periodo ejecutivo."
+  ],
+  "tags": [
+   "euskera",
+   "tolosa",
+   "subvencion",
+   "autonomos",
+   "pymes",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:56:57.528Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "950958",
+ "slug": "convocatoria-anticipada-para-el-ejercicio-2027-del-programa-de-movilidad-950958",
+ "titulo": "CONVOCATORIA ANTICIPADA PARA EL EJERCICIO 2027 DEL \"PROGRAMA DE MOVILIDAD INTERNACIONAL DESTINO UMH\" PARA ESTUDIANTES DE GRADO DEL CURSO ACADÉMICO 2027/2028. (Código Subvención: 11-131-4-2027-0094-S)",
+ "organo": "UNIVERSIDAD MIGUEL HERNÁNDEZ DE ELCHE",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Se abrirá el día siguiente de la fecha de publicación del extracto de esta convocatoria en el DOGV",
+ "textoFin": "se cerrará el 25 de enero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85",
+   "nombre": "Educación"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 36000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://boumh.umh.es/files/2026/12/RR_03499_2026.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950958",
+ "documentos": [
+  {
+   "id": "1581935",
+   "nombre": "RR_03499_2026 BOUMH_sf.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581935"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:37.755Z",
+ "ia": {
+  "resumen": "La Universidad Miguel Hernández de Elche convoca el Programa de Movilidad Internacional Destino UMH para estudiantes de grado. Financia estancias académicas semestrales fuera del espacio europeo durante el curso 2027/2028 mediante 12 ayudas de 3.000 euros cada una.",
+  "paraQuien": "Estudiantes de grado de la Universidad Miguel Hernández de Elche.",
+  "cuantia": "36.000 euros en total, divididos en 12 ayudas de 3.000 euros cada una.",
+  "plazo": "Desde el día siguiente de la publicación en el DOGV hasta el 25 de enero de 2027.",
+  "finSolicitud": "2027-01-25",
+  "requisitos": [
+   "Ser nacional o residente en algún estado miembro de la UE o contar con permiso válido para residir en España.",
+   "Estar matriculado en la UMH durante el curso 2026/2027 y el curso 2027/2028.",
+   "Haber superado 60 créditos de la titulación correspondiente en la fecha de cierre de la convocatoria.",
+   "Cumplir con los requisitos específicos publicados para cada una de las universidades de destino."
+  ],
+  "tags": [
+   "becas",
+   "movilidad",
+   "internacional",
+   "estudiantes",
+   "universidad",
+   "umh"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:52:56.270Z"
+ },
+ "iaIntentos": 0
+}

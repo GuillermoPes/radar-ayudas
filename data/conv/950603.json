@@ -1,0 +1,80 @@
+{
+ "id": "950603",
+ "slug": "ayudas-2027-a-personas-con-ela-residentes-en-extremadura-segun-resolucion-de-9-950603",
+ "titulo": "Ayudas 2027 a personas con ELA residentes en Extremadura, según Resolución de 9 de diciembre de 2027 que las convoca",
+ "organo": "DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "98.2",
+   "nombre": "Actividades de los hogares como productores de servicios para uso propio"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 400000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2024/1530o/24040126.pdf",
+ "urlSede": "https://www.juntaex.es/w/0687624",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950603",
+ "documentos": [
+  {
+   "id": "1581091",
+   "nombre": "Resolución, de 9 de diciembre de 2026, del Secretario General, por la que se.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581091"
+  },
+  {
+   "id": "1581093",
+   "nombre": "Anexo I_ Solicitud.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581093"
+  },
+  {
+   "id": "1581092",
+   "nombre": "Anexo II_ Guardador de hecho.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581092"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:31.810Z",
+ "ia": {
+  "resumen": "Ayuda económica de carácter social dirigida a personas con diagnóstico de esclerosis lateral amiotrófica (ELA) en Extremadura para cubrir necesidades básicas. Financia con una cuantía fija a personas físicas que cumplan los requisitos de residencia y grado de dependencia. El presupuesto total de la convocatoria es de 400.000 euros.",
+  "paraQuien": "Personas físicas residentes en Extremadura diagnosticadas de ELA.",
+  "cuantia": "4.000 € anuales por persona beneficiaria.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronados y residir legal y efectivamente en cualquier localidad de Extremadura.",
+   "Estar diagnosticadas de la enfermedad de ELA.",
+   "Carecer de grado de dependencia o tener reconocido grado de dependencia distinto al Grado III+ de dependencia extrema."
+  ],
+  "tags": [
+   "ela",
+   "extremadura",
+   "ayudas sociales",
+   "subvencion",
+   "salud"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:51:13.595Z"
+ },
+ "iaIntentos": 0
+}

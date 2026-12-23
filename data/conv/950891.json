@@ -1,0 +1,83 @@
+{
+ "id": "950891",
+ "slug": "bases-reguladoras-del-ano-2027-y-convocatoria-para-la-concesion-de-subvenciones-950891",
+ "titulo": "Bases reguladoras del año 2027 y convocatoria para la concesión de subvenciones a asociaciones para la ejecución de proyectos y acciones humanitarias en situaciones de emergencia.",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente al de publicación de la convocatoria en el BOG.",
+ "textoFin": "20 días naturales a partir del día siguiente al de publicación de la convocatoria en el BOG.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [],
+ "presupuesto": 14000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29_0.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950891",
+ "documentos": [
+  {
+   "id": "1581762",
+   "nombre": "HUMANITARIOA_zuz.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581762"
+  },
+  {
+   "id": "1581767",
+   "nombre": "Dekretua_HUMANITARIOA_sinatuta.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581767"
+  },
+  {
+   "id": "1581763",
+   "nombre": "HUMANITARIOA_zuz.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581763"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:49.752Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Tolosa dirigidas a organizaciones sin ánimo de lucro para financiar proyectos y acciones humanitarias de emergencia en comunidades necesitadas. El presupuesto total asciende a 14.000 euros, cubriendo hasta el 80% del gasto subvencionable con un límite máximo de 14.000 euros por entidad.",
+  "paraQuien": "Organizaciones no gubernamentales y asociaciones sin ánimo de lucro.",
+  "cuantia": "Hasta 14.000 euros por proyecto o entidad, cubriendo un máximo del 80% del gasto subvencionable.",
+  "plazo": "20 días naturales a partir del día siguiente al de publicación de la convocatoria en el BOG.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y de Seguridad Social.",
+   "No mantener deudas o sanciones tributarias en periodo ejecutivo con el Ayuntamiento de Tolosa.",
+   "Tener la sede social principal o delegación estable en Tolosa, salvo excepciones de interés municipal.",
+   "Estar inscrita en el Registro de Asociaciones de la Comunidad Autónoma del País Vasco en caso de asociaciones."
+  ],
+  "tags": [
+   "ayuda humanitaria",
+   "emergencia",
+   "ong",
+   "tolosa",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:53:21.038Z"
+ },
+ "iaIntentos": 0
+}

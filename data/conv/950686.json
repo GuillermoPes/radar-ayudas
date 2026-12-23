@@ -1,0 +1,75 @@
+{
+ "id": "950686",
+ "slug": "bases-especificas-que-habran-de-regir-la-convocatoria-de-subvenciones-a-950686",
+ "titulo": "BASES ESPECÍFICAS QUE HABRÁN DE REGIR LA CONVOCATORIA DE SUBVENCIONES A ENTIDADES Y COLECTIVOS POR LA PARTICIPACIÓN EN LA CABALGATA DE REYES DEL AÑO 2027 EN EL MUNICIPIO DE SAN FERNANDO DE HENARES.",
+ "organo": "AYUNTAMIENTO DE SAN FERNANDO DE HENARES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2026-06-08",
+ "finSolicitud": "2026-06-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 11700,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.ayto-sanfernando.com/subvenciones-concejaliade- festejos/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950686",
+ "documentos": [
+  {
+   "id": "1581243",
+   "nombre": "DECRETO BASES SUBVENCIONES 2027 FIRMADO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581243"
+  },
+  {
+   "id": "1581240",
+   "nombre": "BASES CABALGATA 2027 FIRMADAS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581240"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:14.764Z",
+ "ia": {
+  "resumen": "Esta subvención financia los gastos derivados de la participación en la Cabalgata de Reyes de 2027 en San Fernando de Henares. Está dirigida a entidades y colectivos sin ánimo de lucro del municipio. Cuenta con un presupuesto total de 11.700 euros.",
+  "paraQuien": "Entidades y colectivos sin ánimo de lucro.",
+  "cuantia": "11.700 euros en total",
+  "plazo": "Del 2026-06-08 al 2026-06-15",
+  "finSolicitud": "2026-06-15",
+  "requisitos": [
+   "Ser una entidad o colectivo sin ánimo de lucro",
+   "Participar en la Cabalgata de Reyes del año 2027",
+   "Realizar la actividad en el municipio de San Fernando de Henares"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "subvencion",
+   "cultura",
+   "cabalgata",
+   "san fernando de henares"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:55:19.931Z"
+ },
+ "iaIntentos": 0
+}

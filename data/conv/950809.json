@@ -1,0 +1,86 @@
+{
+ "id": "950809",
+ "slug": "bases-reguladoras-del-ano-2027-y-convocatoria-para-la-concesion-de-subvenciones-950809",
+ "titulo": "Bases reguladoras del año 2027 y convocatoria para la concesión de subvenciones para asociaciones que trabajan en el ámbito de servicios sociales y salud en Tolosa.",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente al de publicación de la convocatoria en el BOG.",
+ "textoFin": "20 días naturales a partir del día siguiente al de publicación de la convocatoria en el BOG.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 79000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29_0.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950809",
+ "documentos": [
+  {
+   "id": "1581580",
+   "nombre": "JARDUERAK TOL_zuz.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581580"
+  },
+  {
+   "id": "1581582",
+   "nombre": "Dekretua_JARDUERAK_sinatuta.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581582"
+  },
+  {
+   "id": "1581581",
+   "nombre": "JARDUERAK TOL_zuz.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581581"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:50.757Z",
+ "ia": {
+  "resumen": "Subvenciones en concurrencia competitiva del Ayuntamiento de Tolosa dirigidas a entidades y asociaciones sin ánimo de lucro. Su objetivo es financiar proyectos de servicios sociales y salud en el municipio con un presupuesto total de 79.000 euros.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro que actúan en el ámbito de servicios sociales y salud en Tolosa.",
+  "cuantia": "Hasta 7.000 euros según el tipo de sede o delegación, cubriendo un máximo del 80% del gasto subvencionable.",
+  "plazo": "20 días naturales a partir del día siguiente al de la publicación de la convocatoria en el BOG.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y de Seguridad Social.",
+   "No mantener deudas o sanciones tributarias en periodo ejecutivo con el Ayuntamiento de Tolosa.",
+   "Estar inscrita en el Registro de Asociaciones de la Comunidad Autónoma del País Vasco.",
+   "Tener la sede social principal o delegación estable en Tolosa (o excepcionalmente desarrollar proyectos de interés para el municipio)."
+  ],
+  "tags": [
+   "servicios sociales",
+   "salud",
+   "tolosa",
+   "subvenciones",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:53:28.862Z"
+ },
+ "iaIntentos": 0
+}

@@ -5,7 +5,7 @@
  "organo": "CENTRE D'ESTUDIS JURÍDICS I FORMACIÓ ESPECIALITZADA",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-18",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-23",
  "finSolicitud": null,
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": "20 Dies Hàbils",
@@ -38,38 +38,40 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950015",
  "documentos": [
   {
-   "id": "1579709",
+   "id": "1581060",
    "nombre": "26D262_Res_cat_AG_JUS0006_0001_revAJ.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579709"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581060"
   },
   {
-   "id": "1579708",
+   "id": "1581059",
    "nombre": "Traduit_Proposta 26D262_Res_cat_AG_JUS0006_0001_revAJ.docx",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579708"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581059"
   }
  ],
  "ingestadoEn": "2026-12-19T10:55:23.023Z",
  "ia": {
-  "resumen": "Convocatoria de becas para financiar la preparación de oposiciones por el turno libre a las carreras judicial y fiscal, así como al cuerpo de letrados de la Administración de justicia en Cataluña. El importe por persona beneficiaria es de 56.832 euros, abonados de forma mensual.",
-  "paraQuien": "Personas físicas graduadas en Derecho que preparan el acceso a las carreras judicial y fiscal o al cuerpo de letrados de la Administración de justicia en Cataluña.",
-  "cuantia": "56.832 euros por persona beneficiaria (a razón de 1.184 euros mensuales).",
-  "plazo": "20 días hábiles a partir del día siguiente de la publicación de la resolución en el Diari Oficial de la Generalitat de Catalunya.",
+  "resumen": "Esta convocatoria financia ayudas económicas para preparar el acceso por turno libre a las carreras judicial y fiscal y al cuerpo de letrados de la Administración de justicia. Va dirigida a personas físicas que no desarrollan actividad económica, con un importe por persona beneficiaria de 56.832 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "56.832 € por persona beneficiaria (1.184,00 € mensuales).",
+  "plazo": "20 días hábiles",
   "finSolicitud": null,
   "requisitos": [
-   "Estar en posesión de los requisitos exigidos en las bases reguladoras.",
-   "Graduados en Derecho residentes en Cataluña.",
-   "Presentar la solicitud dentro del plazo establecido de forma telemática o presencial según corresponda."
+   "Cumplir los requisitos de acceso establecidos en las bases reguladoras para ser persona beneficiaria.",
+   "Presentar la solicitud de forma telemática en los plazos establecidos.",
+   "Aportar la documentación exigida que indique la base 7 de la resolución.",
+   "Cumplir con la justificación requerida de la actividad subvencionada."
   ],
   "tags": [
    "oposiciones",
    "justicia",
-   "becas",
    "cataluña",
-   "derecho"
+   "becas",
+   "derecho",
+   "subvencion"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-19T11:11:27.284Z"
+  "generadoEn": "2026-12-23T12:58:56.069Z"
  },
  "iaIntentos": 0
 }

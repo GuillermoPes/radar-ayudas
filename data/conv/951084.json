@@ -1,0 +1,71 @@
+{
+ "id": "951084",
+ "slug": "convocatoria-subvenciones-para-la-adquisicion-de-material-escolar-segundo-ciclo-951084",
+ "titulo": "CONVOCATORIA SUBVENCIONES PARA LA ADQUISICIÓN DE MATERIAL ESCOLAR  SEGUNDO CICLO DE EDUCACIÓN INFANTIL CURSO 2026-2027",
+ "organo": "AYUNTAMIENTO DE MOGUER",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "EL DÍA SIGUIENTE A LA PUBLICACIÓN EN EL BOP",
+ "textoFin": "20 DIAS  A PARTIR DE LA PUBLICACIÓN BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES615 - Huelva"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 7500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.aytomoguer.es/es/gobierno-abierto/portal-transparencia/buscador-de-transparencia",
+ "urlSede": "www.aytomoguer.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951084",
+ "documentos": [
+  {
+   "id": "1582171",
+   "nombre": "CONVOCATORIA ADQUISICIÓN MATERIAL ESCOLAR 26-27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582171"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:32:21.765Z",
+ "ia": {
+  "resumen": "Subvención del Ayuntamiento de Moguer dirigida a familias con recursos limitados para la adquisición de material escolar en el segundo ciclo de educación infantil. Cuenta con un presupuesto total de 7.500 euros y otorga una ayuda de 50 euros por alumno.",
+  "paraQuien": "Familias con hijos cursando el segundo ciclo de educación infantil en centros de Moguer y Mazagón con recursos limitados.",
+  "cuantia": "50,00 euros por alumno, con un presupuesto máximo total de 7.500,00 euros.",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar el niño o niña inscrito en algún centro docente de Moguer y Mazagón.",
+   "Residencia y empadronamiento en el término municipal de todos los miembros de la unidad familiar.",
+   "Nivel de renta per cápita familiar inferior a 6.000,00 euros.",
+   "No ser beneficiario de otras ayudas o subvenciones para la misma finalidad."
+  ],
+  "tags": [
+   "educación",
+   "material escolar",
+   "ayuntamiento de moguer",
+   "infantil",
+   "acción social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:52:21.235Z"
+ },
+ "iaIntentos": 0
+}

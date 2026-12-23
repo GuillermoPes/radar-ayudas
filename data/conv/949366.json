@@ -5,8 +5,8 @@
  "organo": "AYUNTAMIENTO DE DOS HERMANAS",
  "nivel": "LOCAL",
  "fechaPublicacion": "2026-12-17",
- "inicioSolicitud": "2026-12-22",
- "finSolicitud": "2027-01-15",
+ "inicioSolicitud": "2026-12-23",
+ "finSolicitud": "2027-01-16",
  "textoInicio": null,
  "textoFin": null,
  "abierto": false,
@@ -45,27 +45,28 @@
  ],
  "ingestadoEn": "2026-12-19T10:56:57.028Z",
  "ia": {
-  "resumen": "Convocatoria del Ayuntamiento de Dos Hermanas para premiar a las agrupaciones participantes en el I Concurso de carrozas, coreografías y disfraces del carnaval 2027. Se financian mediante premios económicos de 400 euros las categorías de mejor carroza, coreografía, disfraz y maquillaje. Va dirigido a entidades inscritas que cumplan los requisitos de la convocatoria.",
-  "paraQuien": "Agrupaciones carnavalescas y entidades inscritas en el concurso.",
-  "cuantia": "400 euros por categoría (mejor carroza, coreografía, disfraz y maquillaje), sujeto a retención de IRPF.",
+  "resumen": "El Ayuntamiento de Dos Hermanas convoca el I Concurso de carrozas, coreografías y disfraces del Carnaval 2027 para fomentar la creación artística y cultural. Está dirigido a entidades y agrupaciones carnavalescas sin ánimo de lucro y ofrece cuatro premios de 400 euros cada uno para las diferentes categorías.",
+  "paraQuien": "Agrupaciones carnavalescas y entidades sin actividad económica.",
+  "cuantia": "400 euros por categoría (mejor carroza, mejor coreografía, mejor disfraz y mejor maquillaje), sujetos a retención de IRPF.",
   "plazo": "15 días hábiles a partir del día siguiente de la publicación del extracto de la convocatoria en el BOP de Sevilla.",
-  "finSolicitud": "2027-01-15",
+  "finSolicitud": "2027-01-16",
   "requisitos": [
    "Tener nacionalidad o residencia española y cumplir las prescripciones del artículo 13.2 de la Ley General de Subvenciones.",
-   "Estar inscrito en tiempo y forma como Agrupación Carnavalesca en la Sede Electrónica del Ayuntamiento.",
-   "Disponer de certificado digital de persona jurídica (asociación).",
-   "Presentar la solicitud y la documentación requerida a través de la sede electrónica."
+   "Estar inscrito como agrupación carnavalesca en tiempo y forma.",
+   "Presentar la solicitud mediante la Sede Electrónica utilizando el certificado digital de persona jurídica de la entidad.",
+   "Disponer de carroza en propiedad para la modalidad de mejor carroza, excluyendo las de titularidad municipal."
   ],
   "tags": [
    "carnaval",
    "dos hermanas",
    "subvencion",
    "cultura",
+   "concurso",
    "premios"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-19T11:10:30.602Z"
+  "generadoEn": "2026-12-23T12:51:53.369Z"
  },
  "iaIntentos": 0
 }

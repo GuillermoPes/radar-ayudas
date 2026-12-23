@@ -1,0 +1,77 @@
+{
+ "id": "950658",
+ "slug": "concesion-de-subvenciones-destinadas-a-entidades-sin-animo-de-lucro-existentes-950658",
+ "titulo": "Concesión de subvenciones destinadas a entidades sin ánimo de lucro existentes en Castilla-La Mancha, para la realización de programas de atención a personas reclusas con trastornos adictivos en los centros penitenciarios de C-LM 2027",
+ "organo": "FUNDACIÓN SOCIOSANITARIA DE CASTILLA-LA MANCHA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de su publicación en el DOCM",
+ "textoFin": "15 días hábiles a contar desde el día siguiente a su publicación en el DOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 325000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.docm.jccm.es",
+ "urlSede": "www.fsclm.com",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950658",
+ "documentos": [
+  {
+   "id": "1581839",
+   "nombre": "2027_ConvocatoriaPrisiones_FSCLM.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581839"
+  },
+  {
+   "id": "1581484",
+   "nombre": "2027_Solicitud_Prisiones.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581484"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:21.765Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades sin ánimo de lucro en Castilla-La Mancha para financiar programas de atención a personas reclusas con trastornos adictivos en centros penitenciarios durante el año 2027. El presupuesto total asciende a 325.000 euros, con un límite máximo de 60.000 euros por proyecto, cubriendo hasta el 100% del coste.",
+  "paraQuien": "Entidades sin ánimo de lucro inscritas en el registro oficial en Castilla-La Mancha.",
+  "cuantia": "Hasta 325.000 euros en total, con un máximo de 60.000 euros por proyecto individual.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación de la convocatoria en el DOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el Registro Oficial correspondiente y carecer de fin de lucro.",
+   "Contar con la autorización de la dirección de los centros penitenciarios donde se desarrolle el programa.",
+   "Disponer de estructura, capacidad y experiencia operativa en Castilla-La Mancha.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y con la Junta de Comunidades de Castilla-La Mancha."
+  ],
+  "tags": [
+   "subvencion",
+   "castilla-la mancha",
+   "adicciones",
+   "prisiones",
+   "social",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:55:59.669Z"
+ },
+ "iaIntentos": 0
+}

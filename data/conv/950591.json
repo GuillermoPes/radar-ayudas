@@ -1,0 +1,70 @@
+{
+ "id": "950591",
+ "slug": "resolucion-de-16-12-2026-de-la-direccion-general-de-autonomos-trabajo-y-economia-950591",
+ "titulo": "Resolución de 16/12/2026, de la Dirección General de Autónomos, Trabajo y Economía Social, por la que se aprueba la convocatoria pública de concesión de subvenciones, con cargo al Fondo de Ayuda Sindical para el ejercicio 2027.",
+ "organo": "DIRECCIÓN GENERAL DE AUTÓNOMOS, TRABAJO Y ECONOMÍA SOCIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente al de la publicación del extracto y de la resolución en el D.O.C.M.",
+ "textoFin": "20 días desde el día siguiente al de la publicación del extracto y de la resolución en el D.O.C.M.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.2",
+   "nombre": "Actividades sindicales"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 1000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2016/06/13/pdf/2016_6211.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950591",
+ "documentos": [
+  {
+   "id": "1581067",
+   "nombre": "RESOLUCIÓN CONVOCATORIA DE SUBVENCIONES DESTINADAS A FONDO DE AYUDA SINDICAL 2027_FIRMADA_135530.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581067"
+  }
+ ],
+ "ingestadoEn": "2026-12-23T12:33:36.754Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades sindicales en Castilla-La Mancha mediante subvenciones destinadas a organizaciones sindicales. El presupuesto total es de 1.000.000 euros, distribuyéndose proporcionalmente según los representantes sindicales obtenidos.",
+  "paraQuien": "Organizaciones sindicales legalmente constituidas y con representación en Castilla-La Mancha.",
+  "cuantia": "1.000.000 euros en total, repartidos de forma proporcional según el número de representantes sindicales.",
+  "plazo": "20 días desde el día siguiente al de la publicación del extracto y de la resolución en el D.O.C.M.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias, con la Seguridad Social y de reintegro de subvenciones.",
+   "Disponer de un plan de prevención de riesgos laborales si procede.",
+   "No haber sido sancionado por falta muy grave en materia de prevención de riesgos laborales durante el año anterior.",
+   "No estar incurso en las prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "sindicatos",
+   "castilla-la mancha",
+   "subvencion",
+   "laboral"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T12:57:32.684Z"
+ },
+ "iaIntentos": 0
+}
