@@ -135,6 +135,29 @@
   }
  ],
  "ingestadoEn": "2026-12-23T12:32:15.266Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria del IGAPE financia proyectos de innovación industrial basados en inteligencia artificial para empresas y autónomos en Galicia. Su objetivo es impulsar la transformación tecnológica mediante subvenciones a fondo perdido para gastos subvencionables del proyecto. El presupuesto total asciende a 2.500.000 euros.",
+  "paraQuien": "PyMEs, autónomos y grandes empresas que desarrollen su actividad en Galicia.",
+  "cuantia": "Presupuesto mínimo subvencionable de 30.000 euros y ayuda máxima de 250.000 euros por empresa beneficiaria.",
+  "plazo": "Del 21 de enero de 2027 al 22 de febrero de 2027.",
+  "finSolicitud": "2027-02-22",
+  "requisitos": [
+   "No haber iniciado el proyecto antes de solicitar la ayuda.",
+   "Presentar una memoria descriptiva del proyecto con una duración mínima de 12 meses.",
+   "Cumplir con la normativa en materia de plazos de pago a proveedores.",
+   "Tener el centro de trabajo en Galicia donde se ejecutará el proyecto."
+  ],
+  "tags": [
+   "inteligencia artificial",
+   "galicia",
+   "igape",
+   "innovacion industrial",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T19:14:24.923Z"
+ },
  "iaIntentos": 0
 }

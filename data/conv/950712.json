@@ -44,6 +44,29 @@
   }
  ],
  "ingestadoEn": "2026-12-23T12:33:04.765Z",
- "ia": null,
+ "ia": {
+  "resumen": "El Ayuntamiento de Moguer convoca subvenciones para fomentar la escolarización de menores de un año en escuelas infantiles municipales durante el curso 2026-2027. La ayuda financia el servicio de atención socioeducativa con un importe fijo de 41,83 euros mensuales por beneficiario, dirigidas a familias con recursos económicos limitados. El presupuesto total de la convocatoria asciende a 19.000 euros.",
+  "paraQuien": "Familias con recursos económicos limitados empadronadas en Moguer con menores de un año inscritos en escuelas infantiles municipales.",
+  "cuantia": "Importe fijo de 41,83 euros mensuales por beneficiario, dentro de un presupuesto total máximo de 19.000 euros.",
+  "plazo": "20 días hábiles a partir del día siguiente de la publicación del anuncio en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar el/la niño/a inscrito/a en alguna de las escuelas infantiles de titularidad municipal.",
+   "Residencia y empadronamiento en el término municipal de todos los miembros de la unidad familiar.",
+   "Contar con recursos económicos insuficientes, no superando la renta per cápita familiar el 1,5 IPREM 14 mensualidades por miembro.",
+   "No estar incurso en las prohibiciones establecidas en el artículo 13 de la Ley 38/2003, de 17 de noviembre."
+  ],
+  "tags": [
+   "educación infantil",
+   "escolarización",
+   "ayuntamiento de moguer",
+   "huelva",
+   "subvención",
+   "acción social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T19:15:55.235Z"
+ },
  "iaIntentos": 0
 }

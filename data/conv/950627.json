@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-23T12:33:28.753Z",
- "ia": null,
+ "ia": {
+  "resumen": "Ayudas dirigidas a agrupaciones de defensa sanitaria (ADS) de Menorca para compensar los costes de las actuaciones de prevención, control y erradicación de enfermedades animales durante el año 2026. La convocatoria cuenta con un presupuesto global de 70.000 euros y un importe individual máximo de 40.000 euros por entidad beneficiaria.",
+  "paraQuien": "Agrupaciones de defensa sanitaria (ADS) de ovino y bovino integradas por explotaciones ramaderas de Menorca.",
+  "cuantia": "70.000 euros en total, con un límite máximo de 40.000 euros por cada ADS beneficiaria.",
+  "plazo": "Desde el día siguiente de haberse publicado la convocatoria en el BOIB hasta el 26 de febrero de 2027.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Estar legalmente constituida y reconocida e inscrita en el Registro Nacional de Agrupaciones de Defensa Sanitaria Ramadera.",
+   "Disponer de un programa sanitario aprobado por la Direcció General d'Agricultura, Ramaderia i Desenvolupament Rural del Govern de les Illes Balears.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Tener la condición de Pyme y no encontrarse en situación de empresa en crisis."
+  ],
+  "tags": [
+   "ganadería",
+   "menorca",
+   "sanidad animal",
+   "subvención",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-23T19:15:45.705Z"
+ },
  "iaIntentos": 1
 }
