@@ -1,0 +1,71 @@
+{
+ "id": "951265",
+ "slug": "aprobacion-de-la-convocatoria-de-ayudas-para-la-practica-de-actividades-951265",
+ "titulo": "Aprobación de la Convocatoria de Ayudas para la práctica de actividades deportivas año 2027.",
+ "organo": "AYUNTAMIENTO DE ODIETA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 900,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "Aprobación de la Convocatoria de Ayudas para la práctica de actividades deportivas año 2027.",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951265",
+ "documentos": [
+  {
+   "id": "1582591",
+   "nombre": "BASES Convocatoria Ayudas Actividades Deportivas 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582591"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:40.195Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Odieta financia la compensación económica para la práctica de actividades y uso de instalaciones deportivas públicas, dirigida a personas físicas empadronadas. El presupuesto total es de 900 euros para el ejercicio 2027.",
+  "paraQuien": "Personas físicas no desarrolladoras de actividad económica y empadronadas en el municipio de Odieta con al menos dos años de antigüedad.",
+  "cuantia": "Máximo de 50 euros por persona beneficiaria y año, calculada como la diferencia de tasas respecto a los empadronados en el municipio donde se realiza la actividad.",
+  "plazo": "Hasta el 15 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado en el municipio de Odieta con una antigüedad igual o superior a dos años.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias con el Ayuntamiento de Odieta.",
+   "No hallarse en ninguna de las prohibiciones previstas en el artículo 13 de la Ley 38/2003 General de Subvenciones."
+  ],
+  "tags": [
+   "deporte",
+   "subvencion",
+   "ayuntamiento",
+   "odieta",
+   "navarra",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:59:04.352Z"
+ },
+ "iaIntentos": 0
+}

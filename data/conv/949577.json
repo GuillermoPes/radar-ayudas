@@ -5,7 +5,7 @@
  "organo": "CÁMARA DE COMERCIO DE ALMERÍA",
  "nivel": "OTROS",
  "fechaPublicacion": "2026-12-17",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-23",
  "finSolicitud": "2027-01-08",
  "textoInicio": "Al día siguiente de la publicación del extracto en el BOP a las 9:00",
  "textoFin": null,
@@ -51,6 +51,11 @@
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580493"
   },
   {
+   "id": "1578655",
+   "nombre": "Anexo II_Declaración responsable empresa Pyme Global.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578655"
+  },
+  {
    "id": "1578656",
    "nombre": "Anexo III_Modelo_de_Solicitud_admisión_segundo_participante.pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578656"
@@ -59,37 +64,32 @@
    "id": "1578654",
    "nombre": "Anexo I_Tipologia Gastos Elegibles y Justificación empresa beneficiaria.pdf",
    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578654"
-  },
-  {
-   "id": "1578655",
-   "nombre": "Anexo II_Declaración responsable empresa Pyme Global.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1578655"
   }
  ],
  "ingestadoEn": "2026-12-18T11:30:23.071Z",
  "ia": {
-  "resumen": "Esta convocatoria financia los gastos de viaje, alojamiento y manutención para la participación agrupada en la feria ISM en Colonia para PYMEs y autónomos de Almería. Cuenta con un presupuesto total de 7.763,91 euros mediante subvención directa.",
-  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Almería.",
-  "cuantia": "7763.91 euros",
-  "plazo": "Hasta el 8 de enero de 2027",
+  "resumen": "Esta ayuda financia los gastos de viaje y alojamiento para pymes y autónomos del sector agroalimentario de Almería que participen en la feria ISM 2027 en Colonia. La cuantía máxima por empresa es de 1.649,83 euros, cubriendo el 85% de los costes mediante fondos FEDER.",
+  "paraQuien": "Pymes y autónomos del sector agroalimentario con domicilio social o centro productivo en Almería.",
+  "cuantia": "Hasta 1.649,83 euros por empresa beneficiaria (85% cofinanciado por FEDER), pudiendo alcanzar 3.299,67 euros si se aprueba un segundo representante.",
+  "plazo": "Desde las 09:00 h del día siguiente al de la publicación hasta el 08/01/2027 a las 14:00 h.",
   "finSolicitud": "2027-01-08",
   "requisitos": [
-   "Estar al corriente en obligaciones tributarias y de Seguridad Social",
-   "Pertenecer a los sectores de agricultura, hostelería o industria manufacturera",
-   "Los proveedores no deben estar vinculados con la empresa beneficiaria",
-   "Desarrollar la actividad económica en Almería"
+   "Ser pyme o persona física con actividad económica en Almería, excluyendo autónomos societarios y colaboradores.",
+   "Tener domicilio social o centro productivo en la demarcación de la Cámara de Comercio de Almería.",
+   "Tener una facturación mínima de 100.000 euros en la última anualidad.",
+   "Tener una plantilla media en 2026 de al menos 2 empleados por cuenta ajena."
   ],
   "tags": [
-   "almeria",
-   "feria",
    "internacionalizacion",
+   "feria",
+   "agroalimentario",
+   "almeria",
    "pymes",
-   "subvencion",
-   "viaje"
+   "subvencion"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-18T11:42:38.572Z"
+  "generadoEn": "2026-12-24T13:04:23.304Z"
  },
  "iaIntentos": 0
 }

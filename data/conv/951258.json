@@ -1,0 +1,81 @@
+{
+ "id": "951258",
+ "slug": "resolucion-de-alcaldia-n-2026-00006280-de-fecha-18-12-2026-por-la-que-se-aprueba-951258",
+ "titulo": "Resolución de Alcaldía nº 2026/00006280 de fecha 18/12/2026 por la que se aprueba la convocatoria de concesión de subvenciones en\nconcurrencia competitiva para el V Concurso de Relatos \"¿Qué es para ti La Virgen de Luna?\" de la Concejalía de Educación.",
+ "organo": "AYUNTAMIENTO DE POZOBLANCO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente de su publicación en el BOP",
+ "textoFin": "28/01/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES613 - Córdoba"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "htps..//pozoblanco.es/wp-content/uploads/2014/10/Ordenanza-reguladora-concesion-de-subvenciones.pdf",
+ "urlSede": "https://sede.eprinsa.es/pozoblanco",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951258",
+ "documentos": [
+  {
+   "id": "1582593",
+   "nombre": "Bases V Concurso Relatos Virgen de Luna.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582593"
+  },
+  {
+   "id": "1582596",
+   "nombre": "Anexo I Solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582596"
+  },
+  {
+   "id": "1582592",
+   "nombre": "Resolución de Alcaldía Subvención V Concurso Relatos Virgen de Luna.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582592"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:41.187Z",
+ "ia": {
+  "resumen": "Convocatoria del V Concurso de Relatos '¿Qué es para ti La Virgen de Luna?' organizada por el Ayuntamiento de Pozoblanco para fomentar las tradiciones locales entre los estudiantes. Financia premios en forma de cheques regalo para material escolar, informático, deportivo o musical por un importe total máximo de 500 euros.",
+  "paraQuien": "Alumnado del Tercer Ciclo de Primaria y de la ESO de los centros educativos de Pozoblanco.",
+  "cuantia": "Premios de 100 € y accésits de 50 € para Primaria; 150 € y accésits de 75 € para la ESO. Presupuesto total de 500 €.",
+  "plazo": "Desde el día siguiente a la publicación en el BOP hasta el 28 de enero de 2027.",
+  "finSolicitud": "2027-01-28",
+  "requisitos": [
+   "Estar cursando el Tercer Ciclo de Primaria o ESO en centros educativos del municipio de Pozoblanco.",
+   "Presentar un relato escrito a mano sobre la Romería de la Virgen de Luna.",
+   "Incluir el Anexo I cumplimentado y firmado por el representante legal.",
+   "Cumplir con la extensión máxima de 4 hojas a una cara y presentarlo bajo pseudónimo."
+  ],
+  "tags": [
+   "concurso",
+   "relatos",
+   "educacion",
+   "pozoblanco",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:10:03.934Z"
+ },
+ "iaIntentos": 0
+}

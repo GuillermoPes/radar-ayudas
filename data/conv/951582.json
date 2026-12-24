@@ -1,0 +1,144 @@
+{
+ "id": "951582",
+ "slug": "resolucion-de-publicacion-de-creditos-en-2027-para-la-financiacion-de-951582",
+ "titulo": "Resolución de publicación de créditos en 2027 para la financiación de subvenciones del Decreto 25/2025, de 1 de abril, modalidad de tarifa plana, tarifa plana plus, el establecimiento y consolidación de personas como trabajadoras autónomas. Reg.2831",
+ "organo": "DIRECCIÓN GENERAL DE AUTÓNOMOS, TRABAJO Y ECONOMÍA SOCIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-07-15",
+ "textoInicio": "Desde el día siguiente al de la publicación de la Resolución y de su extracto en el D.O.C.M.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 23980000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2025/04/07/pdf/2025_2881.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951582",
+ "documentos": [
+  {
+   "id": "1583274",
+   "nombre": "RESOLUCION 22-12-2026_FIRMADA_122727.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583274"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:51.193Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas destinadas a la tarifa plana, la tarifa plana plus, el establecimiento y la consolidación de personas trabajadoras autónomas en Castilla-La Mancha. El crédito total disponible asciende a 24.000.000 euros para el ejercicio 2027.",
+  "paraQuien": "Personas físicas que desarrollan actividad económica y autónomos en Castilla-La Mancha.",
+  "cuantia": "24.000.000 euros",
+  "plazo": "Desde el día siguiente al de la publicación de la resolución en el DOCM hasta el 15 de julio de 2027.",
+  "finSolicitud": "2027-07-15",
+  "requisitos": [
+   "Desarrollar una actividad económica enmarcada en los sectores subvencionables.",
+   "Cumplir con las condiciones de las líneas de tarifa plana, tarifa plana plus, establecimiento o consolidación de autónomos.",
+   "Presentar la solicitud de forma telemática con firma electrónica a través de la sede electrónica de la Junta de Comunidades de Castilla-La Mancha.",
+   "Realizar las actuaciones subvencionables dentro del periodo establecido."
+  ],
+  "tags": [
+   "autónomos",
+   "castilla la mancha",
+   "tarifa plana",
+   "emprendimiento",
+   "empleo",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:52:24.255Z"
+ },
+ "iaIntentos": 0
+}

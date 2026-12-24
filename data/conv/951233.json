@@ -1,0 +1,88 @@
+{
+ "id": "951233",
+ "slug": "ayudas-2027-para-financiar-medidas-de-lucha-contra-la-despoblacion-en-nucleos-de-951233",
+ "titulo": "Ayudas 2027 para financiar medidas de lucha contra la despoblación en núcleos de población de zonas rurales con especiales dificultades demográficas. Línea 2 ayudas al comercio y servicios, según Resolución de 4 de diciembre de 2026 que convoca..",
+ "organo": "DIRECCIÓN GENERAL DE DESARROLLO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación en el DOE de convocatoria y extracto.",
+ "textoFin": "Dos meses, a contar desde el día siguiente de la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  },
+  {
+   "codigo": "86.2",
+   "nombre": "Actividades médicas y odontológicas"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "85.1",
+   "nombre": "Educación preprimaria"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 450000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2025/2470o/25040300.pdf",
+ "urlSede": "https://www.juntaex.es/w/0726025",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951233",
+ "documentos": [
+  {
+   "id": "1582535",
+   "nombre": "Resolución de 4 de diciembre de la SG de Industria que aprueba la convocatoria 2027 de ayudas contra la despoblación dentro del Plan de Acción \"Yo-Repueblo\".PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582535"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:53.192Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a apoyar el comercio y los servicios de proximidad en municipios rurales con especiales dificultades demográficas de Extremadura. Financia inversiones y gastos de funcionamiento para autónomos y pymes, con un presupuesto total de 450.000 euros para la Línea 2.",
+  "paraQuien": "PYMEs y personas físicas que desarrollen actividad económica de comercio y servicios en municipios menores de 1.000 habitantes en Extremadura.",
+  "cuantia": "450.000 euros (presupuesto total de la línea)",
+  "plazo": "Dos meses, a contar desde el día siguiente de la publicación de la convocatoria en el DOE",
+  "finSolicitud": "2027-02-23",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Tener domicilio fiscal y el negocio ubicado en un núcleo de población menor de 1.000 habitantes en Extremadura.",
+   "No estar incurso en las prohibiciones establecidas en la normativa de subvenciones.",
+   "Cumplir con los límites de ayudas de mínimis."
+  ],
+  "tags": [
+   "extremadura",
+   "comercio",
+   "despoblacion",
+   "autonomos",
+   "ayudas",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:11:08.557Z"
+ },
+ "iaIntentos": 0
+}

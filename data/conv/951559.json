@@ -1,0 +1,70 @@
+{
+ "id": "951559",
+ "slug": "convocatoria-de-becas-para-la-realizacion-de-estudios-universitarios-para-el-951559",
+ "titulo": "Convocatoria de becas para la realización de estudios universitarios para el curso 2026- 2027.",
+ "organo": "AYUNTAMIENTO DE VALLE DE MENA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-01",
+ "textoInicio": "A partir del día siguiente de la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://valledemena.sedelectronica.es/info.0",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951559",
+ "documentos": [
+  {
+   "id": "1583230",
+   "nombre": "20261222_Otros_Bases de convocatoria_Becas estudios universitarios_2026_2027_16dic26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583230"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:01.206Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Valle de Mena financia becas para estudios universitarios de grado divididas en tres modalidades: transporte, material escolar y pago de matrícula. Van dirigidas a personas físicas que no desarrollan actividad económica y cumplen determinados umbrales de renta. El presupuesto total asciende a 15.000 euros.",
+  "paraQuien": "Alumnado que curse estudios universitarios de grado y cumpla los requisitos de renta y empadronamiento.",
+  "cuantia": "Dotación máxima variable según la modalidad de beca y tramos de renta, entre 150 y 300 euros.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP hasta el 1 de marzo de 2027.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Que el umbral máximo de renta por unidad de convivencia no supere los límites establecidos según el número de miembros.",
+   "Estar empadronada la unidad familiar convivencial en el Valle de Mena con una antigüedad mínima de un año.",
+   "Realizar estudios universitarios de grado en centros y universidades inscritos en el RUCT."
+  ],
+  "tags": [
+   "becas",
+   "universidad",
+   "estudios",
+   "valle de mena",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:52:55.155Z"
+ },
+ "iaIntentos": 0
+}

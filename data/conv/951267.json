@@ -1,0 +1,83 @@
+{
+ "id": "951267",
+ "slug": "resolucion-de-23-de-diciembre-de-2026-del-presidente-de-puertos-del-estado-por-951267",
+ "titulo": "Resolución de 23 de diciembre de 2026, del Presidente de Puertos del Estado, por la que se convocan ayudas públicas correspondientes al año 2026, para la innovación en el sector portuario (\"Puertos 4.0\"), en la modalidad de proyectos pre-comerciales",
+ "organo": "PUERTOS DEL ESTADO",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente al de la publicación del extracto de la convocatoria en el BOE",
+ "textoFin": "Tres meses, a contar desde la fecha de inicio",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 11250000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/o/2020/07/15/tma702/dof/spa/pdf",
+ "urlSede": "https://portal.puertos.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951267",
+ "documentos": [
+  {
+   "id": "1582587",
+   "nombre": "report_RESOLUCIÓN DEL PRESIDENTE DE PUERTOS DEL ESTADO POR LA QUE SE APRUEBA LA CONVOCATORIA DE CONCESIÓN DE AYUDAS PÚBLICAS CORRESPONDIENTES AL AÑO 2026. P. Pre-comerciales.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582587"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:38.225Z",
+ "ia": {
+  "resumen": "Ayudas públicas para la innovación en el sector portuario en la modalidad de proyectos pre-comerciales (Puertos 4.0). Financia la puesta en marcha y maduración tecnológica de prototipos con nivel TRL 3 a 6 para su validación en entorno real logístico-portuario. La dotación total asciende a 11.250.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas, públicas o privadas, y agrupaciones que realicen proyectos subvencionables en el sector portuario.",
+  "cuantia": "11.250.000 euros en total",
+  "plazo": "Tres meses a contar desde el día siguiente al de la publicación del extracto en el BOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en un nivel de maduración tecnológica TRL 3, 4, 5 o 6 y no alcanzar TRL 7 o superior.",
+   "El prototipo debe validarse en instalaciones de titularidad portuaria en territorio español.",
+   "Las personas físicas solicitantes deben comprometerse a constituirse en persona jurídica si son beneficiarias.",
+   "No estar incursas en las prohibiciones previstas en el artículo 13 de la Ley 38/2003."
+  ],
+  "tags": [
+   "puertos",
+   "innovación",
+   "transporte",
+   "logística",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:09:49.037Z"
+ },
+ "iaIntentos": 0
+}

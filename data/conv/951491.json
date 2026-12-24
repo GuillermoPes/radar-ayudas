@@ -1,0 +1,74 @@
+{
+ "id": "951491",
+ "slug": "convocatoria-municipal-de-subvenciones-2027-951491",
+ "titulo": "Convocatoria Municipal  de subvenciones 2027",
+ "organo": "AYUNTAMIENTO DE PUENTE GENIL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "QUINCE DÍAS HÁBILES  A PARTIR DE SU PUBLICACIÓN EN EL BOP",
+ "textoFin": "CUANDO TRANSCURRAN LOS QUINCE DÍAS HÁBILES  A PARTIR DE SU PUBLICACIÓN EN EL BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [],
+ "presupuesto": 60000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://puentegenil.es",
+ "urlSede": "https://sede.eprinsa.es/puentege",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951491",
+ "documentos": [
+  {
+   "id": "1583035",
+   "nombre": "Decreto bases 2027 firmadas concejala.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583035"
+  },
+  {
+   "id": "1583029",
+   "nombre": "Bases 2027 firmadas concejala.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583029"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:13.194Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Puente Genil convoca subvenciones dirigidas a asociaciones sin ánimo de lucro para la realización de actividades de interés general y promoción social en 2027. El presupuesto total es de 60.000 euros, con un máximo de 4.000 euros por proyecto.",
+  "paraQuien": "Asociaciones sin ánimo de lucro.",
+  "cuantia": "Hasta un máximo de 4.000,00 euros por proyecto y entidad, cubriendo el 100% del importe solicitado.",
+  "plazo": "Quince días hábiles a partir de su publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una asociación sin ánimo de lucro.",
+   "Desarrollar actividades de interés general y promoción social en el municipio.",
+   "Presentar el proyecto dentro del plazo establecido."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "puente genil",
+   "asociaciones",
+   "subvencion",
+   "social",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:09:19.110Z"
+ },
+ "iaIntentos": 0
+}

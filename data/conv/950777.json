@@ -1,0 +1,69 @@
+{
+ "id": "950777",
+ "slug": "premios-del-xxxi-certamen-nacional-de-cartas-de-amor-2027-950777",
+ "titulo": "PREMIOS DEL XXXI CERTAMEN NACIONAL DE CARTAS DE AMOR 2027",
+ "organo": "AYUNTAMIENTO DE VALDEMORO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "5 días hábiles desde publicación en BOCM.",
+ "textoFin": "5 días hábiles desde publicación en BOCM. ",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [],
+ "presupuesto": 950,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.valdemoro.es",
+ "urlSede": "www.valdemoro.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950777",
+ "documentos": [
+  {
+   "id": "1581508",
+   "nombre": "2. Convocatoria y Bases Certamen Cartas de Amor 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1581508"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:21.192Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Valdemoro financia premios literarios para fomentar la cultura y la participación de personas mayores. Se dirige a personas físicas mayores de 60 años que residan en España y no desarrollen actividad económica. El presupuesto total es de 950 euros distribuidos en diferentes categorías de premios.",
+  "paraQuien": "Personas mayores de 60 años residentes en España que no desarrollan actividad económica.",
+  "cuantia": "950 euros en total (300 euros para el primer premio, 250 euros para el segundo, 200 euros para el tercero y 200 euros para el premio local).",
+  "plazo": "5 días hábiles a partir de la publicación de las bases en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener más de 60 años de edad.",
+   "Residir en el territorio nacional español.",
+   "Presentar una carta de amor inédita escrita en prosa.",
+   "No haber sido premiado en los dos últimos certámenes."
+  ],
+  "tags": [
+   "cultura",
+   "premios",
+   "literatura",
+   "mayores",
+   "valdemoro"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:17:27.260Z"
+ },
+ "iaIntentos": 0
+}

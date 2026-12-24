@@ -1,0 +1,81 @@
+{
+ "id": "951272",
+ "slug": "resolucion-emt-2026-de-de-por-la-que-se-abre-la-convocatoria-anticipada-de-951272",
+ "titulo": "Resolución EMT/   /2026, de   de   , por la que se abre la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa Forma y Contrata (SOC-FyC)",
+ "organo": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-10-29",
+ "textoInicio": null,
+ "textoFin": "15 días naturales des del día siguiente de la publicación en el DOGC",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 12000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8948/1982674.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951272",
+ "documentos": [
+  {
+   "id": "1582620",
+   "nombre": "SOC0432027_Forma_i_Contracta_Ant2027_Resolució_Definitiva_2_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582620"
+  },
+  {
+   "id": "1582619",
+   "nombre": "ES_SOC0432027_Forma_i_Contracta_Ant2027_Resolución_Definitiva2.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582619"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:37.190Z",
+ "ia": {
+  "resumen": "Esta subvención del Servicio Público de Empleo de Cataluña financia acciones de formación profesional con compromiso de contratación para personas desempleadas. Está dirigida a empresas, entidades de formación y asociaciones, y cuenta con un presupuesto total de 12.000.000 de euros.",
+  "paraQuien": "Empresas, entidades de formación, gremios, asociaciones empresariales y agrupaciones en Cataluña.",
+  "cuantia": "12.000.000 de euros (determinada mediante módulos económicos según alumnado atorgado e inserción).",
+  "plazo": "Del 18.01.2027 a las 09:00 horas hasta el 29.10.2027 a las 15:00 horas.",
+  "finSolicitud": "2027-10-29",
+  "requisitos": [
+   "Estar dado de alta en el correspondiente Registro de entidades de formación o subcontractar una entidad autorizada.",
+   "Asumir un porcentaje mínimo de inserción laboral del alumnado (60% para entidades de formación y 40% para empresas o gremios).",
+   "Garantizar que el alumnado asista como mínimo al 75% de la acción formativa.",
+   "Formalizar la solicitud mediante la Seu Electrònica o EACAT aportando el informe motivado."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "cataluña",
+   "contratación",
+   "subvención",
+   "pyme"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:58:39.339Z"
+ },
+ "iaIntentos": 0
+}

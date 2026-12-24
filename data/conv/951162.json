@@ -1,0 +1,73 @@
+{
+ "id": "951162",
+ "slug": "convocatoria-subvenciones-carnaval-2027-951162",
+ "titulo": "Convocatoria subvenciones Carnaval 2027",
+ "organo": "AYUNTAMIENTO DE BORNOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en el BOP",
+ "textoFin": "10 días hábiles",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES612 - Cádiz"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 16200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2005/02_febrero/BOP025_01-02-05.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951162",
+ "documentos": [
+  {
+   "id": "1582413",
+   "nombre": "Anuncio Convocatoria Carnaval 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582413"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:10.190Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Bornos convoca subvenciones destinadas a financiar los gastos de agrupaciones y carrozas participantes en el Carnaval 2027. La ayuda busca promover la participación activa en estas fiestas locales, con un presupuesto total estimado de 16.200 euros.",
+  "paraQuien": "Asociaciones legalmente constituidas y personas físicas que participen en el Carnaval de Bornos 2027 mediante una agrupación o carroza.",
+  "cuantia": "800 euros para agrupaciones; para carrozas: 600 euros (primera modalidad) o 1.000 euros (segunda modalidad).",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia de Cádiz.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Participar en el Carnaval de Bornos 2027 mediante una agrupación o carroza.",
+   "Acreditar personalidad jurídica (en caso de asociaciones) o copia del DNI/NIE (personas físicas).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener pendiente la justificación de subvenciones anteriores concedidas por el Ayuntamiento."
+  ],
+  "tags": [
+   "carnaval",
+   "bornos",
+   "subvencion",
+   "cultura",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:14:02.907Z"
+ },
+ "iaIntentos": 0
+}

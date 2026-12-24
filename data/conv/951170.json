@@ -1,0 +1,76 @@
+{
+ "id": "951170",
+ "slug": "ajuts-a-la-marineria-modalitat-encerclament-per-compensar-la-paralitzacio-951170",
+ "titulo": "Ajuts a la marineria modalitat encerclament per compensar la paralització temporal d'activitats pesqueres 2026-2027 (FEMPA)",
+ "organo": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-04-30",
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "03",
+   "nombre": "Pesca y acuicultura"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1045023",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951170",
+ "documentos": [
+  {
+   "id": "1582437",
+   "nombre": "RESOLUCIÓ VEDES TEMPORALS FEMPA_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582437"
+  },
+  {
+   "id": "1582436",
+   "nombre": "RESOLUCIÓN VEDAS TEMPORALES FEMPA_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582436"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:09.197Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a compensar la paralización temporal de la actividad pesquera de la flota de encerclamiento con puerto base en Cataluña durante el periodo 2026-2027. Financia los perjuicios económicos de los pescadores y armadores afectados mediante una cuantía fija por días subvencionables.",
+  "paraQuien": "Pescadores y armadores enrolados en embarcaciones de la modalidad de encerclamiento con puerto base en Cataluña.",
+  "cuantia": "50 euros por cada día subvencionable establecido según el puerto base, con un presupuesto total de 1.200.000,00 euros.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el DOGC hasta el 30 de abril de 2027.",
+  "finSolicitud": "2027-04-30",
+  "requisitos": [
+   "Estar enrolado en una embarcación de pesca de la modalidad de encerclamiento afectada con puerto base en Cataluña.",
+   "Aportar certificado de la cofradía de pescadores que acredite el cumplimiento de los requisitos.",
+   "Presentar declaración firmada de no haber cometido infracciones graves de la PPC ni fraude en el marco del FEMP o FEMPA.",
+   "Presentar la solicitud de forma telemática a través de la Seu electrònica."
+  ],
+  "tags": [
+   "pesca",
+   "fempa",
+   "cataluña",
+   "subvencion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:02:10.625Z"
+ },
+ "iaIntentos": 0
+}

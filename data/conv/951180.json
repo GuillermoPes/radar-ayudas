@@ -1,0 +1,72 @@
+{
+ "id": "951180",
+ "slug": "decreto-xx-2026-de-22-de-diciembre-una-ayuda-financiera-de-emergencia-destinada-951180",
+ "titulo": "Decreto XX/2026, de 22 de diciembre, una ayuda financiera de emergencia destinada a sufragar gastos del gasóleo agrícola a personas titulares de una explotación agraria de Castilla-La Mancha afectadas por las consecuencias económicas de la crisis de Orien",
+ "organo": "DIRECCIÓN GENERAL AGRICULTURA Y GANADERÍA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el dia de la publicacion en el DOCM",
+ "textoFin": "10 dias hábiles a contar desde el dia de la publicación en el DOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 3656177.52,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81208",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951180",
+ "documentos": [
+  {
+   "id": "1582449",
+   "nombre": "DECRETO AYUDAS EXCEPCIONAL GASOLEO GUERRA DE ORIENTE_134808.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582449"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:05.198Z",
+ "ia": {
+  "resumen": "Ayuda financiera de emergencia destinada a compensar parcialmente el sobrecoste del gasóleo agrícola soportado por explotaciones agrarias en Castilla-La Mancha durante los meses de septiembre, octubre y noviembre de 2026. Va dirigida a personas titulares de explotaciones agrarias afectadas por las consecuencias económicas de la crisis de Oriente Próximo. Cuenta con un presupuesto total de 3.656.177,52 euros.",
+  "paraQuien": "Titulares de explotaciones agrarias en Castilla-La Mancha que utilicen gasóleo agrícola y hayan solicitado la devolución de cuotas del Impuesto sobre Hidrocarburos de 2025.",
+  "cuantia": "0,12 euros por cada litro de gasóleo agrícola adquirido y efectivamente pagado durante septiembre, octubre y noviembre de 2026.",
+  "plazo": "10 días hábiles a contar desde el día de la publicación del decreto y su extracto en el Diario Oficial de Castilla-La Mancha.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de una explotación agraria en Castilla-La Mancha.",
+   "Utilizar gasóleo que tributa al tipo del epígrafe 1.4 del artículo 50.1 de la Ley 38/1992 de Impuestos Especiales.",
+   "Haber solicitado la devolución de cuotas del Impuesto sobre Hidrocarburos satisfechas o soportadas en 2025.",
+   "Presentar la solicitud de forma telemática y aportar facturas y justificantes bancarios del gasóleo adquirido en septiembre, octubre y noviembre de 2026."
+  ],
+  "tags": [
+   "agricultura",
+   "gasóleo",
+   "castilla-la mancha",
+   "subvención",
+   "ayuda agraria",
+   "emergencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:13:28.654Z"
+ },
+ "iaIntentos": 0
+}

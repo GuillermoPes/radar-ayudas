@@ -1,0 +1,94 @@
+{
+ "id": "951468",
+ "slug": "resolucion-de-publicacion-de-creditos-en-2027-para-la-financiacion-de-951468",
+ "titulo": "Resolución de publicación de créditos en 2027 para la financiación de subvenciones del Decreto 25/2025, de 1 de abril, modalidad de tarifa plana, tarifa plana plus, el establecimiento y consolidación de personas como trabajadoras autónomas. Reg.2832",
+ "organo": "DIRECCIÓN GENERAL DE AUTÓNOMOS, TRABAJO Y ECONOMÍA SOCIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-07-15",
+ "textoInicio": "Desde el día siguiente al de la publicación de la Resolución y de su extracto en el D.O.C.M.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2025/04/07/pdf/2025_2881.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951468",
+ "documentos": [
+  {
+   "id": "1583051",
+   "nombre": "RESOLUCION 22-12-2026_FIRMADA_095035.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583051"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:20.189Z",
+ "ia": {
+  "resumen": "Esta resolución publica el crédito disponible para el ejercicio 2027 destinado a subvenciones para trabajadores autónomos en Castilla-La Mancha. Financia cuatro líneas orientadas a la tarifa plana, el establecimiento como autónomo, la tarifa plana plus y la consolidación de proyectos. El presupuesto total asciende a 24.000.000 euros.",
+  "paraQuien": "Trabajadores autónomos y personas físicas que desarrollen actividad económica en Castilla-La Mancha.",
+  "cuantia": "24.000.000 euros",
+  "plazo": "Desde el día siguiente al de la publicación de la resolución en el DOCM hasta el 15 de julio de 2027.",
+  "finSolicitud": "2027-07-15",
+  "requisitos": [
+   "Desarrollar la actividad económica en Castilla-La Mancha.",
+   "Cumplir con las condiciones establecidas para las líneas de tarifa plana, establecimiento o consolidación.",
+   "Presentar la solicitud de forma telemática con firma electrónica."
+  ],
+  "tags": [
+   "autónomos",
+   "castilla la mancha",
+   "tarifa plana",
+   "subvención",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:54:43.372Z"
+ },
+ "iaIntentos": 0
+}

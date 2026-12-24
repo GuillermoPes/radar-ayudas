@@ -5,8 +5,8 @@
  "organo": "DIPUTACIÓN PROVINCIAL DE TOLEDO",
  "nivel": "LOCAL",
  "fechaPublicacion": "2026-12-21",
- "inicioSolicitud": null,
- "finSolicitud": null,
+ "inicioSolicitud": "2026-12-24",
+ "finSolicitud": "2027-01-25",
  "textoInicio": "A contar desde el día siguiente a la publicación del extracto en el B.O.P. de Toledo",
  "textoFin": "Un mes a contar desde el día siguiente a la publicación del extracto en el BOP de Toledo",
  "abierto": false,
@@ -38,34 +38,35 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950469",
  "documentos": [
   {
-   "id": "1580757",
+   "id": "1582814",
    "nombre": "69. Bases y Convocatoria Subv. gastos naturaleza corriente EE.LL. 2027.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580757"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582814"
   }
  ],
  "ingestadoEn": "2026-12-22T12:53:18.999Z",
  "ia": {
-  "resumen": "La Diputación Provincial de Toledo convoca subvenciones de concesión directa dirigidas a entidades locales para financiar gastos de naturaleza corriente derivados de la prestación de servicios públicos municipales durante el ejercicio 2027. El presupuesto máximo destinado a esta convocatoria asciende a 20.600.000 euros.",
-  "paraQuien": "Ayuntamientos y Entidades Locales Menores de la provincia de Toledo con población inferior o igual a 50.000 habitantes.",
-  "cuantia": "Importe variable calculado por tramos de población, con un límite máximo de 320.000 euros por municipio.",
-  "plazo": "Un mes a contar desde el día siguiente a la publicación del extracto de las bases en el Boletín Oficial de la Provincia de Toledo.",
-  "finSolicitud": null,
+  "resumen": "Esta convocatoria de la Diputación Provincial de Toledo financia gastos de naturaleza corriente derivados de la prestación de servicios públicos municipales en las entidades locales de la provincia. Su objetivo es mejorar la gestión económico-financiera y la liquidez de los ayuntamientos y entidades locales menores. Cuenta con un presupuesto total de 20.600.000 euros.",
+  "paraQuien": "Ayuntamientos y Entidades Locales Menores de la provincia de Toledo con una población inferior o igual a 50.000 habitantes.",
+  "cuantia": "Hasta un límite máximo de 320.000 euros por municipio, calculado mediante tramos de población.",
+  "plazo": "Un mes a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Toledo.",
+  "finSolicitud": "2027-01-25",
   "requisitos": [
-   "Hallarse al corriente en el cumplimiento de las obligaciones por reintegro de subvenciones, obligaciones tributarias y con la Seguridad Social.",
-   "No estar incurso en las circunstancias del artículo 13 de la Ley 38/2003, General de Subvenciones.",
-   "Presentar la solicitud de forma telemática junto con la memoria descriptiva y valorada de los servicios públicos municipales.",
-   "Aportar la certificación del Secretario-Interventor acreditativa de los gastos e ingresos previstos en el presupuesto corporativo para 2027."
+   "Hallarse al corriente en el cumplimiento de las obligaciones por reintegro de subvenciones, obligaciones tributarias con la Diputación, Agencia Tributaria y frente a la Seguridad Social.",
+   "No estar incurso en ninguna de las circunstancias establecidas en los apartados 2 y 3 del artículo 13 de la Ley 38/2003, General de Subvenciones.",
+   "Presentar la solicitud en modelo oficial junto a la memoria descriptiva y valorada de los servicios públicos municipales.",
+   "Aportar certificación del Secretario-Interventor acreditativa de los gastos e ingresos previstos en el presupuesto de la corporación para 2027."
   ],
   "tags": [
-   "ayuntamiento",
+   "ayuntamientos",
    "toledo",
+   "servicios públicos",
    "gasto corriente",
-   "servicios municipales",
-   "subvencion"
+   "entidades locales",
+   "subvención"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-22T13:23:57.413Z"
+  "generadoEn": "2026-12-24T13:04:11.809Z"
  },
  "iaIntentos": 0
 }

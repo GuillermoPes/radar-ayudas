@@ -1,0 +1,140 @@
+{
+ "id": "951599",
+ "slug": "subv-2027-a-empresas-de-insercion-programas-i-ii-y-iii-para-contratacion-de-951599",
+ "titulo": "Subv 2027 a Empresas de Inserción, Programas I, II y III, para contratación de personas en riesgo de exclusión, s/Resolución de 14 de diciembre de 2026 que las convoca",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicacion de la convocatoria en el DOE",
+ "textoFin": "Un año desde la publicación de la convocatoria en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 475000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://doe.gobex.es/pdfs/doe/2018/1070o/18040086.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951599",
+ "documentos": [
+  {
+   "id": "1583310",
+   "nombre": "Subv 2027 a Empresas de Inserción, Programas I, II y III, para contratación de personas en riesgo de exclusión, s/Resolución de 14 de diciembre de 2026 que las convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583310"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:48.979Z",
+ "ia": {
+  "resumen": "Estas subvenciones de Extremadura financian la creación y mantenimiento de puestos de trabajo para personas en riesgo de exclusión social en empresas de inserción, así como la contratación de personal experto y la inserción laboral en empresas ordinarias. Van dirigidas a empresas de inserción, empleadores y autónomos que incorporen a estos colectivos. El presupuesto total de la convocatoria asciende a 500.000 euros.",
+  "paraQuien": "Empresas de inserción, PYMES, personas físicas y entidades que contraten a personas en situación o riesgo de exclusión social en Extremadura.",
+  "cuantia": "Depende del programa: 100% del SMI mensual para creación de puestos (Programa I), 60% del SMI para mantenimiento (Programa II), hasta 1.500 euros mensuales para personal técnico (Programa III), y 6.000 euros por contratación o 10.000 euros por autoempleo (Programa IV).",
+  "plazo": "Un año desde la publicación de la convocatoria en el DOE, debiendo presentarse las solicitudes de los programas I, II y III de forma mensual en el plazo de dos meses desde la finalización del mes solicitado, y para el programa IV en el plazo de dos meses desde la contratación o alta en RETA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita como empresa de inserción o cumplir los requisitos como empresa ordinaria o autónomo según el programa.",
+   "Formalizar contratos con una duración inicial mínima de doce meses y una jornada no inferior al 50%.",
+   "Hallarse al corriente en las obligaciones tributarias con el Estado, la Hacienda Autonómica y frente a la Seguridad Social.",
+   "Garantizar que la contratación suponga un incremento de empleo neto en los supuestos exigidos por la normativa."
+  ],
+  "tags": [
+   "empleo",
+   "insercion",
+   "extremadura",
+   "autonomos",
+   "subvencion",
+   "sexpe"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:06:18.150Z"
+ },
+ "iaIntentos": 0
+}

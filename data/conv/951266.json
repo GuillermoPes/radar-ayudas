@@ -1,0 +1,148 @@
+{
+ "id": "951266",
+ "slug": "resolucion-de-publicacion-de-creditos-para-2027-para-la-financiacion-de-las-951266",
+ "titulo": "Resolución de publicación de créditos para 2027 para la financiación de las subvenciones del Decreto 45/2025, de bases reguladoras de subvenciones del Programa de inclusión laboral de personas con discapacidad en el mercado de trabajo protegido. M.1",
+ "organo": "DIRECCIÓN GENERAL DE EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-09-30",
+ "textoInicio": "Desde el día siguiente al de la publicación de la Resolución y de su extracto en el D.O.C.M.",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES42 - CASTILLA LA MANCHA"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 1200000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/03/11/pdf/2026_1761.pdf&tipo=rutaDocm",
+ "urlSede": "www.jccm.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951266",
+ "documentos": [
+  {
+   "id": "1582610",
+   "nombre": "RESOLUCION CONVOCATORIA 2027 EIDIS_091410.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582610"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:39.190Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia el Programa de inclusión laboral de personas con discapacidad en el mercado de trabajo protegido de Castilla-La Mancha para el ejercicio 2027. Las ayudas se destinan a inversiones fijas generadoras de empleo, costes salariales y servicios de ajuste personal y social. El presupuesto total asciende a 1.200.000 euros para la medida de inversiones.",
+  "paraQuien": "Empresas y entidades para la inclusión laboral de personas con discapacidad y de iniciativa social en Castilla-La Mancha.",
+  "cuantia": "1.200.000 euros de presupuesto para inversiones fijas (y fondos adicionales para costes salariales y unidades de apoyo según la medida).",
+  "plazo": "Hasta el 30 de septiembre de 2027 para la medida de inversiones fijas.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Desarrollar la actividad en Castilla-La Mancha",
+   "Cumplir con los requisitos del Decreto 45/2025 de bases reguladoras",
+   "Presentar la solicitud de forma telemática con firma electrónica",
+   "Mantener o cumplir los criterios específicos para empresas de inclusión laboral o iniciativa social"
+  ],
+  "tags": [
+   "discapacidad",
+   "empleo",
+   "castilla la mancha",
+   "subvencion",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:58:56.453Z"
+ },
+ "iaIntentos": 0
+}

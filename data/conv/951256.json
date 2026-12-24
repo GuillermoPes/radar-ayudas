@@ -1,0 +1,77 @@
+{
+ "id": "951256",
+ "slug": "3-edicion-del-premio-a-proyectos-singulares-para-la-mejora-social-2027-prem-ps-951256",
+ "titulo": "3ª Edición del Premio a Proyectos Singulares para la mejora social 2027. (PREM-PS/2027)",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CORUÑA, A",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Modalidad A: a las 08:00 h. del día 04/01/2027  Modalidad B: a las 08:00 h. del día 03/04/2028",
+ "textoFin": "Modalidad A: a las 14:00 h. del día 04/02/2027  Modalidad B: a las 14:00 h. del día 03/05/2028",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  }
+ ],
+ "regiones": [
+  "ES111 - A Coruña"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/18/2026_0000008099.pdf",
+ "urlSede": "https://sede.dacoruna.gal/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951256",
+ "documentos": [
+  {
+   "id": "1582590",
+   "nombre": "Bases e convocatoria PREM-PS-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582590"
+  },
+  {
+   "id": "1582589",
+   "nombre": "Bases y convocatoria PREM-PS-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582589"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:42.189Z",
+ "ia": {
+  "resumen": "Esta convocatoria premia proyectos singulares de especial interés cultural en lengua gallega destinados a la mejora social en la provincia de A Coruña. Está dirigida a autónomos y empresas locales con una dotación presupuestaria total de 300.000 euros dividida en dos modalidades.",
+  "paraQuien": "Autónomos y empresas o sociedades cooperativas con ánimo de lucro y domicilio fiscal en Galicia.",
+  "cuantia": "300.000 euros en total, con premios variables por modalidad (Modalidad A: hasta 5.400 euros; Modalidad B: hasta 12.600 euros).",
+  "plazo": "Modalidad A: del 04/01/2027 al 04/02/2027. Modalidad B: del 03/04/2028 al 03/05/2028.",
+  "finSolicitud": "2027-02-04",
+  "requisitos": [
+   "Estar inscrito en el régimen especial de trabajadores autónomos o constituido como empresa o sociedad cooperativa con ánimo de lucro.",
+   "Tener el domicilio fiscal en Galicia y mantener actividad económica continuada y de alta en el IAE.",
+   "Desarrollar los proyectos mayoritariamente en la provincia de A Coruña (mínimo el 70%).",
+   "Emplear la lengua gallega como lengua vehicular en el proyecto."
+  ],
+  "tags": [
+   "cultura",
+   "galicia",
+   "subvencion",
+   "autonomos",
+   "premios",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:10:21.735Z"
+ },
+ "iaIntentos": 0
+}

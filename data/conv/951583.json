@@ -1,0 +1,71 @@
+{
+ "id": "951583",
+ "slug": "convocatoria-de-ayudas-individuales-de-caracter-social-para-el-ejercicio-2026-951583",
+ "titulo": "Convocatoria de ayudas individuales de carácter social para el ejercicio 2026.",
+ "organo": "AYUNTAMIENTO DE VALLE DE MENA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-01",
+ "textoInicio": "A partir del día siguiente de la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 6000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://valledemena.sedelectronica.es/transparency/ab794793-6fd4-4ac9-b4e0-49ca5183b6ec/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951583",
+ "documentos": [
+  {
+   "id": "1583263",
+   "nombre": "20261222_Otros_Bases de convocatoria_Ayudas individuales caracter social 2026_16dic26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583263"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:50.187Z",
+ "ia": {
+  "resumen": "Ayudas individuales de carácter social destinadas a atender situaciones de necesidad derivadas de discapacidad o dependencia que afecten a la autonomía personal. Financia conceptos como rehabilitación, productos de apoyo, adaptación de vehículos, transporte, comedor y mobiliario funcional para personas físicas con un umbral de renta determinado. El presupuesto total de la convocatoria es de 6.000 euros.",
+  "paraQuien": "Personas físicas con discapacidad igual o superior al 33% o dependencia reconocida que cumplan requisitos de renta y empadronamiento.",
+  "cuantia": "Hasta 1.400 euros o hasta 500 euros según tramos de renta y tamaño de la unidad convivencial.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP de Burgos hasta el 1 de marzo de 2027.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Estar empadronado en el Valle de Mena con una antigüedad mínima e ininterrumpida de un año.",
+   "Tener un grado de discapacidad igual o superior al 33% o dependencia reconocida.",
+   "No superar el umbral máximo de renta establecido por unidad convivencial.",
+   "Realizar los gastos subvencionables durante el año 2026."
+  ],
+  "tags": [
+   "discapacidad",
+   "dependencia",
+   "ayudas sociales",
+   "valle de mena",
+   "autonomía"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:52:08.625Z"
+ },
+ "iaIntentos": 0
+}

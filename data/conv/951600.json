@@ -1,0 +1,140 @@
+{
+ "id": "951600",
+ "slug": "subv-2027-a-trabajadores-de-empresas-de-insercion-que-se-establezcan-como-951600",
+ "titulo": "Subv 2027 a trabajadores de Empresas de Inserción que se establezcan como autónomos, s/Resolución de 14 de diciembre de 2026 que las convoca",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicacion de la convocatoria en el DOE",
+ "textoFin": "Un año desde la publicación de la convocatoria en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 25000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://doe.gobex.es/pdfs/doe/2018/1070o/18040086.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951600",
+ "documentos": [
+  {
+   "id": "1583311",
+   "nombre": "Subv 2027 a trabajadores de Empresas de Inserción que se establezcan como autónomos, s/Resolución de 14 de diciembre de 2026 que las convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583311"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:44.606Z",
+ "ia": {
+  "resumen": "Estas ayudas financian la creación y el mantenimiento de puestos de trabajo para personas en situación o riesgo de exclusión social en empresas de inserción, así como su contratación o autoempleo en empresas ordinarias. Van dirigidas a empresas de inserción, empresas ordinarias y autónomos en Extremadura. El presupuesto total asciende a 500.000 euros con cuantías variables según el programa.",
+  "paraQuien": "Empresas de inserción, empresas ordinarias y personas trabajadoras que inicien una actividad como autónomos en Extremadura.",
+  "cuantia": "25000",
+  "plazo": "Un año desde la publicación de la convocatoria en el DOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituido y al corriente de obligaciones fiscales y con la Seguridad Social.",
+   "No encontrarse incurso en causas de prohibición para obtener la condición de beneficiario.",
+   "Cumplir con los requisitos específicos de contratación o autoempleo según el programa correspondiente.",
+   "Presentar la solicitud en los plazos establecidos tras la contratación o alta en el RETA."
+  ],
+  "tags": [
+   "empleo",
+   "exclusión social",
+   "autónomos",
+   "extremadura",
+   "empresas de inserción",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:06:12.036Z"
+ },
+ "iaIntentos": 0
+}

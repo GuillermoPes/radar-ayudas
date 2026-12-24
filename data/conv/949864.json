@@ -5,7 +5,7 @@
  "organo": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-18",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-24",
  "finSolicitud": "2027-01-29",
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": null,
@@ -38,39 +38,39 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949864",
  "documentos": [
   {
-   "id": "1579315",
+   "id": "1582546",
    "nombre": "5158C26_Convocatoria_Joan Fuster_2026__CAT_Copia autentica.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579315"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582546"
   },
   {
-   "id": "1579314",
+   "id": "1582545",
    "nombre": "5158C26_Convocatoria_Joan Fuster_2026__ES.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1579314"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582545"
   }
  ],
  "ingestadoEn": "2026-12-19T10:56:01.035Z",
  "ia": {
-  "resumen": "Esta convocatoria financia ayudas de movilidad para estudiantes de máster y doctorado que realicen una estancia de investigación en otra universidad de la Xarxa Vives. Otorga 500 euros mensuales hasta un máximo de 6 meses para cubrir gastos de desplazamiento y estancia.",
-  "paraQuien": "Estudiantes de máster y doctorado matriculados en una universidad de la Xarxa Vives d'Universitats.",
-  "cuantia": "500 euros mensuales por una estancia de hasta 6 meses (máximo 3.000 euros en total).",
-  "plazo": "Hasta el 29 de enero de 2027 a las 14:00 h.",
+  "resumen": "Ayudas Joan Fuster para la movilidad de estudiantes de máster y doctorado de la Xarxa Vives de Universidades. Financian estancias de investigación presenciales superiores a 50 km enfocadas en territorios de lengua catalana. La cuantía es de 500 euros mensuales hasta un máximo de 3.000 euros.",
+  "paraQuien": "Estudiantes de máster y doctorado matriculados en universidades de la Xarxa Vives.",
+  "cuantia": "500 € mensuales (máximo 6 meses, hasta 3.000 € en total). Presupuesto total de la convocatoria: 100.000,00 €.",
+  "plazo": "Del 24 de diciembre de 2026 al 29 de enero de 2027 a las 14.00 h.",
   "finSolicitud": "2027-01-29",
   "requisitos": [
-   "Estar matriculado durante el curso académico 2026-2027 en una universidad de la Xarxa Vives d'Universitats en estudios oficiales de máster o doctorado.",
-   "Haber sido aceptado para realizar una estancia presencial de movilidad en otra universidad de la red superior a 50 km.",
-   "El proyecto de investigación debe tratar sobre fenómenos que afecten a los territorios de lengua catalana y redactar la memoria en catalán."
+   "Estar matriculado durante el curso académico 2026-2027 en una universidad de la Xarxa Vives de Universidades en estudios de máster o doctorado.",
+   "Haber sido aceptado para realizar una estancia académica presencial en otra universidad de la XVU superior a 50 km.",
+   "Presentar la solicitud telemáticamente junto con la documentación requerida incluyendo memoria descriptiva y credencial de aceptación."
   ],
   "tags": [
    "movilidad",
    "universidad",
    "master",
    "doctorado",
-   "beca",
-   "investigacion"
+   "becas",
+   "cataluña"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-19T11:07:17.798Z"
+  "generadoEn": "2026-12-24T13:04:18.662Z"
  },
  "iaIntentos": 0
 }

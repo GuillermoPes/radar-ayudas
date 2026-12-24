@@ -1,0 +1,72 @@
+{
+ "id": "951274",
+ "slug": "ayudas-a-centros-de-investigacion-y-centros-tecnologicos-para-actividades-de-951274",
+ "titulo": "Ayudas a Centros de investigación y Centros Tecnológicos para actividades de capacitación. Evoluciona 2027",
+ "organo": "DEPARTAMENTO DE UNIVERSIDAD, INNOVACION Y TRANSFORMACION DIGITAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "comenzará el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra",
+ "textoFin": "finalizará el día del mes siguiente equivalente al del día de la publicación.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72.1",
+   "nombre": "Investigación y desarrollo experimental en ciencias naturales y técnicas"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 12000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951274",
+ "documentos": [
+  {
+   "id": "1582626",
+   "nombre": "Resolución de aprobación de las BBRR_01_425E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582626"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:35.191Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar actividades no económicas de capacitación, consolidación y excelencia científica, así como la adquisición de equipamiento científico-tecnológico para centros de investigación y tecnológicos. Cuentan con un presupuesto total de 12.000.000 euros para el periodo 2027-2028 en la Comunidad Foral de Navarra. La cuantía máxima se calcula mediante una fórmula basada en el personal investigador y el cumplimiento de objetivos previos.",
+  "paraQuien": "Centros de Investigación y Centros Tecnológicos de Navarra acreditados en el registro del SINAI.",
+  "cuantia": "12.000.000 euros en total, distribuidos entre el fortalecimiento de la excelencia científica y la adquisición de equipamiento.",
+  "plazo": "Comenzará el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra y finalizará el día del mes siguiente equivalente al del día de la publicación.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar acreditados en el Registro del Sistema Navarro de I+D+i (SINAI) como Centro de Investigación o Centro Tecnológico.",
+   "Presentar un Plan de Actuación con análisis de debilidades, objetivos cuantificables y planificación temporal.",
+   "Estar al corriente en las obligaciones tributarias y frente a la Seguridad Social.",
+   "Cumplir con la normativa vigente en materia de igualdad entre mujeres y hombres, disponiendo de Plan de Igualdad cuando proceda."
+  ],
+  "tags": [
+   "navarra",
+   "i+d+i",
+   "centros tecnológicos",
+   "excelencia científica",
+   "equipamiento",
+   "sinai"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:09:45.665Z"
+ },
+ "iaIntentos": 0
+}

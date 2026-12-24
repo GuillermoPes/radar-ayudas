@@ -1,0 +1,77 @@
+{
+ "id": "951284",
+ "slug": "decreto-foral-135-2026-de-23-de-diciembre-de-la-diputacion-foral-de-bizkaia-por-951284",
+ "titulo": "DECRETO FORAL 135/2026 de 23 de diciembre DE LA DIPUTACIÓN FORAL DE BIZKAIA, por el que se aprueban las bases reguladoras y la convocatoria de subvenciones para el programa acción comunitaria y prevención de la soledad en el ejercicio 2027",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-18",
+ "textoInicio": "18 de enero de 2027",
+ "textoFin": "18 de febrero del 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 1100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://WWW.BIZKAIA.EUS/ES/BOB",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951284",
+ "documentos": [
+  {
+   "id": "1582640",
+   "nombre": "00 V5 Decreto Foral Soledad 2027_1797492324788_20261217_083037999.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582640"
+  },
+  {
+   "id": "1582639",
+   "nombre": "00 V5 Decreto Foral Soledad 2027_1797492324788_20261217_083037999.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582639"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:34.188Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Diputación Foral de Bizkaia financia proyectos de acción comunitaria y prevención de la soledad en el ejercicio 2027. Está dirigida a entidades privadas de iniciativa social y cuenta con un presupuesto total de 1.100.000 euros dividido en tres áreas con diferentes cuantías máximas.",
+  "paraQuien": "Entidades privadas de iniciativa social sin ánimo de lucro en Bizkaia.",
+  "cuantia": "Entre 15.000 y 100.000 euros según el área del proyecto.",
+  "plazo": "Desde las 08:30 del 18 de enero de 2027 hasta el 18 de febrero de 2027 a las 13:30.",
+  "finSolicitud": "2027-02-18",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente al menos un año antes de la convocatoria.",
+   "Carecer de ánimo de lucro y disponer de sede social o delegación permanente en Bizkaia.",
+   "Haber realizado al menos dos actividades de carácter comunitario en Bizkaia durante el año anterior.",
+   "Estar inscritas en el REPPE de la Diputación Foral de Bizkaia."
+  ],
+  "tags": [
+   "bizkaia",
+   "subvencion",
+   "social",
+   "soledad",
+   "comunidad",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:58:05.958Z"
+ },
+ "iaIntentos": 0
+}

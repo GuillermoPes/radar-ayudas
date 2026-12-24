@@ -1,0 +1,72 @@
+{
+ "id": "951234",
+ "slug": "ayudas-2027-para-financiar-medidas-de-lucha-contra-la-despoblacion-en-nucleos-de-951234",
+ "titulo": "Ayudas 2027 para financiar medidas de lucha contra la despoblación en núcleos de población de zonas rurales con especiales dificultades demográficas. Línea 3 servicios de ocio, según Resolución de 4 de diciembre de 2026 que convoca.",
+ "organo": "DIRECCIÓN GENERAL DE DESARROLLO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación en el DOE de convocatoria y extracto.",
+ "textoFin": "Dos meses, a contar desde el día siguiente de la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "56.3",
+   "nombre": "Servicios de bebidas"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 450000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2025/2470o/25040300.pdf",
+ "urlSede": "https://www.juntaex.es/w/0726025",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951234",
+ "documentos": [
+  {
+   "id": "1582536",
+   "nombre": "Resolución de 4 de diciembre de la SG de Industria que aprueba la convocatoria 2027 de ayudas contra la despoblación dentro del Plan de Acción \"Yo-Repueblo\".PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582536"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:52.199Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar servicios de ocio en núcleos de población de zonas rurales de Extremadura con especiales dificultades demográficas. Van dirigidas a pymes y personas físicas que desarrollan actividad económica en el sector de servicios de bebidas. La cuantía total para esta línea es de 450.000 euros.",
+  "paraQuien": "PYME y personas físicas con actividad económica en servicios de bebidas en Extremadura.",
+  "cuantia": "450.000,00 euros para la línea 3 (servicios de ocio).",
+  "plazo": "Dos meses desde el día siguiente de la publicación de la convocatoria.",
+  "finSolicitud": "2027-02-23",
+  "requisitos": [
+   "Estar domiciliado en la Comunidad Autónoma de Extremadura.",
+   "Ubicación en núcleos de población menores de 1.000 habitantes.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario."
+  ],
+  "tags": [
+   "extremadura",
+   "despoblacion",
+   "ocio",
+   "autonomos",
+   "ayudas",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:11:01.005Z"
+ },
+ "iaIntentos": 0
+}

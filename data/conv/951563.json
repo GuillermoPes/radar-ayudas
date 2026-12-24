@@ -1,0 +1,72 @@
+{
+ "id": "951563",
+ "slug": "convocatoria-de-becas-para-clases-extraescolares-de-lengua-inglesa-para-el-curso-951563",
+ "titulo": "Convocatoria de becas para clases extraescolares de lengua inglesa para el curso 2026- 2027.",
+ "organo": "AYUNTAMIENTO DE VALLE DE MENA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-01",
+ "textoInicio": "A partir del día siguiente de la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES412 - Burgos"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://valledemena.sedelectronica.es/info.0",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951563",
+ "documentos": [
+  {
+   "id": "1583238",
+   "nombre": "20261222_Otros_Bases de convocatoria_Becas extraescolares ingles 2026_2027_16dic26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583238"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:00.191Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Valle de Mena concede ayudas económicas para clases extraescolares de lengua inglesa durante el curso 2026-2027. Está destinada a familias del municipio que cumplan determinados umbrales de renta. El presupuesto total asciende a 15.000 euros.",
+  "paraQuien": "Familias empadronadas en el Valle de Mena con alumnos que cursen estudios extraescolares de inglés.",
+  "cuantia": "Becas que cubren el 30% o el 50% del coste mensual según los tramos de renta de la unidad de convivencia.",
+  "plazo": "A partir del día siguiente de la publicación en el BOP hasta el 1 de marzo de 2027.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Estar empadronada la unidad familiar en el Valle de Mena con una antigüedad mínima de un año.",
+   "No superar los umbrales máximos de renta establecidos por unidad de convivencia.",
+   "Realizar los estudios en academias domiciliadas y que tributen en el municipio.",
+   "Aportar la documentación requerida, incluyendo la declaración de la renta de 2025."
+  ],
+  "tags": [
+   "educacion",
+   "ingles",
+   "valle de mena",
+   "becas",
+   "ayudas",
+   "burgos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:52:47.682Z"
+ },
+ "iaIntentos": 0
+}

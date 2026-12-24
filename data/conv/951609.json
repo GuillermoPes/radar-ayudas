@@ -1,0 +1,71 @@
+{
+ "id": "951609",
+ "slug": "ayudas-a-casas-regionales-en-navarra-2027-951609",
+ "titulo": "Ayudas a Casas Regionales en Navarra 2027",
+ "organo": "DEPARTAMENTO DE MEMORIA Y CONVIVENCIA, ACCIÓN EXTERIOR Y EUSKERA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde publicación en Boletin Oficial de Navarra",
+ "textoFin": "Un mes publicación Boletin Oficial de Navarra",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 47000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/Ayudas-a-las-Casas-Regionales-en-Navarra",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951609",
+ "documentos": [
+  {
+   "id": "1583332",
+   "nombre": "Orden Foral aprobación BBRR Casas Regionales 2027_104E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583332"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:41.594Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Gobierno de Navarra concede ayudas económicas por un total de 47.000 euros dirigidas a casas regionales y centros de otras comunidades autónomas con sede en Navarra. Su finalidad es financiar gastos de mantenimiento, actividades culturales y sociales, así como inversiones para la mejora de sus instalaciones.",
+  "paraQuien": "Casas regionales españolas y entidades de carácter federativo con sede en la Comunidad Foral de Navarra.",
+  "cuantia": "47.000 euros en total, distribuidos entre gastos de mantenimiento (15.000 euros), actividades (20.000 euros) e inversiones (12.000 euros).",
+  "plazo": "Un mes desde la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituida como persona jurídica sin ánimo de lucro e inscrita en el registro oficial correspondiente.",
+   "Tener entre sus fines la realización de actividades culturales y sociales para la integración de sus miembros.",
+   "Contar con financiación procedente de aportaciones de socios u otros fondos propios.",
+   "No incurrir en las prohibiciones para obtener la condición de beneficiario de subvenciones según la normativa aplicable."
+  ],
+  "tags": [
+   "navarra",
+   "casas regionales",
+   "cultura",
+   "subvención",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:05:29.844Z"
+ },
+ "iaIntentos": 0
+}

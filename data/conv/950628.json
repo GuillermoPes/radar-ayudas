@@ -1,0 +1,75 @@
+{
+ "id": "950628",
+ "slug": "subvencion-a-entidades-deportivas-2026-950628",
+ "titulo": "SUBVENCION A ENTIDADES DEPORTIVAS 2026",
+ "organo": "AYUNTAMIENTO DE VILAJUÏGA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-22",
+ "inicioSolicitud": "2026-12-31",
+ "finSolicitud": "2027-01-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 4000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.vilajuiga.cat/ca/informacio-municipal/subvencions/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950628",
+ "documentos": [
+  {
+   "id": "1583023",
+   "nombre": "decret alcaldia convocatoria subvencions entitats esportives 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583023"
+  },
+  {
+   "id": "1583022",
+   "nombre": "decreto alcaldia convocatoria subvenciones entidades deportivas 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583022"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:22.188Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Vilajuïga financia la colaboración con los clubes y entidades deportivas del municipio. Va dirigida a personas jurídicas que no desarrollan actividad económica con un presupuesto total de 4.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades deportivas del municipio.",
+  "cuantia": "4.000 euros en total, con un máximo de 500 o 1.000 euros por entidad según criterios de valoración.",
+  "plazo": "1 mes",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Ser entidad o club deportivo del municipio",
+   "Presentar modelo de solicitud normalizado",
+   "Aportar declaración responsable para acreditar la condición de beneficiario"
+  ],
+  "tags": [
+   "deportes",
+   "vilajuïga",
+   "subvención",
+   "entidades",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:04:05.561Z"
+ },
+ "iaIntentos": 0
+}

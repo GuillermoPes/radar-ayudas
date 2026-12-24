@@ -1,0 +1,77 @@
+{
+ "id": "951542",
+ "slug": "resolucion-rectoral-por-la-que-se-convoca-la-vii-edicion-del-programa-incuvi-951542",
+ "titulo": "Resolución rectoral por la que se convoca la VII edición del programa INCUVI-Consolida de la Universidad de Vigo",
+ "organo": "UNIVERSIDAD DE VIGO",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2026-12-23",
+ "finSolicitud": "2027-01-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 2000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://secretaria.uvigo.gal/uv/web/convocatoria/public/show/1978",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951542",
+ "documentos": [
+  {
+   "id": "1583191",
+   "nombre": "20261222_Consolida_26_27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583191"
+  },
+  {
+   "id": "1583189",
+   "nombre": "Consolida_castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583189"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:04.187Z",
+ "ia": {
+  "resumen": "La Universidad de Vigo convoca ayudas para la consolidación de proyectos emprendedores desarrollados por beneficiarios previos del programa INCUVI-Avanza. Ofrece mentorización personalizada de hasta 1.000 euros en especie y una aportación económica de hasta 1.000 euros para gastos de consolidación del negocio.",
+  "paraQuien": "Personas físicas o equipos emprendedores beneficiarios de las últimas tres ediciones de INCUVI-Avanza con el mismo proyecto.",
+  "cuantia": "Hasta 1.000 euros de ayuda económica y hasta 1.000 euros en servicios de mentorización.",
+  "plazo": "Desde el 23 de diciembre de 2026 hasta el 18 de enero de 2027 a las 23:59 horas.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Haber sido beneficiario de una ayuda en las últimas tres ediciones de la convocatoria INCUVI-Avanza.",
+   "Presentar el mismo proyecto desarrollado durante la participación en el programa INCUVI-Avanza.",
+   "Formar un equipo de máximo 4 personas o postularse individualmente, teniendo la autoría intelectual de la idea.",
+   "No presentar más de un proyecto ni pertenecer a varios equipos emprendedores."
+  ],
+  "tags": [
+   "universidad",
+   "emprendimiento",
+   "galicia",
+   "subvencion",
+   "consolidacion",
+   "innovacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:53:04.016Z"
+ },
+ "iaIntentos": 0
+}

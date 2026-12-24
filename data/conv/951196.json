@@ -1,0 +1,76 @@
+{
+ "id": "951196",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-mediante-concurrencia-competitiva-951196",
+ "titulo": "Convocatoria para la concesión de subvenciones mediante concurrencia competitiva a ayuntamientos destinadas a la creación, adecuación y mejora de áreas de juegos infantiles, áreas de ocio activo urbano y áreas de ejercicio físico de titularidad municipal",
+ "organo": "DIPUTACIÓN PROVINCIAL DE PALENCIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de la publicación en el BOP",
+ "textoFin": "Dos meses, desde el día siguiente al de la publicación de la convocatoria en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  }
+ ],
+ "regiones": [
+  "ES414 - Palencia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diputaciondepalencia.es/system/files/publicacion-pdf/20160530/ordenanza_general_subvenciones_mayo_2014.pdf",
+ "urlSede": "https://sede.diputaciondepalencia.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951196",
+ "documentos": [
+  {
+   "id": "1582465",
+   "nombre": "Decreto Bases Parques 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582465"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:02.200Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la creación, adecuación y mejora de áreas de juegos infantiles, ocio activo urbano y ejercicio físico de titularidad municipal en la provincia de Palencia. Está dirigida a ayuntamientos de la provincia con menos de 20.000 habitantes. La cuantía total de las subvenciones asciende a 600.000 euros.",
+  "paraQuien": "Ayuntamientos de la provincia de Palencia con población inferior a 20.000 habitantes.",
+  "cuantia": "Máximo de 18.000 euros para localidades con población inferior o igual a 500 habitantes, 25.000 euros para más de 500 habitantes, y hasta 30.000 euros para la creación de nuevas áreas, sin superar el 70% del presupuesto aceptado.",
+  "plazo": "Dos meses desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser ayuntamiento de la provincia de Palencia con población inferior a 20.000 habitantes.",
+   "Presentar la solicitud de forma telemática en la sede electrónica de la Diputación de Palencia.",
+   "Aportar la documentación exigida, incluyendo memoria descriptiva, presupuesto detallado y certificados acreditativos.",
+   "Cumplir con las normativas europeas y españolas de seguridad aplicables a cada tipo de instalación."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "palencia",
+   "parques",
+   "infantil",
+   "deporte",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:12:14.642Z"
+ },
+ "iaIntentos": 0
+}

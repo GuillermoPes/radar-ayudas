@@ -1,0 +1,81 @@
+{
+ "id": "951187",
+ "slug": "ayudas-medidas-generales-fempa-2027-2028-951187",
+ "titulo": "Ayudas medidas generales FEMPA 2027-2028",
+ "organo": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": "02 Mesos",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 6700000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=977574",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951187",
+ "documentos": [
+  {
+   "id": "1582460",
+   "nombre": "RESOLUCIÓ MESURES GEENRALS FEMPA 2027-2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582460"
+  },
+  {
+   "id": "1582459",
+   "nombre": "RESOLUCIÓN MEDIDAS GENERALES FEMPA 2027-2028 _1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582459"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:03.197Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a fomentar la pesca y la acuicultura sostenibles, así como la comercialización y transformación de productos pesqueros en Cataluña. Financia inversiones en embarcaciones, infraestructuras portuarias y explotaciones acuícolas con un presupuesto total de 6.700.000 euros. Va destinada a empresas, autónomos y entidades del sector pesquero y acuícola.",
+  "paraQuien": "Pymes, autónomos, grandes empresas, personas jurídicas y entidades del sector pesquero y acuícola de Cataluña.",
+  "cuantia": "Hasta un 50% de la actividad subvencionada, ampliable según el tipo de beneficiario u operación hasta el 60%, 75% o 100%. Presupuesto total de 6.700.000 euros.",
+  "plazo": "02 Meses a contar desde el día siguiente de la publicación de la convocatoria en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión de los requisitos para obtener la condición de persona beneficiaria establecidos en las bases reguladoras.",
+   "Realizar las inversiones y actividades en Cataluña o en embarcaciones pesqueras con puerto base en Cataluña.",
+   "Presentar la solicitud de forma telemática a través de la Seu electrònica.",
+   "Cumplir con las obligaciones de justificación y ejecución de la actividad antes del 30 de septiembre de 2028."
+  ],
+  "tags": [
+   "pesca",
+   "acuicultura",
+   "fempa",
+   "cataluña",
+   "subvención",
+   "sostenibilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:12:58.190Z"
+ },
+ "iaIntentos": 0
+}

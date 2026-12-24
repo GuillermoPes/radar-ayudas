@@ -1,0 +1,76 @@
+{
+ "id": "951405",
+ "slug": "decreto-foral-134-2026-de-23-diciembre-dfb-por-el-que-se-aprueban-las-bases-951405",
+ "titulo": "DECRETO FORAL 134/2026 de 23 diciembre DFB, por el que se aprueban las bases reguladoras y la convocatoria de las subvenciones para la cooperación al desarrollo y la educación para la transformación social, en el ejercicio 2027. Cap. VII",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-02-11",
+ "textoInicio": "11 de enero de 2027",
+ "textoFin": "11 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "U",
+   "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 3600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://WWW.BIZKAIA.EUS/ES/BOB",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951405",
+ "documentos": [
+  {
+   "id": "1582824",
+   "nombre": "Decreto Foral cooperacion 2027_1797492366997_20261217_082824818.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582824"
+  },
+  {
+   "id": "1582823",
+   "nombre": "Decreto Foral cooperacion 2027_1797492366997_20261217_082824818.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582823"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:30.198Z",
+ "ia": {
+  "resumen": "Ayudas de la Diputación Foral de Bizkaia para financiar proyectos de cooperación al desarrollo, educación para la transformación social, acción humanitaria y procesos estratégicos en el ejercicio 2027. Dirigidas a entidades sin ánimo de lucro y ONG, cuentan con un presupuesto total de 3.600.000 euros.",
+  "paraQuien": "Organizaciones no gubernamentales de desarrollo (ONGD) y entidades sin ánimo de lucro.",
+  "cuantia": "Variable según la modalidad de subvención (por ejemplo, de 15.000 a 120.000 euros para cooperación al desarrollo, o hasta 900.000 euros para procesos estratégicos).",
+  "plazo": "Del 11 de enero al 11 de febrero de 2027 para el capítulo VII, y del 15 de marzo al 15 de abril de 2027 para el resto de los capítulos.",
+  "finSolicitud": "2027-02-11",
+  "requisitos": [
+   "Estar constituida e inscrita formalmente en el registro del País Vasco al menos dos años antes de la publicación.",
+   "Carecer de ánimo de lucro y reflejar en sus estatutos la cooperación al desarrollo como actividad principal.",
+   "Disponer de sede social o delegación permanente en Bizkaia.",
+   "Haber realizado al menos dos actividades de sensibilización o educación para la transformación social en Bizkaia en 2026."
+  ],
+  "tags": [
+   "cooperacion al desarrollo",
+   "bizkaia",
+   "ongd",
+   "accion humanitaria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:56:26.276Z"
+ },
+ "iaIntentos": 0
+}

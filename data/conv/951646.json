@@ -1,0 +1,72 @@
+{
+ "id": "951646",
+ "slug": "resolucion-al-rector-de-la-universidad-de-oviedo-por-la-que-se-aprueba-la-951646",
+ "titulo": "RESOLUCIÓN AL RECTOR DE LA UNIVERSIDAD DE OVIEDO, POR LA QUE SE\nAPRUEBA LA CONVOCATORIA PUBLICA PARA LA CONTRATACIÓN DE PERSONAL\nINVESTIGADOR Y TÉCNICO EN EL MARCO DEL PROGRAMA INVESTIGO ASTURIAS\n2026",
+ "organo": "UNIVERSIDAD DE OVIEDO",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Primer día hábil siguiente a la publicación en el BOPA",
+ "textoFin": "10",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES120 - Asturias"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 532000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2023/09/2023-08547.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951646",
+ "documentos": [
+  {
+   "id": "1583399",
+   "nombre": "Resol. Prog. Investigo Asturias 26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583399"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:33.607Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Universidad de Oviedo financia la contratación de 16 personas jóvenes investigadoras y técnicas en el marco del Programa Investigo Asturias 2026. Ofrece contratos indefinidos de actividades científico-técnicas con una dotación de 33.250 euros por contrato para un periodo de doce meses.",
+  "paraQuien": "Personas físicas jóvenes desempleadas e inscritas en Garantía Juvenil.",
+  "cuantia": "33.250 euros por contrato (hasta un total de 532.000 euros)",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener al menos 16 años y no haber cumplido 30 años en el momento de inicio de la relación contractual.",
+   "Estar en situación de desempleo e inscritas como demandantes en el SEPEPA el día anterior a la formalización.",
+   "Estar inscritas en el Sistema Nacional de Garantía Juvenil el día anterior a la formalización.",
+   "Estar en posesión de la titulación académica o capacitación específica exigida para cada puesto."
+  ],
+  "tags": [
+   "investigación",
+   "empleo joven",
+   "asturias",
+   "universidad",
+   "garantía juvenil",
+   "contrato"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:05:11.383Z"
+ },
+ "iaIntentos": 0
+}

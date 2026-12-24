@@ -1,0 +1,77 @@
+{
+ "id": "951216",
+ "slug": "resolucion-emt-2026-de-de-por-la-que-se-abre-la-convocatoria-anticipada-para-el-951216",
+ "titulo": "Resolución EMT/   /2026, de de , por la que se abre la convocatoria anticipada para el año 2027 para la concesión de subvenciones para el fomento de la contratación con formación en el marco de las campañas agrarias en Lleida (SOC - CAMPAÑA AGRARIA",
+ "organo": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-02-05",
+ "textoInicio": null,
+ "textoFin": "10 días naturales des del día siguiente de la publicación en el DOGC",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1800000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=986376",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951216",
+ "documentos": [
+  {
+   "id": "1582498",
+   "nombre": "ES_SOC0492027 Resolucion definitiva Campanya Agraria_Lleida_Anticipada 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582498"
+  },
+  {
+   "id": "1582499",
+   "nombre": "SOC0492027 Resolució definitiva Campanya Agraria_Lleida_Anticipada 2027_1_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582499"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:01.190Z",
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona el fomento de la contratación laboral vinculada a formación para campañas agrarias en Lleida. Está dirigida a administraciones locales, consejos comarcales y organizaciones agrarias o sindicales de la zona. El importe total máximo asciende a 1.800.000 euros para financiar contratos de 6 meses y acciones formativas obligatorias.",
+  "paraQuien": "Administraciones locales, consejos comarcales, organizaciones profesionales agrarias y sindicatos de Lleida.",
+  "cuantia": "Hasta 1.800.000,00 euros en total para la convocatoria; módulos por contratación de 6 meses entre 18.924,72 y 24.088,32 euros según grupo de cotización.",
+  "plazo": "Del 11 de enero de 2027 a las 09:00 horas hasta el 5 de febrero de 2027 a las 15:00 horas.",
+  "finSolicitud": "2027-02-05",
+  "requisitos": [
+   "Ser una entidad beneficiaria elegible como administración local, consejo comarcal, organización agraria o sindicato según los criterios territoriales y de actividad.",
+   "Realizar contrataciones de 6 meses a jornada completa bajo la modalidad de programas de políticas activas de empleo.",
+   "Impartir las acciones de formación transversal de carácter obligatorio asociadas al programa.",
+   "Presentar la solicitud de forma telemática en los plazos y sedes electrónicas establecidos."
+  ],
+  "tags": [
+   "empleo",
+   "agricultura",
+   "lleida",
+   "formación",
+   "contratación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:01:13.129Z"
+ },
+ "iaIntentos": 0
+}

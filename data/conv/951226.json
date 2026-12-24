@@ -1,0 +1,71 @@
+{
+ "id": "951226",
+ "slug": "orden-aga-2026-de-22-de-diciembre-por-la-que-se-convocan-subvenciones-para-las-951226",
+ "titulo": "ORDEN AGA/ /2026, de 22 de diciembre, por la que se convocan subvenciones para las organizaciones y asociaciones ganaderas de animales de razas autóctonas, en el marco del Plan Estratégico Nacional de la PAC 2023-2027, para Aragón, para el año 2027",
+ "organo": "DIRECCIÓN GENERAL DE DESARROLLO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente de la publicación de la convocatoria",
+ "textoFin": "Veinte días hábiles a partir del día siguiente al de la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES24 - ARAGON"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 467000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1417205940404",
+ "urlSede": "http://www.aragon.es/tramites",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951226",
+ "documentos": [
+  {
+   "id": "1582507",
+   "nombre": "Convocatoria de subvenciones de razas autóctonas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582507"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:57.191Z",
+ "ia": {
+  "resumen": "Esta convocatoria de subvenciones en Aragón financia la creación y mantenimiento de libros genealógicos y programas de mejora para asociaciones ganaderas de razas autóctonas. La cuantía total máxima asciende a 467.000 euros para el ejercicio 2027.",
+  "paraQuien": "Organizaciones y asociaciones de criadores de animales de razas autóctonas en Aragón.",
+  "cuantia": "El 70% del gasto elegible justificado, dentro del presupuesto total de 467.000 euros.",
+  "plazo": "Veinte días hábiles a partir del día siguiente al de la publicación.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro oficial correspondiente.",
+   "Promover razas autóctonas con mayoría de asociados en Aragón.",
+   "Hallarse al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de sistemas de firma electrónica para la tramitación telemática."
+  ],
+  "tags": [
+   "ganaderia",
+   "razas autoctonas",
+   "aragon",
+   "pac",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:12:04.056Z"
+ },
+ "iaIntentos": 0
+}

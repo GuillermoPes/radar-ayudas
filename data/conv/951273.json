@@ -1,0 +1,163 @@
+{
+ "id": "951273",
+ "slug": "bases-reguladoras-dos-prestamos-if-ftj-2027-concurrencia-competitiva-951273",
+ "titulo": "Bases reguladoras dos préstamos IF FTJ 2027, concurrencia competitiva",
+ "organo": "INSTITUTO GALLEGO DE PROMOCIÓN ECONÓMICA (IGAPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-01-21",
+ "finSolicitud": "2027-03-22",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "U",
+   "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "V",
+   "nombre": "ORGANISMOS EXTRATERRITORIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 29000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "PRÉSTAMO"
+ ],
+ "urlBases": "www.xunta.gal/diario-oficial-galicia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951273",
+ "documentos": [
+  {
+   "id": "1582625",
+   "nombre": "IG408J-C (3)_20261223_103103.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582625"
+  },
+  {
+   "id": "1582624",
+   "nombre": "Bases prestamos IF FTX 2027 (ca)_20261223_103028.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582624"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:36.207Z",
+ "ia": {
+  "resumen": "Convocatoria de préstamos parcialmente reembolsables del IGAPE dirigida a pymes, grandes empresas y personas físicas para financiar proyectos de inversión en el territorio P2 A Coruña. El presupuesto total asciende a 29.000.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "PYMEs, grandes empresas y personas físicas que desarrollen actividad económica.",
+  "cuantia": "29.000.000 euros de presupuesto total.",
+  "plazo": "Del 21 de enero de 2027 al 22 de marzo de 2027.",
+  "finSolicitud": "2027-03-22",
+  "requisitos": [
+   "Desarrollar una actividad económica elegible.",
+   "Cumplir con el principio de no causar un perjuicio significativo al medio ambiente (DNSH).",
+   "Presentar la documentación de la inversión y memoria descriptiva del proyecto.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "igape",
+   "galicia",
+   "prestamos",
+   "pymes",
+   "inversion",
+   "transicion justa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:58:21.286Z"
+ },
+ "iaIntentos": 0
+}

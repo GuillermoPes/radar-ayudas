@@ -1,0 +1,72 @@
+{
+ "id": "951598",
+ "slug": "orden-de-23-de-diciembre-de-2026-de-la-consejeria-de-agricultura-ganaderia-medio-951598",
+ "titulo": "ORDEN de 23 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental por la que se convocan, para el año 2027, ayudas para acciones de formación, información y demostración en el marco del PEPAC 2023/2027",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-01-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES41 - CASTILLA Y LEON"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 1000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bocyl.jcyl.es/boletines/2023/05/19/pdf/BOCYL-D-19052023-14.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951598",
+ "documentos": [
+  {
+   "id": "1583272",
+   "nombre": "Orden Convocatoria 2027_INTERVENCIÓN 7201_ DGDR_Firm.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583272"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:49.755Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar acciones formativas, informativas y demostrativas para mejorar la capacitación profesional en los sectores agrario, forestal y agroalimentario en Castilla y León. El presupuesto total asciende a 1.000.000 de euros, con una intensidad de la ayuda del 100% de los costes subvencionables.",
+  "paraQuien": "Prestadores de servicios de formación, información y demostración que sean personas jurídicas relacionadas con los sectores agrario, forestal, agroalimentario o de desarrollo rural.",
+  "cuantia": "Hasta un máximo inicial de 60.000 euros por entidad solicitante, calculada mediante baremos estándar de coste unitario y con una intensidad del 100%.",
+  "plazo": "Del 1 al 18 de enero de 2027.",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "Estar constituido como mínimo dos años antes de la fecha de publicación de la convocatoria.",
+   "Incluir entre sus fines estatutarios la formación.",
+   "Tener una actividad directamente relacionada con los sectores agrario, forestal, agroalimentario o de desarrollo rural durante los dos años previos.",
+   "Presentar la solicitud de forma telemática con la documentación preceptiva."
+  ],
+  "tags": [
+   "formación",
+   "agricultura",
+   "castillayleon",
+   "feader",
+   "subvención",
+   "pac"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:52:04.089Z"
+ },
+ "iaIntentos": 0
+}

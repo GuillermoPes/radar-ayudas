@@ -1,0 +1,81 @@
+{
+ "id": "951171",
+ "slug": "plan-diputacion-integra-2027-951171",
+ "titulo": "PLAN DIPUTACIÓN INTEGRA + 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CÁCERES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-31",
+ "textoInicio": "desde el día siguiente de la publicación del extracto",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 2050000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlSede": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951171",
+ "documentos": [
+  {
+   "id": "1582433",
+   "nombre": "reportN_Bases Integra 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582433"
+  },
+  {
+   "id": "1582435",
+   "nombre": "Anexo I Entidades beneficiarias.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582435"
+  },
+  {
+   "id": "1582438",
+   "nombre": "Anexo II Formulario satisfacción Entidad Asociada 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582438"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:08.197Z",
+ "ia": {
+  "resumen": "El PLAN DIPUTACIÓN INTEGRA + 2027 financia costes salariales para la creación de empleo de personas con discapacidad en entidades locales de la provincia de Cáceres con menos de 20.000 habitantes. Cuenta con un presupuesto total de 2.050.000,00 euros.",
+  "paraQuien": "Entidades locales de la provincia de Cáceres con población inferior a 20.000 habitantes.",
+  "cuantia": "Importe fijo por entidad reflejado en el anexo de la convocatoria, con un presupuesto total de 2.050.000,00 euros.",
+  "plazo": "Hasta el 31 de marzo de 2027 a partir de la apertura de la sede telemática.",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Pertenecer a una entidad local de la provincia de Cáceres con población inferior a 20.000 habitantes que haya manifestado su interés.",
+   "Contratar a personas con un grado de discapacidad reconocido igual o superior al 33% o con Incapacidad Permanente Total, Absoluta o Gran Invalidez.",
+   "Garantizar un período total de doce meses de contratación efectiva dentro del periodo de elegibilidad.",
+   "Realizar la selección a través de la correspondiente oferta pública de empleo."
+  ],
+  "tags": [
+   "empleo",
+   "discapacidad",
+   "cáceres",
+   "ayuntamientos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:02:06.295Z"
+ },
+ "iaIntentos": 0
+}

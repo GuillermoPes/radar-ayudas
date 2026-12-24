@@ -1,0 +1,71 @@
+{
+ "id": "951136",
+ "slug": "ayudas-2027-a-entidades-locales-menores-de-dos-mil-habitantes-para-la-951136",
+ "titulo": "Ayudas 2027 a entidades locales menores de dos mil habitantes para la contratación de espectáculos a representar en los escenarios móviles de la Junta de Extremadura, según Resolución de 12 de diciembre de 2026 que convoca",
+ "organo": "SECRETARÍA GENERAL DE CULTURA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DESDE EL DÍA SIGUIENTE A LA PUBLICACIÓN DE LA CONVOCATORIA",
+ "textoFin": "15 DÍAS HÁBILES SIGUIENTE A SU PUBLICACIÓN",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 417300,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://doe.juntaex.es/pdfs/doe/2016/970o/16040071.pdf",
+ "urlSede": "https://www.juntaex.es/w/0636122",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951136",
+ "documentos": [
+  {
+   "id": "1582348",
+   "nombre": "Ayudas 2027 a entidades locales menores de dos mil habitantes para la contratación de espectáculos a representar en los escenarios móviles de la Junta de Extremadura.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582348"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:20.194Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas para la contratación de espectáculos escénicos y musicales a representar en escenarios móviles de la Junta de Extremadura. Está dirigida a municipios y entidades locales menores de Extremadura con menos de dos mil habitantes. La cuantía máxima por ayuda es de 10.890 euros por beneficiario.",
+  "paraQuien": "Municipios y entidades locales menores de Extremadura con población inferior a 2.000 habitantes.",
+  "cuantia": "Máximo de 10.890,00 euros por beneficiario.",
+  "plazo": "15 días hábiles contados desde el día siguiente al de la publicación de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social y no tener deudas con la Hacienda autonómica.",
+   "No estar incursos en las prohibiciones para obtener la condición de beneficiarios.",
+   "No estar integrados en la Red de Teatros de Extremadura."
+  ],
+  "tags": [
+   "extremadura",
+   "cultura",
+   "ayuntamientos",
+   "artes escénicas",
+   "música",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:17:21.760Z"
+ },
+ "iaIntentos": 0
+}

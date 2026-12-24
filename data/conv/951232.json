@@ -1,0 +1,116 @@
+{
+ "id": "951232",
+ "slug": "ayudas-2027-para-financiar-medidas-de-lucha-contra-la-despoblacion-en-nucleos-de-951232",
+ "titulo": "Ayudas 2027 para financiar medidas de lucha contra la despoblación en núcleos de población de zonas rurales con especiales dificultades demográficas. Línea 1 ayudas al relevo empresarial, según Resolución de 4 de diciembre de 2026 que convoca.",
+ "organo": "DIRECCIÓN GENERAL DE DESARROLLO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación en el DOE de convocatoria y extracto.",
+ "textoFin": "Dos meses, a contar desde el día siguiente de la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 550000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2025/2470o/25040300.pdf",
+ "urlSede": "https://www.juntaex.es/w/0726025",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951232",
+ "documentos": [
+  {
+   "id": "1582533",
+   "nombre": "Resolución de 4 de diciembre de la SG de Industria que aprueba la convocatoria 2027 de ayudas contra la despoblación dentro del Plan de Acción \"Yo-Repueblo\".PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582533"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:54.188Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar el relevo empresarial en núcleos de población de zonas rurales de Extremadura con especiales dificultades demográficas para el año 2027. Van dirigidas a pymes y autónomos para apoyar la continuidad de negocios. La cuantía total para esta línea asciende a 550.000 euros.",
+  "paraQuien": "Pymes y personas físicas que desarrollan actividad económica y participan en procesos de relevo empresarial en municipios extremeños de menos de 3.000 habitantes.",
+  "cuantia": "550.000,00 euros para el total de la línea 1.",
+  "plazo": "Dos meses, a contar desde el día siguiente de la publicación de la convocatoria en el Diario Oficial de Extremadura.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar ubicado en núcleos de población de menos de 3.000 habitantes.",
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Compromiso de mantener abierto el nuevo negocio durante al menos 24 meses sin cambiar de sede.",
+   "No superar el límite de ayudas de minimis establecido."
+  ],
+  "tags": [
+   "relevo empresarial",
+   "despoblacion",
+   "extremadura",
+   "autonomos",
+   "pymes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:11:16.436Z"
+ },
+ "iaIntentos": 0
+}

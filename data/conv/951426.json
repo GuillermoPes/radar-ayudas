@@ -1,0 +1,77 @@
+{
+ "id": "951426",
+ "slug": "convocatoria-de-subvenciones-para-el-fomento-del-sector-agrario-en-la-palma-d-951426",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES PARA EL FOMENTO DEL SECTOR AGRARIO EN LA PALMA D'EBRE",
+ "organo": "AYUNTAMIENTO DE PALMA D'EBRE, LA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación en el BOPT",
+ "textoFin": "1 mes desde la publicación en el BOPT",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 195000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.palmadebre.cat/wp-content/uploads/Anexo_Convocatoria.pdf",
+ "urlSede": "http://www.palmadebre.cat/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951426",
+ "documentos": [
+  {
+   "id": "1582647",
+   "nombre": "Annex_Convocatòria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582647"
+  },
+  {
+   "id": "1582646",
+   "nombre": "Anexo_Convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582646"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:24.196Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas al fomento del sector agrario y agroalimentario en el municipio de La Palma d'Ebre. Financia gastos de explotación agraria, transformación de productos locales y mejoras en regadíos. El presupuesto total asciende a 195.000 euros.",
+  "paraQuien": "Personas físicas o jurídicas y entidades del sector agrario o agroalimentario vinculadas a La Palma d'Ebre.",
+  "cuantia": "Hasta 1.800 euros según la línea de ayuda, con un máximo acumulado de 5.400 euros por beneficiario.",
+  "plazo": "1 mes desde la publicación en el BOPT.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado o tener domicilio social y fiscal en La Palma d'Ebre.",
+   "Estar dado de alta en la Seguridad Social para la actividad agraria y tramitar la DUN cuando corresponda.",
+   "Estar al corriente de las obligaciones fiscales y con la Seguridad Social.",
+   "No encontrarse en las prohibiciones del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "ayuntamiento",
+   "tarragona",
+   "ayudas",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:09:32.892Z"
+ },
+ "iaIntentos": 0
+}

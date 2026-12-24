@@ -1,0 +1,74 @@
+{
+ "id": "951222",
+ "slug": "ayudas-a-la-contratacion-en-el-marco-de-la-convocatoria-de-acciones-locales-de-951222",
+ "titulo": "Ayudas a la contratación en el marco de la convocatoria de acciones locales de promoción de  empleo de Lanbide-Servicio Público de Empleo, durante el ejercicio 2026",
+ "organo": "AYUNTAMIENTO DE LEIOA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-28",
+ "textoInicio": "El día siguiente al de publicación en el BOB",
+ "textoFin": "Hasta el 28 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 104200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udaletxean.leioa.eus",
+ "urlSede": "https://udaletxean.leioa.eus",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951222",
+ "documentos": [
+  {
+   "id": "1582514",
+   "nombre": "Resolución.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582514"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:59.196Z",
+ "ia": {
+  "resumen": "Estas ayudas del Ayuntamiento de Leioa financian la contratación indefinida de personas desempleadas inscritas en Lanbide y empadronadas en el municipio. Van dirigidas a empresas locales y autónomos para fomentar el empleo estable. La cuantía base es de 8.000 euros por contrato a jornada completa, pudiendo alcanzar los 10.000 euros para determinados colectivos y con un incremento adicional del 10% en contrataciones de mujeres.",
+  "paraQuien": "Personas físicas o jurídicas de naturaleza privada con centro de trabajo y actividad económica en Leioa.",
+  "cuantia": "8.000 euros por contrato indefinido general a jornada completa, o 10.000 euros si se contrata a personas de colectivos prioritarios (RGI/IMV, menores de 35 años, desempleados de larga duración o mayores de 55 años), con un 10% adicional si la contratada es mujer (con los límites porcentuales sobre costes salariales establecidos en las bases).",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Bizkaia hasta el 28 de febrero de 2027.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Formalizar contratos indefinidos a jornada completa (o parcial proporcional) entre el 1 de enero y el 31 de diciembre de 2026.",
+   "La contratación debe suponer creación neta de empleo respecto a la plantilla media de los 6 meses anteriores.",
+   "La persona contratada debe estar desempleada, inscrita en Lanbide y empadronada en Leioa.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "empleo",
+   "contratacion",
+   "leioa",
+   "autonomos",
+   "pymes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:01:03.029Z"
+ },
+ "iaIntentos": 0
+}

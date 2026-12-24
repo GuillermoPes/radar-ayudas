@@ -1,0 +1,72 @@
+{
+ "id": "951576",
+ "slug": "subv-2027-para-la-atraccion-y-establecimiento-de-nomadas-digitales-trabajadores-951576",
+ "titulo": "Subv 2027 para la atracción y establecimiento de nómadas digitales trabajadores por cuenta ajena en la Comunidad Autónoma de Extremadura, Programa I, s/Decreto 191/2026 de 1 de diciembre que las convoca",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicacion de la convocatoria en el DOE",
+ "textoFin": "Un año desde la publicación de la convocatoria en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 2450000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es",
+ "urlSede": "www.juntaex.es./w/0697324",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951576",
+ "documentos": [
+  {
+   "id": "1583258",
+   "nombre": "Subv 27 para la atracción y establecimiento de nómadas digitales trabajadores por cuenta ajena en la Comunidad Autónoma de Extremadura, Programa I, s/Decreto 191/2026 de 1 de diciembre que las convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583258"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:52.196Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a atraer y establecer a nómadas digitales en la Comunidad Autónoma de Extremadura mediante dos programas. El Programa I financia el establecimiento inicial con importes de hasta 10.000 euros, mientras que el Programa II premia la continuidad por un periodo adicional de 12 meses con hasta 5.000 euros.",
+  "paraQuien": "Nómadas digitales trabajadores por cuenta ajena o propia que se establezcan y empadronen en Extremadura.",
+  "cuantia": "Entre 4.000 y 10.000 euros según el programa y las condiciones del solicitante.",
+  "plazo": "Un año desde la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber residido fuera de Extremadura en los 18 meses anteriores al empadronamiento.",
+   "Realizar el trabajo a distancia mediante el uso exclusivo de medios informáticos, telemáticos y de telecomunicación.",
+   "Estar dado de alta en la Seguridad Social o contar con cobertura equivalente y fijar el domicilio fiscal en Extremadura.",
+   "Mantener el empadronamiento y la actividad en Extremadura durante los periodos obligatorios establecidos."
+  ],
+  "tags": [
+   "nomadas digitales",
+   "extremadura",
+   "teletrabajo",
+   "empleo",
+   "autonomos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:06:25.720Z"
+ },
+ "iaIntentos": 0
+}

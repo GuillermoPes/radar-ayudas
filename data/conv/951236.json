@@ -1,0 +1,77 @@
+{
+ "id": "951236",
+ "slug": "decreto-foral-137-2026-de-23-de-diciembre-de-la-diputacion-foral-de-bizkaia-por-951236",
+ "titulo": "DECRETO FORAL 137/2026, de 23 de diciembre de la Diputación Foral de Bizkaia por el que se aprueban las bases reguladoras y la convocatoria de 2027 para la concesión de subvenciones a ayuntamientos y mancomunidades para actuaciones en materia de cambio cl",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-01",
+ "textoInicio": "Desde el dia siguiente a la publicacion en el B.O.B.",
+ "textoFin": "1 de marzo de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 2215000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://WWW.BIZKAIA.EUS/ES/BOB",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951236",
+ "documentos": [
+  {
+   "id": "1582538",
+   "nombre": "00 2027_DF_Cambio Climat_Eficienc EKIN 2_1797321224946_20261215_085353335.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582538"
+  },
+  {
+   "id": "1582539",
+   "nombre": "00 2027_DF_Cambio Climat_Eficienc EKIN 2_1797321224946_20261215_085353335.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582539"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:50.185Z",
+ "ia": {
+  "resumen": "Ayudas de la Diputación Foral de Bizkaia dirigidas a ayuntamientos y mancomunidades para financiar proyectos de transición energética y cambio climático. El presupuesto total asciende a 2.215.000 euros para actuaciones en planes, comunidades energéticas, energías renovables y eficiencia energética.",
+  "paraQuien": "Ayuntamientos y mancomunidades del Territorio Histórico de Bizkaia.",
+  "cuantia": "Hasta 2.215.000 euros de presupuesto total, con límites específicos por tipo de actuación y entidad (por ejemplo, hasta 100.000 euros para renovables en ayuntamientos y hasta 150.000 en mancomunidades).",
+  "plazo": "Desde el día siguiente a la publicación en el BOB hasta el 1 de marzo de 2027 a las 17:00 horas.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Ser ayuntamiento o mancomunidad del Territorio Histórico de Bizkaia con competencias en cambio climático y energía.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en prohibiciones para obtener subvenciones públicas, incluidas las normativas de igualdad.",
+   "Realizar una inversión mínima de 3.000 euros (IVA no incluido)."
+  ],
+  "tags": [
+   "bizkaia",
+   "transicion energetica",
+   "cambio climatico",
+   "ayuntamientos",
+   "renovables",
+   "eficiencia energetica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:00:27.409Z"
+ },
+ "iaIntentos": 0
+}

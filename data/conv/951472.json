@@ -1,0 +1,74 @@
+{
+ "id": "951472",
+ "slug": "acuerdo-de-fecha-10-de-diciembre-de-2026-de-la-junta-de-gobierno-local-por-la-951472",
+ "titulo": "Acuerdo de fecha 10 de diciembre de 2026 de la Junta de Gobierno Local, por la que se convocan subvenciones en materia de Ayudas de Urgencia Social para el año 2027",
+ "organo": "AYUNTAMIENTO DE BANYERES DEL PENEDÈS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-12-31",
+ "textoInicio": "Desde la publicación del extracto de la convocatoria en el Boletín de la provincia",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 7000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.banyeresdelpenedes.cat",
+ "urlSede": "https://banyeresdelpenedes.eadministracio.cat/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951472",
+ "documentos": [
+  {
+   "id": "1583048",
+   "nombre": "Annex I convocatòria AUS 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583048"
+  },
+  {
+   "id": "1583047",
+   "nombre": "Anexo I convocatoria AUS 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583047"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:18.185Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento de Banyeres del Penedès en materia de Ayudas de Urgencia Social para el año 2027. Cuenta con un presupuesto total de 7.000 euros. Está destinada a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "7000 euros",
+  "plazo": "Desde la publicación del extracto de la convocatoria en el Boletín de la provincia hasta el 31 de diciembre de 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "No desarrollar actividad económica",
+   "Cumplir con los requisitos de urgencia social establecidos por el ayuntamiento"
+  ],
+  "tags": [
+   "urgencia social",
+   "ayuntamiento",
+   "banyeres del penedès",
+   "social",
+   "2027"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:54:26.368Z"
+ },
+ "iaIntentos": 0
+}

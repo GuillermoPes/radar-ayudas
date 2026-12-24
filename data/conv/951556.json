@@ -1,0 +1,72 @@
+{
+ "id": "951556",
+ "slug": "subvencion-2027-a-entidades-privadas-sin-fin-de-lucro-para-el-desarrollo-de-951556",
+ "titulo": "Subvención 2027 a entidades privadas sin fin de lucro para el desarrollo de proyectos de normalización dirigidos a personas con discapacidad convocadas por Resolución de 18 de diciembre de 2026",
+ "organo": "SERVICIO EXTREMEÑO DE PROMOCIÓN DE LA AUTONOMÍA Y ATENCIÓN A LA DEPENDENCIA  (SEPAD)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente de la publicación en el DOE",
+ "textoFin": "10 días hábiles, a partir del día siguiente de la publicación de la convocatoria en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88",
+   "nombre": "Actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 1500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2023/1090o/23050150.pdf",
+ "urlSede": "https://www.juntaex.es/w/0669623",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951556",
+ "documentos": [
+  {
+   "id": "1583229",
+   "nombre": "Subvenciones 2027 a entidades privadas sin fin de lucro para el desarrollo de proyectos de normalización para personas con discapacidad aprobado mediante Resolución de la Secretaría General de fecha 18 de noviembre de 2026.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583229"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:02.192Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de normalización dirigidos a personas con discapacidad en Extremadura desarrollados por entidades privadas sin fin de lucro. El presupuesto total es de 1.500.000 euros distribuidos en tres modalidades orientadas a la inserción laboral, integración social e información a la población.",
+  "paraQuien": "Entidades privadas sin fin de lucro que presten servicios sociales especializados a personas con discapacidad en Extremadura.",
+  "cuantia": "Hasta 1.500.000 euros en total, con un límite máximo por proyecto de 60.000 euros en orientación laboral e integración social, y 30.000 euros en información a la población.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como entidad privada sin fin de lucro con objeto social de atención a personas con discapacidad.",
+   "Prestar servicios sociales especializados en la Comunidad Autónoma de Extremadura.",
+   "Presentar el proyecto adaptado a los modelos oficiales y dentro de las modalidades establecidas.",
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "discapacidad",
+   "extremadura",
+   "subvencion",
+   "servicios sociales",
+   "empleo",
+   "integracion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:08:24.256Z"
+ },
+ "iaIntentos": 0
+}

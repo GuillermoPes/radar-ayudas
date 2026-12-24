@@ -1,0 +1,76 @@
+{
+ "id": "951179",
+ "slug": "becas-para-la-gestion-de-los-centros-de-informacion-juvenil-de-tolosa-951179",
+ "titulo": "BECAS PARA LA GESTION DE LOS CENTROS DE INFORMACION JUVENIL DE TOLOSA",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-05-15",
+ "finSolicitud": "2027-06-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 21000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951179",
+ "documentos": [
+  {
+   "id": "1582432",
+   "nombre": "1ºdekretua_sin.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582432"
+  },
+  {
+   "id": "1582427",
+   "nombre": "1ºdekretua_sin.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582427"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:06.186Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar la gestión de los puntos de información juvenil en Tolosa. Van dirigidas a personas físicas de entre 14 y 30 años. La cuantía individual es de 500 euros por beneficiario.",
+  "paraQuien": "Personas físicas que tengan entre 14 y 30 años.",
+  "cuantia": "500 euros",
+  "plazo": "Del 15 de mayo al 15 de junio de 2027",
+  "finSolicitud": "2027-06-15",
+  "requisitos": [
+   "Tener entre 14 y 30 años.",
+   "Estar al corriente en obligaciones tributarias y de Seguridad Social.",
+   "No mantener deudas o sanciones tributarias en periodo ejecutivo con el Ayuntamiento de Tolosa.",
+   "Presentar un proyecto de actividad o programa con los requisitos exigidos."
+  ],
+  "tags": [
+   "juventud",
+   "tolosa",
+   "becas",
+   "informacion juvenil",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:01:31.828Z"
+ },
+ "iaIntentos": 0
+}

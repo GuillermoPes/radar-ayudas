@@ -1,0 +1,72 @@
+{
+ "id": "951138",
+ "slug": "ayudas-2027-a-la-produccion-teatral-de-danza-espectaculos-multidisciplinares-y-951138",
+ "titulo": "Ayudas 2027 a la producción teatral, de danza, espectáculos multidisciplinares y de música profesionales de Extremadura, según Resolución de 30 de noviembre de 2026 que convoca",
+ "organo": "SECRETARÍA GENERAL DE CULTURA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DESDE EL DÍA SIGUIENTE A LA PUBLICACIÓN DE LA CONVOCATORIA",
+ "textoFin": "15 DÍAS HÁBILES SIGUIENTE A SU PUBLICACIÓN",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 270000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://doe.juntaex.es/pdfs/doe/2016/920o/16040065.pdf",
+ "urlSede": "https://www.juntaex.es/w/0637022",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951138",
+ "documentos": [
+  {
+   "id": "1582350",
+   "nombre": "Ayudas 2027 a la producción teatral, de danza, espectáculos multidisciplinares y de música profesionales de Extremadura.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582350"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:18.194Z",
+ "ia": {
+  "resumen": "Estas ayudas financian los costes de montaje de nuevas producciones teatrales, de danza, de espectáculos multidisciplinares y musicales en Extremadura. Van dirigidas a empresas y autónomos del sector profesional con un presupuesto de proyecto superior a 10.000 euros. La cuantía varía desde 6.000 hasta 50.000 euros según el presupuesto aprobado.",
+  "paraQuien": "PYMEs y personas físicas (autónomos) con actividad profesional en artes escénicas y música establecidas en el EEE.",
+  "cuantia": "Entre 6.000 y 50.000 euros, sin superar el 60% del presupuesto de producción aprobado (IVA excluido).",
+  "plazo": "15 días hábiles siguientes a la publicación de la convocatoria en el Diario Oficial de Extremadura.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar establecido en un Estado Miembro del EEE con un mínimo de un año de actividad profesional previa o haber producido al menos un montaje acreditado.",
+   "Presentar un proyecto con un presupuesto inicial superior a 10.000 euros (IVA excluido).",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social, y sin deudas con la Hacienda Autonómica.",
+   "Realizar una inversión mínima del 75% de la ayuda concedida en el territorio de la Comunidad Autónoma de Extremadura."
+  ],
+  "tags": [
+   "teatro",
+   "danza",
+   "musica",
+   "cultura",
+   "extremadura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:16:59.666Z"
+ },
+ "iaIntentos": 0
+}

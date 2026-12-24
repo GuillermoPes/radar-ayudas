@@ -1,0 +1,72 @@
+{
+ "id": "951422",
+ "slug": "bases-del-sorteo-para-apoyo-al-comercio-local-mediante-la-campana-esta-navidad-951422",
+ "titulo": "BASES DEL SORTEO PARA APOYO AL COMERCIO LOCAL MEDIANTE LA CAMPAÑA “ESTA NAVIDAD COMPRAR EN HERRERA TIENE PREMIO”",
+ "organo": "AYUNTAMIENTO DE HERRERA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2026-11-27",
+ "finSolicitud": "2027-01-06",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  }
+ ],
+ "regiones": [
+  "ES618 - Sevilla"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 8000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://aytoherrera.sedelectronica.es/preview-document/dc5bbdd1-f547-4676-aa0f-d67aba11485c/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951422",
+ "documentos": [
+  {
+   "id": "1582839",
+   "nombre": "DECRETO 2026-1025 [APROBACION BASES CAMPAÑA NAVIDAD].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582839"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:26.187Z",
+ "ia": {
+  "resumen": "Esta campaña busca dinamizar el comercio local en Herrera mediante un sorteo de cheques regalo y bonos de compra para incentivar el consumo en establecimientos del municipio. Está dirigida a consumidores y clientes que realicen compras en comercios locales adheridos durante las fechas navideñas. El presupuesto total de la convocatoria asciende a 8.000 euros distribuidos en varios tipos de premios y bonificaciones.",
+  "paraQuien": "Personas físicas que realicen compras en el comercio local de Herrera.",
+  "cuantia": "Varios premios que incluyen cheques regalo de hasta 2.000 euros, bonos de viaje y bonos de descuento de diferentes importes.",
+  "plazo": "Del 27 de noviembre de 2026 al 6 de enero de 2027.",
+  "finSolicitud": "2027-01-06",
+  "requisitos": [
+   "Presentar tickets o facturas de compras realizadas en comercios ubicados en Herrera.",
+   "Las compras deben haberse efectuado entre el 27 de noviembre de 2026 y el 6 de enero de 2027.",
+   "Indicar nombre y teléfono en el reverso del ticket o factura.",
+   "Depositar los tickets en las urnas habilitadas en la ventanilla del Ayuntamiento antes de las 10:00 del 7 de enero de 2027."
+  ],
+  "tags": [
+   "comercio local",
+   "herrera",
+   "navidad",
+   "sorteo",
+   "bonos",
+   "sevilla"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:55:46.302Z"
+ },
+ "iaIntentos": 0
+}

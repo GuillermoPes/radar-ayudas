@@ -1,0 +1,74 @@
+{
+ "id": "951640",
+ "slug": "subvencion-2027-sector-agricola-para-incorporacion-social-laboral-de-menores-951640",
+ "titulo": "Subvención 2027, Sector Agrícola, para incorporación social/laboral de menores/jóvenes cumpliendo o cumplido medidas judiciales, por Resolución de 11 de diciembre de 2026.",
+ "organo": "DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-11-30",
+ "textoInicio": "Día siguiente a la publicación en DOE de la convocatoria y su extracto",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 15876,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2024/1280o/24040084.pdf",
+ "urlSede": "https://tramites.juntaex.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951640",
+ "documentos": [
+  {
+   "id": "1583390",
+   "nombre": "Subvención 2027, Sector Agrícola, para incorporación social/laboral de menores/jóvenes cumpliendo o cumplido medidas judiciales, por Resolución de 11 de diciembre de 2026_.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583390"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:34.606Z",
+ "ia": {
+  "resumen": "Esta subvención financia el salario correspondiente al primer contrato de jóvenes y menores que cumplen o han cumplido medidas judiciales en Extremadura. Va dirigida a empresas, autónomos y entidades locales que contraten a personas entre 16 y 23 años derivadas del programa Construye tu Futuro. La cuantía cubre el salario mínimo interprofesional bruto anual fijado en 17.094 euros.",
+  "paraQuien": "Empresas, autónomos, entidades locales y entidades del Tercer Sector en Extremadura.",
+  "cuantia": "17.094,00 euros brutos anuales por contrato a jornada completa, calculada proporcionalmente según los días trabajados.",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el DOE hasta el 30 de noviembre de 2027.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Estar legalmente constituido y ejercer actividad económica en Extremadura.",
+   "Contratar a un menor o joven de entre 16 y 23 años procedente del programa Construye tu Futuro.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Formalizar un contrato con una duración mínima de 30 días y máxima de 12 meses."
+  ],
+  "tags": [
+   "empleo",
+   "jovenes",
+   "extremadura",
+   "contratacion",
+   "inclusion",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:51:08.034Z"
+ },
+ "iaIntentos": 0
+}

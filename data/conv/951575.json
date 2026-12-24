@@ -1,0 +1,140 @@
+{
+ "id": "951575",
+ "slug": "subv-2027-para-la-atraccion-y-establecimiento-de-nomadas-digitales-trabajadores-951575",
+ "titulo": "Subv 2027 para la atracción y establecimiento de nómadas digitales trabajadores por cuenta propia en la Comunidad Autónoma de Extremadura, Programa I, s/Decreto 191/2026 de 1 de diciembre que las convoca",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicacion de la convocatoria en el DOE",
+ "textoFin": "Un año desde la publicación de la convocatoria en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 1050000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es",
+ "urlSede": "www.juntaex.es./w/0697324",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951575",
+ "documentos": [
+  {
+   "id": "1583257",
+   "nombre": "Subv 27 para la atracción y establecimiento de nómadas digitales trabajadores por cuenta propia en la Comunidad Autónoma de Extremadura, Programa I, s/Decreto 191/2026 de 1 de diciembre que las convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583257"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:53.195Z",
+ "ia": {
+  "resumen": "Programa de subvenciones de la Junta de Extremadura destinado a atraer y retener a nómadas digitales que realicen su actividad a distancia en la región. Financia parcialmente los costes de establecimiento con ayudas que van desde los 4.000 hasta los 10.000 euros según el programa y perfil del solicitante.",
+  "paraQuien": "Trabajadores por cuenta ajena o propia que actúen como nómadas digitales y se establezcan en Extremadura.",
+  "cuantia": "Entre 4.000 y 10.000 euros dependiendo del programa y las condiciones personales o de empadronamiento.",
+  "plazo": "Un año desde la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar establecido y empadronado en un municipio de Extremadura antes de solicitar la ayuda.",
+   "Realizar la actividad laboral o profesional a distancia y en exclusiva mediante medios telemáticos.",
+   "Haber residido fuera de Extremadura durante los 18 meses anteriores al empadronamiento (para el Programa I).",
+   "Tener el domicilio fiscal en Extremadura y tributar allí por el IRPF durante el periodo de obligación."
+  ],
+  "tags": [
+   "nómadas digitales",
+   "extremadura",
+   "teletrabajo",
+   "autónomos",
+   "empleo",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:06:34.400Z"
+ },
+ "iaIntentos": 0
+}

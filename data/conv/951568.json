@@ -1,0 +1,140 @@
+{
+ "id": "951568",
+ "slug": "convocatoria-2027-de-ayudas-a-la-inversion-destinadas-al-mantenimiento-del-951568",
+ "titulo": "CONVOCATORIA 2027 DE AYUDAS A LA INVERSIÓN DESTINADAS AL MANTENIMIENTO DEL TEJIDO INDUSTRIAL Y A PROYECTOS E INVERSIONES EN SECTORES QUE REPRESENTEN OPORTUNIDADES PARA EL DESARROLLO ECONÓMICO DE LA PROVINCIA DE PALENCIA",
+ "organo": "DIPUTACIÓN PROVINCIAL DE PALENCIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2026-12-31",
+ "finSolicitud": "2027-02-26",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES414 - Palencia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 1282990,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diputaciondepalencia.es/system/files/bop/2014/ 20140709-bop-82-ordinario.pdf31/12/2026",
+ "urlSede": "https://sede.diputaciondepalencia.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951568",
+ "documentos": [
+  {
+   "id": "1583221",
+   "nombre": "Decreto aprobacion bases y gasto Convocatoria Tejido Industrial 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583221"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:58.185Z",
+ "ia": {
+  "resumen": "Ayudas de la Diputación Provincial de Palencia dirigidas a financiar proyectos de inversión para la creación de nuevas empresas, la consolidación de negocios existentes o gastos de alquiler en el medio rural. Cuentan con un presupuesto total de 1.282.990 euros y ofrecen subvenciones a fondo perdido para autónomos y PYMES que mantengan o creen empleo.",
+  "paraQuien": "Autónomos, PYMES, sociedades y comunidades de bienes que inviertan en proyectos en el medio rural de la provincia de Palencia.",
+  "cuantia": "Límite máximo general de 50.000 euros por proyecto de inversión y hasta 6.000 euros para gastos de alquiler.",
+  "plazo": "Hasta el 26 de febrero de 2027, desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2027-02-26",
+  "requisitos": [
+   "Realizar la inversión en el medio rural de la provincia de Palencia, excluyendo la capital.",
+   "La inversión subvencionable debe ser como mínimo de 6.000 euros sin IVA para las líneas de creación y consolidación.",
+   "Conllevar la creación y/o el mantenimiento de puestos de trabajo estables directos.",
+   "Cumplir con los límites de empleo, volumen de negocio o balance general establecidos para las PYMES."
+  ],
+  "tags": [
+   "palencia",
+   "autónomos",
+   "pymes",
+   "inversión",
+   "empleo",
+   "medio rural"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:52:32.932Z"
+ },
+ "iaIntentos": 0
+}

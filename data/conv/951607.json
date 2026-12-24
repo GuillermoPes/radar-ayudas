@@ -1,0 +1,152 @@
+{
+ "id": "951607",
+ "slug": "ayudas-2027-2028-dirigidas-a-compensar-los-costes-fijos-soportados-por-las-951607",
+ "titulo": "Ayudas 2027/2028, dirigidas a compensar los costes fijos soportados por las personas trabajadoras autónomas de la CAEX durante las situaciones de incapacidad temporal, según Decreto 196/2026 que las convoca.",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación en DOE",
+ "textoFin": "Un año desde fecha de inicio",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "01.6",
+   "nombre": "Actividades de apoyo a la agricultura, a la ganadería y de preparación posterior a la cosecha"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "02.2",
+   "nombre": "Explotación de la madera"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "02.4",
+   "nombre": "Servicios de apoyo a la silvicultura"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 600000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es",
+ "urlSede": "https://www.juntaex.es/w/0740826",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951607",
+ "documentos": [
+  {
+   "id": "1583329",
+   "nombre": "Ayudas 2027/2028, dirigidas a compensar los costes fijos soportados por las personas trabajadoras autónomas de la CAEX durante las situaciones de incapacidad temporal, según Decreto 196/2026 que las convoca_.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583329"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:42.606Z",
+ "ia": {
+  "resumen": "Estas ayudas financian los costes fijos de los autónomos en situación de incapacidad temporal en Extremadura. Van dirigidas a personas trabajadoras por cuenta propia dadas de alta en el RETA. La cuantía es de 12 euros por día hasta un máximo de 720 euros.",
+  "paraQuien": "Personas trabajadoras autónomas en Extremadura en situación de incapacidad temporal.",
+  "cuantia": "12 euros por día de incapacidad temporal, con un importe máximo de 720 euros.",
+  "plazo": "Cinco meses desde que concurra el supuesto y durante la vigencia de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el RETA con una antigüedad mínima ininterrumpida de seis meses.",
+   "Desarrollar la actividad económica en Extremadura.",
+   "Hallarse al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No superar el límite de sesenta días subvencionados por convocatoria ni el de ayudas de minimis."
+  ],
+  "tags": [
+   "autónomos",
+   "incapacidad temporal",
+   "extremadura",
+   "ayudas",
+   "subvenciones",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:05:37.478Z"
+ },
+ "iaIntentos": 0
+}

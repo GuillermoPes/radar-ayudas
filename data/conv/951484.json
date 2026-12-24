@@ -1,0 +1,73 @@
+{
+ "id": "951484",
+ "slug": "resolucion-rectoral-por-la-que-se-convoca-la-xi-edicion-del-programa-incuvi-951484",
+ "titulo": "Resolución rectoral por la que se convoca la XI edición del programa INCUVI-Avanza en la Universidade de Vigo",
+ "organo": "UNIVERSIDAD DE VIGO",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2026-12-23",
+ "finSolicitud": "2027-01-18",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 10000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://secretaria.uvigo.gal/uv/web/convocatoria/public/show/1977",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951484",
+ "documentos": [
+  {
+   "id": "1583087",
+   "nombre": "20261222_Avanza_26_27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583087"
+  },
+  {
+   "id": "1583083",
+   "nombre": "Avanza_castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583083"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:15.195Z",
+ "ia": {
+  "resumen": "Esta convocatoria del programa INCUVI-Avanza de la Universidade de Vigo financia proyectos empresariales para personas físicas que no desarrollan actividad económica. Cuenta con un presupuesto total de 10.000 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "10000 euros",
+  "plazo": "Del 23 de diciembre de 2026 al 18 de enero de 2027",
+  "finSolicitud": "2027-01-18",
+  "requisitos": [
+   "No desarrollar actividad económica en el momento de la solicitud",
+   "Participar en la XI edición del programa INCUVI-Avanza"
+  ],
+  "tags": [
+   "universidad",
+   "emprendimiento",
+   "galicia",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:54:10.392Z"
+ },
+ "iaIntentos": 0
+}

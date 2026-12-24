@@ -1,0 +1,72 @@
+{
+ "id": "951571",
+ "slug": "subv-2027-acogida-el-reglamento-de-minimis-1408-2013-a-empresas-privadas-para-la-951571",
+ "titulo": "Subv 2027, acogida el Reglamento de mínimis 1408/2013, a empresas privadas para la contratación de personas participantes en los proyectos del Programa de Formación y Empleo ESCALA, Línea II, según Resolución de 3 de diciembre de 2026",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "desde el día siguiente a la publicación de la convocatoria y su extracto en el DOE",
+ "textoFin": "9 meses desde el día siguiente a la publicación de la convocatoria y su extracto en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 225000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2024/1290o/24040088.pdf",
+ "urlSede": "https://www.juntaex.es/w/0607822?inheritRedirect=true",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951571",
+ "documentos": [
+  {
+   "id": "1583247",
+   "nombre": "Subv 2027 a empresas privadas para la contratación de personas participantes en los proyectos del Programa de Formación y Empleo ESCALA, Línea II, acogida el Reglamento de mínimis 1408/2013 (FS+), según Resolución de 3 de diciembre de 2026.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583247"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:56.201Z",
+ "ia": {
+  "resumen": "Ayuda destinada a empresas privadas y autónomos en Extremadura para financiar la contratación de participantes en proyectos del Programa de Formación y Empleo ESCALA. Financia el equivalente a seis meses de salario y cotizaciones, con un incremento del 7% para costes indirectos.",
+  "paraQuien": "Empresas privadas, personas autónomas y profesionales colegiados en Extremadura que contraten a participantes del programa ESCALA.",
+  "cuantia": "El resultado de multiplicar por seis el salario mensual (SMI o convenio) y las cotizaciones de la empresa, más un 7% adicional por costes indirectos de tutorización.",
+  "plazo": "Un mes a contar desde el día siguiente a la fecha de la contratación, dentro de los nueve meses de vigencia de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Contratar a una persona participante que haya superado positivamente el programa ESCALA en un plazo máximo de tres meses desde su finalización.",
+   "Centro de trabajo ubicado en la Comunidad Autónoma de Extremadura.",
+   "Jornada a tiempo completo y duración mínima del contrato de seis meses.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "escala",
+   "empleo",
+   "extremadura",
+   "autonomos",
+   "contratacion",
+   "formacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:07:43.998Z"
+ },
+ "iaIntentos": 0
+}

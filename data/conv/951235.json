@@ -1,0 +1,72 @@
+{
+ "id": "951235",
+ "slug": "ayudas-2027-para-financiar-medidas-de-lucha-contra-la-despoblacion-en-nucleos-de-951235",
+ "titulo": "Ayudas 2027 para financiar medidas de lucha contra la despoblación en núcleos de población de zonas rurales con especiales dificultades demográficas. Línea 5 Activación social, según Resolución de 4 de diciembre de 2026 que convoca.",
+ "organo": "DIRECCIÓN GENERAL DE DESARROLLO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicación en el DOE de convocatoria y extracto.",
+ "textoFin": "Dos meses, a contar desde el día siguiente de la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2025/2470o/25040300.pdf",
+ "urlSede": "https://www.juntaex.es/w/0726025",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951235",
+ "documentos": [
+  {
+   "id": "1582537",
+   "nombre": "Resolución de 4 de diciembre de la SG de Industria que aprueba la convocatoria 2027 de ayudas contra la despoblación dentro del Plan de Acción \"Yo-Repueblo\".PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582537"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:51.189Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar proyectos piloto de asociaciones y fundaciones cuya principal actividad sea la lucha contra la despoblación, el desarrollo rural y la activación social en municipios extremeños de menos de 3.000 habitantes. El presupuesto total asciende a 200.000 euros.",
+  "paraQuien": "Asociaciones o fundaciones constituidas legalmente con domicilio en Extremadura y fin social vinculado a la despoblación o desarrollo rural.",
+  "cuantia": "200.000,00 euros",
+  "plazo": "Dos meses, a contar desde el día siguiente de la publicación de la convocatoria en el Diario Oficial de Extremadura",
+  "finSolicitud": "2027-02-23",
+  "requisitos": [
+   "Tener la sede en núcleos de población menores de 3.000 habitantes.",
+   "Estatutos sin modificar en los últimos 3 meses anteriores a la publicación del decreto regulador con el fin de la lucha contra la despoblación.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social y no tener deudas con la Hacienda autonómica.",
+   "Disponer de las licencias, autorizaciones y permisos preceptivos para realizar la actividad."
+  ],
+  "tags": [
+   "despoblación",
+   "asociaciones",
+   "extremadura",
+   "ayudas",
+   "rural",
+   "activación social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:10:54.263Z"
+ },
+ "iaIntentos": 0
+}

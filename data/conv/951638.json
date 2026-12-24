@@ -1,0 +1,154 @@
+{
+ "id": "951638",
+ "slug": "subvencion-2027-excepto-sector-agricola-para-incorporacion-social-laboral-de-951638",
+ "titulo": "Subvención 2027, excepto Sector Agrícola, para incorporación social/laboral de menores/jóvenes cumpliendo o cumplido medidas judiciales, por Resolución de 11 de diciembre de 2026.",
+ "organo": "DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-11-30",
+ "textoInicio": "Día siguiente a la publicación en DOE de la convocatoria y su extracto",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "U",
+   "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "V",
+   "nombre": "ORGANISMOS EXTRATERRITORIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 204124,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2024/1280o/24040084.pdf",
+ "urlSede": "https://tramites.juntaex.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951638",
+ "documentos": [
+  {
+   "id": "1583387",
+   "nombre": "Subvención 2027, excepto Sector Agrícola, para incorporación social/laboral de menores/jóvenes cumpliendo o cumplido medidas judiciales, por Resolución de 11 de diciembre de 2026_.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583387"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:36.595Z",
+ "ia": {
+  "resumen": "Esta ayuda financia la contratación de menores y jóvenes que cumplen o han cumplido medidas judiciales, facilitando su inserción sociolaboral en empresas y entidades de Extremadura. La subvención cubre el 100% del Salario Mínimo Interprofesional bruto anual, ascendiendo a 17.094 euros por contrato.",
+  "paraQuien": "Empresas privadas, autónomos, ayuntamientos y entidades del tercer sector en Extremadura.",
+  "cuantia": "17.094,00 euros brutos anuales por contrato a jornada completa (proporcional si es inferior o por meses).",
+  "plazo": "Desde el día siguiente a la publicación de la convocatoria en el DOE hasta el 30 de noviembre de 2027.",
+  "finSolicitud": "2027-11-30",
+  "requisitos": [
+   "Contratar a jóvenes de entre 16 y 23 años procedentes del programa Construye tu Futuro con medidas judiciales.",
+   "Estar legalmente constituido y con el centro de trabajo en Extremadura.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley de Subvenciones de Extremadura."
+  ],
+  "tags": [
+   "empleo",
+   "jóvenes",
+   "extremadura",
+   "contratación",
+   "inserción",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:51:16.809Z"
+ },
+ "iaIntentos": 0
+}

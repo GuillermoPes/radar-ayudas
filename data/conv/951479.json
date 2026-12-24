@@ -1,0 +1,73 @@
+{
+ "id": "951479",
+ "slug": "convivencia-2027-951479",
+ "titulo": "+ CONVIVENCIA 2027",
+ "organo": "BENESTAR SOCIAL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-01-05",
+ "finSolicitud": "2027-02-04",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.9",
+   "nombre": "Otras actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES114 - Pontevedra"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 360000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bdns.depo.es/?EMIGVK",
+ "urlSede": "http://sede.depo.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951479",
+ "documentos": [
+  {
+   "id": "1583293",
+   "nombre": "Bases +Convivencia 2027 V4 gal gab1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583293"
+  },
+  {
+   "id": "1583292",
+   "nombre": "Bases +Convivencia 2027 V4 cast gab1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583292"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:16.195Z",
+ "ia": {
+  "resumen": "La convocatoria + CONVIVENCIA 2027 financia proyectos de servicios sociales sin alojamiento en Pontevedra mediante subvenciones directas. Cuenta con un presupuesto total de 360.000 euros y está dirigida a personas jurídicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "360000 euros",
+  "plazo": "Del 2027-01-05 al 2027-02-04",
+  "finSolicitud": "2027-02-04",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Desarrollar actividades de servicios sociales sin alojamiento",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "servicios sociales",
+   "pontevedra",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:54:14.352Z"
+ },
+ "iaIntentos": 0
+}

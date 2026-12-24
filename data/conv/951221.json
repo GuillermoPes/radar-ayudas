@@ -1,0 +1,81 @@
+{
+ "id": "951221",
+ "slug": "orden-de-11-de-diciembre-de-2026-por-la-que-se-establecen-las-bases-reguladoras-951221",
+ "titulo": "Orden de 11 de diciembre de 2026 por la que se establecen las bases reguladoras que regirán las ayudas destinadas a la financiación de actuaciones en materia de archivos y se procede a su convocatoria para el año 2027 (código de procedimiento CT130A).",
+ "organo": "CONSELLERÍA DE CULTURA, LENGUA Y JUVENTUD",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-01-08",
+ "finSolicitud": "2027-02-07",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91.4",
+   "nombre": "Actividades de los jardines botánicos, parques zoológicos y reservas naturales"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 185000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951221",
+ "documentos": [
+  {
+   "id": "1582509",
+   "nombre": "1_Orden_ayudas_cast_2027_DEF_20261223_093750.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582509"
+  },
+  {
+   "id": "1582511",
+   "nombre": "5_CT130A-G_20261223_094013.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582511"
+  },
+  {
+   "id": "1582510",
+   "nombre": "5_CT130A-C_20261223_093949.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582510"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:00.185Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades destinadas a la descripción de series documentales en archivos de Galicia siguiendo la metodología archivística. Está dirigida a entes locales y entidades privadas sin fin de lucro gallegas. La ayuda máxima por beneficiario es de 7.000 euros, pudiendo alcanzar los 9.000 euros en solicitudes conjuntas.",
+  "paraQuien": "Entes locales y entidades privadas sin fin de lucro en Galicia.",
+  "cuantia": "Hasta 7.000 euros por proyecto (máximo 80% de la inversión), ampliable a 9.000 euros para solicitudes conjuntas.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación en el Diario Oficial de Galicia.",
+  "finSolicitud": "2027-02-07",
+  "requisitos": [
+   "Contar con un local estable destinado a archivo y custodiar fondos documentales constitutivos del patrimonio documental de Galicia.",
+   "Disponer de una aplicación informática de gestión documental que siga las normas técnicas de archivos.",
+   "La persona con responsabilidad técnica debe ser licenciada universitaria o equivalente con formación y experiencia en archivos.",
+   "Presentar la solicitud obligatoriamente por medios electrónicos en la sede electrónica de la Xunta de Galicia."
+  ],
+  "tags": [
+   "archivos",
+   "cultura",
+   "galicia",
+   "subvencion",
+   "patrimonio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:01:07.931Z"
+ },
+ "iaIntentos": 0
+}

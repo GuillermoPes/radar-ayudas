@@ -1,0 +1,72 @@
+{
+ "id": "951668",
+ "slug": "convocatoria-ayudas-a-centros-navarros-en-el-exterior-de-espana-2027-951668",
+ "titulo": "Convocatoria Ayudas a Centros Navarros en el Exterior de España 2027",
+ "organo": "DEPARTAMENTO DE MEMORIA Y CONVIVENCIA, ACCIÓN EXTERIOR Y EUSKERA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde fecha publicación en el Boletín Oficial de Navarra",
+ "textoFin": "Un mes desde fecha de publicación Boletín Oficial de Navarra",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 90000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/Ayudas-a-los-Centros-Navarros-en-el-exterior-de-Espana",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951668",
+ "documentos": [
+  {
+   "id": "1583443",
+   "nombre": "Orden Foral aprobación Ayudas a Centors Navarros en el Exterior_105E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583443"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:31.607Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia gastos de mantenimiento, actividades y mejoras de inversión para centros navarros y comunidades virtuales asentadas en el exterior de España. Dispone de un presupuesto máximo de 90.000 euros para apoyar su labor cultural y social.",
+  "paraQuien": "Centros navarros y colectividades virtuales domiciliadas fuera de España.",
+  "cuantia": "90.000 euros en total, distribuidos entre mantenimiento, actividades e inversiones.",
+  "plazo": "Un mes desde fecha de publicación Boletín Oficial de Navarra",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona jurídica legalmente constituida e inscrita en el Registro Oficial correspondiente",
+   "Estar domiciliada fuera de España",
+   "Carecer de ánimo de lucro",
+   "Contar con financiación procedente de aportaciones de socios u otros fondos propios"
+  ],
+  "tags": [
+   "navarra",
+   "exterior",
+   "subvencion",
+   "cultura",
+   "asociaciones",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:05:01.285Z"
+ },
+ "iaIntentos": 0
+}

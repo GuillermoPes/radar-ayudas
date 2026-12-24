@@ -1,0 +1,73 @@
+{
+ "id": "951601",
+ "slug": "convocatoria-de-premios-del-desfile-concurso-de-penas-charangas-o-grupos-en-las-951601",
+ "titulo": "CONVOCATORIA DE PREMIOS DEL DESFILE-CONCURSO DE PEÑAS, CHARANGAS O GRUPOS EN LAS FIESTAS DE CARNAVAL 2027",
+ "organo": "AYUNTAMIENTO DE TOLEDO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en el BOP de Toledo",
+ "textoFin": "Hasta el 21 de enero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES425 - Toledo"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 35000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.toledo.es/toledo-abierto/transparencia-economico-financiera-contratacion-publica-convenios-y-subvenciones/subvenciones-y-ayudas-publicas/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951601",
+ "documentos": [
+  {
+   "id": "1583316",
+   "nombre": "BASES DESFILE CONCURSO CARNAVAL 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583316"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:41:43.603Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia premios y compensaciones económicas para los participantes en el desfile-concurso de peñas, charangas o grupos del Carnaval 2027 de Toledo. Está dirigida a personas físicas o jurídicas que no desarrollan actividad económica y se convoca en régimen de concurrencia competitiva. El presupuesto total asciende a 35.000 euros.",
+  "paraQuien": "Peñas, charangas, comparsas y grupos sin actividad económica.",
+  "cuantia": "Premios desde 300 hasta 3.550 euros según modalidad, más compensación para gastos y desplazamiento.",
+  "plazo": "Hasta el 21 de enero de 2027.",
+  "finSolicitud": "2027-01-21",
+  "requisitos": [
+   "Formar un grupo de un mínimo de 15 personas.",
+   "Inscribirse en el plazo establecido presentando la solicitud debidamente cumplimentada.",
+   "Participar efectivamente en el desfile con la tablilla visible aportada por la organización.",
+   "Acreditar la participación para percibir los premios y compensaciones."
+  ],
+  "tags": [
+   "carnaval",
+   "toledo",
+   "concurso",
+   "premios",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:06:04.320Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,76 @@
+{
+ "id": "951178",
+ "slug": "ayuda-de-emergencia-para-compensar-parcialmente-las-perdidas-economicas-sufridas-951178",
+ "titulo": "Ayuda de emergencia para compensar parcialmente las pérdidas económicas sufridas por los agricultores como consecuencia del aumento del costo de los fertilizantes en determinadas explotaciones agrícolas de Cataluña en la campaña 2026",
+ "organo": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-05-31",
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2171508.16,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1060055",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951178",
+ "documentos": [
+  {
+   "id": "1582448",
+   "nombre": "RESOLUCIÓ AJUDES COSTOS FERTILITZANTS_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582448"
+  },
+  {
+   "id": "1582447",
+   "nombre": "RESOLUCIÓN AYUDAS COSTES FERTILIZANTES_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582447"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:43:07.201Z",
+ "ia": {
+  "resumen": "Esta ayuda compensa parcialmente las pérdidas económicas de los agricultores en Cataluña durante la campaña 2026 debido al aumento del coste de los fertilizantes. Se dirige a titulares de explotaciones agrarias con superficie elegible y cuenta con un presupuesto total máximo de 2.171.508,16 euros financiados por el FEAGA.",
+  "paraQuien": "Titulares de explotaciones agrarias en Cataluña que hayan presentado la DUN 2026.",
+  "cuantia": "92,50 euros por hectárea de regadiu y 38,33 euros por hectárea de secà, con un importe mínimo de 100 euros por beneficiario.",
+  "plazo": "Sin plazo de solicitud abierto mediante instancia específica; se considera presentada con la DUN 2026.",
+  "finSolicitud": "2026-05-31",
+  "requisitos": [
+   "Haber presentado la DUN 2026 dentro del plazo establecido.",
+   "Ser titular de explotaciones agrarias en Cataluña con superficie elegible de secano o regadío.",
+   "Cumplir con los requisitos para obtener la condición de persona beneficiaria según las bases reguladoras."
+  ],
+  "tags": [
+   "agricultura",
+   "fertilizantes",
+   "cataluña",
+   "ayuda",
+   "subvención",
+   "feaga"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:13:36.082Z"
+ },
+ "iaIntentos": 0
+}

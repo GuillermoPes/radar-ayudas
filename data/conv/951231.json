@@ -1,0 +1,72 @@
+{
+ "id": "951231",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-mediante-concurrencia-competitiva-951231",
+ "titulo": "Convocatoria para la concesión de subvenciones mediante concurrencia competitiva a ayuntamientos y entidades locales menores destinadas a la rehabilitación y reparación de edificios o instalaciones afectos al servicio público de titularidad de las entidad",
+ "organo": "DIPUTACIÓN PROVINCIAL DE PALENCIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de la publicación en el BOP",
+ "textoFin": "Dos meses, desde el día siguiente al de la publicación de la convocatoria en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES414 - Palencia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 1500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diputaciondepalencia.es/system/files/publicacion-pdf/20160530/ordenanza_general_subvenciones_mayo_2014.pdf",
+ "urlSede": "https://sede.diputaciondepalencia.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951231",
+ "documentos": [
+  {
+   "id": "1582520",
+   "nombre": "Decreto Bases Edificios 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582520"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:55.198Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a ayuntamientos y entidades locales menores de Palencia para financiar pequeñas obras de rehabilitación y reparación en edificios o instalaciones de servicio público. El presupuesto total asciende a 1.500.000 euros con una cuantía máxima de 33.600 euros por beneficiario.",
+  "paraQuien": "Ayuntamientos de población inferior a 20.000 habitantes y entidades locales menores de la provincia de Palencia.",
+  "cuantia": "Hasta el 70% del presupuesto de la inversión aceptada, con un máximo de 33.600,00 euros por beneficiario.",
+  "plazo": "Dos meses desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser ayuntamiento con población inferior a 20.000 habitantes o entidad local menor de la provincia de Palencia.",
+   "Ser titular de edificios o instalaciones afectos al servicio público, o acreditar cesión o arrendamiento por un periodo no inferior a 30 años.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar la solicitud telemáticamente en la sede electrónica de la Diputación de Palencia."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "rehabilitacion",
+   "palencia",
+   "obras",
+   "eficiencia energetica",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:11:22.837Z"
+ },
+ "iaIntentos": 0
+}

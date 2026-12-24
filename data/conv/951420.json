@@ -1,0 +1,71 @@
+{
+ "id": "951420",
+ "slug": "subvencion-eclipse-ayto-turegano-951420",
+ "titulo": "SUBVENCION ECLIPSE. AYTO TUREGANO",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2026-08-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "82",
+   "nombre": "Actividades administrativas de oficina y otras actividades auxiliares a las empresas"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 2000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.prodestursegovia.es/administracion/subvenciones",
+ "urlSede": "https://prodestur.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951420",
+ "documentos": [
+  {
+   "id": "1582936",
+   "nombre": "CONVENIO TUREGANO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582936"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:27.197Z",
+ "ia": {
+  "resumen": "Esta subvención financia los gastos derivados del alquiler de sanitarios portátiles y la contratación de actuaciones musicales o de animación para el eclipse solar total en Turégano. Está dirigida al Ayuntamiento de Turégano y cuenta con un presupuesto total de 2.000 euros.",
+  "paraQuien": "Ayuntamiento de Turégano",
+  "cuantia": "2.000,00 euros",
+  "plazo": "Hasta el 30 de octubre de 2026 para la justificación",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social",
+   "Justificar la aplicación de los fondos recibidos mediante la documentación requerida",
+   "Destinar la ayuda a los gastos subvencionables de sanitarios portátiles y animación cultural",
+   "Incluir medidas de difusión haciendo constar la colaboración de Prodestur Segovia"
+  ],
+  "tags": [
+   "turismo",
+   "ayuntamiento",
+   "segovia",
+   "subvencion",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T12:55:54.418Z"
+ },
+ "iaIntentos": 0
+}

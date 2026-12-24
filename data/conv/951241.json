@@ -1,0 +1,109 @@
+{
+ "id": "951241",
+ "slug": "resolucion-de-22-de-diciembre-de-2026-de-la-presidencia-del-ivace-por-la-que-se-951241",
+ "titulo": "Resolución de 22 de diciembre de 2026, de la Presidencia del IVACE, por la que se convoca la concesión de subvenciones a empresas para proyectos de I+D para el ejercicio 2027, con financiación de la U. E. a través del FEDER.",
+ "organo": "INSTITUTO VALENCIANO DE COMPETITIVIDAD EMPRESARIAL (IVACE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-23",
+ "inicioSolicitud": "2027-01-21",
+ "finSolicitud": "2027-03-02",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 10000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/datos/2016/11/29/pdf/2016_9507.pdf",
+ "urlSede": "https://www.ivace.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951241",
+ "documentos": [
+  {
+   "id": "1582567",
+   "nombre": "DOGV Orden 27_2016 Bases Ayudas Innovacion.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582567"
+  },
+  {
+   "id": "1582568",
+   "nombre": "DOGV Orden 17_2018 modificacion innovacion .pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582568"
+  },
+  {
+   "id": "1582564",
+   "nombre": "DOGV Orden 11_2022 2ª modificacion innovacion.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582564"
+  },
+  {
+   "id": "1582566",
+   "nombre": "Correccion Orden 17_2018 modificación innovación .pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582566"
+  },
+  {
+   "id": "1582565",
+   "nombre": "Formulario SANI Orden Bases 6_2024 I+D e Innovacion.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582565"
+  },
+  {
+   "id": "1582561",
+   "nombre": "Convocatoria I+D STEP 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582561"
+  },
+  {
+   "id": "1582562",
+   "nombre": "Convocatoria R+D STEP 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582562"
+  },
+  {
+   "id": "1582563",
+   "nombre": "DOGV Orden 6_2024 3ª modificacion innovacion.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582563"
+  }
+ ],
+ "ingestadoEn": "2026-12-24T12:42:48.192Z",
+ "ia": {
+  "resumen": "Esta convocatoria del IVACE financia proyectos de I+D para empresas en la Comunidad Valenciana con un presupuesto total de 10.000.000 euros. Las ayudas se otorgan en régimen de concurrencia competitiva mediante subvenciones a fondo perdido para impulsar la investigación y la innovación empresarial.",
+  "paraQuien": "Empresas y pymes que desarrollan su actividad económica en la Comunidad Valenciana.",
+  "cuantia": "10000000 euros de presupuesto total para la convocatoria.",
+  "plazo": "Del 21 de enero de 2027 al 2 de marzo de 2027.",
+  "finSolicitud": "2027-03-02",
+  "requisitos": [
+   "Tener sede social o establecimiento de producción en la Comunidad Valenciana.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de las autorizaciones y licencias administrativas preceptivas.",
+   "Cumplir con los requisitos específicos de tamaño y tipología de proyecto de cada línea."
+  ],
+  "tags": [
+   "ivace",
+   "i+d",
+   "subvencion",
+   "comunidad valenciana",
+   "pymes",
+   "innovacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-24T13:00:10.188Z"
+ },
+ "iaIntentos": 0
+}
