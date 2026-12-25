@@ -1,0 +1,72 @@
+{
+ "id": "951829",
+ "slug": "convocatoria-2027-de-ayudas-a-la-cooperacion-para-la-promocion-de-los-productos-951829",
+ "titulo": "Convocatoria 2027 de ayudas a la Cooperación para la promoción de los productos agrícolas y alimenticios en los regímenes de calidad, en el marco del Plan Estratégico de la Política Agraria Común (PEPAC)",
+ "organo": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-24",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la fecha de publicación en el BON",
+ "textoFin": "Plazo de solicitud:  2 meses a partir del día siguiente a la fecha de publicación en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 1500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/inicio",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951829",
+ "documentos": [
+  {
+   "id": "1583774",
+   "nombre": "Resolución de aprobación BBRR_IyP_2027_559E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583774"
+  }
+ ],
+ "ingestadoEn": "2026-12-25T12:28:08.659Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar planes de acción para la información y promoción de productos agrícolas y alimenticios en regímenes de calidad en Navarra. La subvención cubre hasta el 70% de los costes subvencionables del Plan de Acción, con un presupuesto total de 1.500.000 euros.",
+  "paraQuien": "Agrupaciones u organizaciones de productores agroalimentarios, consejos, asociaciones sin ánimo de lucro y órganos de gestión de figuras de calidad.",
+  "cuantia": "Hasta el 70% de los gastos subvencionables del Plan de Acción. El plan debe tener un coste mínimo de 5.000 euros y no puede superar los 900.000 euros.",
+  "plazo": "2 meses a partir del día siguiente a la fecha de publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley Foral de Subvenciones.",
+   "Presentar un Plan de Acción que recoja el programa de actuaciones de información y promoción.",
+   "Estar constituido como órgano de gestión de alguna figura de calidad reconocida (DOP, IGP, etc.)."
+  ],
+  "tags": [
+   "agricultura",
+   "alimentación",
+   "promoción",
+   "navarra",
+   "pac",
+   "calidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-25T12:35:09.504Z"
+ },
+ "iaIntentos": 0
+}

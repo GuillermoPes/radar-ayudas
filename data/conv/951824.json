@@ -1,0 +1,77 @@
+{
+ "id": "951824",
+ "slug": "convocatoria-2027-de-ayudas-a-las-entidades-de-gestion-de-las-figuras-de-calidad-951824",
+ "titulo": "Convocatoria 2027 de ayudas a las entidades de gestión de las figuras de calidad agroalimentaria",
+ "organo": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-24",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a su publicación en el BON",
+ "textoFin": "Plazo de solicitud: un mes a partir del día siguiente al de la fecha de publicación en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 650000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951824",
+ "documentos": [
+  {
+   "id": "1583769",
+   "nombre": "Resolución de aprobación de las BBRR_2027_552E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583769"
+  },
+  {
+   "id": "1583768",
+   "nombre": "Resolución de aprobación de las BBRR_2027_552E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583768"
+  }
+ ],
+ "ingestadoEn": "2026-12-25T12:28:10.670Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades de control y certificación para entidades de gestión de figuras de calidad agroalimentaria en Navarra. Está dirigida a entidades de gestión de DOP e IGP y asociaciones de productores, cubriendo hasta el 100% de los gastos elegibles con un límite máximo de 100.000 euros por beneficiaria.",
+  "paraQuien": "Entidades de gestión de Denominaciones de Origen Protegidas e Indicaciones Geográficas Protegidas de Navarra y asociaciones de productores.",
+  "cuantia": "Hasta el 51% con carácter general, pudiendo incrementarse hasta el 76% en determinados supuestos, con un máximo de 100.000 euros por beneficiaria.",
+  "plazo": "Un mes a partir del día siguiente al de la fecha de publicación en el BON.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y de la Seguridad Social.",
+   "Contar con un presupuesto anual inferior a 2,5 millones de euros.",
+   "No incurrir en las prohibiciones previstas en el artículo 13 de la Ley Foral 11/2005, de Subvenciones.",
+   "No haber sido sancionadas o condenadas por prácticas laborales discriminatorias por razón de sexo o género."
+  ],
+  "tags": [
+   "navarra",
+   "agroalimentaria",
+   "dop",
+   "igp",
+   "calidad",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-25T12:35:19.579Z"
+ },
+ "iaIntentos": 0
+}

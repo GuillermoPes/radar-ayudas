@@ -1,0 +1,72 @@
+{
+ "id": "951840",
+ "slug": "convocatoria-2027-ayudas-a-personas-productoras-agroalimentarias-que-951840",
+ "titulo": " Convocatoria 2027 ayudas a personas productoras agroalimentarias que comercialicen en canales cortos en Navarra, acogidas al régimen de minimis",
+ "organo": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-24",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "a partir del día siguiente a la publicación en el BON",
+ "textoFin": "Plazo de solicitudes: un mes a partir del día siguiente a la fecha de publicación en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 105000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bon.navarra.es/es/",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951840",
+ "documentos": [
+  {
+   "id": "1583796",
+   "nombre": "Resolución de aprobación BBRR Ayuda personas productoras en CC 2027_560E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583796"
+  }
+ ],
+ "ingestadoEn": "2026-12-25T12:28:08.030Z",
+ "ia": {
+  "resumen": "Estas ayudas financian actividades orientadas a mejorar la comercialización de productos agroalimentarios propios en canales cortos y directos. Están dirigidas a personas productoras agroalimentarias en Navarra e cubren hasta el 90% de los gastos subvencionables con un máximo de 6.000 euros por beneficiaria.",
+  "paraQuien": "Personas productoras agroalimentarias titulares de explotaciones en Navarra inscritas en el registro correspondiente.",
+  "cuantia": "El 90% de los gastos subvencionables, hasta un máximo de 6.000 euros por beneficiaria.",
+  "plazo": "Un mes a partir del día siguiente a la fecha de publicación en el BON.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro de los Canales Cortos de comercialización agroalimentaria de Navarra.",
+   "Tener prevista la realización de un plan de actuación para el desarrollo de canales cortos o de promoción.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incursas en las prohibiciones para obtener la condición de beneficiaria según la normativa aplicable."
+  ],
+  "tags": [
+   "agroalimentario",
+   "canales cortos",
+   "navarra",
+   "subvencion",
+   "minimis",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-25T12:35:04.038Z"
+ },
+ "iaIntentos": 0
+}
