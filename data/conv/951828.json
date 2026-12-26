@@ -36,7 +36,13 @@
  "urlBases": "https://bon.navarra.es/es/anuncio/-/texto/2025/260/0",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951828",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1583850",
+   "nombre": "RES XXX-2026 def Resolución con anexos BON.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583850"
+  }
+ ],
  "ingestadoEn": "2026-12-25T12:28:09.659Z",
  "ia": {
   "resumen": "Esta convocatoria del Departamento de Educación de la Comunidad Foral de Navarra financia becas de educación especial y ayudas para alumnado con necesidades específicas de apoyo educativo para el curso 2026/2027. Cuenta con un presupuesto total de 585.000 euros bajo la modalidad de concurrencia competitiva.",
