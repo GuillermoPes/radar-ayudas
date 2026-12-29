@@ -112,6 +112,29 @@
   }
  ],
  "ingestadoEn": "2026-12-29T13:48:00.453Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas subvenciones de la Comunidad Autónoma de Extremadura financian la contratación de personas con discapacidad, la adaptación de sus puestos de trabajo y programas de empleo con apoyo. Están dirigidas a autónomos, pymes y entidades sin ánimo de lucro en centros de trabajo extremeños. El presupuesto total asciende a 1.500.000 euros distribuidos en diferentes programas.",
+  "paraQuien": "Autónomos, pymes, asociaciones, fundaciones y entidades sin ánimo de lucro con centros de trabajo en Extremadura.",
+  "cuantia": "1.500.000 euros en total (1.300.000 euros para el Programa I, 50.000 euros para el Programa II y 150.000 euros para el Programa III).",
+  "plazo": "Un año desde la publicación de la convocatoria en el DOE, debiendo solicitarse en el plazo de dos meses desde el inicio de la contratación, adaptación o proyecto.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Disponer de centros de trabajo radicados en la Comunidad Autónoma de Extremadura.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No pertenecer al sector público, salvo excepciones específicas como colegios profesionales o comunidades de regantes.",
+   "Realizar contrataciones que supongan un incremento neto del número de personas trabajadoras indefinidas en la empresa (según programa)."
+  ],
+  "tags": [
+   "empleo",
+   "discapacidad",
+   "extremadura",
+   "autónomos",
+   "pymes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T20:18:00.613Z"
+ },
  "iaIntentos": 0
 }

@@ -49,6 +49,28 @@
   }
  ],
  "ingestadoEn": "2026-12-29T13:48:53.448Z",
- "ia": null,
+ "ia": {
+  "resumen": "Esta convocatoria ofrece premios económicos dirigidos a deportistas de alto nivel, personal técnico y guies con cegueras o deficiencias visuales para reconocer sus logros de la temporada 2026. Financia la mejora de sus condiciones de preparación deportiva con un presupuesto inicial total de 500.000 euros. Está destinada a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Deportistas de alto nivel, personal técnico y guías de deportistas con ceguera o deficiencia visual.",
+  "cuantia": "Varía según el tipo de deporte, los resultados obtenidos y la participación, oscilando entre los 200 y los 12.950 euros.",
+  "plazo": "Desde el día siguiente de la publicación en el Diari Oficial de la Generalitat de Catalunya hasta el 29 de enero de 2027.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Figurar como deportista, técnico o guía de alto nivel con condición política de catalán vigente el día de la publicación.",
+   "Haber participado u obtenido un resultado deportivo en categoría absoluta en Juegos Olímpicos, Paralímpicos, Mundiales o Europeos durante el año 2026.",
+   "Disponer de licencia federativa en vigor en el caso del personal técnico.",
+   "Estar inscrito en el ROPEC o colegiado en el COPLEFC según corresponda para el personal técnico."
+  ],
+  "tags": [
+   "deporte",
+   "premios",
+   "cataluña",
+   "altorendimiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T20:17:35.864Z"
+ },
  "iaIntentos": 0
 }

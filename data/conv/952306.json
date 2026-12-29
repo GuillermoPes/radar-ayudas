@@ -46,6 +46,28 @@
   }
  ],
  "ingestadoEn": "2026-12-29T13:47:42.444Z",
- "ia": null,
+ "ia": {
+  "resumen": "Estas subvenciones financian la restauración y conservación de llagares tradicionales y prensas de sidra o vino en el Principado de Asturias. Van dirigidas a particulares y entidades sin ánimo de lucro propietarias o poseedoras de estos bienes. La cuantía máxima es de 15.000 euros por proyecto, sin superar el 80% del presupuesto subvencionable.",
+  "paraQuien": "Personas físicas y entidades sin ánimo de lucro con domicilio social en el Principado de Asturias.",
+  "cuantia": "Máximo de 15.000 euros y hasta el 80% del presupuesto subvencionable.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio social en el Principado de Asturias y desarrollar la actividad principal en esta comunidad.",
+   "Cumplir con los requisitos establecidos en el artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar un único proyecto por llagar o referencia catastral y obtener al menos 50 puntos en la valoración."
+  ],
+  "tags": [
+   "llagares",
+   "patrimonio",
+   "asturias",
+   "cultura",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T20:17:44.450Z"
+ },
  "iaIntentos": 0
 }
