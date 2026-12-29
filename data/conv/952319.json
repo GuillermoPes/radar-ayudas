@@ -1,0 +1,71 @@
+{
+ "id": "952319",
+ "slug": "convocatoria-2027-de-subvenciones-destinadas-a-dar-soporte-de-tipo-952319",
+ "titulo": "Convocatoria 2027 de subvenciones destinadas a dar soporte de tipo administrativo a las AAVV de Castelldefels y a la FAVC",
+ "organo": "AYUNTAMIENTO DE CASTELLDEFELS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "des de 7 de gener de 2027",
+ "textoFin": "fins al 3 de febrer de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 8000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "BASES ESPECÍFIQUES PER A L’ ATORGAMENT DE SUBVENCIONS PER A LA REALITZACIÓ DE PROJECTES I ACTIVITATS DE L’ÀMBIT DELS SERVEIS A LES PERSONES DE L’AJUNTAMENT DECASTELLDEFELS",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952319",
+ "documentos": [
+  {
+   "id": "1584829",
+   "nombre": "Proposta de resolució Alcaldia.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584829"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:37.441Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Castelldefels financia gastos administrativos y de funcionamiento de asociaciones vecinales y su federación. Se destinan a cubrir costes como material de oficina, equipos informáticos o gestoría con una cuantía máxima general de 500 euros por entidad.",
+  "paraQuien": "Asociaciones vecinales de Castelldefels y su federación debidamente constituidas e inscritas.",
+  "cuantia": "Máximo de 500 euros por entidad beneficiaria, dentro de un presupuesto total de 8.000 euros.",
+  "plazo": "Del 7 de enero al 3 de febrero de 2027.",
+  "finSolicitud": "2027-02-03",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro oficial correspondiente y en el Registro Municipal de Entidades Ciudadanas de Castelldefels.",
+   "Estar al corriente de pago de obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Castelldefels.",
+   "No estar inhabilitada para contratar con la administración pública o para obtener subvenciones.",
+   "Cumplir con el reglamento para el uso de la lengua catalana del Ayuntamiento de Castelldefels."
+  ],
+  "tags": [
+   "ayudas",
+   "asociaciones",
+   "castelldefels",
+   "gastos administrativos",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:04:20.959Z"
+ },
+ "iaIntentos": 0
+}

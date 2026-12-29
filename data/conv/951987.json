@@ -1,0 +1,77 @@
+{
+ "id": "951987",
+ "slug": "convocatoria-de-ayudas-en-colaboracion-en-proyectos-de-apoyo-a-las-victimas-del-951987",
+ "titulo": "Convocatoria de ayudas en colaboración en proyectos de apoyo a las víctimas del terrorismo 2027",
+ "organo": "FUNDACIÓN VÍCTIMAS DEL TERRORISMO",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación del Extracto de la Convocatoria en el BOE",
+ "textoFin": "Un mes a contar desde el día siguiente a la publicación del Extracto de la Convocatoria en el BOE",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/o/2016/12/15/int1959",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951987",
+ "documentos": [
+  {
+   "id": "1584090",
+   "nombre": "Bases Regulad BOE-A-2016-12406.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584090"
+  },
+  {
+   "id": "1584080",
+   "nombre": "CONVOCATORIA AYUDAS EN COLABORACIÓN 2027 DEF_signed.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584080"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:43.441Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de apoyo a las víctimas del terrorismo en áreas de memoria y justicia, asesoramiento jurídico y asistencia social. Está dirigida a entidades sin ánimo de lucro y universidades con un presupuesto total de 300.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, asociaciones, fundaciones e instituciones sin ánimo de lucro y universidades.",
+  "cuantia": "300.000 euros en total para la convocatoria",
+  "plazo": "Un mes a contar desde el día siguiente a la publicación del Extracto de la Convocatoria en el BOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas y debidamente inscritas en el registro administrativo correspondiente.",
+   "Hallarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "Haber justificado adecuadamente las ayudas económicas recibidas con anterioridad de la Fundación Víctimas del Terrorismo.",
+   "Disponer de la estructura y capacidad suficientes para garantizar el cumplimiento de los objetivos."
+  ],
+  "tags": [
+   "víctimas",
+   "terrorismo",
+   "subvención",
+   "memoria",
+   "asistencia",
+   "fundación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:17:08.725Z"
+ },
+ "iaIntentos": 0
+}

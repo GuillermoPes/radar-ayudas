@@ -1,0 +1,83 @@
+{
+ "id": "952305",
+ "slug": "subvenciones-en-regimen-de-concurrencia-competitiva-para-restauracion-de-952305",
+ "titulo": "Subvenciones , en régimen de concurrencia competitiva , para restauración de elementos que forman parte del Patrimonio Cultural de Asturias para particulares e instituciones sin fines de lucro radicados en el Principado de Asturias, para el año 2027",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "dia siguiente de publicación del extrato en BOPA",
+ "textoFin": "10 días hábiles desde el siguiente a la publicac",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES120 - Asturias"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 350000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2016/07/22/2016-07797.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952305",
+ "documentos": [
+  {
+   "id": "1584799",
+   "nombre": "6. Resolucion_Consejeria_Cultura__Politica_Llinguistica_y_Deporte CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584799"
+  },
+  {
+   "id": "1584801",
+   "nombre": "1.2 Modificación Bases reguladoras 04122024.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584801"
+  },
+  {
+   "id": "1584800",
+   "nombre": "1.1 Modificación Bases reguladoras 29072017.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584800"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:43.444Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia obras de conservación, consolidación, restauración o rehabilitación en elementos del Patrimonio Cultural de Asturias que sean Bienes de Interés Cultural o estén en su inventario. Está dirigida a particulares e instituciones sin fines de lucro en Asturias. La cuantía máxima es de hasta 25.000 euros sin superar el 75% del presupuesto subvencionable.",
+  "paraQuien": "Personas físicas o jurídicas e instituciones sin fines de lucro propietarias o poseedoras de bienes del Patrimonio Cultural de Asturias.",
+  "cuantia": "Máximo de 25.000,00 euros y hasta el 75% del presupuesto subvencionable.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser propietario (individual o compartido) o poseedor con autorización de bienes del Patrimonio Cultural de Asturias incluidos en la convocatoria.",
+   "Cumplir los requisitos del artículo 13 de la Ley 38/2003 General de Subvenciones.",
+   "Hallarse al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Obtener una puntuación mínima de 50 puntos en la valoración de los proyectos."
+  ],
+  "tags": [
+   "patrimonio cultural",
+   "restauración",
+   "asturias",
+   "subvención",
+   "bienes de interés cultural"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:05:53.725Z"
+ },
+ "iaIntentos": 0
+}

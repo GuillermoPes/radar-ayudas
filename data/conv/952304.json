@@ -1,0 +1,73 @@
+{
+ "id": "952304",
+ "slug": "subvenciones-en-regimen-de-concurrencia-competitiva-para-apoyo-en-la-952304",
+ "titulo": "Subvenciones en régimen de concurrencia competitiva para apoyo en la financiación de proyectos y actuaciones arqueológicas sobre bienes del Patrimonio Cultural de Asturias, para el año 2027",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "dia siguiente de publicación del extrato en BOPA",
+ "textoFin": "10 días hábiles desde el siguiente a la publicac",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES120 - Asturias"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 120000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2018/04/10/2018-03541.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952304",
+ "documentos": [
+  {
+   "id": "1584798",
+   "nombre": "3. Resolucion_Consejeria_Cultura__Politica_Llinguistica_y_Deporte_firma_Consejero A.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584798"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:44.444Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos y actuaciones arqueológicas sobre bienes del Patrimonio Cultural en Asturias. Está dirigida a personas físicas, jurídicas y centros de investigación. La cuantía máxima es de 25.000 euros por proyecto, sin superar el 80% del presupuesto subvencionable.",
+  "paraQuien": "Personas físicas, jurídicas y centros o instituciones de investigación arqueológica.",
+  "cuantia": "Máximo de 25.000,00 euros y hasta el 80% del presupuesto subvencionable.",
+  "plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Reunir los requisitos para recibir autorización para la ejecución de actividades arqueológicas.",
+   "Cumplir con los requisitos generales del artículo 13 de la Ley General de Subvenciones.",
+   "Contar con la dirección de una persona titular o cotitular del permiso de actuación arqueológica.",
+   "Presentar un proyecto de intervención arqueológica o la referencia de autorización existente."
+  ],
+  "tags": [
+   "arqueologia",
+   "patrimonio",
+   "cultura",
+   "asturias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:06:01.830Z"
+ },
+ "iaIntentos": 0
+}

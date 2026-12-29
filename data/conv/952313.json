@@ -1,0 +1,88 @@
+{
+ "id": "952313",
+ "slug": "convocatoria-de-tramitacion-anticipada-de-las-subvenciones-destinadas-a-fomentar-952313",
+ "titulo": "CONVOCATORIA DE TRAMITACIÓN ANTICIPADA DE LAS SUBVENCIONES DESTINADAS A FOMENTAR LA CREACIÓN DE EMPRESAS EN CASTELLDEFELS PARA LA ANUALIDAD 2027",
+ "organo": "AYUNTAMIENTO DE CASTELLDEFELS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-09-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "46",
+   "nombre": "Comercio al por mayor"
+  },
+  {
+   "codigo": "63",
+   "nombre": "Infraestructura informática, tratamiento de datos, alojamiento de datos y otras actividades de servicios de información"
+  },
+  {
+   "codigo": "56",
+   "nombre": "Servicios de comidas y bebidas"
+  },
+  {
+   "codigo": "64",
+   "nombre": "Servicios financieros, excepto seguros y fondos de pensiones"
+  },
+  {
+   "codigo": "96",
+   "nombre": "Servicios personales"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "BASES ESPECÍFICAS PARA EL OTORGAMIENTO DE SUBVENCIONES PARA LA REALIZACIÓN DE PROYECTOS Y ACTIVIDADES DEL ÁMBITO DE LOS SERVICIOS A LAS PERSONAS DEL AYUNTAMIENTO DE CASTELLDEFELS",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952313",
+ "documentos": [
+  {
+   "id": "1584823",
+   "nombre": "Proposta de resolució Alcaldia.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584823"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:39.445Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Castelldefels financia la creación de empresas y el autoempleo en el municipio para autónomos y pymes que hayan iniciado su actividad entre el 1 de octubre de 2025 y el 30 de septiembre de 2027. La subvención cubre la dotación básica por autónomo y conceptos adicionales como alquiler o diversidad funcional, con un presupuesto total de 100.000 euros.",
+  "paraQuien": "Personas físicas dadas de alta como trabajadoras autónomas (empresarias individuales o autónomas societarias) o sociedades mercantiles que hayan iniciado su actividad recientemente en Castelldefels.",
+  "cuantia": "Dotación básica de 1.000 euros por autónomo, con un máximo de 4.000 euros por sociedad mercantil y 2.100 euros para autónomos con local alquilado y diversidad funcional.",
+  "plazo": "Desde el 7 de enero de 2027 hasta el 30 de septiembre de 2027 o hasta agotar presupuesto.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Haberse dado de alta en el RETA o mutualidad correspondiente entre el 01/10/2025 y el 30/09/2027.",
+   "Tener el domicilio fiscal o un centro de trabajo en el municipio de Castelldefels.",
+   "No haber estado de alta en el RETA o mutualidades en los doce meses anteriores a la fecha del alta.",
+   "Disponer de la licencia municipal de apertura o comunicación previa de actividades cuando sea exigible."
+  ],
+  "tags": [
+   "castelldefels",
+   "autónomos",
+   "emprendimiento",
+   "subvención",
+   "autoempleo",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:53:16.814Z"
+ },
+ "iaIntentos": 0
+}

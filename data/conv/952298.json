@@ -1,0 +1,72 @@
+{
+ "id": "952298",
+ "slug": "subvencion-para-normalizacion-del-asturiano-y-del-gallego-asturiano-o-eonaviego-952298",
+ "titulo": "Subvención para normalización del asturiano y del gallego-asturiano o eonaviego a fundaciones y asociaciones 2027",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DÍA SIGUIENTE A LA PUBLICACIÓN",
+ "textoFin": "20 DÍAS HÁBILES DESDE EL SIGUIENTE A PUBLICACIÓN",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 80000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2023/08/01/2023-06729.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952298",
+ "documentos": [
+  {
+   "id": "1584791",
+   "nombre": "Resolucion_convocatoria_subv._.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584791"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:50.441Z",
+ "ia": {
+  "resumen": "Esta subvención financia proyectos y actividades dirigidos a la normalización del asturiano y del gallego-asturiano o eonaviego. Está destinada a asociaciones y fundaciones sin ánimo de lucro en el Principado de Asturias. Cuenta con un presupuesto total de 80.000 euros, siendo el importe máximo por proyecto de 30.000 euros.",
+  "paraQuien": "Asociaciones y fundaciones sin ánimo de lucro.",
+  "cuantia": "Máximo de 30.000 euros por proyecto, con un presupuesto total de la convocatoria de 80.000 euros.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituida como asociación o fundación sin ánimo de lucro.",
+   "Presentar un proyecto detallado en lengua asturiana, gallego-asturiana o eonaviego.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Alcanzar una puntuación mínima de 50 puntos en los criterios de valoración."
+  ],
+  "tags": [
+   "asturiano",
+   "eonaviego",
+   "cultura",
+   "subvencion",
+   "asturias",
+   "asociaciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:07:42.265Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,68 @@
+{
+ "id": "952256",
+ "slug": "convocatoria-de-las-subvenciones-destinadas-a-fomentar-el-comercio-local-952256",
+ "titulo": "Convocatoria de las subvenciones destinadas a fomentar el comercio local mediante la campaña «Bono Comercio de La Pobla de Vallbona»",
+ "organo": "AYUNTAMIENTO DE POBLA DE VALLBONA, LA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": "2027-02-01",
+ "finSolicitud": "2027-03-12",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 41150,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.lapobladevallbona.es/fileadmin/user_upload/ordenances/castella_ordenances/cast_ordenanzas_generales_y_reglamentos/ordenanza_subvenciones_y_premios_firmado_castellano.pdf",
+ "urlSede": "https://seu.lapobladevallbona.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_HOME&lang=CA",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952256",
+ "documentos": [
+  {
+   "id": "1584721",
+   "nombre": "Certificado_acuerdo_JGL_Convocatoria.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584721"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:05.450Z",
+ "ia": {
+  "resumen": "Ayuda económica destinada a fomentar el comercio local mediante la campaña Bono Comercio de La Pobla de Vallbona, incentivando el consumo en los establecimientos del municipio. Cuenta con un presupuesto total de 41.150 euros gestionado a través de Cámara Valencia.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica para la adquisición de bonos.",
+  "cuantia": "41.150,00 euros",
+  "plazo": "Del 01/02/2027 al 12/03/2027",
+  "finSolicitud": "2027-03-12",
+  "requisitos": [
+   "Adquirir los bonos a través de la plataforma electrónica habilitada al efecto",
+   "Realizar la solicitud por orden de adquisición hasta el agotamiento del crédito presupuestario"
+  ],
+  "tags": [
+   "bono comercio",
+   "comercio local",
+   "valencia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:54:54.870Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,71 @@
+{
+ "id": "951944",
+ "slug": "concesion-de-premios-reina-damas-y-representante-de-los-mayores-2027-951944",
+ "titulo": "Concesión de premios Reina, Damas y Representante de los Mayores 2027",
+ "organo": "AYUNTAMIENTO DE SAN VICENTE DEL RASPEIG/SANT VICENT DEL RASPEIG",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": "2026-12-31",
+ "textoInicio": "A partir del día siguiente de la publicación en el BOP",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 4000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "OTROS INSTRUMENTOS DE AYUDA"
+ ],
+ "urlBases": "http://www.dip-alicante.es/bop2/pdftotal/2015/05/04_83/2015_007763.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951944",
+ "documentos": [
+  {
+   "id": "1584029",
+   "nombre": "Convocatoria_Reina,_Damas_y_Representante_Mayores_2027_-_SEFYCU_7529756.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584029"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:48.439Z",
+ "ia": {
+  "resumen": "Convocatoria de premios en especie para la Reina, Damas de Honor y Representante de los Mayores 2027 del Ayuntamiento de San Vicente del Raspeig. Financia indumentaria y elementos acreditativos a personas mayores seleccionadas por un jurado. El presupuesto total asciende a 4.000 euros.",
+  "paraQuien": "Personas físicas mayores de 60 años empadronadas en San Vicente del Raspeig con al menos 1 año de antigüedad.",
+  "cuantia": "Importe máximo total de 3.361,00 euros en premios en especie más 639,00 euros de IRPF asumido por el ayuntamiento, con un presupuesto total de 4.000 euros.",
+  "plazo": "5 días naturales a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Tener cumplidos los 60 años a fecha 1 de enero de 2027.",
+   "Estar empadronado/a en San Vicente del Raspeig con una antigüedad mínima de 1 año.",
+   "Presentar declaración responsable de estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Aportar fotocopia del DNI, 1 fotografía y breve currículum de la persona aspirante."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "san vicente del raspeig",
+   "mayores",
+   "premios",
+   "alicante"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:01:59.786Z"
+ },
+ "iaIntentos": 0
+}

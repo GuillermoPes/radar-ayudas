@@ -1,0 +1,70 @@
+{
+ "id": "952031",
+ "slug": "subvencion-eclipse-ayto-collado-hermoso-952031",
+ "titulo": "SUBVENCION ECLIPSE. AYTO COLLADO HERMOSO",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": "2026-08-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 2000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.prodestursegovia.es/subvenciones",
+ "urlSede": "https://prodestur.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952031",
+ "documentos": [
+  {
+   "id": "1584195",
+   "nombre": "CONVENIO COLLADO HERMOSO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584195"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:34.443Z",
+ "ia": {
+  "resumen": "Subvención directa destinada al Ayuntamiento de Collado Hermoso para financiar la instalación de sanitarios portátiles y la contratación de actuaciones musicales con motivo del eclipse solar total. Cuenta con un presupuesto total de 2.000 euros aportados por Prodestur Segovia.",
+  "paraQuien": "Ayuntamiento de Collado Hermoso",
+  "cuantia": "2.000 euros",
+  "plazo": "Del 1 de agosto de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social",
+   "Justificar los gastos subvencionables realizados antes del 30 de octubre de 2026",
+   "Cumplir con las medidas de difusión del logotipo de Prodestur Segovia"
+  ],
+  "tags": [
+   "ayuntamiento",
+   "segovia",
+   "eclipse",
+   "turismo",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:59:31.270Z"
+ },
+ "iaIntentos": 0
+}

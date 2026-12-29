@@ -1,0 +1,72 @@
+{
+ "id": "952300",
+ "slug": "subvenciones-para-la-produccion-de-proyectos-audiovisuales-en-asturiano-y-en-952300",
+ "titulo": "Subvenciones  para la producción de proyectos audiovisuales en asturiano y en gallego-asturiano o eonaviego realizados por particulares 2027",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DÍA SIGUIENTE A LA PUBLICACIÓN",
+ "textoFin": "20 DÍAS HÁBILES DESDE EL SIGUIENTE A PUBLICACIÓN",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2024/08/29/2024-07335.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952300",
+ "documentos": [
+  {
+   "id": "1584793",
+   "nombre": "Resolucion_convocatoria 28 dic..pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584793"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:48.440Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a financiar la producción de proyectos audiovisuales en asturiano, gallego-asturiano o eonaviego para su difusión en redes sociales. Está destinada a particulares menores de 30 años no profesionales del sector en Asturias. La cuantía máxima por proyecto es de 6.000 euros dentro de un presupuesto total de 50.000 euros.",
+  "paraQuien": "Personas físicas menores de 30 años empadronadas en Asturias que no se dediquen profesionalmente al sector audiovisual.",
+  "cuantia": "Máximo de 6.000,00 € por proyecto, con una cuantía total máxima de la convocatoria de 50.000,00 €.",
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser persona física menor de 30 años empadronada en algún concejo del Principado de Asturias desde hace al menos seis meses.",
+   "No dedicarse profesionalmente al sector audiovisual.",
+   "Ser titular o disponer de opción de compra de los derechos de propiedad intelectual del proyecto.",
+   "Presentar un dossier del proyecto con los contenidos mínimos exigidos en lengua asturiana, gallego-asturiana o eonaviega."
+  ],
+  "tags": [
+   "audiovisual",
+   "asturiano",
+   "cultura",
+   "subvencion",
+   "asturias",
+   "jovenes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:07:30.432Z"
+ },
+ "iaIntentos": 0
+}

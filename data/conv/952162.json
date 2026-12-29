@@ -1,0 +1,76 @@
+{
+ "id": "952162",
+ "slug": "conv-subv-voluntariado-2027-2028-952162",
+ "titulo": "CONV. SUBV.  VOLUNTARIADO 2027-2028",
+ "organo": "ÁREA DE GOBIERNO DE POLÍTICAS SOCIALES, FAMILIA E IGUALDAD",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DIA SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO DE LA CONVOCATORIA EN EL BOCM",
+ "textoFin": "DIEZ DÍAS HÁBILES CONTADOS DESDE EL SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO DE LA CONVOC.EN EL BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES - ESPAÑA "
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 550000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952162",
+ "documentos": [
+  {
+   "id": "1584528",
+   "nombre": "Anexos a la convocatoria.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584528"
+  },
+  {
+   "id": "1584527",
+   "nombre": "BASES DE LA CONVOCATORIA CONVOCATORIA SUBV.PROYECTOS DE VOLUNTARIADO 2027-2028.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584527"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:15.445Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Madrid financia proyectos de voluntariado desarrollados por entidades y asociaciones sin ánimo de lucro en la ciudad. El presupuesto total asciende a 550.000 euros para apoyar iniciativas sociales y comunitarias.",
+  "paraQuien": "Entidades e instituciones de carácter social sin ánimo de lucro que desarrollen proyectos de voluntariado en la ciudad de Madrid.",
+  "cuantia": "550000 euros",
+  "plazo": "Diez días hábiles contados desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida como entidad sin ánimo de lucro.",
+   "Disponer de sede abierta en el municipio de Madrid con personal permanente.",
+   "Desarrollar el proyecto en el municipio de Madrid para personas beneficiarias residentes en él.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "voluntariado",
+   "madrid",
+   "social",
+   "ayuntamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:12:55.816Z"
+ },
+ "iaIntentos": 0
+}

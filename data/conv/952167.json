@@ -1,0 +1,81 @@
+{
+ "id": "952167",
+ "slug": "convocatoria-tramitacion-anticipada-2027-para-subvenciones-para-el-mantenimiento-952167",
+ "titulo": "Convocatoria tramitación anticipada 2027 para subvenciones para el mantenimiento de la vivienda habitual concurrencia competitiva L1, L2 y L3 (gastos 2026)",
+ "organo": "AYUNTAMIENTO DE MASNOU, EL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "18/01/2027",
+ "textoFin": "16/02/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 180000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anuncio/3604820/aprovacio-definitiva-de-les-bases-reguladores-especifiques-per-a-la-concessio-de-subvencions-per-a-manteniment-de-l-habitatge-habitual-ajuntament-del-masnou",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952167",
+ "documentos": [
+  {
+   "id": "1584523",
+   "nombre": "EDICTO CAST.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584523"
+  },
+  {
+   "id": "1584530",
+   "nombre": "CERTIFICAT JGL 10-12-26.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584530"
+  },
+  {
+   "id": "1584529",
+   "nombre": "EDICTE CAT.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584529"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:14.442Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Masnou financia los gastos de mantenimiento de la vivienda habitual correspondientes al ejercicio 2026, dirigidos a personas físicas y hogares que cumplan los requisitos de renta y residencia. El presupuesto total asciende a 180.000 euros distribuidos en tres líneas para alquiler y pago de hipoteca.",
+  "paraQuien": "Personas físicas y hogares residentes en El Masnou (excluidas personas jurídicas y autónomos en el desarrollo de su actividad económica).",
+  "cuantia": "180.000,00 euros en total (desglosado por líneas: 125.000 € para la Línea 1, 40.000 € para la Línea 2 y 15.000 € para la Línea 3).",
+  "plazo": "Del 18 de enero de 2027 al 16 de febrero de 2027, ambos inclusive.",
+  "finSolicitud": "2027-02-16",
+  "requisitos": [
+   "Estar registrado como residente en el municipio de Masnou y en la dirección para la que se solicita la ayuda durante todo el periodo subvencionable (ejercicio fiscal 2026).",
+   "La unidad del hogar debe tener un ingreso mínimo equivalente al Ingreso Vital Mínimo (IMV) de 2027 y no superar el límite máximo computable basado en el IRSC.",
+   "Estar al corriente de las obligaciones fiscales con el Ayuntamiento de Masnou, AEAT, ATC y TGSS.",
+   "Para las líneas de alquiler, estar al corriente del pago de los alquileres del año 2026 y disponer de contrato en vigor."
+  ],
+  "tags": [
+   "vivienda",
+   "alquiler",
+   "hipoteca",
+   "el masnou",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:12:45.560Z"
+ },
+ "iaIntentos": 0
+}

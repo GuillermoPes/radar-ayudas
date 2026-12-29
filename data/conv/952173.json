@@ -1,0 +1,77 @@
+{
+ "id": "952173",
+ "slug": "fomento-de-instalaciones-de-energia-solar-fotovoltaica-y-microeolica-dirigida-a-952173",
+ "titulo": "fomento de instalaciones de energia solar fotovoltaica y microeólica dirigida a personas a físicas dentro del Programa FEDER 2021-2027",
+ "organo": "DIRECCIÓN GENERAL DE ECONOMÍA CIRCULAR, TRANSICIÓN ENERGÉTICA Y CAMBIO CLIMÁTICO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": "2026-01-27",
+ "finSolicitud": "2027-04-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 2000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://intranet.caib.es/eboibfront/es/2020/11215/635958/ordre-del-conseller-de-transicio-energetica-i-sect",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952173",
+ "documentos": [
+  {
+   "id": "1584554",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584554"
+  },
+  {
+   "id": "1584553",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584553"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:13.452Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia instalaciones de energía solar fotovoltaica, microeólica y sistemas de acumulación de iones de litio en Illes Balears. Está dirigida a personas físicas, incluyendo autónomos con actividad económica en el lugar de la instalación. El presupuesto total asciende a 2.000.000 de euros con cofinanciación FEDER.",
+  "paraQuien": "Personas físicas y autónomos domiciliados en Illes Balears que realicen una instalación de autoconsumo.",
+  "cuantia": "2.000.000 euros de presupuesto total; subvención basada en módulos específicos por kW instalados.",
+  "plazo": "Del 27 de enero de 2027 al 30 de abril de 2027.",
+  "finSolicitud": "2027-04-30",
+  "requisitos": [
+   "Tener domicilio fiscal o la instalación en Illes Balears.",
+   "Estar dado de alta en el Cens d'empresaris, professionals i retenidors en caso de desarrollar actividad económica.",
+   "Instalaciones con una potencia de pic de hasta 5 kWp para fotovoltaica o hasta 5 kW para microeólica.",
+   "Disponer de un sistema de monitoratge de la energía eléctrica producida."
+  ],
+  "tags": [
+   "fotovoltaica",
+   "autoconsumo",
+   "baleares",
+   "feder",
+   "energia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:55:30.618Z"
+ },
+ "iaIntentos": 0
+}

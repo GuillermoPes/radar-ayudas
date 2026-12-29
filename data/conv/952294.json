@@ -1,0 +1,85 @@
+{
+ "id": "952294",
+ "slug": "convocatoria-de-ayudas-individuales-para-la-financiacion-de-los-gastos-de-952294",
+ "titulo": "Convocatoria de ayudas individuales para la financiación de los gastos de transporte con motivo de la realización de estudios postobligatorios.",
+ "organo": "AYUNTAMIENTO DE GODALL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-01",
+ "textoInicio": "A partir de la publicación de la convocatoria",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 5000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190522&anyp=2019&num=04548&v=i",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952294",
+ "documentos": [
+  {
+   "id": "1584785",
+   "nombre": "Decret_castella.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584785"
+  },
+  {
+   "id": "1584787",
+   "nombre": "00_Model sol·licitud.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584787"
+  },
+  {
+   "id": "1584786",
+   "nombre": "DECRET 2026-0040.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584786"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:54.449Z",
+ "ia": {
+  "resumen": "Esta ayuda financia los gastos de transporte para la realización de estudios postobligatorios fuera de Godall. Está dirigida a alumnado empadronado en el municipio y la cuantía varía entre 150 y 300 euros por curso según la distancia del centro educativo.",
+  "paraQuien": "Alumnado empadronado en Godall que curse estudios postobligatorios fuera del municipio.",
+  "cuantia": "Entre 150,00 € y 300,00 € por curso según la distancia (hasta 60 km: 150 €; hasta 250 km: 200 €; más de 250 km: 300 €).",
+  "plazo": "Desde la publicación de la convocatoria hasta el 1 de marzo de 2027.",
+  "finSolicitud": "2027-03-01",
+  "requisitos": [
+   "Estar empadronado en Godall.",
+   "Asistir como alumno a estudios postobligatorios en centros educativos oficiales situados fuera del término municipal de Godall.",
+   "No haber sido sancionado por falsear condiciones ni tener deudas pendientes por reintegro de subvenciones con el Ayuntamiento de Godall."
+  ],
+  "tags": [
+   "educacion",
+   "transporte",
+   "ayuntamiento",
+   "becas",
+   "estudios",
+   "godall"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:53:33.203Z"
+ },
+ "iaIntentos": 0
+}

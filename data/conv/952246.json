@@ -1,0 +1,87 @@
+{
+ "id": "952246",
+ "slug": "resolucion-de-22-de-diciembre-de-2026-del-conseller-de-agricultura-agua-952246",
+ "titulo": "Resolución de 22 de diciembre de 2026, del conseller de Agricultura, Agua, Ganadería y Pesca, por la que publica la línea presupuestaria y el importe máximo para el ejercicio 2027 de la Orden 10/2011, de 24 de marzo, de sacrificio obligatorio.",
+ "organo": "SECRETARÍA AUTONÓMICA DE AGRICULTURA, GANADERÍA Y PESCA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "desde el dia del sacrificio de los animales",
+ "textoFin": "3 meses desde el sacrificio de los animales",
+ "abierto": true,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 420000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/datos/2011/04/05/pdf/2011_3863.pdf",
+ "urlSede": "sede.gva.es/es/proc642",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952246",
+ "documentos": [
+  {
+   "id": "1584705",
+   "nombre": "35-resolución-baremos-sacrificio-2027-21.26._firmado_anonimizado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584705"
+  },
+  {
+   "id": "1584708",
+   "nombre": "extracto--baremos-sacrificio-2027_26-011549_trad-22.12.27_firmado_anonimizado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584708"
+  },
+  {
+   "id": "1584707",
+   "nombre": "extracto-resolución-anticipada-baremos-sacrificio-2027 firmado_anonimizado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584707"
+  },
+  {
+   "id": "1584706",
+   "nombre": "35-resolucion-baremos-sacrificio-2027_26-011548_trad-22.12.26_firmado_anonimizado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584706"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:07.440Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia indemnizaciones por el sacrificio obligatorio de animales sospechosos, enfermos o con riesgo sanitario dentro de las campañas de control y erradicación de enfermedades en la Comunitat Valenciana durante 2027. Está dirigida a pymes y personas físicas que desarrollan actividad económica en el sector agrario. El importe global máximo es de 420.000,00 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector agrario.",
+  "cuantia": "420.000,00 euros.",
+  "plazo": "Desde el día del sacrificio de los animales y hasta 3 meses después del mismo, durante todo el año 2027.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Pertenecer a una Agrupación de Defensa Sanitaria y contar con datos registrados en REGA y RIIA.",
+   "No encontrarse en ninguna de las situaciones prohibidas por la Ley General de Subvenciones.",
+   "Presentar la solicitud de forma telemática en la sede electrónica de la Generalitat con certificado digital."
+  ],
+  "tags": [
+   "ganadería",
+   "sanidad animal",
+   "subvención",
+   "comunitat valenciana",
+   "sacrificio obligatorio",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:55:11.556Z"
+ },
+ "iaIntentos": 0
+}

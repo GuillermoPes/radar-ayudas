@@ -1,0 +1,72 @@
+{
+ "id": "951897",
+ "slug": "convocatoria-del-concurso-i-edicion-premios-talento-y-empleo-951897",
+ "titulo": "CONVOCATORIA DEL CONCURSO I EDICION PREMIOS \"TALENTO Y EMPLEO\"",
+ "organo": "AYUNTAMIENTO DE LEGANÉS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-31",
+ "textoInicio": "10 dias hábiles desde la publicacion de la convocatoria en BOCM",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 17000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.leganes.org",
+ "urlSede": "https://sede.leganes.org",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951897",
+ "documentos": [
+  {
+   "id": "1583917",
+   "nombre": "Resolución Concejales delegados Fiscalizacion .PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583917"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:51.441Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Leganés otorga premios para incentivar la colaboración entre centros de Formación Profesional y empresas locales, reconociendo proyectos innovadores orientados al empleo. El presupuesto total asciende a 17.000 euros distribuidos en varias modalidades para premiar el talento productivo y el empleo local.",
+  "paraQuien": "Centros de Formación Profesional y empresas ubicadas en el municipio de Leganés.",
+  "cuantia": "17.000 euros en total, con premios de hasta 5.000 euros según la modalidad.",
+  "plazo": "10 días hábiles desde la publicación de la convocatoria en el BOCM",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Desarrollar actividad económica o ser centro de Formación Profesional en el municipio de Leganés",
+   "Creación de proyectos innovadores orientados al empleo",
+   "Cumplir con las bases reguladoras de la convocatoria"
+  ],
+  "tags": [
+   "empleo",
+   "innovacion",
+   "formacion profesional",
+   "leganes",
+   "premios"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:02:43.755Z"
+ },
+ "iaIntentos": 0
+}

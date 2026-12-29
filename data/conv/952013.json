@@ -1,0 +1,80 @@
+{
+ "id": "952013",
+ "slug": "ayudas-2026-a-pymes-para-el-fomento-especializado-en-comercio-exterior-s-952013",
+ "titulo": "Ayudas 2026 a PYMES para el fomento especializado en comercio exterior, S/ Resolución de 26 de noviembre de 2026, que las convoca",
+ "organo": "DIRECCIÓN GENERAL DE INTELIGENCIA COMPETITIVA Y COMERCIO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente a su publicación de la convocatoria en DOE",
+ "textoFin": "Cinco meses a contar desde el día siguiente a la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 360000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2023/1110o/23040102.pdf",
+ "urlSede": "https://www.juntaex.es/w/0654923",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952013",
+ "documentos": [
+  {
+   "id": "1584174",
+   "nombre": "Ayudas 2026 a PYMES para el fomento especializado en comercio exterior, S/ Resolución de 26 de noviembre de 2026, que las convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584174"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:39.442Z",
+ "ia": {
+  "resumen": "Estas ayudas financian la contratación indefinida y a jornada completa de técnicos especializados en comercio exterior para PYMES y autónomos en Extremadura. El objetivo es fomentar la inserción laboral de jóvenes desempleados cualificados y apoyar la internacionalización de las empresas extremeñas. La cuantía total es de 30.000 euros abonados en tres anualidades.",
+  "paraQuien": "Pequeñas y medianas empresas y personas físicas con actividad económica en Extremadura.",
+  "cuantia": "30.000 euros en tres anualidades (12.000, 10.000 y 8.000 euros respectivamente para el primer, segundo y tercer año).",
+  "plazo": "Cinco meses a contar desde el día siguiente a la publicación de la convocatoria en el Diario Oficial de Extremadura.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar en Extremadura actividades de transformación, fabricación, construcción, instalación, producción, comercio al por mayor o servicios.",
+   "Contratar de forma indefinida y a jornada completa a un técnico desempleado con titulación universitaria o de FP superior.",
+   "Que la persona contratada acredite nivel B1 o superior en un idioma extranjero y formación o experiencia en comercio exterior.",
+   "Mantener la contratación, la jornada completa y el grupo de cotización durante un periodo mínimo de tres años."
+  ],
+  "tags": [
+   "comercio exterior",
+   "empleo",
+   "extremadura",
+   "pymes",
+   "autónomos",
+   "internacionalización"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:16:09.990Z"
+ },
+ "iaIntentos": 0
+}

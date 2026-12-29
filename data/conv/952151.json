@@ -1,0 +1,72 @@
+{
+ "id": "952151",
+ "slug": "orden-por-la-que-se-establecen-las-bases-reguladoras-de-la-concesion-de-ayudas-952151",
+ "titulo": "ORDEN por la que se establecen las bases reguladoras de la concesión de ayudas para el control del rendimiento lechero a las entidades oficialmente reconocidas para la realización del control lechero en Galicia",
+ "organo": "CONSELLERÍA DEL MEDIO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente al de su publicación en el Diario Oficial de Galicia",
+ "textoFin": "Un mes después de su publicación en el Diario Oficial de Galicia",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 1000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952151",
+ "documentos": [
+  {
+   "id": "1584483",
+   "nombre": "Orde axudas control leiteiro 2027_es_20261228_122455.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584483"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:18.443Z",
+ "ia": {
+  "resumen": "Estas ayudas financian actividades para el control del rendimiento lechero en Galicia destinadas a entidades oficialmente reconocidas y pymes del sector. Cuentan con un presupuesto de 1.000.000 euros para compensar los costes de las pruebas en ganado lechero.",
+  "paraQuien": "Entidades oficialmente reconocidas y pymes dedicadas al control del rendimiento lechero en Galicia.",
+  "cuantia": "Hasta el 70% de los costes subvencionables derivados de la realización de pruebas de rendimiento lechero.",
+  "plazo": "Un mes a contar a partir del día siguiente al de la publicación de esta orden en el Diario Oficial de Galicia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar oficialmente reconocido por la Comunidad Autónoma de Galicia como entidad de control lechero o asociación de criadores.",
+   "Tener la condición de pyme y no encontrarse en situación de empresa en crisis.",
+   "Emplear una base de datos única y común para toda Galicia para procesar la información de los controles.",
+   "Cumplir con los requisitos de la Ley General de Subvenciones y estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ganadería",
+   "leche",
+   "galicia",
+   "subvención",
+   "pyme",
+   "genética"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:13:27.716Z"
+ },
+ "iaIntentos": 0
+}

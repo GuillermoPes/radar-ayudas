@@ -1,0 +1,74 @@
+{
+ "id": "952307",
+ "slug": "subvenciones-en-regimen-de-concurrencia-competitiva-para-restauracion-y-952307",
+ "titulo": "Subvenciones en régimen de concurrencia competitiva , para restauración y conservación de bienes de interés patrimonial existentes en brañas del Principado de Asturias, para el año 2027",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "dia siguiente de publicación del extrato en BOPA",
+ "textoFin": "10 días hábiles desde el siguiente a la publicac",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES120 - Asturias"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 25000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2024/11/06/2024-09339.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952307",
+ "documentos": [
+  {
+   "id": "1584803",
+   "nombre": "2. Resolucion_Consejeria_Cultura__Politica_Llinguistica_y_Deporte_firma_Consejero A.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584803"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:41.453Z",
+ "ia": {
+  "resumen": "Estas ayudas financian la restauración y conservación de bienes de interés patrimonial en brañas de Asturias. Están dirigidas a particulares y entidades sin ánimo de lucro con domicilio social en la comunidad autónoma. La cuantía máxima es de hasta 6.000 euros por beneficiario, sin superar el 80% del presupuesto subvencionable.",
+  "paraQuien": "Particulares y entidades sin ánimo de lucro con domicilio social en el Principado de Asturias.",
+  "cuantia": "Máximo de 6.000,00 euros y hasta el 80% del presupuesto subvencionable.",
+  "plazo": "10 días hábiles contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial del Principado de Asturias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio social en el Principado de Asturias y desarrollar principalmente la actividad en esta Comunidad Autónoma.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Presentar un único proyecto por solicitante con la documentación requerida, incluyendo plano, memoria y reportaje fotográfico.",
+   "Obtener una puntuación mínima de 50 puntos en los criterios de valoración."
+  ],
+  "tags": [
+   "patrimonio",
+   "brañas",
+   "asturias",
+   "restauración",
+   "subvención",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:04:50.047Z"
+ },
+ "iaIntentos": 0
+}

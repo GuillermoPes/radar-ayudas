@@ -1,0 +1,78 @@
+{
+ "id": "952292",
+ "slug": "acuerdo-del-consejo-de-gobierno-insular-de-fecha-22-de-diciembre-de-2026-por-el-952292",
+ "titulo": "Acuerdo del Consejo de Gobierno Insular de fecha 22 de diciembre de 2026 por el que se aprueba la 2 ª convocatoria para el año 2026 de las subvenciones para la adquisición de vehículos eléctricos y estaciones de recarga en la isla de La Gomera.",
+ "organo": "CABILDO INSULAR DE LA GOMERA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día hábil siguiente a la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": "A los 20 días hábiles contados a partir del día siguiente al de la publicación del extracto en BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES706 - La Gomera"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bopsantacruzdetenerife.es/bopsc2/index.php",
+ "urlSede": "https://lagomera.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952292",
+ "documentos": [
+  {
+   "id": "1584781",
+   "nombre": "20261223_Otros_Acuerdo 3 Ses. Ord. Consj. G. Ins. 22.12.2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584781"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:55.450Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Cabildo Insular de La Gomera financia la adquisición de vehículos eléctricos e híbridos y el desarrollo de infraestructuras de recarga. Está dirigida a particulares, autónomos y empresas de la isla con una dotación total de 600.000 euros. Las cuantías varían según la línea, cubriendo hasta el 40% del precio de mercado en vehículos y porcentajes de hasta el 60% en instalaciones.",
+  "paraQuien": "Autónomos, empresas y personas físicas con domicilio o residencia en La Gomera.",
+  "cuantia": "Hasta 12.000 euros para turismos y furgonetas (Línea 1), hasta 30.000 euros para transporte de viajeros (Línea 2) y hasta 1.500 euros por instalación de recarga (Línea 3).",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación del extracto en el BOP de Santa Cruz de Tenerife.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio social y fiscal o residencia habitual en la Isla de La Gomera durante al menos dos años antes de la convocatoria.",
+   "Haber iniciado la actividad económica al menos dos años antes de la publicación.",
+   "Realizar y pagar los gastos subvencionables entre el 1 de enero y el 31 de diciembre de 2026.",
+   "Mantener la titularidad del vehículo adquirido durante un periodo mínimo de cinco años."
+  ],
+  "tags": [
+   "vehiculos electricos",
+   "la gomera",
+   "autonomos",
+   "transporte",
+   "recarga",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:08:55.144Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,71 @@
+{
+ "id": "951984",
+ "slug": "subvencion-feria-naturcyl-campina-segoviana-951984",
+ "titulo": "SUBVENCION FERIA NATURCYL. CAMPIÑA SEGOVIANA",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 467.5,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.prodestursegovia.es/subvenciones",
+ "urlSede": "https://prodestur.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951984",
+ "documentos": [
+  {
+   "id": "1584112",
+   "nombre": "CONVENIO  CAMPIÑA SEGOVIANA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584112"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:44.442Z",
+ "ia": {
+  "resumen": "Esta subvención directa financia parte de los gastos de participación de la Asociación Centro de Iniciativas Turísticas 'Campiña Segoviana' en la Feria Naturcyl 2026. Cubre el 50% del coste del alquiler de un módulo expositivo hasta un importe máximo de 467,50 euros. Está destinada a apoyar la promoción del turismo y el desarrollo local en la provincia de Segovia.",
+  "paraQuien": "Asociación Centro de Iniciativas Turísticas Campiña Segoviana.",
+  "cuantia": "467,50 euros",
+  "plazo": "Hasta el 20 de diciembre de 2026 para la justificación.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener deudas con la Diputación de Segovia.",
+   "Destinar la ayuda a la financiación del alquiler del espacio en la feria Naturcyl 2026 y justificarlo debidamente."
+  ],
+  "tags": [
+   "ayudas",
+   "subvención",
+   "segovia",
+   "turismo",
+   "feria",
+   "naturcyl"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:00:49.253Z"
+ },
+ "iaIntentos": 0
+}

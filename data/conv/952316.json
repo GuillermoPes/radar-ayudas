@@ -1,0 +1,71 @@
+{
+ "id": "952316",
+ "slug": "convocatoria-de-tramitacion-anticipada-de-las-subvenciones-para-proyectos-de-952316",
+ "titulo": "Convocatoria de tramitación anticipada de las subvenciones para proyectos de interés público y social a realizar por entidades sociales, para la anualidad 2027",
+ "organo": "AYUNTAMIENTO DE CASTELLDEFELS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Des del día 7 de enero de 2027",
+ "textoFin": "Hasta el día 5 de febrero de 2025",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anunci/3926683",
+ "urlSede": "https://seu.castelldefels.org/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269001147413227007192&lang=CA",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952316",
+ "documentos": [
+  {
+   "id": "1584826",
+   "nombre": "Decret / Resolució Alcadia CAT.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584826"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:38.441Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Castelldefels destinadas a financiar proyectos de interés público y social realizados por entidades sin ánimo de lucro durante 2027. El presupuesto total asciende a 200.000 euros distribuidos en cuatro líneas de actuación social. Las ayudas cubren parcialmente el coste de los proyectos conforme a los límites de cada línea.",
+  "paraQuien": "Entidades, asociaciones o fundaciones sin ánimo de lucro y legalmente constituidas.",
+  "cuantia": "200.000,00 euros en total, con límites según la línea de actuación (dotaciones individuales máximas entre 10.800 y 34.000 euros).",
+  "plazo": "Del 7 de enero al 5 de febrero de 2027.",
+  "finSolicitud": "2027-02-05",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro oficial correspondiente.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento.",
+   "Disponer de seguro de responsabilidad civil durante la ejecución.",
+   "Realizar el proyecto en Castelldefels y enfocado a su ciudadanía."
+  ],
+  "tags": [
+   "castelldefels",
+   "social",
+   "subvencion",
+   "ayuntamiento",
+   "entidades"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:04:29.217Z"
+ },
+ "iaIntentos": 0
+}

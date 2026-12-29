@@ -1,0 +1,71 @@
+{
+ "id": "952255",
+ "slug": "ayudas-2027-para-financiar-gastos-de-funcionamiento-a-las-comunidades-extremenas-952255",
+ "titulo": "Ayudas 2027 para financiar gastos de funcionamiento a las comunidades extremeñas en el exterior y sus federaciones, según Resolucion de 4 de diciembre de 2026 que la convoca",
+ "organo": "DIRECCIÓN GENERAL DE ASUNTOS EUROPEOS Y ACCIÓN EXTERIOR",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-09-30",
+ "textoInicio": "Día siguiente a publicación convocatoria en DOE",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2025/2110o/25040250.pdf",
+ "urlSede": "https://www.juntaex.es/w/0722725",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952255",
+ "documentos": [
+  {
+   "id": "1584720",
+   "nombre": "Ayudas 2027 para financiar gastos de funcionamiento a las comunidades extremeñas en el exterior y sus federaciones, según Resolucion de 4 de diciembre de 2026 que la convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584720"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:06.442Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos de funcionamiento ordinario de las comunidades extremeñas en el exterior y sus federaciones para el ejercicio 2027. El presupuesto total asciende a 150.000 euros para cubrir costes corrientes de sedes, personal y junta directiva. La cuantía máxima individualizada es de hasta 3.000 euros para comunidades y 3.500 euros para federaciones.",
+  "paraQuien": "Comunidades extremeñas en el exterior y sus federaciones.",
+  "cuantia": "Máximo 3.000 € para comunidades (hasta el 50% de los gastos) y 3.500 € para federaciones (hasta el 70% de los gastos), dentro de un presupuesto total de 150.000 €.",
+  "plazo": "Desde el día siguiente a la publicación en el DOE hasta el 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Estar inscritas en el Registro Oficial de Comunidades Extremeñas en el Exterior.",
+   "Presentar una previsión anual de gastos de funcionamiento por importe mínimo de 500 €.",
+   "Acompañar una memoria de actividades realizadas en el año anterior.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "extremadura",
+   "subvencion",
+   "comunidades",
+   "exterior",
+   "funcionamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:55:01.720Z"
+ },
+ "iaIntentos": 0
+}

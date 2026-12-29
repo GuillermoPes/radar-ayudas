@@ -1,0 +1,71 @@
+{
+ "id": "952290",
+ "slug": "ayudas-a-menores-de-30-anos-desempleados-cheque-formacion-2027-952290",
+ "titulo": "AYUDAS A MENORES DE 30 AÑOS DESEMPLEADOS. CHEQUE FORMACIÓN 2027",
+ "organo": "CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-10",
+ "textoInicio": "DESDE LA FECHA DE MATRÍCULA O RESERVA DE PLAZA",
+ "textoFin": "1 MES DESDE LA MATRICULACIÓN O RESERVA DE PLAZA",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 2250000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2025/07/21/BOCM-20250721-25.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952290",
+ "documentos": [
+  {
+   "id": "1584784",
+   "nombre": "Texto Convocatoria BDNS  ORDEN DC_CHEQUEFORMACION 2027_F_anonim.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584784"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:56.448Z",
+ "ia": {
+  "resumen": "Esta ayuda financia cursos de formación para mejorar la empleabilidad de personas desempleadas menores de 30 años. Se concede de forma directa un importe de hasta 3.000 euros por beneficiario. El presupuesto total de la convocatoria es de 2.250.000 euros.",
+  "paraQuien": "Personas físicas desempleadas menores de 30 años que no desarrollan actividad económica.",
+  "cuantia": "Hasta 3.000 euros.",
+  "plazo": "Desde el 1 de enero de 2027 hasta el 10 de diciembre de 2027, siendo de un mes desde la fecha de matrícula o reserva de plaza.",
+  "finSolicitud": "2027-12-10",
+  "requisitos": [
+   "Estar en situación de desempleo.",
+   "Ser menor de 30 años.",
+   "Realizar un curso de formación que mejore la empleabilidad.",
+   "No desarrollar actividad económica."
+  ],
+  "tags": [
+   "formación",
+   "empleo",
+   "jovenes",
+   "madrid",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:53:36.118Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,73 @@
+{
+ "id": "951881",
+ "slug": "subvenciones-curso-2026-2027-a-pymes-y-entidades-sin-animo-de-lucro-para-951881",
+ "titulo": "Subvenciones curso 2026/2027 a Pymes y entidades sin ánimo de lucro para desarrollar proyectos de Formación Profesional dual intensiva según Resolución 9 de diciembre de 2026.",
+ "organo": "DIRECCIÓN GENERAL DE FORMACIÓN PROFESIONAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "al día siguiente de la publicación en el DOE",
+ "textoFin": "15 días hábiles después a la publicación en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 899000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2025/1820o/25040216.pdf",
+ "urlSede": "https://www.juntaex.es/w/0711424",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951881",
+ "documentos": [
+  {
+   "id": "1583892",
+   "nombre": " Resolución convocatoria subvención dual intensiva para el curso 2026/2027.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583892"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:56.446Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a pymes y entidades sin ánimo de lucro en Extremadura que colaboren en proyectos de formación profesional dual intensiva para el curso 2026/2027. Financia la estancia formativa del alumnado en centros de trabajo mediante una cuantía por hora realizada. El presupuesto total asciende a 899.000 euros.",
+  "paraQuien": "Pequeñas y medianas empresas (pymes) y entidades sin ánimo de lucro.",
+  "cuantia": "5,67 euros por hora de formación realizada por cada alumno en el centro de trabajo.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser pyme o entidad sin ánimo de lucro que participe en proyectos de FP dual intensiva.",
+   "Tener la autorización de la Dirección General de Formación Profesional para régimen intensivo y convenio suscrito.",
+   "Formalizar contrato de formación en alternancia y dar de alta al alumno en la Seguridad Social.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "formacion profesional",
+   "empleo",
+   "extremadura",
+   "pymes",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:18:27.076Z"
+ },
+ "iaIntentos": 0
+}

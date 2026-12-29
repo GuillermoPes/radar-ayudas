@@ -1,0 +1,77 @@
+{
+ "id": "952138",
+ "slug": "foment-de-l-associacionisme-i-el-desenvolupament-de-projectes-de-moviment-vea-952138",
+ "titulo": "FOMENT DE L`ASSOCIACIONISME I EL DESENVOLUPAMENT DE PROJECTES DE MOVIMENT VEÃ?NAL.",
+ "organo": "AYUNTAMIENTO DE REUS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "L`endemà de la publicació al BOPT",
+ "textoFin": "20 dies naturals",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES514 - Tarragona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 48000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://seu.reus.cat/seu/documentPublic/download/3723",
+ "urlSede": "https:/reus.cat/ajuts",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952138",
+ "documentos": [
+  {
+   "id": "1584446",
+   "nombre": "Decret_convocatòria_línia_2_signat.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584446"
+  },
+  {
+   "id": "1584445",
+   "nombre": "DECRETO_CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584445"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:19.440Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos periódicos, de funcionamiento, mantenimiento y mejora de locales sociales de asociaciones de vecinos. El presupuesto máximo asciende a 48.000 euros para apoyar proyectos de interés ciudadano en Reus. Las ayudas se tramitan en régimen de concurrencia competitiva.",
+  "paraQuien": "Asociaciones de vecinos y vecinas que presenten proyectos de funcionamiento, mantenimiento y/o mejora de local social.",
+  "cuantia": "Importe máximo total de 48.000,00 €.",
+  "plazo": "20 días naturales a contar desde el día siguiente de la publicación de l'extracte de la convocatòria al BOP de Tarragona.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una asociación de vecinos y vecinas.",
+   "Presentar proyectos de funcionamiento, mantenimiento y/o mejora de local social con actividades de interés social.",
+   "Cumplir los requisitos establecidos en las Bases de la subvención.",
+   "Presentar la solicitud de manera telemática en la sede electrónica del Ayuntamiento de Reus."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "reus",
+   "vecinos",
+   "subvencion",
+   "local",
+   "asociacionismo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:14:01.269Z"
+ },
+ "iaIntentos": 0
+}

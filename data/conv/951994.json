@@ -1,0 +1,72 @@
+{
+ "id": "951994",
+ "slug": "ayudas-2027-para-equipamiento-a-las-comunidades-extremenas-en-el-exterior-y-sus-951994",
+ "titulo": "Ayudas 2027 para equipamiento a las comunidades extremeñas en el exterior y sus federaciones, según Resolución de 4 de diciembre de 2026 que la convoca",
+ "organo": "DIRECCIÓN GENERAL DE ASUNTOS EUROPEOS Y ACCIÓN EXTERIOR",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al dia siguiente de la publicacion en DOE",
+ "textoFin": "20 dias habiles posteriores a la publicacion en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2025/2110o/25040249.pdf",
+ "urlSede": "https://www.juntaex.es/w/0724225",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951994",
+ "documentos": [
+  {
+   "id": "1584141",
+   "nombre": "Ayudas 2027 para equipamiento a las comunidades extremeñas en el exterior y sus federaciones, según Resolución de 4 de diciembre de 2026 que la convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584141"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:42.450Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a financiar gastos de equipamiento para las comunidades extremeñas en el exterior y sus federaciones. El presupuesto total asciende a 50.000 euros para el ejercicio 2027, con cuantías individuales que van desde los 300 hasta los 2.000 euros.",
+  "paraQuien": "Comunidades extremeñas en el exterior y sus federaciones.",
+  "cuantia": "Desde 300 hasta 2.000 euros por beneficiario.",
+  "plazo": "20 días hábiles posteriores a la publicación en el DOE",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el Registro Oficial de Comunidades Extremeñas en el Exterior.",
+   "Presentar un presupuesto del equipamiento a adquirir con desglose del IVA.",
+   "Que los bienes adquiridos sean inventariables y tengan un precio mínimo individual de 300 euros.",
+   "Destinar los bienes adquiridos al fin concreto durante al menos dos años."
+  ],
+  "tags": [
+   "extremadura",
+   "subvencion",
+   "equipamiento",
+   "comunidades exterior",
+   "ayudas",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:17:03.103Z"
+ },
+ "iaIntentos": 0
+}

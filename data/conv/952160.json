@@ -1,0 +1,82 @@
+{
+ "id": "952160",
+ "slug": "convocatoria-de-subvenciones-dirigidas-a-entidades-para-actividades-952160",
+ "titulo": "Convocatoria de subvenciones dirigidas a entidades para actividades extraescolares en el marco del Plan Educativo de Entorno a Figueres, curso 2026-2027.",
+ "organo": "AYUNTAMIENTO DE FIGUERES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "21/01/2027",
+ "textoFin": "27/01/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES512 - Girona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 70000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://ssl4.ddgi.cat/bopV1/pdf/2018/207/201820709062.pdf",
+ "urlSede": "www.figueres.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952160",
+ "documentos": [
+  {
+   "id": "1584487",
+   "nombre": "Convo castella GEDU 62.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584487"
+  },
+  {
+   "id": "1584496",
+   "nombre": "Solicitud GEDU 62.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584496"
+  },
+  {
+   "id": "1584489",
+   "nombre": "Convo catala GEDU 62.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584489"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:16.442Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Figueres financia actividades extraescolares con fines educativos y sociales organizadas durante el curso escolar 2026-2027. Está dirigida a entidades sin ánimo de lucro y cubre como máximo el 90% del gasto total del proyecto, con una dotación total de 70.000 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro registradas en el Registro de Entidades Municipales del Ayuntamiento de Figueres.",
+  "cuantia": "Máximo del 90% del gasto total del proyecto presentado, dentro de una dotación total de 70.000,00 euros.",
+  "plazo": "Del 21 al 27 de enero de 2027 ambos incluidos.",
+  "finSolicitud": "2027-01-27",
+  "requisitos": [
+   "Estar registrado en el Registro de Entidades Municipales del Ayuntamiento de Figueres.",
+   "Realizar proyectos o actividades sin afán de lucro y con finalidad educativa y social.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social.",
+   "Haber justificado las anteriores subvenciones otorgadas por el ayuntamiento."
+  ],
+  "tags": [
+   "educación",
+   "extraescolares",
+   "figueres",
+   "subvención",
+   "entidades",
+   "girona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:13:17.106Z"
+ },
+ "iaIntentos": 0
+}

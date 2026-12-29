@@ -1,0 +1,72 @@
+{
+ "id": "952048",
+ "slug": "subvencion-2027-para-el-desarrollo-de-programas-de-promocion-del-voluntariado-en-952048",
+ "titulo": "Subvención 2027 para el desarrollo de programas de promoción del voluntariado en la Comunidad Autónoma de Extremadura, Resolución de 2 de diciembre de 2026.",
+ "organo": "DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "a partir del día siguiente a la publicación de la convocatoria",
+ "textoFin": "veinte días hábiles contados a partir del día siguiente al de la publicación de la convoca",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.9",
+   "nombre": "Otras actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://doe.juntaex.es/pdfs/doe/2015/410o/15040027.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952048",
+ "documentos": [
+  {
+   "id": "1584248",
+   "nombre": "Resolución del Secretario General de la Vicepresidencia y Consejería de.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584248"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:28.450Z",
+ "ia": {
+  "resumen": "Esta subvención financia programas de promoción del voluntariado social en Extremadura para el año 2027. Está dirigida a entidades privadas sin ánimo de lucro de carácter social y cuenta con un presupuesto total de 200.000 euros, con una cuantía máxima de 6.000 euros por beneficiaria.",
+  "paraQuien": "Entidades privadas sin ánimo de lucro de carácter social (fundaciones, asociaciones o federaciones) en Extremadura.",
+  "cuantia": "Máximo de 6.000 euros por beneficiaria, dentro de un presupuesto total de 200.000 euros.",
+  "plazo": "Veinte días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el Diario Oficial de Extremadura.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscritas en el registro público competente y en el Registro Unificado de Entidades y Centros de Servicios Sociales de Extremadura.",
+   "Tener sede o delegación en la Comunidad Autónoma de Extremadura.",
+   "Tener contemplado en los estatutos como fines la realización de actividades de promoción del voluntariado.",
+   "Tener suscrita póliza de seguro del personal voluntario durante la vigencia del programa."
+  ],
+  "tags": [
+   "voluntariado",
+   "social",
+   "extremadura",
+   "subvencion",
+   "2027",
+   "tercermector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:14:32.651Z"
+ },
+ "iaIntentos": 0
+}

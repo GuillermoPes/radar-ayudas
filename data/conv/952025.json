@@ -1,0 +1,74 @@
+{
+ "id": "952025",
+ "slug": "ayudas-a-talleres-para-la-transicion-al-vehiculo-electrico-2027-952025",
+ "titulo": "Ayudas a talleres para la transición al vehículo eléctrico 2027",
+ "organo": "DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en BON",
+ "textoFin": "El mismo día en que se produjo la publicación cuatro meses después",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 350000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952025",
+ "documentos": [
+  {
+   "id": "1584208",
+   "nombre": "Resolución BBRR 5600 2027_375E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584208"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:35.450Z",
+ "ia": {
+  "resumen": "Esta ayuda financia inversiones en equipos, herramientas e infraestructuras para adaptar talleres de reparación y centros de tratamiento en Navarra al vehículo eléctrico. Está dirigida a autónomos y empresas del sector con una subvención del 40% de la inversión, hasta un máximo de 30.000 euros por beneficiaria.",
+  "paraQuien": "Talleres de reparación de vehículos y centros autorizados de tratamiento en Navarra.",
+  "cuantia": "El 40% del gasto subvencionable (IVA excluido), con un límite máximo de 30.000 euros por beneficiaria.",
+  "plazo": "Cuatro meses a contar desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el Registro integrado industrial como taller de vehículos o centro autorizado de tratamiento.",
+   "Tener centro de trabajo en Navarra y realizar allí la actuación subvencionable.",
+   "Alcanzar un importe mínimo de 3.000 euros de gasto subvencionable por solicitud.",
+   "Cumplir con la normativa de plazos de pago en operaciones comerciales si procede."
+  ],
+  "tags": [
+   "vehiculo electrico",
+   "talleres",
+   "navarra",
+   "subvencion",
+   "automocion",
+   "transicion energetica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:15:19.038Z"
+ },
+ "iaIntentos": 0
+}

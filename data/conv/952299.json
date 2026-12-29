@@ -1,0 +1,72 @@
+{
+ "id": "952299",
+ "slug": "subvencion-para-normalizacion-del-asturiano-y-del-gallego-asturiano-o-eonaviego-952299",
+ "titulo": "Subvención para normalización del asturiano y del gallego-asturiano o eonaviego a empresas 2027",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DÍA SIGUIENTE A LA PUBLICACIÓN",
+ "textoFin": "20 DÍAS HÁBILES DESDE EL SIGUIENTE A PUBLICACIÓN",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 110000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2023/08/01/2023-06729.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952299",
+ "documentos": [
+  {
+   "id": "1584792",
+   "nombre": "Resolucion_convocatoria_subv. 28 dic..pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584792"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:49.450Z",
+ "ia": {
+  "resumen": "Esta subvención financia proyectos y actividades orientados a la normalización y difusión del asturiano y del gallego-asturiano o eonaviego promovidos por empresas privadas y autónomos. Está destinada a entidades con actividad económica en el Principado de Asturias para cubrir costes de proyectos culturales, lingüísticos o de imagen corporativa. La cuantía total máxima de la convocatoria es de 110.000 euros.",
+  "paraQuien": "Empresas privadas, autónomos y profesionales que desarrollen actividad económica en Asturias.",
+  "cuantia": "Cuantía total máxima de 110.000 euros, siendo el importe máximo por proyecto de 30.000 euros.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el epígrafe correspondiente del IAE y en la Seguridad Social.",
+   "Presentar un proyecto detallado en lengua asturiana o gallego-asturiano/eonaviego.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Obtener una puntuación mínima de 50 puntos en los criterios de valoración."
+  ],
+  "tags": [
+   "asturiano",
+   "eonaviego",
+   "normalizacion",
+   "cultura",
+   "empresas",
+   "asturias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:07:37.813Z"
+ },
+ "iaIntentos": 0
+}

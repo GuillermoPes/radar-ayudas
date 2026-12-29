@@ -1,0 +1,76 @@
+{
+ "id": "951889",
+ "slug": "resolucion-2026-de-de-diciembre-por-la-que-se-aprueba-la-convocatoria-de-951889",
+ "titulo": "Resolución /2026, de ... de diciembre, por la que se aprueba la convocatoria de subvenciones de mejora ambiental del medio nocturno y de contribución a la mitigación del cambio climático en la iluminación exterior para el período 2025-2028.",
+ "organo": "DEPARTAMENT DE TERRITORI, HABITATGE I TRANSICIÓ ECOLÒGICA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": "02 Mesos",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 3600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=971176",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951889",
+ "documentos": [
+  {
+   "id": "1583902",
+   "nombre": "20261222_Convocatoria_TER127_2025-2028_V.Final.CAST_1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583902"
+  },
+  {
+   "id": "1583903",
+   "nombre": "0_20261222_Convocatoria_TER127_2025-2028_V.Final.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583903"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:52.442Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actuaciones de mejora en las instalaciones de iluminación exterior de titularidad pública en Cataluña para prevenir la contaminación lumínica y fomentar la eficiencia energética. Va dirigida a entidades y personas jurídicas determinadas y cuenta con un presupuesto total máximo de 3.600.000 euros distribuidos en varias líneas y anualidades.",
+  "paraQuien": "Personas jurídicas y entidades locales de Cataluña según los requisitos de las bases.",
+  "cuantia": "Hasta 100.000 euros por año y beneficiaria según el caso (95%, 90%, 75% u 80% del coste subvencionable).",
+  "plazo": "Dos meses a contar desde el décimo día hábil siguiente al de la publicación de la Resolución en el Diari Oficial de la Generalitat de Catalunya.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir los requisitos para obtener la condición de beneficiaria establecidos en las bases reguladoras.",
+   "Realizar actuaciones subvencionables de mejora de la iluminación exterior en emplazamientos específicos de Cataluña.",
+   "Presentar una única solicitud para todas las actuaciones de una misma anualidad.",
+   "Justificar un gasto mínimo del 40% del importe subvencionable."
+  ],
+  "tags": [
+   "iluminacion",
+   "medio ambiente",
+   "cataluña",
+   "subvencion",
+   "eficiencia energetica"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:17:55.138Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,74 @@
+{
+ "id": "952000",
+ "slug": "ayudas-a-empresas-para-el-achatarramiento-de-vehiculos-2027-minimis-2023-2831-952000",
+ "titulo": "Ayudas a empresas para el achatarramiento de vehículos 2027. Minimis 2023/2831",
+ "organo": "DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-10-31",
+ "textoInicio": "Desde el día siguiente a la publicación en BON",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 1000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952000",
+ "documentos": [
+  {
+   "id": "1584150",
+   "nombre": "Resolución BBRR 5396 2027_397E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584150"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:41.450Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a empresas y autónomos en Navarra para financiar el achatarramiento de vehículos comerciales de combustión. La cuantía varía desde 1.000 hasta 12.000 euros según la categoría del vehículo. El presupuesto total asciende a 1.000.000 de euros.",
+  "paraQuien": "Personas físicas y jurídicas con actividad económica en Navarra.",
+  "cuantia": "Entre 1.000 y 12.000 euros por vehículo achatarrado según su categoría.",
+  "plazo": "Desde el día siguiente al de la publicación en el Boletín Oficial de Navarra hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Poseer motor de combustión y pertenecer a las categorías M1, M2, M3, N1, N2 o N3.",
+   "Haber ostentado la titularidad del vehículo al menos durante los doce meses anteriores al achatarramiento.",
+   "El vehículo debe estar domiciliado en Navarra y contar con la ITV en vigor.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la normativa aplicable."
+  ],
+  "tags": [
+   "achatarramiento",
+   "vehículos",
+   "navarra",
+   "transporte",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:59:50.465Z"
+ },
+ "iaIntentos": 0
+}

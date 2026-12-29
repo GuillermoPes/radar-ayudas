@@ -1,0 +1,81 @@
+{
+ "id": "952303",
+ "slug": "subvenciones-en-regimen-de-concurrencia-competitiva-para-la-difusion-estudio-y-952303",
+ "titulo": "Subvenciones en régimen de concurrencia competitiva, para la difusión, estudio y fomento del valor del Patrimonio Cultural de Asturias, para el año 2027",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "dia siguiente de publicación del extrato en BOPA",
+ "textoFin": "10 días hábiles desde el siguiente a la publicac",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES120 - Asturias"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 140000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2021/08/20/2021-07888.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952303",
+ "documentos": [
+  {
+   "id": "1584797",
+   "nombre": "2. Modificación BBRR BOPA 6-7-2022.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584797"
+  },
+  {
+   "id": "1584796",
+   "nombre": "4. Resolucion_Consejeria_Cultura__Politica_Llinguistica_y_Deporte_firma_Consejero  CONVOCATORIA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584796"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:45.508Z",
+ "ia": {
+  "resumen": "Subvenciones en régimen de concurrencia competitiva destinadas a financiar proyectos para la difusión, estudio y fomento del patrimonio cultural material e inmaterial de Asturias. Van dirigidas a PYMEs, profesionales, autónomos y entidades sin ánimo de lucro que desarrollen su actividad en la comunidad. La cuantía máxima por proyecto asciende a 6.000 euros.",
+  "paraQuien": "PYMEs, autónomos, profesionales y entidades con domicilio social o particular en Asturias.",
+  "cuantia": "Hasta un máximo de 6.000 euros por proyecto, cubriendo hasta el 100% del presupuesto.",
+  "plazo": "10 días hábiles desde el siguiente a la publicación del extracto en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio social o particular en el Principado de Asturias y desarrollar la actividad principalmente en esta comunidad.",
+   "Presentar un proyecto coherente de difusión, estudio o fomento del patrimonio cultural material o inmaterial asturiano.",
+   "Obtener una puntuación mínima de 50 puntos en los criterios de valoración de la convocatoria.",
+   "No encontrarse en ninguna de las circunstancias del artículo 13.2 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "cultura",
+   "asturias",
+   "patrimonio",
+   "subvencion",
+   "autonomos",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:06:07.231Z"
+ },
+ "iaIntentos": 0
+}

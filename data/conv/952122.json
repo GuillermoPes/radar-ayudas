@@ -1,0 +1,85 @@
+{
+ "id": "952122",
+ "slug": "convocatoria-de-ayudass-municipales-al-transporte-universitario-curso-2025-2026-952122",
+ "titulo": "CONVOCATORIA DE AYUDASS MUNICIPALES AL TRANSPORTE UNIVERSITARIO. CURSO 2025/2026.",
+ "organo": "AYUNTAMIENTO DE GRANJA DE ROCAMORA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a partir de la publicación del extracto en el BOP",
+ "textoFin": "10 días hábiles",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES521 - Alicante / Alacant"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 2000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://granjaderocamora.sedelectronica.es",
+ "urlSede": "https://granjaderocamora.sedelectronica.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952122",
+ "documentos": [
+  {
+   "id": "1584344",
+   "nombre": "ANEXO I - SOLICITUD DE AYUDA AL TRANSPORTE PARA ESTUDIANTES ? CURSO 2025-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584344"
+  },
+  {
+   "id": "1584345",
+   "nombre": "ANEXO II - DECLARACIÓN RESPONSABLE.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584345"
+  },
+  {
+   "id": "1584336",
+   "nombre": "Base transporte universitario. Curso 2025-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584336"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:20.451Z",
+ "ia": {
+  "resumen": "Ayuda municipal destinada a financiar parcialmente los gastos de transporte para estudiantes desplazados fuera del término municipal de Granja de Rocamora durante el curso 2025-2026. Está dirigida a personas físicas que no desarrollan actividad económica y cuenta con un presupuesto total de 2.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y cursan estudios fuera del municipio.",
+  "cuantia": "Presupuesto total de la convocatoria: 2.000 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación del extracto en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en Granja de Rocamora.",
+   "Estar matriculado en enseñanzas oficiales para el curso 2025-2026 fuera del municipio.",
+   "Presentar la solicitud junto con el resguardo de matrícula y los justificantes de gastos de transporte.",
+   "No desarrollar actividad económica."
+  ],
+  "tags": [
+   "transporte",
+   "estudiantes",
+   "ayuda municipal",
+   "granja de rocamora",
+   "curso 2025-2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:14:06.106Z"
+ },
+ "iaIntentos": 0
+}

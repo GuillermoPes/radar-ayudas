@@ -1,0 +1,72 @@
+{
+ "id": "952267",
+ "slug": "subv-2027-para-el-empleo-con-apoyo-a-personas-con-discapacidad-prog-iii-s-952267",
+ "titulo": "Subv 2027 para el empleo con apoyo a personas con discapacidad (Prog III) , s/Resolución de 17 de diciembre de 2026 que las convoca",
+ "organo": "SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a la publicacion de la convocatoria en el DOE",
+ "textoFin": "Un año desde la publicación de la convocatoria en el DOE",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2024/1820o/24040160.pdf",
+ "urlSede": "www.juntaex.es/w/0692024",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952267",
+ "documentos": [
+  {
+   "id": "1584735",
+   "nombre": "Subv 2027 para el empleo con apoyo a personas con discapacidad (Prog III) , s/Resolución de 17 de diciembre de 2026 que las convoca.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584735"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:58.452Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a fomentar la integración laboral de personas con discapacidad en el mercado ordinario de trabajo en Extremadura, a través de tres programas específicos para contratación, adaptación de puestos y empleo con apoyo. Va dirigida a empresas privadas, autónomos y entidades sin ánimo de lucro con centros de trabajo en la región. El presupuesto total de la convocatoria asciende a 1.500.000 euros.",
+  "paraQuien": "Autónomos, empresas privadas, profesionales colegiados, asociaciones y fundaciones con centros de trabajo en Extremadura.",
+  "cuantia": "1.500.000 euros en total, distribuidos entre contratación (1.300.000 €), adaptación de puestos (50.000 €) y empleo con apoyo (150.000 €).",
+  "plazo": "Un año desde la publicación de la convocatoria en el DOE, debiendo solicitarse en un plazo de dos meses desde el inicio de la contratación, adaptación o proyecto.",
+  "finSolicitud": "2027-12-28",
+  "requisitos": [
+   "Disponer de centro de trabajo en las provincias de Badajoz o Cáceres.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Realizar contrataciones que supongan un incremento neto del empleo indefinido, según proceda.",
+   "Cumplir con la obligación de reserva del 2% de puestos para trabajadores con discapacidad cuando proceda."
+  ],
+  "tags": [
+   "discapacidad",
+   "empleo",
+   "extremadura",
+   "autónomos",
+   "subvención",
+   "contratación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:09:04.479Z"
+ },
+ "iaIntentos": 0
+}

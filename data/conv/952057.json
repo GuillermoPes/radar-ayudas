@@ -1,0 +1,76 @@
+{
+ "id": "952057",
+ "slug": "decreto-foral-121-2026-de-17-diciembre-de-la-dfb-por-el-que-se-aprueban-las-952057",
+ "titulo": "Decreto Foral 121/2026 de 17 diciembre de la DFB por el que se aprueban las bases reguladoras y la convocatoria pública de subvenciones para proyectos de las entidades locales que contribuyan a hacer de Bizkaia un territorio para todas las edades en 2027.",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-04-12",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 250000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://WWW.BIZKAIA.EUS/ES/BOB",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952057",
+ "documentos": [
+  {
+   "id": "1584280",
+   "nombre": "BTE 2027 BASES VF.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584280"
+  },
+  {
+   "id": "1584279",
+   "nombre": "BTE 2027 BASES VF.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584279"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:25.441Z",
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Foral de Bizkaia financia proyectos de entidades locales para implantar el Proyecto de Ciudades Amigables con las Personas Mayores en 2027. Está dirigida a ayuntamientos, mancomunidades y consorcios del territorio y cuenta con un presupuesto total de 250.000 euros para fomentar el envejecimiento activo.",
+  "paraQuien": "Ayuntamientos, mancomunidades y consorcios municipales de Bizkaia.",
+  "cuantia": "Hasta 14.000 euros según el tipo de gasto y tramo de población.",
+  "plazo": "Desde las 00:00h del 11 de enero de 2027 hasta las 13:30h del día 12 de abril de 2027.",
+  "finSolicitud": "2027-04-12",
+  "requisitos": [
+   "Estar adherido o haber solicitado la adhesión a la Red Euskadi Lagunkoia y a la Red Mundial de Ciudades Amigables de la OMS.",
+   "Acordar iniciar o haber iniciado la implantación del Proyecto de la OMS en su ámbito territorial.",
+   "Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incurso en prohibiciones para ser beneficiario según la normativa aplicable."
+  ],
+  "tags": [
+   "bizkaia",
+   "personas mayores",
+   "ciudades amigables",
+   "entidades locales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:56:59.788Z"
+ },
+ "iaIntentos": 0
+}

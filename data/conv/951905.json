@@ -1,0 +1,70 @@
+{
+ "id": "951905",
+ "slug": "convocatoria-2027-ayudas-para-gastos-corrientes-a-mancomunidades-951905",
+ "titulo": "Convocatoria 2027 Ayudas para gastos corrientes a Mancomunidades",
+ "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DESDE EL DÍA SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "textoFin": "15 DÍAS HÁBILES",
+ "abierto": true,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.2",
+   "nombre": "Prestación de servicios a la comunidad en general"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 500000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2022/06/08/BOCM-20220608-18.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951905",
+ "documentos": [
+  {
+   "id": "1583935",
+   "nombre": "Texto Convocatoria BDNS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583935"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:50.442Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia los gastos corrientes de gestión y el mantenimiento de un Secretario-Interventor a jornada completa en las mancomunidades de municipios de la Comunidad de Madrid. El presupuesto total asciende a 500.000 euros para el año 2027.",
+  "paraQuien": "Mancomunidades de municipios de la Comunidad de Madrid legalmente constituidas.",
+  "cuantia": "Ayuda básica de 5.000 euros por mancomunidad y 10.000 euros por el servicio de Secretario-Interventor, más un complemento variable, con un límite máximo de 20.000 euros por mancomunidad.",
+  "plazo": "15 días hábiles a partir del día siguiente al de la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas como mancomunidad de municipios en la Comunidad de Madrid.",
+   "Estar al corriente de las obligaciones con la Seguridad Social y tributarias.",
+   "No tener deudas en periodo ejecutivo con la Comunidad de Madrid."
+  ],
+  "tags": [
+   "mancomunidades",
+   "gastos corrientes",
+   "comunidad de madrid",
+   "ayuntamientos",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:02:23.432Z"
+ },
+ "iaIntentos": 0
+}

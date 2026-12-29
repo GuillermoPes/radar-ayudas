@@ -1,0 +1,72 @@
+{
+ "id": "951882",
+ "slug": "ayudas-2027-destinadas-a-la-produccion-de-cortometrajes-de-la-comunidad-autonoma-951882",
+ "titulo": "Ayudas 2027 destinadas a la producción de cortometrajes de la Comunidad Autónoma de Extremadura, según resolución de 11 de diciembre de 2026 que las convoca.",
+ "organo": "SECRETARÍA GENERAL DE CULTURA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DESDE EL DÍA SIGUIENTE A LA PUBLICACIÓN DE LA CONVOCATORIA",
+ "textoFin": "15 DÍAS HÁBILES SIGUIENTE A SU PUBLICACIÓN",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "59.1",
+   "nombre": "Actividades cinematográficas, de vídeo y de programas de televisión"
+  }
+ ],
+ "regiones": [
+  "ES43 - EXTREMADURA"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 110000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://doe.juntaex.es/pdfs/doe/2024/2450o/24040263.pdf",
+ "urlSede": "https://www.juntaex.es/w/0637122",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951882",
+ "documentos": [
+  {
+   "id": "1583895",
+   "nombre": "Ayudas 2027 destinadas a la producción de cortometrajes de la Comunidad Autónoma de Extremadura, según resolución de 11 de diciembre de 2026, que las convoca_.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583895"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:55.451Z",
+ "ia": {
+  "resumen": "Esta ayuda financia los gastos generados en la producción de nuevos cortometrajes en Extremadura para proteger y promover la diversidad cultural. Está dirigida a empresas audiovisuales y autónomos independientes. La cuantía máxima es de 20.000 euros por proyecto.",
+  "paraQuien": "Empresas audiovisuales independientes y autónomos con actividad en el sector cinematográfico.",
+  "cuantia": "Máximo 20.000 euros por proyecto y beneficiario (presupuesto total de la convocatoria de 110.000 euros).",
+  "plazo": "15 días hábiles siguientes a la publicación de la convocatoria en el DOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en la actividad económica correspondiente antes de la fecha de publicación.",
+   "Estar inscrito en la sección primera del Registro de Empresas Cinematográficas y Audiovisuales del ICAA.",
+   "Realizar una inversión en Extremadura de al menos el 100% de la ayuda concedida.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cine",
+   "cortometrajes",
+   "extremadura",
+   "audiovisual",
+   "cultura",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:18:21.889Z"
+ },
+ "iaIntentos": 0
+}

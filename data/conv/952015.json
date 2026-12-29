@@ -1,0 +1,97 @@
+{
+ "id": "952015",
+ "slug": "convocatoria-colonias-felinas-ayuntamientos-952015",
+ "titulo": "CONVOCATORIA COLONIAS FELINAS AYUNTAMIENTOS",
+ "organo": "DIPUTACIÓN PROVINCIAL DE LEÓN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "primer dia habil siguiente publicación extracto BOP",
+ "textoFin": "20 días hábiles",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES413 - León"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://transparencia.dipuleon.es/export/sites/transparencia/.galleries/Normativa/Ordenanzas-y-Reglamentos/Subvenciones/Ordenanza-General-de-Subvenciones.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952015",
+ "documentos": [
+  {
+   "id": "1584178",
+   "nombre": "BASES.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584178"
+  },
+  {
+   "id": "1584179",
+   "nombre": "ANEXO_I.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584179"
+  },
+  {
+   "id": "1584180",
+   "nombre": "ANEXO_II.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584180"
+  },
+  {
+   "id": "1584181",
+   "nombre": "ANEXO_III.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584181"
+  },
+  {
+   "id": "1584183",
+   "nombre": "Certif._22._Pleno_25_nov._2026._Convocatoria_y_bases_subvs._gestión_y_control_colonias_felinas_2026__-_SEFYCU_7477898.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584183"
+  },
+  {
+   "id": "1584182",
+   "nombre": "ANEXO_IV.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584182"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:38.449Z",
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Provincial de León financia los gastos derivados de la ejecución del Programa de gestión de Colonias Felinas en ayuntamientos. Está dirigida a municipios de menos de 20.000 habitantes y cubre el 90% del presupuesto con un límite máximo de 5.000 euros por entidad.",
+  "paraQuien": "Ayuntamientos de la provincia de León de menos de 20.000 habitantes.",
+  "cuantia": "El 90% del presupuesto presentado con un límite máximo de 5.000 euros por ayuntamiento.",
+  "plazo": "20 días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser un ayuntamiento de la provincia de León con menos de 20.000 habitantes.",
+   "Tener implantado el Programa de gestión de Colonias Felinas antes de la finalización del plazo de presentación de solicitudes.",
+   "Presentar una memoria descriptiva de las actuaciones y el presupuesto desglosado.",
+   "Realizar la solicitud por vía electrónica en la sede de la Diputación con certificado o DNI electrónico."
+  ],
+  "tags": [
+   "ayuntamientos",
+   "leon",
+   "colonias felinas",
+   "animales",
+   "subvencion",
+   "diputacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:15:42.180Z"
+ },
+ "iaIntentos": 0
+}

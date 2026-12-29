@@ -1,0 +1,77 @@
+{
+ "id": "952046",
+ "slug": "resolucion-de-otorgamiento-de-una-subvencion-nominativa-a-favor-de-la-952046",
+ "titulo": "Resolución de otorgamiento de una subvención nominativa a favor de la Universidad de La Laguna destinada a la financiación del proyecto «Cátedra de ciclos de vida y personas mayores» ejercicio 2026",
+ "organo": "CABILDO INSULAR DE TENERIFE",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir de la presentación se su solicitud",
+ "textoFin": "Finalización de solicitud",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES709 - Tenerife"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 30000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://transparencia.tenerife.es/",
+ "urlSede": "https://transparencia.tenerife.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952046",
+ "documentos": [
+  {
+   "id": "1584245",
+   "nombre": "10 R0000143304 Resolución ULL Cátedra Mayor.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584245"
+  },
+  {
+   "id": "1584244",
+   "nombre": "10 R0000143304 Resolución ULL Cátedra Mayor.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584244"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:30.439Z",
+ "ia": {
+  "resumen": "Subvención nominativa destinada a financiar el proyecto Cátedra de ciclos de vida y personas mayores de la Universidad de La Laguna. Financia actividades formativas, de investigación y de difusión sobre el envejecimiento activo. Su importe asciende a 30.000 euros.",
+  "paraQuien": "Universidad de La Laguna",
+  "cuantia": "30.000,00 euros",
+  "plazo": "Del 1 de enero al 31 de diciembre de 2027",
+  "finSolicitud": null,
+  "requisitos": [
+   "Formar parte del Presupuesto del Cabildo Insular de Tenerife como subvención nominativa",
+   "Realizar actividades de fomento de interés social sobre ciclos de vida y personas mayores",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social",
+   "Cumplir con las obligaciones de publicidad y difusión de la ayuda"
+  ],
+  "tags": [
+   "subvención",
+   "tenerife",
+   "universidad",
+   "personas mayores",
+   "investigación",
+   "formación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:14:57.835Z"
+ },
+ "iaIntentos": 0
+}

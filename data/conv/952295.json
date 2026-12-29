@@ -1,0 +1,72 @@
+{
+ "id": "952295",
+ "slug": "ayudas-para-la-prestacion-de-sevicios-de-sustitucion-a-pequenas-y-medianas-952295",
+ "titulo": "AYUDAS PARA LA PRESTACIÓN DE SEVICIOS DE SUSTITUCION A PEQUEÑAS Y MEDIANAS EXPLOTACINOES AGRARIAS DEL PRINCIPADO DE ASTURIAS 2027",
+ "organo": "CONSEJERÍA DE MEDIO RURAL Y POLÍTICA AGRARIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la public. extracto",
+ "textoFin": "15 días hábiles siguientes al de la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2024/02/19/2024-01329.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952295",
+ "documentos": [
+  {
+   "id": "1584788",
+   "nombre": "Resolucion_convocatoria_de_ayudas_sustitucion_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584788"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:53.452Z",
+ "ia": {
+  "resumen": "Estas ayudas financian los servicios de sustitución en pequeñas y medianas explotaciones agrarias del Principado de Asturias durante 2027. Van dirigidas a cooperativas agrarias y sociedades agrarias de transformación. Cuentan con un presupuesto de 600.000 euros.",
+  "paraQuien": "Cooperativas agrarias y sociedades agrarias de transformación en el Principado de Asturias.",
+  "cuantia": "Límite máximo de 20 euros por hora.",
+  "plazo": "15 días hábiles contados desde el día siguiente al de la publicación del extracto de la Resolución en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la seguridad social.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones.",
+   "Prestar servicios de sustitución a pequeñas y medianas explotaciones agrarias en Asturias.",
+   "Presentar la solicitud junto con la documentación requerida por vía electrónica."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "asturias",
+   "cooperativas",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:08:08.706Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "952302",
+ "slug": "subvenciones-en-regimen-de-concurrencia-competitiva-para-proyectos-de-cultura-952302",
+ "titulo": "Subvenciones, en régimen de concurrencia competitiva, para proyectos de cultura tradicional en lengua asturiana o en gallego-asturiano o eonaviego promovidos por EELL",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DÍA SIGUIENTE A LA PUBLICACIÓN",
+ "textoFin": "15 DÍAS HÁBILES DESDE EL SIGUIENTE A PUBLICACIÓN",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2026/07/30/2026-06259.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952302",
+ "documentos": [
+  {
+   "id": "1584795",
+   "nombre": "Resolucion_convocatoria 28 dic.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584795"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:46.453Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones en régimen de concurrencia competitiva destinada a financiar proyectos de cultura tradicional en lengua asturiana, gallego-asturiano o eonaviego promovidos por entidades locales del Principado de Asturias. El presupuesto total asciende a 100.000 euros para apoyar iniciativas de difusión, recuperación y preservación cultural.",
+  "paraQuien": "Entidades locales y sus organismos autónomos locales ubicados en el Principado de Asturias.",
+  "cuantia": "Importe máximo subvencionable por proyecto de 15.000,00 euros, pudiendo financiar hasta el 90% del presupuesto aprobado.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Pertenecer a una entidad local u organismo autónomo local del Principado de Asturias.",
+   "Presentar un proyecto redactado en lengua asturiana o eonaviego sobre actividades de cultura tradicional.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "Presentar una solicitud por cada proyecto con un límite máximo de dos proyectos por entidad."
+  ],
+  "tags": [
+   "cultura tradicional",
+   "asturiano",
+   "eonaviego",
+   "entidades locales",
+   "asturias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:06:15.322Z"
+ },
+ "iaIntentos": 0
+}

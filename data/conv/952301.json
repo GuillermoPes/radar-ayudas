@@ -1,0 +1,72 @@
+{
+ "id": "952301",
+ "slug": "subvenciones-en-regimen-de-concurrencia-competitiva-para-proyectos-de-cultura-952301",
+ "titulo": "Subvenciones, en régimen de concurrencia competitiva, para proyectos de cultura tradicional en lengua asturiana o en gallego-asturiano o eonaviego promovidos por entidades sin ánimo de lucro",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DÍA SIGUIENTE A LA PUBLICACIÓN",
+ "textoFin": "20 DÍAS HÁBILES DESDE EL SIGUIENTE A PUBLICACIÓN",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2026/07/30/2026-06259.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952301",
+ "documentos": [
+  {
+   "id": "1584794",
+   "nombre": "Resolucion_convocatoria 28 dic.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584794"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:47.443Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos que promueven la difusión y recuperación de la cultura tradicional asturiana realizados en lengua asturiana, gallego-asturiano o eonaviego. Está dirigida a entidades sin ánimo de lucro en Asturias y cubre hasta el 90% del presupuesto aprobado del proyecto. El importe máximo subvencionable por proyecto es de 6.010,00 euros.",
+  "paraQuien": "Entidades sin ánimo de lucro con domicilio o sede en el Principado de Asturias.",
+  "cuantia": "Hasta 6.010,00 euros por proyecto, cubriendo un máximo del 90% del presupuesto aprobado.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro público correspondiente con domicilio o sede en Asturias.",
+   "Presentar un proyecto detallado en lengua asturiana o eonaviego sobre actividades culturales tradicionales.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social, así como sin deudas con la Hacienda del Principado de Asturias.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario previstas en la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "cultura tradicional",
+   "lengua asturiana",
+   "eonaviego",
+   "subvenciones asturias",
+   "entidades sin animo de lucro",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:07:03.238Z"
+ },
+ "iaIntentos": 0
+}

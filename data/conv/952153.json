@@ -1,0 +1,71 @@
+{
+ "id": "952153",
+ "slug": "subvenciones-a-la-produccion-de-uva-en-el-municipio-de-arafo-para-la-obtencion-952153",
+ "titulo": "Subvenciones a la producción de uva en el municipio de Arafo para la obtención de uva de calidad amparado por la Denominación de Origen Valle de Güímar y/o por la Denominación de Origen Protegida “Islas Canarias”: Concesión definitiva",
+ "organo": "AYUNTAMIENTO DE ARAFO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente a la publicación de la convocatoria en el BOP de Santa Cruz de Tenerife",
+ "textoFin": "UN MES desde el inicio",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES709 - Tenerife"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 15000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.arafo.es/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952153",
+ "documentos": [
+  {
+   "id": "1584475",
+   "nombre": "Anuncio publicación concesión definitiva ayudas.-.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584475"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:17.483Z",
+ "ia": {
+  "resumen": "Estas ayudas financian la producción de uva de calidad en el municipio de Arafo, amparada por denominaciones de origen protegidas. Van dirigidas a PYMEs y personas físicas que desarrollan actividad económica en el sector agrícola. El presupuesto total asciende a 15.000 euros distribuidos entre los beneficiarios definitivos.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica agrícola en Arafo.",
+  "cuantia": "Variable según el número de kilogramos de uva producidos por cada beneficiario, con un presupuesto total de 15.000 euros.",
+  "plazo": "Un mes desde el inicio de la convocatoria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Dedicarse a la producción de uva en el municipio de Arafo.",
+   "Contar con uva de calidad amparada por la D.O. Valle de Güímar y/o D.O.P. Islas Canarias.",
+   "Cumplir con los requisitos formales y materiales exigidos en las bases reguladoras.",
+   "No encontrarse en ninguna de las causas de exclusión de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "agricultura",
+   "uva",
+   "arafo",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:13:22.318Z"
+ },
+ "iaIntentos": 0
+}

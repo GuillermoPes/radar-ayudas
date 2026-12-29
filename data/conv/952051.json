@@ -1,0 +1,71 @@
+{
+ "id": "952051",
+ "slug": "subvencion-eclipse-ayto-otero-de-herreros-952051",
+ "titulo": "SUBVENCION ECLIPSE. AYTO OTERO DE HERREROS",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": "2026-08-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "P",
+   "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 1316.7,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.prodestursegovia.es/subvenciones",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952051",
+ "documentos": [
+  {
+   "id": "1584265",
+   "nombre": "CONVENIO OTERO DE HERREROS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584265"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:27.456Z",
+ "ia": {
+  "resumen": "Esta subvención de concesión directa financia al Ayuntamiento de Otero de Herreros para cubrir los gastos de alquiler de sanitarios portátiles y la contratación de actuaciones musicales o de animación con motivo del eclipse solar total del 12 de agosto de 2026. La cuantía total asignada es de 1.316,70 euros.",
+  "paraQuien": "Ayuntamiento de Otero de Herreros.",
+  "cuantia": "1.316,70 euros.",
+  "plazo": "Del 01/08/2026 al 31/12/2026.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica (específicamente el Ayuntamiento beneficiario).",
+   "Destinar la ayuda a la financiación de sanitarios portátiles y animación para el eclipse de 2026.",
+   "Hallarse al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Justificar adecuadamente la aplicación de los fondos recibidos."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "segovia",
+   "subvencion",
+   "cultura",
+   "turismo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:57:38.788Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,81 @@
+{
+ "id": "952242",
+ "slug": "d-f-122-2026-de-la-d-f-b-de-17-de-diciembre-por-el-que-se-aprueban-la-952242",
+ "titulo": "D.F. 122/2026 de la D.F.B., de 17 de diciembre, por el que se aprueban la convocatoria pública y bases reguladoras de subvenciones del Dpto. de Acción Social para 2027 destinadas a \"Proyectos de I+i en longevidad y cuidados de larga duración\".",
+ "organo": "DIPUTACIÓN FORAL DE BIZKAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": "2027-02-08",
+ "finSolicitud": "2027-03-08",
+ "textoInicio": "El plazo de presentación de solicitudes se iniciará el 8 de febrero de 2027 a las 00:00h",
+ "textoFin": "El plazo de presentación de solicitudes finalizará el 8 de marzo de 2027 a las 13:30h",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "HTTPS://WWW.BIZKAIA.EUS/ES/BOB",
+ "urlSede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952242",
+ "documentos": [
+  {
+   "id": "1584698",
+   "nombre": "DF subvención i+i longevidad 2027.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584698"
+  },
+  {
+   "id": "1584697",
+   "nombre": "DF subvención i+i longevidad 2027.pdf.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584697"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:08.443Z",
+ "ia": {
+  "resumen": "Esta subvención de la Diputación Foral de Bizkaia financia proyectos de investigación aplicada, innovación social, experimentación y evaluación en longevidad y cuidados de larga duración. Está dirigida a universidades, centros de investigación y entidades sin ánimo de lucro. La cuantía máxima varía entre 25.000 y 50.000 euros según la puntuación obtenida.",
+  "paraQuien": "Universidades, centros de investigación y entidades privadas sin ánimo de lucro o del tercer sector social.",
+  "cuantia": "Hasta 50.000 euros por proyecto según los tramos de puntuación (25% para 60-69 puntos, 40% para 70-84 puntos y 50% para 85-100 puntos).",
+  "plazo": "Del 8 de febrero de 2027 al 8 de marzo de 2027",
+  "finSolicitud": "2027-03-08",
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro correspondiente en el caso de entidades sin ánimo de lucro.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No encontrarse incursa en prohibiciones para obtener subvenciones según la normativa aplicable.",
+   "Obtener una puntuación mínima de 60 puntos en la valoración técnica."
+  ],
+  "tags": [
+   "bizkaia",
+   "i+d+i",
+   "longevidad",
+   "cuidados",
+   "subvencion",
+   "investigacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T13:55:19.366Z"
+ },
+ "iaIntentos": 0
+}

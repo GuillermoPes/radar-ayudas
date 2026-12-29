@@ -1,0 +1,84 @@
+{
+ "id": "952297",
+ "slug": "convocatoria-subvencion-medios-de-comunicacion-2027-952297",
+ "titulo": "Convocatoria subvención medios de comunicación 2027",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "AL DÍA SIGUIENTE PUBLICACIÓN DEL EXTRACTO",
+ "textoFin": "20 días hábiles a partir de publicación extracto",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "60.3",
+   "nombre": "Actividades de las agencias de noticias y otras actividades de distribución de contenidos"
+  },
+  {
+   "codigo": "60.2",
+   "nombre": "Actividades de programación de televisión, emisión y distribución de vídeos"
+  },
+  {
+   "codigo": "60.1",
+   "nombre": "Actividades de radiodifusión y distribución de audio"
+  },
+  {
+   "codigo": "58.1",
+   "nombre": "Edición de libros, periódicos y otras actividades editoriales, excepto la edición de programas informáticos"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 110000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2023/03/14/2023-01786.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952297",
+ "documentos": [
+  {
+   "id": "1584790",
+   "nombre": "Resolucion_convocatoria 28 dic..pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584790"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:51.456Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a empresas y autónomos titulares de medios de comunicación en Asturias para financiar proyectos que fomenten el uso del asturiano o el eonaviego. La convocatoria cuenta con un presupuesto total de 110.000 euros y cubre hasta el 90% del presupuesto aprobado según la puntuación obtenida.",
+  "paraQuien": "PYMEs y personas físicas (autónomos) titulares de medios de comunicación con domicilio social, establecimiento o delegación en el Principado de Asturias.",
+  "cuantia": "Máximo de 30.000,00 euros por proyecto, cubriendo entre el 50% y el 90% del presupuesto aprobado ajustado según tramos de puntuación.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de un medio de comunicación de ámbito asturiano.",
+   "Tener domicilio social, establecimiento o delegación comercial en el Principado de Asturias.",
+   "Estar dado de alta en el IAE y en la Seguridad Social como empresa.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "medios de comunicacion",
+   "asturiano",
+   "eonaviego",
+   "asturias",
+   "autonomos",
+   "cultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:07:53.907Z"
+ },
+ "iaIntentos": 0
+}

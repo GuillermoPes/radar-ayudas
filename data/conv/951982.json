@@ -1,0 +1,73 @@
+{
+ "id": "951982",
+ "slug": "ayudas-para-la-descarbonizacion-del-sector-residencial-2027-2028-951982",
+ "titulo": "Ayudas para la descarbonización del sector residencial 2027-2028",
+ "organo": "DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en BON",
+ "textoFin": "El mismo día en que se produjo la publicación, cuatro meses después",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 2191236,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951982",
+ "documentos": [
+  {
+   "id": "1584118",
+   "nombre": "Resolución BBRR 4780 2027_399E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584118"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:48:46.440Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la sustitución de instalaciones térmicas de combustibles fósiles por sistemas de energías renovables en edificios residenciales en Navarra. Está dirigida a personas físicas, comunidades de propietarios, agrupaciones y cooperativas de viviendas que no desarrollen actividad económica. El presupuesto total asciende a 2.191.236 euros.",
+  "paraQuien": "Personas físicas, comunidades de propietarios, agrupaciones y cooperativas de viviendas que no realicen actividad económica en Navarra.",
+  "cuantia": "Variable según la potencia térmica y el tipo de instalación (aerotermia, solar térmica, biomasa, geotermia o redes de calor), con límites máximos específicos para instalaciones individuales y colectivas.",
+  "plazo": "Cuatro meses desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Realizar las actuaciones subvencionables en el sector residencial en la Comunidad Foral de Navarra.",
+   "No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley Foral de Subvenciones.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.",
+   "No tener pendientes obligaciones de reintegro de subvenciones o ayudas con la Administración."
+  ],
+  "tags": [
+   "descarbonizacion",
+   "energias renovables",
+   "navarra",
+   "sector residencial",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:17:39.174Z"
+ },
+ "iaIntentos": 0
+}

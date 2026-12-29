@@ -1,0 +1,76 @@
+{
+ "id": "952296",
+ "slug": "resolucion-por-la-que-se-aprueba-las-ayudas-para-la-prestacion-de-servicios-de-952296",
+ "titulo": "Resolución por la que se aprueba las ayudas para la prestación de servicios de asesoramiento a pequeñas y mediana explotaciones agrarias,",
+ "organo": "CONSEJERÍA DE MEDIO RURAL Y POLÍTICA AGRARIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicac. extracto",
+ "textoFin": "15 días hábiles desde el día siguiente a la public",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.6",
+   "nombre": "Actividades de apoyo a la agricultura, a la ganadería y de preparación posterior a la cosecha"
+  },
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 450000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://miprincipado.asturias.es/bopa/2024/03/08/2024-01875.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952296",
+ "documentos": [
+  {
+   "id": "1584789",
+   "nombre": "5. Resolucion_aprobacion_de_la_convocatoria_asesoramiento_2027_ (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1584789"
+  }
+ ],
+ "ingestadoEn": "2026-12-29T13:47:52.452Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Principado de Asturias financia la prestación de servicios de asesoramiento a pequeñas y medianas explotaciones agrarias para mejorar su competitividad y sostenibilidad. Las ayudas cubren importes unitarios según el tipo de asesoramiento (básico, intermedio económico, intermedio técnico o integral) hasta un presupuesto total de 450.000 euros. Está dirigida a cooperativas, sociedades agrarias, organizaciones profesionales y otras entidades mercantiles elegibles.",
+  "paraQuien": "Cooperativas agrarias, sociedades agrarias de transformación, organizaciones profesionales y otras entidades del sector en Asturias.",
+  "cuantia": "450.000 euros en total, con importes unitarios por asesoramiento que van desde los 383 € hasta los 777 € según la tipología.",
+  "plazo": "15 días hábiles desde el día siguiente al de la publicación del extracto de la Resolución en el Boletín Oficial del Principado de Asturias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir con los requisitos establecidos en la base reguladora quinta y no estar incurso en prohibiciones de la LGS.",
+   "Disponer de personal o agentes con la titulación y acreditación específica requerida para los servicios de asesoramiento.",
+   "Presentar la solicitud junto con la relación de explotaciones y la memoria detallada por medios electrónicos.",
+   "No realizar labores comerciales relacionadas con la venta de suministros al sector agrario (o asegurar que los asesores no las realizan)."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "asesoramiento",
+   "asturias",
+   "subvencion",
+   "pac"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-29T14:08:04.639Z"
+ },
+ "iaIntentos": 0
+}
