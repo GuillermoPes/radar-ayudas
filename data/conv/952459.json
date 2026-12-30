@@ -1,0 +1,71 @@
+{
+ "id": "952459",
+ "slug": "convocatoria-publica-de-subvenciones-2027-para-incentivar-el-emprendimiento-en-952459",
+ "titulo": "CONVOCATORIA PÚBLICA DE SUBVENCIONES 2027 PARA INCENTIVAR EL EMPRENDIMIENTO EN LOS MERCADOS , LA INSTALACIÓN DE DETERMINADAS ACTIVIDADES DE INTERÉS PÚBLICO EN LOS MISMOS Y LA MODERNIZACIÓN O SUSTITUCIÓN DE LOS QUIOSCOS DE  PRENSA",
+ "organo": "ÁREA DE GOBIERNO DE ECONOMÍA, INNOVACIÓN Y HACIENDA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-02-14",
+ "finSolicitud": "2027-09-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 45000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952459",
+ "documentos": [
+  {
+   "id": "1585164",
+   "nombre": "BASES DE LA CONVOCATORIA SUBV 2027 INCENTIVAR EMPREND. LOCALES MDOS Y QUIOSCOS SUBV 2027 INCENTIVAR.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585164"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:19.143Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Madrid financia el emprendimiento y la instalación de actividades de interés público en mercados municipales, así como la modernización o sustitución de quioscos de prensa. Las ayudas cubren un porcentaje de las tarifas de ocupación o de los costes de inversión según la línea correspondiente. El presupuesto total asignado es de 445.000 euros.",
+  "paraQuien": "Autónomos, pymes y entidades sin ánimo de lucro en mercados municipales de Madrid, así como titulares de quioscos de prensa.",
+  "cuantia": "Línea 1: Hasta 1.000 o 1.500 euros mensuales (según superficie) durante un máximo de 24 meses aplicando porcentajes por mercado. Línea 2: 100% de la tarifa subvencionable hasta 24 mensualidades. Línea 3: Hasta el 95% o 100% del coste con límites de 30.000 o 18.000 euros por quiosco.",
+  "plazo": "Líneas 1 y 2: veinte días naturales desde el día siguiente a la publicación del extracto en el BOCM. Línea 3: desde el 1 de marzo de 2027 hasta el 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Desarrollar la actividad empresarial en un mercado municipal de Madrid o ser titular de un quiosco de prensa homologado.",
+   "Haber iniciado la actividad en el local con posterioridad al 1 de enero de 2023 y mantenerse abierto y en funcionamiento.",
+   "Cumplir los requisitos de pyme (menos de 250 trabajadores y volumen de negocio o balance que no supere los límites establecidos).",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "ayuntamiento madrid",
+   "mercados municipales",
+   "quioscos prensa",
+   "emprendimiento",
+   "comercio"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:14:44.127Z"
+ },
+ "iaIntentos": 0
+}

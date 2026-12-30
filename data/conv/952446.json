@@ -1,0 +1,74 @@
+{
+ "id": "952446",
+ "slug": "convocatoria-de-ayudas-a-la-contratacion-de-personas-promotoras-y-gestoras-de-952446",
+ "titulo": "Convocatoria de ayudas a la contratación de personas promotoras y gestoras de proyectos europeos 2027",
+ "organo": "DEPARTAMENTO DE MEMORIA Y CONVIVENCIA, ACCIÓN EXTERIOR Y EUSKERA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Navarra",
+ "textoFin": "Un mes desde la publicación de la convocatoria en el Boletín Oficial de Navarra",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "74",
+   "nombre": "Otras actividades profesionales, científicas y técnicas"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 220000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/ayudas-a-la-contratacion-de-personas-promotoras-y-gestoras-de-proyectos-europeos-2027",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952446",
+ "documentos": [
+  {
+   "id": "1585132",
+   "nombre": "Orden Foral aprobar convocatoria contratación gestores_110E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585132"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:23.427Z",
+ "ia": {
+  "resumen": "Esta subvención financia la contratación indefinida y a jornada completa de personal gestor de proyectos europeos para fomentar la atracción de fondos comunitarios a Navarra. Está dirigida a empresas y entidades sin ánimo de lucro domiciliadas en la región. El importe de la ayuda es de 20.000 euros por cada contratación subvencionada.",
+  "paraQuien": "Empresas, pymes y entidades sin ánimo de lucro con domicilio fiscal en Navarra.",
+  "cuantia": "20.000 euros por contratación.",
+  "plazo": "Un mes desde la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener domicilio fiscal en Navarra.",
+   "Contrato indefinido y a jornada completa de duración mínima de doce meses.",
+   "Salario bruto anual mínimo de 35.000 euros y alta en grupos de cotización 1 o 2.",
+   "No tener como objeto social actividades de auditoría, consultoría o asesoría contable, jurídica, empresarial o fiscal."
+  ],
+  "tags": [
+   "proyectos europeos",
+   "contratación",
+   "navarra",
+   "subvención",
+   "pyme",
+   "fondos europeos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:28:28.501Z"
+ },
+ "iaIntentos": 0
+}

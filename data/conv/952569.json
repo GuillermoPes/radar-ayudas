@@ -1,0 +1,81 @@
+{
+ "id": "952569",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-a-clubs-deportivos-de-tolosa-para-952569",
+ "titulo": "Convocatoria para la concesión de subvenciones a clubs deportivos de Tolosa para el desarrollo de su actividad y funcionamiento ordinarios",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Será de 20 días naturales a partir del día siguiente al de la publicación en el BOG",
+ "textoFin": "Será de 20 días naturales a partir del día siguiente al de la publicación en el BOG",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 18000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952569",
+ "documentos": [
+  {
+   "id": "1585392",
+   "nombre": "DK_EGITURAK_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585392"
+  },
+  {
+   "id": "1585394",
+   "nombre": "DK_EGITURAK_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585394"
+  },
+  {
+   "id": "1585393",
+   "nombre": "DK_EGITURAK_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585393"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:53.008Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Tolosa dirigidas a clubs deportivos locales sin ánimo de lucro para financiar sus gastos de funcionamiento y el fomento de su actividad ordinaria. La convocatoria cuenta con un presupuesto total de 18.000 euros, con una ayuda máxima de 8.000 euros por club.",
+  "paraQuien": "Clubs deportivos sin ánimo de lucro de Tolosa.",
+  "cuantia": "18.000 euros en total, con un límite máximo de 8.000 euros por club.",
+  "plazo": "20 días naturales a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y de Seguridad Social, así como con el Ayuntamiento de Tolosa.",
+   "Estar constituidos legalmente, inscritos en el registro correspondiente y con sede social en Tolosa.",
+   "Disponer de una estructura mínima de 10 licencias de rendimiento en vigor en al menos tres categorías de edad, con un mínimo del 40% de mujeres y un 60% de personas federadas empadronadas en Tolosa al menos 2 años.",
+   "Los proyectos deberán obtener una valoración mínima de 30 puntos."
+  ],
+  "tags": [
+   "deportes",
+   "subvencion",
+   "tolosa",
+   "clubs deportivos",
+   "funcionamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:24:08.658Z"
+ },
+ "iaIntentos": 0
+}

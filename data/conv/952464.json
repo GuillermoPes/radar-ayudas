@@ -1,0 +1,71 @@
+{
+ "id": "952464",
+ "slug": "convocatoria-de-subvenciones-a-entidades-y-asociaciones-vecinales-excepto-las-952464",
+ "titulo": "Convocatoria de subvenciones a Entidades y Asociaciones vecinales, excepto las que tengan como objeto social las actividades deportivas o relacionadas con el deporte,  inscritas en el Registro de Asociaciones de este Ayuntamiento",
+ "organo": "AYUNTAMIENTO DE BORNOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en el BOP",
+ "textoFin": "15 días hábiles",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES612 - Cádiz"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 19000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2005/02_febrero/BOP025_01-02-05.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952464",
+ "documentos": [
+  {
+   "id": "1585167",
+   "nombre": "Anuncio convocatoria subvenciones asociaciones no deportivas.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585167"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:17.150Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades y asociaciones vecinales de Bornos para financiar proyectos y actividades socioculturales, formativas o recreativas. Se otorgan en régimen de concurrencia competitiva con un presupuesto total estimado de 19.000 euros.",
+  "paraQuien": "Entidades y asociaciones vecinales de Bornos inscritas en el registro municipal.",
+  "cuantia": "19.000 euros (presupuesto total máximo estimado).",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar legalmente constituidas e inscritas en el registro municipal de asociaciones de Bornos.",
+   "Tener domicilio social en Bornos y desarrollar actividades dentro del ámbito municipal.",
+   "Estar al corriente en el pago de obligaciones tributarias y con la Seguridad Social.",
+   "Estar al corriente en el pago de deudas tributarias y no tributarias con el Ayuntamiento."
+  ],
+  "tags": [
+   "asociaciones",
+   "vecinales",
+   "bornos",
+   "subvencion",
+   "sociocultural"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:28:01.603Z"
+ },
+ "iaIntentos": 0
+}

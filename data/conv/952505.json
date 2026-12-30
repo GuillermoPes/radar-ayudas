@@ -1,0 +1,72 @@
+{
+ "id": "952505",
+ "slug": "subvencion-naturcyl-codinse-952505",
+ "titulo": "SUBVENCION NATURCYL. CODINSE",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 467.5,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.prodestursegovia.es/subvenciones",
+ "urlSede": "https://prodestur.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952505",
+ "documentos": [
+  {
+   "id": "1585261",
+   "nombre": "CONVENIO CODINSE.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585261"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:07.867Z",
+ "ia": {
+  "resumen": "Esta subvención directa de la Diputación Provincial de Segovia financia los gastos derivados de la participación de CODINSE en la feria de turismo Naturcyl 2026. La ayuda cubre el cincuenta por ciento del coste del alquiler de un módulo expositivo en la feria, por un importe total de 467,50 euros.",
+  "paraQuien": "Asociaciones y entidades sin ánimo de lucro especificadas en la convocatoria.",
+  "cuantia": "467,50 €",
+  "plazo": "Del 2026-01-01 al 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener deudas con la Diputación de Segovia y sus entes dependientes.",
+   "Justificar adecuadamente la realización de la actividad y los gastos subvencionables.",
+   "Cumplir con las medidas de difusión y publicidad de la colaboración."
+  ],
+  "tags": [
+   "subvención",
+   "turismo",
+   "segovia",
+   "naturcyl",
+   "feria",
+   "ecoturismo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:13:35.207Z"
+ },
+ "iaIntentos": 0
+}

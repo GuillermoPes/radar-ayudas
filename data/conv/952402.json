@@ -1,0 +1,77 @@
+{
+ "id": "952402",
+ "slug": "plan-de-pueblos-2027-952402",
+ "titulo": "Plan de Pueblos 2027",
+ "organo": "DEPARTAMENT DE LA PRESIDÈNCIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-29",
+ "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+ "textoFin": "15 de noviembre de 2019",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 100000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1060376",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952402",
+ "documentos": [
+  {
+   "id": "1585012",
+   "nombre": "Convocatoria_Pla_de_Pobles_DGAL_sig_signed_CA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585012"
+  },
+  {
+   "id": "1585011",
+   "nombre": "ES_Convocatòria Pla de Pobles_DGAL_DEF.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585011"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:27.880Z",
+ "ia": {
+  "resumen": "El Plan de Pueblos 2027 financia actuaciones municipales de carácter estratégico e integrado para impulsar la cohesión territorial y mejorar la calidad de vida en municipios de menor población. Está dirigido a entes locales y cuenta con un presupuesto total de 100.000.000,00 euros.",
+  "paraQuien": "Municipios de hasta 5.000 habitantes, entidades municipales descentralizadas y capitales de comarca de hasta 15.000 habitantes.",
+  "cuantia": "100.000.000,00 euros distribuidos en diferentes tramos según la dimensión poblacional.",
+  "plazo": "Hasta el 29 de enero de 2027 a las 15:00 horas.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Estar en posesión de los requisitos para obtener la condición de entidad beneficiaria.",
+   "Presentar una única solicitud que incluya el plan estratégico con todas las actuaciones a subvencionar.",
+   "Adjuntar la memoria descriptiva de la estrategia de un máximo de 30 páginas.",
+   "Presentar la solicitud por medios electrónicos mediante la Extranet de las Administraciones Catalanas (EACAT)."
+  ],
+  "tags": [
+   "ayuda local",
+   "cohesión territorial",
+   "desarrollo rural",
+   "ayuntamientos",
+   "cataluña",
+   "inversión municipal"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:16:15.863Z"
+ },
+ "iaIntentos": 0
+}

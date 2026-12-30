@@ -1,0 +1,83 @@
+{
+ "id": "952610",
+ "slug": "convocatoria-plurianual-de-ayudas-para-la-rehabilitacion-de-edificios-de-952610",
+ "titulo": "CONVOCATORIA PLURIANUAL DE AYUDAS PARA LA REHABILITACIÓN DE EDIFICIOS DE TIPOLOGÍA RESIDENCIAL EN LA CIUDAD DE BARCELONA, CON CARGO A LOS PRESUPUESTOS DE LOS AÑOS 2027, 2028, 2029 y 2030",
+ "organo": "CONSORCIO DE LA VIVIENDA DE BARCELONA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-12-10",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  },
+  {
+   "codigo": "41.0",
+   "nombre": "Construcción de edificios"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 38200000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=900131",
+ "urlSede": "www.habitatge.barcelona  www.consorcihabitatgebcn.cat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952610",
+ "documentos": [
+  {
+   "id": "1585502",
+   "nombre": "Convocatoria Edificios 2027_VF - ESP.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585502"
+  },
+  {
+   "id": "1585504",
+   "nombre": "Punt 9 CP_Certificat. Proposta Acord 21122026_Convocatòria ElementsComuns2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585504"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:46.997Z",
+ "ia": {
+  "resumen": "Esta convocatoria plurianual del Consorcio de la Vivienda de Barcelona financia obras de rehabilitación en elementos comunes de edificios residenciales y viviendas unifamiliares en Barcelona. Las ayudas cubren actuaciones en seguridad, accesibilidad, habitabilidad y sostenibilidad, con un presupuesto total de 38.200.000 euros.",
+  "paraQuien": "Personas físicas y jurídicas que no desarrollen actividad económica, comunidades de propietarios y propietarios de edificios residenciales o unifamiliares.",
+  "cuantia": "Variable según el programa y la línea de actuación, con límites máximos específicos por vivienda, metros cuadrados y porcentajes del coste subvencionable de hasta el 60% o 80%, además de ayudas de cohesión social de hasta el 100%.",
+  "plazo": "Del 11 de enero de 2027 al 10 de diciembre de 2027.",
+  "finSolicitud": "2027-12-10",
+  "requisitos": [
+   "Edificios de viviendas terminados antes del año 2006 ubicados en Barcelona.",
+   "Disponer con carácter obligatorio del Libro del edificio y del informe de la inspección técnica del edificio (IITE) previo a la solicitud.",
+   "Obtener el informe inicial de evaluación e idoneidad técnica y administrativa (IITA) favorable antes de tramitar la solicitud.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "rehabilitación",
+   "vivienda",
+   "barcelona",
+   "sostenibilidad",
+   "accesibilidad",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:11:07.663Z"
+ },
+ "iaIntentos": 0
+}

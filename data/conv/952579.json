@@ -1,0 +1,75 @@
+{
+ "id": "952579",
+ "slug": "bases-reguladoras-del-concurso-de-agrupaciones-de-carnaval-de-adultos-del-952579",
+ "titulo": "BASES REGULADORAS DEL CONCURSO DE AGRUPACIONES DE CARNAVAL DE ADULTOS DEL CARNAVAL DE EL CUERVO DE SEVILLA 2027",
+ "organo": "AYUNTAMIENTO DE CUERVO DE SEVILLA, EL",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-01-04",
+ "finSolicitud": "2027-01-29",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 8100,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "BOP.DIPUSEVILLA.ES",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952579",
+ "documentos": [
+  {
+   "id": "1585442",
+   "nombre": "BASES REGULADORAS CONCURSO AGRUPACIONES ADULTOS CARNAVAL ....report.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585442"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:51.007Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de El Cuervo de Sevilla financia los premios del Concurso de Agrupaciones Carnavalescas 2027 para comparsas y chirigotas. Está dirigida a personas físicas y agrupaciones participantes, otorgando premios económicos según la modalidad y clasificación. El presupuesto total asciende a 8.100 euros.",
+  "paraQuien": "Personas físicas y agrupaciones carnavalescas (comparsas y chirigotas).",
+  "cuantia": "Premios de hasta 1.500 euros para el primer premio, 1.000 euros para el segundo, 500 euros para el tercero y accésit de placa recuerdo por modalidad, además de premios locales específicos de 450 euros.",
+  "plazo": "Desde el 4 de enero de 2027 hasta el 29 de enero de 2027 a las 14:00 horas.",
+  "finSolicitud": "2027-01-29",
+  "requisitos": [
+   "Presentar el modelo oficial de solicitud de inscripción cumplimentado.",
+   "Aportar el justificante del ingreso de una fianza de 100 euros.",
+   "Cumplir con los límites de componentes según la modalidad (chirigotas o comparsas).",
+   "Interpretar un repertorio inédito en cuanto a música y letra según las bases."
+  ],
+  "tags": [
+   "carnaval",
+   "concurso",
+   "cultura",
+   "sevilla",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:11:18.094Z"
+ },
+ "iaIntentos": 0
+}

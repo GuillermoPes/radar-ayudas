@@ -1,0 +1,72 @@
+{
+ "id": "952595",
+ "slug": "orden-por-la-que-se-aprueban-las-bases-reguladoras-para-la-concesion-de-952595",
+ "titulo": "Orden por la que se aprueban las bases reguladoras para la concesión de subvenciones en régimen de concurrencia no competitiva, con cargo a la reserva agrícola, dirigidas a compensar a las personas titulares de explotaciones agrarias más afectadas en el a",
+ "organo": "CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Se entenderá solicitada mediante la presentación en 2026, de las ayudas previstas en el RD 1048/2022",
+ "textoFin": "Fecha fin plazo pago 28 febrero 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 9933452.47,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/eboja.html",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952595",
+ "documentos": [
+  {
+   "id": "1585483",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585483"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:49.007Z",
+ "ia": {
+  "resumen": "Esta ayuda excepcional financia la compensación de pérdidas económicas en explotaciones agrarias de Andalucía afectadas por la crisis de Oriente Próximo y el incremento de costes de fertilizantes y energía. Va dirigida a titulares de explotaciones de arroz, vacuno de leche, ovino-caprino de leche y apicultura. La cuantía total disponible asciende a 9.933.452,47 euros.",
+  "paraQuien": "Titulares de explotaciones agrarias en Andalucía de arroz, vacuno de leche, ovino-caprino de leche y apicultura que cumplan los requisitos.",
+  "cuantia": "120 euros por hectárea de arroz (máximo 100 ha), 42 euros por animal de vacuno de leche, 5,5 euros por animal de ovino-caprino de leche y 1,9 euros por colmena.",
+  "plazo": "La ayuda se entiende solicitada mediante la presentación en 2026 de la Solicitud Única de la PAC o la Intervención Sectorial Apícola.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Haber solicitado en la campaña 2026 la PAC o la Intervención Sectorial Apícola en Andalucía.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Cumplir los umbrales mínimos de superficie, animales o colmenas subvencionables según el sector.",
+   "Estar inscrito en los registros oficiales correspondientes como REGA o SIGGAN."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "apicultura",
+   "subvencion",
+   "andalucia",
+   "pac"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:23:21.193Z"
+ },
+ "iaIntentos": 0
+}

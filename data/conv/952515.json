@@ -1,0 +1,71 @@
+{
+ "id": "952515",
+ "slug": "ayudas-en-regimen-de-evaluacion-individualizada-destinadas-al-retorno-a-navarra-952515",
+ "titulo": "Ayudas en régimen de evaluación individualizada destinadas al retorno a Navarra de navarros y navarras emigrantes y de sus familiares",
+ "organo": "DEPARTAMENTO DE MEMORIA Y CONVIVENCIA, ACCIÓN EXTERIOR Y EUSKERA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Navarra",
+ "textoFin": "hasta el 31 de octubre de 2027 (incluído)",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88.9",
+   "nombre": "Otras actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "XXXX - TODO EL MUNDO"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 25000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://www.lexnavarra.navarra.es/detalle.asp?r=4460",
+ "urlSede": "https://www.navarra.es/es/tramites/on/-/line/ayudas-destinadas-al-retorno-a-navarra-de-navarros-y-navarras-emigrantes-y-sus-familiares",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952515",
+ "documentos": [
+  {
+   "id": "1585285",
+   "nombre": "Orden Foral aprobación BBRR ayudas al retorno 2027_107E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585285"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:04.001Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Gobierno de Navarra financia los gastos de viaje y traslado de enseres a personas emigrantes navarras y sus familiares que deseen retornar a la Comunidad Foral y tengan dificultades económicas. El importe máximo por solicitante es de 2.000 euros, incrementable según miembros a cargo y zona de despoblación.",
+  "paraQuien": "Personas físicas navarras emigrantes y sus familiares que retornen o deseen retornar a Navarra.",
+  "cuantia": "Máximo de 2.000 euros por solicitante, ampliable hasta 3.500 euros con familiares a cargo y un 20% adicional en municipios en riesgo de despoblación.",
+  "plazo": "Desde el 30 de diciembre de 2026 hasta el 31 de octubre de 2027.",
+  "finSolicitud": "2027-10-31",
+  "requisitos": [
+   "Poseer nacionalidad española y ser nacido en Navarra, tener última vecindad en Navarra o ser hijo de personas oriundas de Navarra.",
+   "Haber residido legalmente en el extranjero al menos un año antes de la solicitud o del retorno efectivo.",
+   "El retorno debe producirse o haberse producido entre el 1 de noviembre de 2026 y el 31 de octubre de 2027.",
+   "Carecer de bienes inmuebles de valor superior a 50.000 euros, excluyendo la vivienda habitual."
+  ],
+  "tags": [
+   "navarra",
+   "retorno",
+   "emigrantes",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:26:32.759Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,82 @@
+{
+ "id": "952800",
+ "slug": "vii-convocatoria-de-ayudas-a-familias-por-compensacion-de-gastos-de-alojamiento-952800",
+ "titulo": "VII Convocatoria de ayudas a familias por compensación de gastos de alojamiento de estudiantes extranjeros del Instituto Franklin de la Universidad de Alcalá. Cursos 2026/27 y 2027/28.",
+ "organo": "UNIVERSIDAD DE ALCALÁ",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "día siguiente al de la publicación en el BOCM",
+ "textoFin": "quinto día hábil contado desde el día siguiente a la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://institutofranklin.net/en/about-us/collaborate-with-us/ayudas_familias",
+ "urlSede": "studentservices@institutofranklin.net",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952800",
+ "documentos": [
+  {
+   "id": "1585890",
+   "nombre": "VII Convocatoria del director del Instituto Franklin de la Universidad de Alcala.report (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585890"
+  },
+  {
+   "id": "1585893",
+   "nombre": "Anexo_IV_Declaracion_responsable_UPD_220916 (00000002) (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585893"
+  },
+  {
+   "id": "1585892",
+   "nombre": "Anexo_I_Formulario_de_solicitud_2020_UPD_220916 (1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585892"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:24.008Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Instituto Franklin de la Universidad de Alcalá financia a familias para compensar los gastos de alojamiento de estudiantes extranjeros. Ofrece una cuantía de 26 euros por persona y día en habitación individual o doble, con un incremento de 2 euros diarios si el alumno requiere dieta especial.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y residen en Alcalá de Henares.",
+  "cuantia": "26 euros por persona y día (más 2 euros adicionales por día si hay dieta especial).",
+  "plazo": "Quinto día hábil contado desde el día siguiente a la publicación en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "El idioma doméstico habitual deberá ser el español.",
+   "Residir en la ciudad de Alcalá de Henares.",
+   "Disponer de una habitación de uso individual o doble y exclusivo para el estudiante.",
+   "Compromiso de no acoger a más de dos estudiantes en el mismo período."
+  ],
+  "tags": [
+   "alojamiento",
+   "estudiantes",
+   "universidad",
+   "alcalá de henares",
+   "subvención",
+   "educación"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:18:58.576Z"
+ },
+ "iaIntentos": 0
+}

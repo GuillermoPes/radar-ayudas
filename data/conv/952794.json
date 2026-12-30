@@ -1,0 +1,72 @@
+{
+ "id": "952794",
+ "slug": "subvenciones-para-la-produccion-de-proyectos-audiovisuales-en-asturiano-y-en-952794",
+ "titulo": "Subvenciones  para la producción de proyectos audiovisuales en asturiano y en gallego-asturiano o eonaviego realizados por empresas 2027",
+ "organo": "CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DÍA SIGUIENTE A LA PUBLICACIÓN",
+ "textoFin": "20 DÍAS HÁBILES DESDE EL SIGUIENTE A PUBLICACIÓN",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "91",
+   "nombre": "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 170000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2024/08/29/2024-07335.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952794",
+ "documentos": [
+  {
+   "id": "1585849",
+   "nombre": "Resolucion_convocatoria 28 dic.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585849"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:25.004Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar la producción de proyectos audiovisuales en asturiano, gallego-asturiano o eonaviego por parte de empresas y profesionales. El presupuesto total asciende a 170.000 euros con un límite máximo de 15.000 euros por proyecto.",
+  "paraQuien": "Personas físicas y jurídicas que actúen como productoras audiovisuales independientes dadas de alta en el IAE.",
+  "cuantia": "Máximo de 15.000,00 euros por proyecto, dentro de un presupuesto total de 170.000,00 euros.",
+  "plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el epígrafe correspondiente del Impuesto sobre Actividades Económicas y tener la condición de productora independiente.",
+   "Presentar un máximo de dos proyectos por solicitante.",
+   "Disponer de los derechos de titularidad o opción de compra del concepto, tema o guion del proyecto.",
+   "Aportar un dossier del proyecto redactado en asturiano, gallego-asturiano o eonaviego."
+  ],
+  "tags": [
+   "audiovisual",
+   "asturiano",
+   "cultura",
+   "subvencion",
+   "empresas",
+   "cine"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:19:15.022Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,75 @@
+{
+ "id": "952699",
+ "slug": "subvencion-a-grupos-juveniles-para-actividades-de-tiempo-libre-educativo-para-el-952699",
+ "titulo": "Subvención a grupos juveniles para actividades de tiempo libre educativo para el 2026",
+ "organo": "AYUNTAMIENTO DE PASAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2026-12-29",
+ "finSolicitud": "2027-02-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 5000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.pasaia.eus/-/dirulaguntzak-gazteria-2025",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952699",
+ "documentos": [
+  {
+   "id": "1585562",
+   "nombre": "2026WDIR0006 ebazpena eta deialdia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585562"
+  },
+  {
+   "id": "1585559",
+   "nombre": "2026WDIR0006 Decreto y convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585559"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:41.010Z",
+ "ia": {
+  "resumen": "Esta subvención del Ayuntamiento de Pasaia financia programas, actividades, campamentos y colonias de tiempo libre educativo organizados por asociaciones y grupos sin ánimo de lucro. Cuenta con un presupuesto total de 5.000 euros para el año 2026.",
+  "paraQuien": "Asociaciones y grupos de tiempo libre y de jóvenes sin ánimo de lucro de Pasaia.",
+  "cuantia": "5.000 euros en total.",
+  "plazo": "30 días naturales a partir del día siguiente de la publicación del extracto de la convocatoria en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Estar inscrito en el Registro de Asociaciones del Gobierno Vasco o Registro Municipal de Asociaciones.",
+   "Carecer de ánimo de lucro.",
+   "Organizar actividades de infancia, juventud o tiempo libre en el municipio de Pasaia."
+  ],
+  "tags": [
+   "juventud",
+   "pasaia",
+   "subvencion",
+   "tiempo libre",
+   "educacion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:10:46.079Z"
+ },
+ "iaIntentos": 0
+}

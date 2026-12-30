@@ -1,0 +1,77 @@
+{
+ "id": "952811",
+ "slug": "resolucion-de-29-12-2026-de-la-conselleria-de-educacion-cultura-y-universidades-952811",
+ "titulo": "RESOLUCIÓN de 29/12/2026  de la Conselleria de Educación, Cultura y Universidades por la que se convocan para el curso 2026-2027 las becas Manuela Solís.",
+ "organo": "SECRETARÍA AUTONÓMICA DE UNIVERSIDADES",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-02-10",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.4",
+   "nombre": "Educación terciaria"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 23000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/datos/2024/04/03/pdf/2024_2783.pdf",
+ "urlSede": "https://www.gva.es/es/inicio/procedimientos?id_proc=117499&version=amp",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952811",
+ "documentos": [
+  {
+   "id": "1585934",
+   "nombre": "08 Resolucion Convocatoria - Beca Manuela Sols 26-27 _trasID_26-012153_trad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585934"
+  },
+  {
+   "id": "1585933",
+   "nombre": "06 Resolucion Convocatoria - Beca Manuela Solís 26-27 _trasID_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585933"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:20.026Z",
+ "ia": {
+  "resumen": "La Conselleria de Educación, Cultura y Universidades convoca las becas Manuela Solís para el curso 2026-2027 destinadas a estudiantes universitarios y de enseñanzas artísticas superiores en la Comunidad Valenciana. Financia ayudas fijas de 3.500 euros y complementos por excelencia académica de hasta 2.500 euros para personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Estudiantes de grado y másteres habilitantes en universidades de la Comunidad Valenciana o centros de enseñanzas artísticas superiores.",
+  "cuantia": "3.500 euros de cuantía fija, con un importe adicional de entre 1.000 y 2.500 euros ligado a la excelencia académica.",
+  "plazo": "Del 11 de enero al 10 de febrero de 2027",
+  "finSolicitud": "2027-02-10",
+  "requisitos": [
+   "Tener nacionalidad española o de un estado miembro de la UE con residencia permanente o trabajo por cuenta propia/ajena.",
+   "Estar matriculado en modalidad presencial en estudios de grado o máster habilitante en el curso 2026-2027.",
+   "Acreditar residencia administrativa en un municipio de la Comunidad Valenciana.",
+   "Cumplir con los umbrales de renta y patrimonio familiar establecidos en la convocatoria."
+  ],
+  "tags": [
+   "becas",
+   "universidad",
+   "valencia",
+   "educacion",
+   "estudiantes",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:06:39.506Z"
+ },
+ "iaIntentos": 0
+}

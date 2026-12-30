@@ -1,0 +1,71 @@
+{
+ "id": "952517",
+ "slug": "subvencion-naturcyl-segovia-sur-952517",
+ "titulo": "SUBVENCION NATURCYL. SEGOVIA SUR",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 467.5,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.prodestursegovia.es/subvenciones",
+ "urlSede": "https://prodestur.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952517",
+ "documentos": [
+  {
+   "id": "1585276",
+   "nombre": "CONVENIO SEGOVIA SUR.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585276"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:02.999Z",
+ "ia": {
+  "resumen": "Esta subvención financia los gastos derivados de la participación de la Asociación para el Desarrollo Rural \"Segovia Sur\" en la feria de turismo Naturcyl 26. La aportación de Prodestur Segovia cubre el cincuenta por ciento del coste del alquiler del módulo expositivo, así como la animación del stand y su difusión. El presupuesto total asignado es de 467,50 euros.",
+  "paraQuien": "Asociación para el Desarrollo Rural \"Segovia Sur\".",
+  "cuantia": "467,50 euros.",
+  "plazo": "Hasta el 30 de noviembre de 2026 para la presentación de la justificación.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No tener deudas con la Diputación de Segovia y sus entes dependientes.",
+   "Justificar la realización de la actividad y los gastos subvencionables antes de la fecha límite.",
+   "Incluir el logotipo y la mención de Prodestur Segovia en los soportes de difusión y cartelería."
+  ],
+  "tags": [
+   "segovia",
+   "turismo",
+   "feria",
+   "subvencion",
+   "ecoturismo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:13:02.806Z"
+ },
+ "iaIntentos": 0
+}

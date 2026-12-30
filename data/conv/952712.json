@@ -1,0 +1,71 @@
+{
+ "id": "952712",
+ "slug": "resolucion-del-consejero-de-salud-de-29-de-diciembre-de-2026-por-la-que-se-952712",
+ "titulo": "Resolución del Consejero de Salud, de 29 de diciembre de 2026, por la que se convocan subvenciones para proyectos de promoción, prevención, intervención y reducción del daño en salud pública desarrollados por Entidades Locales durante el año 2027",
+ "organo": "CONSEJERÍA DE SALUD",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al de publicación de extracto en BOC",
+ "textoFin": "Un mes después del inicio del plazo de solicitud",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES13 - CANTABRIA"
+ ],
+ "ccaa": [
+  "cantabria"
+ ],
+ "presupuesto": 160000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=382734",
+ "urlSede": "https://sede.cantabria.es/sede/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952712",
+ "documentos": [
+  {
+   "id": "1585681",
+   "nombre": "Resolución_convocatoria_subvencion.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585681"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:38.004Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de promoción, prevención, intervención y reducción del daño en salud pública desarrollados por entidades locales de Cantabria durante 2027. Está dirigida específicamente a ayuntamientos y entidades locales para proyectos orientados a la población mayor de 70 años. El presupuesto global asciende a 160.000 euros.",
+  "paraQuien": "Entidades Locales de la Comunidad Autónoma de Cantabria.",
+  "cuantia": "160.000,00 euros de presupuesto global, distribuidos mediante concurrencia competitiva según la puntuación obtenida por cada proyecto.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Cantabria.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No tener asignada ninguna otra subvención nominativa para el mismo objeto en los Presupuestos Generales de la Comunidad Autónoma de Cantabria para 2027.",
+   "Tener justificadas las ayudas económicas del Gobierno de Cantabria recibidas con anterioridad.",
+   "No hallarse incurso en las prohibiciones previstas en el artículo 12.2 de la Ley de Cantabria 10/2006, de Subvenciones de Cantabria."
+  ],
+  "tags": [
+   "salud publica",
+   "cantabria",
+   "entidades locales",
+   "mayores",
+   "prevencion",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:22:19.999Z"
+ },
+ "iaIntentos": 0
+}

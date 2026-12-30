@@ -1,0 +1,71 @@
+{
+ "id": "952582",
+ "slug": "subvencion-nominativa-a-alhambra-tauro-ganivet-s-l-para-la-celebracion-de-la-952582",
+ "titulo": "SUBVENCION NOMINATIVA A ALHAMBRA TAURO GANIVET, S.L PARA LA CELEBRACIÓN DE LA CORRIDA DE TOROS DE LA FERIA DE BERJA 2026",
+ "organo": "AYUNTAMIENTO DE BERJA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93",
+   "nombre": "Actividades deportivas, recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES611 - Almería"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 25000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.berja.es/board",
+ "urlSede": "www.berja.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952582",
+ "documentos": [
+  {
+   "id": "1585438",
+   "nombre": "Resolucion_398_de_12-8-2026-Alcaldia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585438"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:50.005Z",
+ "ia": {
+  "resumen": "Subvención nominativa destinada a financiar la celebración de la corrida de toros de la Feria de Berja 2026. Está dirigida a la empresa Alhambra Tauro Ganivet S.L. y cuenta con un importe total de 25.000 euros.",
+  "paraQuien": "Alhambra Tauro Ganivet S.L.",
+  "cuantia": "25.000,00 €",
+  "plazo": "Hasta tres meses desde la fecha de pago para la justificación",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ejecutar el proyecto y realizar la actividad que fundamenta la concesión",
+   "Justificar la realización de la actividad y los gastos mediante memoria económica",
+   "Incluir el escudo del Ayuntamiento de Berja en lugar preferente en la difusión impresa",
+   "Comunicar cualquier cambio en el programa y la obtención de otras subvenciones"
+  ],
+  "tags": [
+   "ayuntamiento de berja",
+   "subvencion nominativa",
+   "cultura",
+   "toros",
+   "almeria"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:11:12.687Z"
+ },
+ "iaIntentos": 0
+}

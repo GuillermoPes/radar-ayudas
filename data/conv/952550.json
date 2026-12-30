@@ -1,0 +1,72 @@
+{
+ "id": "952550",
+ "slug": "convocatoria-2027-y-2028-resolucion-29-12-2026-del-imas-convocatoria-952550",
+ "titulo": "Convocatoria 2027 y 2028:\nResolución 29/12/2026 del IMAS, Convocatoria subvenciones. Cofinanciadas por FSE+ a ETS Programas Activación empleabilidad.\nProg.2: Inclusión activa de jóvenes en situación de vulnerabilidad social.",
+ "organo": "INSTITUTO MURCIANO DE ACCIÓN SOCIAL (I.M.A.S.)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-01-25",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 3221620,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "Bases reguladoras (BORM nº 283 de 09/12/2022) Modificación Bases reguladoras (BORM nº187 de 14/08/2025) Modificación Bases Reguladoras (BORM nº 295 de 23-12-2026)",
+ "urlSede": "https://sede.carm.es/web/pagina?IDCONTENIDO=1321&IDTIPO=240&RASTRO=c$m40288",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952550",
+ "documentos": [
+  {
+   "id": "1585670",
+   "nombre": "Convocatoria EM-GJ 2027 2028.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585670"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:55.006Z",
+ "ia": {
+  "resumen": "Esta convocatoria del IMAS financia proyectos de entidades del Tercer sector dirigidos a la activación de la empleabilidad y la inclusión social de personas en situación de vulnerabilidad o jóvenes. La financiación total asciende a 3.221.620 euros para el Programa 2 y se articula mediante costes simplificados.",
+  "paraQuien": "Entidades del Tercer Sector en la Región de Murcia que desarrollen programas para personas en situación de vulnerabilidad o jóvenes en riesgo de exclusión.",
+  "cuantia": "3.221.620 euros (presupuesto para el Programa 2)",
+  "plazo": "Del 25 de enero al 15 de febrero de 2027",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Ser una entidad del Tercer Sector con atención a personas vulnerables en la Región de Murcia",
+   "Desarrollar itinerarios individualizados de inclusión activa (IIIA)",
+   "Contar con el equipo técnico y profesional mínimo exigido según la tipología del proyecto",
+   "Presentar la solicitud y la memoria técnica junto con las declaraciones responsables requeridas"
+  ],
+  "tags": [
+   "empleabilidad",
+   "vulnerabilidad",
+   "murcia",
+   "fse+",
+   "tercer sector",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:11:49.633Z"
+ },
+ "iaIntentos": 0
+}

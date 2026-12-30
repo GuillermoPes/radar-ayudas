@@ -1,0 +1,76 @@
+{
+ "id": "952538",
+ "slug": "subvencion-para-la-revitalizacion-cultural-de-tolosa-952538",
+ "titulo": "SUBVENCION PARA LA REVITALIZACION CULTURAL DE TOLOSA",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DIA SIGUIENTE DE LA PUBLICACION DE LA CONVOCATORIA",
+ "textoFin": "20 DIAS HABILES A PARTIR DEL DIA SIGUIENTE DE LA PUBLICACION DE LA CONVOCATORIA",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 17000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952538",
+ "documentos": [
+  {
+   "id": "1585316",
+   "nombre": "Dekretua_sin.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585316"
+  },
+  {
+   "id": "1585300",
+   "nombre": "Dekretua_sin.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585300"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:00.009Z",
+ "ia": {
+  "resumen": "Ayuntamiento de Tolosa convoca subvenciones destinadas a financiar programas y actividades culturales que promuevan la revitalización cultural del municipio. Va dirigida a asociaciones culturales, personas y asociaciones sociales sin ánimo de lucro. El presupuesto total asciende a 17.000 euros.",
+  "paraQuien": "Asociaciones culturales, personas y asociaciones sociales sin ánimo de lucro.",
+  "cuantia": "17.000,00 euros en total.",
+  "plazo": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y de Seguridad Social.",
+   "No mantener deudas o sanciones tributarias en periodo ejecutivo con el Ayuntamiento de Tolosa.",
+   "En caso de asociaciones, estar inscritas en el Registro de Asociaciones.",
+   "La actividad subvencionada estará dirigida a los ciudadanos y ciudadanas de Tolosa."
+  ],
+  "tags": [
+   "cultura",
+   "tolosa",
+   "subvencion",
+   "asociaciones",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:25:25.699Z"
+ },
+ "iaIntentos": 0
+}

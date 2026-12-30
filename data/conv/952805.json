@@ -1,0 +1,72 @@
+{
+ "id": "952805",
+ "slug": "convocatoria-v-certamen-teatro-joven-ciudad-de-fuenlabrada-2027-952805",
+ "titulo": "CONVOCATORIA V CERTAMEN TEATRO JOVEN CIUDAD DE FUENLABRADA 2027",
+ "organo": "AYUNTAMIENTO DE FUENLABRADA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-01-10",
+ "finSolicitud": "2027-01-31",
+ "textoInicio": "Inicio plazo de solicitud",
+ "textoFin": "Fin plazo solicitud",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "90",
+   "nombre": "Actividades de creación artística y artes escénicas"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 4250,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2018/02/21/BOCM-20180221-42.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952805",
+ "documentos": [
+  {
+   "id": "1585903",
+   "nombre": "bases convocaoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585903"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:21.011Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Fuenlabrada financia premios económicos y trofeos para grupos de teatro juvenil aficionados sin ánimo de lucro. El presupuesto total es de 4.250,00 € distribuidos en varios galardones, destacando un primer premio de 1.200 € más actuación. Está dirigida a entidades y grupos teatrales que cumplan los requisitos de edad y constitución en la Comunidad de Madrid.",
+  "paraQuien": "Grupos de teatro juvenil aficionados legalmente constituidos o vinculados a instituciones en la Comunidad de Madrid.",
+  "cuantia": "4.250,00 € en total, con premios individuales que van desde los 500 € hasta los 1.200 € más trofeos.",
+  "plazo": "Del 10 al 31 de enero de 2027.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Ser un grupo de teatro juvenil aficionado sin carácter profesional ni ánimo de lucro.",
+   "Estar legalmente constituido o pertenecer a una institución en la Comunidad de Madrid.",
+   "Haber nacido entre el 31/12/1991 y el 01/01/2014 para los intérpretes.",
+   "Estar al corriente de las obligaciones tributarias y con la seguridad social."
+  ],
+  "tags": [
+   "teatro",
+   "cultura",
+   "fuenlabrada",
+   "premios",
+   "juventud",
+   "artes escénicas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:06:45.453Z"
+ },
+ "iaIntentos": 0
+}

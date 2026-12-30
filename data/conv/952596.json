@@ -1,0 +1,102 @@
+{
+ "id": "952596",
+ "slug": "bases-reguladoras-y-convocatoria-de-subvenciones-destinadas-a-la-implantacion-de-952596",
+ "titulo": "BASES REGULADORAS Y CONVOCATORIA DE SUBVENCIONES DESTINADAS A LA IMPLANTACIÓN DE MEDIDAS DE AUTOPROTECCIÓN FRENTE A INUNDACIONES EN EL TÉRMINO MUNICIPAL DE CUARTE DE HUERVA",
+ "organo": "AYUNTAMIENTO DE CUARTE DE HUERVA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de la publicación de las bases en el Boletín Oficial de la Provincia",
+ "textoFin": "20 días hábiles, desde el siguiente a la publicación de estas bases en el Boletín Oficial Provincia",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "43",
+   "nombre": "Actividades de construcción especializada"
+  },
+  {
+   "codigo": "53",
+   "nombre": "Actividades postales y de mensajería"
+  },
+  {
+   "codigo": "46",
+   "nombre": "Comercio al por mayor"
+  },
+  {
+   "codigo": "47",
+   "nombre": "Comercio al por menor"
+  },
+  {
+   "codigo": "41",
+   "nombre": "Construcción de edificios"
+  },
+  {
+   "codigo": "52",
+   "nombre": "Depósito, almacenamiento y actividades auxiliares del transporte "
+  },
+  {
+   "codigo": "49",
+   "nombre": "Transporte terrestre y por tubería"
+  }
+ ],
+ "regiones": [
+  "ES243 - Zaragoza"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 139524,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.cuartedehuerva.es",
+ "urlSede": "https://cuartedehuerva.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952596",
+ "documentos": [
+  {
+   "id": "1585453",
+   "nombre": "20261229_Otros_Bases de convocatoria_v 7 Bases convocatoria Subv. concurrencia publicar.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585453"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:48.093Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Cuarte de Huerva destinadas a financiar la adquisición e instalación de dispositivos y actuaciones constructivas de autoprotección frente a inundaciones. Van dirigidas a propietarios y arrendatarios de inmuebles afectados por episodios anteriores, cubriendo hasta el 80% del coste con un máximo de 1.500 euros por inmueble.",
+  "paraQuien": "Propietarios, usufructuarios, arrendatarios y comunidades de propietarios de inmuebles afectados en Cuarte de Huerva.",
+  "cuantia": "Hasta el 80% del gasto subvencionable, con un máximo de 1.500 euros por inmueble o unidad subvencionable.",
+  "plazo": "20 días hábiles desde el día siguiente a la publicación de las bases en el Boletín Oficial de la Provincia.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de un derecho de propiedad, usufructo, arrendamiento o superficie del inmueble.",
+   "Que el inmueble haya sufrido daños en las inundaciones del 6 y 7 de julio de 2023 o del 28 y 29 de septiembre de 2025.",
+   "Estar al corriente en las obligaciones tributarias y frente a la Seguridad Social.",
+   "Cumplir con los requisitos urbanísticos y sectoriales aplicables a la actuación."
+  ],
+  "tags": [
+   "inundaciones",
+   "autoproteccion",
+   "ayuntamiento",
+   "zaragoza",
+   "vivienda",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:23:07.188Z"
+ },
+ "iaIntentos": 0
+}

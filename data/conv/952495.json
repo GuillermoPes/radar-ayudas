@@ -1,0 +1,76 @@
+{
+ "id": "952495",
+ "slug": "convocatoria-certamen-jovenes-creadores-2027-premios-madrono-952495",
+ "titulo": "CONVOCATORIA CERTAMEN JOVENES CREADORES 2027 PREMIOS MADROÑO",
+ "organo": "ÁREA DE GOBIERNO DE POLÍTICAS SOCIALES, FAMILIA E IGUALDAD",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DÍA SIGUIENTE A LA PUBLICACIÓN DE LA CONVOCATORIA EN EL BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+ "textoFin": "VEINTE DÍAS HÁBILES SIGUIENES A LA PUBLICACIÓN DE LA CONVOCATORIA EN EL BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 80000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952495",
+ "documentos": [
+  {
+   "id": "1585243",
+   "nombre": "Anexos a la convocatoria.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585243"
+  },
+  {
+   "id": "1585242",
+   "nombre": "BASES DE LA CONVOCATORIA CONV.CERTAMEN JÓVENES CREADORES 2027 PREMIOS MADROÑO.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585242"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:10.823Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Madrid convoca el Certamen Jóvenes Creadores 2027 para premiar obras artísticas y culturales en diferentes modalidades. Está dirigido a personas físicas que no desarrollan actividad económica. El presupuesto total destinado a esta convocatoria asciende a 80.000 euros.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "80.000 euros en total",
+  "plazo": "Veinte días hábiles siguientes a la publicación de la convocatoria en el BOCM",
+  "finSolicitud": null,
+  "requisitos": [
+   "No incurrir en las prohibiciones para obtener la condición de beneficiario de subvenciones.",
+   "Presentar una obra original y que cumpla con los requisitos específicos de la modalidad elegida.",
+   "La obra no debe haber sido generada mediante inteligencia artificial.",
+   "No haber sido galardonado en las dos últimas ediciones de este certamen en la misma modalidad."
+  ],
+  "tags": [
+   "madrid",
+   "cultura",
+   "premios",
+   "jóvenes",
+   "arte"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:27:33.698Z"
+ },
+ "iaIntentos": 0
+}

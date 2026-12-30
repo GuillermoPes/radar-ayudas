@@ -1,0 +1,76 @@
+{
+ "id": "952439",
+ "slug": "conv-dg-mayores-2027-2028-952439",
+ "titulo": "CONV. DG MAYORES 2027-2028",
+ "organo": "ÁREA DE GOBIERNO DE POLÍTICAS SOCIALES, FAMILIA E IGUALDAD",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DIA SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "textoFin": "QUINCE DÍAS HÁBILES CONTADOS DESDE EL SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO EN EL BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 620000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952439",
+ "documentos": [
+  {
+   "id": "1585115",
+   "nombre": "Anexos a la convocatoria.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585115"
+  },
+  {
+   "id": "1585114",
+   "nombre": "BASES DE LA CONVOCATORIA CONV.SUBV.2027-28 PROY.D.G.MAYORES Y PREV.SOLEDAD NO DESEADA.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585114"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:26.677Z",
+ "ia": {
+  "resumen": "Subvención destinada a financiar proyectos desarrollados por entidades e instituciones sin ánimo de lucro que complementen las actuaciones de la Dirección General de Mayores y Soledad no Deseada en el municipio de Madrid. El presupuesto total asciende a 620.000 euros para el periodo 2027-2028.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro que no desarrollan actividad económica.",
+  "cuantia": "Presupuesto total de la convocatoria de 620.000 euros.",
+  "plazo": "Quince días hábiles contados desde el siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "Disponer de sede abierta permanente en el municipio de Madrid.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario de subvenciones públicas.",
+   "Aportar la documentación requerida incluyendo anexos y memoria del proyecto."
+  ],
+  "tags": [
+   "madrid",
+   "mayores",
+   "social",
+   "subvencion",
+   "tercermector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:31:07.252Z"
+ },
+ "iaIntentos": 0
+}

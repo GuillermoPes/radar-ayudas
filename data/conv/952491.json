@@ -1,0 +1,87 @@
+{
+ "id": "952491",
+ "slug": "orden-de-7-de-diciembre-de-2026-por-la-que-se-establecen-las-bases-y-se-regula-952491",
+ "titulo": "ORDEN de 7 de diciembre de 2026 por la que se establecen las bases y se regula el procedimiento para la concesión, en régimen de concurrencia competitiva, de ayudas para inversiones que fomenten la pesca sostenible para tripulantes de buques pesq (PE119A)",
+ "organo": "CONSELLERÍA DEL MAR",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-01-05",
+ "finSolicitud": "2027-04-05",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "03.1",
+   "nombre": "Pesca"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/dog/Publicados",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952491",
+ "documentos": [
+  {
+   "id": "1585234",
+   "nombre": "Orden tripulantes PE119A Castellano_20261223_140854.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585234"
+  },
+  {
+   "id": "1585237",
+   "nombre": "PE119A-Galego_20261223_141005.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585237"
+  },
+  {
+   "id": "1585236",
+   "nombre": "PE119A-Cast_20261223_140935.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585236"
+  },
+  {
+   "id": "1585235",
+   "nombre": "Orden tripulantes PE119A Galego_20261223_140914.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585235"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:11.816Z",
+ "ia": {
+  "resumen": "Estas ayudas financian la primera adquisición de un buque de pesca para tripulantes con puerto base en Galicia que cumplan requisitos de edad y experiencia. El presupuesto total asciende a 100.000 euros para fomentar la pesca sostenible.",
+  "paraQuien": "Tripulantes de buques pesqueros con puerto base en Galicia y edad máxima de 40 años.",
+  "cuantia": "El 40 % del coste de adquisición del buque, tomando como límite máximo el menor valor entre el precio de compra y una tasación pericial de mercado.",
+  "plazo": "Tres meses contados a partir del día siguiente a la publicación de la orden en el Diario Oficial de Galicia.",
+  "finSolicitud": "2027-04-05",
+  "requisitos": [
+   "No tener más de 40 años de edad en el momento de presentar la solicitud.",
+   "Haber trabajado al menos cinco años como pescador o contar con la titulación profesional requerida.",
+   "Estar inscrito en un buque con puerto base en Galicia.",
+   "Estar de alta o situación asimilada en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar."
+  ],
+  "tags": [
+   "pesca",
+   "galicia",
+   "subvencion",
+   "autonomos",
+   "barco",
+   "fempa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:13:50.549Z"
+ },
+ "iaIntentos": 0
+}

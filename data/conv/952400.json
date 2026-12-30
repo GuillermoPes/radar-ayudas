@@ -1,0 +1,71 @@
+{
+ "id": "952400",
+ "slug": "orden-por-la-que-se-establecen-las-bases-reguladoras-con-caracter-plurianual-952400",
+ "titulo": "ORDEN por la que se establecen las bases reguladoras con carácter plurianual (2027-2029) para la concesión, en régimen de concurrencia competitiva, de las ayudas para la redacción de instrumentos de planeamiento urbanístico destinados a la creación y desa",
+ "organo": "CONSELLERÍA DE ECONOMÍA E INDUSTRIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-01-22",
+ "finSolicitud": "2027-02-22",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 1200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.xunta.gal",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952400",
+ "documentos": [
+  {
+   "id": "1585009",
+   "nombre": "CAST_Orde Planeamento_IN519I_20261229_074048.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585009"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:28.884Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a financiar la redacción de instrumentos de planeamiento urbanístico para la creación y desarrollo de nuevas áreas empresariales en Galicia. Van dirigidas a ayuntamientos y cubren hasta el 90% del coste subvencionable con un límite máximo de 80.000 euros por proyecto.",
+  "paraQuien": "Ayuntamientos de la Comunidad Autónoma de Galicia.",
+  "cuantia": "Hasta el 90% del importe subvencionable con un máximo de 80.000,00 euros.",
+  "plazo": "Del 22 de enero de 2027 al 22 de febrero de 2027.",
+  "finSolicitud": "2027-02-22",
+  "requisitos": [
+   "Haber remitido al Consello de Contas las cuentas del último ejercicio presupuestario antes del vencimiento del plazo de la solicitud.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social, así como sin deudas con la Xunta de Galicia.",
+   "Presentar una solicitud por ayuntamiento como máximo, referida a una única actuación.",
+   "Aportar memoria técnica justificativa y la documentación gráfica exigida."
+  ],
+  "tags": [
+   "urbanismo",
+   "suelo empresarial",
+   "ayuntamientos",
+   "galicia",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:16:42.671Z"
+ },
+ "iaIntentos": 0
+}

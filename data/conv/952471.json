@@ -1,0 +1,71 @@
+{
+ "id": "952471",
+ "slug": "subvencion-naturcyl-campina-segoviana-952471",
+ "titulo": "SUBVENCION NATURCYL. CAMPIÑA SEGOVIANA",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 467.5,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.prodestursegovia.es/subvenciones",
+ "urlSede": "https://prodestur.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952471",
+ "documentos": [
+  {
+   "id": "1585162",
+   "nombre": "CONVENIO  CAMPIÑA SEGOVIANA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585162"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:16.509Z",
+ "ia": {
+  "resumen": "Esta subvención directa financia parte de los gastos de participación de la Asociación Centro de Iniciativas Turísticas Campiña Segoviana en la feria de turismo Naturcyl 2026. Concede una aportación fija de 467,50 euros para cubrir el alquiler de un módulo expositivo y la animación del stand.",
+  "paraQuien": "Asociación Centro de Iniciativas Turísticas Campiña Segoviana.",
+  "cuantia": "467,50 euros",
+  "plazo": "Hasta el 20 de diciembre de 2026 para la justificación.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Justificar la realización de la actividad y los gastos subvencionables mediante memoria y documentación económica.",
+   "Incluir el logotipo de Prodestur Segovia en los soportes de difusión y materiales gráficos.",
+   "Contratar y gestionar el espacio en la feria Naturcyl 26."
+  ],
+  "tags": [
+   "subvención",
+   "turismo",
+   "segovia",
+   "naturcyl",
+   "ecoturismo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:13:55.684Z"
+ },
+ "iaIntentos": 0
+}

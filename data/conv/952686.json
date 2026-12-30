@@ -1,0 +1,76 @@
+{
+ "id": "952686",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-para-organizar-actividades-952686",
+ "titulo": "Convocatoria para la concesión de subvenciones para organizar actividades deportivas singulares en Tolosa",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Será de 20 días naturales a partir del día siguiente al de la publicación en el BOG",
+ "textoFin": "Será de 20 días naturales a partir del día siguiente al de la publicación en el BOG",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 6000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952686",
+ "documentos": [
+  {
+   "id": "1585516",
+   "nombre": "DK_JARDUERA_BEREZIAK_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585516"
+  },
+  {
+   "id": "1585514",
+   "nombre": "DK_JARDUERA_BEREZIAK_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585514"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:42.012Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Tolosa financia la organización de actividades deportivas singulares en el municipio durante 2027. Está dirigida a personas y entidades deportivas sin ánimo de lucro y cuenta con un presupuesto total de 6.000 euros, otorgando un máximo de 3.000 euros por solicitante.",
+  "paraQuien": "Personas y entidades deportivas sin ánimo de lucro.",
+  "cuantia": "6.000 euros en total, con un límite máximo de 3.000 euros por solicitante.",
+  "plazo": "20 días naturales a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y de la Seguridad Social.",
+   "La actividad subvencionada debe ser acorde a la política deportiva del Ayuntamiento y tener un presupuesto superior a 1.500 euros.",
+   "Las asociaciones deben estar inscritas en el Registro de Asociaciones.",
+   "La sede social o la actividad debe estar ubicada en Tolosa, o bien estar dirigida a su ciudadanía."
+  ],
+  "tags": [
+   "deporte",
+   "tolosa",
+   "subvencion",
+   "gipuzkoa",
+   "actividades deportivas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:22:35.924Z"
+ },
+ "iaIntentos": 0
+}

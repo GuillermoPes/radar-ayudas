@@ -1,0 +1,76 @@
+{
+ "id": "952725",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-para-deportistas-individuales-de-952725",
+ "titulo": "Convocatoria para la concesión de subvenciones para deportistas individuales de élite.",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Será de 20 días naturales a partir del día siguiente al de la publicación en el BOG",
+ "textoFin": "Será de 20 días naturales a partir del día siguiente al de la publicación en el BOG",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 6000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952725",
+ "documentos": [
+  {
+   "id": "1585691",
+   "nombre": "DK_ELITE_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585691"
+  },
+  {
+   "id": "1585689",
+   "nombre": "DK_ELITE_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585689"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:36.005Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Tolosa dirigidas a deportistas individuales de élite para financiar gastos derivados de su participación en campeonatos internacionales oficiales. La ayuda cubre hasta el 50% del coste realizado, con un límite máximo de 800 euros por beneficiario.",
+  "paraQuien": "Deportistas individuales de élite, alto nivel o alto rendimiento de Tolosa.",
+  "cuantia": "Hasta el 50% del gasto realizado con un máximo de 800 euros (presupuesto total de la convocatoria: 6.000 euros).",
+  "plazo": "20 días naturales a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa (BOG).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado/a en Tolosa y/o representar de forma activa a un club de Tolosa desde al menos 3 años antes de la solicitud.",
+   "Practicar un deporte individual y participar en la máxima categoría en competiciones oficiales de ámbito supranacional.",
+   "Acreditar la condición de deportista de élite, alto nivel o alto rendimiento.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y de Seguridad Social."
+  ],
+  "tags": [
+   "deportes",
+   "elite",
+   "tolosa",
+   "subvencion",
+   "gipuzkoa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:21:47.147Z"
+ },
+ "iaIntentos": 0
+}

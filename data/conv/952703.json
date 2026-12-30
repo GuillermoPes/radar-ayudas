@@ -1,0 +1,86 @@
+{
+ "id": "952703",
+ "slug": "convocatoria-subvenciones-por-nacimiento-o-adopcion-a-unidades-familiares-952703",
+ "titulo": "Convocatoria Subvenciones por nacimiento o adopción a unidades familiares domiciliadas en Azuébar 2026.",
+ "organo": "AYUNTAMIENTO DE AZUÉBAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": "Inicio de la solicitud (01/01/2026) ",
+ "textoFin": "Fin de la solicitud (31/12/2026) ",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES522 - Castellón / Castelló"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 1200,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://azuebar.sedelectronica.es/preview-document/569a5f0d-5019-45c4-a16c-5a9aec73f637/",
+ "urlSede": "https://azuebar.sedelectronica.es/info.17 ",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952703",
+ "documentos": [
+  {
+   "id": "1585609",
+   "nombre": "20261229_Otros_04_Convocatoria Subvenciones por nacimiento o adopción a unidades familiares domiciliadas en Azuébar 2026..pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585609"
+  },
+  {
+   "id": "1585651",
+   "nombre": "20231211_Otros_ORDENANZA MODIFICADA REGULADORA DE LAS SUBVENCIONES PARA CUBRIR AYUDAS ECONÓMICAS POR NACIMIENTO O ADOPCIÓN, DESTINADAS A UNIDADES FAMILIARES DOMICILIADAS EN EL MUNICIPIO DE AZUÉBAR. (2).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585651"
+  },
+  {
+   "id": "1585648",
+   "nombre": "20241121_Otros_MODIFICACIÓN PLAN ESTRATÉGICO DE SUBVENCIONES AYTO AZUÉBAR 2024-2026 (3).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585648"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:40.004Z",
+ "ia": {
+  "resumen": "Esta ayuda municipal financia el apoyo a la conciliación familiar mediante una subvención económica por nacimiento o adopción. Está destinada a unidades familiares empadronadas en Azuébar y ofrece una cuantía básica de 600 euros por cada hijo nacido o adoptado durante 2026.",
+  "paraQuien": "Personas físicas residentes y empadronadas en el municipio de Azuébar que sean progenitoras o adoptantes.",
+  "cuantia": "600 euros por cada hijo nacido o adoptado (1.200 euros en caso de parto múltiple o adopción simultánea múltiple), con un presupuesto global de 1.200 euros.",
+  "plazo": "Del 1 de enero de 2026 al 31 de diciembre de 2026",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar empadronado en el municipio de Azuébar de manera ininterrumpida hasta la fecha de publicación de las bases y con anterioridad al 1 de enero de 2026.",
+   "Ser titular del libro de familia donde figure registrado el nacimiento o adopción y convivir con el menor.",
+   "No estar incurso en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones.",
+   "Presentar la solicitud y la documentación requerida en plazo."
+  ],
+  "tags": [
+   "ayuntamiento de azuébar",
+   "nacimiento",
+   "adopción",
+   "conciliación",
+   "familia",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:10:21.098Z"
+ },
+ "iaIntentos": 0
+}

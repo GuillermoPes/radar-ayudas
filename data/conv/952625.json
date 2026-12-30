@@ -1,0 +1,72 @@
+{
+ "id": "952625",
+ "slug": "convocatoria-para-concesion-de-subvenciones-plan-futuro-de-la-diputacion-de-952625",
+ "titulo": "CONVOCATORIA PARA CONCESIÓN DE SUBVENCIONES PLAN FUTURO DE LA DIPUTACIÓN DE BADAJOZ DIRIGIDO A MUNICIPIOS Y ENTIDADES LOCALES DE ÁMBITO TERRITORIAL INFERIOR AL MUNICIPIO (EATIM) DE LA PROVINCIA DE BADAJOZ CON POBLACIÓN IGUAL O INFERIOR A 20.000 HABITANTES",
+ "organo": "DIPUTACIÓN PROVINCIAL DE BADAJOZ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación del extracto de la convocatoria en el BOP",
+ "textoFin": "10 días hábiles a partir del siguiente a la publicación del extracto de la convocatoria en el BOP ",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES431 - Badajoz"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 30000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dip-badajoz.es/diputacion/subvenciones/index.php",
+ "urlSede": "https://sede.dip-badajoz.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952625",
+ "documentos": [
+  {
+   "id": "1585524",
+   "nombre": "11 Conv Plan FUT26 231226_signed.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585524"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:45.004Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Plan Futuro de la Diputación de Badajoz financia inversiones en obras y equipamientos, nuevos contratos laborales y gastos corrientes para municipios y EATIM con población igual o inferior a 20.000 habitantes. Su objetivo es mejorar los servicios locales, fomentar el empleo y combatir la despoblación en la provincia. La cuantía total máxima asciende a 30.000.000 euros distribuidos entre los ejercicios 2026 y 2027.",
+  "paraQuien": "Municipios y Entidades Locales de Ámbito Territorial Inferior al Municipio (EATIM) de la provincia de Badajoz con población igual o inferior a 20.000 habitantes.",
+  "cuantia": "30.000.000 euros en total, con importes individualizados preasignados según criterios de población, cuota de solidaridad y dispersión territorial.",
+  "plazo": "10 días hábiles a partir del día siguiente al de la publicación del extracto de la convocatoria en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Población oficial total igual o inferior a 20.000 habitantes según la revisión del Padrón municipal a 1 de enero de 2025.",
+   "Cumplir los requisitos generales exigidos en el artículo 13 de la Ley General de Subvenciones y en la OGSyT.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con la Diputación de Badajoz.",
+   "Presentar la solicitud exclusivamente por vía telemática en la sede electrónica de la Diputación de Badajoz mediante el modelo normalizado."
+  ],
+  "tags": [
+   "badajoz",
+   "ayuntamientos",
+   "empleo",
+   "inversión",
+   "despoblación",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:22:58.650Z"
+ },
+ "iaIntentos": 0
+}

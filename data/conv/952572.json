@@ -1,0 +1,93 @@
+{
+ "id": "952572",
+ "slug": "financament-de-l-accio-de-promocio-i-foment-de-l-activitat-fisica-i-l-esport-a-952572",
+ "titulo": "Finançament de l`acció de promoció i foment de l`activitat física i l`esport a les comarques lleidatanes, anualitats 2026-2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE LLEIDA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "L`endemà de la publicació al BOP",
+ "textoFin": "passats 20 dies naturals a comptar des de l`endemà de la publicació al BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93.1",
+   "nombre": "Actividades deportivas"
+  }
+ ],
+ "regiones": [
+  "ES513 - Lleida"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2430000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/58/20255802322.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952572",
+ "documentos": [
+  {
+   "id": "1585431",
+   "nombre": "DIL_JGL_20261130_05_CAST.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585431"
+  },
+  {
+   "id": "1585434",
+   "nombre": "ANNEX_BDNS_CATALÀ.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585434"
+  },
+  {
+   "id": "1585433",
+   "nombre": "ANNEX_BDNS_CAST_.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585433"
+  },
+  {
+   "id": "1585432",
+   "nombre": "DIL_JGL_20261130_05_CAT.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585432"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:52.000Z",
+ "ia": {
+  "resumen": "La Diputación de Lleida convoca ayudas para financiar la promoción y el fomento de la actividad física y el deporte en las comarcas leridanas para las anualidades 2026-2027. La subvención está destinada a entidades deportivas, federaciones y deportistas individuales de la zona. El presupuesto total de la convocatoria es de 2.430.000 euros.",
+  "paraQuien": "Entidades deportivas sin ánimo de lucro, federaciones deportivas y deportistas individuales en la provincia de Lleida.",
+  "cuantia": "El importe varía según el programa: entre 2.000,00 € y 29.999,99 € para programas generales, de 1.000 € hasta un máximo del 90% para discapacidad, de 1.000,00 € a 25.000,00 € para deportistas, y de 1.000,00 € a 10.000,00 € para fases de ascenso.",
+  "plazo": "20 días naturales a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Lleida.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Estar inscrito o adscrito en el Registro de Entidades Deportivas de la Generalitat de Catalunya cuando corresponda.",
+   "Cumplir con los requisitos de empadronamiento aplicables a deportistas en la demarcación de Lleida.",
+   "Presentar la solicitud mediante formulario telemático y aportar la memoria de la actividad junto al presupuesto."
+  ],
+  "tags": [
+   "deporte",
+   "lleida",
+   "subvencion",
+   "actividad fisica",
+   "autonomos",
+   "entidades deportivas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:23:43.280Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,76 @@
+{
+ "id": "952707",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-para-el-deporte-escolar-952707",
+ "titulo": "Convocatoria para la concesión de subvenciones para el deporte escolar.",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Será de 20 días naturales a partir del día siguiente al de la publicación en el BOG",
+ "textoFin": "Será de 20 días naturales a partir del día siguiente al de la publicación en el BOG",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952707",
+ "documentos": [
+  {
+   "id": "1585662",
+   "nombre": "DK_E_KIROLA_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585662"
+  },
+  {
+   "id": "1585660",
+   "nombre": "DK_E_KIROLA_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585660"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:38.999Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Tolosa dirigidas a centros escolares y asociaciones de familias para financiar gastos de transporte de deporte escolar, la campaña de natación y personal para inclusión. El presupuesto total de la convocatoria asciende a 50.000 euros.",
+  "paraQuien": "Centros escolares y asociaciones de familias sin ánimo de lucro con sede central en Tolosa.",
+  "cuantia": "50.000 euros en total.",
+  "plazo": "20 días naturales a partir del día siguiente al de la publicación en el Boletín Oficial de Gipuzkoa (BOG).",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y de la Seguridad Social.",
+   "No mantener deudas o sanciones tributarias en periodo ejecutivo con el Ayuntamiento de Tolosa.",
+   "Tener la sede social en Tolosa.",
+   "Cumplir la normativa vigente sobre deporte escolar en Gipuzkoa."
+  ],
+  "tags": [
+   "deporte escolar",
+   "tolosa",
+   "transporte",
+   "inclusión",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:22:27.145Z"
+ },
+ "iaIntentos": 0
+}

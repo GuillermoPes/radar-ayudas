@@ -1,0 +1,77 @@
+{
+ "id": "952525",
+ "slug": "conv-2027-coop-int-desarr-952525",
+ "titulo": "CONV. 2027 COOP. INT. DESARR.",
+ "organo": "ÁREA DE GOBIERNO DE POLÍTICAS SOCIALES, FAMILIA E IGUALDAD",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DIA SIGUIENTE AL DE LA PUBLICACION DE CONVOCATORIA EN EL BOLETIN OFICIAL DE COMUNIDAD DE MADRID",
+ "textoFin": "30 DIAS NATURALES CONTADOS DESDE 12:00 DEL SIGUIENTE A LA PUBLICACION DE LA CONVOCATORIA EN EL BOCM.",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 6000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952525",
+ "documentos": [
+  {
+   "id": "1585298",
+   "nombre": "Anexos a la convocatoria.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585298"
+  },
+  {
+   "id": "1585297",
+   "nombre": "BASES DE LA CONVOCATORIA CONV.SUBV.2027 PROY.COOP.INTERNAC.PARA EL DESARROLLO.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585297"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:01.998Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones en concurrencia competitiva destinada a financiar proyectos de cooperación internacional para el desarrollo. Cuenta con un presupuesto total de 6.000.000 euros gestionado por el Área de Gobierno de Políticas Sociales, Familia e Igualdad de Madrid.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades especializadas en cooperación internacional.",
+  "cuantia": "6.000.000 euros en total.",
+  "plazo": "30 días naturales contados desde las 12:00 del día siguiente a la publicación de la convocatoria en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de Organizaciones No Gubernamentales de Desarrollo de la AECID.",
+   "Disponer de sede abierta o delegación permanente en el municipio de Madrid con personal permanente.",
+   "Estar en posesión de Escritura o Acta fundacional y Estatutos inscritos con al menos dos años de anterioridad.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "cooperación",
+   "desarrollo",
+   "madrid",
+   "subvención",
+   "ongd",
+   "social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:26:13.540Z"
+ },
+ "iaIntentos": 0
+}

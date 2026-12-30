@@ -1,0 +1,73 @@
+{
+ "id": "952716",
+ "slug": "convocatoria-bases-de-ayudas-municipales-ano-2026-para-financiar-proyectos-de-952716",
+ "titulo": "Convocatoria bases de ayudas municipales año 2026 para financiar proyectos de cooperación al desarrollo",
+ "organo": "AYUNTAMIENTO DE SAN MILLÁN/DONEMILIAGA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-08",
+ "textoInicio": "a partir del día siguiente de la insercción del anuncio de la convocatoria en el BOTHA",
+ "textoFin": "8 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "99",
+   "nombre": "Actividades de organizaciones y organismos extraterritoriales"
+  }
+ ],
+ "regiones": [
+  "ES21 - PAIS VASCO"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 12918.84,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.donemiliaga.eus",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952716",
+ "documentos": [
+  {
+   "id": "1585565",
+   "nombre": "BDNS CONVOCATORIA EXTRACTO ONGs 2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585565"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:37.005Z",
+ "ia": {
+  "resumen": "Ayudas municipales para cofinanciar proyectos de cooperación al desarrollo en países en vías de desarrollo durante 2026. Están dirigidas a entidades y personas sin ánimo de lucro vinculadas al municipio de San Millán. La dotación presupuestaria total de la convocatoria es de 12.918,84 euros.",
+  "paraQuien": "Organizaciones, instituciones no gubernamentales y personas físicas o jurídicas sin ánimo de lucro con vinculación a San Millán.",
+  "cuantia": "12.918,84 euros como dotación máxima de la partida presupuestaria.",
+  "plazo": "A partir del día siguiente de la inserción del anuncio en el BOTHA y hasta el 8 de febrero de 2027.",
+  "finSolicitud": "2027-02-08",
+  "requisitos": [
+   "Los proyectos deben realizarse entre enero y diciembre de 2026.",
+   "Las entidades solicitantes deben carecer de ánimo de lucro y tener entre sus fines la cooperación al desarrollo.",
+   "Contar con personas socias o colaborar directamente en el proyecto con relación en el municipio de San Millán.",
+   "Quedan excluidas las empresas y entidades con ánimo de lucro."
+  ],
+  "tags": [
+   "cooperación",
+   "desarrollo",
+   "ayuntamiento",
+   "san millán",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:09:50.656Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,71 @@
+{
+ "id": "952498",
+ "slug": "subvencion-naturcyl-cit-el-espinar-952498",
+ "titulo": "SUBVENCION NATURCYL. CIT EL ESPINAR",
+ "organo": "DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  }
+ ],
+ "regiones": [
+  "ES416 - Segovia"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 467.5,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.prodestursegovia.es/subvenciones",
+ "urlSede": "https://prodestur.sedelectronica.es/info.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952498",
+ "documentos": [
+  {
+   "id": "1585241",
+   "nombre": "CONVENIO CIT ESPINAR.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585241"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:09.814Z",
+ "ia": {
+  "resumen": "Esta subvención directa financia parcialmente los gastos de participación del Centro de Iniciativas Turísticas del Espinar en la feria Naturcyl 2026. Cubre el 50% del coste del alquiler del módulo expositivo, así como la animación del stand y su difusión. El importe concedido asciende a 467,50 euros.",
+  "paraQuien": "El Centro de Iniciativas Turísticas del Espinar.",
+  "cuantia": "467,50 euros.",
+  "plazo": "Hasta el 15 de diciembre de 2026 para la presentación de la documentación justificativa.",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "Contratar el espacio expositivo y realizar la actividad prevista en la Feria Naturcyl 2026.",
+   "Justificar adecuadamente los gastos mediante factura y justificante bancario antes de la fecha límite.",
+   "Incluir la difusión y el logotipo de Prodestur Segovia en los soportes de comunicación."
+  ],
+  "tags": [
+   "naturcyl",
+   "turismo",
+   "segovia",
+   "feria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:13:44.801Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,107 @@
+{
+ "id": "952803",
+ "slug": "ayudas-agrupaciones-defensa-sanitaria-ganadera-linea-b-952803",
+ "titulo": "AYUDAS AGRUPACIONES DEFENSA SANITARIA GANADERA - LÍNEA B",
+ "organo": "CONSEJERÍA DE MEDIO AMBIENTE, AGRICULTURA E INTERIOR",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "AL DIA SIGUIENTE DE LA PUBLICACIÓN DEL EXTRACTO DE LA CONVOCATORIA EN EL BOCM",
+ "textoFin": "UN MES DESDE EL INICIO DEL PLAZO DE PRESENTACIÓN DE SOLICITUDES",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.4",
+   "nombre": "Producción ganadera"
+  }
+ ],
+ "regiones": [
+  "ES30 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 600000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2024/09/06/BOCM-20240906-12.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952803",
+ "documentos": [
+  {
+   "id": "1585916",
+   "nombre": "Anexos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585916"
+  },
+  {
+   "id": "1585910",
+   "nombre": "Modelo de Solicitud.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585910"
+  },
+  {
+   "id": "1585911",
+   "nombre": "Anexos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585911"
+  },
+  {
+   "id": "1585912",
+   "nombre": "Anexos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585912"
+  },
+  {
+   "id": "1585913",
+   "nombre": "Anexos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585913"
+  },
+  {
+   "id": "1585914",
+   "nombre": "Anexos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585914"
+  },
+  {
+   "id": "1585915",
+   "nombre": "Anexos.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585915"
+  },
+  {
+   "id": "1585909",
+   "nombre": "Texto Convocatoria BDNS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585909"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:22.997Z",
+ "ia": {
+  "resumen": "Estas ayudas de la Comunidad de Madrid financian los programas zootécnico-sanitarios y las pruebas veterinarias de las Agrupaciones de Defensa Sanitaria Ganadera (ADS). Van dirigidas a entidades del sector ganadero para cubrir los costes de sus programas sanitarios. El presupuesto total asciende a 600.000 euros.",
+  "paraQuien": "Agrupaciones de Defensa Sanitaria Ganadera y entidades del sector ganadero en la Comunidad de Madrid.",
+  "cuantia": "600000 euros",
+  "plazo": "Un mes desde el inicio del plazo de presentación de solicitudes.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Formar parte de una Agrupación de Defensa Sanitaria Ganadera (ADS).",
+   "Haber ejecutado correctamente el Programa Zootécnico-sanitario.",
+   "Disponer de facturas justificativas de los gastos y honorarios veterinarios.",
+   "Aportar la relación de ganaderos y censo de animales que han cumplido el programa."
+  ],
+  "tags": [
+   "ganaderia",
+   "sanidad animal",
+   "subvencion",
+   "madrid",
+   "veterinaria",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:18:48.916Z"
+ },
+ "iaIntentos": 0
+}

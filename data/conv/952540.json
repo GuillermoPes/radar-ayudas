@@ -1,0 +1,72 @@
+{
+ "id": "952540",
+ "slug": "termalismo-provincial-2027-952540",
+ "titulo": "TERMALISMO PROVINCIAL 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE ZARAGOZA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DESDE PUBLICACIÓN EN BDNS",
+ "textoFin": "15 DÍAS HÁBILES",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES243 - Zaragoza"
+ ],
+ "ccaa": [
+  "aragon"
+ ],
+ "presupuesto": 300000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.dpz.es/BOPZ/obtenerContenidoEdicto.do?idEdicto=834288&numBop=128&fechaPub=jueves 6 de junio de 2024",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952540",
+ "documentos": [
+  {
+   "id": "1585326",
+   "nombre": "NORMAS_Y_ANEXOS_TERMALISMO_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585326"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:58.999Z",
+ "ia": {
+  "resumen": "Programa provincial de bono termal para facilitar el acceso a tratamientos terapéuticos en balnearios de la provincia de Zaragoza durante el año 2027. Financia hasta el 40% del coste de la estancia con un límite máximo de 300 euros por beneficiario. Está destinado a personas mayores y colectivos en situación de vulnerabilidad.",
+  "paraQuien": "Personas mayores y colectivos en situación de vulnerabilidad empadronados en municipios de la provincia de Zaragoza.",
+  "cuantia": "Hasta el 40% del coste de la estancia con un máximo de 300 euros por beneficiario.",
+  "plazo": "10 días hábiles desde el día siguiente al de la publicación en el Boletín Oficial de la Provincia de Zaragoza del listado de balnearios adheridos y sus precios.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en un municipio de la provincia de Zaragoza.",
+   "Tener cumplidos los 60 años o más en el año 2027, o ser pensionista menor de 60 años, o tener reconocida discapacidad igual o superior al 60% o grado II de dependencia.",
+   "Presentar la solicitud y la documentación obligatoria en plazo y forma.",
+   "No hallarse incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "termalismo",
+   "zaragoza",
+   "mayores",
+   "salud",
+   "bienestar",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:25:14.253Z"
+ },
+ "iaIntentos": 0
+}

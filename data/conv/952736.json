@@ -1,0 +1,92 @@
+{
+ "id": "952736",
+ "slug": "resolucion-del-director-general-de-cultura-por-la-que-se-convocan-de-forma-952736",
+ "titulo": "Resolución del director general de Cultura por la que se convocan, de forma anticipada  para el ejercicio 2027, las ayudas a las librerías de la Comunitat Valenciana para potenciar las  actividades culturales de promoción del libro y la lectura",
+ "organo": "SECRETARÍA AUTONÓMICA DE CULTURA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de la publicación en el DOGV",
+ "textoFin": "15 días hábiles desde el día siguiente a la publicación en el DOGV",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "47.6",
+   "nombre": "Comercio al por menor de artículos culturales y recreativos"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 315000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/es/resultat-dogv?signatura=2025/36385",
+ "urlSede": "Sede PROP de la Generalitat",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952736",
+ "documentos": [
+  {
+   "id": "1586023",
+   "nombre": "07_Resolucio_convocatoria_annex_S0051_CULLB_OK_Intervencio_Valencia.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586023"
+  },
+  {
+   "id": "1586022",
+   "nombre": "07_Resolucion_convocatoria_anexo_S0051_CULLB_OK_Intervencion.docx",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586022"
+  },
+  {
+   "id": "1586024",
+   "nombre": "01_CULLIB_Solicitud_14486_BI_.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586024"
+  },
+  {
+   "id": "1586025",
+   "nombre": "02_CULLIB_Anexo_I_memoria_actividades.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586025"
+  },
+  {
+   "id": "1586026",
+   "nombre": "14642 03_CULLIB_Anexo II_memoria_economica.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586026"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:34.033Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades culturales de promoción del libro y la lectura en las librerías de la Comunitat Valenciana. Está dirigida a pymes y personas físicas que desarrollan actividad económica en el sector. El presupuesto total asciende a 315.000 euros.",
+  "paraQuien": "Librerías de la Comunitat Valenciana (pymes y autónomos).",
+  "cuantia": "315.000 euros en total.",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación en el DOGV.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar dado de alta en el código CNAE 47.61 o 47.62 (y epígrafe 659.4 del IAE para personas físicas).",
+   "Disponer de establecimiento físico abierto al público con horario comercial regular.",
+   "Contar con un catálogo de fondo editorial para la venta de al menos 2.000 ejemplares de 30 sellos editoriales diferentes.",
+   "Presentar la memoria de actuaciones, la memoria económica y los justificantes de gastos y pagos."
+  ],
+  "tags": [
+   "librerías",
+   "cultura",
+   "valencia",
+   "libros",
+   "lectura",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:21:19.510Z"
+ },
+ "iaIntentos": 0
+}

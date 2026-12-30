@@ -1,0 +1,69 @@
+{
+ "id": "952757",
+ "slug": "subvencion-de-concesion-directa-de-caracter-excepcional-mediante-convenio-para-952757",
+ "titulo": "SUBVENCIÓN DE CONCESIÓN DIRECTA DE CARÁCTER EXCEPCIONAL MEDIANTE CONVENIO PARA EL MANTENIMIENTO DEL VEHÍCULO ADAPTADO PARA USO DE PESONAS CON MOVILIDAD REDUCIDA",
+ "organo": "AYUNTAMIENTO DE LLANERA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "sin plazo",
+ "textoFin": "sin plazo",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://miprincipado.asturias.es/bopa/2010/08/02/2010-16421.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952757",
+ "documentos": [
+  {
+   "id": "1585746",
+   "nombre": "Certificado  - SEFYCU 257570.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585746"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:33.007Z",
+ "ia": {
+  "resumen": "Esta subvención de concesión directa está destinada a compensar los mayores gastos de mantenimiento, reparación y seguro del único vehículo adaptado para personas con movilidad reducida en el municipio de Llanera. Cuenta con un presupuesto total de 3.000 euros y se otorga de forma excepcional para garantizar la accesibilidad universal en el transporte.",
+  "paraQuien": "Propietario del único vehículo adaptado para personas con movilidad reducida en Llanera.",
+  "cuantia": "3.000 euros",
+  "plazo": "Sin plazo",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser propietario del único vehículo adaptado para personas con movilidad reducida en el municipio de Llanera",
+   "Destinar la ayuda a cubrir el mayor precio del seguro y el mantenimiento de la adaptación del vehículo"
+  ],
+  "tags": [
+   "ayuntamiento de llanera",
+   "autotaxi",
+   "movilidad reducida",
+   "transporte adaptado",
+   "subvencion directa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:21:10.200Z"
+ },
+ "iaIntentos": 0
+}

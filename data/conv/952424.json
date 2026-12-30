@@ -1,0 +1,77 @@
+{
+ "id": "952424",
+ "slug": "plan-de-obras-e-servizos-de-competencia-municial-plan-provincia-2027-952424",
+ "titulo": "PLAN DE OBRAS E SERVIZOS DE COMPETENCIA MUNICIAL (PLAN +PROVINCIA) 2027",
+ "organo": "COOPERACIÓN COS MUNICIPIOS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-01-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93.2",
+   "nombre": "Otras actividades recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES114 - Pontevedra"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 15000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bdns.depo.es/?DMNDCB",
+ "urlSede": "http://sede.depo.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952424",
+ "documentos": [
+  {
+   "id": "1585098",
+   "nombre": "Bases reguladoras do Plan +Provincia liñas 2 3 e 4 gal gab2.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585098"
+  },
+  {
+   "id": "1585097",
+   "nombre": "Bases reguladoras do Plan +Provincia liñas 2, 3 e 4 cast gab2.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585097"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:01:26.881Z",
+ "ia": {
+  "resumen": "El Plan de Obras e Servizos de Competencia Municipal (Plan +Provincia) 2027 de la Diputación de Pontevedra financia actuaciones locales en municipios de hasta 50.000 habitantes. Está dotado con un presupuesto total de 15.000.000 euros para líneas destinadas a gastos corrientes, empleo y redacción de proyectos.",
+  "paraQuien": "Concellos de la provincia de Pontevedra con una población de derecho de hasta 50.000 habitantes.",
+  "cuantia": "15.000.000,00 € en total para el ejercicio 2027, repartidos entre los municipios beneficiarios según criterios de población, superficie, núcleos y reto demográfico.",
+  "plazo": "Tres meses contados a partir del día siguiente al de la publicación de las bases y del extracto de la convocatoria en el BOPPO y en la BDNS.",
+  "finSolicitud": "2027-01-31",
+  "requisitos": [
+   "Ser un concello de la provincia de Pontevedra con una población de derecho de hasta 50.000 habitantes.",
+   "Presentar las solicitudes obligatoriamente por vía electrónica a través de la Sede electrónica de la Diputación de Pontevedra.",
+   "Aportar la documentación específica requerida según la línea de subvención correspondiente.",
+   "Cumplir con las obligaciones tributarias y con la Seguridad Social o presentar declaración responsable."
+  ],
+  "tags": [
+   "pontevedra",
+   "ayuntamiento",
+   "empleo",
+   "obras",
+   "subvencion",
+   "local"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:15:24.286Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,82 @@
+{
+ "id": "952791",
+ "slug": "feader-pagos-de-compensacion-en-zonas-de-montana-c-m-convocatoria-2027-952791",
+ "titulo": "FEADER PAGOS DE COMPENSACION EN ZONAS DE MONTANA C.M.CONVOCATORIA 2027",
+ "organo": "CONSEJERÍA DE MEDIO AMBIENTE, AGRICULTURA E INTERIOR",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-02-01",
+ "finSolicitud": "2027-04-30",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 1200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/11/15/BOCM-20231115-23.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952791",
+ "documentos": [
+  {
+   "id": "1585845",
+   "nombre": "Texto Convocatoria BDNS  Orden 5302/2026 anonimizada.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585845"
+  },
+  {
+   "id": "1585847",
+   "nombre": "Anexos  Anexo III.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585847"
+  },
+  {
+   "id": "1585846",
+   "nombre": "Anexos  Anexo II.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585846"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:26.004Z",
+ "ia": {
+  "resumen": "Esta convocatoria destina 1.200.000 euros para indemnizar los costes adicionales y la pérdida de ingresos de agricultores y ganaderos que mantienen la actividad agraria en zonas de montaña de la Comunidad de Madrid. La ayuda se otorga mediante una prima por hectárea con un límite máximo de 50 hectáreas por explotación.",
+  "paraQuien": "Personas físicas titulares de explotaciones agrarias o socios de cooperativas agrarias y SAT en zonas de montaña de Madrid.",
+  "cuantia": "200 euros por hectárea indemnizable, con un presupuesto total de 1.200.000 euros.",
+  "plazo": "Del 2027-02-01 al 2027-04-30.",
+  "finSolicitud": "2027-04-30",
+  "requisitos": [
+   "Ser titular de una explotación agraria o socio de una entidad prioritaria en municipios de zona de montaña.",
+   "Acreditar la condición de agricultor activo.",
+   "Contar con una superficie agrícola mínima de 2 hectáreas.",
+   "Cumplir con la carga ganadera correspondiente o aprovechamiento de pastos a siega, y cumplir las normativas de condicionalidad."
+  ],
+  "tags": [
+   "agricultura",
+   "ganadería",
+   "montaña",
+   "madrid",
+   "pac",
+   "feader"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:07:26.929Z"
+ },
+ "iaIntentos": 0
+}

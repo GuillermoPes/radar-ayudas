@@ -1,0 +1,81 @@
+{
+ "id": "952777",
+ "slug": "concurso-comparsas-de-carnaval-2027-952777",
+ "titulo": "Concurso comparsas de Carnaval 2027",
+ "organo": "AYUNTAMIENTO DE PALAU-SOLITÀ I PLEGAMANS",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-01-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "93.2",
+   "nombre": "Otras actividades recreativas y de entretenimiento"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anunci/3159658/aprovacio-inicial-de-l-ordenanca-general-de-subvencions-i-les-bases-reguladores-de-les-subvencions-a-entitats-sense-afany-de-lucre-ajuntament-de-palau-solita-i-plegamans",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952777",
+ "documentos": [
+  {
+   "id": "1585803",
+   "nombre": "Bases_concurs_de_comparses_2027_CAT_(1).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585803"
+  },
+  {
+   "id": "1585802",
+   "nombre": "Bases_concurso_de_comparsas_2027_CAST.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585802"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:29.008Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia premios en metálico para las mejores comparsas y carrossas del concurso de Carnaval de 2027 en Palau-solità i Plegamans. Está dirigida a grupos, entidades y personas físicas o jurídicas que participen en la rúa. El presupuesto total asciende a 1.500 euros distribuidos en varias categorías.",
+  "paraQuien": "Grupos, entidades y personas físicas o jurídicas que participen en el concurso de comparsas.",
+  "cuantia": "1.500 euros en total, con premios de 300 euros por categoría (originalidad, vestuario, coreografía, simpatía y carroza).",
+  "plazo": "Del 18 de enero al 28 de enero de 2027.",
+  "finSolicitud": "2027-01-28",
+  "requisitos": [
+   "Inscribirse telemáticamente en la web del Ayuntamiento entre el 18 y el 28 de enero de 2027.",
+   "Formar un colectivo no inferior a 5 personas con indumentaria u obra homogénea.",
+   "Nombrar a un miembro responsable de la comparsa visible durante la rúa.",
+   "Cumplir los requisitos de seguridad y normativas de vehículos si se participa con carroza."
+  ],
+  "tags": [
+   "carnaval",
+   "comparsas",
+   "premios",
+   "cultura",
+   "ayuntamiento",
+   "barcelona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:09:11.472Z"
+ },
+ "iaIntentos": 0
+}

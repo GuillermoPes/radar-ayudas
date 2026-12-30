@@ -1,0 +1,77 @@
+{
+ "id": "952548",
+ "slug": "conv-2027-educ-desarr-sostenible-952548",
+ "titulo": "CONV. 2027 EDUC. DESARR. SOSTENIBLE",
+ "organo": "ÁREA DE GOBIERNO DE POLÍTICAS SOCIALES, FAMILIA E IGUALDAD",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "12H DIA SIGUIENTE A LA PUBLICACIÓN DE CONVOCATORIA EN EL BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+ "textoFin": "30 DÍAS NATURALES A PARTIR DE LAS 12,00H DEL DÍA SIGUIENTE A PUBLICACIÓN DE CONVOCATORIA EN EL BOCM",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES300 - Madrid"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 650000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2013/11/22/BOCM-20131122-34.PDF",
+ "urlSede": "https://sede.madrid.es/portal/site/tramites/menuitem.c61bb691882ed9d32e202e2084f1a5a0/?vgnextoid=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextchannel=5a9d5d53be9a0210VgnVCM100000171f5a0aRCRD&vgnextfmt=default",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952548",
+ "documentos": [
+  {
+   "id": "1585381",
+   "nombre": "Anexos a la convocatoria.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585381"
+  },
+  {
+   "id": "1585380",
+   "nombre": "BASES DE LA CONVOCATORIA CONV.ANTIC.2027 SUBV.PROY.ED.DESARR.SOST Y CIUD.GLOBAL.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585380"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:57.007Z",
+ "ia": {
+  "resumen": "Convocatoria para financiar proyectos de educación para el desarrollo sostenible y ciudadanía global en el municipio de Madrid. Destinada a personas jurídicas sin actividad económica mediante subvenciones directas sin contraprestación. Cuenta con un presupuesto total de 650.000 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica, asociaciones y fundaciones.",
+  "cuantia": "650000 euros en total para la convocatoria",
+  "plazo": "30 días naturales a partir de las 12:00h del día siguiente a la publicación de la convocatoria en el BOCM",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de Organizaciones No Gubernamentales de Desarrollo de la AECID",
+   "Disponer de sede abierta en el municipio de Madrid con personal permanente",
+   "Tener Escritura o Acta fundacional y Estatutos inscritos con al menos dos años de anterioridad a la convocatoria",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social"
+  ],
+  "tags": [
+   "madrid",
+   "sostenibilidad",
+   "educacion",
+   "subvencion",
+   "asociaciones",
+   "ongd"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:25:03.083Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "952626",
+ "slug": "bases-reguladoras-y-convocatoria-de-ayudas-de-concesion-directa-para-952626",
+ "titulo": "Bases Reguladoras y Convocatoria de Ayudas de Concesión Directa para participantes en los itinerarios de inserción laboral realizados dentro del Proyecto “ISLA V” promovido por la Diputación de Cáceres",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CÁCERES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-06-30",
+ "textoInicio": "a partir del día siguiente a la publicación del Extracto en BOP DE CÁCERES",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 400000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlSede": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952626",
+ "documentos": [
+  {
+   "id": "1585513",
+   "nombre": "Resolución firmada por VicePta.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1585513"
+  }
+ ],
+ "ingestadoEn": "2026-12-30T13:00:44.000Z",
+ "ia": {
+  "resumen": "Ayudas económicas directas en forma de becas de formación para fomentar la participación en itinerarios de inserción laboral del Proyecto Isla V de la Diputación de Cáceres. Financia la asistencia efectiva a acciones formativas para personas desempleadas con bajos ingresos. El importe asciende a 13,45 euros brutos diarios.",
+  "paraQuien": "Personas físicas en situación de desempleo inscritas como demandantes de empleo que participen en los itinerarios formativos del Proyecto Isla V.",
+  "cuantia": "13,45 euros brutos diarios por día de asistencia efectiva.",
+  "plazo": "A partir del día siguiente a la publicación del extracto en el BOP de Cáceres y hasta el 30 de junio de 2027.",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Estar en situación de desempleo e inscrito como demandante de empleo.",
+   "Carecer de rentas o ingresos mensuales iguales o superiores al 75 % del IPREM.",
+   "Participar en los itinerarios formativos del Proyecto Isla V.",
+   "Asistir al menos al 75 por ciento de las horas de duración del itinerario y superar las pruebas."
+  ],
+  "tags": [
+   "empleo",
+   "formación",
+   "becas",
+   "cáceres",
+   "desempleo",
+   "fse+"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:10:52.652Z"
+ },
+ "iaIntentos": 0
+}

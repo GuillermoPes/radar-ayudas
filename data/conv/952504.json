@@ -1,0 +1,64 @@
+{
+ "id": "952504",
+ "slug": "subvenciones-para-la-realizacion-de-programas-de-formacion-dirigidos-a-personas-952504",
+ "titulo": "Subvenciones para la realización de programas de formación dirigidos a personas ocupadas 2027",
+ "organo": "SERVICIO NAVARRO DE EMPLEO - NAFAR LANSARE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El plazo de presentación de solicitudes se iniciará al día siguiente al de publicación en BON",
+ "textoFin": "El plazo de presentación de solicitudes es de 15 días naturales",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "85.5",
+   "nombre": "Otra educación"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 2200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952504",
+ "documentos": [],
+ "ingestadoEn": "2026-12-30T13:01:09.608Z",
+ "ia": {
+  "resumen": "Subvenciones gestionadas por el Servicio Navarro de Empleo para financiar programas de formación dirigidos a personas ocupadas en Navarra. Cuenta con un presupuesto total de 2.200.000 euros para el periodo 2027.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en Navarra.",
+  "cuantia": "2.200.000 euros de presupuesto total.",
+  "plazo": "15 días naturales desde el día siguiente al de la publicación en el BON.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividad económica en la Comunidad Foral de Navarra",
+   "Ser PYME o persona física",
+   "Realizar programas de formación dirigidos a personas ocupadas"
+  ],
+  "tags": [
+   "formación",
+   "navarra",
+   "empleo",
+   "ocupados",
+   "pyme"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-30T13:27:24.298Z"
+ },
+ "iaIntentos": 0
+}
