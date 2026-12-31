@@ -1,0 +1,76 @@
+{
+ "id": "953056",
+ "slug": "orden-de-la-consejeria-de-agricultura-ganaderia-pesca-y-soberania-alimentaria-953056",
+ "titulo": "ORDEN DE LA CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA POR LA QUE SE CONVOCA PARA LA CAMPAÑA 2027 LA “AYUDA A LOS PRODUCTORES DE PLÁTANO IGP”",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "15 de enero de 2027",
+ "textoFin": "15 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.1",
+   "nombre": "Cultivos no perennes"
+  },
+  {
+   "codigo": "01.2",
+   "nombre": "Cultivos perennes"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 141100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.gobiernodecanarias.org/boc/",
+ "urlSede": "https://sede.gobiernodecanarias.org/sede/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953056",
+ "documentos": [
+  {
+   "id": "1586620",
+   "nombre": "ORDEN PLÁTANOS (V. FINAL).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586620"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:22.257Z",
+ "ia": {
+  "resumen": "Convocatoria de ayudas para la campaña 2027 destinadas a los productores de plátano fresco con IGP 'Plátano de Canarias'. Financia una ayuda en función de las cantidades de referencia asignadas y un complemento por cultivo al aire libre, con un presupuesto total de 141.100.000 euros.",
+  "paraQuien": "Productores de plátanos con explotaciones en Canarias afiliados a una Organización de Productores de Plátano (OPP).",
+  "cuantia": "141.100.000 euros en total, calculada según cantidades de referencia y un complemento de 1.200 euros por hectárea y año para cultivo al aire libre.",
+  "plazo": "Del 15 de enero de 2027 al 15 de febrero de 2027",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Estar afiliado a una Organización de Productores de Plátano (OPP) reconocida.",
+   "Tener las superficies productivas inscritas correctamente en el Registro de OPP y en SIGPAC.",
+   "Estar inscrito en la IGP 'Plátano de Canarias' y cumplir con la condición de agricultor activo.",
+   "Haber producido y comercializado plátanos durante la campaña 2027 al menos en un 70% de la cantidad de referencia asignada."
+  ],
+  "tags": [
+   "agricultura",
+   "canarias",
+   "platano",
+   "subvencion",
+   "posei",
+   "igp"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:30:37.418Z"
+ },
+ "iaIntentos": 0
+}

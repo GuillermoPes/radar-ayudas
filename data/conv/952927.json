@@ -1,0 +1,74 @@
+{
+ "id": "952927",
+ "slug": "ayudas-a-explotaciones-agropecuarias-para-la-transicion-energetica-2027-minimis-952927",
+ "titulo": "Ayudas a explotaciones agropecuarias para la transición energética 2027. Mínimis.",
+ "organo": "DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación en BON",
+ "textoFin": "El mismo día en que se produjo la publicación, del mes siguiente",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 650000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952927",
+ "documentos": [
+  {
+   "id": "1586260",
+   "nombre": "Resolución BBRR 5001 2027_430E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586260"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:48.271Z",
+ "ia": {
+  "resumen": "Estas ayudas financian inversiones en instalaciones de energías renovables para uso térmico y generación de electricidad en explotaciones agropecuarias de Navarra. Están dirigidas a titulares de explotaciones, comunidades de regantes y asociaciones agrarias para facilitar su transición energética. La subvención cubre el 60% del gasto subvencionable hasta un máximo de 30.000 euros.",
+  "paraQuien": "Titulares de explotaciones agropecuarias, comunidades de regantes y asociaciones de productores agrícolas en Navarra.",
+  "cuantia": "El 60% del gasto subvencionable con un límite máximo de 30.000 euros.",
+  "plazo": "1 mes desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": "2027-01-30",
+  "requisitos": [
+   "Estar la explotación inscrita en el registro de explotaciones agrarias de Navarra (REAN).",
+   "La actividad económica no debe causar un perjuicio significativo a objetivos medioambientales.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la normativa aplicable.",
+   "Acreditar el cumplimiento de los plazos de pago previstos en la Ley de Lucha contra la Morosidad en subvenciones superiores a 30.000 euros."
+  ],
+  "tags": [
+   "transición energética",
+   "renovables",
+   "agropecuario",
+   "navarra",
+   "subvención",
+   "autónomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:31:32.459Z"
+ },
+ "iaIntentos": 0
+}

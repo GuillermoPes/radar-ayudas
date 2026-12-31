@@ -1,0 +1,72 @@
+{
+ "id": "952948",
+ "slug": "convocatoria-de-ayudas-para-estudiantes-curso-academico-2026-2027-952948",
+ "titulo": "Convocatoria de ayudas para estudiantes. Curso académico 2026/2027",
+ "organo": "AYUNTAMIENTO DE TOMELLOSO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente de su publicación en tablón de Anuncios del Ayuntamiento de Tomelloso",
+ "textoFin": "Transcurridos 15 días hábiles desde la publicación en el tablón de Anuncios ",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES422 - Ciudad Real"
+ ],
+ "ccaa": [
+  "castilla-la-mancha"
+ ],
+ "presupuesto": 24000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://etablon.dipucr.es:4443/eTablon/tablon.jsf?entidad=037",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952948",
+ "documentos": [
+  {
+   "id": "1586302",
+   "nombre": "Decretos Educación-2026-9557.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586302"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:43.299Z",
+ "ia": {
+  "resumen": "Ayudas convocadas por el Ayuntamiento de Tomelloso para financiar gastos corrientes de residencia, matrícula, material, libros, instrumentos o transporte del curso 2026/2027. Dirigidas a estudiantes empadornados en el municipio que cumplan los requisitos académicos y de renta. El presupuesto global asciende a 24.000 euros.",
+  "paraQuien": "Vecinos de Tomelloso que cursen estudios oficiales universitarios, postgrado, secundaria post-obligatoria, a distancia o musicales.",
+  "cuantia": "Importe variable según el nivel de estudios y tipo de ayuda (máximo 15.000 euros distribuidos para universitarios presenciales, 2.000 para secundaria, 1.500 para máster/distancia y 4.000 para estudios musicales).",
+  "plazo": "15 días hábiles contados a partir del día siguiente a la fecha de publicación de las bases.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en la unidad familiar en Tomelloso con una antigüedad no inferior a un año.",
+   "Cumplir con los requisitos de matrícula y rendimiento académico establecidos según el nivel de estudios.",
+   "No superar los umbrales de renta familiar máximos permitidos en función de los miembros computables.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social y sin deudas con el Ayuntamiento de Tomelloso."
+  ],
+  "tags": [
+   "educacion",
+   "ayudas",
+   "estudiantes",
+   "tomelloso",
+   "becas",
+   "curso2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:31:27.591Z"
+ },
+ "iaIntentos": 0
+}

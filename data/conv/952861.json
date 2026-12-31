@@ -40,7 +40,18 @@
  "urlBases": "http://boib.caib.es/pdf/2005073/mp41.pdf",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952861",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1586221",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586221"
+  },
+  {
+   "id": "1586220",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586220"
+  }
+ ],
  "ingestadoEn": "2026-12-30T13:00:16.998Z",
  "ia": {
   "resumen": "Ayudas destinadas a promover la ocupación y mejorar la competitividad de cooperativas, microcooperativas y sociedades laborales en las Illes Balears. La convocatoria cuenta con un presupuesto total de 880.800 euros para los años 2025 y 2026. Está dirigida a autónomos y pymes de sectores específicos en la región.",

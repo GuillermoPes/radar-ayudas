@@ -36,7 +36,18 @@
  "urlBases": "file:///C:/Users/u128935/Downloads/7829-9.pdf",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952868",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1586101",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586101"
+  },
+  {
+   "id": "1586100",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586100"
+  }
+ ],
  "ingestadoEn": "2026-12-30T13:00:10.007Z",
  "ia": {
   "resumen": "Ayudas de movilidad dirigidas a estudiantes de Formación Profesional en Illes Balears que cursan sus estudios en una isla diferente a la de su residencia habitual. Cuenta con un presupuesto total de 60.000 euros para financiar los desplazamientos derivados de su formación.",

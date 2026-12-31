@@ -1,0 +1,76 @@
+{
+ "id": "952875",
+ "slug": "kultura-arloko-dirulaguntzak-2026-952875",
+ "titulo": "Kultura arloko dirulaguntzak 2026",
+ "organo": "AYUNTAMIENTO DE PASAIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2026-12-30",
+ "finSolicitud": "2027-02-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 20000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.pasaia.eus/es/subvenciones/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952875",
+ "documentos": [
+  {
+   "id": "1586120",
+   "nombre": "2026WDIR0007 ebazpena eta deialdia.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586120"
+  },
+  {
+   "id": "1586119",
+   "nombre": "2026WDIR0007 Decreto y convocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586119"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:21:02.272Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Pasaia financia programas y actividades culturales realizados durante el año 2026. Está dirigida a asociaciones culturales sin ánimo de lucro ubicadas en el municipio. El presupuesto total destinado a esta línea es de 20.000,00 euros.",
+  "paraQuien": "Asociaciones culturales sin ánimo de lucro con sede y ámbito de actuación en Pasaia.",
+  "cuantia": "20.000,00 euros de presupuesto total máximo.",
+  "plazo": "20 días hábiles a partir del día siguiente de la publicación del extracto de la convocatoria en el Boletín Oficial de Gipuzkoa.",
+  "finSolicitud": "2027-02-28",
+  "requisitos": [
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "No mantener deudas o sanciones tributarias con el Ayuntamiento de Pasaia.",
+   "Estar inscritas en el Registro de Asociaciones.",
+   "No encontrarse en los supuestos del artículo 13 de la Ley 38/2003, General de Subvenciones."
+  ],
+  "tags": [
+   "cultura",
+   "pasaia",
+   "subvencion",
+   "asociaciones",
+   "gipuzkoa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:28:50.086Z"
+ },
+ "iaIntentos": 0
+}

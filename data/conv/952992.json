@@ -1,0 +1,72 @@
+{
+ "id": "952992",
+ "slug": "orden-de-30-de-diciembre-de-2026-de-la-consejeria-de-agricultura-ganaderia-medio-952992",
+ "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan para el año 2027 las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias.",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-02",
+ "textoInicio": "Día siguiente a la publicación de extracto de la convocatoria",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES41 - CASTILLA Y LEON"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 100000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-15.pdf",
+ "urlSede": "https://www.tramitacastillayleon.jcyl.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952992",
+ "documentos": [
+  {
+   "id": "1586518",
+   "nombre": "30_12_26 ORDEN 30 DICIEMBRE CONVOCATORIA MODERNIZACION.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586518"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:34.259Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a mejorar las estructuras de producción de las explotaciones agrarias en Castilla y León para el año 2027, cofinanciadas por el FEADER. Financian inversiones ambientales, de modernización y el establecimiento de jóvenes agricultores con un presupuesto total de 100.000.000 euros.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en el sector agrario en Castilla y León.",
+  "cuantia": "100.000.000,00 euros de presupuesto máximo total.",
+  "plazo": "Desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Castilla y León hasta el 2 de marzo de 2027 inclusive.",
+  "finSolicitud": "2027-03-02",
+  "requisitos": [
+   "Reunir los requisitos de la intervención solicitada establecidos en la orden de bases.",
+   "Presentar una única solicitud por persona o entidad interesada y combinación de intervenciones mediante el formulario normalizado.",
+   "Incluir un plan medioambiental, de mejora o empresarial según la intervención solicitada.",
+   "Obtener al menos ocho puntos y cumplir dos criterios para ser seleccionada la solicitud."
+  ],
+  "tags": [
+   "agricultura",
+   "ganaderia",
+   "castilla y leon",
+   "feader",
+   "ayudas agrarias",
+   "jovenes agricultores"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:27:28.203Z"
+ },
+ "iaIntentos": 0
+}

@@ -5,7 +5,7 @@
  "organo": "DEPARTAMENT DE TERRITORI, HABITATGE I TRANSICIÓ ECOLÒGICA",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-28",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-31",
  "finSolicitud": null,
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": "02 Mesos",
@@ -38,39 +38,40 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951889",
  "documentos": [
   {
-   "id": "1583902",
+   "id": "1586262",
    "nombre": "20261222_Convocatoria_TER127_2025-2028_V.Final.CAST_1.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583902"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586262"
   },
   {
-   "id": "1583903",
+   "id": "1586263",
    "nombre": "0_20261222_Convocatoria_TER127_2025-2028_V.Final.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583903"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586263"
   }
  ],
  "ingestadoEn": "2026-12-29T13:48:52.442Z",
  "ia": {
-  "resumen": "Esta convocatoria financia actuaciones de mejora en las instalaciones de iluminación exterior de titularidad pública en Cataluña para prevenir la contaminación lumínica y fomentar la eficiencia energética. Va dirigida a entidades y personas jurídicas determinadas y cuenta con un presupuesto total máximo de 3.600.000 euros distribuidos en varias líneas y anualidades.",
-  "paraQuien": "Personas jurídicas y entidades locales de Cataluña según los requisitos de las bases.",
-  "cuantia": "Hasta 100.000 euros por año y beneficiaria según el caso (95%, 90%, 75% u 80% del coste subvencionable).",
-  "plazo": "Dos meses a contar desde el décimo día hábil siguiente al de la publicación de la Resolución en el Diari Oficial de la Generalitat de Catalunya.",
+  "resumen": "Esta convocatoria financia actuaciones de mejora ambiental y eficiencia energética en instalaciones de iluminación exterior de titularidad pública en Cataluña para el periodo 2025-2028. Cuenta con un presupuesto total de 3.600.000 euros destinado a proteger la biodiversidad y reducir la contaminación lumínica.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades locales.",
+  "cuantia": "Hasta el 95% del coste subvencionable según el caso, con un máximo de 100.000 euros por año y beneficiario en los supuestos A y B, y 75.000 euros en los supuestos C, D y E.",
+  "plazo": "Dos meses a contar desde el décimo día hábil siguiente al de la publicación en el Diari Oficial de la Generalitat de Catalunya.",
   "finSolicitud": null,
   "requisitos": [
-   "Cumplir los requisitos para obtener la condición de beneficiaria establecidos en las bases reguladoras.",
-   "Realizar actuaciones subvencionables de mejora de la iluminación exterior en emplazamientos específicos de Cataluña.",
+   "Cumplir los requisitos establecidos en los artículos 2 y 3 de las bases reguladoras.",
    "Presentar una única solicitud para todas las actuaciones de una misma anualidad.",
-   "Justificar un gasto mínimo del 40% del importe subvencionable."
+   "Ejecutar las actuaciones en las zonas y con las características técnicas especificadas en la convocatoria.",
+   "Garantizar un gasto mínimo realizado y justificado del 40% del importe subvencionable."
   ],
   "tags": [
-   "iluminacion",
+   "iluminación",
    "medio ambiente",
+   "eficiencia energética",
    "cataluña",
-   "subvencion",
-   "eficiencia energetica"
+   "subvención",
+   "contaminación lumínica"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-29T14:17:55.138Z"
+  "generadoEn": "2026-12-31T13:32:31.598Z"
  },
  "iaIntentos": 0
 }

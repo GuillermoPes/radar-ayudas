@@ -1,0 +1,71 @@
+{
+ "id": "952990",
+ "slug": "concesion-de-subvenciones-destinadas-a-la-realizacion-de-programas-ambito-b-952990",
+ "titulo": "Concesión de subvenciones destinadas a la realización de programas - Ámbito B",
+ "organo": "CONSEJERÍA DE DERECHOS SOCIALES Y BIENESTAR",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a publicación extracto en BOPA",
+ "textoFin": "15 días hábiles desde siguiente a BOPA",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES120 - Asturias"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 2000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2022/12/02/2022-09202.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952990",
+ "documentos": [
+  {
+   "id": "1586415",
+   "nombre": "Resolución convocatoria fines sociales..pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586415"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:36.256Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones en régimen de concurrencia competitiva destinada a financiar la realización de programas de interés general para fines sociales en el Principado de Asturias durante el año 2027. Cuenta con un presupuesto total de 9.690.000,00 euros y se dirige a entidades sin ánimo de lucro y personas jurídicas para diversos ámbitos de actuación social.",
+  "paraQuien": "Personas jurídicas y entidades sin ánimo de lucro que no desarrollan actividad económica.",
+  "cuantia": "9.690.000,00 euros",
+  "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No ser deudor de la Hacienda Pública del Principado de Asturias.",
+   "Formalizar la solicitud en el modelo oficial específico disponible en la sede electrónica.",
+   "Alcanzar las puntuaciones mínimas establecidas en la valoración de la entidad y del proyecto."
+  ],
+  "tags": [
+   "asturias",
+   "fines sociales",
+   "subvencion",
+   "tercer sector",
+   "bienestar social"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:31:05.084Z"
+ },
+ "iaIntentos": 0
+}

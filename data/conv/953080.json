@@ -1,0 +1,72 @@
+{
+ "id": "953080",
+ "slug": "convocatoria-subvenciones-entidades-sin-animo-de-lucro-2026-953080",
+ "titulo": "CONVOCATORIA SUBVENCIONES ENTIDADES SIN ANIMO DE LUCRO 2026",
+ "organo": "AYUNTAMIENTO DE BERGA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DES DE L`ENDEMA DE LA PUBLICACIÓ AL BOP",
+ "textoFin": "15 DIES DES DE L`ENDEMA DE LA PUBLICACIÓ AL BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 80000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://seu.ajberga.cat/absis/idi/arx/idiarxabsaweb/catala/asp/verificadorfirma.asp",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953080",
+ "documentos": [
+  {
+   "id": "1586688",
+   "nombre": "Edicto_subvenciones_Berga_castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586688"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:17.267Z",
+ "ia": {
+  "resumen": "Subvenciones del Ayuntamiento de Berga para financiar proyectos de entidades y asociaciones sin ánimo de lucro en ámbitos como cultura, educación, deporte, juventud, acción social, medio ambiente y empleo. El presupuesto total es de 80.000 euros y se distribuye en régimen de concurrencia competitiva.",
+  "paraQuien": "Entidades y asociaciones sin ánimo de lucro.",
+  "cuantia": "80.000 € en total, con importes específicos asignados por categoría.",
+  "plazo": "Hasta el 23 de noviembre de 2026.",
+  "finSolicitud": "2026-11-23",
+  "requisitos": [
+   "Tener la condición de entidad o asociación sin ánimo de lucro.",
+   "Presentar la solicitud mediante el formulario específico en la Sede Electrónica de Berga (trámite TR157).",
+   "Adaptar el proyecto a alguna de las finalidades y ámbitos temáticos previstos en la convocatoria."
+  ],
+  "tags": [
+   "ayuntamiento de berga",
+   "sin animo de lucro",
+   "subvenciones",
+   "concurrencia competitiva",
+   "2026"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:30:04.014Z"
+ },
+ "iaIntentos": 0
+}

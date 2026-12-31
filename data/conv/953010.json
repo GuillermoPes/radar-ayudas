@@ -1,0 +1,72 @@
+{
+ "id": "953010",
+ "slug": "convocatoria-de-2027-de-subvenciones-a-la-promocion-de-poligonos-municipales-953010",
+ "titulo": "Convocatoria de 2027 de subvenciones a la promoción de polígonos municipales para el desarrollo de actividades económicas",
+ "organo": "DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-01-20",
+ "finSolicitud": "2027-02-20",
+ "textoInicio": "Desde el día siguiente al de la publicación de la convocatoria en el BON",
+ "textoFin": "Un mes después de día de la publicación en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "42.9",
+   "nombre": "Construcción de otros proyectos de ingeniería civil"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 2200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://tramitespersonal.navarra.es/es/tramites/on/-/line/convocatoria-de-2026-de-subvenciones-para-la-promocion-de-poligonos-y-locales-municipales-para-el-desarrollo-de-actividades-economicas",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953010",
+ "documentos": [
+  {
+   "id": "1586491",
+   "nombre": "Resolución aprobación_BBRR_695E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586491"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:28.258Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la promoción de nuevos polígonos municipales, infraestructuras y reparaciones extraordinarias en Navarra. Está dirigida a entidades locales de la Comunidad Foral y cuenta con un presupuesto total de 2.200.000 euros. Las ayudas cubren porcentajes que van desde el 30% hasta el 60% de la inversión, con un límite máximo de 400.000 euros por proyecto.",
+  "paraQuien": "Entidades locales de Navarra que realicen actuaciones de promoción de polígonos o mejora de infraestructuras.",
+  "cuantia": "Máximo de 400.000 euros por actuación, con porcentajes subvencionables del 30% para nuevos polígonos y entre el 50% y el 60% para infraestructuras.",
+  "plazo": "Un mes desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": "2027-02-20",
+  "requisitos": [
+   "El presupuesto mínimo de la actuación deberá ser de 15.000 euros (IVA excluido).",
+   "Los terrenos afectados por la construcción o polígono deben ser propiedad de la entidad solicitante o contar con autorizaciones y permisos de afección firmados.",
+   "Los terrenos deben estar calificados como suelo urbano para usos industriales, de servicios o de actividad económica.",
+   "Las obras deberán haberse iniciado en el periodo comprendido entre el 1 de octubre de 2026 y el 30 de septiembre de 2027."
+  ],
+  "tags": [
+   "poligonos",
+   "infraestructuras",
+   "navarra",
+   "ayudas locales",
+   "industria",
+   "suelo industrial"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:27:08.181Z"
+ },
+ "iaIntentos": 0
+}

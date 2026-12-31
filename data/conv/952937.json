@@ -1,0 +1,77 @@
+{
+ "id": "952937",
+ "slug": "subvenciones-de-apoyo-al-emprendimiento-para-las-personas-trabajadoras-autonomas-952937",
+ "titulo": "Subvenciones de apoyo al emprendimiento para las personas trabajadoras autónomas y pequeñas y medianas empresas, que se encuentren de alta e iniciaran su actividad económica desde el 1 de julio de 2023 en el ámbito de Galicia (Reg.UE 1408/2013 agrícola)",
+ "organo": "CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-01-25",
+ "finSolicitud": "2027-02-25",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20260109&ruta=Indice5_es.html&lang=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952937",
+ "documentos": [
+  {
+   "id": "1586288",
+   "nombre": "BORRADOR DEFINITIVO TR880A 2027_DOUS PROGRAMAS_GALEGO_20261230_094939.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586288"
+  },
+  {
+   "id": "1586287",
+   "nombre": "BORRADOR DEFINITIVO TR880A 2027_DOS PROGRAMAS_CASTELÁN_20261230_094859.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586287"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:47.260Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a apoyar iniciativas de emprendimiento de autónomos y pymes en Galicia que iniciaron su actividad desde el 1 de julio de 2023. Financia inversiones realizadas y pagadas entre el 3 de marzo de 2026 y la fecha de solicitud, además de determinados gastos corrientes.",
+  "paraQuien": "Personas trabajadoras autónomas, mutualistas, pymes, cooperativas y sociedades laborales con domicilio fiscal en Galicia.",
+  "cuantia": "El presupuesto global de la convocatoria es de 150.000 euros para el sector agrícola (Reg. UE 1408/2013), con porcentajes de ayuda que varían entre el 45% y el 55% del investimento total según el tramo.",
+  "plazo": "Del 25 de enero de 2027 al 25 de febrero de 2027.",
+  "finSolicitud": "2027-02-25",
+  "requisitos": [
+   "Tener el domicilio fiscal en Galicia.",
+   "Haber iniciado la actividad económica entre el 1 de julio de 2023 y la fecha de presentación de la solicitud.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social.",
+   "Realizar y pagar las inversiones subvencionables dentro del plazo establecido (desde el 3 de marzo de 2026 hasta la solicitud)."
+  ],
+  "tags": [
+   "autónomos",
+   "emprendimiento",
+   "galicia",
+   "subvención",
+   "pymes",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:28:05.307Z"
+ },
+ "iaIntentos": 0
+}

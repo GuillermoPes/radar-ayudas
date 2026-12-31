@@ -1,0 +1,73 @@
+{
+ "id": "953151",
+ "slug": "ayuda-a-empresas-y-a-entidades-sin-animo-de-lucro-para-la-difusion-de-politicas-953151",
+ "titulo": "Ayuda a empresas y a entidades sin ánimo de lucro para la difusión de políticas y estrategias de la UE 2027",
+ "organo": "DEPARTAMENTO DE MEMORIA Y CONVIVENCIA, ACCIÓN EXTERIOR Y EUSKERA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Abierto durante un mes a contar desde el día siguiente a su publicación en el BON",
+ "textoFin": "Abierto durante un mes a contar desde el día siguiente a su publicación en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "60",
+   "nombre": "Actividades de programación, radiodifusión, agencias de noticias y otras actividades de distribución de contenidos"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 50000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/ayuda-a-empresas-y-a-entidades-sin-animo-de-lucro-para-la-difusion-de-politicas-y-estrategias-de-la-ue",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953151",
+ "documentos": [
+  {
+   "id": "1586822",
+   "nombre": "Orden Foral aprobación ayudas difusión políticas y estrategias de la UE_111E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586822"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:05.267Z",
+ "ia": {
+  "resumen": "Esta ayuda financia al 100% (hasta un máximo de 5.000 euros por proyecto) actividades divulgativas y acciones de comunicación organizadas en Navarra para difundir las políticas y estrategias de la Unión Europea. Está dirigida a empresas y entidades sin ánimo de lucro que cumplan los requisitos de la convocatoria. Los gastos deben realizarse entre el 1 de enero y el 29 de octubre de 2027.",
+  "paraQuien": "Empresas y entidades sin ánimo de lucro con domicilio fiscal en Navarra.",
+  "cuantia": "Subvención del 100% de los gastos subvencionables, con un límite máximo de 5.000 euros por proyecto.",
+  "plazo": "Un mes a contar desde el día siguiente a la publicación de la convocatoria en el BON.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener el domicilio fiscal en Navarra y ser persona jurídica legalmente constituida e inscrita en el registro correspondiente.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "No estar incurso en las prohibiciones de la Ley Foral de Subvenciones ni en sanciones por discriminación laboral.",
+   "Incluir en los proyectos de charlas o ponencias al menos un ponente del ámbito europeo que participe al menos el 25% del tiempo total."
+  ],
+  "tags": [
+   "union europea",
+   "navarra",
+   "comunicacion",
+   "empresas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:29:26.421Z"
+ },
+ "iaIntentos": 0
+}

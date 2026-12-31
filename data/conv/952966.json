@@ -1,0 +1,71 @@
+{
+ "id": "952966",
+ "slug": "convocatoria-de-subvenciones-del-ayuntamiento-de-malaga-a-entidades-sin-animo-de-952966",
+ "titulo": "CONVOCATORIA DE SUBVENCIONES DEL AYUNTAMIENTO DE MÁLAGA A ENTIDADES SIN ÁNIMO DE LUCRO PARA QUE FACILITEN LA COMPRA DE PRODUCTOS DE PRIMERA NECESIDAD, A FAMILIAS CON DIFICULTADES ECONÓMICAS, AÑOS 2027 y 2028.",
+ "organo": "AYUNTAMIENTO DE MÁLAGA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "10 días naturales, a contar desde el siguiente día hábil a su publicación en el BOP",
+ "textoFin": "10 días naturales, a contar desde el siguiente día hábil a su publicación en el BOP",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES617 - Málaga"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 4800000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.infosubvenciones.es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952966",
+ "documentos": [
+  {
+   "id": "1586383",
+   "nombre": "Acuerdo JGL 29-12-2026.report.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586383"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:40.270Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Málaga financia proyectos de entidades sin ánimo de lucro destinados a facilitar la compra de productos de primera necesidad a familias con dificultades económicas. El presupuesto total asciende a 4.800.000 euros para los años 2027 y 2028, cubriendo el 100% de la cuantía de los proyectos presentados.",
+  "paraQuien": "Entidades sin ánimo de lucro en Málaga.",
+  "cuantia": "4.800.000 euros en total (financiación del 100% del proyecto).",
+  "plazo": "10 días naturales a contar desde el día siguiente hábil a su publicación en el BOP.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser una entidad sin ánimo de lucro.",
+   "No desarrollar actividad económica.",
+   "Presentar un proyecto enfocado a familias con dificultades económicas para la compra de productos de primera necesidad."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "malaga",
+   "subvencion",
+   "social",
+   "familias",
+   "emergencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:31:22.647Z"
+ },
+ "iaIntentos": 0
+}

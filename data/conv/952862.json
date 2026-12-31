@@ -38,7 +38,18 @@
  "urlBases": "https://www.caib.es/eboibfront/eli/es-ib/o/2025/11/11/31/dof/spa/html",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952862",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1586219",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586219"
+  },
+  {
+   "id": "1586218",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586218"
+  }
+ ],
  "ingestadoEn": "2026-12-30T13:00:16.005Z",
  "ia": {
   "resumen": "Esta convocatoria del Fondo Nacional de Eficiencia Energética financia actuaciones de eficiencia energética en edificios existentes del sector terciario en Illes Balears. Está dirigida a autónomos, pymes y grandes empresas con un presupuesto total de 2.608.865 euros.",

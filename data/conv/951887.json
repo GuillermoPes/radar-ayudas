@@ -5,7 +5,7 @@
  "organo": "CONSELL CATALÀ DE L'ESPORT",
  "nivel": "AUTONOMICA",
  "fechaPublicacion": "2026-12-28",
- "inicioSolicitud": null,
+ "inicioSolicitud": "2026-12-31",
  "finSolicitud": "2027-01-29",
  "textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
  "textoFin": "10 dias hábiles",
@@ -38,39 +38,39 @@
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951887",
  "documentos": [
   {
-   "id": "1583900",
+   "id": "1586285",
    "nombre": "08.RES_CONV_PremisExcellencia_Esportiva_2026_cat_def_signed.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583900"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586285"
   },
   {
-   "id": "1583899",
+   "id": "1586284",
    "nombre": "08.RES_CONV_PremisExcellència Esportiva_2026_cast_def.pdf",
-   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1583899"
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586284"
   }
  ],
  "ingestadoEn": "2026-12-29T13:48:53.448Z",
  "ia": {
-  "resumen": "Esta convocatoria ofrece premios económicos dirigidos a deportistas de alto nivel, personal técnico y guies con cegueras o deficiencias visuales para reconocer sus logros de la temporada 2026. Financia la mejora de sus condiciones de preparación deportiva con un presupuesto inicial total de 500.000 euros. Está destinada a personas físicas que no desarrollan actividad económica.",
-  "paraQuien": "Deportistas de alto nivel, personal técnico y guías de deportistas con ceguera o deficiencia visual.",
-  "cuantia": "Varía según el tipo de deporte, los resultados obtenidos y la participación, oscilando entre los 200 y los 12.950 euros.",
-  "plazo": "Desde el día siguiente de la publicación en el Diari Oficial de la Generalitat de Catalunya hasta el 29 de enero de 2027.",
+  "resumen": "Esta convocatoria del Consell Català de l'Esport concede premios económicos para reconocer a deportistas de alto nivel, personal técnico y guías que hayan alcanzado objetivos deportivos durante 2026. Financia la mejora de sus condiciones de preparación con una cuantía total máxima inicial de 500.000 euros.",
+  "paraQuien": "Deportistas de alto nivel, personal técnico y guías de deportistas con discapacidad visual de Cataluña.",
+  "cuantia": "Variable según el tipo de deporte y resultado, desde 200 euros hasta 12.950 euros.",
+  "plazo": "Del 31 de diciembre de 2026 al 29 de enero de 2027",
   "finSolicitud": "2027-01-29",
   "requisitos": [
-   "Figurar como deportista, técnico o guía de alto nivel con condición política de catalán vigente el día de la publicación.",
-   "Haber participado u obtenido un resultado deportivo en categoría absoluta en Juegos Olímpicos, Paralímpicos, Mundiales o Europeos durante el año 2026.",
+   "Figurar como deportista, técnico o guía de alto nivel con condición política de catalán en vigor el día de la publicación.",
+   "Haber obtenido un resultado deportivo o haber participado en categoría absoluta en Jocs Olímpics, Paralímpics, campionats del món o d'Europa durante 2026.",
    "Disponer de licencia federativa en vigor en el caso del personal técnico.",
-   "Estar inscrito en el ROPEC o colegiado en el COPLEFC según corresponda para el personal técnico."
+   "Estar inscrito en el ROPEC o colegiado en el COPLEFC cuando corresponda."
   ],
   "tags": [
-   "deporte",
+   "deportes",
    "premios",
-   "cataluña",
-   "altorendimiento",
+   "catalunya",
+   "alt nivell",
    "subvencion"
   ],
   "conPdf": true,
   "modelo": "gemini-flash-lite-latest",
-  "generadoEn": "2026-12-29T20:17:35.864Z"
+  "generadoEn": "2026-12-31T13:29:08.107Z"
  },
  "iaIntentos": 0
 }

@@ -36,7 +36,18 @@
  "urlBases": "http://boib.caib.es/pdf/2010025/mp30.pdf",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952864",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1586093",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586093"
+  },
+  {
+   "id": "1586092",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586092"
+  }
+ ],
  "ingestadoEn": "2026-12-30T13:00:14.006Z",
  "ia": {
   "resumen": "Esta ayuda de carácter autonómico financia proyectos en el ámbito de la investigación y desarrollo mediante una subvención total de 1.724.192,50 euros. Está destinada a personas jurídicas que no desarrollan actividad económica en Illes Balears. El plazo de presentación es de 30 días hábiles a contar desde el día siguiente a la publicación de la resolución en el BOIB.",

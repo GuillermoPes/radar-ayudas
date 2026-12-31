@@ -1,0 +1,77 @@
+{
+ "id": "952884",
+ "slug": "extracto-del-decreto-de-alcaldia-3856-2026-de-28-de-diciembre-por-el-que-se-952884",
+ "titulo": "Extracto del Decreto de Alcaldía 3856/2026, de 28 de diciembre, por el que se aprueba la convocatoria 2027 de concesión de subvenciones del Ámbito de Ciudadanía del Ayuntamiento de Erandio.",
+ "organo": "AYUNTAMIENTO DE ERANDIO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-01-13",
+ "finSolicitud": "2027-02-13",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 318250,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.erandio.eus",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952884",
+ "documentos": [
+  {
+   "id": "1586136",
+   "nombre": "001 Deialdia 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586136"
+  },
+  {
+   "id": "1586134",
+   "nombre": "001 Convocatoria 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586134"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:59.273Z",
+ "ia": {
+  "resumen": "El Ayuntamiento de Erandio convoca subvenciones para financiar proyectos sin ánimo de lucro en el ámbito de ciudadanía, abarcando áreas como acción social, educación, cultura y deporte. El presupuesto total estimado asciende a 318.250 euros distribuidos en cuatro líneas de ayuda.",
+  "paraQuien": "Asociaciones, fundaciones sin ánimo de lucro, centros educativos y personas físicas según la línea de actuación.",
+  "cuantia": "318250 euros en total, divididos entre las diferentes líneas de actuación.",
+  "plazo": "Del 12 de enero de 2027 al 12 de febrero de 2027.",
+  "finSolicitud": "2027-02-13",
+  "requisitos": [
+   "Estar legalmente constituido e inscrito en los registros correspondientes.",
+   "Presentar la solicitud obligatoriamente por vía electrónica.",
+   "Desarrollar proyectos que sean de interés para el municipio de Erandio.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "erandio",
+   "subvencion",
+   "ciudadania",
+   "cultura",
+   "deporte",
+   "ayuntamiento"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:28:31.926Z"
+ },
+ "iaIntentos": 0
+}

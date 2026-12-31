@@ -1,0 +1,71 @@
+{
+ "id": "953150",
+ "slug": "segunda-convocatoria-de-la-orden-de-la-consejeria-de-turismo-cultura-y-deportes-953150",
+ "titulo": "Segunda convocatoria de la Orden de la Consejería de Turismo, Cultura y Deportes, por la que se aprueban las bases reguladoras para la concesión de subvenciones en régimen de concurrencia especial del programa “Bono Turístico de la Región de Murcia”",
+ "organo": "INSTITUTO DE TURISMO DE LA REGIÓN DE MURCIA (ITREM)",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-01-07",
+ "finSolicitud": "2027-05-31",
+ "textoInicio": "Desde el día hábil siguiente a la publicación de la convocatoria",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  }
+ ],
+ "regiones": [
+  "ES62 - REGION DE MURCIA"
+ ],
+ "ccaa": [
+  "region-de-murcia"
+ ],
+ "presupuesto": 350000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://borm.es/services/anuncio/ano/2026/numero/4704/pdf?id=845386",
+ "urlSede": "https://www.turismoregiondemurcia.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953150",
+ "documentos": [
+  {
+   "id": "1586800",
+   "nombre": "Segunda Convocatoria bono turístico 2026_2027 (COPIA).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586800"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:06.258Z",
+ "ia": {
+  "resumen": "Esta convocatoria del programa Bono Turístico de la Región de Murcia financia servicios turísticos en alojamientos y agencias adheridas para incentivar la demanda y reducir la estacionalidad. Está dirigida a personas físicas y cubre el 50% de la factura con un límite máximo de 250 euros.",
+  "paraQuien": "Personas físicas mayores de edad con residencia legal y continuada en España.",
+  "cuantia": "El 50% de la factura presentada con un máximo de 250 euros, IVA incluido.",
+  "plazo": "Desde el 7 de enero de 2027 hasta el 31 de mayo de 2027 (inscripciones hasta el 22 de mayo de 2027).",
+  "finSolicitud": "2027-05-31",
+  "requisitos": [
+   "Ser mayor de edad con residencia legal y continuada en España.",
+   "Realizar una reserva con estancia mínima de dos noches consecutivas en un establecimiento adherido en la Región de Murcia.",
+   "Formalizar la reserva en un plazo de 7 días naturales tras la comunicación del código promocional.",
+   "Estar al corriente de las obligaciones tributarias y de Seguridad Social."
+  ],
+  "tags": [
+   "turismo",
+   "bono turistico",
+   "murcia",
+   "alojamiento",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:26:10.680Z"
+ },
+ "iaIntentos": 0
+}

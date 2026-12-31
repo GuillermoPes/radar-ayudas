@@ -36,7 +36,18 @@
  "urlBases": "http://boib.caib.es/pdf/2010025/mp30.pdf",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952865",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1586095",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586095"
+  },
+  {
+   "id": "1586094",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586094"
+  }
+ ],
  "ingestadoEn": "2026-12-30T13:00:12.999Z",
  "ia": {
   "resumen": "Ayudas destinadas a apoyar proyectos de investigación en la región de las Islas Baleares. El presupuesto total asciende a 5.490.000 euros para financiar estas iniciativas.",

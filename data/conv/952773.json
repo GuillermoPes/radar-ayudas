@@ -1,0 +1,82 @@
+{
+ "id": "952773",
+ "slug": "resolucion-sod-xt-26-26-de-29-de-diciembre-de-2026-que-aprueba-la-convocatoria-952773",
+ "titulo": "Resolución SOD/XT/26/26, de 29 de diciembre de 2026, que aprueba la convocatoria para 2027 de las subvenciones destinadas a impulsar proyectos de colaboración en el Programa Xtela de Innovación Abierta (Programa Xtela). REG (UE) 2023/2831 minimis General",
+ "organo": "SOCIEDAD PARA EL DESARROLLO REGIONAL DE CANTABRIA, S.A.",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-29",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "1 de marzo de 2027",
+ "textoFin": "30 de junio de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  }
+ ],
+ "regiones": [
+  "ES130 - Cantabria"
+ ],
+ "ccaa": [
+  "cantabria"
+ ],
+ "presupuesto": 30000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443788",
+ "urlSede": "https://ayudas.sodercan.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952773",
+ "documentos": [
+  {
+   "id": "1586557",
+   "nombre": "Convocatoria Ayudas Programa Xtela 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586557"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:21:05.274Z",
+ "ia": {
+  "resumen": "Esta convocatoria de SODERCAN financia la contratación de servicios tecnológicos en proyectos de colaboración del Programa Xtela en Cantabria. Va dirigida a empresas y autónomos que actúen como Corporates tras presentar un reto tecnológico. La ayuda cubre hasta el 50% de los costes elegibles con un máximo de 10.000 euros por proyecto.",
+  "paraQuien": "Entidades, autónomos y empresas con centro de trabajo en Cantabria que participen como Corporates en el Programa Xtela.",
+  "cuantia": "Hasta el 50% de los costes elegibles con un límite máximo de 10.000 euros por proyecto.",
+  "plazo": "Del 1 de marzo de 2027 al 30 de junio de 2027",
+  "finSolicitud": "2027-06-30",
+  "requisitos": [
+   "Haber materializado una contratación tras participar como Corporate en el Programa Xtela.",
+   "Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con SODERCAN.",
+   "No encontrarse en situación de empresa en crisis ni sujeta a orden de recuperación pendiente.",
+   "Realizar la actividad y los gastos subvencionables en un centro de trabajo ubicado en Cantabria."
+  ],
+  "tags": [
+   "cantabria",
+   "sodercan",
+   "innovacion",
+   "autonomos",
+   "pyme",
+   "tecnologia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:32:06.049Z"
+ },
+ "iaIntentos": 0
+}

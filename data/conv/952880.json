@@ -1,0 +1,78 @@
+{
+ "id": "952880",
+ "slug": "fomento-de-la-empresa-digital-2027-2028-952880",
+ "titulo": "Fomento de la Empresa Digital 2027-2028",
+ "organo": "DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": "2028-11-06",
+ "textoInicio": "Comenzará al día siguiente a la publicación de la convocatoria en el Boletín Oficial de Navarra",
+ "textoFin": "Finalizará el 6 de noviembre de 2028 (incluido)",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.2",
+   "nombre": "Cultivos perennes"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 4150000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bon.navarra.es/es/inicio",
+ "urlSede": "https://www.navarra.es/es/tramites/on/-/line/ayudas-para-el-fomento-de-la-empresa-digital",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952880",
+ "documentos": [
+  {
+   "id": "1586166",
+   "nombre": "Resolución de aprobación de las BBRR_01_434E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586166"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:21:01.269Z",
+ "ia": {
+  "resumen": "Esta convocatoria subvenciona proyectos de transformación digital, ciberseguridad, planes directores y formación para empresas y autónomos en Navarra. Cuenta con un presupuesto total de 4.150.000 euros para financiar inversiones tecnológicas y de consultoría externa. Las ayudas varían entre el 35% y el 80% según el tipo de proyecto, con límites máximos de hasta 30.000 euros.",
+  "paraQuien": "Empresas, autónomos, sociedades, fundaciones y asociaciones que dispongan de un establecimiento en Navarra y cumplan los requisitos de actividad.",
+  "cuantia": "Hasta el 35%-80% de los gastos subvencionables según el tipo de proyecto, con un límite máximo general de 30.000 euros por ayuda.",
+  "plazo": "Desde el día siguiente a la publicación en el BON hasta el 6 de noviembre de 2028.",
+  "finSolicitud": "2028-11-06",
+  "requisitos": [
+   "Disponer de un establecimiento en Navarra y estar dado de alta en el IAE.",
+   "No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley Foral de Subvenciones.",
+   "El coste mínimo del proyecto debe ser de 5.000 euros para proyectos tipo A y B, y de 600 euros para tipo C, D y E.",
+   "Haber abonado los gastos subvencionables en los plazos legales previstos de pago."
+  ],
+  "tags": [
+   "digitalización",
+   "ciberseguridad",
+   "navarra",
+   "autónomos",
+   "pymes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:28:47.245Z"
+ },
+ "iaIntentos": 0
+}

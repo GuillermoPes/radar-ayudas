@@ -1,0 +1,95 @@
+{
+ "id": "952985",
+ "slug": "resolucion-de-29-12-2026-de-secretaria-de-estado-de-politica-territorial-que-952985",
+ "titulo": "Resolución de 29/12/2026 de Secretaría de Estado de Política Territorial que aprueba convocatoria subvenciones recuperación de daños en infraestructuras municipales red viaria provincial e insular previstas aptdo 3º Acuerdo Consejo Ministros de 15/09/2026",
+ "organo": "DIRECCIÓN GENERAL DE COOPERACIÓN AUTONÓMICA Y LOCAL",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "9:00 horas día siguiente publicación anuncio BOE",
+ "textoFin": "15:00 horas del día 11 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA",
+  "ES22 - COMUNIDAD FORAL DE NAVARRA",
+  "ES23 - LA RIOJA",
+  "ES24 - ARAGON",
+  "ES3 - COMUNIDAD DE MADRID",
+  "ES41 - CASTILLA Y LEON",
+  "ES42 - CASTILLA LA MANCHA",
+  "ES43 - EXTREMADURA",
+  "ES52 - COMUNIDAD VALENCIANA",
+  "ES53 - ILLES BALEARS",
+  "ES61 - ANDALUCIA",
+  "ES62 - REGION DE MURCIA",
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "galicia",
+  "navarra",
+  "la-rioja",
+  "aragon",
+  "madrid",
+  "castilla-y-leon",
+  "castilla-la-mancha",
+  "extremadura",
+  "comunitat-valenciana",
+  "illes-balears",
+  "andalucia",
+  "region-de-murcia",
+  "canarias"
+ ],
+ "presupuesto": 23870450.42,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/o/2015/01/21/hap196",
+ "urlSede": "AURA - Subvenciones a EELL ante catástrofes naturales (https://mptmd.sede.gob.es/)",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952985",
+ "documentos": [
+  {
+   "id": "1586412",
+   "nombre": "report_Res. SEPT Conv. ACM 15.09.2.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586412"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:38.257Z",
+ "ia": {
+  "resumen": "Subvenciones dirigidas a entidades locales para financiar la reparación o restitución de infraestructuras municipales y redes viarias dañadas por catástrofes naturales y emergencias de protección civil. El importe total máximo de la convocatoria asciende a 23.870.450,42 euros, cubriendo hasta el 50 por ciento del coste subvencionable de los proyectos.",
+  "paraQuien": "Ayuntamientos, diputaciones provinciales, cabildos, consejos insulares y mancomunidades de los territorios afectados.",
+  "cuantia": "Hasta el 50 por ciento del coste subvencionable del proyecto, con un presupuesto total máximo de 23.870.450,42 euros.",
+  "plazo": "Desde las 9:00 horas del día siguiente al de la publicación en el BOE hasta las 15:00 horas del día 11 de febrero de 2027.",
+  "finSolicitud": "2027-02-11",
+  "requisitos": [
+   "Pertenecer al ámbito territorial declarado zona afectada gravemente por una emergencia de protección civil.",
+   "Presentar un coste subvencionable igual o superior a 3.000 euros por proyecto.",
+   "Aportar la documentación exigida, incluyendo memoria valorada y certificados de titularidad y causalidad.",
+   "Cumplir con las obligaciones tributarias, frente a la Seguridad Social y de no incurrir en prohibiciones de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "infraestructuras",
+   "catástrofes",
+   "ayuntamientos",
+   "subvención",
+   "política territorial"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:31:15.582Z"
+ },
+ "iaIntentos": 0
+}

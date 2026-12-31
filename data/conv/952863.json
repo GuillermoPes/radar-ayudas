@@ -36,7 +36,18 @@
  "urlBases": "http://boib.caib.es/pdf/2010025/mp30.pdf",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952863",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1586091",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586091"
+  },
+  {
+   "id": "1586090",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586090"
+  }
+ ],
  "ingestadoEn": "2026-12-30T13:00:15.009Z",
  "ia": {
   "resumen": "Estas ayudas autonómicas financian la organización de actividades de divulgación científica en las Illes Balears. Cuentan con un presupuesto total de 720000 euros y están dirigidas a personas jurídicas que no desarrollan actividad económica.",

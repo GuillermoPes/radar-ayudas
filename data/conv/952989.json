@@ -1,0 +1,76 @@
+{
+ "id": "952989",
+ "slug": "concesion-de-una-subvencion-directa-y-excepcional-al-colegio-oficial-de-agentes-952989",
+ "titulo": "CONCESIÓN DE UNA SUBVENCIÓN DIRECTA Y EXCEPCIONAL AL COLEGIO OFICIAL DE AGENTES COMERCIALES DE LUGO CON EL MOTIVO DE LA CELEBRACIÓN DE LAS ACTIVIDADES DEL CENTENARIO",
+ "organo": "CONCELLO DE LUGO",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2026-12-21",
+ "finSolicitud": "2026-12-28",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  }
+ ],
+ "regiones": [
+  "ES112 - Lugo"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 2000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://concellodelugo.gal/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952989",
+ "documentos": [
+  {
+   "id": "1586408",
+   "nombre": "Decreto adjud_ASDDO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586408"
+  },
+  {
+   "id": "1586407",
+   "nombre": "Decreto adjud_ASDDO.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586407"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:37.262Z",
+ "ia": {
+  "resumen": "Subvención directa y excepcional concedida por el Concello de Lugo al Colegio Oficial de Agentes Comerciales de Lugo para financiar parcialmente los gastos de apoyo general de las actividades de celebración de su centenario. La ayuda cuenta con un presupuesto total de 2.000 euros.",
+  "paraQuien": "Colegio Oficial de Agentes Comerciales de Lugo (COAC Lugo).",
+  "cuantia": "2.000 euros",
+  "plazo": "Del 21 de diciembre de 2026 al 28 de diciembre de 2026",
+  "finSolicitud": "2026-12-28",
+  "requisitos": [
+   "Estar constituido como entidad beneficiaria oficial designada para la conmemoración del centenario.",
+   "Realizar la actividad programada que incluye exposición, vídeo, dossier y acto institucional.",
+   "Cumplir con las obligaciones de justificación técnica y económica en los plazos establecidos.",
+   "Estar al corriente en las obligaciones tributarias y con la seguridad social."
+  ],
+  "tags": [
+   "ayuntamiento de lugo",
+   "agentes comerciales",
+   "subvencion directa",
+   "centenario",
+   "actividades profesionales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:31:10.658Z"
+ },
+ "iaIntentos": 0
+}

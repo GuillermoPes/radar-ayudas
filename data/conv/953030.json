@@ -1,0 +1,87 @@
+{
+ "id": "953030",
+ "slug": "plan-activa-cultura-deporte-2027-de-subvenciones-a-entidades-locales-de-la-953030",
+ "titulo": "Plan Activa Cultura Deporte 2027 de subvenciones a Entidades Locales de la provincia de Cáceres para la financiación de actividades culturales y deportivas 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE CÁCERES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-01",
+ "textoInicio": "a partir del día siguiente a la publicación del Extracto en BOP DE CÁCERES",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES432 - Cáceres"
+ ],
+ "ccaa": [
+  "extremadura"
+ ],
+ "presupuesto": 2796000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlSede": "https://sede.dip-caceres.es/carpetaCiudadano/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953030",
+ "documentos": [
+  {
+   "id": "1586537",
+   "nombre": "reportN_Bases AC27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586537"
+  },
+  {
+   "id": "1586560",
+   "nombre": "Anexo III justificación AC27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586560"
+  },
+  {
+   "id": "1586559",
+   "nombre": "Anexo II Compromiso AC27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586559"
+  },
+  {
+   "id": "1586558",
+   "nombre": "Anexo I Solicitud AC27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586558"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:25.259Z",
+ "ia": {
+  "resumen": "El Plan Activa Cultura Deporte 2027 financia gastos corrientes en actividades culturales y deportivas, así como contratación de personal y artistas, para entidades locales de la provincia de Cáceres. El presupuesto total asciende a 2.796.000 euros para apoyar a los municipios en la dinamización cultural y deportiva.",
+  "paraQuien": "Ayuntamientos y Entidades Locales Menores de menos de 20.000 habitantes de la provincia de Cáceres.",
+  "cuantia": "Asignación inicial de 10.800 euros por entidad beneficiaria para el Plan Principal, con posibles incrementos y partidas adicionales según tipología.",
+  "plazo": "Desde el día siguiente a la publicación del extracto en el BOP de Cáceres hasta el 31 de enero de 2027.",
+  "finSolicitud": "2027-02-01",
+  "requisitos": [
+   "Ser Ayuntamiento o Entidad Local Menor de menos de 20.000 habitantes de la provincia de Cáceres.",
+   "No hallarse incurso en ninguna de las prohibiciones para obtener la condición de beneficiario de subvenciones públicas.",
+   "Presentar la solicitud telemáticamente a través de la sede electrónica de la Diputación Provincial de Cáceres.",
+   "Aportar la documentación obligatoria requerida en las bases, incluido el modelo de anexo correspondiente."
+  ],
+  "tags": [
+   "cultura",
+   "deporte",
+   "cáceres",
+   "ayuntamientos",
+   "subvención",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:26:56.093Z"
+ },
+ "iaIntentos": 0
+}

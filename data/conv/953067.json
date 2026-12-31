@@ -1,0 +1,86 @@
+{
+ "id": "953067",
+ "slug": "s0429-ayudas-ano-2027-a-armadores-y-pescadores-de-buques-pesqueros-c-v-afectados-953067",
+ "titulo": "S0429.-AYUDAS AÑO 2027 A ARMADORES Y PESCADORES DE BUQUES PESQUEROS C.V., AFECTADOS POR LA PARALIZACIÓN TEMPORAL DE LA ACTIVIDAD PESQUERA",
+ "organo": "SECRETARÍA AUTONÓMICA DE AGRICULTURA, AGUA, GANADERÍA Y PESCA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de la publicación del extracto de la Resolución en el DOGV",
+ "textoFin": "10 de febrero de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "03.1",
+   "nombre": "Pesca"
+  }
+ ],
+ "regiones": [
+  "ES52 - COMUNIDAD VALENCIANA"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 6090000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogv.gva.es/es/eli/es-vc/o/2016/07/22/19/dof/spa/html",
+ "urlSede": "ARMADORES: http://sede.gva.es/es/proc18180 - http://sede.gva.es/va/proc18180  PESCADORES: http://sede.gva.es/es/proc19090 - http://sede.gva.es/va/proc19090",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953067",
+ "documentos": [
+  {
+   "id": "1586647",
+   "nombre": "Resolución con anexo convocatoria Parada 2027 CAST_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586647"
+  },
+  {
+   "id": "1586650",
+   "nombre": "Extracto convocatoria PT 2027_26-011971_trad_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586650"
+  },
+  {
+   "id": "1586649",
+   "nombre": "Extracto convocatoria PT 2027_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586649"
+  },
+  {
+   "id": "1586648",
+   "nombre": "Resolucio con anexo convocatoria Parada 2027 VAL_firmado.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586648"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:20.269Z",
+ "ia": {
+  "resumen": "Ayudas dirigidas a armadores y pescadores de buques pesqueros con puerto base en la Comunitat Valenciana para compensar la paralización temporal de la actividad pesquera durante 2026. La convocatoria cuenta con un presupuesto global máximo de 6.090.000 euros cofinanciado por el FEMPA y la Administración General del Estado.",
+  "paraQuien": "Armadores y pescadores de buques pesqueros con puerto base en la Comunitat Valenciana afectados por la paralización temporal.",
+  "cuantia": "Se calcula mediante primas diarias máximas según baremos oficiales para armadores y una prima fija de 50 euros diarios para pescadores, en función de los días financiables.",
+  "plazo": "Hasta el 10 de febrero de 2027",
+  "finSolicitud": "2027-02-10",
+  "requisitos": [
+   "Tener el puerto base del buque pesquero localizado en la Comunitat Valenciana.",
+   "Estar afectado por la paralización temporal de la actividad pesquera de la anualidad 2026.",
+   "Haber realizado de forma completa los períodos de parada temporal establecidos.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "pesca",
+   "ayudas",
+   "valencia",
+   "fempa",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:30:26.129Z"
+ },
+ "iaIntentos": 0
+}

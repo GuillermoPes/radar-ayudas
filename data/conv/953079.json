@@ -1,0 +1,76 @@
+{
+ "id": "953079",
+ "slug": "resolucion-2026-2224-de-30-12-2025-para-la-convocatoria-de-ayudas-ayudas-953079",
+ "titulo": "Resolución 2026-2224 de 30/12/2025 para la CONVOCATORIA DE AYUDAS AYUDAS COMPLEMENTARIAS A PROGRAMAS DE MOVILIDAD INTERNACIONAL (BECAS ERASMUS) PARA ESTUDIANTES UNIVERSITARIOS DE GRADO – CURSO 2026/2027",
+ "organo": "AYUNTAMIENTO DE MENGÍBAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Dia siguiente de la publicación en el BOP Jaén",
+ "textoFin": "15 dias naturales a partir del día de la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES616 - Jaén"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 6000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://aytomengibar.sedelectronica.es/board",
+ "urlSede": "https://aytomengibar.sedelectronica.es/info.1",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953079",
+ "documentos": [
+  {
+   "id": "1586683",
+   "nombre": "20261230_Resolución_DECRETO 2026-2224 [Resolución PR_2026_2309 - Actuación genérica con fiscalización].pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586683"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:18.266Z",
+ "ia": {
+  "resumen": "Ayudas económicas complementarias dirigidas a estudiantes universitarios de grado para sufragar los gastos de su estancia en el programa de movilidad internacional Erasmus Estudios durante el curso 2026/2027. La dotación máxima total es de 6.000 euros, con un límite de 100 euros por mes de estancia subvencionable por beneficiario.",
+  "paraQuien": "Estudiantes universitarios de Grado empadronados en Mengíbar que hayan obtenido una beca Erasmus Estudios.",
+  "cuantia": "Importe máximo de 100,00 euros por mes de estancia subvencionable, con un presupuesto total de 6.000,00 euros.",
+  "plazo": "10 días hábiles a partir del día siguiente de la publicación en el BOP de Jaén.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar empadronado en el municipio de Mengíbar de forma continuada al menos seis meses antes del inicio del plazo de solicitudes.",
+   "Tener entre 18 y 35 años, ambos inclusive.",
+   "Estar matriculado en una titulación universitaria oficial de Grado durante el curso 2026/2027.",
+   "Haber obtenido una beca Erasmus en la modalidad de estudios para una estancia entre el 1 de septiembre de 2026 y el 31 de julio de 2027."
+  ],
+  "tags": [
+   "erasmus",
+   "becas",
+   "universidad",
+   "movilidad",
+   "mengíbar",
+   "estudiantes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:30:08.424Z"
+ },
+ "iaIntentos": 0
+}

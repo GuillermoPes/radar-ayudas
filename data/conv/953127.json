@@ -1,0 +1,77 @@
+{
+ "id": "953127",
+ "slug": "bases-reguladoras-y-convocatoria-de-la-concesion-de-subvenciones-por-la-953127",
+ "titulo": "BASES REGULADORAS Y CONVOCATORIA DE LA CONCESION DE SUBVENCIONES POR LA PARTICIPACION EN CARROZAS Y COMPARSAS EN LOS CARNAVALES DE TOLOSA 2027",
+ "organo": "AYUNTAMIENTO DE TOLOSA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "DIA SIGUIENTE AL DE LA PUBLICACION DE LA CONVOCATORIA EN EL BOG",
+ "textoFin": "20 días hábiles a partir del día siguiente al de la publicación de la convocatoria en el BOG",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES212 - Gipuzkoa"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 45000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udala.tolosa.eus/sites/default/files/DL%20ORDENANTZA%20OROKORRA%20%282024%29.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953127",
+ "documentos": [
+  {
+   "id": "1586750",
+   "nombre": "Dekretua_sin.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586750"
+  },
+  {
+   "id": "1586748",
+   "nombre": "Dekretua_sin.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586748"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:10.271Z",
+ "ia": {
+  "resumen": "Ayudas destinadas a personas físicas que participan activamente en las carrozas y comparsas de los carnavales de Tolosa de 2027. Financia los espectáculos y desfiles mediante aportaciones fijas y relativas basadas en criterios como la música en directo, la coreografía y el euskera. El presupuesto total es de 45.000 euros.",
+  "paraQuien": "Personas físicas que participan en carrozas y comparsas de los carnavales de Tolosa.",
+  "cuantia": "45.000 euros en total con aportaciones fijas (hasta 1.300 euros para carrozas o 200 euros diarios para comparsas) y complementos adicionales.",
+  "plazo": "20 días hábiles a partir del día siguiente al de la publicación de la convocatoria en el BOG.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y de Seguridad Social.",
+   "No mantener deudas o sanciones tributarias en periodo ejecutivo con el Ayuntamiento de Tolosa.",
+   "Realizar una representación escénica, música en directo y/o coreografía.",
+   "Disponer de permiso del Ayuntamiento de Tolosa para ocupar la vía pública."
+  ],
+  "tags": [
+   "tolosa",
+   "carnavales",
+   "subvencion",
+   "cultura",
+   "comparsas",
+   "carrozas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:29:35.189Z"
+ },
+ "iaIntentos": 0
+}

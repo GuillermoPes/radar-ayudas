@@ -1,0 +1,74 @@
+{
+ "id": "952893",
+ "slug": "financ-estatal-ta-2027-unidades-de-apoyo-unap-empresas-iniciativa-social-952893",
+ "titulo": "FINANC. ESTATAL-TA 2027: UNIDADES DE APOYO(UNAP) EMPRESAS INICIATIVA SOCIAL",
+ "organo": "CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "EL DIA SIGUIENTE A LA PUBLICACION DEL EXTRACTO DE LA ORDEN DE DECLARACION DE CREDITO EN BOCM",
+ "textoFin": "10 DÍAS HÁBILES CONTADOS DESDE INICIO",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 2300000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-10.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952893",
+ "documentos": [
+  {
+   "id": "1586183",
+   "nombre": "Texto Convocatoria BDNS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586183"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:55.270Z",
+ "ia": {
+  "resumen": "Esta convocatoria de la Comunidad de Madrid financia las Unidades de Apoyo a la actividad profesional en empresas para la inclusión laboral de personas con discapacidad. Va dirigida a empresas y autónomos que cumplan los requisitos de contratación. El presupuesto total destinado a esta línea es de 2.300.000 euros.",
+  "paraQuien": "Empresas y autónomos en la Comunidad de Madrid con personas con discapacidad contratadas.",
+  "cuantia": "Importe máximo de 2.300.000 euros distribuidos según el tipo de empresa.",
+  "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividad económica en la Comunidad de Madrid.",
+   "Contratar a personas con discapacidad para su inclusión laboral.",
+   "Presentar la solicitud de forma electrónica en el Registro de la Comunidad de Madrid.",
+   "Aportar la documentación requerida en el Módulo Web."
+  ],
+  "tags": [
+   "discapacidad",
+   "empleo",
+   "madrid",
+   "subvencion",
+   "autonomos",
+   "empresas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:31:46.550Z"
+ },
+ "iaIntentos": 0
+}

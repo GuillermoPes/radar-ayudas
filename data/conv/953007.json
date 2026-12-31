@@ -1,0 +1,76 @@
+{
+ "id": "953007",
+ "slug": "convocatoria-ordinaria-anticipada-de-subvenciones-a-entidades-del-ambito-de-953007",
+ "titulo": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027 y 2028",
+ "organo": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-01-18",
+ "finSolicitud": "2027-02-11",
+ "textoInicio": null,
+ "textoFin": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 86238506.02,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1061794",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953007",
+ "documentos": [
+  {
+   "id": "1586485",
+   "nombre": "DOR-042-26.Text_Disposicio_Definitiu_Catala_Corregit.Versio.1_signed.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586485"
+  },
+  {
+   "id": "1586484",
+   "nombre": "DOR-042-26.Text Disposicio Definitiu Castella Corregit.Versio.1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586484"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:31.264Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Departamento de Derechos Sociales e Inclusión financia proyectos y actividades en el ámbito de las políticas sociales para los ejercicios 2027 y 2028. Va dirigida a entidades jurídicas y se adjudica mediante concurrencia competitiva con un presupuesto total de 86.238.506,02 euros.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades del ámbito de políticas sociales.",
+  "cuantia": "86.238.506,02 euros en total, calculada mediante módulos específicos por cada línea de subvención.",
+  "plazo": "Del 18 de enero de 2027 al 11 de febrero de 2027.",
+  "finSolicitud": "2027-02-11",
+  "requisitos": [
+   "Estar prestando en el momento de la solicitud el servicio específico correspondiente con financiación pública de la Administración.",
+   "Cumplir los requisitos específicos de cada línea de subvención.",
+   "Estar inscritas en el Registro de entidades, servicios y establecimientos sociales (RESES) o haber solicitado la inscripción antes de la finalización del plazo de solicitud.",
+   "Presentar la solicitud y la documentación requerida por medios digitales a través de la Seu electrònica."
+  ],
+  "tags": [
+   "servicios sociales",
+   "cataluña",
+   "subvencion",
+   "inclusion social",
+   "dependencia"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:27:25.551Z"
+ },
+ "iaIntentos": 0
+}

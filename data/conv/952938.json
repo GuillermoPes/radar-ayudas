@@ -1,0 +1,76 @@
+{
+ "id": "952938",
+ "slug": "subvenciones-de-apoyo-al-emprendimiento-para-las-personas-trabajadoras-autonomas-952938",
+ "titulo": "Subvenciones de apoyo al emprendimiento para las personas trabajadoras autónomas y pequeñas y medianas empresas, que se encuentren de alta e iniciaran su actividad económica desde el 1 de julio de 2023 en el ámbito de Galicia (Reg.UE 717/2014 pesca)",
+ "organo": "CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-01-25",
+ "finSolicitud": "2027-02-25",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "03",
+   "nombre": "Pesca y acuicultura"
+  }
+ ],
+ "regiones": [
+  "ES11 - GALICIA"
+ ],
+ "ccaa": [
+  "galicia"
+ ],
+ "presupuesto": 150000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20260109&ruta=Indice5_es.html&lang=es",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952938",
+ "documentos": [
+  {
+   "id": "1586290",
+   "nombre": "BORRADOR DEFINITIVO TR880A 2027_DOUS PROGRAMAS_GALEGO_20261230_095022.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586290"
+  },
+  {
+   "id": "1586289",
+   "nombre": "BORRADOR DEFINITIVO TR880A 2027_DOS PROGRAMAS_CASTELÁN_20261230_095046.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586289"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:46.255Z",
+ "ia": {
+  "resumen": "Esta subvención financia inversiones iniciales para autónomos y pymes en Galicia que hayan iniciado su actividad económica desde el 1 de julio de 2023. El programa cubre conceptos como equipamiento informático, eficiencia energética o reformas, ofreciendo porcentajes de intensidad que varían entre el 45% y el 55% del coste elegible.",
+  "paraQuien": "Personas trabajadoras autónomas, pymes, cooperativas y sociedades laborales con domicilio fiscal en Galicia.",
+  "cuantia": "Entre el 45% y el 55% del coste del investimento total realizado según los tramos establecidos.",
+  "plazo": "Un mes desde el día siguiente al de la publicación de la orden en el Diario Oficial de Galicia.",
+  "finSolicitud": "2027-02-25",
+  "requisitos": [
+   "Ter o domicilio fiscal en Galicia.",
+   "Estar constituído ou dado de alta e ter iniciado a actividade económica entre o 1 de xullo de 2023 e a data de presentación da solicitude.",
+   "Estar ao día no pagamento das obrigas tributarias e da Seguridade Social.",
+   "Realizar un investimento mínimo de 5.000 euros (IVE excluíndo)."
+  ],
+  "tags": [
+   "autónomos",
+   "emprendimiento",
+   "galicia",
+   "subvencións",
+   "pymes"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:27:59.943Z"
+ },
+ "iaIntentos": 0
+}

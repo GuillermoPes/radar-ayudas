@@ -1,0 +1,74 @@
+{
+ "id": "952894",
+ "slug": "financ-estatal-ta-2027-coste-salarial-empresas-no-iniciativa-social-952894",
+ "titulo": "FINANC. ESTATAL-TA 2027: COSTE SALARIAL EMPRESAS NO INICIATIVA SOCIAL",
+ "organo": "CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "EL DIA SIGUIENTE A LA PUBLICACION DEL EXTRACTO DE LA ORDEN DE DECLARACION DE CREDITO EN BOCM",
+ "textoFin": "10 DÍAS HÁBILES CONTADOS DESDE INICIO",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 48000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-10.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952894",
+ "documentos": [
+  {
+   "id": "1586184",
+   "nombre": "Texto Convocatoria BDNS.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586184"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:54.259Z",
+ "ia": {
+  "resumen": "Esta ayuda financia el coste salarial de personas con discapacidad contratadas en empresas y las Unidades de Apoyo a la actividad profesional en la Comunidad de Madrid. Está dirigida a empresas y autónomos que cumplan los requisitos de contratación. Cuenta con un presupuesto total de 48.000.000 euros para esta línea específica.",
+  "paraQuien": "Grandes empresas, pymes y personas físicas que desarrollan actividad económica.",
+  "cuantia": "Importe máximo de 48.000.000 euros para esta línea, subvencionando un porcentaje del coste salarial (hasta un 65% para mayores de 45 años con especiales dificultades).",
+  "plazo": "10 días hábiles contados desde el día siguiente a la publicación del extracto de la orden en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Mantener contratadas a personas con discapacidad en el ámbito de la Comunidad de Madrid.",
+   "Presentar la solicitud de forma electrónica en el Registro Electrónico de la Comunidad de Madrid.",
+   "Aportar la documentación requerida en el Módulo Web para empresas dentro del plazo establecido.",
+   "Presentar los informes de datos de cotización (IDC/PL-CCC) correspondientes."
+  ],
+  "tags": [
+   "discapacidad",
+   "empleo",
+   "madrid",
+   "coste salarial",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:31:42.679Z"
+ },
+ "iaIntentos": 0
+}

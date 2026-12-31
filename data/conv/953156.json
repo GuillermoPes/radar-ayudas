@@ -1,0 +1,72 @@
+{
+ "id": "953156",
+ "slug": "convocatoria-anticipada-sobre-erupcion-del-volcan-tajogaite-en-la-palma-953156",
+ "titulo": "Convocatoria anticipada sobre erupción del Volcán Tajogaite en La Palma",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente der la publicación del Extracto en el BOC",
+ "textoFin": "1 mes",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 22733398.46,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.gobiernodecanarias.org/boc/",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953156",
+ "documentos": [
+  {
+   "id": "1586827",
+   "nombre": "Documento convocatoria castellano.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586827"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:03.257Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la restauración del potencial agrícola dañado por la erupción del volcán Tajogaite en La Palma. Está dirigida a pymes y personas físicas con explotaciones agrarias afectadas, cubriendo hasta el 100% de la inversión aprobada con un presupuesto de 22.733.398,46 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica agraria afectadas por la erupción del volcán Tajogaite en La Palma.",
+  "cuantia": "Hasta el 100% de la inversión aprobada, excepto para inversiones en riego por aspersión que podrán alcanzar hasta el 70%.",
+  "plazo": "1 mes a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de Canarias.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar inscrito en el Registro de Personas afectadas por las erupciones volcánicas de La Palma o ser causahabiente con derechos legítimos.",
+   "Tener una edad mínima de 18 años en el momento de finalización del plazo de solicitudes.",
+   "Poseer la capacidad agraria adecuada según los criterios establecidos en la convocatoria.",
+   "Estar inscrito en el Registro de Explotaciones Prioritarias de Canarias o contar con al menos un año de experiencia profesional y formación agraria."
+  ],
+  "tags": [
+   "volcan tajogaite",
+   "la palma",
+   "agricultura",
+   "subvencion",
+   "ayudas agrarias",
+   "canarias"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:29:16.883Z"
+ },
+ "iaIntentos": 0
+}

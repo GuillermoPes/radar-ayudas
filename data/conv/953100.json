@@ -1,0 +1,75 @@
+{
+ "id": "953100",
+ "slug": "convocatoria-concurs-carnaval-2027-953100",
+ "titulo": "Convocatòria concurs - Carnaval 2027",
+ "organo": "AYUNTAMIENTO DE RUBÍ",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-01-11",
+ "finSolicitud": "2027-01-25",
+ "textoInicio": "Des de la publicació al BOPB",
+ "textoFin": "Fins al 25 de gener de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94.9",
+   "nombre": "Otras actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.seu-e.cat/ca/web/rubi/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953100",
+ "documentos": [
+  {
+   "id": "1586736",
+   "nombre": "Anunci_anonimitzat.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586736"
+  },
+  {
+   "id": "1586735",
+   "nombre": "Anuncio_anonimitzat.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586735"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:13.271Z",
+ "ia": {
+  "resumen": "Convocatoria de concurso para premiar a las mejores comparsas participantes en la rúa de Carnaval de Rubí 2027. Financia premios en metálico para los tres primeros puestos según criterios de conjunto, vestuario y ambientación musical. Va dirigida a personas físicas que no desarrollan actividad económica.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "2.500 euros en total (1.400 euros para el primer puesto, 700 euros para el segundo y 400 euros para el tercero).",
+  "plazo": "Del 11 de enero de 2027 al 25 de enero de 2027.",
+  "finSolicitud": "2027-01-25",
+  "requisitos": [
+   "Participar en la rúa de Carnaval prevista para el 6 de febrero de 2027.",
+   "Cada comparsa debe tener un número mínimo de 5 participantes.",
+   "Presentar la inscripción de forma presencial en las Oficinas d'Atenció a la Ciutadania (OAC) o mediante la Sede Electrónica del Ayuntamiento de Rubí."
+  ],
+  "tags": [
+   "carnaval",
+   "rubi",
+   "cultura",
+   "concurso",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:26:41.709Z"
+ },
+ "iaIntentos": 0
+}

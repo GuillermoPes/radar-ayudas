@@ -1,0 +1,72 @@
+{
+ "id": "953082",
+ "slug": "conveni-regulador-de-la-subvencion-nominativa-atorgada-por-el-ajuntament-de-953082",
+ "titulo": "CONVENI REGULADOR DE LA SUBVENCIÓN NOMINATIVA ATORGADA POR EL AJUNTAMENT DE BERGA A L`ASSOICACIÓ FESTIVAL DE MÚSICA ANTIGA DELS PIRINEUS, ANUALITAT 2026",
+ "organo": "AYUNTAMIENTO DE BERGA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-12-01",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 10000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.diba.cat/temp/03_100539999.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953082",
+ "documentos": [
+  {
+   "id": "1586693",
+   "nombre": "Convenio_FeMAP_2026_castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586693"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:16.267Z",
+ "ia": {
+  "resumen": "Esta subvención nominativa del Ayuntamiento de Berga financia parte de los gastos de funcionamiento y organización del Festival de Música Antigua de los Pirineos (FEMAP) en el municipio. Está destinada específicamente a la Asociación Festival de Música Antigua de los Pirineos con una cuantía total de 10.000 euros para la anualidad 2026.",
+  "paraQuien": "Asociación Festival de Música Antigua de los Pirineos (FEMAP).",
+  "cuantia": "10.000 euros.",
+  "plazo": "Desde el 1 de enero de 2026 hasta el 1 de diciembre de 2026.",
+  "finSolicitud": "2026-12-01",
+  "requisitos": [
+   "Estar legalmente constituida e inscrita en el registro correspondiente.",
+   "Llevar a cabo la actividad objeto de la subvención en el municipio de Berga durante el año 2026.",
+   "Contratar preferiblemente los servicios relacionados con la subvención a proveedores residentes en Berga.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "cultura",
+   "musica",
+   "ayuntamiento",
+   "berga",
+   "subvencion",
+   "femap"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:29:59.202Z"
+ },
+ "iaIntentos": 0
+}

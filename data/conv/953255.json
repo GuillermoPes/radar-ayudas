@@ -1,0 +1,79 @@
+{
+ "id": "953255",
+ "slug": "resolucion-de-la-subsecretaria-del-ministerio-de-educacion-formacion-profesional-953255",
+ "titulo": "Resolución de la Subsecretaría del Ministerio de Educación, Formación Profesional y Deportes, por la que se convocan plazas para auxiliares de conversación españoles en el extranjero para el curso académico 2027-2028.",
+ "organo": "SUBSECRETARÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+ "nivel": "ESTADO",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente a la publicación en BOE",
+ "textoFin": "20 días hábiles a partir del siguiente a la publicación en BOE",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "AT - ÖSTERREICH",
+  "BE - BELGIQUE-BELGIË ",
+  "DE - DEUTSCHLAND ",
+  "FR - FRANCE",
+  "IE - IRELAND",
+  "PT - PORTUGAL",
+  "UK - UNITED KINGDOM",
+  "XXX - Regiones o países no europeos, no contemplados en NUTS"
+ ],
+ "ccaa": [
+  "estatal"
+ ],
+ "presupuesto": 399790,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.boe.es/eli/es/o/2005/04/20/eci1305",
+ "urlSede": "https://sede.educacion.gob.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953255",
+ "documentos": [
+  {
+   "id": "1586940",
+   "nombre": "Convocatoria_AACC_españoles_2027-2028.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586940"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:19:58.266Z",
+ "ia": {
+  "resumen": "Convocatoria de 930 plazas para auxiliares de conversación de lengua española en centros educativos en el extranjero para el curso académico 2027-2028. El programa financia parcialmente ayudas mensuales y coberturas para destinos como Canadá y Estados Unidos, mientras que otros países otorgan la compensación económica localmente.",
+  "paraQuien": "Personas físicas con nacionalidad española tituladas o estudiantes de último curso de grado.",
+  "cuantia": "399.790 euros en total. Ayuda mensual de 1.000 dólares para Canadá y Estados Unidos; en el resto de países la cuantía es fijada por el país de destino.",
+  "plazo": "20 días hábiles a partir del día siguiente a la publicación del extracto de la resolución en el BOE.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener nacionalidad española.",
+   "Estar cursando el último año de grado o haber obtenido una titulación de grado en los cursos académicos 2022-2023, 2023-2024, 2024-2025 o 2025-2026.",
+   "No haber ocupado con anterioridad una plaza de auxiliar de conversación en el marco de este programa.",
+   "Cumplir con los requisitos específicos del país o países seleccionados."
+  ],
+  "tags": [
+   "educación",
+   "auxiliares",
+   "extranjero",
+   "becas",
+   "profesores",
+   "idiomas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:29:12.319Z"
+ },
+ "iaIntentos": 0
+}

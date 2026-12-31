@@ -1,0 +1,82 @@
+{
+ "id": "953341",
+ "slug": "mh-convocatoria-premios-la-memoria-en-la-escuela-2027-953341",
+ "titulo": "MH Convocatoria Premios La Memoria en la Escuela 2027",
+ "organo": "DIPUTACIÓN PROVINCIAL DE VALENCIA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-07-15",
+ "textoInicio": "Desde el siguiente día de su publicación en el Boletín Oficial de la Provincia de Valencia",
+ "textoFin": "hasta el 15 de julio de 2027.",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "Q",
+   "nombre": "EDUCACIÓN"
+  }
+ ],
+ "regiones": [
+  "ES523 - Valencia / València"
+ ],
+ "ccaa": [
+  "comunitat-valenciana"
+ ],
+ "presupuesto": 12000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.dival.es/sites/default/files/portal-de-transparencia/2024%2012%2004%20OGS.%20Consolidada.2025.CAS_.pdf",
+ "urlSede": "https://www.sede.dival.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953341",
+ "documentos": [
+  {
+   "id": "1587134",
+   "nombre": "cl_DECRETO CONVOCATORIA PREMIOS 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587134"
+  },
+  {
+   "id": "1587136",
+   "nombre": "cl_DECRETO CONVOCATORIA PREMIOS 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587136"
+  },
+  {
+   "id": "1587135",
+   "nombre": "cl_EXTRACTO PREMIOS MH 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587135"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:19:56.263Z",
+ "ia": {
+  "resumen": "La Diputación Provincial de Valencia convoca los Premios La Memoria en la Escuela 2027 para financiar e incentivar proyectos y trabajos de investigación sobre memoria democrática desarrollados por estudiantes. Se reparten 12.000 euros en siete premios dirigidos a alumnado de centros educativos de la Comunidad Valenciana tutorizados por docentes.",
+  "paraQuien": "Alumnado de 4º de ESO, Bachillerato y FP Básica de centros educativos de la Comunitat Valenciana tutorizado por un docente.",
+  "cuantia": "12.000 euros en total, distribuidos en un primer premio de 4.000 €, dos segundos premios de 2.000 € y cuatro terceros premios de 1.000 €.",
+  "plazo": "Desde el día siguiente de su publicación en el BOP hasta el 15 de julio de 2027.",
+  "finSolicitud": "2027-07-15",
+  "requisitos": [
+   "Presentar un trabajo original y único relacionado con la memoria democrática.",
+   "Contar obligatoriamente con la tutorización de un docente del centro educativo.",
+   "Los trabajos escritos deben tener un máximo de 40 páginas y los audiovisuales no superar los 30 minutos.",
+   "Realizar una declaración responsable de no estar incurso en las circunstancias del artículo 13 de la Ley General de Subvenciones."
+  ],
+  "tags": [
+   "educación",
+   "memoria democrática",
+   "valencia",
+   "premios",
+   "estudiantes",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:25:19.589Z"
+ },
+ "iaIntentos": 0
+}

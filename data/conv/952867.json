@@ -36,7 +36,18 @@
  "urlBases": "file:///C:/Users/u128935/Downloads/7829-9.pdf",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952867",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1586099",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586099"
+  },
+  {
+   "id": "1586098",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586098"
+  }
+ ],
  "ingestadoEn": "2026-12-30T13:00:10.996Z",
  "ia": {
   "resumen": "Ayuda económica destinada a subvencionar proyectos de Formación Profesional Dual intensiva para el curso 2026-2027 en las Illes Balears. Está dirigida a autónomos y pequeñas empresas que desarrollen actividad económica en el sector educativo. El presupuesto total asignado es de 200.000 euros.",

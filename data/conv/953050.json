@@ -1,0 +1,76 @@
+{
+ "id": "953050",
+ "slug": "orden-de-la-consejeria-de-agricultura-ganaderia-pesca-y-soberania-alimentaria-953050",
+ "titulo": "ORDEN de la Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria por la que se convoca para la campaña 2027 la Subacción I.4.1 “Ayuda por superficie”, de la Acción I.4 “Ayuda a los productores de papa de mesa y batata”",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A) Al día siguiente de la publicación del extracto en el BOC    B) Del 1 de junio de 2027",
+ "textoFin": "A) 45 días     B) Del 30 de junio de 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.1",
+   "nombre": "Cultivos no perennes"
+  },
+  {
+   "codigo": "01.2",
+   "nombre": "Cultivos perennes"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 3392000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.gobiernodecanarias.org/boc/",
+ "urlSede": "https://sede.gobiernodecanarias.org/sede/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953050",
+ "documentos": [
+  {
+   "id": "1586608",
+   "nombre": "ORDEN PAPA DE MESA (V. FINAL).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586608"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:23.262Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia ayudas por superficie para los productores de papa de mesa y batata en Canarias correspondientes a la campaña 2027. Cuenta con un presupuesto total de 3.392.000 euros para apoyar a los agricultores de la región.",
+  "paraQuien": "Productores de papa de mesa y batata en Canarias que sean agricultores activos y titulares de explotaciones.",
+  "cuantia": "Ayuda básica de hasta 1.240 euros por hectárea y un complemento para productores agrupados de hasta 1.700 euros por hectárea.",
+  "plazo": "45 días naturales desde el día siguiente a la publicación del extracto para el primer periodo de siembra, y del 1 al 30 de junio de 2027 para el segundo periodo.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Ser titular de una explotación de papa de mesa y/o batata en Canarias con una superficie igual o superior a 1.000 m².",
+   "Tener las parcelas debidamente identificadas en el SIGPAC con usos admisibles.",
+   "Cumplir con la condición de agricultor activo durante la campaña 2027.",
+   "Realizar las labores habituales de cultivo, incluida la recolección, con un intervalo mínimo de 4 meses."
+  ],
+  "tags": [
+   "agricultura",
+   "canarias",
+   "ayudas",
+   "subvencion",
+   "papa",
+   "batata"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:30:41.163Z"
+ },
+ "iaIntentos": 0
+}

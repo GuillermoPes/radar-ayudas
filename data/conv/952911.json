@@ -1,0 +1,70 @@
+{
+ "id": "952911",
+ "slug": "convocatoria-per-concedir-ajuts-publics-per-al-foment-de-l-economia-social-per-952911",
+ "titulo": "convocatòria per concedir ajuts públics per al foment de l’economia social per mitjà del suport al manteniment dels llocs de treball de les empreses d’inserció i/o promotores d’aquestes pels anys 2025 i 2026.",
+ "organo": "DIRECCIÓN GENERAL DE COMERCIO Y EMPRESA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-01-15",
+ "finSolicitud": "2027-02-15",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES53 - ILLES BALEARS"
+ ],
+ "ccaa": [
+  "illes-balears"
+ ],
+ "presupuesto": 2358000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://boib.caib.es/pdf/2005073/mp41.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952911",
+ "documentos": [],
+ "ingestadoEn": "2026-12-31T13:20:51.260Z",
+ "ia": {
+  "resumen": "Ayudas públicas en Illes Balears dirigidas a fomentar la economía social mediante el apoyo al mantenimiento de los puestos de trabajo en empresas de inserción y/o promotoras. El presupuesto total asciende a 2.358.000 euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en los sectores de otros servicios y transporte y almacenamiento.",
+  "cuantia": "2.358.000 euros en total.",
+  "plazo": "Del 15 de enero de 2027 al 15 de febrero de 2027.",
+  "finSolicitud": "2027-02-15",
+  "requisitos": [
+   "Pertenecer a los sectores de otros servicios o transporte y almacenamiento.",
+   "Desarrollar la actividad en Illes Balears.",
+   "Ser empresa de inserción y/o promotora de estas.",
+   "Cumplir con los requisitos de la convocatoria en régimen de concurrencia competitiva."
+  ],
+  "tags": [
+   "economia social",
+   "illes balears",
+   "mantenimiento de empleo",
+   "empresas de insercion",
+   "subvencion",
+   "pyme"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:28:11.491Z"
+ },
+ "iaIntentos": 0
+}

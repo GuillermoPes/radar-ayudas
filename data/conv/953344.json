@@ -1,0 +1,77 @@
+{
+ "id": "953344",
+ "slug": "bases-para-la-concesion-de-subvenciones-a-entidades-sociales-de-interes-dentro-953344",
+ "titulo": "BASES PARA LA CONCESIÓN DE SUBVENCIONES A ENTIDADES SOCIALES DE INTERÉS DENTRO DEL ÁREA DE SERVICIOS SOCIALES DEL AYUNTAMIENTO DEL VALLE DE EGÜÉS. AÑO 2027.",
+ "organo": "AYUNTAMIENTO DE VALLE DE EGÜÉS/EGUESIBAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": "Desde la publicación en el BON",
+ "textoFin": "15 días posteriores a la publicación",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 18500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "BOLETIN OFICIAL DE NAVARRA",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953344",
+ "documentos": [
+  {
+   "id": "1587144",
+   "nombre": "8. JGL_ANEXOS_ENTIDADES _2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587144"
+  },
+  {
+   "id": "1587142",
+   "nombre": "8. JGL_BASES_ACCION_SOCIAL_ENTIDADES_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587142"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:19:55.259Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones del Ayuntamiento del Valle de Egüés para financiar proyectos de acción social y servicios sociales desarrollados por entidades sin ánimo de lucro. El presupuesto total asciende a 18.500 euros destinados a apoyar actividades en beneficio de la comunidad local.",
+  "paraQuien": "Personas jurídicas sin ánimo de lucro que no desarrollan actividad económica.",
+  "cuantia": "18.500 euros de presupuesto total",
+  "plazo": "15 días posteriores a la publicación",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.",
+   "Estar al corriente de las obligaciones tributarias con el Ayuntamiento del Valle de Egüés.",
+   "No estar incurso en prohibiciones para obtener subvenciones según la legislación vigente.",
+   "Presentar la solicitud a través del registro electrónico municipal incluyendo la documentación requerida."
+  ],
+  "tags": [
+   "valle de egüés",
+   "servicios sociales",
+   "acción social",
+   "subvención",
+   "navarra",
+   "entidades sociales"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:25:15.031Z"
+ },
+ "iaIntentos": 0
+}

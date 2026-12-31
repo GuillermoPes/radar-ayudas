@@ -1,0 +1,78 @@
+{
+ "id": "953139",
+ "slug": "convocatoria-concurs-de-carrosses-en-la-cavalcada-de-reis-2027-953139",
+ "titulo": "CONVOCATORIA CONCURS DE CARROSSES EN LA CAVALCADA DE REIS 2027",
+ "organo": "AYUNTAMIENTO DE ARGENTONA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2026-12-20",
+ "finSolicitud": "2026-12-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 650,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "http://bop.diba.cat/anunci/3799478/aprovacio-definitiva-de-l-ordenanca-de-subvencions-de-l-ajuntament-d-argentona-ajuntament-d-argentona",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953139",
+ "documentos": [
+  {
+   "id": "1586804",
+   "nombre": "DECRET_CONVOCATORIA_CONCURS_CARROSSES_CAVALCADA_REIS_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586804"
+  },
+  {
+   "id": "1586803",
+   "nombre": "DECRET_CONVOCATORIA_CONCURS_CARROSSES_CAVALCADA_REIS_2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586803"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:07.259Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Argentona premia la participación en el concurso de carrozas y comparsas de la Cabalgata de Reyes 2027. Financia con un presupuesto total de 650 euros a entidades, asociaciones y colectivos que cumplan con los requisitos de participación en el desfile.",
+  "paraQuien": "Entidades, asociaciones y colectivos del municipio que participen en la Cabalgata de Reyes.",
+  "cuantia": "650 euros en total, distribuidos en un premio de 250 euros a la mejor comparsa y 400 euros a la mejor carroza.",
+  "plazo": "Desde el 2026-12-20 hasta el 2026-12-31",
+  "finSolicitud": "2026-12-31",
+  "requisitos": [
+   "Presentar la inscripción previa dentro del plazo establecido.",
+   "Formar un grupo de un mínimo de diez participantes disfrazaos o uniformados.",
+   "Cenirse a la temática mágica y navideña que envuelve la Cabalgata de Reyes.",
+   "Cumplir con las dimensiones y medidas de seguridad especificadas para carrozas o comparsas."
+  ],
+  "tags": [
+   "argentona",
+   "reyes",
+   "carrozas",
+   "comparsas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:26:14.675Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,102 @@
+{
+ "id": "952953",
+ "slug": "mision-comercial-directa-tastywines-america-2027-montreal-21-23-de-abril-de-2027-952953",
+ "titulo": "MISION COMERCIAL DIRECTA TASTYWINES AMERICA 2027 (Montreal, 21-23 de abril de 2027)",
+ "organo": "CÁMARA DE COMERCIO DE LEÓN",
+ "nivel": "OTROS",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-02-05",
+ "textoInicio": "A las 9:00 horas del día siguiente a la publicación de la convocatoria en  el BOP León",
+ "textoFin": "A las 14 horas",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES41 - CASTILLA Y LEON"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 30475.73,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.camaraleon.com",
+ "urlSede": "https://sede.camara.es/sede/leon",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952953",
+ "documentos": [
+  {
+   "id": "1586294",
+   "nombre": "Anexo III_Modelo_de_Solicitud_admisión_segundo_participante.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586294"
+  },
+  {
+   "id": "1586293",
+   "nombre": "Anexo II_Declaración responsable empresa Pyme Global.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586293"
+  },
+  {
+   "id": "1586286",
+   "nombre": "Convocatoria de ayudas Pyme Global.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586286"
+  },
+  {
+   "id": "1586292",
+   "nombre": "Anexo I_Tipologia Gastos Elegibles y Justificación empresa beneficiaria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586292"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:41.260Z",
+ "ia": {
+  "resumen": "Esta ayuda financia la participación de pymes y autónomos en la misión comercial directa Tastywines America 2027 en Montreal. Cuenta con un presupuesto total de 30.475,73 euros destinado a cubrir costes de viaje y participación empresarial.",
+  "paraQuien": "PYMEs y personas físicas que desarrollan actividad económica en Castilla y León.",
+  "cuantia": "30.475,73 euros de presupuesto total",
+  "plazo": "Hasta el 5 de febrero de 2027 a las 14 horas",
+  "finSolicitud": "2027-02-05",
+  "requisitos": [
+   "Ser PYME o autónomo con domicilio en Castilla y León",
+   "Desarrollar actividad económica en los sectores subvencionados",
+   "Cumplir con los requisitos del programa PYME Global"
+  ],
+  "tags": [
+   "exportacion",
+   "internacionalizacion",
+   "pyme",
+   "autonomos",
+   "castillayleon",
+   "canada"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:27:32.178Z"
+ },
+ "iaIntentos": 0
+}

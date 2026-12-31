@@ -1,0 +1,76 @@
+{
+ "id": "953155",
+ "slug": "subven-al-impulso-y-potenciacion-de-mercados-illos-tradicionales-de-canarias-953155",
+ "titulo": "Subven.al impulso y potenciación de mercados/illos tradicionales de Canarias 2026",
+ "organo": "CONSEJERÍA DE ECONOMÍA, INDUSTRIA, COMERCIO Y AUTÓNOMOS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2026-01-01",
+ "finSolicitud": "2026-05-20",
+ "textoInicio": "El plazo de presentación de solicitudes empieza el día siguiente a la publicación del extracto",
+ "textoFin": "El plazo de presentación de solicitudes finaliza transcurrido un mes desde la fecha de inicio",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 1820000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.gobiernodecanarias.org/boc/2026/145/2581.html",
+ "urlSede": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/11023",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953155",
+ "documentos": [
+  {
+   "id": "1586826",
+   "nombre": "Documento convocatoria castellano.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586826"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:04.274Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia proyectos de rehabilitación, reforma, ampliación, nueva construcción y mejora de mercados y mercadillos tradicionales en Canarias. Está destinada a ayuntamientos, mancomunidades y entidades gestoras o federaciones autorizadas. Cuenta con un presupuesto total de 1.820.000 euros distribuidos en carácter plurianual.",
+  "paraQuien": "Ayuntamientos, mancomunidades, entidades gestoras autorizadas y federaciones de organismos de gestión de Canarias.",
+  "cuantia": "1.820.000,00 euros",
+  "plazo": "Un mes desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Canarias",
+  "finSolicitud": "2026-05-20",
+  "requisitos": [
+   "Presentar la solicitud telemática a través de la sede electrónica de la Administración Pública de la Comunidad Autónoma de Canarias.",
+   "Aportar la documentación específica según la línea de proyecto (Línea I o Línea II).",
+   "Cumplir con los plazos de ejecución y justificación establecidos para cada anualidad.",
+   "Estar al corriente en las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "canarias",
+   "mercados",
+   "comercio",
+   "subvencion",
+   "ayuntamiento",
+   "inversion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:29:22.989Z"
+ },
+ "iaIntentos": 0
+}

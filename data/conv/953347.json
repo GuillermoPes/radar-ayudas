@@ -1,0 +1,71 @@
+{
+ "id": "953347",
+ "slug": "bases-reguladoras-de-las-subvenciones-para-facilitar-la-conciliacion-laboral-y-953347",
+ "titulo": "Bases reguladoras de las subvenciones para facilitar la Conciliación Laboral y Familiar 2027",
+ "organo": "AYUNTAMIENTO DE VALLE DE EGÜÉS/EGUESIBAR",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde la publicación en el BON",
+ "textoFin": null,
+ "abierto": true,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 5000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "BOLETIN OFICIAL DE NAVARRA",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953347",
+ "documentos": [
+  {
+   "id": "1587150",
+   "nombre": "9. BASES_CONCILIACIÓN2027_V1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587150"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:19:53.664Z",
+ "ia": {
+  "resumen": "Subvención para facilitar la conciliación laboral y familiar en periodos no lectivos, destinada a unidades familiares empadronadas en el Valle de Egüés con menores a su cargo. Financia hasta el 90% del gasto justificado con un máximo de 150 euros para un menor, 300 euros para dos y 450 euros para tres o más.",
+  "paraQuien": "Unidades familiares empadronadas en el Valle de Egüés con menores nacidos desde 2015 en adelante o con discapacidad superior al 33%.",
+  "cuantia": "Hasta 150 euros (1 menor), 300 euros (2 menores) y 450 euros (3 o más menores), con un límite del 90% del gasto justificado.",
+  "plazo": "Plazos específicos según periodo: Navidad hasta el 20 de febrero de 2027, Carnavales hasta el 20 de marzo de 2027, Semana Santa hasta el 20 de mayo de 2027, y Verano hasta el 30 de septiembre de 2027.",
+  "finSolicitud": "2027-09-30",
+  "requisitos": [
+   "Estar empadronados en el Valle de Egüés al menos con 3 meses de antigüedad.",
+   "Tener ingresos familiares inferiores a los límites establecidos según el IPREM anual.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias con el Ayuntamiento del Valle de Egüés.",
+   "Progenitores en activo laboral o en situaciones específicas como excedencia, incapacidad o dependencia."
+  ],
+  "tags": [
+   "conciliacion",
+   "valle de egues",
+   "familias",
+   "ayudas",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:25:02.745Z"
+ },
+ "iaIntentos": 0
+}

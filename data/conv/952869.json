@@ -36,7 +36,18 @@
  "urlBases": "http://boib.caib.es/pdf/2010025/mp7.pdf",
  "urlSede": null,
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952869",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1586103",
+   "nombre": "Document BDNS (català).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586103"
+  },
+  {
+   "id": "1586102",
+   "nombre": "Document BDNS (castellà).PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586102"
+  }
+ ],
  "ingestadoEn": "2026-12-30T13:00:09.369Z",
  "ia": {
   "resumen": "Esta convocatoria financia la contratación de investigadores postdoctorales en áreas científicas y tecnológicas STEP en las Illes Balears. Cuenta con un presupuesto total de 565.058,32 euros gestionado por la Dirección General de Universidades, Investigación y Enseñanzas Artísticas Superiores.",

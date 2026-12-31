@@ -1,0 +1,79 @@
+{
+ "id": "953133",
+ "slug": "convocatoria-para-la-concesion-de-subvenciones-en-regimen-de-concurrencia-953133",
+ "titulo": "Convocatoria para la concesión de subvenciones en régimen de concurrencia competitiva para la realización de actividades y proyectos de diferentes ámbitos para el año 2027.",
+ "organo": "AYUNTAMIENTO DE SANT BOI DE LLOBREGAT",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día posterior a la publicación en el BOPB",
+ "textoFin": "21 días naturales a partir del día posterior a la publicación en el BOPB",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares",
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 336795,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://tramits.santboi.cat/Ciutadania/DetallTramit.aspx?IdTema=22&IdTramit =1548&IdTema=2",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953133",
+ "documentos": [
+  {
+   "id": "1586771",
+   "nombre": "1798635089167ConvocatoriaSubvenciones2027castellano1796865793548.pdf.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586771"
+  },
+  {
+   "id": "1586774",
+   "nombre": "1798635072705ConvocatoriaSubvencions20271796865724435.pdf.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586774"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:08.266Z",
+ "ia": {
+  "resumen": "Convocatoria de subvenciones en régimen de concurrencia competitiva del Ayuntamiento de Sant Boi de Llobregat para financiar actividades y proyectos de diversos ámbitos durante el año 2027. Va dirigida a entidades, centros educativos y particulares que desarrollen proyectos en el municipio. El presupuesto total asciende a 336.795,00 euros.",
+  "paraQuien": "Entidades, centros educativos, particulares y grupos de particulares que realicen actividades y proyectos en Sant Boi de Llobregat.",
+  "cuantia": "336.795,00 euros en total (299.295,00 euros para el ejercicio 2027 y 37.500,00 euros para 2028).",
+  "plazo": "21 días naturales a partir del día posterior a la publicación en el BOPB.",
+  "finSolicitud": null,
+  "requisitos": [
+   "No estar afectado por las prohibiciones del artículo 13 de la Ley 38/2003, General de Subvenciones.",
+   "No tener deudas en período ejecutivo con el Ayuntamiento en el momento de la propuesta de resolución.",
+   "No haber sido sancionado o condenado por prácticas discriminatorias por razón de sexo o género.",
+   "Llevar a cabo las actividades y proyectos objeto de la subvención en el término municipal de Sant Boi de Llobregat."
+  ],
+  "tags": [
+   "ayuntamiento",
+   "sant boi",
+   "subvencion",
+   "proyectos",
+   "concurrencia competitiva",
+   "2027"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:29:30.177Z"
+ },
+ "iaIntentos": 0
+}

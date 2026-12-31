@@ -33,10 +33,16 @@
  "instrumentos": [
   "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
  ],
- "urlBases": "www.navarra.es",
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/subvenciones-para-la-realizacion-de-programas-de-formacion-dirigidos-a-personas-ocupadas-2027",
  "urlSede": "www.navarra.es",
  "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952504",
- "documentos": [],
+ "documentos": [
+  {
+   "id": "1586108",
+   "nombre": "Resolución aprobación BBRR 2558-2027_7351E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586108"
+  }
+ ],
  "ingestadoEn": "2026-12-30T13:01:09.608Z",
  "ia": {
   "resumen": "Subvenciones gestionadas por el Servicio Navarro de Empleo para financiar programas de formación dirigidos a personas ocupadas en Navarra. Cuenta con un presupuesto total de 2.200.000 euros para el periodo 2027.",

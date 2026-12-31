@@ -1,0 +1,77 @@
+{
+ "id": "953009",
+ "slug": "convocatoria-ordinaria-anticipada-de-subvenciones-a-entidades-del-ambito-de-953009",
+ "titulo": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027y 2028",
+ "organo": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-02-01",
+ "finSolicitud": "2027-02-25",
+ "textoInicio": null,
+ "textoFin": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 36122107.04,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1061846",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953009",
+ "documentos": [
+  {
+   "id": "1586490",
+   "nombre": "DOR-043-26.Text_Disposicio_Definitiu_Catala_Corregit.Versio.1_signed.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586490"
+  },
+  {
+   "id": "1586489",
+   "nombre": "DOR-043-26.Text Disposicio Definitiu Castella Corregit.Versio.1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586489"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:29.271Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Departamento de Derechos Sociales e Inclusión financia inversiones destinadas al refuerzo de servicios y equipamientos en el ámbito de políticas sociales en Cataluña para los ejercicios 2027 y 2028. Está dirigida a entidades que gestionan servicios sociales para apoyar la inclusión social, la atención a la dependencia y los derechos de la infancia y juventud. El presupuesto total asciende a 36.122.107,04 euros.",
+  "paraQuien": "Entidades y organizaciones del ámbito de políticas sociales y servicios sociales en Cataluña.",
+  "cuantia": "Hasta un 85% del coste de la actividad subvencionada, con límites específicos por línea y proyecto.",
+  "plazo": "Del 1 de febrero de 2027 a las 9:00 horas hasta el 25 de febrer de 2027 a las 15:00 horas.",
+  "finSolicitud": "2027-02-25",
+  "requisitos": [
+   "Cumplir con los requisitos establecidos en las bases reguladoras de la convocatoria.",
+   "Presentar la solicitud por medios digitales a través de los formularios normalizados en la Seu electrònica (gen.cat/tramits).",
+   "Aportar la documentación técnica, presupuesto detallado y proyecto correspondientes a la actuación solicitada.",
+   "Cumplir con los importes mínimos de proyecto según cada línea específica."
+  ],
+  "tags": [
+   "servicios sociales",
+   "cataluña",
+   "inversión",
+   "dependencia",
+   "inclusión social",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:27:15.477Z"
+ },
+ "iaIntentos": 0
+}

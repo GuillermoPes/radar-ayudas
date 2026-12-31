@@ -1,0 +1,70 @@
+{
+ "id": "952951",
+ "slug": "resolucion-de-30-de-diciembre-de-i2026-por-la-que-se-convocan-para-el-ejercicio-952951",
+ "titulo": "Resolucion de 30 de diciembre de i2026 por la que se convocan para el ejercicio 2026, las subvenciones en régimen de concurrencia competitiva, destinadas a ayudas para la adquisición de equipamiento científico-técnico de I+D+i, Agentes SAC",
+ "organo": "CONSEJERÍA DE UNIVERSIDAD, INDUSTRIA, ENERGÍA E INNOVACIÓN",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-22",
+ "textoInicio": "Desde el siguiente a la publicación en BOJA de la convocatoria",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  }
+ ],
+ "regiones": [
+  "ES61 - ANDALUCIA"
+ ],
+ "ccaa": [
+  "andalucia"
+ ],
+ "presupuesto": 30000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://juntadeandalucia.es/boja/2026/203/2",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952951",
+ "documentos": [
+  {
+   "id": "1586324",
+   "nombre": "TextoConvocatoria.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586324"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:42.257Z",
+ "ia": {
+  "resumen": "Subvención en régimen de concurrencia competitiva destinada a financiar la adquisición de equipamiento científico-técnico de I+D+i para Agentes SAC en Andalucía. Cuenta con un presupuesto total de 30.000.000 euros para el ejercicio 2026.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y agentes SAC en Andalucía.",
+  "cuantia": "30.000.000 euros",
+  "plazo": "Desde el día siguiente a la publicación en BOJA hasta el 22 de enero de 2027.",
+  "finSolicitud": "2027-01-22",
+  "requisitos": [
+   "Ser persona jurídica que no desarrolla actividad económica",
+   "Pertenecer al sector de investigación y desarrollo",
+   "Estar adscrito como Agente SAC"
+  ],
+  "tags": [
+   "andalucia",
+   "investigacion",
+   "desarrollo",
+   "equipamiento",
+   "subvencion"
+  ],
+  "conPdf": false,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:27:44.450Z"
+ },
+ "iaIntentos": 0
+}

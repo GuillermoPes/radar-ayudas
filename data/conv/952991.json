@@ -1,0 +1,71 @@
+{
+ "id": "952991",
+ "slug": "convocan-subvenciones-destinadas-a-la-realizacion-de-programas-de-interes-952991",
+ "titulo": "convocan subvenciones destinadas a la realización de programas de interés general para fines sociale_Ámbitos A, C y E",
+ "organo": "CONSEJERÍA DE DERECHOS SOCIALES Y BIENESTAR",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente a publicación extracto en BOPA",
+ "textoFin": "15 días hábiles desde siguiente a BOPA",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES120 - Asturias"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 4340000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "de programas de interés general para fines socialeshttps://miprincipado.asturias.es/bopa/2022/12/02/2022-09202.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952991",
+ "documentos": [
+  {
+   "id": "1586416",
+   "nombre": "Resolución convocatoria fines sociales..pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586416"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:35.267Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Principado de Asturias financia programas de interés general para fines sociales en ámbitos como longevidad activa, infancia, autonomía personal, inserción social y voluntariado. El presupuesto total asciende a 9.690.000 euros para proyectos a ejecutar en 2027.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica.",
+  "cuantia": "9.690.000,00 €",
+  "plazo": "15 días hábiles desde el siguiente a la publicación del extracto en el BOPA",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social",
+   "No ser deudor de la Hacienda Pública del Principado de Asturias",
+   "Haber justificado subvenciones anteriores concedidas por la Comunidad Autónoma",
+   "Formalizar la solicitud en el modelo oficial específico disponible en la sede electrónica"
+  ],
+  "tags": [
+   "fines sociales",
+   "asturias",
+   "subvenciones",
+   "bienestar social",
+   "tercer sector"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:31:01.824Z"
+ },
+ "iaIntentos": 0
+}

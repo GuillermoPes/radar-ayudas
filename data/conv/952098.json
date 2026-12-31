@@ -1,0 +1,72 @@
+{
+ "id": "952098",
+ "slug": "orden-de-30-de-diciembre-de-2026-de-la-consejeria-de-agricultura-ganaderia-medio-952098",
+ "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural Y Política Ambiental por la que se convocan para el año 2028 las ayudas por la prestación del servicio de asesoramiento a las explotaciones",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-28",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Selección de entidades: Día siguiente  usuarios: plazo solicitud PAC2027",
+ "textoFin": "Selección de entidades: quince días  usuarios: plazo solicitud PAC 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.6",
+   "nombre": "Actividades de apoyo a la agricultura, a la ganadería y de preparación posterior a la cosecha"
+  }
+ ],
+ "regiones": [
+  "ES41 - CASTILLA Y LEON"
+ ],
+ "ccaa": [
+  "castilla-y-leon"
+ ],
+ "presupuesto": 2000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bocyl.jcyl.es/boletines/2023/01/04/pdf/BOCYL-D-04012023-7.pdf",
+ "urlSede": "https://www.tramitacastillayleon.jcyl.es/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952098",
+ "documentos": [
+  {
+   "id": "1586215",
+   "nombre": "ORDEN CONVOCATORIA_ASESORAMIENTO 2028-bdns.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586215"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:21:06.262Z",
+ "ia": {
+  "resumen": "Estas ayudas financian la prestación del servicio de asesoramiento a explotaciones agrarias y forestales en Castilla y León para el año 2028. Van dirigidas a entidades prestadoras del servicio y pymes o personas físicas con actividad económica en el sector. Cuentan con un presupuesto total de 2.000.000 de euros.",
+  "paraQuien": "PYME y personas físicas que desarrollan actividad económica en el sector agrario y forestal en Castilla y León.",
+  "cuantia": "2.000.000,00 euros",
+  "plazo": "Quince días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Castilla y León.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituidas como mínimo dos años antes de la fecha de publicación de la orden de convocatoria.",
+   "Presentar la solicitud por vía telemática a través de la sede electrónica de la Comunidad de Castilla y León.",
+   "Disponer de una relación de técnicos con su titulación y currículum vitae.",
+   "Aportar memoria técnica con especificaciones de mejora o manual de usuario."
+  ],
+  "tags": [
+   "asesoramiento",
+   "explotaciones",
+   "castilla y leon",
+   "feader",
+   "pac",
+   "agricultura"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:32:27.639Z"
+ },
+ "iaIntentos": 0
+}

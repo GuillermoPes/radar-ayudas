@@ -1,0 +1,69 @@
+{
+ "id": "952883",
+ "slug": "financ-estatal-ta2027-prog-incent-contr-empleadas-hogar-concilia-lab-y-fam-952883",
+ "titulo": "FINANC. ESTATAL-TA2027_PROG.INCENT.CONTR.EMPLEADAS HOGAR CONCILIA.LAB Y FAM",
+ "organo": "CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-02-01",
+ "finSolicitud": "2027-04-30",
+ "textoInicio": "DESDE EL 1 DE FEBRERO DE 2027",
+ "textoFin": "HASTA EL 30 DE ABRIL DE 2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 2300000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/08/BOCM-20230608-20.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952883",
+ "documentos": [
+  {
+   "id": "1586168",
+   "nombre": "Texto Convocatoria BDNS  EEHH_TA_2027_Orden 13 nov_anonim.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586168"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:21:00.271Z",
+ "ia": {
+  "resumen": "Esta ayuda financia incentivos a la contratación de personas empleadas de hogar para facilitar la conciliación de la vida familiar y laboral en la Comunidad de Madrid durante el año 2027. Cuenta con un presupuesto total de 2.300.000 euros procedentes de los Presupuestos Generales del Estado.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "2.300.000,00 euros de presupuesto global para la convocatoria.",
+  "plazo": "Del 1 de febrero al 30 de abril de 2027.",
+  "finSolicitud": "2027-04-30",
+  "requisitos": [
+   "Contratación de personas empleadas de hogar para la conciliación de la vida familiar y laboral",
+   "Presentar la solicitud dentro del plazo establecido"
+  ],
+  "tags": [
+   "empleo",
+   "conciliación",
+   "madrid",
+   "hogar",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:28:40.054Z"
+ },
+ "iaIntentos": 0
+}

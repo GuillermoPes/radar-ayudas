@@ -1,0 +1,76 @@
+{
+ "id": "953068",
+ "slug": "orden-consejeria-de-agricultura-ganaderia-pesca-y-soberania-alimentaria-por-la-953068",
+ "titulo": "ORDEN Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria por la que se convoca para la campaña 2027 la Acción I.1“Ayuda a la comercialización de frutas, hortalizas, raíces y tubérculos, flores y plantas vivas recolectadas en Canarias",
+ "organo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A) Al día siguiente de la publicación del Extracto en el BOC B) Del 1/6/27 C) Del 1/1/27",
+ "textoFin": "A) 1 mes B) Al 30/6/27 C) Del 31/1/27",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01.1",
+   "nombre": "Cultivos no perennes"
+  },
+  {
+   "codigo": "01.2",
+   "nombre": "Cultivos perennes"
+  }
+ ],
+ "regiones": [
+  "ES70 - CANARIAS"
+ ],
+ "ccaa": [
+  "canarias"
+ ],
+ "presupuesto": 24296982,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.gobiernodecanarias.org/boc/",
+ "urlSede": "https://sede.gobiernodecanarias.org/sede/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953068",
+ "documentos": [
+  {
+   "id": "1586634",
+   "nombre": "ORDEN (V. FINAL).pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586634"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:19.265Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la comercialización de frutas, hortalizas, raíces, tubérculos, flores, plantas vivas y papa de mesa recolectadas en Canarias. Está dirigida a productores agrarios individuales y agrupados de la región. Las cuantías varían por tonelada comercializada según el producto y si se cuenta con seguro o agrupación.",
+  "paraQuien": "Productores agrarios individuales y agrupados en Canarias que comercialicen frutas, hortalizas, tubérculos, flores y plantas.",
+  "cuantia": "Importes unitarios variables por tonelada según categoría de producto, tipo de productor y aseguramiento (ej. de 17€ a 1100€/t), con un presupuesto total de 24.296.982 euros.",
+  "plazo": "Para el primer semestre o campaña completa: 1 mes desde el día siguiente a la publicación del extracto en el BOC. Para el segundo semestre: entre el 1 y el 30 de junio de 2027.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Poseer superficies productivas ubicadas en Canarias debidamente identificadas en el SIGPAC.",
+   "Cumplir con la condición de agricultor activo durante la campaña 2027.",
+   "Alcanzar los volúmenes mínimos de comercialización exigidos según el tipo de productor.",
+   "Presentar los programas de producción y comercialización antes de la primera comercialización y siempre antes de la cosecha."
+  ],
+  "tags": [
+   "canarias",
+   "agricultura",
+   "posei",
+   "subvencion",
+   "comercializacion",
+   "frutas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:30:21.719Z"
+ },
+ "iaIntentos": 0
+}

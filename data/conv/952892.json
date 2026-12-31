@@ -1,0 +1,74 @@
+{
+ "id": "952892",
+ "slug": "financ-estatal-ta-2027-coste-salarial-empresas-iniciativa-social-952892",
+ "titulo": "FINANC. ESTATAL-TA 2027: COSTE SALARIAL EMPRESAS INICIATIVA SOCIAL",
+ "organo": "CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "EL DIA SIGUIENTE A LA PUBLICACION DEL EXTRACTO DE LA ORDEN DE DECLARACION DE CREDITO EN BOCM",
+ "textoFin": "10 DÍAS HÁBILES CONTADOS DESDE INICIO",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "78",
+   "nombre": "Actividades relacionadas con el empleo"
+  }
+ ],
+ "regiones": [
+  "ES3 - COMUNIDAD DE MADRID"
+ ],
+ "ccaa": [
+  "madrid"
+ ],
+ "presupuesto": 42000000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-10.PDF",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952892",
+ "documentos": [
+  {
+   "id": "1586182",
+   "nombre": "Texto Convocatoria BDNS  CS-UNAP_TA_2027_Orden 17 dic_anonim.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586182"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:56.256Z",
+ "ia": {
+  "resumen": "Esta ayuda financia el coste salarial de personas con discapacidad y unidades de apoyo a la actividad profesional en empresas de la Comunidad de Madrid. Está dirigida a empresas y autónomos con trabajadores contratados bajo estos supuestos. El presupuesto total asciende a 42.000.000 euros para iniciativas sociales y otros importes complementarios.",
+  "paraQuien": "Empresas y personas físicas que desarrollan actividad económica en la Comunidad de Madrid con trabajadores con discapacidad.",
+  "cuantia": "Importe máximo de 42.000.000 euros para empresas de iniciativa social (dentro de una línea total de 90 millones para costes salariales) y 4.500.000 euros para unidades de apoyo.",
+  "plazo": "10 días hábiles contados desde el día siguiente a la publicación del extracto en el BOCM.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Contratar a personas con discapacidad en la Comunidad de Madrid.",
+   "Presentar la solicitud de forma electrónica en el Registro Electrónico de la Comunidad de Madrid.",
+   "Aportar la documentación requerida a través del Módulo Web para empresas.",
+   "Presentar los informes de datos de cotización (IDC/PL-CCC) correspondientes al periodo subvencionable."
+  ],
+  "tags": [
+   "comunidad de madrid",
+   "discapacidad",
+   "coste salarial",
+   "empleo",
+   "autónomos",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:31:50.862Z"
+ },
+ "iaIntentos": 0
+}

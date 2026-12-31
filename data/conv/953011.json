@@ -1,0 +1,77 @@
+{
+ "id": "953011",
+ "slug": "convocatoria-ordinaria-anticipada-de-subvenciones-a-entidades-del-ambito-de-953011",
+ "titulo": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027 y 2028",
+ "organo": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-30",
+ "inicioSolicitud": "2027-01-25",
+ "finSolicitud": "2027-02-18",
+ "textoInicio": null,
+ "textoFin": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES51 - CATALUÑA"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 125793150.92,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1061837",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953011",
+ "documentos": [
+  {
+   "id": "1586493",
+   "nombre": "DOR-044-26.Text_Disposicio_Definitiu_Catala_Corregit.Versio.1_signed.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586493"
+  },
+  {
+   "id": "1586492",
+   "nombre": "DOR-044-26.Text Disposicio Definitiu Castella Corregit.Versio.1.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1586492"
+  }
+ ],
+ "ingestadoEn": "2026-12-31T13:20:27.267Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Departamento de Derechos Sociales e Inclusión financia proyectos y actividades de entidades sociales orientados a la inclusión social, la atención a personas con dependencia o discapacidad y el desarrollo comunitario para los ejercicios 2027 y 2028. La cuantía máxima total asciende a 125.793.150,92 euros, distribuyéndose en múltiples líneas de subvención con importes variables según la tipología.",
+  "paraQuien": "Personas jurídicas que no desarrollan actividad económica y entidades del ámbito de políticas sociales.",
+  "cuantia": "125.793.150,92 euros en total, con importes máximos por acción específicos para cada línea detallada en la convocatoria.",
+  "plazo": "Del 25 de enero de 2027 a las 9:00 horas al 18 de febrero de 2027 a las 15:00 horas.",
+  "finSolicitud": "2027-02-18",
+  "requisitos": [
+   "Cumplir los requisitos establecidos en las bases reguladoras aplicables y en la convocatoria específica.",
+   "Presentar la solicitud de forma electrónica a través de la Seu electrònica (gen.cat/tramits).",
+   "Aportar la propuesta de proyecto para cada acción solicitada junto con el presupuesto completo y detallado.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "derechos sociales",
+   "inclusión social",
+   "subvenciones",
+   "dependencia",
+   "discapacidad",
+   "cataluña"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2026-12-31T13:27:04.306Z"
+ },
+ "iaIntentos": 0
+}
