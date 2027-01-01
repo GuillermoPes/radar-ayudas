@@ -1,0 +1,128 @@
+{
+ "id": "953412",
+ "slug": "subvencion-para-inversiones-en-adaptacion-de-equipos-y-lugares-de-trabajo-para-953412",
+ "titulo": "Subvención para inversiones en adaptación de equipos y lugares de trabajo para 2027",
+ "organo": "DEPARTAMENTO DE DERECHOS SOCIALES, ECONOMIA SOCIAL Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": "2027-02-01",
+ "finSolicitud": "2027-03-31",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "O",
+   "nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+  },
+  {
+   "codigo": "J",
+   "nombre": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+  },
+  {
+   "codigo": "L",
+   "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+   "codigo": "M",
+   "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+   "codigo": "N",
+   "nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "G",
+   "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR"
+  },
+  {
+   "codigo": "F",
+   "nombre": "CONSTRUCCIÓN"
+  },
+  {
+   "codigo": "I",
+   "nombre": "HOSTELERÍA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "B",
+   "nombre": "INDUSTRIAS EXTRACTIVAS"
+  },
+  {
+   "codigo": "E",
+   "nombre": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+  },
+  {
+   "codigo": "D",
+   "nombre": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+   "codigo": "K",
+   "nombre": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+  },
+  {
+   "codigo": "H",
+   "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 260000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "ttps://www.navarra.es/es/tramites/on/-/line/Subvencion-para-inversiones-en-adaptacion-de-equipos-y-lugares-de-trabajo",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953412",
+ "documentos": [
+  {
+   "id": "1587277",
+   "nombre": "Orden Foral aprobación BBRR_Adaptación de equipos 2027_751E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587277"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:43.993Z",
+ "ia": {
+  "resumen": "Esta subvención financia inversiones en adaptación de equipos, lugares de trabajo y puestos para la maternidad con el fin de reducir la siniestralidad laboral en las empresas. Está dirigida a empresas privadas en Navarra que empleen a menos de 150 trabajadores. La ayuda cubre el 25% del gasto subvencionable, con un límite máximo de 30.000 euros por beneficiaria y año.",
+  "paraQuien": "Empresas privadas con menos de 150 trabajadores ubicadas en Navarra que tengan personas contratadas por cuenta ajena.",
+  "cuantia": "El 25% del gasto subvencionable (IVA excluido), con un límite máximo de 30.000 euros por beneficiaria y año.",
+  "plazo": "Del 1 de febrero al 31 de marzo de 2027",
+  "finSolicitud": "2027-03-31",
+  "requisitos": [
+   "Hacer inversiones en centros de trabajo en Navarra con licencia de actividad en vigor.",
+   "Emplear a menos de 150 personas trabajadoras en el conjunto de centros.",
+   "No haber sido sancionadas por infracción muy grave o dos graves en seguridad y salud laboral en los dos años anteriores.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "prevención",
+   "seguridad",
+   "navarra",
+   "maquinaria",
+   "subvención",
+   "empleo"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:55:23.350Z"
+ },
+ "iaIntentos": 0
+}

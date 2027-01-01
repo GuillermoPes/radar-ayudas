@@ -1,0 +1,72 @@
+{
+ "id": "953389",
+ "slug": "bases-para-la-concesion-en-regimen-de-evaluacion-individualizada-de-prestaciones-953389",
+ "titulo": "Bases para la concesión, en régimen de evaluación individualizada, de prestaciones económicas directas a personas y/o familias en situación de emergencia social durante el año 2027",
+ "organo": "MANCOMUNIDAD DE SERVICIOS SOCIALES DE BASE DE ANSOÁIN, BERRIOPLANO, BERRIOZAR, IZA Y JUSLAPEÑA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente al de su publicación en el BON",
+ "textoFin": "31/12/2027 siempre que exista consignación presupuestaria",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 90000,
+ "tipo": "Concesión directa - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.manserso.org",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953389",
+ "documentos": [
+  {
+   "id": "1587232",
+   "nombre": "BASES AYUDAS DE EMERGENCIA 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587232"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:50.989Z",
+ "ia": {
+  "resumen": "Esta convocatoria ofrece prestaciones económicas directas y puntuales para personas y familias en situación de emergencia social en la Mancomunidad de Ansoáin, Berrioplano, Berriozar, Iza y Juslapeña. Financia necesidades básicas de subsistencia como manutención, alojamiento o mantenimiento de la vivienda habitual. La cuantía máxima por solicitud es de hasta 1.400 euros anuales.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y se encuentran en situación de emergencia social.",
+  "cuantia": "Hasta un máximo de 1.400 euros anuales por familia o unidad de convivencia, dependiendo del concepto y número de miembros.",
+  "plazo": "Desde el día siguiente al de la publicación en el BON hasta el 31/12/2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronado en cualquiera de los municipios de la Mancomunidad con un mínimo de seis meses de antigüedad.",
+   "Ser usuario de los servicios sociales de base, estar implicado en un proceso de intervención social y tener solicitud en el SISSNA.",
+   "Carecer de medios económicos propios suficientes y presentar una situación sobrevenida por fuerza mayor e involuntaria.",
+   "Estar al corriente de pago de obligaciones tributarias o municipales, o contar con compromiso de pago aplazado."
+  ],
+  "tags": [
+   "emergencia social",
+   "ayudas sociales",
+   "navarra",
+   "vivienda",
+   "manutención",
+   "subvenciones"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:57:27.707Z"
+ },
+ "iaIntentos": 0
+}

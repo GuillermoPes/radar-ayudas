@@ -1,0 +1,76 @@
+{
+ "id": "953430",
+ "slug": "convocatoria-publica-del-programa-severo-ochoa-de-ayudas-para-la-formacion-en-953430",
+ "titulo": "convocatoria pública del Programa “Severo Ochoa” de ayudas para la formación en investigación y docencia en el año 2027",
+ "organo": "CONSEJERÍA DE CIENCIA, EMPRESAS, FORMACIÓN Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "primer día hábil siguiente a la publicación del ex",
+ "textoFin": "30 días hábiles a contar desde el primer día hábil",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72.1",
+   "nombre": "Investigación y desarrollo experimental en ciencias naturales y técnicas"
+  },
+  {
+   "codigo": "72.2",
+   "nombre": "Investigación y desarrollo experimental en ciencias sociales y humanidades"
+  }
+ ],
+ "regiones": [
+  "ES120 - Asturias"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 11595548,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://sede.asturias.es/bopa/2016/06/10/2016-06248.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953430",
+ "documentos": [
+  {
+   "id": "1587306",
+   "nombre": "RESOLUCION AYUDAS SEVERO OCHOA 2027 FIRMADA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587306"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:42.202Z",
+ "ia": {
+  "resumen": "El Programa Severo Ochoa financia la contratación laboral y la formación en investigación y docencia para estudiantes de doctorado en Asturias. Ofrece un total de 100 ayudas con una duración máxima de cuatro años gestionadas por la Consejería de Ciencia, Empresas, Formación y Empleo.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica y cursan estudios de doctorado.",
+  "cuantia": "11.595.548 euros destinados a la financiación de contratos con retribuciones anuales progresivas según el año.",
+  "plazo": "30 días hábiles a contar desde el primer día hábil siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Poseer nacionalidad española, de la UE o NIE en vigor.",
+   "Estar en posesión del título de Grado y Máster Universitario, o matriculado en un máster oficial que dé acceso a doctorado.",
+   "Haber sido admitidas a tiempo completo en un programa de doctorado en una universidad de Asturias.",
+   "Acreditar un expediente académico con nota media mínima de 6,5 puntos."
+  ],
+  "tags": [
+   "investigación",
+   "doctorado",
+   "asturias",
+   "predoctoral",
+   "formación",
+   "severo ochoa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:56:29.052Z"
+ },
+ "iaIntentos": 0
+}

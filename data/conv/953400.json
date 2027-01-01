@@ -1,0 +1,72 @@
+{
+ "id": "953400",
+ "slug": "convocatoria-2027-de-ayudas-a-entidades-locales-para-el-fomento-de-los-canales-953400",
+ "titulo": "Convocatoria 2027 de ayudas a entidades locales para el fomento de los  canales cortos de comercialización de productos agroalimentarios",
+ "organo": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación en el BON",
+ "textoFin": "Un mes a partir de la fecha de publicación de la presente Resolución en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bon.navarra.es/es/",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953400",
+ "documentos": [
+  {
+   "id": "1587254",
+   "nombre": "Resolución de aprobación de las BBRR Ayuda Entidades Locales en CC 2027_587E-2026 EELL.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587254"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:46.991Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia actividades de entidades locales en Navarra destinadas a fomentar los canales cortos de comercialización y venta de proximidad de productos agroalimentarios. La ayuda cubre hasta el 90% de los gastos subvencionables con un límite máximo de 20.000 euros por solicitud, contando con un presupuesto total de 100.000 euros.",
+  "paraQuien": "Entidades locales de la Comunidad Foral de Navarra, de forma individual o mediante proyectos de cooperación conjunta.",
+  "cuantia": "El 90% de los gastos subvencionables, con un límite máximo de 20.000 euros por solicitud.",
+  "plazo": "Un mes a partir de la fecha de publicación de la resolución en el BON.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar un plan de actuación que describa las actividades y su relación con la promoción de la venta directa.",
+   "No estar incurso en las circunstancias del artículo 13 de la Ley Foral 11/2005 de Subvenciones y estar al corriente de obligaciones tributarias y con la Seguridad Social.",
+   "En proyectos conjuntos, aportar un acuerdo de colaboración que fije la composición, normas y reparto de responsabilidades.",
+   "Nombrar a una persona representante de la agrupación que actúe como coordinadora del proyecto."
+  ],
+  "tags": [
+   "navarra",
+   "ayudas",
+   "agroalimentario",
+   "comercio local",
+   "entidades locales",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:56:49.833Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "953407",
+ "slug": "subvenciones-a-entidades-locales-y-entidades-sin-animo-de-lucro-para-el-impulso-953407",
+ "titulo": "Subvenciones a entidades locales y entidades sin ánimo de lucro para el impulso de actividades de cooperación transfronteriza 2027",
+ "organo": "DEPARTAMENTO DE MEMORIA Y CONVIVENCIA, ACCIÓN EXTERIOR Y EUSKERA",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Desde el día siguiente a la publicación de la convocatoria en el BON",
+ "textoFin": "Un mes desde el día siguiente a la publicación de la convocatoria en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "84.1",
+   "nombre": "Administración pública y de la política económica, social y medioambiental"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 100000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/subvenciones-a-entidades-locales-y-sociales-para-el- impulso-de-actividades-de-cooperacion-transfronteriza",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953407",
+ "documentos": [
+  {
+   "id": "1587269",
+   "nombre": "Orden Foral aprobación convocatoria y bases reguladoras_112E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587269"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:45.981Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia al 100% proyectos de cooperación transfronteriza entre entidades locales y entidades sin ánimo de lucro de Navarra con el departamento francés de Pirineos Atlánticos. La ayuda cubre un máximo de 5.000 euros por proyecto destinado a actividades de intercambio, movilidad y desarrollo conjunto.",
+  "paraQuien": "Entidades locales y entidades sin ánimo de lucro con domicilio social y fiscal en Navarra.",
+  "cuantia": "Subvención del 100% de los gastos subvencionables con un límite máximo de 5.000 euros por proyecto.",
+  "plazo": "Un mes a contar desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar actividades de cooperación transfronteriza con el departamento francés de Pirineos Atlánticos.",
+   "Presentar un único proyecto subvencionable por entidad solicitante.",
+   "Contar con una carta de compromiso de colaboración de una entidad en Pirineos Atlánticos.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "tags": [
+   "navarra",
+   "cooperacion",
+   "transfronteriza",
+   "subvencion",
+   "pirineos",
+   "ayudas"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:56:45.459Z"
+ },
+ "iaIntentos": 0
+}

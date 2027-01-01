@@ -1,0 +1,85 @@
+{
+ "id": "953379",
+ "slug": "convocatoria-para-la-concesion-de-premios-del-concurso-de-comparsas-del-carnaval-953379",
+ "titulo": "Convocatoria para la concesión de premios del Concurso de Comparsas del Carnaval de les Franqueses del Vallès 2027",
+ "organo": "AYUNTAMIENTO DE FRANQUESES DEL VALLÈS, LES",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-01-24",
+ "textoInicio": "El día siguiente a la publicación del extracto en BOPB por BDNS",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 1500,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://seu-e.cat/ca/web/lesfranquesesdelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+ "urlSede": "https://lesfranqueses.eadministracio.cat/dossier.0",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953379",
+ "documentos": [
+  {
+   "id": "1587214",
+   "nombre": "Decreto_convocatoria-2026-3414.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587214"
+  },
+  {
+   "id": "1587218",
+   "nombre": "Bases Convocatòria_2027_català.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587218"
+  },
+  {
+   "id": "1587217",
+   "nombre": "Bases Convocatoria_2027_castellano.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587217"
+  },
+  {
+   "id": "1587215",
+   "nombre": "Decret_convocatoria-2026-3414.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587215"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:53.990Z",
+ "ia": {
+  "resumen": "Convocatoria de premios para el Concurso de Comparsas del Carnaval de les Franqueses 2027, destinada a fomentar las actividades culturales locales. La dotación presupuestaria total asciende a 1.500 euros en régimen de concurrencia competitiva.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "1.500 euros en total para los premios.",
+  "plazo": "Hasta el 24 de enero de 2027.",
+  "finSolicitud": "2027-01-24",
+  "requisitos": [
+   "Participar en el Concurso de Comparsas del Carnaval de les Franqueses 2027.",
+   "Cumplir con las bases reguladoras establecidas por el Ayuntamiento."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura",
+   "premios",
+   "concurso",
+   "les franqueses",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:55:25.692Z"
+ },
+ "iaIntentos": 0
+}

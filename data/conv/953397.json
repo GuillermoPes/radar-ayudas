@@ -1,0 +1,72 @@
+{
+ "id": "953397",
+ "slug": "convocatoria-2027-de-ayuda-a-asociaciones-de-productoras-agroalimentarias-que-953397",
+ "titulo": "Convocatoria 2027 de ayuda a asociaciones de productoras agroalimentarias que realicen comercialización en canales cortos, y promotoras y gestoras de espacios TEST agrarios, por actividades realizadas en Navarra en 2027 ",
+ "organo": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El día siguiente a la publicación de la convocatoria en el BON",
+ "textoFin": "La solicitud se presentará en el plazo de un mes desde el siguiente a la publicación en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "01",
+   "nombre": "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 450000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bon.navarra.es/es/",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953397",
+ "documentos": [
+  {
+   "id": "1587248",
+   "nombre": "Resolución de aprobación de las BBRR_01_589E-2026 productores ccc.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587248"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:47.995Z",
+ "ia": {
+  "resumen": "Esta ayuda financia actividades para asociaciones de productoras agroalimentarias que comercializan en canales cortos y para promotoras de espacios TEST agrarios en Navarra durante 2027. La subvención cubre el 90% de los gastos subvencionables con límites específicos por tipo de entidad.",
+  "paraQuien": "Asociaciones de productoras agroalimentarias y entidades promotoras o gestoras de espacios TEST agrarios en Navarra.",
+  "cuantia": "450.000 euros de presupuesto total, con una intensidad de ayuda del 90% de los gastos subvencionables y límites máximos por beneficiaria.",
+  "plazo": "Un mes a partir del día siguiente al de la publicación de la resolución en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar constituida e inscrita legalmente en el registro correspondiente de Navarra.",
+   "Tener prevista la realización de un plan para el desarrollo de canales cortos de comercialización o de espacios TEST en Navarra.",
+   "Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+   "No estar incursa en las prohibiciones para obtener la condición de beneficiaria según la Ley Foral de Subvenciones."
+  ],
+  "tags": [
+   "agricultura",
+   "navarra",
+   "canales cortos",
+   "espacios test",
+   "agroalimentaria",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:57:11.753Z"
+ },
+ "iaIntentos": 0
+}

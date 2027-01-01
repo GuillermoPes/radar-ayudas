@@ -1,0 +1,82 @@
+{
+ "id": "953366",
+ "slug": "subvencion-para-el-pago-del-tratamiento-psicopedagogico-de-menores-durante-el-953366",
+ "titulo": "SUBVENCIÓN PARA EL PAGO DEL TRATAMIENTO PSICOPEDAGOGICO DE MENORES DURANTE EL AÑO 2027",
+ "organo": "AYUNTAMIENTO DE LEIOA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": "2027-01-01",
+ "finSolicitud": "2027-12-31",
+ "textoInicio": "El plazo de solicitud estará abierto durante todo 2027, una vez publicado el extracto en el BOB",
+ "textoFin": "Hasta el 31/12/2027",
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "88",
+   "nombre": "Actividades de servicios sociales sin alojamiento"
+  }
+ ],
+ "regiones": [
+  "ES213 - Bizkaia"
+ ],
+ "ccaa": [
+  "pais-vasco"
+ ],
+ "presupuesto": 25000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://udaletxean.leioa.eus",
+ "urlSede": "https://udaletxean.leioa.eus/",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953366",
+ "documentos": [
+  {
+   "id": "1587179",
+   "nombre": "Resolución.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587179"
+  },
+  {
+   "id": "1587177",
+   "nombre": "Resolución.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587177"
+  },
+  {
+   "id": "1587178",
+   "nombre": "Resolución.PDF",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587178"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:56.988Z",
+ "ia": {
+  "resumen": "Esta subvención financia el pago de tratamientos psicopedagógicos para menores con problemas de aprendizaje no cubiertos por la red pública. Está dirigida a familias empadronadas en Leioa con determinados límites de renta y patrimonio. La cuantía máxima a percibir es de hasta 300 euros mensuales según baremo económico.",
+  "paraQuien": "Familias con menores a cargo empadronadas en Leioa.",
+  "cuantia": "Hasta el 100%, 75% o 50% del coste del tratamiento según ingresos, con un máximo de 300 euros mensuales.",
+  "plazo": "Abierto durante todo el año 2027.",
+  "finSolicitud": "2027-12-31",
+  "requisitos": [
+   "Estar empadronada la unidad familiar en Leioa en el momento de la solicitud y durante todo el tiempo que se perciba la ayuda.",
+   "No disponer de rendimientos anuales netos superiores a 2 veces la cuantía de la Renta de Garantía de Ingresos.",
+   "No tener un patrimonio superior a 15.000 euros (18.000 euros si es pensionista), excluyendo vivienda habitual, garaje y trastero.",
+   "Disponer de un informe de los servicios educativos o sanitarios de la red pública que acredite la necesidad del tratamiento."
+  ],
+  "tags": [
+   "ayudas",
+   "leioa",
+   "psicopedagogia",
+   "menores",
+   "familias",
+   "subvencion"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:56:02.522Z"
+ },
+ "iaIntentos": 0
+}

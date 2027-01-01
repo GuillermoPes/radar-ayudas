@@ -1,0 +1,72 @@
+{
+ "id": "953388",
+ "slug": "ayudas-para-la-atraccion-y-contratacion-de-talento-investigador-por-centros-de-953388",
+ "titulo": "Ayudas para la atracción y contratación de talento investigador por centros de investigación y universidades: Talento senior 2026 ANDIA",
+ "organo": "DEPARTAMENTO DE UNIVERSIDAD, INNOVACION Y TRANSFORMACION DIGITAL",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Dia siguiente al de publicación de la Resolucion en el BON",
+ "textoFin": "30 días naturales a partir del siguiente a la publicación en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "72",
+   "nombre": "Investigación y desarrollo"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 2200000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://www.navarra.es/es/tramites/on/-/line/ayudas-para-la-atraccion-y-contratacion-de-talento-investigador-por-centros-de-investigacion-y-universidades-talento-senior-andia-2026",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953388",
+ "documentos": [
+  {
+   "id": "1587233",
+   "nombre": "Resolución 489E-2026 aprobación BB.RR. Andia_2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587233"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:51.990Z",
+ "ia": {
+  "resumen": "Estas ayudas financian la contratación de talento investigador senior y el desarrollo de proyectos de I+D+i en universidades y centros de investigación de Navarra. Se concederán un máximo de 4 ayudas, orientadas a áreas estratégicas de la región. Cada ayuda cubre tanto la contratación del investigador como los costes del proyecto y personal ayudante.",
+  "paraQuien": "Universidades y centros de investigación del Sistema Navarro de I+D+i (SINAI).",
+  "cuantia": "Hasta 550.000 euros por ayuda con una cuantía total de la convocatoria de 2.200.000 euros.",
+  "plazo": "30 días naturales a partir del día siguiente al de la publicación en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Estar en posesión del título de doctor o doctora obtenido entre el 1 de enero de 2016 y el 31 de diciembre de 2024 para la persona investigadora principal.",
+   "Haber realizado una estancia mínima de al menos 24 meses en un centro diferente a aquel en que se obtuvo el grado de doctor o doctora.",
+   "No haber trabajado ni desarrollado la actividad profesional principal en Navarra ni haber estado contratado por la entidad solicitante durante más de 12 meses en los últimos 36 a la fecha de publicación.",
+   "Agentes de ejecución del Sistema Navarro de I+D+i (SINAI) acreditados como universidad o centro de investigación que no estén incursos en prohibiciones de la Ley Foral de Subvenciones."
+  ],
+  "tags": [
+   "investigación",
+   "talento senior",
+   "navarra",
+   "i+d+i",
+   "universidades",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:57:34.690Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,82 @@
+{
+ "id": "953370",
+ "slug": "convo-subv-rua-carnaval-2027-953370",
+ "titulo": "CONVO SUBV RUA CARNAVAL 2027",
+ "organo": "AYUNTAMIENTO DE SANTA PERPÈTUA DE MOGODA",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": "2027-01-22",
+ "finSolicitud": "2027-02-06",
+ "textoInicio": null,
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "particulares",
+  "entidades-sin-animo-de-lucro",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "R",
+   "nombre": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+  }
+ ],
+ "regiones": [
+  "ES511 - Barcelona"
+ ],
+ "ccaa": [
+  "cataluna"
+ ],
+ "presupuesto": 2075,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://bop.diba.cat/anunci/3882637/bases-reguladores-especifiques-per-a-la-concessio-de-subvencions-en-regim-de-concurrencia-competitiva-versio-en-catala-i-castella-ajuntament-de-santa-perpetua-de-mogoda",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953370",
+ "documentos": [
+  {
+   "id": "1587191",
+   "nombre": "Convocatoria_rua_carnaval_2027_català.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587191"
+  },
+  {
+   "id": "1587190",
+   "nombre": "Convocatoria_rua_carnaval_2027_castellà.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587190"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:55.000Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Ayuntamiento de Santa Perpètua de Mogoda financia premios en régimen de concurrencia competitiva para entidades y particulares que participen en la Rua de Carnaval 2027. El presupuesto total es de 2.075 euros destinados a premiar diferentes categorías de comparsas, carrossas y coreografías.",
+  "paraQuien": "Entidades, asociaciones y personas físicas o jurídicas que participen en la Rua de Carnaval 2027.",
+  "cuantia": "2.075,00 euros en total, con premios individuales que oscilan entre los 100 y los 300 euros según la categoría.",
+  "plazo": "Del 22 de enero al 2 de febrero de 2027.",
+  "finSolicitud": "2027-02-06",
+  "requisitos": [
+   "Respetar el actual marco democrático y no promover actitudes discriminatorias, sexistas, xenófobes o violentas.",
+   "Haber justificado debidamente las subvenciones anteriormente concedidas en el plazo correspondiente.",
+   "Cumplir con los requisitos establecidos en la Ley General de Subvenciones y normativa aplicable.",
+   "Presentar la inscripción y la documentación requerida a través de la sede electrónica municipal."
+  ],
+  "tags": [
+   "carnaval",
+   "cultura",
+   "ayuntamiento",
+   "premios",
+   "barcelona"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:55:52.382Z"
+ },
+ "iaIntentos": 0
+}

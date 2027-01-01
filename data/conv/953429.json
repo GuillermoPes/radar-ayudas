@@ -1,0 +1,86 @@
+{
+ "id": "953429",
+ "slug": "convocatoria-de-subvenciones-para-el-uso-de-energias-renovables-y-para-acciones-953429",
+ "titulo": "Convocatoria de subvenciones para el uso de Energías Renovables y para Acciones de Ahorro y Eficiencia Energética en el Principado de Asturias para el ejercicio 2027",
+ "organo": "CONSEJERÍA DE CIENCIA, EMPRESAS, FORMACIÓN Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Al día siguiente de su publicación en el BOPA",
+ "textoFin": "Un mes a partir de la publicación del extracto",
+ "abierto": false,
+ "beneficiarios": [
+  "grandes-empresas",
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "GRAN EMPRESA",
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "S",
+   "nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+  },
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+   "codigo": "C",
+   "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+   "codigo": "43.2",
+   "nombre": "Instalaciones eléctricas, de fontanería y otras instalaciones en obras de construcción"
+  }
+ ],
+ "regiones": [
+  "ES12 - PRINCIPADO DE ASTURIAS"
+ ],
+ "ccaa": [
+  "asturias"
+ ],
+ "presupuesto": 2000000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "https://miprincipado.asturias.es/bopa/2018/05/29/2018-05415.pdf",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953429",
+ "documentos": [
+  {
+   "id": "1587305",
+   "nombre": "Resolucion 29_12_2026 Conv. Renov y Eficiencia 2027.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587305"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:42.994Z",
+ "ia": {
+  "resumen": "Esta convocatoria del Principado de Asturias financia proyectos de energías renovables, ahorro y eficiencia energética para reducir el consumo de combustibles fósiles. Está dirigida a autónomos, empresas y otras entidades, con un presupuesto total de 2.000.000 euros para el sector privado. Las cuantías varían según el tipo de actuación, estableciéndose importes máximos por kilovatio o porcentajes sobre el gasto subvencionable.",
+  "paraQuien": "Trabajadores autónomos y empresas privadas en el Principado de Asturias.",
+  "cuantia": "Variable según la línea de subvención, con límites máximos específicos por kW instalados o porcentajes de hasta el 30% del gasto subvencionable.",
+  "plazo": "Un mes a partir de la publicación del extracto de la convocatoria en el BOPA.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Desarrollar las actuaciones subvencionables en la Comunidad Autónoma del Principado de Asturias.",
+   "Cumplir con los requisitos técnicos específicos de cada línea de ayuda según la normativa aplicable.",
+   "Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+   "No superar los límites establecidos para las ayudas de minimis."
+  ],
+  "tags": [
+   "energías renovables",
+   "eficiencia energética",
+   "asturias",
+   "autónomos",
+   "subvenciones",
+   "sostenibilidad"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:56:34.229Z"
+ },
+ "iaIntentos": 0
+}

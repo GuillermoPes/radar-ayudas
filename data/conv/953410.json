@@ -1,0 +1,72 @@
+{
+ "id": "953410",
+ "slug": "subvencion-a-organizaciones-empresariales-y-sindicales-para-la-ejecucion-de-953410",
+ "titulo": "Subvención a organizaciones empresariales y sindicales para la ejecución de proyectos colaborativos sobre riesgos laborales a través de la figura de la Delegada o del Delegado Territorial de Prevención, de 2027",
+ "organo": "DEPARTAMENTO DE DERECHOS SOCIALES, ECONOMIA SOCIAL Y EMPLEO",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "Día siguiente al de la publicación en el BON",
+ "textoFin": "15 días hábiles a contar desde el día siguiente al de su publicación en el BON",
+ "abierto": false,
+ "beneficiarios": [
+  "entidades-sin-animo-de-lucro"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "94",
+   "nombre": "Actividades asociativas"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 410000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "navarra.es",
+ "urlSede": "navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953410",
+ "documentos": [
+  {
+   "id": "1587272",
+   "nombre": "Orden Foral aprobación BBRR_01_750E-2026.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587272"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:44.980Z",
+ "ia": {
+  "resumen": "Subvención destinada a financiar proyectos colaborativos sobre riesgos laborales a través de la figura del Delegado o Delegada Territorial de Prevención en Navarra. Está dirigida a organizaciones empresariales y sindicales en agrupación para fomentar la cultura preventiva y reducir la siniestralidad. Cuenta con un presupuesto total de 410.000 euros.",
+  "paraQuien": "Organizaciones empresariales y sindicales de Navarra que se presenten en agrupación.",
+  "cuantia": "410.000 euros en total, calculada según el número de empresas a visitar y los costes de personal y coordinación previstos.",
+  "plazo": "15 días hábiles a contar desde el día siguiente al de la publicación en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Presentar el proyecto en agrupación conjunta compuesta por una organización empresarial y una organización sindical.",
+   "Las entidades sindicales deben estar inscritas en el Registro de Elecciones sindicales de Navarra y ostentar al menos el 10% de representación.",
+   "Las entidades empresariales deben ser las más representativas de la Comunidad Foral de Navarra de ámbito intersectorial.",
+   "Estar al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "prevención",
+   "riesgos laborales",
+   "navarra",
+   "sindicatos",
+   "empresas",
+   "subvención"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:56:39.513Z"
+ },
+ "iaIntentos": 0
+}

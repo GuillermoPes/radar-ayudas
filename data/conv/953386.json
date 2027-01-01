@@ -1,0 +1,72 @@
+{
+ "id": "953386",
+ "slug": "convocatoria-para-2027-de-las-ayudas-a-la-primera-instalacion-de-jovenes-953386",
+ "titulo": "Convocatoria para 2027 de las ayudas a la primera instalación de jóvenes agricultores y agricultoras profesionales en el marco del PEPAC",
+ "organo": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El plazo comenzará al día siguiente de su publicación en el Boletín Oficial de Navarra",
+ "textoFin": "El plazo finalizará transcurridos 40 días naturales a partir de la fecha de inicio.",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 5320000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953386",
+ "documentos": [
+  {
+   "id": "1587231",
+   "nombre": "Resolución de aprobación de las BBRR_01_580E-2026 IJA27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587231"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:52.981Z",
+ "ia": {
+  "resumen": "Esta convocatoria financia la primera instalación de jóvenes agricultores y agricultoras profesionales en explotaciones agrarias en Navarra mediante una prima única. Está dirigida a personas jóvenes de hasta 40 años que se incorporen por primera vez, con una cuantía base de 40.000 euros que puede alcanzar hasta 100.000 euros según diversos incrementos.",
+  "paraQuien": "Personas físicas que se instalen por primera vez como profesionales en explotaciones agrarias viables ubicadas en Navarra y cumplan los requisitos de edad.",
+  "cuantia": "Prima básica de 40.000 euros, ampliable hasta un máximo de 100.000 euros según las condiciones de la explotación y el plan empresarial.",
+  "plazo": "El plazo de presentación es de 40 días naturales a partir del día siguiente al de la publicación en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Cumplir al menos 18 años y no cumplir 41 años en el año natural de la convocatoria.",
+   "Instalarse por primera vez en una explotación agraria y/o ganadera y presentar un plan empresarial.",
+   "Estar al corriente de las obligaciones tributarias y con la seguridad social.",
+   "Ejercer el control efectivo de la explotación agraria a largo plazo y alcanzar al menos una UTA."
+  ],
+  "tags": [
+   "agricultura",
+   "jovenes",
+   "navarra",
+   "subvencion",
+   "pac",
+   "autonomos"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:57:39.671Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "953391",
+ "slug": "convocatoria-2027-de-ayuda-al-establecimiento-de-jovenes-agricultores-y-953391",
+ "titulo": "Convocatoria 2027 de ayuda al establecimiento de jóvenes agricultores y agricultoras a tiempo parcial",
+ "organo": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "A partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial de Navarra",
+ "textoFin": "El plazo finalizará transcurridos 40 días naturales a partir de la fecha de inicio.",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 440000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953391",
+ "documentos": [
+  {
+   "id": "1587236",
+   "nombre": "Resolución de aprobación de las BBRR_02_581E-2026 EJA27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587236"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:48.993Z",
+ "ia": {
+  "resumen": "Ayuda dirigida a jóvenes agricultores y agricultoras en Navarra para su establecimiento a tiempo parcial en explotaciones agrarias. Financia una prima única calculada sobre una base de 20.000 euros con diversos incrementos, hasta un máximo de 50.000 euros.",
+  "paraQuien": "Personas físicas de hasta 40 años que se instalen por primera vez en una explotación agraria en Navarra mediante un plan empresarial.",
+  "cuantia": "Prima básica de 20.000 euros con incrementos adicionales según características, hasta un máximo de 50.000 euros.",
+  "plazo": "40 días naturales a partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial de Navarra.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener cumplidos 18 años y no cumplir 41 años o más en el año natural de la convocatoria.",
+   "Instalarse por primera vez en una explotación agraria y/o ganadera en Navarra mediante un plan empresarial.",
+   "No haber sido titular de una explotación agraria individual con una dimensión mayor a 0,2 UTAs.",
+   "Estar al corriente de las obligaciones tributarias y frente a la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "jovenes",
+   "navarra",
+   "subvencion",
+   "autonomos",
+   "rural"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:57:16.826Z"
+ },
+ "iaIntentos": 0
+}

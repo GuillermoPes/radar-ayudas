@@ -1,0 +1,77 @@
+{
+ "id": "953367",
+ "slug": "h-ilbeltza-beka-beca-h-ilbeltza-953367",
+ "titulo": "(H)ILBELTZA BEKA / BECA (H)ILBELTZA",
+ "organo": "AYUNTAMIENTO DE BAZTAN",
+ "nivel": "LOCAL",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": "2027-03-12",
+ "textoInicio": "el día de su publicación en el Boletín Oficial de Navarra",
+ "textoFin": null,
+ "abierto": false,
+ "beneficiarios": [
+  "particulares"
+ ],
+ "beneficiariosTexto": [
+  "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "T",
+   "nombre": "OTROS SERVICIOS"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 3000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.baztan.eus",
+ "urlSede": null,
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953367",
+ "documentos": [
+  {
+   "id": "1587181",
+   "nombre": "2027 (H)ILBELTZA BEKA oinarriak SORMENA.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587181"
+  },
+  {
+   "id": "1587180",
+   "nombre": "(H)ILBELTZA BEKA bases erderaz docx.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587180"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:55.979Z",
+ "ia": {
+  "resumen": "La (H)ilbeltza Beka financia proyectos de literatura en euskera del género negro. Está dirigida a personas físicas que no desarrollan actividad económica y ofrece una cuantía total de 6.000 euros para el desarrollo y posterior publicación de la obra.",
+  "paraQuien": "Personas físicas que no desarrollan actividad económica.",
+  "cuantia": "6.000,00 euros en total (3.000 euros abonados en mayo de 2027 y otros 3.000 euros al finalizar el escrito).",
+  "plazo": "El plazo finaliza el 12 de marzo de 2027.",
+  "finSolicitud": "2027-03-12",
+  "requisitos": [
+   "Presentar un proyecto de obra de narrativa (novela o colección de relatos) original y en euskera, de género negro.",
+   "Aportar una explicación del relato de entre 2 y 4 páginas y una muestra del texto de unos 30.000 caracteres.",
+   "Adjuntar copia del Documento Nacional de Identidad y certificado bancario de titularidad.",
+   "No haber ganado previamente la beca en la misma modalidad de sormen."
+  ],
+  "tags": [
+   "cultura",
+   "literatura",
+   "euskera",
+   "beca",
+   "baztan",
+   "narrativa"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:55:57.656Z"
+ },
+ "iaIntentos": 0
+}

@@ -1,0 +1,72 @@
+{
+ "id": "953390",
+ "slug": "convocatoria-2027-de-ayuda-al-establecimiento-de-nuevos-agricultores-y-953390",
+ "titulo": "Convocatoria 2027 de ayuda al establecimiento de nuevos agricultores y agricultoras",
+ "organo": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+ "nivel": "AUTONOMICA",
+ "fechaPublicacion": "2026-12-31",
+ "inicioSolicitud": null,
+ "finSolicitud": null,
+ "textoInicio": "El plazo de solicitud se iniciará al día siguiente de la publicación de la convocatoria en el BON",
+ "textoFin": "El plazo finalizará transcurridos 40 días naturales a partir de la fecha de inicio.",
+ "abierto": false,
+ "beneficiarios": [
+  "autonomos-pymes"
+ ],
+ "beneficiariosTexto": [
+  "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+ ],
+ "sectores": [
+  {
+   "codigo": "A",
+   "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  }
+ ],
+ "regiones": [
+  "ES22 - COMUNIDAD FORAL DE NAVARRA"
+ ],
+ "ccaa": [
+  "navarra"
+ ],
+ "presupuesto": 260000,
+ "tipo": "Concurrencia competitiva - canónica",
+ "instrumentos": [
+  "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN"
+ ],
+ "urlBases": "www.navarra.es",
+ "urlSede": "www.navarra.es",
+ "urlOficial": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953390",
+ "documentos": [
+  {
+   "id": "1587234",
+   "nombre": "Resolución de aprobación de las BBRR_02_582E-2026 ENA27.pdf",
+   "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1587234"
+  }
+ ],
+ "ingestadoEn": "2027-01-01T13:50:49.982Z",
+ "ia": {
+  "resumen": "Ayuda destinada al establecimiento de nuevas personas agricultoras en explotaciones agrarias en Navarra, contribuyendo al relevo generacional y a la creación de empleo rural. La ayuda se otorga en forma de prima única y está dirigida a personas físicas que se instalen por primera vez.",
+  "paraQuien": "Personas físicas que se instalen por primera vez en una explotación agraria en Navarra con edades entre 41 y 55 años.",
+  "cuantia": "Prima básica de 20.000 euros, con un máximo de 50.000 euros según las condiciones de la explotación.",
+  "plazo": "40 días naturales a partir del día siguiente a la publicación de la convocatoria en el BON.",
+  "finSolicitud": null,
+  "requisitos": [
+   "Tener como mínimo 41 años y no cumplir los 56 años o más en el año natural de la convocatoria.",
+   "No haber sido titular de una explotación agraria individual con dimensión mayor a 0,2 UTAs.",
+   "No haber percibido ayuda a la primera instalación y presentar un plan empresarial.",
+   "Estar al corriente de las obligaciones tributarias y de la Seguridad Social."
+  ],
+  "tags": [
+   "agricultura",
+   "navarra",
+   "autónomos",
+   "subvención",
+   "relevo generacional",
+   "pac"
+  ],
+  "conPdf": true,
+  "modelo": "gemini-flash-lite-latest",
+  "generadoEn": "2027-01-01T13:57:24.844Z"
+ },
+ "iaIntentos": 0
+}
